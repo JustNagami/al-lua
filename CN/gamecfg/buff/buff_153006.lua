@@ -14,7 +14,6 @@
 			},
 			arg_list = {
 				index = 2,
-				type = 2,
 				number = 999
 			}
 		}
