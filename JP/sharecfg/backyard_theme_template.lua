@@ -5140,7 +5140,7 @@ end)()
 	pg.base.backyard_theme_template[133] = {
 		Cfg_1 = 5,
 		name = "メイドニャーハウス",
-		hot = 1,
+		hot = 0,
 		is_view = 1,
 		id = 133,
 		comfortable = 0,

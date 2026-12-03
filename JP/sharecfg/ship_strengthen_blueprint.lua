@@ -41161,7 +41161,6 @@ end)()
 		effect_desc = "限界突破★5|図鑑開放：スキル、メール、委託完了",
 		effect_equipment_proficiency = "",
 		effect_attr = "",
-		effect_base = "",
 		special = 1,
 		effect_skin = 0,
 		id = 4220,
@@ -41174,6 +41173,11 @@ end)()
 			0,
 			0,
 			196
+		},
+		effect_base = {
+			2,
+			1,
+			2
 		},
 		effect_dialog = {
 			"skill",

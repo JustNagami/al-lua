@@ -40,7 +40,7 @@
 					triggerParam = {},
 					spawn = {
 						{
-							monsterTemplateID = 16912303,
+							monsterTemplateID = 16914305,
 							delay = 0.1,
 							sickness = 0.5,
 							corrdinate = {
