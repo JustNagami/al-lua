@@ -57,38 +57,13 @@ pg.base.shop_banner_template = {}
 	pg.base.shop_banner_template[10] = {
 		relation_param = "",
 		name = "banner_big",
-		order = 10,
+		time = "stop",
 		type = 2,
+		order = 10,
+		pic = "shopbanner/shop_skin",
 		id = 10,
 		pic_overlay = "",
-		pic = "shopbanner/shop_skin",
 		time_lable = 1,
-		time = {
-			{
-				{
-					2026,
-					11,
-					24
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					9
-				},
-				{
-					23,
-					59,
-					59
-				}
-			}
-		},
 		param = {
 			"scene skinshop",
 			{}

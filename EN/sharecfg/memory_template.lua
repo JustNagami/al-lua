@@ -4413,6 +4413,13 @@ pg.memory_template.all = {
 	5671,
 	5672,
 	5673,
+	5681,
+	5682,
+	5683,
+	5684,
+	5685,
+	5686,
+	5687,
 	10011,
 	10012,
 	10013,
@@ -84145,6 +84152,132 @@ end)()
 			"SHISHANGTEKANMEILISHUISHIJIE3"
 		}
 	}
+	pg.base.memory_template[5681] = {
+		ship_group = 0,
+		subtitle = "",
+		story = "BEILAOSENLIN1",
+		type = 1,
+		mask = "bg/bg_memory",
+		title = "The Drowsy Examiner",
+		condition = "Begin \"Caring for the Caretaker\" Chapter 1.",
+		number = 0,
+		task = 500311,
+		year = 0,
+		id = 5681,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN1"
+		}
+	}
+	pg.base.memory_template[5682] = {
+		ship_group = 0,
+		subtitle = "",
+		story = "BEILAOSENLIN2",
+		type = 1,
+		mask = "bg/bg_memory",
+		title = "Bois Belleau in a Break",
+		condition = "Begin \"Caring for the Caretaker\" Chapter 2.",
+		number = 0,
+		task = 500312,
+		year = 0,
+		id = 5682,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN2"
+		}
+	}
+	pg.base.memory_template[5683] = {
+		ship_group = 0,
+		subtitle = "",
+		story = "BEILAOSENLIN3",
+		type = 1,
+		mask = "bg/bg_memory",
+		title = "Cooking for the Early Bird",
+		condition = "Begin \"Caring for the Caretaker\" Chapter 3.",
+		number = 0,
+		task = 500313,
+		year = 0,
+		id = 5683,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN3"
+		}
+	}
+	pg.base.memory_template[5684] = {
+		ship_group = 0,
+		subtitle = "",
+		story = "BEILAOSENLIN4",
+		type = 1,
+		mask = "bg/bg_memory",
+		title = "Petit Dejeuner Just for You",
+		condition = "Begin \"Caring for the Caretaker\" Chapter 4.",
+		number = 0,
+		task = 500314,
+		year = 0,
+		id = 5684,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN4"
+		}
+	}
+	pg.base.memory_template[5685] = {
+		ship_group = 0,
+		subtitle = "",
+		story = "BEILAOSENLIN5",
+		type = 1,
+		mask = "bg/bg_memory",
+		title = "No Unauthorized Overtime!",
+		condition = "Begin \"Caring for the Caretaker\" Chapter 5.",
+		number = 0,
+		task = 500315,
+		year = 0,
+		id = 5685,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN5"
+		}
+	}
+	pg.base.memory_template[5686] = {
+		ship_group = 0,
+		subtitle = "",
+		story = "BEILAOSENLIN6",
+		type = 1,
+		mask = "bg/bg_memory",
+		title = "A Reason to Close One's Eyes",
+		condition = "Begin \"Caring for the Caretaker\" Chapter 6.",
+		number = 0,
+		task = 500316,
+		year = 0,
+		id = 5686,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN6"
+		}
+	}
+	pg.base.memory_template[5687] = {
+		ship_group = 0,
+		subtitle = "",
+		story = "BEILAOSENLIN7",
+		type = 1,
+		mask = "bg/bg_memory",
+		title = "Mutual Care",
+		condition = "Begin \"Caring for the Caretaker\" Chapter 7.",
+		number = 0,
+		task = 500317,
+		year = 0,
+		id = 5687,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN7"
+		}
+	}
 	pg.base.memory_template[10011] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85657,6 +85790,8 @@ end)()
 			"LINGHANGYUANYANGCHENGJIHUA27"
 		}
 	}
+end)()
+;(function()
 	pg.base.memory_template[20027] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85783,8 +85918,6 @@ end)()
 			"LINGHANGYUANYANGCHENGJIHUA34"
 		}
 	}
-end)()
-;(function()
 	pg.base.memory_template[20034] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87459,6 +87592,8 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA46"
 		}
 	}
+end)()
+;(function()
 	pg.base.memory_template[20127] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87585,8 +87720,6 @@ end)()
 			"LINGYANGZHEXINZHIXUYU6"
 		}
 	}
-end)()
-;(function()
 	pg.base.memory_template[20134] = {
 		ship_group = 0,
 		subtitle = "",

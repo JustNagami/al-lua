@@ -37,7 +37,8 @@ pg.activity_link_button.all = {
 	121,
 	122,
 	125,
-	129
+	129,
+	135
 }
 pg.activity_link_button.get_id_list_by_name = {
 	event_Atelier = {
@@ -95,7 +96,8 @@ pg.activity_link_button.get_id_list_by_name = {
 		111
 	},
 	event_map_sub = {
-		11
+		11,
+		135
 	},
 	event_medal = {
 		100
@@ -175,7 +177,7 @@ pg.base.activity_link_button = {}
 		order = 1,
 		time = {
 			"default",
-			51402
+			51601
 		}
 	}
 	pg.base.activity_link_button[11] = {
@@ -465,17 +467,17 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[110] = {
-		param = "RapidSeasideCoreActivityUI",
+		param = "HurricaneTreasureCoreActivityUI",
 		name = "event_core_2",
 		type = 16,
 		text_pic = "text_event_core3",
 		id = 110,
-		group_id = 2,
+		group_id = 1,
 		pic = "event_core3",
-		order = 2,
+		order = 1,
 		time = {
 			"default",
-			51090
+			51616
 		}
 	}
 	pg.base.activity_link_button[111] = {
@@ -569,7 +571,7 @@ pg.base.activity_link_button = {}
 		text_pic = "text_event_map",
 		id = 121,
 		group_id = 2,
-		pic = "event_map2",
+		pic = "event_map",
 		order = 2,
 		time = {
 			"default",
@@ -616,6 +618,20 @@ pg.base.activity_link_button = {}
 		time = {
 			"default",
 			50662
+		}
+	}
+	pg.base.activity_link_button[135] = {
+		param = "0",
+		name = "event_map_sub",
+		type = 0,
+		text_pic = "text_event_map_sub",
+		id = 135,
+		group_id = 3,
+		pic = "event_map_sub",
+		order = 1,
+		time = {
+			"default",
+			51402
 		}
 	}
 end)()

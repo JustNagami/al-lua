@@ -8018,7 +8018,7 @@ _G.pg.base.gametip.buildship_light_tip = {
 	tip = "Hatsuzuki and Natori added to standard build pool!",
 }
 _G.pg.base.gametip.buildship_special_tip = {
-	tip = "Unzen added to standard build pool!",
+	tip = "Zuihou added to standard build pool!",
 }
 _G.pg.base.gametip.Normalbuild_URexchange_help = {
 	tip = {
@@ -14767,6 +14767,9 @@ _G.pg.base.gametip.noacceleration_tips = {
 _G.pg.base.gametip.word_shipskin = {
 	tip = "Special",
 }
+_G.pg.base.gametip.word_medal = {
+	tip = "Commemoration",
+}
 _G.pg.base.gametip.settings_sound_title_bgm = {
 	tip = " BGM Volume",
 }
@@ -19527,7 +19530,7 @@ _G.pg.base.gametip.equip_share_label_8 = {
 	tip = "Dailies",
 }
 _G.pg.base.gametip.equip_share_label_9 = {
-	tip = "OpSi",
+	tip = "Operation Siren",
 }
 _G.pg.base.gametip.equipcode_input = {
 	tip = "Please enter a gear code.",
@@ -31042,7 +31045,7 @@ _G.pg.base.gametip.auto_drop_is_activation_go = {
 _G.pg.base.gametip.auto_battle_help = {
 	tip = {
 		{
-			info = "<color=#92fc63>Operational Handover</color>:\n\nThe Operational Handover feature allows you to automatically complete stages that you have already cleared, receiving Handover rewards after a period of time. Operational Handover will continue <color=#92fc63>even when you are not logged in</color>.\n1. To unlock Handover on a stage, you must <color=#92fc63>clear it on Auto-Repeat one time, without interruption</color>.\n2. The time required for one Handover mission will be based on <color=#92fc63>your fastest uninterrupted Auto-Repeat clear</color> of that stage (<color=#92fc63>excludes time spent firing Main Fleet volleys</color>).\n3. The maximum time you may spend on Operational Handovers daily is <color=#92fc63>8 hours</color>. You may not perform a Handover if you do not have any remaining time required for it. When a Handover is performed, it will <color=#92fc63>consume the amount of time equal to its length</color>. Once per day, you may perform a Handover that is <color=#92fc63>longer than your time remaining</color>. Time will be restored every day at <color=#92fc63>midnight</color.\n4. When Operational Handover is in progress, you may not sortie to <color=#92fc63>Campaign stages, Event stages, or War Archive stages</color>.\n5. Operational Handover only yields Lecture Hall Proficiency. However, <color=#92fc63>if you use a Handover Permit</color>, you can receive additional rewards.\n\n<color=#92fc63>Handover Permits</color>:\n\n1. Using a Handover Permit will allow you to receive <color=#92fc63>additional rewards from Operational Handover</color>. Handover Permits can be obtained through means such as <color=#92fc63>daily missions</color>.\n2. Using a Handover Permit will also <color=#92fc63>consume Oil</color>. The amount of Oil consumed is fixed based on the stage, and is not affected by the fleet used to clear that stage.\n3. Additional rewards from Handover Permits will be based on <color=#92fc63>each stage's clear rewards</color>, including <color=#92fc63>shipgirls, Coins, supplies, and other items</color>.\n4. Stages completed through the usage of a Handover Permit will <color=#92fc63>progress relevant missions</color> normally.\n5. Stages completed through the usage of a Handover Permit have a chance to create <color=#92fc63>Urgent Commissions</color> (up to 1 per stage).\n6. Handover Permits may also be used to <color=#92fc63>add more Handover time</color> to your daily limit. Each permit can be exchanged for <color=#92fc63>1 hour</color> of additional time.",
+			info = "<color=#92fc63>Operational Handover</color>:\n\nThe Operational Handover feature allows you to automatically complete stages that you have already cleared, receiving Handover rewards after a period of time. Operational Handover will continue <color=#92fc63>even when you are not logged in</color>.\n1. To unlock Handover on a stage, you must <color=#92fc63>clear it on Auto-Repeat one time, without interruption</color>.\n2. The time required for one Handover mission will be based on <color=#92fc63>your fastest uninterrupted Auto-Repeat clear</color> of that stage (<color=#92fc63>excludes time spent firing Main Fleet volleys</color>).\n3. The maximum time you may spend on Operational Handovers daily is <color=#92fc63>8 hours</color>. You may not perform a Handover if you do not have any remaining time required for it. When a Handover is performed, it will <color=#92fc63>consume the amount of time equal to its length</color>. Once per day, you may perform a Handover that is <color=#92fc63>longer than your time remaining</color>. Time will be restored every day at <color=#92fc63>midnight</color>.\n4. When Operational Handover is in progress, you may not sortie to <color=#92fc63>Campaign stages, Event stages, or War Archive stages</color>.\n5. Operational Handover only yields Lecture Hall Proficiency. However, <color=#92fc63>if you use a Handover Permit</color>, you can receive additional rewards.\n\n<color=#92fc63>Handover Permits</color>:\n\n1. Using a Handover Permit will allow you to receive <color=#92fc63>additional rewards from Operational Handover</color>. Handover Permits can be obtained through means such as <color=#92fc63>daily missions</color>.\n2. Using a Handover Permit will also <color=#92fc63>consume Oil</color>. The amount of Oil consumed is fixed based on the stage, and is not affected by the fleet used to clear that stage.\n3. Additional rewards from Handover Permits will be based on <color=#92fc63>each stage's clear rewards</color>, including <color=#92fc63>shipgirls, Coins, supplies, and other items</color>.\n4. Stages completed through the usage of a Handover Permit will <color=#92fc63>progress relevant missions</color> normally.\n5. Stages completed through the usage of a Handover Permit have a chance to create <color=#92fc63>Urgent Commissions</color> (up to 1 per stage).\n6. Handover Permits may also be used to <color=#92fc63>add more Handover time</color> to your daily limit. Each permit can be exchanged for <color=#92fc63>1 hour</color> of additional time.",
 		},
 	},
 }
@@ -31408,6 +31411,114 @@ _G.pg.base.gametip.resource_repair_finish_tips = {
 _G.pg.base.gametip.windfog_skin_stroy_finish = {
 	tip = "Complete all stories to obtain.",
 }
+_G.pg.base.gametip.icon_frame_prefix = {
+	tip = "Portrait Frame",
+}
+_G.pg.base.gametip.chat_frame_prefix = {
+	tip = "Chat Frame",
+}
+_G.pg.base.gametip.guide_daily_battle_title = {
+	tip = "Daily Challenge",
+}
+_G.pg.base.gametip.guide_daily_battle_subtitle = {
+	tip = "Available on a rotating basis",
+}
+_G.pg.base.gametip.guide_daily_battle_tips = {
+	tip = "Obtain various training materials such as Coins, Skill Books, and Tech Boxes.",
+}
+_G.pg.base.gametip.guide_build_limit_title = {
+	tip = "Limited Construction",
+}
+_G.pg.base.gametip.guide_build_limit_tips = {
+	tip = "Rate UP for $1 and $2!",
+}
+_G.pg.base.gametip.guide_build_title = {
+	tip = "Construction",
+}
+_G.pg.base.gametip.guide_build_tips = {
+	tip = "Spend Wisdom Cubes and Coins to expand your fleet!",
+}
+_G.pg.base.gametip.guide_trade_title = {
+	tip = "Trade License",
+}
+_G.pg.base.gametip.guide_trade_tips = {
+	tip = "Purchase to immediately obtain 500 Gems. Then a resource package will be sent to you daily for 30 days.",
+}
+_G.pg.base.gametip.guide_skin_shop_title = {
+	tip = "Skin Shop",
+}
+_G.pg.base.gametip.guide_skin_shop_tips = {
+	tip = "Browse limited-edition outfits.",
+}
+_G.pg.base.gametip.guide_exercise_title = {
+	tip = "Exercise",
+}
+_G.pg.base.gametip.guide_exercise_tips = {
+	tip = "Challenge other fleets to obtain Coins and event characters!",
+}
+_G.pg.base.gametip.guide_minigame_title = {
+	tip = "Arcade",
+}
+_G.pg.base.gametip.guide_minigame_tips = {
+	tip = "Play minigames to obtain Skins and Gear Skin Boxes.",
+}
+_G.pg.base.gametip.guide_cruise_title = {
+	tip = "Cruise Missions",
+}
+_G.pg.base.gametip.guide_cruise_tips = {
+	tip = "Complete seasonal missions to obtain training materials, Wisdom Cubes, and META characters.",
+}
+_G.pg.base.gametip.guide_technology_title = {
+	tip = "Research Academy",
+}
+_G.pg.base.gametip.guide_technology_tips = {
+	tip = "Complete research missions to obtain blueprints, gear designs, Coins, and more.",
+}
+_G.pg.base.gametip.guide_naval_academy_title = {
+	tip = "Tactical Class",
+}
+_G.pg.base.gametip.guide_naval_academy_tips = {
+	tip = "Raise the level of your characters' skills.",
+}
+_G.pg.base.gametip.guide_equipment_title = {
+	tip = "Gear Lab",
+}
+_G.pg.base.gametip.guide_equipment_tips = {
+	tip = "Develop high-rarity equipment.",
+}
+_G.pg.base.gametip.guide_main_title = {
+	tip = "Main Campaign",
+}
+_G.pg.base.gametip.guide_main_tips = {
+	tip = "Play through the main story to obtain training materials, Coins, and character drops.",
+}
+_G.pg.base.gametip.guide_world_title = {
+	tip = "Operation Siren",
+}
+_G.pg.base.gametip.guide_world_tips = {
+	tip = "Reclaim the seas to obtain Wisdom Cubes, Blueprints, and a variety of rare materials.",
+}
+_G.pg.base.gametip.manuals_dont_remind_today = {
+	tip = "Don't display again today",
+}
+_G.pg.base.gametip.guide_activity_title = {
+	tip = "Event Bulletin",
+}
+_G.pg.base.gametip.guide_skin_activity_title = {
+	tip = "Available Skins",
+}
+_G.pg.base.gametip.guide_limited_activity_title = {
+	tip = "Limited Event",
+}
+_G.pg.base.gametip.guide_normal_activity_title = {
+	tip = "Permanent Event",
+}
+_G.pg.base.gametip.word_reward_preview = {
+	tip = "Rewards",
+}
+_G.pg.base.gametip.guide_activity_link = {
+	tip = "Proceed",
+}
 _G.pg.base.gametip.SkinDiscountHelp_BlackFriday2026 = {
 	tip = {
 		{
@@ -31518,5 +31629,11 @@ _G.pg.base.gametip.auto_battle_series_finish_tip = {
 }
 _G.pg.base.gametip.auto_chapter_unlock_tip_series_multi = {
 	tip = "Unlocked by completing a Coalition Battle.",
+}
+_G.pg.base.gametip.monthsign_timer = {
+	tip = "<color=#A9F548>Refreshes daily at midnight; you must check into this page for cumulative logins to count.</color>",
+}
+_G.pg.base.gametip.world_shop_purchase_count = {
+	tip = "Stock",
 }
 

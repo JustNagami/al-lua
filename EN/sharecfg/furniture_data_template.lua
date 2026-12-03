@@ -25413,16 +25413,16 @@ end)()
 		interAction_group = {}
 	}
 	pg.base.furniture_data_template[354] = {
-		effect = "3",
+		effect = "",
 		name = "Mage's Focus",
 		gain_by = "",
 		type = 7,
 		dir = 0,
 		dorm_id = 0,
-		picture = "本装置仅作装饰展示用途，请各位同学不要擅自搬动、拆卸。",
+		picture = "",
 		is_get_time_note = 0,
 		count = 1,
-		describe = "",
+		describe = "For decorative and display uses only. Do not move or disassemble without permission.",
 		is_3d_obj = 0,
 		spine_combine_action_replace = "",
 		themeId = 0,
@@ -25430,7 +25430,7 @@ end)()
 		spine_extra = "",
 		level = 1,
 		advice = 0,
-		rarity = 0,
+		rarity = 3,
 		tag = 6,
 		comfortable = 0,
 		spine_action_replace = "",
