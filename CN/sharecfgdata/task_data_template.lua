@@ -419976,7 +419976,7 @@ _G.pg.base.task_data_template[10000453] = {
 	type = 26,
 	visibility = 1,
 	target_id = {
-		7431,
+		900031,
 	},
 	open_need = {},
 	award_display = {
@@ -422010,7 +422010,7 @@ _G.pg.base.task_data_template[10000534] = {
 	type = 6,
 	visibility = 1,
 	target_id = {
-		7431,
+		900031,
 	},
 	open_need = {},
 	award_display = {
