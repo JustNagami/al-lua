@@ -341,7 +341,7 @@ pg.base.share_template = {}
 		}
 	}
 	pg.base.share_template[19] = {
-		description = "#碧蓝航线#",
+		description = "#AzurLane#",
 		name = "3d宿舍拍照分享界面",
 		show_comps = "",
 		deck = 2,
@@ -383,7 +383,7 @@ pg.base.share_template = {}
 		}
 	}
 	pg.base.share_template[5000] = {
-		description = "#碧蓝航线#",
+		description = "#AzurLane#",
 		name = "台服分享活动（改动过唯一id 原id12）",
 		id = 5000,
 		deck = 1,

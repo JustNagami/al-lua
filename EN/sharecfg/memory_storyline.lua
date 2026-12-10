@@ -100,7 +100,8 @@ pg.memory_storyline.all = {
 	95,
 	96,
 	97,
-	98
+	98,
+	99
 }
 pg.base = pg.base or {}
 pg.base.memory_storyline = {}
@@ -2613,9 +2614,35 @@ pg.base.memory_storyline = {}
 		}
 	}
 	pg.base.memory_storyline[98] = {
+		description = "Three, two, one... Zero! Countdown's over. Whether you're ready or not... the game's about to start!",
+		name = "Prelude of the Entombed",
+		world_id = "",
+		memory_lock = 0,
+		column = 62,
+		bgm = "story-whiterichard-chasing",
+		row = 0,
+		chapter = 5,
+		id = 98,
+		icon = "InterludeOne_5",
+		sort = 1,
+		memory_id = {
+			1,
+			387
+		},
+		shipnation = {
+			97,
+			2,
+			1,
+			4
+		},
+		link_event = {
+			99
+		}
+	}
+	pg.base.memory_storyline[99] = {
 		description = "Stay Tuned",
 		name = "Stay Tuned",
-		column = 62,
+		column = 63,
 		memory_id = "",
 		link_event = "",
 		shipnation = 0,
@@ -2624,7 +2651,7 @@ pg.base.memory_storyline = {}
 		row = 0,
 		chapter = 0,
 		memory_lock = 1,
-		id = 98,
+		id = 99,
 		icon = "",
 		sort = 0
 	}

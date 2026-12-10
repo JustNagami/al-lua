@@ -131439,6 +131439,57 @@ _G.pg.base.equip_data_statistics[80722] = {
 	},
 	hidden_skill_id = {},
 }
+_G.pg.base.equip_data_statistics[80751] = {
+	ammo = 10,
+	descrip = "技能弹幕",
+	icon = "1",
+	id = 80751,
+	name = "专属弹幕-可怖META I",
+	nationality = 0,
+	rarity = 1,
+	speciality = "<[NA]>",
+	tech = 1,
+	torpedo_ammo = 0,
+	type = 2,
+	value_1 = "0",
+	value_2 = 0,
+	value_3 = 0,
+	property_rate = {},
+	ammo_icon = {},
+	ammo_info = {},
+	equip_info = {},
+	weapon_id = {
+		61891,
+	},
+	skill_id = {},
+	hidden_skill_id = {},
+	part_main = {
+		1,
+		19,
+		20,
+		21,
+	},
+	part_sub = {
+		2,
+		3,
+		4,
+		5,
+		8,
+		13,
+		18,
+	},
+	equip_parameters = {},
+	label = {},
+}
+_G.pg.base.equip_data_statistics[80752] = {
+	base = 80751,
+	id = 80752,
+	name = "专属弹幕-可怖META II",
+	weapon_id = {
+		61892,
+	},
+	hidden_skill_id = {},
+}
 _G.pg.base.equip_data_statistics[85000] = {
 	ammo = 3,
 	attribute_2 = "cannon",

@@ -5261,6 +5261,17 @@ function temp()
 				a = {
 					o = {
 						this = true
+					},
+					h = {
+						a = {
+							s = {
+								h = {
+									i = {
+										this = true
+									}
+								}
+							}
+						}
 					}
 				}
 			},
@@ -7247,7 +7258,18 @@ function temp()
 									b = {
 										l = {
 											e = {
-												this = true
+												this = true,
+												[" "] = {
+													M = {
+														E = {
+															T = {
+																A = {
+																	this = true
+																}
+															}
+														}
+													}
+												}
 											}
 										}
 									}

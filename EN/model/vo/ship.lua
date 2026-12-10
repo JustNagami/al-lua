@@ -588,7 +588,7 @@ function var_0_0.getPaintingName(arg_45_0)
 end
 
 function var_0_0.getName(arg_46_0)
-	if arg_46_0.propose and pg.PushNotificationMgr.GetInstance():isEnableShipName() then
+	if arg_46_0.propose and SettingsConst.GetConfigSettingsActivate(SettingsConst.DisplayCustomShipName) then
 		return arg_46_0.name
 	end
 
@@ -3016,7 +3016,7 @@ end
 function var_0_0.GetColorName(arg_246_0, arg_246_1)
 	arg_246_1 = arg_246_1 or arg_246_0:getName()
 
-	if PlayerPrefs.GetInt("SHIP_NAME_COLOR", PLATFORM_CODE == PLATFORM_CH and 1 or 0) == 1 and arg_246_0.propose then
+	if SettingsConst.GetConfigSettingsActivate(SettingsConst.ShowProposeNameColor) and arg_246_0.propose then
 		return setColorStr(arg_246_1, "#FFAACEFF")
 	else
 		return arg_246_1
