@@ -22,6 +22,8 @@ pg.activity_banner.all = {
 	200,
 	201,
 	202,
+	301,
+	302,
 	1001,
 	1002,
 	1003,
@@ -57,16 +59,11 @@ pg.activity_banner.all = {
 }
 pg.activity_banner.get_id_list_by_type = {
 	{
-		3
+		8
 	},
 	{
 		1,
 		2,
-		4,
-		5,
-		6,
-		7,
-		8,
 		9,
 		1001,
 		1002,
@@ -100,6 +97,15 @@ pg.activity_banner.get_id_list_by_type = {
 		1066,
 		1067,
 		1068
+	},
+	{
+		3,
+		4,
+		5,
+		6,
+		7,
+		301,
+		302
 	},
 	[9] = {
 		90,
@@ -141,7 +147,7 @@ pg.base.activity_banner = {}
 				{
 					2026,
 					12,
-					3
+					10
 				},
 				{
 					0,
@@ -153,7 +159,7 @@ pg.base.activity_banner = {}
 				{
 					2026,
 					12,
-					9
+					17
 				},
 				{
 					23,
@@ -179,9 +185,181 @@ pg.base.activity_banner = {}
 		}
 	}
 	pg.base.activity_banner[3] = {
-		param = "https://game.bilibili.com/blhx/2026ndfyyjqx?source=yybn",
-		id = 3,
+		param = "7307",
+		platform = "",
 		pic = "temp3",
+		type = 3,
+		id = 3,
+		channel = "",
+		time = {
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					12,
+					0,
+					0
+				}
+			}
+		}
+	}
+	pg.base.activity_banner[4] = {
+		param = "51695",
+		platform = "",
+		pic = "temp4",
+		type = 3,
+		id = 4,
+		channel = "",
+		time = {
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					12,
+					0,
+					0
+				}
+			}
+		}
+	}
+	pg.base.activity_banner[5] = {
+		param = "51698",
+		platform = "",
+		pic = "temp5",
+		type = 3,
+		id = 5,
+		channel = "",
+		time = {
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					12,
+					0,
+					0
+				}
+			}
+		}
+	}
+	pg.base.activity_banner[6] = {
+		param = "51702",
+		platform = "",
+		pic = "temp6",
+		type = 3,
+		id = 6,
+		channel = "",
+		time = {
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					12,
+					0,
+					0
+				}
+			}
+		}
+	}
+	pg.base.activity_banner[7] = {
+		pic = "temp7",
+		platform = "",
+		type = 3,
+		id = 7,
+		channel = "",
+		param = {
+			"metacharacter"
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					12,
+					0,
+					0
+				}
+			}
+		}
+	}
+	pg.base.activity_banner[8] = {
+		param = "https://game.bilibili.com/blhx/2026ndfyyjqx?source=yybn",
+		id = 8,
+		pic = "temp8",
 		type = 1,
 		time = {
 			{
@@ -216,174 +394,10 @@ pg.base.activity_banner = {}
 			0
 		}
 	}
-	pg.base.activity_banner[4] = {
-		pic = "temp4",
-		platform = "",
-		time = "stop",
-		type = 2,
-		id = 4,
-		channel = "",
-		param = {
-			"scene core activity",
-			{
-				coreName = "VeritasAcademyCoreActivityUI"
-			}
-		}
-	}
-	pg.base.activity_banner[5] = {
-		pic = "temp5",
-		platform = "",
-		type = 2,
-		id = 5,
-		channel = "",
-		param = {
-			"scene charge",
-			{
-				wrap = 2
-			}
-		},
-		time = {
-			{
-				{
-					2026,
-					12,
-					3
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					9
-				},
-				{
-					23,
-					59,
-					59
-				}
-			}
-		}
-	}
-	pg.base.activity_banner[6] = {
-		pic = "temp6",
-		platform = "",
-		type = 2,
-		id = 6,
-		channel = "",
-		param = {
-			"scene equip",
-			{
-				designPage = 2,
-				warp = "WARP_TO_DESIGN"
-			}
-		},
-		time = {
-			{
-				{
-					2026,
-					12,
-					3
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					10
-				},
-				{
-					12,
-					0,
-					0
-				}
-			}
-		}
-	}
-	pg.base.activity_banner[7] = {
-		pic = "temp7",
-		platform = "",
-		type = 2,
-		id = 7,
-		channel = "",
-		param = {
-			"scene dailylevel"
-		},
-		time = {
-			{
-				{
-					2026,
-					12,
-					3
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					9
-				},
-				{
-					23,
-					59,
-					59
-				}
-			}
-		}
-	}
-	pg.base.activity_banner[8] = {
-		pic = "temp8",
-		platform = "",
-		type = 2,
-		id = 8,
-		channel = "",
-		param = {
-			"crusing"
-		},
-		time = {
-			{
-				{
-					2026,
-					12,
-					1
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					10
-				},
-				{
-					12,
-					0,
-					0
-				}
-			}
-		}
-	}
 	pg.base.activity_banner[9] = {
 		pic = "temp9",
 		platform = "",
+		time = "stop",
 		type = 2,
 		id = 9,
 		channel = "",
@@ -392,32 +406,6 @@ pg.base.activity_banner = {}
 			{
 				open_remaster = true,
 				isSP = true
-			}
-		},
-		time = {
-			{
-				{
-					2026,
-					12,
-					3
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					10
-				},
-				{
-					12,
-					0,
-					0
-				}
 			}
 		}
 	}
@@ -534,6 +522,24 @@ pg.base.activity_banner = {}
 		type = 13,
 		id = 202,
 		pic = "winter",
+		channel = ""
+	}
+	pg.base.activity_banner[301] = {
+		param = "50680",
+		platform = "",
+		time = "stop",
+		type = 3,
+		id = 301,
+		pic = "temp301",
+		channel = ""
+	}
+	pg.base.activity_banner[302] = {
+		param = "51694",
+		platform = "",
+		time = "stop",
+		type = 3,
+		id = 302,
+		pic = "temp1",
 		channel = ""
 	}
 	pg.base.activity_banner[1001] = {
