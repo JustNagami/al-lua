@@ -97,38 +97,13 @@ pg.base.shop_banner_template = {}
 	pg.base.shop_banner_template[11] = {
 		relation_param = "",
 		name = "banner_big",
-		order = 9,
+		time = "stop",
 		type = 2,
+		order = 9,
+		pic = "shopbanner/shop_skin2",
 		id = 11,
 		pic_overlay = "",
-		pic = "shopbanner/shop_skin2",
 		time_lable = 1,
-		time = {
-			{
-				{
-					2026,
-					11,
-					19
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					9
-				},
-				{
-					23,
-					59,
-					59
-				}
-			}
-		},
 		param = {
 			"scene skinshop",
 			{}
@@ -314,37 +289,12 @@ pg.base.shop_banner_template = {}
 	pg.base.shop_banner_template[23] = {
 		order = 92,
 		name = "banner_middle",
+		time = "stop",
 		type = 2,
 		id = 23,
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
 		time_lable = 1,
-		time = {
-			{
-				{
-					2026,
-					9,
-					8
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					9,
-					30
-				},
-				{
-					23,
-					59,
-					59
-				}
-			}
-		},
 		param = {
 			"scene charge",
 			{
@@ -353,43 +303,18 @@ pg.base.shop_banner_template = {}
 		},
 		relation_param = {
 			1,
-			9021
+			9025
 		}
 	}
 	pg.base.shop_banner_template[24] = {
 		order = 91,
 		name = "banner_middle",
+		time = "stop",
 		type = 2,
 		id = 24,
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
 		time_lable = 1,
-		time = {
-			{
-				{
-					2026,
-					9,
-					8
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					9,
-					30
-				},
-				{
-					23,
-					59,
-					59
-				}
-			}
-		},
 		param = {
 			"scene charge",
 			{
@@ -398,43 +323,18 @@ pg.base.shop_banner_template = {}
 		},
 		relation_param = {
 			1,
-			9022
+			9026
 		}
 	}
 	pg.base.shop_banner_template[25] = {
 		order = 90,
 		name = "banner_middle",
+		time = "stop",
 		type = 2,
 		id = 25,
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
 		time_lable = 1,
-		time = {
-			{
-				{
-					2026,
-					9,
-					8
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					9,
-					30
-				},
-				{
-					23,
-					59,
-					59
-				}
-			}
-		},
 		param = {
 			"scene charge",
 			{
@@ -443,7 +343,7 @@ pg.base.shop_banner_template = {}
 		},
 		relation_param = {
 			1,
-			2093
+			9027
 		}
 	}
 	pg.base.shop_banner_template[30] = {

@@ -53,7 +53,9 @@ function var_0_0.register(arg_1_0)
 	end)
 	arg_1_0:on(10999, function(arg_5_0)
 		if arg_5_0.reason == LOGOUT_NEW_VERSION then
-			getProxy(SettingsProxy).lastRequestVersionTime = nil
+			originalPrint("new version kick flag")
+
+			getProxy(SettingsProxy).newVersionKickFlag = true
 		else
 			arg_1_0:sendNotification(GAME.LOGOUT, {
 				code = arg_5_0.reason

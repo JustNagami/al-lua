@@ -292,6 +292,7 @@ pg.memory_group.all = {
 	384,
 	385,
 	386,
+	387,
 	501,
 	502,
 	503,
@@ -7843,6 +7844,26 @@ end)()
 			5673
 		}
 	}
+	pg.base.memory_group[387] = {
+		ship_group = 0,
+		group_id = "",
+		type = 2,
+		link_event = 51695,
+		title = "匣の中の序幕",
+		auto_unlock = "",
+		subtype = 1,
+		id = 387,
+		icon = "title_event",
+		memories = {
+			5691,
+			5692,
+			5693,
+			5694,
+			5695,
+			5696,
+			5697
+		}
+	}
 	pg.base.memory_group[501] = {
 		ship_group = 31201,
 		group_id = "",
@@ -8096,6 +8117,8 @@ end)()
 			10000
 		}
 	}
+end)()
+;(function()
 	pg.base.memory_group[512] = {
 		ship_group = 30312,
 		subtype = 0,
@@ -8118,8 +8141,6 @@ end)()
 			10000
 		}
 	}
-end)()
-;(function()
 	pg.base.memory_group[513] = {
 		ship_group = 40146,
 		subtype = 0,
@@ -10298,6 +10319,8 @@ end)()
 			10000
 		}
 	}
+end)()
+;(function()
 	pg.base.memory_group[614] = {
 		ship_group = 30225,
 		subtype = 0,
@@ -10320,8 +10343,6 @@ end)()
 			10000
 		}
 	}
-end)()
-;(function()
 	pg.base.memory_group[615] = {
 		ship_group = 960014,
 		subtype = 0,

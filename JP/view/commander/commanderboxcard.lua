@@ -176,8 +176,15 @@ function var_0_0.Clear(arg_15_0)
 end
 
 function var_0_0.Destroy(arg_16_0)
-	arg_16_0:Clear()
 	arg_16_0:returnChar()
+
+	if arg_16_0._loader then
+		pg.AutoLoaderMgr.GetInstance():ReleaseAutoLoader(tostring(arg_16_0._loader))
+
+		arg_16_0._loader = nil
+	end
+
+	arg_16_0:Clear()
 
 	arg_16_0.exited = true
 	arg_16_0.boxVO = nil

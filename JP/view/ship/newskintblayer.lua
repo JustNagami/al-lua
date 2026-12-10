@@ -141,4 +141,8 @@ function var_0_0.willExit(arg_15_0)
 	cameraPaintViewAdjust(false)
 end
 
+function var_0_0.recyclePainting(arg_16_0)
+	arg_16_0._loader:RemoveInst(arg_16_0._paintingTF)
+end
+
 return var_0_0

@@ -26,6 +26,7 @@ function var_0_0.onRegister(arg_1_0)
 	arg_1_0._isShowCollectionHelp = PlayerPrefs.GetInt("collection_Help", 0) > 0
 	arg_1_0.showMainSceneWordTip = PlayerPrefs.GetInt("main_scene_word_toggle", 1) > 0
 	arg_1_0.lastRequestVersionTime = nil
+	arg_1_0.newVersionKickFlag = nil
 	arg_1_0.worldBossFlag = {}
 	arg_1_0.worldFlag = {}
 end

@@ -238862,7 +238862,7 @@ _G.pg.base.chapter_template[1820051] = {
 }
 _G.pg.base.chapter_template[1830001] = {
 	ItemTransformPattern = "",
-	act_id = 5521,
+	act_id = 1000003,
 	air_dominance = 100,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -239583,7 +239583,7 @@ _G.pg.base.chapter_template[1830001] = {
 }
 _G.pg.base.chapter_template[1830002] = {
 	ItemTransformPattern = "",
-	act_id = 5521,
+	act_id = 1000003,
 	air_dominance = 130,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -240311,7 +240311,7 @@ _G.pg.base.chapter_template[1830002] = {
 }
 _G.pg.base.chapter_template[1830003] = {
 	ItemTransformPattern = "",
-	act_id = 5521,
+	act_id = 1000003,
 	air_dominance = 165,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -241078,7 +241078,7 @@ _G.pg.base.chapter_template[1830003] = {
 }
 _G.pg.base.chapter_template[1830004] = {
 	ItemTransformPattern = "",
-	act_id = 5522,
+	act_id = 1000004,
 	air_dominance = 210,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -241994,7 +241994,7 @@ _G.pg.base.chapter_template[1830004] = {
 }
 _G.pg.base.chapter_template[1830005] = {
 	ItemTransformPattern = "",
-	act_id = 5522,
+	act_id = 1000004,
 	air_dominance = 270,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -242787,7 +242787,7 @@ _G.pg.base.chapter_template[1830005] = {
 }
 _G.pg.base.chapter_template[1830006] = {
 	ItemTransformPattern = "",
-	act_id = 5522,
+	act_id = 1000004,
 	air_dominance = 330,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -243705,7 +243705,7 @@ _G.pg.base.chapter_template[1830006] = {
 }
 _G.pg.base.chapter_template[1830021] = {
 	ItemTransformPattern = "",
-	act_id = 5521,
+	act_id = 1000003,
 	air_dominance = 455,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -244468,7 +244468,7 @@ _G.pg.base.chapter_template[1830021] = {
 }
 _G.pg.base.chapter_template[1830022] = {
 	ItemTransformPattern = "",
-	act_id = 5521,
+	act_id = 1000003,
 	air_dominance = 605,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -245238,7 +245238,7 @@ _G.pg.base.chapter_template[1830022] = {
 }
 _G.pg.base.chapter_template[1830023] = {
 	ItemTransformPattern = "",
-	act_id = 5521,
+	act_id = 1000003,
 	air_dominance = 775,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -246047,7 +246047,7 @@ _G.pg.base.chapter_template[1830023] = {
 }
 _G.pg.base.chapter_template[1830024] = {
 	ItemTransformPattern = "",
-	act_id = 5522,
+	act_id = 1000004,
 	air_dominance = 850,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -247008,7 +247008,7 @@ _G.pg.base.chapter_template[1830024] = {
 }
 _G.pg.base.chapter_template[1830025] = {
 	ItemTransformPattern = "",
-	act_id = 5522,
+	act_id = 1000004,
 	air_dominance = 1100,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -247848,7 +247848,7 @@ _G.pg.base.chapter_template[1830025] = {
 }
 _G.pg.base.chapter_template[1830026] = {
 	ItemTransformPattern = "",
-	act_id = 5522,
+	act_id = 1000004,
 	air_dominance = 1410,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -248813,7 +248813,7 @@ _G.pg.base.chapter_template[1830026] = {
 }
 _G.pg.base.chapter_template[1830041] = {
 	ItemTransformPattern = "",
-	act_id = 5522,
+	act_id = 1000004,
 	air_dominance = 1820,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -249651,7 +249651,7 @@ _G.pg.base.chapter_template[1830041] = {
 }
 _G.pg.base.chapter_template[1830051] = {
 	ItemTransformPattern = "",
-	act_id = 5522,
+	act_id = 1000004,
 	air_dominance = 620,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -250259,7 +250259,7 @@ _G.pg.base.chapter_template[1830051] = {
 }
 _G.pg.base.chapter_template[1840001] = {
 	ItemTransformPattern = "",
-	act_id = 5541,
+	act_id = 0,
 	air_dominance = 150,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -250918,7 +250918,7 @@ _G.pg.base.chapter_template[1840001] = {
 }
 _G.pg.base.chapter_template[1840002] = {
 	ItemTransformPattern = "",
-	act_id = 5541,
+	act_id = 0,
 	air_dominance = 300,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -251641,7 +251641,7 @@ _G.pg.base.chapter_template[1840002] = {
 }
 _G.pg.base.chapter_template[1840003] = {
 	ItemTransformPattern = "",
-	act_id = 5541,
+	act_id = 0,
 	air_dominance = 700,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -252490,7 +252490,7 @@ _G.pg.base.chapter_template[1840003] = {
 }
 _G.pg.base.chapter_template[1840004] = {
 	ItemTransformPattern = "",
-	act_id = 5541,
+	act_id = 0,
 	air_dominance = 620,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -253264,7 +253264,7 @@ _G.pg.base.chapter_template[1840004] = {
 }
 _G.pg.base.chapter_template[1850001] = {
 	ItemTransformPattern = "",
-	act_id = 5562,
+	act_id = 1000023,
 	air_dominance = 100,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -253920,7 +253920,7 @@ _G.pg.base.chapter_template[1850001] = {
 }
 _G.pg.base.chapter_template[1850002] = {
 	ItemTransformPattern = "",
-	act_id = 5562,
+	act_id = 1000023,
 	air_dominance = 130,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -254654,7 +254654,7 @@ _G.pg.base.chapter_template[1850002] = {
 }
 _G.pg.base.chapter_template[1850003] = {
 	ItemTransformPattern = "",
-	act_id = 5562,
+	act_id = 1000023,
 	air_dominance = 165,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -255320,7 +255320,7 @@ _G.pg.base.chapter_template[1850003] = {
 }
 _G.pg.base.chapter_template[1850004] = {
 	ItemTransformPattern = "",
-	act_id = 5563,
+	act_id = 1000024,
 	air_dominance = 210,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -256165,7 +256165,7 @@ _G.pg.base.chapter_template[1850004] = {
 }
 _G.pg.base.chapter_template[1850005] = {
 	ItemTransformPattern = "",
-	act_id = 5563,
+	act_id = 1000024,
 	air_dominance = 270,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -257017,7 +257017,7 @@ _G.pg.base.chapter_template[1850005] = {
 }
 _G.pg.base.chapter_template[1850006] = {
 	ItemTransformPattern = "",
-	act_id = 5563,
+	act_id = 1000024,
 	air_dominance = 330,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -257807,7 +257807,7 @@ _G.pg.base.chapter_template[1850006] = {
 }
 _G.pg.base.chapter_template[1850021] = {
 	ItemTransformPattern = "",
-	act_id = 5562,
+	act_id = 1000023,
 	air_dominance = 455,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -258504,7 +258504,7 @@ _G.pg.base.chapter_template[1850021] = {
 }
 _G.pg.base.chapter_template[1850022] = {
 	ItemTransformPattern = "",
-	act_id = 5562,
+	act_id = 1000023,
 	air_dominance = 605,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -259279,7 +259279,7 @@ _G.pg.base.chapter_template[1850022] = {
 }
 _G.pg.base.chapter_template[1850023] = {
 	ItemTransformPattern = "",
-	act_id = 5562,
+	act_id = 1000023,
 	air_dominance = 775,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -259986,7 +259986,7 @@ _G.pg.base.chapter_template[1850023] = {
 }
 _G.pg.base.chapter_template[1850024] = {
 	ItemTransformPattern = "",
-	act_id = 5563,
+	act_id = 1000024,
 	air_dominance = 850,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -260876,7 +260876,7 @@ _G.pg.base.chapter_template[1850024] = {
 }
 _G.pg.base.chapter_template[1850025] = {
 	ItemTransformPattern = "",
-	act_id = 5563,
+	act_id = 1000024,
 	air_dominance = 1100,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -261775,7 +261775,7 @@ _G.pg.base.chapter_template[1850025] = {
 }
 _G.pg.base.chapter_template[1850026] = {
 	ItemTransformPattern = "",
-	act_id = 5563,
+	act_id = 1000024,
 	air_dominance = 1410,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -262612,7 +262612,7 @@ _G.pg.base.chapter_template[1850026] = {
 }
 _G.pg.base.chapter_template[1850041] = {
 	ItemTransformPattern = "",
-	act_id = 5563,
+	act_id = 1000024,
 	air_dominance = 1820,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -263237,7 +263237,7 @@ _G.pg.base.chapter_template[1850041] = {
 }
 _G.pg.base.chapter_template[1850051] = {
 	ItemTransformPattern = "",
-	act_id = 5563,
+	act_id = 1000024,
 	air_dominance = 620,
 	ammo_submarine = 0,
 	ammo_total = 5,
@@ -263689,7 +263689,7 @@ _G.pg.base.chapter_template[1850051] = {
 }
 _G.pg.base.chapter_template[1850052] = {
 	ItemTransformPattern = "",
-	act_id = 5563,
+	act_id = 1000024,
 	air_dominance = 620,
 	ammo_submarine = 0,
 	ammo_total = 5,
