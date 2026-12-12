@@ -1737,7 +1737,8 @@ pg.equip_skin_template.all = {
 	3089,
 	3090,
 	3091,
-	3101
+	3101,
+	3103
 }
 pg.base = pg.base or {}
 pg.base.equip_skin_template = {}
@@ -75857,6 +75858,67 @@ end)()
 			{
 				74.7,
 				38
+			}
+		},
+		orbit_hidden_action = {
+			"sleep",
+			"wash"
+		}
+	}
+	pg.base.equip_skin_template[3103] = {
+		hit_sfx = "",
+		name = "ロマン輝く星の道",
+		orbit_rotate_ui = "",
+		type = 1,
+		preview_hit_distance = 0,
+		bullet_name = "",
+		themeid = 199,
+		orbit_combat = "shebei_menghuanweimu",
+		ship_config_id = 100011,
+		derivate_boom = "",
+		orbit_rotate = false,
+		desc = "ロマン輝く星の道を一緒に進もうね！主人公くん！",
+		orbit_combat_anima_change = "",
+		icon = "99223",
+		orbit_ui = "shebei_menghuanweimuui",
+		mirror = 0,
+		miss_sfx = "",
+		rarity = 4,
+		orbit_ui_back = 1,
+		ship_skin_id = 0,
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		id = 3103,
+		derivate_torpedo = "",
+		orbit_slg = "",
+		orbit_slg_bound = "",
+		equip_type = {
+			10
+		},
+		weapon_ids = {
+			101,
+			101
+		},
+		double_char_bone = {
+			1,
+			0,
+			1
+		},
+		orbit_combat_bound = {
+			"face",
+			{
+				-0.11,
+				-1.83,
+				-0.91
+			}
+		},
+		orbit_ui_bound = {
+			"face",
+			{
+				-19.91,
+				52.3
 			}
 		},
 		orbit_hidden_action = {

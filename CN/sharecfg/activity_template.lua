@@ -42299,12 +42299,12 @@ end)()
 	pg.base.activity_template[51166] = {
 		mark = 20261203,
 		id = 51166,
-		title_res_tag = "PopularityVoteAwardMainPage_title",
+		title_res_tag = "BlacksunBCoreActivityUI_subtitle_5",
 		type = 86,
 		login_pop = 0,
 		config_id = 3,
-		is_show = 1,
-		page_core = "PopularityVoteAwardCorePage",
+		is_show = 5,
+		page_core = "BlackSunBCoreActivityUI",
 		config_data = {
 			27621,
 			27622,

@@ -2259,7 +2259,20 @@ function temp()
 				リ = {
 					ブ = {
 						ル = {
-							this = true
+							this = true,
+							["("] = {
+								M = {
+									E = {
+										T = {
+											A = {
+												[")"] = {
+													this = true
+												}
+											}
+										}
+									}
+								}
+							}
 						}
 					}
 				}
