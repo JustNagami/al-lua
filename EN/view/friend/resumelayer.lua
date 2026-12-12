@@ -153,8 +153,10 @@ function var_0_0.display(arg_6_0, arg_6_1)
 				})
 
 				arg_6_0._loader:GetLoveLetterMedal(var_6_8, var_6_10, {
-					hideMark = true
+					hideMark = true,
+					position = Vector3(0, -31, 0)
 				})
+				setActive(var_6_8:Find("icon"), false)
 			else
 				local var_6_11 = pg.medal_template[arg_6_1.displayTrophyList[iter_6_2]]
 

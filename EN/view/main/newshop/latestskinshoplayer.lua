@@ -333,6 +333,10 @@ function var_0_0.didEnter(arg_14_0)
 
 	arg_14_0:SetGiftPackLayer()
 	onDelayTick(function()
+		if arg_14_0.exited then
+			return
+		end
+
 		local var_15_0 = {}
 
 		table.insert(var_15_0, function(arg_16_0)
@@ -1451,7 +1455,7 @@ function var_0_0.LoadMeshPainting(arg_79_0, arg_79_1, arg_79_2)
 	arg_79_0.requestPaint = arg_79_0._loader:GetPainting(var_79_2, true, function(arg_80_0)
 		pg.UIMgr.GetInstance():LoadingOff()
 		setParent(arg_80_0, var_79_0, false)
-		ShipExpressionHelper.SetExpression(var_79_0:GetChild(0), var_79_3)
+		ShipExpressionHelper.SetExpression(arg_80_0, var_79_3)
 
 		arg_79_0.paintingName = var_79_2
 

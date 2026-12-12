@@ -512,7 +512,7 @@ function var_0_0.GetStorySpeed(arg_65_0)
 end
 
 function var_0_0.GetStoryAutoPlayFlag(arg_66_0)
-	return PlayerPrefs.GetInt("story_autoplay_flag", 0)
+	return PlayerPrefs.GetInt("story_autoplay_flag", 0) > 0
 end
 
 function var_0_0.SetStoryAutoPlayFlag(arg_67_0, arg_67_1)
