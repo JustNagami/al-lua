@@ -1,0 +1,225 @@
+local var_0_0 = class("MapBuilderSPFull", import(".MapBuilderSP"))
+
+function var_0_0.GetType(arg_1_0)
+	return MapBuilder.TYPESPFULL
+end
+
+function var_0_0.getUIName(arg_2_0)
+	return "LevelSelectSPFullUI"
+end
+
+function var_0_0.OnInit(arg_3_0)
+	var_0_0.super.OnInit(arg_3_0)
+
+	arg_3_0.progressText = arg_3_0._tf:Find("Story/Desc/Digit")
+	arg_3_0.mapSwitchList = arg_3_0._tf:Find("Battle/MapItems/List")
+end
+
+function var_0_0.UpdateButtons(arg_4_0)
+	var_0_0.super.UpdateButtons(arg_4_0)
+
+	local var_4_0 = arg_4_0:getMaps()
+	local var_4_1 = {}
+
+	if arg_4_0.contextData.map:isRemaster() then
+		local var_4_2 = arg_4_0.contextData.map:getRemaster()
+
+		var_4_1 = pg.re_map_template[var_4_2].drop_gain
+	end
+
+	setActive(arg_4_0.sceneParent.eventContainer, #var_4_1 <= 0 and #var_4_0 <= 1)
+
+	if arg_4_0.contextData.displayMode == var_0_0.DISPLAY.BATTLE then
+		arg_4_0:UpdateSwitchMapButtons()
+	else
+		arg_4_0.sceneParent:HideBtns()
+	end
+end
+
+function var_0_0.OnHide(arg_5_0)
+	arg_5_0.sceneParent:HideBtns()
+	var_0_0.super.OnHide(arg_5_0)
+end
+
+function var_0_0.UpdateBattle(arg_6_0)
+	local var_6_0 = getProxy(ChapterProxy)
+	local var_6_1 = arg_6_0.displayChapterIDs
+	local var_6_2 = {}
+
+	for iter_6_0, iter_6_1 in ipairs(var_6_1) do
+		local var_6_3 = var_6_0:getChapterById(iter_6_1)
+
+		if var_6_3:isUnlock() or var_6_3:activeAlways() then
+			table.insert(var_6_2, var_6_3)
+		end
+	end
+
+	table.clear(arg_6_0.chapterTFsById)
+	UIItemList.StaticAlign(arg_6_0.itemHolder, arg_6_0.chapterTpl, #var_6_2, function(arg_7_0, arg_7_1, arg_7_2)
+		if arg_7_0 ~= UIItemList.EventUpdate then
+			return
+		end
+
+		local var_7_0 = var_6_2[arg_7_1 + 1]
+
+		arg_6_0:UpdateMapItem(arg_7_2, var_7_0)
+
+		arg_7_2.name = "Chapter_" .. var_7_0.id
+		arg_6_0.chapterTFsById[var_7_0.id] = arg_7_2
+	end)
+end
+
+function var_0_0.UpdateSwitchMapButtons(arg_8_0)
+	local var_8_0 = arg_8_0.contextData.displayMode == var_0_0.DISPLAY.BATTLE
+	local var_8_1, var_8_2 = arg_8_0.contextData.map:isActivity()
+	local var_8_3 = arg_8_0.contextData.map
+	local var_8_4 = arg_8_0:getMaps()
+
+	if #var_8_4 > 1 then
+		UIItemList.StaticAlign(arg_8_0.mapSwitchList, arg_8_0.mapSwitchList:GetChild(0), #var_8_4, function(arg_9_0, arg_9_1, arg_9_2)
+			if arg_9_0 ~= UIItemList.EventUpdate then
+				return
+			end
+
+			local var_9_0 = var_8_4[arg_9_1 + 1]
+			local var_9_1 = var_9_0:getMapType()
+
+			setActive(arg_9_2:Find("Unselect"), var_9_0.id ~= var_8_3.id)
+			setActive(arg_9_2:Find("Selected"), var_9_0.id == var_8_3.id)
+
+			local var_9_2
+			local var_9_3 = var_9_0:getConfig("map_name")
+
+			if #(var_9_3 or "") > 0 then
+				var_9_2 = i18n(var_9_3)
+			elseif var_9_1 == Map.ACT_EXTRA then
+				if var_9_0:getChapters()[1]:IsSpChapter() then
+					var_9_2 = i18n("levelscene_mapselect_sp")
+				else
+					var_9_2 = i18n("levelscene_mapselect_ex")
+				end
+			else
+				local var_9_4 = var_9_0.id % 10
+
+				assert(var_9_4 == 1 or var_9_4 == 2)
+
+				var_9_2 = i18n("levelscene_mapselect_part" .. var_9_4)
+			end
+
+			if var_9_1 == Map.ACT_EXTRA then
+				local var_9_5 = var_9_0:getChapters()[1]
+
+				if var_9_5:IsSpChapter() then
+					local var_9_6 = pg.expedition_data_by_map[var_9_5:getConfig("map")].on_activity
+
+					setActive(arg_9_2:Find("Tip"), var_9_0.id ~= var_8_3.id and getProxy(ChapterProxy):IsActivitySPChapterActive(var_9_6) and SettingsProxy.IsShowActivityMapSPTip())
+				end
+			end
+
+			setText(arg_9_2:Find("Unselect/Text"), var_9_2)
+			setText(arg_9_2:Find("Selected/Text"), var_9_2)
+
+			local var_9_7, var_9_8 = var_9_0:isUnlock()
+			local var_9_9 = getProxy(PlayerProxy):getRawData().id
+			local var_9_10
+
+			if var_9_7 then
+				var_9_10 = PlayerPrefs.GetInt("MapFirstUnlock" .. var_9_0.id .. "_" .. var_9_9, 0) == 0
+			end
+
+			setActive(arg_9_2:Find("Unselect/Lock"), not var_9_7 or var_9_10)
+			onButton(arg_8_0, arg_9_2, function()
+				if var_9_0.id == var_8_3.id then
+					return
+				end
+
+				if var_9_7 then
+					arg_8_0:emit(LevelUIConst.SET_MAP, var_9_0.id)
+				else
+					pg.TipsMgr.GetInstance():ShowTips(var_9_8)
+				end
+			end, SFX_PANEL)
+		end)
+	else
+		setActive(arg_8_0._tf:Find("Battle/MapItems"), false)
+	end
+
+	local var_8_5 = var_8_3:getConfig("type")
+
+	setActive(arg_8_0.sceneParent.actExtraRank, var_8_5 == Map.ACT_EXTRA and _.any(getProxy(ActivityProxy):getActivitiesByType(ActivityConst.ACTIVITY_TYPE_EXTRA_CHAPTER_RANK), function(arg_11_0)
+		if not arg_11_0 or arg_11_0:isEnd() then
+			return
+		end
+
+		local var_11_0 = arg_11_0:getConfig("config_data")[1]
+
+		return _.any(var_8_3:getChapters(), function(arg_12_0)
+			if not arg_12_0:IsEXChapter() then
+				return false
+			end
+
+			return table.contains(arg_12_0:getConfig("boss_expedition_id"), var_11_0)
+		end)
+	end))
+	setActive(arg_8_0.sceneParent.actExchangeShopBtn, not ActivityConst.HIDE_PT_PANELS and not inRemasterMap and arg_8_0.sceneParent:IsActShopActive())
+
+	local var_8_6 = arg_8_0.contextData.map and getProxy(ActivityProxy):getActivityById(arg_8_0.contextData.map:getConfig("on_activity")) or nil
+	local var_8_7
+
+	if var_8_6 and not var_8_6:isEnd() then
+		var_8_7 = var_8_6:GetConfigClientPTActivity()
+	end
+
+	arg_8_0.sceneParent:updatePtActivity(var_8_7)
+	setActive(arg_8_0.sceneParent.ptTotal, not ActivityConst.HIDE_PT_PANELS and not inRemasterMap and var_8_2 and arg_8_0.sceneParent.ptActivity and not arg_8_0.sceneParent.ptActivity:isEnd() and var_8_0)
+	arg_8_0.sceneParent:updateCountDown()
+end
+
+function var_0_0.PlayEnterAnim(arg_13_0)
+	local var_13_0 = arg_13_0.contextData.map
+	local var_13_1 = arg_13_0:getMaps()
+
+	if #var_13_1 > 1 then
+		UIItemList.StaticAlign(arg_13_0.mapSwitchList, arg_13_0.mapSwitchList:GetChild(0), #var_13_1, function(arg_14_0, arg_14_1, arg_14_2)
+			if arg_14_0 ~= UIItemList.EventUpdate then
+				return
+			end
+
+			local var_14_0 = var_13_1[arg_14_1 + 1]
+			local var_14_1, var_14_2 = var_14_0:isUnlock()
+			local var_14_3 = getProxy(PlayerProxy):getRawData().id
+			local var_14_4
+
+			if var_14_1 then
+				var_14_4 = PlayerPrefs.GetInt("MapFirstUnlock" .. var_14_0.id .. "_" .. var_14_3, 0) == 0
+			end
+
+			setActive(arg_14_2:Find("Unselect/Lock"), not var_14_1 or var_14_4)
+
+			if var_14_4 then
+				quickPlayAnimation(arg_14_2:Find("Unselect"), "anim_spfullui_unlock")
+				PlayerPrefs.SetInt("MapFirstUnlock" .. var_14_0.id .. "_" .. var_14_3, 1)
+			end
+		end)
+	else
+		setActive(arg_13_0._tf:Find("Battle/MapItems"), false)
+	end
+end
+
+function var_0_0.getMaps(arg_15_0)
+	local var_15_0 = arg_15_0.contextData.map
+	local var_15_1 = var_15_0:isRemaster()
+	local var_15_2
+
+	if var_15_1 then
+		var_15_2 = getProxy(ChapterProxy):getRemasterMaps(var_15_0.remasterId)
+	else
+		var_15_2 = getProxy(ChapterProxy):getMapsByActivities(var_15_0:getConfig("on_activity"))
+	end
+
+	return (_.select(var_15_2, function(arg_16_0)
+		return arg_16_0:getMapType() ~= Map.ACTIVITY_HARD
+	end))
+end
+
+return var_0_0
