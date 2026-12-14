@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 2,
 	name = "",
 	init_effect = "jinengchufablue",

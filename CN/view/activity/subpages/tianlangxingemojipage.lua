@@ -1,1 +1,1 @@
-﻿return (class("TianlangxingEmojiPage", import(".TemplatePage.SkinTemplatePage")))
+return (class("TianlangxingEmojiPage", import(".TemplatePage.SkinTemplatePage")))

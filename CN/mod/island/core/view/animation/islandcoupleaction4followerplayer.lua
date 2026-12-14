@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCoupleAction4FollowerPlayer", import(".IslandCoupleActionPlayer"))
+local var_0_0 = class("IslandCoupleAction4FollowerPlayer", import(".IslandCoupleActionPlayer"))
 
 function var_0_0.EnableOrDisableUnitSyn(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	local function var_1_0(arg_2_0, arg_2_1)

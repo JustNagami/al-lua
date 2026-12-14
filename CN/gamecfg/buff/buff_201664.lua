@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025列克星敦II活动 EX 与变形BOSS生命共享",
 	init_effect = "",

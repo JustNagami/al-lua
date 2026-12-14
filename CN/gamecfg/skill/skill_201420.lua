@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025信标BOSS 江风meta 触发技能弹条 并减速玩家前排",
 	cd = 0,

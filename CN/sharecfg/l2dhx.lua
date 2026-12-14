@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.l2dhx = rawget(pg, "l2dhx") or setmetatable({
 	__name = "l2dhx"
 }, confNEO)

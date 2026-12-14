@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainIslandActDelegationBtn", import(".MainBaseSpcailActBtn"))
+local var_0_0 = class("MainIslandActDelegationBtn", import(".MainBaseSpcailActBtn"))
 
 function var_0_0.GetContainer(arg_1_0)
 	return arg_1_0.root.parent:Find("eventPanel")

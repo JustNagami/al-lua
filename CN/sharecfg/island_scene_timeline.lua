@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.island_scene_timeline = rawget(pg, "island_scene_timeline") or setmetatable({
 	__name = "island_scene_timeline"
 }, confNEO)

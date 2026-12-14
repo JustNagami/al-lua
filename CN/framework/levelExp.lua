@@ -1,4 +1,4 @@
-﻿function prepareLevelExpConfig(arg_1_0, arg_1_1)
+function prepareLevelExpConfig(arg_1_0, arg_1_1)
 	arg_1_1 = arg_1_1 or "exp"
 
 	local var_1_0

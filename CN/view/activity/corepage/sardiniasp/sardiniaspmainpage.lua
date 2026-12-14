@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SardiniaSPMainPage", import("view.activity.CorePage.Helena.HelenaMainPage"))
+local var_0_0 = class("SardiniaSPMainPage", import("view.activity.CorePage.Helena.HelenaMainPage"))
 
 function var_0_0.OnFirstFlush(arg_1_0)
 	var_0_0.super.OnFirstFlush(arg_1_0)

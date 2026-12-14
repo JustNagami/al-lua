@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerVitaeLockCard", import(".PlayerVitaeBaseCard"))
+local var_0_0 = class("PlayerVitaeLockCard", import(".PlayerVitaeBaseCard"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.desc = arg_1_0._tf:Find("Text")

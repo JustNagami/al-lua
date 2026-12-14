@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StarSeaPtPage", import(".TemplatePage.PtTemplatePage"))
+local var_0_0 = class("StarSeaPtPage", import(".TemplatePage.PtTemplatePage"))
 local var_0_1 = "#CCB5FF"
 
 function var_0_0.OnUpdateFlush(arg_1_0)

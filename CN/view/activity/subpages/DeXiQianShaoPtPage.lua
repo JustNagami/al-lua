@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DeXiQianShaoPtPage", import(".TemplatePage.PtTemplatePage"))
+local var_0_0 = class("DeXiQianShaoPtPage", import(".TemplatePage.PtTemplatePage"))
 
 function var_0_0.OnFirstFlush(arg_1_0)
 	arg_1_0.awardTF = arg_1_0.bg:Find("switcher/phase2/Image/award")

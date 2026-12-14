@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterConst")
+local var_0_0 = class("ChapterConst")
 
 var_0_0.ExitFromChapter = 0
 var_0_0.ExitFromMap = 1

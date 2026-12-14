@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dRoomScene", import("view.dorm3d.Dorm3dRoomTemplateScene"))
+local var_0_0 = class("Dorm3dRoomScene", import("view.dorm3d.Dorm3dRoomTemplateScene"))
 
 var_0_0.NOTIFY_UI_STATE = "Dorm3dRoomScene.NOTIFY_UI_STATE"
 var_0_0.EXTRA_SET_UI = "Dorm3dRoomScene.EXTRA_SET_UI"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ANTTFFCoreActivityUI", import("view.activity.CorePage.Helena.HelenaCoreActivityUI"))
+local var_0_0 = class("ANTTFFCoreActivityUI", import("view.activity.CorePage.Helena.HelenaCoreActivityUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "ANTTFFCoreActivityUI"

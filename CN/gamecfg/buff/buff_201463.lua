@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 8,
 	name = "2025优米雅联动 核心等级LV3 易伤",
 	init_effect = "",

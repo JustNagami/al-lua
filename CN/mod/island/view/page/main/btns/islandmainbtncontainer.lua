@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandMainBtnContainer")
+local var_0_0 = class("IslandMainBtnContainer")
 
 var_0_0.SPECIAL_BTN = {
 	season = "IslandMainSeasonBtn",

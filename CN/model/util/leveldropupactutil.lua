@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LevelDropUpActUtil")
+local var_0_0 = class("LevelDropUpActUtil")
 local var_0_1 = "#-LevelDropUpActUtil-#"
 
 function var_0_0.EixstLevelDropUpAct()

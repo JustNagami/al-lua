@@ -1,4 +1,4 @@
-﻿return {
+return {
 	short_music_name = "beat-song01",
 	bpm = 120,
 	offset_time = 0,

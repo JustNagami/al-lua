@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.login = rawget(pg, "login") or setmetatable({
 	__name = "login"
 }, confNEO)

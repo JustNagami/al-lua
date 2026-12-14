@@ -1,4 +1,4 @@
-﻿local var_0_0 = singletonClass("WorldGuider", import("....Mod.Experiment.BaseEntity"))
+local var_0_0 = singletonClass("WorldGuider", import("....Mod.Experiment.BaseEntity"))
 
 var_0_0.Fields = {
 	tempGridPos = "table",

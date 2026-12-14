@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2024鲁梅活动 移出屏幕然后清除该单位",
 	cd = 0,

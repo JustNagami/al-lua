@@ -1,4 +1,4 @@
-﻿function table.indexof(arg_1_0, arg_1_1, arg_1_2)
+function table.indexof(arg_1_0, arg_1_1, arg_1_2)
 	for iter_1_0 = arg_1_2 or 1, #arg_1_0 do
 		if arg_1_0[iter_1_0] == arg_1_1 then
 			return iter_1_0

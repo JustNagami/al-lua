@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.auction_round = rawget(pg, "auction_round") or setmetatable({
 	__name = "auction_round"
 }, confNEO)

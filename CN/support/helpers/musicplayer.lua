@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MusicPlayer")
+local var_0_0 = class("MusicPlayer")
 
 var_0_0.NO_PLAY_MUSIC_NOTIFICATION = "MusicPlayer.NO_PLAY_MUSIC_NOTIFICATION"
 var_0_0.CALLBACK_DIC = {

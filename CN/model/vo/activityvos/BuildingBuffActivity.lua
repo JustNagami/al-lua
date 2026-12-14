@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BuildingBuffActivity", import("model.vo.Activity"))
+local var_0_0 = class("BuildingBuffActivity", import("model.vo.Activity"))
 
 function var_0_0.GetBuildingConfigTable(arg_1_0, arg_1_1)
 	return pg.activity_event_building[arg_1_1]

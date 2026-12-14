@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RequestPackage")
+local var_0_0 = class("RequestPackage")
 
 function var_0_0.Start(arg_1_0, ...)
 	if arg_1_0.__call then

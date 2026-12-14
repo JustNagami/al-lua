@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushStoryNode", import("model.vo.BaseVO"))
+local var_0_0 = class("BossRushStoryNode", import("model.vo.BaseVO"))
 
 var_0_0.TRIGGER_TYPE = {
 	HIDE_READED = 4,

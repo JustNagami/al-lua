@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainCoreActivityBtn2", import(".MainCoreActivityBtn"))
+local var_0_0 = class("MainCoreActivityBtn2", import(".MainCoreActivityBtn"))
 
 function var_0_0.GetEventName(arg_1_0)
 	return "event_core_2"

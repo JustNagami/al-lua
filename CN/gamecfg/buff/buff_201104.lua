@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024天城航母活动 EX 一阶段转场",
 	time = 2.5,

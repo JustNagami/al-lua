@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dSceneMgr")
+local var_0_0 = class("Dorm3dSceneMgr")
 
 function var_0_0.ParseInfo(arg_1_0)
 	return unpack(string.split(arg_1_0, "|"))

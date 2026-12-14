@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CardPairsCard")
+local var_0_0 = class("CardPairsCard")
 
 var_0_0.CARD_STATE_BACK = 0
 var_0_0.CARD_STATE_FRONT = 1

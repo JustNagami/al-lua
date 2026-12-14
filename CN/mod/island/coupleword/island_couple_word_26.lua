@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 19903,
 		say = "老师…这里……好大的海！我们……一起搭沙堡……可以嘛？"

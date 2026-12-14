@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024匹兹堡活动 大风暴",
 	time = 3,

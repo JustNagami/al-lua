@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "特殊点燃",
 	time = 15.1,

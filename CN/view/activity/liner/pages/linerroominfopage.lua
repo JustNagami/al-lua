@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LinerRoomInfoPage", import("view.base.BaseSubView"))
+local var_0_0 = class("LinerRoomInfoPage", import("view.base.BaseSubView"))
 
 var_0_0.TYPEWRITE_SPEED = 0.03
 var_0_0.TYPE_EXPLORE = 1

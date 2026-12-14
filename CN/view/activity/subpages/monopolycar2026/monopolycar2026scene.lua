@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MonopolyCar2026Scene", import("..MonopolyCar2024.MonopolyCar2024Scene"))
+local var_0_0 = class("MonopolyCar2026Scene", import("..MonopolyCar2024.MonopolyCar2024Scene"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "MonopolyCar2026UI"

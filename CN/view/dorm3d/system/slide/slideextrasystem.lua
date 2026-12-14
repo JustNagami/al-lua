@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SlideExtraSystem", import("view.dorm3d.Core.BaseSystem"))
+local var_0_0 = class("SlideExtraSystem", import("view.dorm3d.Core.BaseSystem"))
 
 var_0_0.SHOW_INTERACTION = "SlideExtraSystem.SHOW_INTERACTION"
 var_0_0.HIDE_INTERACTION = "SlideExtraSystem.HIDE_INTERACTION"

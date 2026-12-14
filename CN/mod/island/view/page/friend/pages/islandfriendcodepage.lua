@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFriendCodePage", import("view.base.BaseSubView"))
+local var_0_0 = class("IslandFriendCodePage", import("view.base.BaseSubView"))
 local var_0_1 = 4
 
 function var_0_0.getUIName(arg_1_0)

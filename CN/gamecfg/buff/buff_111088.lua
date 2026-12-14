@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "ShellMissBig",
 	name = "",
 	time = 5,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BuildShipPool", import(".BaseVO"))
+local var_0_0 = class("BuildShipPool", import(".BaseVO"))
 
 var_0_0.BUILD_POOL_MARK_SPECIAL = "special"
 var_0_0.BUILD_POOL_MARK_LIGHT = "light"

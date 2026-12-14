@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFishIllustration", import(".IslandIllustration"))
+local var_0_0 = class("IslandFishIllustration", import(".IslandIllustration"))
 
 var_0_0.MIN_CUP_KEY = 1
 var_0_0.MAX_CUP_KEY = 2

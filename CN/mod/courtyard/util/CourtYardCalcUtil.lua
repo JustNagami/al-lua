@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardCalcUtil")
+local var_0_0 = class("CourtYardCalcUtil")
 local var_0_1 = 78.2
 local var_0_2 = 39
 

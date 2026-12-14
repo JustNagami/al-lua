@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "a2-减速弹",
 	time = 2,

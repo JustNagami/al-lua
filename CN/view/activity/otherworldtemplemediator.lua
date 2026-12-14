@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OtherWorldTempleMediator", import("..base.ContextMediator"))
+local var_0_0 = class("OtherWorldTempleMediator", import("..base.ContextMediator"))
 
 var_0_0.OPEN_TERMINAL = "OPEN_TERMINAL"
 var_0_0.SHOW_CHAR_AWARDS = "SHOW_CHAR_AWARDS"

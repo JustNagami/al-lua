@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CrusingMapInfo")
+local var_0_0 = class("CrusingMapInfo")
 
 var_0_0.MapInfo = {
 	CrusingMap_0 = {

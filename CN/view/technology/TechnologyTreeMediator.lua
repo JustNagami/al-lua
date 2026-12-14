@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TechnologyTreeMediator", import("..base.ContextMediator"))
+local var_0_0 = class("TechnologyTreeMediator", import("..base.ContextMediator"))
 
 function var_0_0.register(arg_1_0)
 	arg_1_0:bind(TechnologyConst.OPEN_SHIP_BUFF_DETAIL, function(arg_2_0, arg_2_1, arg_2_2, arg_2_3)

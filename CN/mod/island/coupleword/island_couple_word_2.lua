@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 31201,
 		say = "把你的发明都授权给我怎么样？能赚大钱喵~"

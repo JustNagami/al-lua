@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StackGameView", import("..BaseMiniGameView"))
+local var_0_0 = class("StackGameView", import("..BaseMiniGameView"))
 
 var_0_0.MINIGAME_HUB_ID = 39
 var_0_0.MINIGAME_ID = 47

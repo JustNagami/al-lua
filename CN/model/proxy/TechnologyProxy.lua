@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TechnologyProxy", import(".NetProxy"))
+local var_0_0 = class("TechnologyProxy", import(".NetProxy"))
 
 var_0_0.TECHNOLOGY_UPDATED = "TechnologyProxy:TECHNOLOGY_UPDATED"
 var_0_0.BLUEPRINT_ADDED = "TechnologyProxy:BLUEPRINT_ADDED"

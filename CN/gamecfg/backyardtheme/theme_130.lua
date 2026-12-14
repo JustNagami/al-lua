@@ -1,4 +1,4 @@
-﻿return {
+return {
 	furnitures_1 = {
 		{
 			shipId = 1,

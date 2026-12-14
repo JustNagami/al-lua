@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SSSSMedalCollectionView", import("..TemplateMV.MedalCollectionTemplateView"))
+local var_0_0 = class("SSSSMedalCollectionView", import("..TemplateMV.MedalCollectionTemplateView"))
 local var_0_1 = {
 	"qvzhu",
 	"qingxvn",

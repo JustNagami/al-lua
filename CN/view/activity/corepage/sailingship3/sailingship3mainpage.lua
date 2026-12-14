@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SailingShip3MainPage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("SailingShip3MainPage", import("view.activity.CorePage.CoreActivityPage"))
 local var_0_1 = 71226
 local var_0_2 = 50181
 local var_0_3 = 50181

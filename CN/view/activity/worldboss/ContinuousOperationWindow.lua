@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ContinuousOperationWindow", import("view.base.BaseUI"))
+local var_0_0 = class("ContinuousOperationWindow", import("view.base.BaseUI"))
 local var_0_1 = 15
 
 function var_0_0.getUIName(arg_1_0)

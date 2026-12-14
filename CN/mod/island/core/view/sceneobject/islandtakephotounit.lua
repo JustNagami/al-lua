@@ -1,4 +1,4 @@
-﻿local var_0_0 = require("Framework.toLua.UnityEngine.Vector3")
+local var_0_0 = require("Framework.toLua.UnityEngine.Vector3")
 local var_0_1 = require("Framework.toLua.UnityEngine.Vector2")
 local var_0_2 = var_0_0.zero
 local var_0_3 = class("IslandTakePhotoUnit", import(".IslandSceneUnit"))

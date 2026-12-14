@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandPostRestPanel", import("view.base.BaseSubView"))
+local var_0_0 = class("IslandPostRestPanel", import("view.base.BaseSubView"))
 
 var_0_0.MAX_ASSISTANT_CNT = 2
 var_0_0.MAX_SHELF_CNT = 5

@@ -1,4 +1,4 @@
-﻿GraphicSettingConst = {}
+GraphicSettingConst = {}
 
 local var_0_0 = GraphicSettingConst
 

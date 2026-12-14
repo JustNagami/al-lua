@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dRoomUnlockWindowMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("Dorm3dRoomUnlockWindowMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_UNLOCK_DORM_ROOM = "Dorm3dRoomUnlockWindowMediator.ON_UNLOCK_DORM_ROOM"
 var_0_0.ON_UNLOCK_ROOM_INVITE = "Dorm3dRoomUnlockWindowMediator.ON_UNLOCK_ROOM_INVITE"

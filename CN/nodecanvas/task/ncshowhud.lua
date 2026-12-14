@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NcShowHud", import("..base.NodeCanvasBaseTask"))
+local var_0_0 = class("NcShowHud", import("..base.NodeCanvasBaseTask"))
 
 function var_0_0.OnExecute(arg_1_0)
 	local var_1_0 = arg_1_0:GetAgent().gameObject:GetComponent(typeof(WorldObjectItem))

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateExtraAttrMediator", import(".base.EducateContextMediator"))
+local var_0_0 = class("EducateExtraAttrMediator", import(".base.EducateContextMediator"))
 
 var_0_0.ON_ATTR_ADD = "EducateExtraAttrMediator:ON_ATTR_ADD"
 

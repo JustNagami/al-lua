@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsGalleryBtn", import(".SettingsDownloadableBtn"))
+local var_0_0 = class("SettingsGalleryBtn", import(".SettingsDownloadableBtn"))
 
 function var_0_0.GetDownloadGroup(arg_1_0)
 	return "GALLERY_PIC"

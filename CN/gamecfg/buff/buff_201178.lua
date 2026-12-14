@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2024大凤meta 领域期间我方损失单位会令BOSS进一步增强",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "神药球",
 	time = 5,

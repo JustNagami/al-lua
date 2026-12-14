@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewRecommendationShopMediator", import("...base.ContextMediator"))
+local var_0_0 = class("NewRecommendationShopMediator", import("...base.ContextMediator"))
 
 var_0_0.GO_SHOP = "NewRecommendationShopMediator.GO_SHOP"
 

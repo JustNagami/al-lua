@@ -1,4 +1,4 @@
-﻿local var_0_0 = import(".View")
+local var_0_0 = import(".View")
 local var_0_1 = import("..patterns.observer.Observer")
 local var_0_2 = class("Controller")
 

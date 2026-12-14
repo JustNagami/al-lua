@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildEventLayer", import("...base.BaseUI"))
+local var_0_0 = class("GuildEventLayer", import("...base.BaseUI"))
 
 var_0_0.OPEN_EVENT_INFO = "GuildEventLayer:OPEN_EVENT_INFO"
 var_0_0.ON_OPEN_FORMATION = "GuildEventLayer:ON_OPEN_FORMATION"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BoatAdGameEvent")
+local var_0_0 = class("BoatAdGameEvent")
 
 var_0_0.PLAYER_DEAD = "player dead"
 var_0_0.CREATE_ENEMY = "create enemy"

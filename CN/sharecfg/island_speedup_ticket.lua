@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.island_speedup_ticket = rawget(pg, "island_speedup_ticket") or setmetatable({
 	__name = "island_speedup_ticket"
 }, confNEO)

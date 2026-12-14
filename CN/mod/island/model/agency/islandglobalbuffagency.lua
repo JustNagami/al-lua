@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandGlobalBuffAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandGlobalBuffAgency", import(".IslandBaseAgency"))
 
 function var_0_0.OnInit(arg_1_0, arg_1_1)
 	local var_1_0 = arg_1_1.global_buff or {}

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dPhotoARMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("Dorm3dPhotoARMediator", import("view.base.ContextMediator"))
 
 var_0_0.SHARE_PANEL = "Dorm3dPhotoARMediator:SHARE_PANEL"
 var_0_0.Camera_Pinch_Value_Change = "Camera_Pinch_Value_Change"

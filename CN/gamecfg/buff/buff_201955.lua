@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026莫洛托夫SP 剧情战 血量监测",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("InstagramMainMediator", import("...base.ContextMediator"))
+local var_0_0 = class("InstagramMainMediator", import("...base.ContextMediator"))
 
 var_0_0.OPEN_CHAT = "InstagramMainMediator:OPEN_CHAT"
 var_0_0.OPEN_JUUS = "InstagramMainMediator:OPEN_JUUS"

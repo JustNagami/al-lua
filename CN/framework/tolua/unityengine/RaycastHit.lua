@@ -1,4 +1,4 @@
-﻿local var_0_0 = rawget
+local var_0_0 = rawget
 local var_0_1 = setmetatable
 
 RaycastBits = {

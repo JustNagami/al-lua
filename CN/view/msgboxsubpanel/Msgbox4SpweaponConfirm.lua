@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Msgbox4SpweaponConfirm", import(".MsgboxSubPanel"))
+local var_0_0 = class("Msgbox4SpweaponConfirm", import(".MsgboxSubPanel"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "Msgbox4SpweaponConfirm"

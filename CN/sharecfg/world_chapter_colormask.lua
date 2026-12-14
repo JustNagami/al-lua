@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.world_chapter_colormask = rawget(pg, "world_chapter_colormask") or setmetatable({
 	__name = "world_chapter_colormask"
 }, confNEO)

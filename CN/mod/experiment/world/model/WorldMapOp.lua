@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMapOp", import("...BaseEntity"))
+local var_0_0 = class("WorldMapOp", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	updateAttachmentCells = "table",

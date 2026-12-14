@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSeasonReview", import("model.vo.BaseVO"))
+local var_0_0 = class("IslandSeasonReview", import("model.vo.BaseVO"))
 
 var_0_0.KEYS = {
 	PT = 4,

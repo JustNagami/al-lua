@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024天城航母活动 B3 赤城meta 承受部分灵体受到的伤害",
 	time = 0,

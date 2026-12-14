@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CygnetBathrobePage", import("...base.BaseActivityPage"))
+local var_0_0 = class("CygnetBathrobePage", import("...base.BaseActivityPage"))
 
 var_0_0.MAX_COUNT = 7
 

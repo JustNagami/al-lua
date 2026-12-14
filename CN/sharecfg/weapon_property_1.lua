@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.weapon_property = rawget(pg, "weapon_property") or setmetatable({
 	__name = "weapon_property"
 }, confNEO)

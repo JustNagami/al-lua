@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandAwardDisplay4ShipBreakWindow", import("view.base.BaseSubView"))
+local var_0_0 = class("IslandAwardDisplay4ShipBreakWindow", import("view.base.BaseSubView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandAwardDisplay4ShipBreakUI"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpineRole")
+local var_0_0 = class("SpineRole")
 
 var_0_0.STATE_EMPTY = 0
 var_0_0.STATE_LOADING = 1

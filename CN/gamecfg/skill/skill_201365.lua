@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201365,
 	name = "2025荷兰活动 堤坝防御带",
 	cd = 0,

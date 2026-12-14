@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TwoPointFiveCoreActivityUI", import("view.activity.CorePage.CoreActivityMainScene"))
+local var_0_0 = class("TwoPointFiveCoreActivityUI", import("view.activity.CorePage.CoreActivityMainScene"))
 
 var_0_0.TIME_RES_BG = "time_bg"
 

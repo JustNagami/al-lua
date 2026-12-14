@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CollabrateBossRushSeriesData", import("model.vo.baseVO"))
+local var_0_0 = class("CollabrateBossRushSeriesData", import("model.vo.baseVO"))
 local var_0_1 = pg.activity_series_enemy
 local var_0_2 = pg.extraenemy_template
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversaryIsland2023Mediator", import("..TemplateMV.BackHillMediatorTemplate"))
+local var_0_0 = class("AnniversaryIsland2023Mediator", import("..TemplateMV.BackHillMediatorTemplate"))
 
 function var_0_0.register(arg_1_0)
 	var_0_0.super.register(arg_1_0)

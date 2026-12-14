@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"前往<color=#ff7d36>编队</color>，将角色编入队伍",
 	"指挥官还记得怎么操作吗？",
 	"点击队伍空位上的<color=#ff7d36>添加</color>",

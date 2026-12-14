@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateGuideSequence")
+local var_0_0 = class("NewEducateGuideSequence")
 
 var_0_0.config = {
 	NewEducateTalentLayer = {

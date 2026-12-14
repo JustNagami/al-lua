@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 8,
 	name = "2026年信标BOSS 萨拉托加meta 目标锁定",
 	init_effect = "",

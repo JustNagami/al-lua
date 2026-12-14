@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ValentineQteGameConst")
+local var_0_0 = class("ValentineQteGameConst")
 
 var_0_0.DEBUG = false
 var_0_0.OP_SCORE_GEAR_PERFECT = 1

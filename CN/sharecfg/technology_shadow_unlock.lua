@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.technology_shadow_unlock = rawget(pg, "technology_shadow_unlock") or setmetatable({
 	__name = "technology_shadow_unlock"
 }, confNEO)

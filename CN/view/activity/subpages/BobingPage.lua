@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BobingPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("BobingPage", import("...base.BaseActivityPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	if PLATFORM_CODE == PLATFORM_CHT or PLATFORM_CODE == PLATFORM_CH then

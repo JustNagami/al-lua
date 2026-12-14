@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AtelierFormulaDetailYumiaView", import("view.activity.Atelier.base.AtelierFormulaDetailView"))
+local var_0_0 = class("AtelierFormulaDetailYumiaView", import("view.activity.Atelier.base.AtelierFormulaDetailView"))
 
 function var_0_0.InitCustom(arg_1_0)
 	arg_1_0.atelierFormulaOverlayView = AtelierFormulaOverlayYumiaView.New(arg_1_0.layerFormulaDescriptionPanel, arg_1_0._parentClass)

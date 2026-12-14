@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandShopp", import("model.vo.BaseVO"))
+local var_0_0 = class("IslandShopp", import("model.vo.BaseVO"))
 local var_0_1 = pg.island_shop_banner
 local var_0_2 = pg.island_shop_normal_template
 local var_0_3 = pg.island_shop_goods

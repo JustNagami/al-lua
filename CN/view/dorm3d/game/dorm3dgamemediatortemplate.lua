@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dGameMediatorTemplate", import("view.base.ContextMediator"))
+local var_0_0 = class("Dorm3dGameMediatorTemplate", import("view.base.ContextMediator"))
 
 var_0_0.TRIGGER_FAVOR = "Dorm3dGameMediatorTemplate.TRIGGER_FAVOR"
 

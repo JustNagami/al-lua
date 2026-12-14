@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversaryNineEvertsenSkinPage", import("view.activity.CorePage.9thAnniversary.AnniversaryNineHwahJahSkinPage"))
+local var_0_0 = class("AnniversaryNineEvertsenSkinPage", import("view.activity.CorePage.9thAnniversary.AnniversaryNineHwahJahSkinPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.bg = arg_1_0._tf:Find("bg")

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.child2_memory = rawget(pg, "child2_memory") or setmetatable({
 	__name = "child2_memory"
 }, confNEO)

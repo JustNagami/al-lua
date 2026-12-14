@@ -1,4 +1,4 @@
-﻿ys.Battle.BattleFormulas = ys.Battle.BattleFormulas or {}
+ys.Battle.BattleFormulas = ys.Battle.BattleFormulas or {}
 
 local var_0_0 = ys.Battle.BattleFormulas
 local var_0_1 = ys.Battle.BattleConst

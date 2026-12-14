@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026信标BOSS 雷根斯堡meta 角色多层叠伤",
 	init_effect = "",

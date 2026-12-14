@@ -1,4 +1,4 @@
-﻿return {
+return {
 	painting = 0,
 	name = "2024天城航母活动 灵狐入场动作",
 	cd = 0,

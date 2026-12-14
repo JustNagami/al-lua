@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CultivatingPlantMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("CultivatingPlantMediator", import("view.base.ContextMediator"))
 
 var_0_0.GO_SCENE = "CultivatingPlantMediator::GO_SCENE"
 var_0_0.ON_TASK_SUBMIT = "CultivatingPlantMediator::ON_TASK_SUBMIT"

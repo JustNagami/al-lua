@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MallStoryLineLayer", import("view.base.BaseUI"))
+local var_0_0 = class("MallStoryLineLayer", import("view.base.BaseUI"))
 
 var_0_0.Placeindex = 0
 var_0_0.roleindex = 0

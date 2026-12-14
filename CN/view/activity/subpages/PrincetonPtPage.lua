@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PrincetonPtPage", import(".TemplatePage.SpTemplatePage"))
+local var_0_0 = class("PrincetonPtPage", import(".TemplatePage.SpTemplatePage"))
 
 function var_0_0.OnUpdateFlush(arg_1_0)
 	var_0_0.super.OnUpdateFlush(arg_1_0)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewSkinAtlasMediator", import("...base.ContextMediator"))
+local var_0_0 = class("NewSkinAtlasMediator", import("...base.ContextMediator"))
 
 var_0_0.OPEN_SHOW_LAYER = "NewSkinAtlasMediator.OPEN_SHOW_LAYER"
 

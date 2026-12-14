@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushFleetSelectMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("BossRushFleetSelectMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_OPEN_DECK = "BossRushFleetSelectMediator:ON_OPEN_DECK"
 var_0_0.ON_FLEET_SHIPINFO = "BossRushFleetSelectMediator:ON_FLEET_SHIPINFO"

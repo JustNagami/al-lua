@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "无条件破甲",
 	cd = 0,

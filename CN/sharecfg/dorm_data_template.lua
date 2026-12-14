@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.dorm_data_template = rawget(pg, "dorm_data_template") or setmetatable({
 	__name = "dorm_data_template"
 }, confNEO)

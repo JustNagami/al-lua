@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Shrine2022View", import("..BaseMiniGameView"))
+local var_0_0 = class("Shrine2022View", import("..BaseMiniGameView"))
 
 var_0_0.SHRINE_SELECT_SHIP_VIEW_CLS = Shrine2022SelectShipView
 var_0_0.SHRINE_SHIP_WORD_VIEW_CLS = Shrine2022ShipWordView

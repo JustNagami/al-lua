@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025狮UR活动 剧情战触发 召唤塞壬单位（蛋船）",
 	cd = 0,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SeasonInfo", import(".BaseVO"))
+local var_0_0 = class("SeasonInfo", import(".BaseVO"))
 
 var_0_0.RECOVER_UP_COUNT = 5
 var_0_0.MAX_FIGHTCOUNT = 10

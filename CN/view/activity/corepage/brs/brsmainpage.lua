@@ -1,1 +1,1 @@
-﻿return (class("BRSMainPage", import("view.activity.CorePage.CoreActivityPage")))
+return (class("BRSMainPage", import("view.activity.CorePage.CoreActivityPage")))

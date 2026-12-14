@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dLevelLayer", import("view.base.BaseUI"))
+local var_0_0 = class("Dorm3dLevelLayer", import("view.base.BaseUI"))
 
 var_0_0.SERVER_TYPE = 1
 var_0_0.CLIENT_TYPE = 2

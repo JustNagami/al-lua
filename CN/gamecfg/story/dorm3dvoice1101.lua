@@ -1,4 +1,4 @@
-﻿return {
+return {
 	shipGroup = 10517,
 	mode = 2,
 	bgName = "voice_placeholder",

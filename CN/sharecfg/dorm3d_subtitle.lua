@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.dorm3d_subtitle = rawget(pg, "dorm3d_subtitle") or setmetatable({
 	__name = "dorm3d_subtitle"
 }, confNEO)

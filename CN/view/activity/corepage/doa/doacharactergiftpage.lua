@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DOACharacterGiftPage", import("view.activity.CorePage.CorePtTemplatePage"))
+local var_0_0 = class("DOACharacterGiftPage", import("view.activity.CorePage.CorePtTemplatePage"))
 local var_0_1 = 7
 
 function var_0_0.OnInit(arg_1_0)

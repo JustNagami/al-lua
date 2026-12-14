@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ContextProxy", pm.Proxy)
+local var_0_0 = class("ContextProxy", pm.Proxy)
 
 function var_0_0.getCurrentContext(arg_1_0)
 	return arg_1_0.data[#arg_1_0.data]

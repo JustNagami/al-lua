@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "EX小怪超出范围时死亡",
 	time = 0,

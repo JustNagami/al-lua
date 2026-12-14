@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dialogue3DStep", import(".IslandBaseStep"))
+local var_0_0 = class("Dialogue3DStep", import(".IslandBaseStep"))
 
 var_0_0.PLAY_MODE_DIALOGUE = 0
 var_0_0.PLAY_MODE_SCENE_TIMELINE = 1

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipEvaluationMediator", import("..base.ContextMediator"))
+local var_0_0 = class("ShipEvaluationMediator", import("..base.ContextMediator"))
 
 function var_0_0.register(arg_1_0)
 	local var_1_0 = getProxy(CollectionProxy)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BaseUI", import("view.base.BaseEventLogic"))
+local var_0_0 = class("BaseUI", import("view.base.BaseEventLogic"))
 
 var_0_0.LOADED = "BaseUI:LOADED"
 var_0_0.DID_ENTER = "BaseUI:DID_ENTER"

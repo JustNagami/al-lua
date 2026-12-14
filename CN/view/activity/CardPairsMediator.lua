@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CardPairsMediator", import("..base.ContextMediator"))
+local var_0_0 = class("CardPairsMediator", import("..base.ContextMediator"))
 
 var_0_0.EVENT_OPERATION = "event operation"
 

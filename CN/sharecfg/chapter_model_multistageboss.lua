@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.chapter_model_multistageboss = rawget(pg, "chapter_model_multistageboss") or setmetatable({
 	__name = "chapter_model_multistageboss"
 }, confNEO)

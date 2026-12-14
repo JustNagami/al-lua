@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CryptolaliaSoundPlayer")
+local var_0_0 = class("CryptolaliaSoundPlayer")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	return

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BaseVO")
+local var_0_0 = class("BaseVO")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	for iter_1_0, iter_1_1 in pairs(arg_1_1) do

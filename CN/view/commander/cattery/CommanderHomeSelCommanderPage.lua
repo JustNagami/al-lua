@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderHomeSelCommanderPage", import(".CommanderHomeBaseSelPage"))
+local var_0_0 = class("CommanderHomeSelCommanderPage", import(".CommanderHomeBaseSelPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "CommanderHomeSelCommanderPage"

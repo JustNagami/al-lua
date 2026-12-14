@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandInteractSyncAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandInteractSyncAgency", import(".IslandBaseAgency"))
 
 var_0_0.OCCUPANCY_CHANGED = "IslandInteractSyncAgency:OCCUPANCY_CHANGED"
 var_0_0.PHASE_INIT = "init"

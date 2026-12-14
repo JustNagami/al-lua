@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewDuelResultStatisticsPage", import("..NewBattleResultStatisticsPage"))
+local var_0_0 = class("NewDuelResultStatisticsPage", import("..NewBattleResultStatisticsPage"))
 
 function var_0_0.UpdatePlayer(arg_1_0)
 	local var_1_0 = getProxy(PlayerProxy):getRawData()

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardConst")
+local var_0_0 = class("CourtYardConst")
 
 var_0_0.SYSTEM_DEFAULT = 1
 var_0_0.SYSTEM_VISIT = 2

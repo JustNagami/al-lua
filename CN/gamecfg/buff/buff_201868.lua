@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 40,
 	name = "2026本宁顿活动 EX普通 吹风阶段 初始随机为左",
 	init_effect = "",

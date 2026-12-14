@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SculptureActivity", import("model.vo.Activity"))
+local var_0_0 = class("SculptureActivity", import("model.vo.Activity"))
 
 var_0_0.STATE_NIL = 0
 var_0_0.STATE_UNLOCK = 1

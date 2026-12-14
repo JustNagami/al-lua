@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OrderTplPool")
+local var_0_0 = class("OrderTplPool")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	arg_1_0.initCnt = arg_1_2

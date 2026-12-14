@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LinerBackHillScene", import("..TemplateMV.BackHillTemplate"))
+local var_0_0 = class("LinerBackHillScene", import("..TemplateMV.BackHillTemplate"))
 
 var_0_0.optionsPath = {
 	"top/btn_home"

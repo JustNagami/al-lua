@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024鲁梅活动 剧情战 玩家即死处理",
 	time = 5,

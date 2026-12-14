@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.effect_offset = rawget(pg, "effect_offset") or setmetatable({
 	__name = "effect_offset"
 }, confNEO)

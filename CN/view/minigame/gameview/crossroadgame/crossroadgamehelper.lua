@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CrossRoadGameHelper")
+local var_0_0 = class("CrossRoadGameHelper")
 
 function var_0_0.IsRectCross(arg_1_0, arg_1_1, arg_1_2, arg_1_3, arg_1_4, arg_1_5, arg_1_6, arg_1_7, arg_1_8)
 	return math.max(arg_1_1, arg_1_5) <= math.min(arg_1_3, arg_1_7) and math.max(arg_1_2, arg_1_6) <= math.min(arg_1_4, arg_1_8)

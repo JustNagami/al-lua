@@ -1,4 +1,4 @@
-﻿AutoLoader = import("Mgr.AutoLoader.AutoLoader")
+AutoLoader = import("Mgr.AutoLoader.AutoLoader")
 AutoLoaderMgr = import("Mgr.AutoLoader.AutoLoaderMgr")
 RequestPackage = import("Mgr.AutoLoader.RequestPackages.RequestPackage")
 StoreBundleRequestPackage = import("Mgr.AutoLoader.RequestPackages.StoreBundleRequestPackage")

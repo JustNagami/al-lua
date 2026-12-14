@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SecretsAbyssMGPage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("SecretsAbyssMGPage", import("view.activity.CorePage.CoreActivityPage"))
 local var_0_1 = 78
 local var_0_2 = "temp"
 

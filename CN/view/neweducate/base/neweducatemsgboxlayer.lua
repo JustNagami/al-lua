@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateMsgBoxLayer", import("view.newEducate.base.NewEducateBaseUI"))
+local var_0_0 = class("NewEducateMsgBoxLayer", import("view.newEducate.base.NewEducateBaseUI"))
 
 var_0_0.TYPE = {
 	SHOP = 3,

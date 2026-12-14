@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MiniGameTileData")
+local var_0_0 = class("MiniGameTileData")
 
 local function var_0_1(arg_1_0)
 	local var_1_0 = {}

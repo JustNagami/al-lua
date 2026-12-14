@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipPhantom", import(".Ship"))
+local var_0_0 = class("ShipPhantom", import(".Ship"))
 
 function var_0_0.Change(arg_1_0, arg_1_1)
 	assert(arg_1_0.__cname == "Ship")

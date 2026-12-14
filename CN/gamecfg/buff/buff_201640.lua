@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "2025信标BOSS 约克城meta 层数叠伤",
 	init_effect = "",

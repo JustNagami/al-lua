@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025狮UR活动 女王之光号 B图",
 	cd = 0,

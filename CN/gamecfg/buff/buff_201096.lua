@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024天城航母活动 奈落之渊 非META不良效果",
 	time = 0,

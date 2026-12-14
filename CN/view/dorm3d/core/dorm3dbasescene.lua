@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dBaseScene", import("view.base.BaseUI"))
+local var_0_0 = class("Dorm3dBaseScene", import("view.base.BaseUI"))
 
 function var_0_0.GetDefaultSystemClasses()
 	return DormConst.GetDefaultSystemClasses()

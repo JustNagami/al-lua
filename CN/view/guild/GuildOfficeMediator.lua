@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildOfficeMediator", import("..base.ContextMediator"))
+local var_0_0 = class("GuildOfficeMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_ACCEPT_TASK = "GuildOfficeMediator:ON_ACCEPT_TASK"
 var_0_0.ON_COMMIT = "GuildOfficeMediator:ON_COMMIT"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AtelierFormulaListYumiaView", import("view.activity.Atelier.base.AtelierFormulaListView"))
+local var_0_0 = class("AtelierFormulaListYumiaView", import("view.activity.Atelier.base.AtelierFormulaListView"))
 
 var_0_0.FilterAll = bit.bor(1)
 var_0_0.FORMULA_TYPE = {

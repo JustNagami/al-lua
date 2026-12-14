@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGameEntranceLocationItem", import("view.base.BasePanel"))
+local var_0_0 = class("AuctionGameEntranceLocationItem", import("view.base.BasePanel"))
 
 var_0_0.SELECTED_LOCATION = "AuctionGameEntranceLocationItem::SELECTED_LOCAITON"
 

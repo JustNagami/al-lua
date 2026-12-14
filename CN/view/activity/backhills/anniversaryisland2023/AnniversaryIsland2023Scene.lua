@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversaryIsland2023Scene", import("view.activity.BackHills.TemplateMV.BackHillTemplate"))
+local var_0_0 = class("AnniversaryIsland2023Scene", import("view.activity.BackHills.TemplateMV.BackHillTemplate"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "AnniversaryIsland2023UI"

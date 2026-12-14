@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EquipUpgradeLayer", import("..base.BaseUI"))
+local var_0_0 = class("EquipUpgradeLayer", import("..base.BaseUI"))
 
 var_0_0.CHAT_DURATION_TIME = 0.3
 

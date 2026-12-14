@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OreGameHelper")
+local var_0_0 = class("OreGameHelper")
 
 local function var_0_1(arg_1_0)
 	local var_1_0 = arg_1_0.x * 90 + 90

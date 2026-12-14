@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NieRAutomataOmenTaskWindow", import("view.base.BaseSubView"))
+local var_0_0 = class("NieRAutomataOmenTaskWindow", import("view.base.BaseSubView"))
 
 var_0_0.SKIP_TYPE_SCENE = 2
 var_0_0.SKIP_TYPE_ACTIVITY = 3

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BuffUsageConst")
+local var_0_0 = class("BuffUsageConst")
 
 var_0_0.DORM_EXP = "dorm_exp"
 var_0_0.DORM_ENERGY = "dorm_energy"

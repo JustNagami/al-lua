@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2025拉斐尔活动 永夜战旗",
 	time = 0,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SecretShipyardMediator", import("..base.ContextMediator"))
+local var_0_0 = class("SecretShipyardMediator", import("..base.ContextMediator"))
 
 var_0_0.GO_MINI_GAME = "go minigame"
 var_0_0.SUBMIT_TASK = "submit task"

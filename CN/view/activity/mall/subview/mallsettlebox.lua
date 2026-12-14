@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MallSettleBox", import("view.base.BaseSubView"))
+local var_0_0 = class("MallSettleBox", import("view.base.BaseSubView"))
 
 var_0_0.SILDER_TIME = 2
 var_0_0.DIALOGUE_PROGRESS = 0.5

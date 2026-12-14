@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NavalTacticsSkillInfoLayer", import(".SkillInfoLayer"))
+local var_0_0 = class("NavalTacticsSkillInfoLayer", import(".SkillInfoLayer"))
 
 function var_0_0.showBase(arg_1_0)
 	var_0_0.super.showBase(arg_1_0)

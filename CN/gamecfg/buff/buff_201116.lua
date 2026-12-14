@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024天城航母活动 EX 我方触发支援大招",
 	time = 1,

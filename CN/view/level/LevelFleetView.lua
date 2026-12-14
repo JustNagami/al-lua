@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LevelFleetView", import("..base.BaseSubView"))
+local var_0_0 = class("LevelFleetView", import("..base.BaseSubView"))
 local var_0_1 = {
 	vanguard = 1,
 	submarine = 3,

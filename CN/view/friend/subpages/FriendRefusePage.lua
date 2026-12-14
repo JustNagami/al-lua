@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FriendRefusePage", import("...base.BaseSubView"))
+local var_0_0 = class("FriendRefusePage", import("...base.BaseSubView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "FriendRefuseUI"

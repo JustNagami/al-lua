@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SecondaryPasswordLayer", import("..base.BaseUI"))
+local var_0_0 = class("SecondaryPasswordLayer", import("..base.BaseUI"))
 
 var_0_0.SetView = 1
 var_0_0.InputView = 2

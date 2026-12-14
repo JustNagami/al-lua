@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandBaseDressupPage", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandBaseDressupPage", import("...base.IslandBasePage"))
 
 function var_0_0.Preload(arg_1_0, arg_1_1)
 	arg_1_0:PrepareCharacterScene(arg_1_1)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerVitaeShipCard", import(".PlayerVitaeBaseCard"))
+local var_0_0 = class("PlayerVitaeShipCard", import(".PlayerVitaeBaseCard"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.bgImage = arg_1_0._tf:Find("bg"):GetComponent(typeof(Image))

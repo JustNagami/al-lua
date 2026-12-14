@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityPermanentMediator", import("..base.ContextMediator"))
+local var_0_0 = class("ActivityPermanentMediator", import("..base.ContextMediator"))
 
 var_0_0.START_SELECT = "ActivityPermanentMediator.START_SELECT"
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpinePainting")
+local var_0_0 = class("SpinePainting")
 
 function var_0_0.GenerateData(arg_1_0)
 	local var_1_0 = {

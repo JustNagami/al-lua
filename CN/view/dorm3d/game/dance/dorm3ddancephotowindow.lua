@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dDancePhotoWindow", import("..Dorm3dGameBaseSubView"))
+local var_0_0 = class("Dorm3dDancePhotoWindow", import("..Dorm3dGameBaseSubView"))
 
 function var_0_0.Init(arg_1_0)
 	arg_1_0.parentTf = arg_1_0._tf.parent

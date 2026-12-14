@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReFluxCGPlayer", import("..animation.StoryAnimtion"))
+local var_0_0 = class("ReFluxCGPlayer", import("..animation.StoryAnimtion"))
 local var_0_1 = "anim_CG_1_show"
 local var_0_2 = "anim_CG_1"
 local var_0_3 = "anim_CG_2"

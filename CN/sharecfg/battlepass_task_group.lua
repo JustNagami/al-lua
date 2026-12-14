@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.battlepass_task_group = rawget(pg, "battlepass_task_group") or setmetatable({
 	__name = "battlepass_task_group"
 }, confNEO)

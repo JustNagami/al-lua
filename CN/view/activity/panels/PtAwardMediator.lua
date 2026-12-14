@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PtAwardMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("PtAwardMediator", import("view.base.ContextMediator"))
 
 function var_0_0.register(arg_1_0)
 	arg_1_0:bind(ActivityMediator.EVENT_PT_OPERATION, function(arg_2_0, arg_2_1)

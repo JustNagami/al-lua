@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2025医院活动 探索计数 4层效果 旋涡",
 	time = 0,

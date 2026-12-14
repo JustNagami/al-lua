@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201104,
 	name = "2024天城航母活动 EX 一阶段转场",
 	cd = 0,

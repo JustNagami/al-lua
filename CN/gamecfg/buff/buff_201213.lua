@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024鲁梅活动 潜艇小怪上浮时减伤",
 	time = 0,

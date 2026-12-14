@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerVitaeMediator", import("..base.ContextMediator"))
+local var_0_0 = class("PlayerVitaeMediator", import("..base.ContextMediator"))
 
 var_0_0.CHANGE_SKIN = "PlayerVitaeMediator:CHANGE_SKIN"
 var_0_0.ON_ATTIRE = "PlayerVitaeMediator:ON_ATTIRE"

@@ -1,1 +1,1 @@
-﻿return (class("ChongYingFrameRePage", import("view.activity.subPages.SaDingFrameRePage")))
+return (class("ChongYingFrameRePage", import("view.activity.subPages.SaDingFrameRePage")))

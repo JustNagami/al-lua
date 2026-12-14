@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFishingAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandFishingAgency", import(".IslandBaseAgency"))
 
 var_0_0.BAIT_UPDATE = "IslandFishingAgency:BAIT_UPDATE"
 

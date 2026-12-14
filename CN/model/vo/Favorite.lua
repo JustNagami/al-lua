@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Favorite", import(".BaseVO"))
+local var_0_0 = class("Favorite", import(".BaseVO"))
 
 var_0_0.STATE_AWARD = 1
 var_0_0.STATE_WAIT = 2

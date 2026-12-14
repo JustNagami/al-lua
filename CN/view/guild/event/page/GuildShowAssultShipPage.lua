@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildShowAssultShipPage", import(".GuildEventBasePage"))
+local var_0_0 = class("GuildShowAssultShipPage", import(".GuildEventBasePage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "GuildShowAssultShipPage"

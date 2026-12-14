@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TagTipHelper")
+local var_0_0 = class("TagTipHelper")
 
 function var_0_0.FuDaiTagTip(arg_1_0)
 	triggerToggle(arg_1_0, false)

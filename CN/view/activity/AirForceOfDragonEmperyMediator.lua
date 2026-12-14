@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AirForceOfDragonEmperyMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("AirForceOfDragonEmperyMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_BATTLE = "AirForceOfDragonEmperyMediator ON_BATTLE"
 var_0_0.ON_ACTIVITY_OPREATION = "AirForceOfDragonEmperyMediator ON_ACTIVITY_OPREATION"

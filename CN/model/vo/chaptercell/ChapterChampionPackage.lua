@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterChampionPackage")
+local var_0_0 = class("ChapterChampionPackage")
 local var_0_1 = {
 	[ChapterConst.AttachOni] = import(".ChapterChampionOni"),
 	[ChapterConst.AttachChampion] = import(".ChapterChampionNormal")

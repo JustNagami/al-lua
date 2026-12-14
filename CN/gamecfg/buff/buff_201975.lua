@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 10,
 	name = "2026信标BOSS 可怖meta 咏唱成功（最后一次）",
 	init_effect = "",

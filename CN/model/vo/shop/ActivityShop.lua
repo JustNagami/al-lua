@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityShop", import(".BaseShop"))
+local var_0_0 = class("ActivityShop", import(".BaseShop"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.activityId = arg_1_1.id

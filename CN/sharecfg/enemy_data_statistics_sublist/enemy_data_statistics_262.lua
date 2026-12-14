@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.enemy_data_statistics_262 = {
 	[16521112] = {
 		cannon = 20,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SubmitActiveTaskV2Command", SubmitActiveTaskCommand)
+local var_0_0 = class("SubmitActiveTaskV2Command", SubmitActiveTaskCommand)
 
 function var_0_0.GetSubmitActivityTaskDone(arg_1_0)
 	return GAME.SUBMIT_ACTIVITY_TASK_V2_DONE

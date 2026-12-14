@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandOrder", import("model.vo.BaseVO"))
+local var_0_0 = class("IslandOrder", import("model.vo.BaseVO"))
 
 var_0_0.TYPE_NORMAL = 1
 var_0_0.TYPE_URGENCY = 2

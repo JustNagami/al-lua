@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CardPuzzleCard", BaseVO)
+local var_0_0 = class("CardPuzzleCard", BaseVO)
 
 var_0_0.CARD_TYPE = {
 	ATTACK = 1,

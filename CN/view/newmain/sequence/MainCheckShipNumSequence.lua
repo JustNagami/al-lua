@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainCheckShipNumSequence")
+local var_0_0 = class("MainCheckShipNumSequence")
 
 function var_0_0.Execute(arg_1_0, arg_1_1)
 	local function var_1_0(arg_2_0)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TechnologyTreeScene", import("..base.BaseUI"))
+local var_0_0 = class("TechnologyTreeScene", import("..base.BaseUI"))
 
 var_0_0.NationTrige = {
 	All = 0,

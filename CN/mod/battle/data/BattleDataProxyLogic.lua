@@ -1,4 +1,4 @@
-﻿local var_0_0 = ys.Battle.BattleDataProxy
+local var_0_0 = ys.Battle.BattleDataProxy
 local var_0_1 = ys.Battle.BattleEvent
 local var_0_2 = ys.Battle.BattleFormulas
 local var_0_3 = ys.Battle.BattleConst

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanTechnologyMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("ReversePacmanTechnologyMediator", import("view.base.ContextMediator"))
 
 var_0_0.CMD_GIFT = "ReversePacmanTechnologyMediator::CMD_GIFT"
 var_0_0.CMD_SELECTED_OPTIONAL = "ReversePacmanTechnologyMediator::CMD_SELECTED_OPTIONAL"

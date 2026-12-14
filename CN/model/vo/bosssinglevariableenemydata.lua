@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossSingleVariableEnemyData", import(".BossSingleEnemyData"))
+local var_0_0 = class("BossSingleVariableEnemyData", import(".BossSingleEnemyData"))
 
 var_0_0.TYPE = {
 	EAST = 1,

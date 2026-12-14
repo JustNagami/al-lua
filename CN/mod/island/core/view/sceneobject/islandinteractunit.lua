@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandInteractUnit", import(".IslandSceneUnit"))
+local var_0_0 = class("IslandInteractUnit", import(".IslandSceneUnit"))
 
 function var_0_0.OnAttach(arg_1_0, arg_1_1)
 	local var_1_0 = arg_1_1 or arg_1_0._go

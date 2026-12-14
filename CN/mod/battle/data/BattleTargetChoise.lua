@@ -1,4 +1,4 @@
-﻿ys = ys or {}
+ys = ys or {}
 
 local var_0_0 = ys.Battle.BattleConfig
 local var_0_1 = ys.Battle.BattleAttr

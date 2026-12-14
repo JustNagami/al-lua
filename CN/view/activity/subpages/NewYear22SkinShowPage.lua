@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewYear22SkinShowPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("NewYear22SkinShowPage", import("...base.BaseActivityPage"))
 local var_0_1 = {
 	{
 		id = 403101,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("World", import("...BaseEntity"))
+local var_0_0 = class("World", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	colorDic = "table",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StockingTrigger")
+local var_0_0 = class("StockingTrigger")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.id = arg_1_1

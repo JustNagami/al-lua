@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2026风帆四期 剧情战 我方风帆蛋船",
 	cd = 0,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTaskType")
+local var_0_0 = class("IslandTaskType")
 
 var_0_0.MAIN = 1
 var_0_0.BRANCH = 2

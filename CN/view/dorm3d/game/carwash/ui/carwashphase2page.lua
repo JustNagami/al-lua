@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CarWashPhase2Page", import("view.dorm3d.Game.Dorm3dGameBaseSubView"))
+local var_0_0 = class("CarWashPhase2Page", import("view.dorm3d.Game.Dorm3dGameBaseSubView"))
 
 function var_0_0.Init(arg_1_0)
 	arg_1_0:InitConfig()

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushDALUpgradeView", import("view.base.BaseSubView"))
+local var_0_0 = class("BossRushDALUpgradeView", import("view.base.BaseSubView"))
 
 var_0_0.RES_ID = 65742
 

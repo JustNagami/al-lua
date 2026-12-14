@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipExpressionHelper")
+local var_0_0 = class("ShipExpressionHelper")
 local var_0_1 = pg.ship_skin_expression
 local var_0_2 = pg.ship_skin_expression_ex
 local var_0_3 = false

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducatePlanProxy")
+local var_0_0 = class("EducatePlanProxy")
 
 var_0_0.INDEX2BG = {
 	{

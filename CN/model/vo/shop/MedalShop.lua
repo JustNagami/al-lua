@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MedalShop", import(".BaseShop"))
+local var_0_0 = class("MedalShop", import(".BaseShop"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.goods = {}

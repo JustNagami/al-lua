@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SailBoatEnemy")
+local var_0_0 = class("SailBoatEnemy")
 local var_0_1
 
 var_0_0.fire_cd = 0.2

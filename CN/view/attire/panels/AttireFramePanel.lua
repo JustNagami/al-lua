@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AttireFramePanel", import("...base.BaseSubView"))
+local var_0_0 = class("AttireFramePanel", import("...base.BaseSubView"))
 
 function var_0_0.Card(arg_1_0)
 	local var_1_0 = {}

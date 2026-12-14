@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MusicBeatGameConst")
+local var_0_0 = class("MusicBeatGameConst")
 
 var_0_0.bgm_type_default = 1
 var_0_0.bgm_type_main = 2

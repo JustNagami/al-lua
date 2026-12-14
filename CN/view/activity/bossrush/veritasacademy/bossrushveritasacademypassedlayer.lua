@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushVeritasAcademyPassedLayer", import("view.activity.BossRush.EscapeManor.BossRushEscapeManorPassedLayer"))
+local var_0_0 = class("BossRushVeritasAcademyPassedLayer", import("view.activity.BossRush.EscapeManor.BossRushEscapeManorPassedLayer"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "BossRushVeritasAcademyPassedUI"

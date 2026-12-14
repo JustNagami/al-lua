@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025约战联动 L3 BOSS光环",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SleeplessCityPage", import(".TemplatePage.PtTemplatePage"))
+local var_0_0 = class("SleeplessCityPage", import(".TemplatePage.PtTemplatePage"))
 
 var_0_0.COLOR = "#BD3F40"
 

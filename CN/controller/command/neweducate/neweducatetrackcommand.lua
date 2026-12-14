@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateTrackCommand", pm.SimpleCommand)
+local var_0_0 = class("NewEducateTrackCommand", pm.SimpleCommand)
 
 var_0_0.TYPE_NEW_EDUCATE_ENTER = 10001
 var_0_0.TYPE_NEW_EDUCATE_ENDING = 10002

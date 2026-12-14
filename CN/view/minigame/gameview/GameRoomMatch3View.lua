@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GameRoomMatch3View", import("..BaseMiniGameView"))
+local var_0_0 = class("GameRoomMatch3View", import("..BaseMiniGameView"))
 local var_0_1 = 6
 local var_0_2 = 7
 local var_0_3 = -405

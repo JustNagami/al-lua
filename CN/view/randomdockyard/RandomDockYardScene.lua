@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RandomDockYardScene", import("view.base.BaseUI"))
+local var_0_0 = class("RandomDockYardScene", import("view.base.BaseUI"))
 
 var_0_0.MODE_VIEW = 1
 var_0_0.MODE_ADD = 2

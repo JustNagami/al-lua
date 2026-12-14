@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2025拉斐尔活动 新EX模式我方判定 领舰刚复活处于无敌状态时放置在旗舰身上的TAG",
 	time = 2,

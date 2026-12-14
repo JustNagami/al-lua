@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PipeMapControl")
+local var_0_0 = class("PipeMapControl")
 local var_0_1
 local var_0_2 = "left"
 local var_0_3 = "right"

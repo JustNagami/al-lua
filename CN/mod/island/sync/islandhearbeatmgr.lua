@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandHearBeatMgr")
+local var_0_0 = class("IslandHearBeatMgr")
 
 var_0_0.SERVER_HEART_BEAT_INTERVAL = 10
 

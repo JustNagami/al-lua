@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 1,
 	name = "2025信标BOSS 夕立meta 判定自身是否处于锁定冷却状态",
 	init_effect = "",

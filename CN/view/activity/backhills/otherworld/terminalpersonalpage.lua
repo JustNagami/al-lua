@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TerminalPersonalPage", import("view.base.BaseSubView"))
+local var_0_0 = class("TerminalPersonalPage", import("view.base.BaseSubView"))
 local var_0_1 = "otherworld_personal_name"
 
 var_0_0.BIND_EVENT_ACT_ID = ActivityConst.OTHER_WORLD_TERMINAL_EVENT_ID

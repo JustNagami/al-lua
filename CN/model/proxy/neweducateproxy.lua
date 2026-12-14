@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateProxy", import(".NetProxy"))
+local var_0_0 = class("NewEducateProxy", import(".NetProxy"))
 
 var_0_0.RESOURCE_UPDATED = "NewEducateProxy.RESOURCE_UPDATED"
 var_0_0.ATTR_UPDATED = "NewEducateProxy.ATTR_UPDATED"

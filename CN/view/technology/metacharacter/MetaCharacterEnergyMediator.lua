@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MetaCharacterEnergyMediator", import("...base.ContextMediator"))
+local var_0_0 = class("MetaCharacterEnergyMediator", import("...base.ContextMediator"))
 
 var_0_0.ON_ACTIVATION = "MetaCharacterEnergyMediator:ON_ACTIVATION"
 var_0_0.ON_PREVIEW = "MetaCharacterEnergyMediator:ON_PREVIEW"

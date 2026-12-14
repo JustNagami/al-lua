@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MedalCollectionTemplateView", import("view.base.BaseUI"))
+local var_0_0 = class("MedalCollectionTemplateView", import("view.base.BaseUI"))
 
 var_0_0.MEDAL_STATUS_UNACTIVATED = 1
 var_0_0.MEDAL_STATUS_ACTIVATED = 2

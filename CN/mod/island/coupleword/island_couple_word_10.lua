@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 70104,
 		say = "撒丁的海鲜烩饭……确实让人有些怀念呢~"

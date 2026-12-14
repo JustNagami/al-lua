@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AgoraFurniture", import(".AgoraPlaceableItem"))
+local var_0_0 = class("AgoraFurniture", import(".AgoraPlaceableItem"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.configId = arg_1_1.configId

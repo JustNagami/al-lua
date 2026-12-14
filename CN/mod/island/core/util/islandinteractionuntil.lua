@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandInteractionUntil")
+local var_0_0 = class("IslandInteractionUntil")
 
 var_0_0.TYPE_STORY = 1
 var_0_0.TYPE_BUBBLE = 2

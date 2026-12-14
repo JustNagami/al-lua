@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MonopolyPtPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("MonopolyPtPage", import("...base.BaseActivityPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	onToggle(arg_1_0, findTF(arg_1_0._tf, "AD/toggle/1"), function()

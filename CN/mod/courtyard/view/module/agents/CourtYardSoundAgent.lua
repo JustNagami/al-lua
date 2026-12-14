@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardSoundAgent", import(".CourtYardAgent"))
+local var_0_0 = class("CourtYardSoundAgent", import(".CourtYardAgent"))
 
 function var_0_0.Play(arg_1_0, arg_1_1)
 	if not arg_1_1 then

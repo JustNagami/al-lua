@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MaoxiV4FramePage", import(".TemplatePage.NewFrameTemplatePage"))
+local var_0_0 = class("MaoxiV4FramePage", import(".TemplatePage.NewFrameTemplatePage"))
 
 var_0_0.COLOR = "#1895ff"
 

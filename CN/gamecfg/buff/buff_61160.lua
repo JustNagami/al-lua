@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "双发实心弹",
 	time = 0,

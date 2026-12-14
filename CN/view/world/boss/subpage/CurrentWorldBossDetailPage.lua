@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CurrentWorldBossDetailPage", import(".BaseWorldBossDetailPage"))
+local var_0_0 = class("CurrentWorldBossDetailPage", import(".BaseWorldBossDetailPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "CurrentWorldBossDetailUI"

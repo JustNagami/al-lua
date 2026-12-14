@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterAutoDetailPanelTypeRush", import(".ChapterAutoDetailPanel"))
+local var_0_0 = class("ChapterAutoDetailPanelTypeRush", import(".ChapterAutoDetailPanel"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "ChapterAutoDetailPanelTypeRush"

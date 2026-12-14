@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"前往<color=#ff7d36>编队</color>，将角色编入队伍",
 	"但需要注意，<color=#ffde38>前排先锋和后排主力都只能编入指定类型的舰种 </color>",
 	"",

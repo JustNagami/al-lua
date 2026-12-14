@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0.2,
 	name = "2025黑岩联动 死亡主宰大招锁链捆绑",
 	init_effect = "",

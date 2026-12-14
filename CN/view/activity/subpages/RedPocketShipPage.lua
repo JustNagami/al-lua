@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RedPocketShipPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("RedPocketShipPage", import("...base.BaseActivityPage"))
 local var_0_1 = 7
 local var_0_2 = {
 	[0] = 705.6,

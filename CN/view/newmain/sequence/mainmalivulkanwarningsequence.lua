@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainMaliVulkanWarningSequence")
+local var_0_0 = class("MainMaliVulkanWarningSequence")
 
 local function var_0_1()
 	local var_1_0 = SystemInfo.graphicsDeviceName or ""

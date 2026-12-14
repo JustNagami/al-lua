@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2025狮UR活动 EX 幻影冲锋 命中造成眩晕",
 	time = 3,

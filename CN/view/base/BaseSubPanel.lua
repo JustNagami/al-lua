@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BaseSubPanel", import("view.base.BaseSubView"))
+local var_0_0 = class("BaseSubPanel", import("view.base.BaseSubView"))
 local var_0_1 = import("view.util.FuncBuffer")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)

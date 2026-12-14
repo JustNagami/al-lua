@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RedPacketLayer", import("view.base.BaseUI"))
+local var_0_0 = class("RedPacketLayer", import("view.base.BaseUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	if PLATFORM_CODE == PLATFORM_CHT then

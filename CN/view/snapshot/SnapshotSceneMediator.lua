@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SnapshotSceneMediator", import("..base.ContextMediator"))
+local var_0_0 = class("SnapshotSceneMediator", import("..base.ContextMediator"))
 
 function var_0_0.register(arg_1_0)
 	arg_1_0:bind(SnapshotScene.SELECT_CHAR_PANEL, function(arg_2_0)

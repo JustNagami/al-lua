@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.item_data_chat = rawget(pg, "item_data_chat") or setmetatable({
 	__name = "item_data_chat"
 }, confNEO)

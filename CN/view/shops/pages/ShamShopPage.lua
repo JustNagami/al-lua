@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShamShopPage", import(".BaseShopPage"))
+local var_0_0 = class("ShamShopPage", import(".BaseShopPage"))
 
 function var_0_0.GetPaintingCommodityUpdateVoice(arg_1_0)
 	return

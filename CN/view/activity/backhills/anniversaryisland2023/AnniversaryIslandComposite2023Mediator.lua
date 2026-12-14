@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversaryIslandComposite2023Mediator", import("view.base.ContextMediator"))
+local var_0_0 = class("AnniversaryIslandComposite2023Mediator", import("view.base.ContextMediator"))
 
 var_0_0.OPEN_FORMULA = "OPEN_FORMULA"
 var_0_0.OPEN_STOREHOUSE = "AnniversaryIslandComposite2023Mediator:OPEN_STOREHOUSE"

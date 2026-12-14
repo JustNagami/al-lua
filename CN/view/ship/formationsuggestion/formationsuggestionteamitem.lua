@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FormationSuggestionTeamItem", import("view.base.BasePanel"))
+local var_0_0 = class("FormationSuggestionTeamItem", import("view.base.BasePanel"))
 
 var_0_0.ON_HIDE_CARD_ITEM = "FormationSuggestionTeamItem:ON_HIDE_CARD_ITEM"
 var_0_0.ON_REFRESH_CARD_ITEM = "FormationSuggestionTeamItem:ON_REFRESH_CARD_ITEM"

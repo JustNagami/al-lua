@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dPhotoMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("Dorm3dPhotoMediator", import("view.base.ContextMediator"))
 
 var_0_0.SHARE_PANEL = "Dorm3dPhotoMediator:SHARE_PANEL"
 var_0_0.CAMERA_LIFT_CHANGED = "CAMERA_LIFT_CHANGED"

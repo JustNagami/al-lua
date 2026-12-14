@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TongXinSpringMediator", import("..base.ContextMediator"))
+local var_0_0 = class("TongXinSpringMediator", import("..base.ContextMediator"))
 
 var_0_0.UNLOCK_SLOT = "TongXinSpringMediator:UNLOCK_SLOT"
 var_0_0.OPEN_CHUANWU = "TongXinSpringMediator:Open chuanwu"

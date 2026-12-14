@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MapBuilderEXSP", import(".MapBuilderSPSeriesFull"))
+local var_0_0 = class("MapBuilderEXSP", import(".MapBuilderSPSeriesFull"))
 
 function var_0_0.GetType(arg_1_0)
 	return MapBuilder.TYPEEXSP

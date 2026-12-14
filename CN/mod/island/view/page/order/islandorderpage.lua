@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandOrderPage", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandOrderPage", import("...base.IslandBasePage"))
 
 var_0_0.ON_UPDADE = "IslandOrderPage:ON_UPDADE"
 

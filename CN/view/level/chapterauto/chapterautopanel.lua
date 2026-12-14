@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterAutoPanel", import("view.base.BaseSubView"))
+local var_0_0 = class("ChapterAutoPanel", import("view.base.BaseSubView"))
 
 var_0_0.TIP_KEY = "CHAPTER_AUTO_HELP_TIP"
 

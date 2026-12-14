@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FormationSuggestionScene", import("view.base.BaseUI"))
+local var_0_0 = class("FormationSuggestionScene", import("view.base.BaseUI"))
 
 var_0_0.OPEN_SHIP_INFO = "FormationSuggestionScene::OPEN_SHIP_INFO"
 var_0_0.SUGGESTION_TYPE = {

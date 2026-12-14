@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SixthAnniversaryJPDarkScene", import("view.base.BaseUI"))
+local var_0_0 = class("SixthAnniversaryJPDarkScene", import("view.base.BaseUI"))
 
 var_0_0.STATUS_LOCK = 1
 var_0_0.STATUS_FOG = 2

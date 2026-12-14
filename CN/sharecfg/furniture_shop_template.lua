@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.furniture_shop_template = rawget(pg, "furniture_shop_template") or setmetatable({
 	__name = "furniture_shop_template"
 }, confNEO)

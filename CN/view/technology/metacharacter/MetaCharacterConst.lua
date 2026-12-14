@@ -1,4 +1,4 @@
-﻿MetaCharacterConst = {}
+MetaCharacterConst = {}
 
 local var_0_0 = MetaCharacterConst
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardFurniturePage", import(".BackYardShopBasePage"))
+local var_0_0 = class("BackYardFurniturePage", import(".BackYardShopBasePage"))
 local var_0_1 = Furniture.INDEX_TO_SHOP_TYPE
 
 table.insert(var_0_1, 1, {})

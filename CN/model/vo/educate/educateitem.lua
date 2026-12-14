@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateItem", import("model.vo.BaseVO"))
+local var_0_0 = class("EducateItem", import("model.vo.BaseVO"))
 
 var_0_0.TYPE_BOOK = 1
 var_0_0.TYPE_MUSICAL = 2

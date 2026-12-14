@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ObjectTreasureN", import("view.miniGame.gameView.RyzaMiniGame.object.ObjectBreakable"))
+local var_0_0 = class("ObjectTreasureN", import("view.miniGame.gameView.RyzaMiniGame.object.ObjectBreakable"))
 
 function var_0_0.InitRegister(arg_1_0, arg_1_1)
 	var_0_0.super.InitRegister(arg_1_0, arg_1_1)

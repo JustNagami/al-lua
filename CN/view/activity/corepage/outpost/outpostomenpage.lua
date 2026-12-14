@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OutPostOmenPage", import("view.activity.CorePage.CoreLoginTemplatePage"))
+local var_0_0 = class("OutPostOmenPage", import("view.activity.CorePage.CoreLoginTemplatePage"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.bg = arg_1_0._tf:Find("bg")

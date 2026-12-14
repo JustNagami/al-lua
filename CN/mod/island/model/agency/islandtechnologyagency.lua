@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTechnologyAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandTechnologyAgency", import(".IslandBaseAgency"))
 
 var_0_0.PLACE_ID = 702
 

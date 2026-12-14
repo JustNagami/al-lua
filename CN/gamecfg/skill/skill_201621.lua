@@ -1,4 +1,4 @@
-﻿return {
+return {
 	focus_duration = 1,
 	name = "2025约战联动 角色支援 时崎狂三",
 	cd = 0,

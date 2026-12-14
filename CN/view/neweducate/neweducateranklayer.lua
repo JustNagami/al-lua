@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateRankLayer", import("view.newEducate.base.NewEducateBaseUI"))
+local var_0_0 = class("NewEducateRankLayer", import("view.newEducate.base.NewEducateBaseUI"))
 
 var_0_0.TYPE = {
 	ATTR = PowerRank.TYPE_TB_ATTR_SUM,

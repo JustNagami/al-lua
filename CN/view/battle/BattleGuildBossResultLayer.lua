@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BattleGuildBossResultLayer", import(".BattleResultLayer"))
+local var_0_0 = class("BattleGuildBossResultLayer", import(".BattleResultLayer"))
 
 function var_0_0.showRightBottomPanel(arg_1_0)
 	var_0_0.super.showRightBottomPanel(arg_1_0)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BillboardProxy", import(".NetProxy"))
+local var_0_0 = class("BillboardProxy", import(".NetProxy"))
 
 var_0_0.FETCH_LIST_DONE = "BillboardProxy:FETCH_LIST_DONE"
 var_0_0.NONTIMER = {}

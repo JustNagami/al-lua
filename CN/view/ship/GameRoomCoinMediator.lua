@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GameRoomCoinMediator", import("..base.ContextMediator"))
+local var_0_0 = class("GameRoomCoinMediator", import("..base.ContextMediator"))
 
 var_0_0.CHANGE_VISIBLE = "GameRoomCoinMediator:CHANGE_VISIBLE"
 var_0_0.CHANGE_COIN_NUM = "GameRoomCoinMediator:CHANGE COIN COUNT"

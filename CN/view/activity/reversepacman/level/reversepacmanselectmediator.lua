@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanSelectMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("ReversePacmanSelectMediator", import("view.base.ContextMediator"))
 
 var_0_0.GO_SCENE = "ReversePacmanSelectMediator.GO_SCENE"
 

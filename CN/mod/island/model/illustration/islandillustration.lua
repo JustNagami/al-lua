@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandIllustration", import("model.vo.BaseVO"))
+local var_0_0 = class("IslandIllustration", import("model.vo.BaseVO"))
 
 var_0_0.TYPES = {
 	ITEM = 3,

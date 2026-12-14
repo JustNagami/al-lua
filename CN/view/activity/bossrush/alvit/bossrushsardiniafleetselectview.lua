@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushSardiniaFleetSelectView", import("view.activity.BossRush.BossRushFleetSelectView"))
+local var_0_0 = class("BossRushSardiniaFleetSelectView", import("view.activity.BossRush.BossRushFleetSelectView"))
 
 function var_0_0.GetTextColor(arg_1_0)
 	return Color.NewHex("FFFFFF"), Color.NewHex("939494")

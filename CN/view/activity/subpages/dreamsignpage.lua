@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DreamSignPage", import("view.base.BaseActivityPage"))
+local var_0_0 = class("DreamSignPage", import("view.base.BaseActivityPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.lockNamed = PLATFORM_CODE == PLATFORM_CH and LOCK_NAMED

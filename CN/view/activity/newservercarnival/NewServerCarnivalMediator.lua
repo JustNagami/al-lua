@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewServerCarnivalMediator", import("...base.ContextMediator"))
+local var_0_0 = class("NewServerCarnivalMediator", import("...base.ContextMediator"))
 
 var_0_0.TASK_GO = "NewServerCarnivalMediator.TASK_GO"
 var_0_0.TASK_SUBMIT = "NewServerCarnivalMediator.TASK_SUBMIT"

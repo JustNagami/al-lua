@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"让我们打开<color=#ff7d36>任务日志</color>",
 	"领取<color=#ff7d36>任务奖励</color>"
 }

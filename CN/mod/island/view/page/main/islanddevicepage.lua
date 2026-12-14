@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandDevicePage", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandDevicePage", import("...base.IslandBasePage"))
 
 var_0_0.SPECIAL_BTN = {
 	order = "IslandDeviceOrderBtn",

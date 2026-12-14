@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandHistoryPage")
+local var_0_0 = class("IslandHistoryPage")
 local var_0_1 = 8
 local var_0_2 = {
 	{

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateScheduleFilterLayer", import(".base.EducateBaseUI"))
+local var_0_0 = class("EducateScheduleFilterLayer", import(".base.EducateBaseUI"))
 
 local function var_0_1(arg_1_0)
 	local var_1_0 = Clone(arg_1_0)

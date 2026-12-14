@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	Points = {
 		{
 			x = -173.3788,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSMapObject", import("...BaseEntity"))
+local var_0_0 = class("WSMapObject", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	modelType = "number",

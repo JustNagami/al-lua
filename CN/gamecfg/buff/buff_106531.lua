@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "随机调酒",
 	time = 1,

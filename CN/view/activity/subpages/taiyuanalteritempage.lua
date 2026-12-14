@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TaiyuanAlterItemPage", import(".TemplatePage.SkinTemplatePage"))
+local var_0_0 = class("TaiyuanAlterItemPage", import(".TemplatePage.SkinTemplatePage"))
 
 function var_0_0.UpdateTask(arg_1_0, arg_1_1, arg_1_2)
 	local var_1_0 = arg_1_1 + 1

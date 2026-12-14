@@ -1,1 +1,1 @@
-﻿return (class("YidaliV3FrameRePage", import(".TemplatePage.FrameReTemplatePage")))
+return (class("YidaliV3FrameRePage", import(".TemplatePage.FrameReTemplatePage")))

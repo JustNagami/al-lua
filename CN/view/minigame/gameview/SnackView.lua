@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SnackView", import("..BaseMiniGameView"))
+local var_0_0 = class("SnackView", import("..BaseMiniGameView"))
 
 var_0_0.States_Before = 0
 var_0_0.States_Memory = 1

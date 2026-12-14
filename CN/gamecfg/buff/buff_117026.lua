@@ -1,4 +1,4 @@
-﻿return {
+return {
 	desc_get = "",
 	name = "",
 	time = 5.1,

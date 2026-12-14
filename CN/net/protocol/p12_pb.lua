@@ -1,4 +1,4 @@
-﻿local var_0_0 = require("protobuf")
+local var_0_0 = require("protobuf")
 local var_0_1 = require("Net.Protocol.common_pb")
 
 module("p12_pb", package.seeall)

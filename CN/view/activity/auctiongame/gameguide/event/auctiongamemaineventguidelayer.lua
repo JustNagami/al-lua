@@ -1,4 +1,4 @@
-﻿AuctionGameMainEventLayer = import("view.activity.AuctionGame.game.event.AuctionGameMainEventLayer")
+AuctionGameMainEventLayer = import("view.activity.AuctionGame.game.event.AuctionGameMainEventLayer")
 
 local var_0_0 = class("AuctionGameMainEventGuideLayer", AuctionGameMainEventLayer)
 

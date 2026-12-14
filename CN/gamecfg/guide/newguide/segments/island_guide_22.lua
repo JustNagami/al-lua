@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "ISLAND_GUIDE_22",
 	events = {
 		{

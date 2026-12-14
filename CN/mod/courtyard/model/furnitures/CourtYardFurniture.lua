@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardFurniture", import("..map.CourtYardDepthItem"))
+local var_0_0 = class("CourtYardFurniture", import("..map.CourtYardDepthItem"))
 
 var_0_0.STATE_IDLE = 1
 var_0_0.STATE_DRAG = 2

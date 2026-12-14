@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024鲁梅活动 移出屏幕然后清除该单位",
 	time = 0.5,

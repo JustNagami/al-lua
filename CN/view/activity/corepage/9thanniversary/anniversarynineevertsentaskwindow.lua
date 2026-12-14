@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversaryNineEvertsenTaskWindow", import("view.activity.CorePage.OutPost.OutPostOmenTaskWindow"))
+local var_0_0 = class("AnniversaryNineEvertsenTaskWindow", import("view.activity.CorePage.OutPost.OutPostOmenTaskWindow"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "AnniversaryNineEvertsenTaskWindow"

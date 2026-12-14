@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ObjectTreasureR", import("view.miniGame.gameView.RyzaMiniGame.object.TargetObject"))
+local var_0_0 = class("ObjectTreasureR", import("view.miniGame.gameView.RyzaMiniGame.object.TargetObject"))
 
 function var_0_0.FirePassability(arg_1_0)
 	return 2

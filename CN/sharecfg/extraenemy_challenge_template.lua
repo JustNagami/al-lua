@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.extraenemy_challenge_template = rawget(pg, "extraenemy_challenge_template") or setmetatable({
 	__name = "extraenemy_challenge_template"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BagProxy", import(".NetProxy"))
+local var_0_0 = class("BagProxy", import(".NetProxy"))
 
 var_0_0.ITEM_UPDATED = "item updated"
 

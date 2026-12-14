@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Msgbox4LinkCollectGuide", import(".MsgboxSubPanel"))
+local var_0_0 = class("Msgbox4LinkCollectGuide", import(".MsgboxSubPanel"))
 
 var_0_0.SHOW_TYPE_NORMAL = 1
 var_0_0.SHOW_TYPE_LIMIT = 2

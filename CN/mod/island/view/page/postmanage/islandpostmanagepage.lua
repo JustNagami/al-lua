@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandPostManagePage", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandPostManagePage", import("...base.IslandBasePage"))
 
 var_0_0.PAGE_PROD = "prod"
 var_0_0.PAGE_REST = "rest"

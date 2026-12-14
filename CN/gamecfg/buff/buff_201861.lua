@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "2026本宁顿活动 好人理查德 瞬移回中场",
 	init_effect = "",

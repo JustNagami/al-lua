@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGameMainSettlementScene", import("view.base.BaseUI"))
+local var_0_0 = class("AuctionGameMainSettlementScene", import("view.base.BaseUI"))
 
 var_0_0.REVEAL_ITEM = "AuctionGameMainSettlementScene::REVEAL_ITEM"
 var_0_0.REVEAL_OVER = "AuctionGameMainSettlementScene::REVEAL_OVER"

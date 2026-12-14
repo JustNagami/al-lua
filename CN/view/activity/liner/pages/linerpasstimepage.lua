@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LinerPassTimePage", import("view.base.BaseSubView"))
+local var_0_0 = class("LinerPassTimePage", import("view.base.BaseSubView"))
 
 var_0_0.ANIM_TIME = 0.75
 var_0_0.DELAY_TIME = 0.5

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 1012911,
 	name = "六驱精锐·{namecode:12} +",
 	uiEffect = "",

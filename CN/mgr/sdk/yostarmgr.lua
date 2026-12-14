@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 local var_0_1 = YoStarSDKMgr.inst
 
 var_0_0.YOSTAR_SDK_INITED = false

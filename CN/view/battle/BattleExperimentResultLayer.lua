@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BattleExperimentResultLayer", import(".BattleContributionResultLayer"))
+local var_0_0 = class("BattleExperimentResultLayer", import(".BattleContributionResultLayer"))
 
 function var_0_0.setPoint(arg_1_0)
 	arg_1_0._contributionPoint = 0

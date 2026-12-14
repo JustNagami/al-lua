@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ClassMediator", import("...base.ContextMediator"))
+local var_0_0 = class("ClassMediator", import("...base.ContextMediator"))
 
 var_0_0.UPGRADE_FIELD = "ClassMediator:UPGRADE_FIELD"
 

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201153,
 	name = "2024tolove联动 EX 随机组合",
 	cd = 0,

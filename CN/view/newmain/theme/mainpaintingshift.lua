@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainPaintingShift")
+local var_0_0 = class("MainPaintingShift")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0.meshImageShift = Vector3(arg_1_1[1], arg_1_1[2], 0) + (arg_1_2 or Vector3.zero)

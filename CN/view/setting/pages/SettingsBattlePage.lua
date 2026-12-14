@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsBattlePage", import("...base.BaseSubView"))
+local var_0_0 = class("SettingsBattlePage", import("...base.BaseSubView"))
 local var_0_1 = "joystick_anchorX"
 local var_0_2 = "joystick_anchorY"
 local var_0_3 = "skill_1_anchorX"

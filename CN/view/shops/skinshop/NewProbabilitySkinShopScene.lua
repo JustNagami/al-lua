@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewProbabilitySkinShopScene", import(".NewSkinShopScene"))
+local var_0_0 = class("NewProbabilitySkinShopScene", import(".NewSkinShopScene"))
 
 function var_0_0.ResUISettings(arg_1_0)
 	return false

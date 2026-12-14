@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateBaseUI", import("view.base.BaseUI"))
+local var_0_0 = class("EducateBaseUI", import("view.base.BaseUI"))
 
 var_0_0.EDUCATE_GO_SCENE = "EDUCATE_GO_SCENE"
 var_0_0.EDUCATE_CHANGE_SCENE = "EDUCATE_CHANGE_SCENE"

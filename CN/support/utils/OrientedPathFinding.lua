@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OrientedPathFinding", PathFinding)
+local var_0_0 = class("OrientedPathFinding", PathFinding)
 
 OrientedPathFinding = var_0_0
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandPerformancePerformer", import("view.base.BaseEventLogic"))
+local var_0_0 = class("IslandPerformancePerformer", import("view.base.BaseEventLogic"))
 
 var_0_0.START_PERFORMANCE = "IslandPerformancePerformer:START_PERFORMANCE"
 var_0_0.END_PERFORMANCE = "IslandPerformancePerformer:END_PERFORMANCE"

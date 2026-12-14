@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.battle_attribute_range = rawget(pg, "battle_attribute_range") or setmetatable({
 	__name = "battle_attribute_range"
 }, confNEO)

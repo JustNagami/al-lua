@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewBackYardShopMediator", import("...base.ContextMediator"))
+local var_0_0 = class("NewBackYardShopMediator", import("...base.ContextMediator"))
 
 var_0_0.ON_SHOPPING = "NewBackYardShopMediator:ON_SHOPPING"
 var_0_0.ON_CHARGE = "NewBackYardShopMediator:ON_CHARGE"

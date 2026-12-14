@@ -1,1 +1,1 @@
-﻿return (class("YunXianMainRePage", import(".TemplatePage.PreviewTemplatePage")))
+return (class("YunXianMainRePage", import(".TemplatePage.PreviewTemplatePage")))

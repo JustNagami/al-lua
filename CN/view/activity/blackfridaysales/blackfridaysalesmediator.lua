@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BlackFridaySalesMediator", import("...base.ContextMediator"))
+local var_0_0 = class("BlackFridaySalesMediator", import("...base.ContextMediator"))
 
 var_0_0.TASK_GO = "BlackFridaySalesMediator.TASK_GO"
 var_0_0.TASK_SUBMIT = "BlackFridaySalesMediator.TASK_SUBMIT"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BoatAdGameVo")
+local var_0_0 = class("BoatAdGameVo")
 
 var_0_0.game_id = nil
 var_0_0.hub_id = nil

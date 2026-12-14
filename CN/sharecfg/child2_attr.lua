@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.child2_attr = rawget(pg, "child2_attr") or setmetatable({
 	__name = "child2_attr"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MilitaryExerciseScene", import("..base.BaseUI"))
+local var_0_0 = class("MilitaryExerciseScene", import("..base.BaseUI"))
 
 var_0_0.TYPE_SHOP = 1
 

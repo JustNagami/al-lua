@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Fushun3GameView", import("..BaseMiniGameView"))
+local var_0_0 = class("Fushun3GameView", import("..BaseMiniGameView"))
 local var_0_1 = "event:/ui/ddldaoshu2"
 local var_0_2 = "fushun_game3_tip"
 local var_0_3 = "event:/ui/taosheng"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RawFurnitureData")
+local var_0_0 = class("RawFurnitureData")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.config = pg.furniture_data_template[arg_1_1.configId]

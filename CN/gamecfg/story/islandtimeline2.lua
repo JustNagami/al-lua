@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "ISLANDTIMELINE2",
 	mode = 10,
 	map = {},

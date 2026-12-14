@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandRankCard")
+local var_0_0 = class("IslandRankCard")
 
 var_0_0.TYPE_SELF = 1
 var_0_0.TYPE_OTHER = 2

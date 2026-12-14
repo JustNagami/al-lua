@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandWayPoint")
+local var_0_0 = class("IslandWayPoint")
 
 var_0_0.ACTION_TYPE_CHATBUBBLE = 1
 var_0_0.ACTION_TYPE_ANIM = 2

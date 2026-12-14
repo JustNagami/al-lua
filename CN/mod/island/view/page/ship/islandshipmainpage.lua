@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandShipMainPage", import(".IslandBaseShipDisplayPage"))
+local var_0_0 = class("IslandShipMainPage", import(".IslandBaseShipDisplayPage"))
 
 var_0_0.OPEN_PAGE = "IslandShipMainPage:OPEN_PAGE"
 var_0_0.SELECT_SHIP = "IslandShipMainPage:SELECT_SHIP"

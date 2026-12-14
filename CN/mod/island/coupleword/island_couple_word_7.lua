@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 50205,
 		say = "哼哼~这次可是我赢了呢！快叫姐姐~"

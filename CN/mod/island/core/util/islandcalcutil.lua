@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCalcUtil")
+local var_0_0 = class("IslandCalcUtil")
 
 function var_0_0.SignedAngle(arg_1_0, arg_1_1)
 	local var_1_0 = Vector2.Angle(arg_1_0, arg_1_1)

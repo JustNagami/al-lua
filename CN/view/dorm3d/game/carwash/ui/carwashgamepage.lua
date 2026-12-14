@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CarWashGamePage", import("view.dorm3d.Game.Dorm3dGameBaseSubView"))
+local var_0_0 = class("CarWashGamePage", import("view.dorm3d.Game.Dorm3dGameBaseSubView"))
 
 var_0_0.GUN_COUNT = 3
 

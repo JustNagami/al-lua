@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 2059001,
 	stages = {
 		{

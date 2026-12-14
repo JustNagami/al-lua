@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMapFleet", import(".WorldBaseFleet"))
+local var_0_0 = class("WorldMapFleet", import(".WorldBaseFleet"))
 
 var_0_0.Fields = {
 	lossFlag = "number",

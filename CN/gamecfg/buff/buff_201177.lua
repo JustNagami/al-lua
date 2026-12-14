@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2024大凤meta 领域",
 	init_effect = "",

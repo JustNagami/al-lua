@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewPlayerMediator", import("..base.ContextMediator"))
+local var_0_0 = class("NewPlayerMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_CREATE = "NewPlayerMediator:ON_CREATE"
 var_0_0.ON_SKILLINFO = "NewPlayerMediator:ON_SKILLINFO"

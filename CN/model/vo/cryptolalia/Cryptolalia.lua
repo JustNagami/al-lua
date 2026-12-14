@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Cryptolalia", import("model.vo.BaseVO"))
+local var_0_0 = class("Cryptolalia", import("model.vo.BaseVO"))
 
 var_0_0.STATE_LOCK = 1
 var_0_0.STATE_DOWNLOADABLE = 2

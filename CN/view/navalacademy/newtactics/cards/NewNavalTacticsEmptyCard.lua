@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewNavalTacticsEmptyCard", import(".NewNavalTacticsBaseCard"))
+local var_0_0 = class("NewNavalTacticsEmptyCard", import(".NewNavalTacticsBaseCard"))
 
 function var_0_0.OnInit(arg_1_0)
 	onButton(arg_1_0, arg_1_0._tf, function()

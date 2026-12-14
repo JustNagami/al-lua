@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTechTreePanel", import("view.base.BaseSubView"))
+local var_0_0 = class("IslandTechTreePanel", import("view.base.BaseSubView"))
 
 var_0_0.VIEW_PADDING = 200
 var_0_0.ELEMENT_SIZE = {

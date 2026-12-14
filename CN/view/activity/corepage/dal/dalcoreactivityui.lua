@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DALCoreActivityUI", import("view.activity.CorePage.SailingShip3.SailingShip3CoreActivityUI"))
+local var_0_0 = class("DALCoreActivityUI", import("view.activity.CorePage.SailingShip3.SailingShip3CoreActivityUI"))
 
 var_0_0.finishtime = 50245
 

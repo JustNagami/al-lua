@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201828,
 	name = "2026本宁顿活动 EX困难 两侧场地",
 	cd = 0,

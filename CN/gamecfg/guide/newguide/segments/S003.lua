@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"先把角色<color=#ffde38>锁定</color>起来吧",
 	"让我们返回主界面"
 }

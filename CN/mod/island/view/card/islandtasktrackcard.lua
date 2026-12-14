@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTaskTrackCard")
+local var_0_0 = class("IslandTaskTrackCard")
 
 var_0_0.TYPES = {
 	OTHER = 2,

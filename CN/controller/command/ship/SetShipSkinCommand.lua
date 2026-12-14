@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SetShipSkinCommand", pm.SimpleCommand)
+local var_0_0 = class("SetShipSkinCommand", pm.SimpleCommand)
 
 var_0_0.SKIN_UPDATED = "skin updated"
 

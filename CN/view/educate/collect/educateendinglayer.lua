@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateEndingLayer", import(".EducateCollectLayerTemplate"))
+local var_0_0 = class("EducateEndingLayer", import(".EducateCollectLayerTemplate"))
 local var_0_1 = {
 	frame_1 = "frame1",
 	frame_5 = "frame3",

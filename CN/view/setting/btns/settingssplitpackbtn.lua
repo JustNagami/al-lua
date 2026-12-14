@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsSplitPackBtn")
+local var_0_0 = class("SettingsSplitPackBtn")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	pg.DelegateInfo.New(arg_1_0)

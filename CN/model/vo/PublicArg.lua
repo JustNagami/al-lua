@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PublicArg")
+local var_0_0 = class("PublicArg")
 
 var_0_0.TypePlayerName = 1
 var_0_0.TypeShipId = 2

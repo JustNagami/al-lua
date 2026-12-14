@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewSettingsMediator", import("..base.ContextMediator"))
+local var_0_0 = class("NewSettingsMediator", import("..base.ContextMediator"))
 
 var_0_0.SHOW_DESC = "NewSettingsMediator:SHOW_DESC"
 var_0_0.ON_LOGOUT = "NewSettingsMediator:ON_LOGOUT"

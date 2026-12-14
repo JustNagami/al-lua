@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardDecorationThemePage", import(".BackYardDecorationBasePage"))
+local var_0_0 = class("BackYardDecorationThemePage", import(".BackYardDecorationBasePage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "BackYardDecorationThemePage"

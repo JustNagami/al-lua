@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BuildShipDetailMediator", import("...base.ContextMediator"))
+local var_0_0 = class("BuildShipDetailMediator", import("...base.ContextMediator"))
 
 var_0_0.ON_QUICK = "BuildShipDetailMediator.ON_QUICK"
 var_0_0.LAUNCH_ALL = "BuildShipDetailMediator.LAUNCH_ALL"

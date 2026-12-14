@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CompensateProxy", import(".NetProxy"))
+local var_0_0 = class("CompensateProxy", import(".NetProxy"))
 
 var_0_0.Compensate_Remove = "CompensateProxy Compensate_Remove"
 var_0_0.All_Compensate_Remove = "CompensateProxy All_Compensate_Remove"

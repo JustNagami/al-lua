@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerInputManager")
+local var_0_0 = class("PlayerInputManager")
 local var_0_1 = require("Framework.toLua.UnityEngine.Vector3")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)

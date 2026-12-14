@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LinerMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("LinerMediator", import("view.base.ContextMediator"))
 
 var_0_0.GO_SCENE = "LinerMediator.GO_SCENE"
 var_0_0.GO_SUBLAYER = "LinerMediator.GO_SUBLAYER"

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "DORM3DVIDEO1202",
 	mode = 2,
 	shipGroup = 30707,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsRandomFlagShipAndSkinPanel", import(".SettingsBasePanel"))
+local var_0_0 = class("SettingsRandomFlagShipAndSkinPanel", import(".SettingsBasePanel"))
 
 var_0_0.EVT_UPDTAE = "SettingsRandomFlagShipAndSkinPanel:EVT_UPDTAE"
 var_0_0.SHIP_FREQUENTLYUSED = 1

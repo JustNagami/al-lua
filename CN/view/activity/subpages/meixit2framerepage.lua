@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MeixiT2FrameRePage", import(".TemplatePage.NewFrameTemplatePage"))
+local var_0_0 = class("MeixiT2FrameRePage", import(".TemplatePage.NewFrameTemplatePage"))
 
 function var_0_0.OnFirstFlush(arg_1_0)
 	var_0_0.super.OnFirstFlush(arg_1_0)

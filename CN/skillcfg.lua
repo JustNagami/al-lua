@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 
 pg.skillCfg = setmetatable({}, {
 	__index = function(arg_1_0, arg_1_1)

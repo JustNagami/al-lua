@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BlackSunOmenTaskWindow", import("view.activity.CorePage.ShadowCity.ShadowCityOmenTaskWindow"))
+local var_0_0 = class("BlackSunOmenTaskWindow", import("view.activity.CorePage.ShadowCity.ShadowCityOmenTaskWindow"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "BlackSunOmenTaskWindow"

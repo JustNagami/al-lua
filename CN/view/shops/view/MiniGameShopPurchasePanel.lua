@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MiniGameShopPurchasePanel", import(".GuildShopPurchasePanel"))
+local var_0_0 = class("MiniGameShopPurchasePanel", import(".GuildShopPurchasePanel"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "MiniGameShopPurchaseMsgUI"

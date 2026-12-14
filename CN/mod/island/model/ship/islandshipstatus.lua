@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandShipStatus", import("model.vo.BaseVO"))
+local var_0_0 = class("IslandShipStatus", import("model.vo.BaseVO"))
 
 var_0_0.COLOR_NULL = 0
 var_0_0.COLOR_RED = 1

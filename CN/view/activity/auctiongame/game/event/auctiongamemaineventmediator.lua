@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGameMainEventMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("AuctionGameMainEventMediator", import("view.base.ContextMediator"))
 
 var_0_0.EVENT_SELECTED_ID = "AuctionGameMainEventMediator::EVENT_SELECTED_ID"
 

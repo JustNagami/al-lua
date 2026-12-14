@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldInPictureMediator", import("...base.ContextMediator"))
+local var_0_0 = class("WorldInPictureMediator", import("...base.ContextMediator"))
 
 var_0_0.ON_TRAVEL = "WorldInPictureMediator:ON_TRAVEL"
 var_0_0.ON_DRAW = "WorldInPictureMediator:ON_DRAW"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LotteryLayer", import("..base.BaseUI"))
+local var_0_0 = class("LotteryLayer", import("..base.BaseUI"))
 local var_0_1 = pg.activity_random_award_template
 local var_0_2 = true
 

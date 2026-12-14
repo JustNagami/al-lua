@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanRoleControl")
+local var_0_0 = class("ReversePacmanRoleControl")
 local var_0_1 = 0.12
 local var_0_2 = 0.05
 local var_0_3 = 1

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("InstagramMediator", import("...base.ContextMediator"))
+local var_0_0 = class("InstagramMediator", import("...base.ContextMediator"))
 
 var_0_0.ON_LIKE = "InstagramMediator:ON_LIKE"
 var_0_0.ON_SHARE = "InstagramMediator:ON_SHARE"

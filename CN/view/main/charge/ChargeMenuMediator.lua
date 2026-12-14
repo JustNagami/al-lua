@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChargeMenuMediator", import("...base.ContextMediator"))
+local var_0_0 = class("ChargeMenuMediator", import("...base.ContextMediator"))
 
 var_0_0.GO_SKIN_SHOP = "ChargeMenuMediator:GO_SKIN_SHOP"
 var_0_0.GO_SUPPLY_SHOP = "ChargeMenuMediator:GO_SUPPLY_SHOP"

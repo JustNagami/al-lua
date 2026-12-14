@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OtherWorldTempleAward")
+local var_0_0 = class("OtherWorldTempleAward")
 local var_0_1 = "other_world_temple_award_last"
 local var_0_2 = "other_world_temple_award_title_1"
 local var_0_3 = "other_world_temple_award_title_2"

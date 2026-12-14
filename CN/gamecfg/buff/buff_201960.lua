@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026信标BOSS 可怖meta 监听耐久转阶段",
 	init_effect = "",

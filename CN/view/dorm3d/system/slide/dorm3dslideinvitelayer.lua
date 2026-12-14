@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dSlideInviteLayer", import("view.dorm3d.Dorm3dInviteLayer"))
+local var_0_0 = class("Dorm3dSlideInviteLayer", import("view.dorm3d.Dorm3dInviteLayer"))
 
 function var_0_0.init(arg_1_0)
 	var_0_0.super.init(arg_1_0)

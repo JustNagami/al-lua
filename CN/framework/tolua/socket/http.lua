@@ -1,4 +1,4 @@
-﻿local var_0_0 = require("socket")
+local var_0_0 = require("socket")
 local var_0_1 = require("socket.url")
 local var_0_2 = require("ltn12")
 local var_0_3 = require("mime")

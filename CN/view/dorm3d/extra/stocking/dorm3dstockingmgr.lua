@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dStockingMgr", import("view.dorm3d.Extra.BaseExtraSystem"))
+local var_0_0 = class("Dorm3dStockingMgr", import("view.dorm3d.Extra.BaseExtraSystem"))
 
 var_0_0.SET_STOCKING_STATUS = "Dorm3dStockingMgr.SET_STOCKING_STATUS"
 var_0_0.EXIT_STOCKING_STATUS = "Dorm3dStockingMgr.EXIT_STOCKING_STATUS"

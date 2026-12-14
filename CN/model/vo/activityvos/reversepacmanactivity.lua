@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanActivity", import(".VirtualBagActivity"))
+local var_0_0 = class("ReversePacmanActivity", import(".VirtualBagActivity"))
 
 var_0_0.KEY_VIRTUAL_ITEM = 1
 var_0_0.KEY_STAGE_DATA = 2

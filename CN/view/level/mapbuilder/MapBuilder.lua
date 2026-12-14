@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MapBuilder", import("view.base.BaseSubView"))
+local var_0_0 = class("MapBuilder", import("view.base.BaseSubView"))
 
 var_0_0.TYPENORMAL = 1
 var_0_0.TYPEESCORT = 2

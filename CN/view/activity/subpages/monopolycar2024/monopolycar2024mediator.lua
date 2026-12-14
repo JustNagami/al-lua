@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MonopolyCar2024Mediator", import("view.base.ContextMediator"))
+local var_0_0 = class("MonopolyCar2024Mediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_START = "MonopolyCar2024Mediator:ON_START"
 var_0_0.ON_MOVE = "MonopolyCar2024Mediator:ON_MOVE"

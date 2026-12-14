@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.mail_storeroom = rawget(pg, "mail_storeroom") or setmetatable({
 	__name = "mail_storeroom"
 }, confNEO)

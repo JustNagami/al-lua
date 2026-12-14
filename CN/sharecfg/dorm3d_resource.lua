@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.dorm3d_resource = rawget(pg, "dorm3d_resource") or setmetatable({
 	__name = "dorm3d_resource"
 }, confNEO)

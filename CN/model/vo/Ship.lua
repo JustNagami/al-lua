@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Ship", import(".BaseVO"))
+local var_0_0 = class("Ship", import(".BaseVO"))
 
 var_0_0.ENERGY_MID = 40
 var_0_0.ENERGY_LOW = 0

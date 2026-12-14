@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MetaShopPage", import(".ActivitySelectableShopPage"))
+local var_0_0 = class("MetaShopPage", import(".ActivitySelectableShopPage"))
 
 function var_0_0.ResId2ItemId(arg_1_0, arg_1_1)
 	return arg_1_1

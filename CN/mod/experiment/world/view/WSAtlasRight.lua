@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSAtlasRight", import("...BaseEntity"))
+local var_0_0 = class("WSAtlasRight", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	isDisplay = "boolean",

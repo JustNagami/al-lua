@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RPSGameLayer", import("..base.BaseUI"))
+local var_0_0 = class("RPSGameLayer", import("..base.BaseUI"))
 local var_0_1 = 600000000
 local var_0_2 = "ui/rpsgameui_atlas"
 local var_0_3 = 75

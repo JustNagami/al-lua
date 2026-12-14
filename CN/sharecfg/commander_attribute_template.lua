@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.commander_attribute_template = rawget(pg, "commander_attribute_template") or setmetatable({
 	__name = "commander_attribute_template"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewSelectSkinLayer", import(".NewSkinAtlasLayer"))
+local var_0_0 = class("NewSelectSkinLayer", import(".NewSkinAtlasLayer"))
 
 var_0_0.MODE_SELECT = 1
 var_0_0.MODE_VIEW = 2

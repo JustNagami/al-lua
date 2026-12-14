@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TaskAwardWindow", import(".PtAwardWindow"))
+local var_0_0 = class("TaskAwardWindow", import(".PtAwardWindow"))
 
 local function var_0_1(arg_1_0)
 	local var_1_0 = _.flatten(arg_1_0.tasklist)

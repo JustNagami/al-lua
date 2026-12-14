@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateScheduleResultMediator", import("view.newEducate.base.NewEducateContextMediator"))
+local var_0_0 = class("NewEducateScheduleResultMediator", import("view.newEducate.base.NewEducateContextMediator"))
 
 function var_0_0.register(arg_1_0)
 	return

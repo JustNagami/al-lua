@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ZhenhaiMuseumPage", import(".TemplatePage.SkinTemplatePage"))
+local var_0_0 = class("ZhenhaiMuseumPage", import(".TemplatePage.SkinTemplatePage"))
 local var_0_1 = 7
 local var_0_2
 

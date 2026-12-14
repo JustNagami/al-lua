@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateUpgradeEntryState", import(".NewEducateStateBase"))
+local var_0_0 = class("NewEducateUpgradeEntryState", import(".NewEducateStateBase"))
 
 function var_0_0.Ctor(arg_1_0)
 	arg_1_0.finishFlag = false

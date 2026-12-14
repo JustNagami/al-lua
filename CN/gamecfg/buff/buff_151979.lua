@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "鱼雷连射失败计数buff",
 	init_effect = "",

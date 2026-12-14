@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityBossSceneTemplate", import("view.base.BaseUI"))
+local var_0_0 = class("ActivityBossSceneTemplate", import("view.base.BaseUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	error("Need Complete")

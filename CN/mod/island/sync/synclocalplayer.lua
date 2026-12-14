@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SyncLocalPlayer")
+local var_0_0 = class("SyncLocalPlayer")
 
 var_0_0.ANIMATOR_LAYER = {
 	0,

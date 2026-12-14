@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Guild", import(".base.BaseGuild"))
+local var_0_0 = class("Guild", import(".base.BaseGuild"))
 local var_0_1 = pg.guild_technology_template
 local var_0_2 = pg.guild_operation_template
 local var_0_3 = true

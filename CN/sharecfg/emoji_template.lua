@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.emoji_template = rawget(pg, "emoji_template") or setmetatable({
 	__name = "emoji_template"
 }, confNEO)

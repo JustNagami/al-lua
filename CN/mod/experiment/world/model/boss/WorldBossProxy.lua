@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldBossProxy", import("....BaseEntity"))
+local var_0_0 = class("WorldBossProxy", import("....BaseEntity"))
 local var_0_1 = "WorldbossFleet"
 local var_0_2 = "WorldbossFleet_for_archives"
 

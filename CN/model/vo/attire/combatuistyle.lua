@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CombatUIStyle", import(".AttireFrame"))
+local var_0_0 = class("CombatUIStyle", import(".AttireFrame"))
 
 function var_0_0.GetIcon(arg_1_0)
 	return "CombatUIStyle/" .. arg_1_0

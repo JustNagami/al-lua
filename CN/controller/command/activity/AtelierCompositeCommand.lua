@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AtelierCompositeCommand", pm.SimpleCommand)
+local var_0_0 = class("AtelierCompositeCommand", pm.SimpleCommand)
 
 function var_0_0.SerialAsyncUnitl(arg_1_0, arg_1_1, arg_1_2)
 	local var_1_0 = 0

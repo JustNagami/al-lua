@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EquipmentProxy", import(".NetProxy"))
+local var_0_0 = class("EquipmentProxy", import(".NetProxy"))
 
 var_0_0.EQUIPMENT_UPDATED = "equipment updated"
 var_0_0.EQUIPMENT_SKIN_UPDATED = "equipment skin updated"

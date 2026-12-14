@@ -1,4 +1,4 @@
-﻿return {
+return {
 	desc_get = "",
 	name = "吸引火力·妙高",
 	init_effect = "",

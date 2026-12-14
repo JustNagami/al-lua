@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.gametip = rawget(pg, "gametip") or setmetatable({
 	__name = "gametip"
 }, confNEO)

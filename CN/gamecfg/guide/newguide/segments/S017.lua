@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"让我们前往<color=#ff7d36>船坞</color>",
 	"选择一名角色，查看她的详细情况",
 	"点击<color=#ff7d36>装备</color>按钮，查看她当前使用的装备",

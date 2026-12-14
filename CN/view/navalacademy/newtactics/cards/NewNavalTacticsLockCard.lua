@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewNavalTacticsLockCard", import(".NewNavalTacticsBaseCard"))
+local var_0_0 = class("NewNavalTacticsLockCard", import(".NewNavalTacticsBaseCard"))
 
 function var_0_0.UnlockCnt2ShopId(arg_1_0, arg_1_1)
 	return ({

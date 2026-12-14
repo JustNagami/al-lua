@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ResolveEquipmentMediator", import("..base.ContextMediator"))
+local var_0_0 = class("ResolveEquipmentMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_RESOLVE = "ResolveEquipmentMediator:ON_RESOLVE"
 

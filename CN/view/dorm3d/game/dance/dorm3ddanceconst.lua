@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dDanceConst")
+local var_0_0 = class("Dorm3dDanceConst")
 
 var_0_0.CUCOLORIS_COUNT = 3
 var_0_0.PHOTO_TIMES = 6

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MusicBeatGamePopUI")
+local var_0_0 = class("MusicBeatGamePopUI")
 local var_0_1 = {
 	"#E59C4B",
 	"#56748D",

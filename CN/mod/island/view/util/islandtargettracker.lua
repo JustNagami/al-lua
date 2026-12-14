@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTargetTracker")
+local var_0_0 = class("IslandTargetTracker")
 local var_0_1 = {
 	200,
 	200

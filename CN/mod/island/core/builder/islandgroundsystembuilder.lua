@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandGroundSystemBuilder", import(".IslandSystemBuilder"))
+local var_0_0 = class("IslandGroundSystemBuilder", import(".IslandSystemBuilder"))
 
 function var_0_0.Load(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0:CreateNode(arg_1_1, function(arg_2_0)

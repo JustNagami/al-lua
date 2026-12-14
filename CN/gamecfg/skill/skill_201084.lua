@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201084,
 	name = "2024天城航母活动D3 赤城meta 灵体召唤",
 	cd = 0,

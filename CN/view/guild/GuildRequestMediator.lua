@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildRequestMediator", import("..base.ContextMediator"))
+local var_0_0 = class("GuildRequestMediator", import("..base.ContextMediator"))
 
 var_0_0.ACCPET = "GuildRequestMediator:ACCPET"
 var_0_0.REJECT = "GuildRequestMediator:REJECT"

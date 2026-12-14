@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025狮UR活动 蔷薇塔 我方效果",
 	init_effect = "",

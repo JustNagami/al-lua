@@ -1,4 +1,4 @@
-﻿local var_0_0 = require("Mgr/Pool/PoolUtil")
+local var_0_0 = require("Mgr/Pool/PoolUtil")
 local var_0_1 = class("PoolSingleton")
 
 function var_0_1.Ctor(arg_1_0, arg_1_1)

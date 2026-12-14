@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Drop", import(".BaseVO"))
+local var_0_0 = class("Drop", import(".BaseVO"))
 
 function var_0_0.__index(arg_1_0, arg_1_1)
 	if arg_1_1 == "desc" then

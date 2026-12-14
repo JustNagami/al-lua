@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipRemouldMediator", import("..base.ContextMediator"))
+local var_0_0 = class("ShipRemouldMediator", import("..base.ContextMediator"))
 
 var_0_0.REMOULD_SHIP = "ShipRemouldMediator:REMOULD_SHIP"
 var_0_0.ON_SELECTE_SHIP = "ShipRemouldMediator:ON_SELECTE_SHIP"

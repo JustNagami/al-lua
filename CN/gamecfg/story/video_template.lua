@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "ACTRUYUE01",
 	label = "dorm3d_VIDEO_CHAT_LABEL",
 	shipGroup = 20220,

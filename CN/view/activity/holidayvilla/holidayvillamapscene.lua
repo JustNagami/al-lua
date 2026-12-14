@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HolidayVillaMapScene", import("view.base.BaseUI"))
+local var_0_0 = class("HolidayVillaMapScene", import("view.base.BaseUI"))
 local var_0_1 = pg.activity_holiday_region
 local var_0_2 = pg.activity_holiday_site
 

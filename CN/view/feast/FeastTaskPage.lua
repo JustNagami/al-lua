@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FeastTaskPage", import("view.base.BaseSubView"))
+local var_0_0 = class("FeastTaskPage", import("view.base.BaseSubView"))
 
 var_0_0.PAGE_PT = 1
 var_0_0.PAGE_TASK = 2

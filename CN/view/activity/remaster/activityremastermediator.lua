@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityRemasterMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("ActivityRemasterMediator", import("view.base.ContextMediator"))
 
 var_0_0.ACTIVE_ACT = "ActivityRemasterMediator.ACTIVE_ACT"
 

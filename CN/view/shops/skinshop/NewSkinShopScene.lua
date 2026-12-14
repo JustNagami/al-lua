@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewSkinShopScene", import("view.base.BaseUI"))
+local var_0_0 = class("NewSkinShopScene", import("view.base.BaseUI"))
 
 var_0_0.MODE_OVERVIEW = 1
 var_0_0.MODE_EXPERIENCE = 2

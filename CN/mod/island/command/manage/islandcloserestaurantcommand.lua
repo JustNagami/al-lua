@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCloseRestaurantCommand", pm.SimpleCommand)
+local var_0_0 = class("IslandCloseRestaurantCommand", pm.SimpleCommand)
 
 var_0_0.CLOSE_RESTAURANT = "IslandCloseRestaurantCommand.CLOSE_RESTAURANT"
 

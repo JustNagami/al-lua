@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewBossExperimentResultGradePage", import("..hpShareActBoss.NewHpShareActBossResultGradePage"))
+local var_0_0 = class("NewBossExperimentResultGradePage", import("..hpShareActBoss.NewHpShareActBossResultGradePage"))
 
 function var_0_0.GetContributionPoint(arg_1_0)
 	return 0

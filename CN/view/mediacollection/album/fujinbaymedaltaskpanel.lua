@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FujinBayMedalTaskPanel", import(".MedalTaskPanel"))
+local var_0_0 = class("FujinBayMedalTaskPanel", import(".MedalTaskPanel"))
 
 function var_0_0.UpdateList(arg_1_0, arg_1_1)
 	arg_1_0.UIlist:make(function(arg_2_0, arg_2_1, arg_2_2)

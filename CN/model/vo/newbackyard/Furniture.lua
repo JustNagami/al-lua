@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Furniture", import("..BaseVO"))
+local var_0_0 = class("Furniture", import("..BaseVO"))
 
 var_0_0.TYPE_WALLPAPER = 1
 var_0_0.TYPE_FURNITURE = 2

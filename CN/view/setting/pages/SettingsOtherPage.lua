@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsOtherPage", import(".SettingsOptionPage"))
+local var_0_0 = class("SettingsOtherPage", import(".SettingsOptionPage"))
 
 function var_0_0.OnClearExchangeCode(arg_1_0)
 	local var_1_0 = arg_1_0:GetPanel(SettingsRedeemPanel)

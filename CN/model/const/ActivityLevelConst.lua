@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityLevelConst")
+local var_0_0 = class("ActivityLevelConst")
 
 function var_0_0.getExtraChapterSocre(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	if not arg_1_3 or arg_1_3:isEnd() then

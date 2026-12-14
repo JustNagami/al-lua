@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201976,
 	name = "2026信标BOSS 可怖meta 终幕审判",
 	cd = 0,

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025白凤UR活动 天原加护-三色蝴蝶",
 	init_effect = "",

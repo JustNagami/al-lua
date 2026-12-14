@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandRoleDelegationData")
+local var_0_0 = class("IslandRoleDelegationData")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0:UpdateData(arg_1_1)

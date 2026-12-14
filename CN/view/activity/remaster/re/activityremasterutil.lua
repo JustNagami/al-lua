@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityRemasterUtil")
+local var_0_0 = class("ActivityRemasterUtil")
 
 function var_0_0.AdapterCoreScene(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	if isa(arg_1_0, BaseActivityPage) then

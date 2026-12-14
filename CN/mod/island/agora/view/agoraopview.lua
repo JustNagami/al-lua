@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AgoraOpView", import("Mod.Island.Core.View.IslandOpView"))
+local var_0_0 = class("AgoraOpView", import("Mod.Island.Core.View.IslandOpView"))
 
 function var_0_0.GetUIName(arg_1_0)
 	return "IslandAgoraOpUI"

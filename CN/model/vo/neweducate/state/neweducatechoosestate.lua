@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateChooseState", import(".NewEducateStateBase"))
+local var_0_0 = class("NewEducateChooseState", import(".NewEducateStateBase"))
 
 var_0_0.TYPE = {
 	ENTRY = 2,

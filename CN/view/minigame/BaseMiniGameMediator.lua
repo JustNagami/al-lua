@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BaseMiniGameMediator", import("..base.ContextMediator"))
+local var_0_0 = class("BaseMiniGameMediator", import("..base.ContextMediator"))
 
 var_0_0.MINI_GAME_SUCCESS = "BaseMiniGameMediator:MINI_GAME_SUCCESS"
 var_0_0.MINI_GAME_FAILURE = "BaseMiniGameMediator:MINI_GAME_FAILURE"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ToLoveCollabMedalView", import("..TemplateMV.MedalCollectionTemplateView"))
+local var_0_0 = class("ToLoveCollabMedalView", import("..TemplateMV.MedalCollectionTemplateView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "ToLoveCollabMedalPage"

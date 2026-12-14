@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2024 匹兹堡活动EX 挑战 支援船被毁",
 	painting = 0,

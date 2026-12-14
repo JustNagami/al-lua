@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DreamlandFullPreviewScene", import(".FullPreviewSceneTemplate"))
+local var_0_0 = class("DreamlandFullPreviewScene", import(".FullPreviewSceneTemplate"))
 
 var_0_0.MINIGAME_ID = 66
 

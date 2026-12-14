@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.NewGuideMgr = singletonClass("NewGuideMgr")
 
 local var_0_0 = pg.NewGuideMgr

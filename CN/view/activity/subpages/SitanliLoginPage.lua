@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SitanliLoginPage", import(".TemplatePage.LoginTemplatePage"))
+local var_0_0 = class("SitanliLoginPage", import(".TemplatePage.LoginTemplatePage"))
 
 function var_0_0.OnDataSetting(arg_1_0)
 	arg_1_0.config = pg.activity_7_day_sign[arg_1_0.activity:getConfig("config_id")]

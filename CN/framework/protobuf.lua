@@ -1,4 +1,4 @@
-﻿require("Framework.protobuf.containers")
+require("Framework.protobuf.containers")
 require("Framework.protobuf.wire_format")
 require("Framework.protobuf.encoder")
 require("Framework.protobuf.decoder")

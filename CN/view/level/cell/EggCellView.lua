@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EggCellView", import(".EnemyCellView"))
+local var_0_0 = class("EggCellView", import(".EnemyCellView"))
 
 function var_0_0.InitEggCellTransform(arg_1_0)
 	arg_1_0.tfIcon = arg_1_0.tf:Find("icon")

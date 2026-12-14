@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCancelAnimationOpView", import(".IslandBaseHudView"))
+local var_0_0 = class("IslandCancelAnimationOpView", import(".IslandBaseHudView"))
 
 function var_0_0.GetUIName(arg_1_0)
 	return "IslandTopHeadHudUI"

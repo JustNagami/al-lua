@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TowerClimbingView")
+local var_0_0 = class("TowerClimbingView")
 
 local function var_0_1(arg_1_0, arg_1_1, arg_1_2)
 	local var_1_0 = GetOrAddComponent(arg_1_0, "EventTriggerListener")

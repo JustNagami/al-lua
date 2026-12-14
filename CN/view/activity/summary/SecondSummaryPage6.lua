@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SecondSummaryPage6", import(".SummaryAnimationPage"))
+local var_0_0 = class("SecondSummaryPage6", import(".SummaryAnimationPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	local var_1_0 = arg_1_0.summaryInfoVO.skinId > 0

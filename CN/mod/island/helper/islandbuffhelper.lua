@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandBuffHelper")
+local var_0_0 = class("IslandBuffHelper")
 
 function var_0_0.GetAllBuffsByType(arg_1_0, arg_1_1)
 	return table.mergeArray(var_0_0.GetShipBuffsByType(arg_1_0, arg_1_1), var_0_0.GetGlobalBuffsByType(arg_1_1))

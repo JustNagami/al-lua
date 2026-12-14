@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateSchedulePerformLayer", import(".base.EducateBaseUI"))
+local var_0_0 = class("EducateSchedulePerformLayer", import(".base.EducateBaseUI"))
 local var_0_1 = {
 	"FFFFFF",
 	"79D3FE",

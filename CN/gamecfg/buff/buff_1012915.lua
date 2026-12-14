@@ -1,4 +1,4 @@
-﻿return {
+return {
 	desc_get = "",
 	name = "六驱精锐·{namecode:12} +",
 	init_effect = "",

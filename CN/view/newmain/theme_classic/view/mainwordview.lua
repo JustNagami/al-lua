@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainWordView", import("...base.MainBaseView"))
+local var_0_0 = class("MainWordView", import("...base.MainBaseView"))
 
 var_0_0.START_ANIMATION = "MainWordView:ON_ANIMATION"
 var_0_0.STOP_ANIMATION = "MainWordView:STOP_ANIMATION"

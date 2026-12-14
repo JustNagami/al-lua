@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MonthCardOutDateTipPanel", import(".MsgboxSubPanel"))
+local var_0_0 = class("MonthCardOutDateTipPanel", import(".MsgboxSubPanel"))
 
 function var_0_0.SetMonthCardEndDateLocal()
 	local var_1_0 = getProxy(PlayerProxy):getRawData()

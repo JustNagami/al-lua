@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderManualProxy", import(".NetProxy"))
+local var_0_0 = class("CommanderManualProxy", import(".NetProxy"))
 
 var_0_0.GET_TASK = 1
 var_0_0.GET_PT_AWARD = 2

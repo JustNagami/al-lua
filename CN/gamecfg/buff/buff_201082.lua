@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024天城航母活动 SP 九尾妖狐召唤自爆船",
 	time = 10,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AttireMediator", import("..base.ContextMediator"))
+local var_0_0 = class("AttireMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_APPLY = "AttireMediator:ON_APPLY"
 var_0_0.ON_UNLOCK = "AttireMediator:ON_UNLOCK"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ObjectRockB", import("view.miniGame.gameView.RyzaMiniGame.object.ObjectBreakable"))
+local var_0_0 = class("ObjectRockB", import("view.miniGame.gameView.RyzaMiniGame.object.ObjectBreakable"))
 
 function var_0_0.FirePassability(arg_1_0)
 	return arg_1_0.isWater and 2 or 1

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MusicFestivalMediator", import("..TemplateMV.BackHillMediatorTemplate"))
+local var_0_0 = class("MusicFestivalMediator", import("..TemplateMV.BackHillMediatorTemplate"))
 
 function var_0_0.listNotificationInterests(arg_1_0)
 	return {

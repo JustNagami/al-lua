@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CookGameChar")
+local var_0_0 = class("CookGameChar")
 local var_0_1 = 20
 local var_0_2 = 3
 

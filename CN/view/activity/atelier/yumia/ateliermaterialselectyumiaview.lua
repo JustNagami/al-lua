@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AtelierMaterialSelectYumiaView", import("view.activity.Atelier.base.AtelierMaterialSelectView"))
+local var_0_0 = class("AtelierMaterialSelectYumiaView", import("view.activity.Atelier.base.AtelierMaterialSelectView"))
 
 function var_0_0.InitCustom(arg_1_0)
 	arg_1_0.item = arg_1_0._tf:Find("left/Icon")

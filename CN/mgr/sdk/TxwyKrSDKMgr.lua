@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 local var_0_1 = TxwyKrSdkMgr.inst
 
 function var_0_0.CheckPretest()

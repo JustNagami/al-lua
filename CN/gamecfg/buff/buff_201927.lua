@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026风帆四期 雾霭回廊 敌方buff",
 	init_effect = "",

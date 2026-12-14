@@ -1,1 +1,1 @@
-﻿return (class("NewPlymouthTecCatchupPage", import(".TemplatePage.TecCatchupTemplatePage")))
+return (class("NewPlymouthTecCatchupPage", import(".TemplatePage.TecCatchupTemplatePage")))

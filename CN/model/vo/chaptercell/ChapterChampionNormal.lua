@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterChampionNormal", import(".LevelCellData"))
+local var_0_0 = class("ChapterChampionNormal", import(".LevelCellData"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.row = arg_1_1.pos.row

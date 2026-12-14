@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.energy_template = rawget(pg, "energy_template") or setmetatable({
 	__name = "energy_template"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandDataConvertor")
+local var_0_0 = class("IslandDataConvertor")
 
 function var_0_0.Island2SceneData(arg_1_0)
 	local var_1_0 = arg_1_0:GetMapId()

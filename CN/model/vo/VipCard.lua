@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VipCard", import(".BaseVO"))
+local var_0_0 = class("VipCard", import(".BaseVO"))
 
 var_0_0.MONTH = 1
 

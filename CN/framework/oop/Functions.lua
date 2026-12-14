@@ -1,4 +1,4 @@
-﻿function printf(arg_1_0, ...)
+function printf(arg_1_0, ...)
 	print(string.format(tostring(arg_1_0), ...))
 end
 

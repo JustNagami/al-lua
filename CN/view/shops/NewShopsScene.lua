@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewShopsScene", import("..base.BaseUI"))
+local var_0_0 = class("NewShopsScene", import("..base.BaseUI"))
 
 var_0_0.CATEGORY_ACTIVITY = 1
 var_0_0.CATEGORY_MONTH = 2

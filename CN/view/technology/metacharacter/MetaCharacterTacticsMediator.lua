@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MetaCharacterTacticsMediator", import("...base.ContextMediator"))
+local var_0_0 = class("MetaCharacterTacticsMediator", import("...base.ContextMediator"))
 
 var_0_0.GO_TASK = "MetaCharacterTacticsMediator:GO_TASK"
 var_0_0.ON_SUBMIT = "MetaCharacterTacticsMediator:ON_SUBMIT"

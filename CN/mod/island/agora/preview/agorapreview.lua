@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AgoraPreview", import("..view.AgoraView"))
+local var_0_0 = class("AgoraPreview", import("..view.AgoraView"))
 
 function var_0_0.OnSceneInited(arg_1_0, arg_1_1)
 	var_0_0.super.OnSceneInited(arg_1_0, arg_1_1)

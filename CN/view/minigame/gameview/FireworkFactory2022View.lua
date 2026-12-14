@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FireworkFactory2022View", import(".FireworkFactoryView"))
+local var_0_0 = class("FireworkFactory2022View", import(".FireworkFactoryView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "FireworkFactory2022UI"

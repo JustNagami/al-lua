@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ExerciseCountRecoverUpCommand", pm.SimpleCommand)
+local var_0_0 = class("ExerciseCountRecoverUpCommand", pm.SimpleCommand)
 
 function var_0_0.execute(arg_1_0, arg_1_1)
 	local function var_1_0()

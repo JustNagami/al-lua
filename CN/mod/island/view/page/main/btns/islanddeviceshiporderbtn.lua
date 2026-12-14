@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandDeviceShipOrderBtn", import(".IslandDeviceBaseBtn"))
+local var_0_0 = class("IslandDeviceShipOrderBtn", import(".IslandDeviceBaseBtn"))
 
 var_0_0.STATES = {
 	RUNNING = 2,

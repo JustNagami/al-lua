@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewGuildResultStatisticsPage", import("..NewBattleResultStatisticsPage"))
+local var_0_0 = class("NewGuildResultStatisticsPage", import("..NewBattleResultStatisticsPage"))
 
 function var_0_0.UpdateGrade(arg_1_0)
 	local var_1_0 = "battlescore/grade_label_clear"

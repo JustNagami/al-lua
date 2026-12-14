@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewYearSnackView", import(".SnackView"))
+local var_0_0 = class("NewYearSnackView", import(".SnackView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "NewYearSnack"

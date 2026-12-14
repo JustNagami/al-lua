@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardDecorationPutCard")
+local var_0_0 = class("BackYardDecorationPutCard")
 local var_0_1 = {
 	"word_furniture",
 	"word_decorate",

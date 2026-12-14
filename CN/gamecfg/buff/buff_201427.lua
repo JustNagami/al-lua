@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 1,
 	name = "2025信标BOSS 江风meta 召唤血影",
 	init_effect = "",

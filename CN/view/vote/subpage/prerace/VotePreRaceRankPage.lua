@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VotePreRaceRankPage", import("....base.BaseSubView"))
+local var_0_0 = class("VotePreRaceRankPage", import("....base.BaseSubView"))
 
 var_0_0.RANK_DISPLAY_COUNT = 15
 

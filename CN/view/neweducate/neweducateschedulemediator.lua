@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateScheduleMediator", import("view.newEducate.base.NewEducateContextMediator"))
+local var_0_0 = class("NewEducateScheduleMediator", import("view.newEducate.base.NewEducateContextMediator"))
 
 var_0_0.ON_SELECTED_PLANS = "NewEducateScheduleMediator.ON_SELECTED_PLANS"
 var_0_0.ON_UPGRADE_PLANS = "NewEducateScheduleMediator.ON_UPGRADE_PLANS"

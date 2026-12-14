@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EquipType")
+local var_0_0 = class("EquipType")
 
 var_0_0.CannonQuZhu = 1
 var_0_0.CannonQingXun = 2

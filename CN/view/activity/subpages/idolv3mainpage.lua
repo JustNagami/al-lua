@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IdolV3MainPage", import(".TemplatePage.PreviewTemplatePage"))
+local var_0_0 = class("IdolV3MainPage", import(".TemplatePage.PreviewTemplatePage"))
 local var_0_1 = {
 	"1",
 	"2",

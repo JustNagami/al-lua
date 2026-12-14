@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0.5,
 	name = "2026风帆四期 EX困难 守护状态解除",
 	init_effect = "",

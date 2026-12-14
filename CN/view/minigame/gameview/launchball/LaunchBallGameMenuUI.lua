@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LaunchBallGameMenuUI")
+local var_0_0 = class("LaunchBallGameMenuUI")
 
 var_0_0.player_item = {
 	{

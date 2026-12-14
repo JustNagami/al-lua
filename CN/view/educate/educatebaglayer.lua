@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateBagLayer", import(".base.EducateBaseUI"))
+local var_0_0 = class("EducateBagLayer", import(".base.EducateBaseUI"))
 local var_0_1 = "FFFFFF"
 local var_0_2 = "939495"
 

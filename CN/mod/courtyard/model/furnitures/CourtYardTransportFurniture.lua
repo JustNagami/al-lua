@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardTransportFurniture", import(".CourtYardFurniture"))
+local var_0_0 = class("CourtYardTransportFurniture", import(".CourtYardFurniture"))
 
 function var_0_0.InitSlots(arg_1_0)
 	table.insert(arg_1_0.slots, CourtYardTransportSlot.New(1, arg_1_0.config.spine))

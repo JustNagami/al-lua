@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MetaQuickTacticsMediator", import("...base.ContextMediator"))
+local var_0_0 = class("MetaQuickTacticsMediator", import("...base.ContextMediator"))
 
 var_0_0.USE_TACTICS_BOOK = "MetaQuickTacticsMediator.USE_TACTICS_BOOK"
 var_0_0.OPEN_OVERFLOW_LAYER = "MetaQuickTacticsMediator.OPEN_OVERFLOW_LAYER"

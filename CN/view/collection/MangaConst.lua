@@ -1,4 +1,4 @@
-﻿MangaConst = {}
+MangaConst = {}
 
 local var_0_0 = MangaConst
 

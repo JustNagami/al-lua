@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PuzzleActivity", import("model.vo.Activity"))
+local var_0_0 = class("PuzzleActivity", import("model.vo.Activity"))
 
 var_0_0.CMD_COMPLETE = 1
 var_0_0.CMD_ACTIVATE = 2

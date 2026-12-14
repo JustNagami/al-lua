@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "员工通行卡-检查装备人",
 	time = 0,

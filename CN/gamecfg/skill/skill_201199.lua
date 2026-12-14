@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2024鲁梅活动 永恒之星 D图",
 	cd = 0,

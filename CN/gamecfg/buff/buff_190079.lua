@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "暴风雨2",
 	time = 0,

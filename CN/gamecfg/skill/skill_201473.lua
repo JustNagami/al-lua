@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025优米雅联动 EX普通 小怪发射器2",
 	cd = 0,

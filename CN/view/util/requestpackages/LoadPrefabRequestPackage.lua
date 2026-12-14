@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LoadPrefabRequestPackage", import(".RequestPackage"))
+local var_0_0 = class("LoadPrefabRequestPackage", import(".RequestPackage"))
 
 function var_0_0.__call(arg_1_0)
 	if arg_1_0.stopped then

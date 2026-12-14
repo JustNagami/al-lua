@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandItemKind")
+local var_0_0 = class("IslandItemKind")
 
 function var_0_0.Type2TagName(arg_1_0)
 	if not var_0_0.TagNames then

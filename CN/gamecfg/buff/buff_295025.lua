@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "玩家角色标志",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RyzaMainPage", import(".TemplatePage.PreviewTemplatePage"))
+local var_0_0 = class("RyzaMainPage", import(".TemplatePage.PreviewTemplatePage"))
 
 function var_0_0.OnFirstFlush(arg_1_0)
 	var_0_0.super.OnFirstFlush(arg_1_0)

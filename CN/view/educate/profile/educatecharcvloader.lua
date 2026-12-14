@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateCharCvLoader")
+local var_0_0 = class("EducateCharCvLoader")
 
 function var_0_0.Play(arg_1_0, arg_1_1, arg_1_2, arg_1_3, arg_1_4)
 	arg_1_0:Stop()

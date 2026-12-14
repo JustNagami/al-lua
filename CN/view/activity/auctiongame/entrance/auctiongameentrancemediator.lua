@@ -1,4 +1,4 @@
-﻿local var_0_0 = import("view.playRoom.PlayRoomCommonMediator")
+local var_0_0 = import("view.playRoom.PlayRoomCommonMediator")
 local var_0_1 = class("AuctionGameEntranceMediator", var_0_0)
 
 var_0_1.CLICK_PREORDER_BOX = "AuctionGameEntranceMediator::CLICK_PREORDER_BOX"

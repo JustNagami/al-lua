@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardThemeTemplatePurchaseMsgbox", import("...Shop.msgbox.BackYardThemeMsgBoxPage"))
+local var_0_0 = class("BackYardThemeTemplatePurchaseMsgbox", import("...Shop.msgbox.BackYardThemeMsgBoxPage"))
 
 function var_0_0.SetUp(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	arg_1_0.dorm = arg_1_2

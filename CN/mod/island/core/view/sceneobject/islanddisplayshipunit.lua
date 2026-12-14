@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandDisplayShipUnit")
+local var_0_0 = class("IslandDisplayShipUnit")
 local var_0_1 = 2
 
 function var_0_0.OnAttach(arg_1_0, arg_1_1, arg_1_2)

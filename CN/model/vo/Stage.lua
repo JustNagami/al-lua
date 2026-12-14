@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Stage", import(".BaseVO"))
+local var_0_0 = class("Stage", import(".BaseVO"))
 
 var_0_0.SubmarinStage = 15
 

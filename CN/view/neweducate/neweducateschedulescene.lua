@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateScheduleScene", import("view.newEducate.base.NewEducateBaseUI"))
+local var_0_0 = class("NewEducateScheduleScene", import("view.newEducate.base.NewEducateBaseUI"))
 
 var_0_0.PLAN_CNT = 5
 var_0_0.TALENT_CNT = 4

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipType")
+local var_0_0 = class("ShipType")
 
 var_0_0.QuZhu = 1
 var_0_0.QingXun = 2

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainFixSettingDefaultValue")
+local var_0_0 = class("MainFixSettingDefaultValue")
 
 function var_0_0.Ctor(arg_1_0)
 	arg_1_0.isExecute = false

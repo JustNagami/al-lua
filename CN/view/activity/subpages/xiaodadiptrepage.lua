@@ -1,1 +1,1 @@
-﻿return (class("XiaoDaDiPtRePage", import(".XiaoDaDiPtPage")))
+return (class("XiaoDaDiPtRePage", import(".XiaoDaDiPtPage")))

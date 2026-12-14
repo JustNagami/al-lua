@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.painting_filte_world = rawget(pg, "painting_filte_world") or setmetatable({
 	__name = "painting_filte_world"
 }, confNEO)

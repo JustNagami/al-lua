@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityMainScene", import("..base.BaseUI"))
+local var_0_0 = class("ActivityMainScene", import("..base.BaseUI"))
 
 var_0_0.LOCK_ACT_MAIN = "ActivityMainScene:LOCK_ACT_MAIN"
 var_0_0.UPDATE_ACTIVITY = "ActivityMainScene:UPDATE_ACTIVITY"

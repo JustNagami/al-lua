@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsConst")
+local var_0_0 = class("SettingsConst")
 
 var_0_0.TypeLocal = 0
 var_0_0.TypeServer = 1

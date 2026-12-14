@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainRequestActDataSequence")
+local var_0_0 = class("MainRequestActDataSequence")
 
 function var_0_0.Execute(arg_1_0, arg_1_1)
 	arg_1_0:RequestReturnAwardAct()

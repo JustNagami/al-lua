@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityProxy", import(".NetProxy"))
+local var_0_0 = class("ActivityProxy", import(".NetProxy"))
 
 var_0_0.ACTIVITY_ADDED = "ActivityProxy ACTIVITY_ADDED"
 var_0_0.ACTIVITY_UPDATED = "ActivityProxy ACTIVITY_UPDATED"

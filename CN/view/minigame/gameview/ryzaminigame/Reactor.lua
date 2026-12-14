@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Reactor", import("view.miniGame.gameView.RyzaMiniGame.BaseReactor"))
+local var_0_0 = class("Reactor", import("view.miniGame.gameView.RyzaMiniGame.BaseReactor"))
 
 function var_0_0.GetBaseOrder(arg_1_0)
 	return 1

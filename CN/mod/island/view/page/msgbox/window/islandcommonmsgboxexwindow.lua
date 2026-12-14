@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCommonMsgboxEXWindow", import(".IslandCommonMsgboxWindow"))
+local var_0_0 = class("IslandCommonMsgboxEXWindow", import(".IslandCommonMsgboxWindow"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandCommonMsgBoxEX"

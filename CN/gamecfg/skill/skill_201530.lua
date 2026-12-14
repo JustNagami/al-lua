@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201530,
 	name = "2025白凤UR活动 天原加护-海龙",
 	cd = 0,

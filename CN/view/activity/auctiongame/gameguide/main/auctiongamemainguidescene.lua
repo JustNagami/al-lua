@@ -1,4 +1,4 @@
-﻿AuctionGameMainScene = import("view.activity.AuctionGame.game.main.AuctionGameMainScene")
+AuctionGameMainScene = import("view.activity.AuctionGame.game.main.AuctionGameMainScene")
 
 local var_0_0 = class("AuctionGameMainGuideScene", AuctionGameMainScene)
 

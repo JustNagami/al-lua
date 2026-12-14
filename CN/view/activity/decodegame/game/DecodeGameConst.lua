@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DecodeGameConst")
+local var_0_0 = class("DecodeGameConst")
 
 var_0_0.DISORDER = {
 	11,

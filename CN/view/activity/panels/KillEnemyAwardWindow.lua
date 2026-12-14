@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("KillEnemyAwardWindow", import(".PtAwardWindow"))
+local var_0_0 = class("KillEnemyAwardWindow", import(".PtAwardWindow"))
 
 local function var_0_1(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	arg_1_0.UIlist:make(function(arg_2_0, arg_2_1, arg_2_2)

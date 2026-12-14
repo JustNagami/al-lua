@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PileGameBgMgr")
+local var_0_0 = class("PileGameBgMgr")
 
 var_0_0.bgMaps = {
 	"1",

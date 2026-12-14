@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandController", import(".IslandBaseController"))
+local var_0_0 = class("IslandController", import(".IslandBaseController"))
 
 function var_0_0.Init(arg_1_0)
 	arg_1_0.sceneData = IslandDataConvertor.Island2SceneData(arg_1_0.island)

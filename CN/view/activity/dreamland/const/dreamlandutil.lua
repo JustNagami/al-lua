@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DreamlandUtil")
+local var_0_0 = class("DreamlandUtil")
 
 function var_0_0.TrPosition2LocalPos(arg_1_0, arg_1_1, arg_1_2)
 	if arg_1_0 == arg_1_1 then

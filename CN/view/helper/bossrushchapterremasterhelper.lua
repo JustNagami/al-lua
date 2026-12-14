@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushChapterRemasterHelper")
+local var_0_0 = class("BossRushChapterRemasterHelper")
 local var_0_1 = {
 	EX = 1,
 	SIA = 4,

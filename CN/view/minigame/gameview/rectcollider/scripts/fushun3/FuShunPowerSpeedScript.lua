@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FuShunPowerSpeedScript", import("..RectBaseScript"))
+local var_0_0 = class("FuShunPowerSpeedScript", import("..RectBaseScript"))
 local var_0_1 = {
 	400,
 	450

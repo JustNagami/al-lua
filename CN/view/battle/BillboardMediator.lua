@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BillboardMediator", import("..base.ContextMediator"))
+local var_0_0 = class("BillboardMediator", import("..base.ContextMediator"))
 
 var_0_0.FETCH_RANKS = "BillboardMediator:FETCH_RANKS"
 var_0_0.OPEN_RIVAL_INFO = "BillboardMediator:OPEN_RIVAL_INFO"

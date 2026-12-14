@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChargeCommand", pm.SimpleCommand)
+local var_0_0 = class("ChargeCommand", pm.SimpleCommand)
 
 function var_0_0.execute(arg_1_0, arg_1_1)
 	if (PLATFORM_CODE == PLATFORM_JP or PLATFORM_CODE == PLATFORM_US) and not pg.SdkMgr.GetInstance():YoStarCheckCanBuy() then

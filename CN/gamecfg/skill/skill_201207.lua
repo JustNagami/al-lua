@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2024鲁梅活动 怪群 刷新随机位置 靠右",
 	cd = 0,

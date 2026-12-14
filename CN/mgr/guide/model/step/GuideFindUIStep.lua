@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuideFindUIStep", import(".GuideStep"))
+local var_0_0 = class("GuideFindUIStep", import(".GuideStep"))
 
 var_0_0.TRIGGER_TYPE_BUTTON = 1
 var_0_0.TRIGGER_TYPE_TOGGLE = 2

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AvatarFrameTask", import(".Task"))
+local var_0_0 = class("AvatarFrameTask", import(".Task"))
 
 var_0_0.type_task_level = "task_level"
 var_0_0.type_task_ship = "task_ship"

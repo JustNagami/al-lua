@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 8.1,
 	name = "2026信标BOSS 可怖meta 火之奥秘 燃烧",
 	init_effect = "",

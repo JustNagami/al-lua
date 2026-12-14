@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CarWashConst")
+local var_0_0 = class("CarWashConst")
 
 var_0_0.DEFAULT_RAY_DISTANCE = 3
 var_0_0.DEFAULT_DECAL_RENDER_QUEUE = 2600

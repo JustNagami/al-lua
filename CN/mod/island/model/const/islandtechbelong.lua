@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTechBelong")
+local var_0_0 = class("IslandTechBelong")
 
 var_0_0.CENTRE = 1
 var_0_0.GATHER = 2

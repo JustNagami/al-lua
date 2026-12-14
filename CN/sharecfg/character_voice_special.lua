@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.character_voice_special = rawget(pg, "character_voice_special") or setmetatable({
 	__name = "character_voice_special"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainMeshImagePainting", import(".MainBasePainting"))
+local var_0_0 = class("MainMeshImagePainting", import(".MainBasePainting"))
 
 var_0_0.DEFAULT_HEIGHT = 0
 var_0_0.TOUCH_HEIGHT = 20

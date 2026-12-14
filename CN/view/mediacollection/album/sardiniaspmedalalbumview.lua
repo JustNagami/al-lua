@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SardiniaSPMedalAlbumView", import(".MedalAlbumTemplateView"))
+local var_0_0 = class("SardiniaSPMedalAlbumView", import(".MedalAlbumTemplateView"))
 
 var_0_0.GROUP_ID = 50359
 var_0_0.MEDAL_COUNT = 8

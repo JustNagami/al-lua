@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SurveyPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("SurveyPage", import("...base.BaseActivityPage"))
 
 function var_0_0.SetEnterTag(arg_1_0)
 	PlayerPrefs.SetInt("survey_enter_" .. tostring(arg_1_0), 1)

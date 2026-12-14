@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DaofengPTPage", import(".TemplatePage.PtTemplatePage"))
+local var_0_0 = class("DaofengPTPage", import(".TemplatePage.PtTemplatePage"))
 
 function var_0_0.OnUpdateFlush(arg_1_0)
 	var_0_0.super.OnUpdateFlush(arg_1_0)

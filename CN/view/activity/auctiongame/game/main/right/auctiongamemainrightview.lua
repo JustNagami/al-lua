@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGameMainRightView", import("view.base.BasePanel"))
+local var_0_0 = class("AuctionGameMainRightView", import("view.base.BasePanel"))
 
 var_0_0.FORFEIT_DONE = "AuctionGameMainRightView::FORFEIT_DONE"
 var_0_0.PLAYER_OPT_STATE_UPDATE = "AuctionGameMainRightView::PLAYER_OPT_STATE_UPDATE"

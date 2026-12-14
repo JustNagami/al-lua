@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Island", import(".BaseIsland"))
+local var_0_0 = class("Island", import(".BaseIsland"))
 
 var_0_0.EXP_ADD = "Island:EXP_ADD"
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SkinMagazinePage3", import("...base.BaseActivityPage"))
+local var_0_0 = class("SkinMagazinePage3", import("...base.BaseActivityPage"))
 
 var_0_0.EXPAND_WIDTH = 839
 var_0_0.CLOSE_WIDTH = 146

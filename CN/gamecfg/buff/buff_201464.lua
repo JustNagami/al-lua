@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 1,
 	name = "2025优米雅联动 锁链攻击减速",
 	init_effect = "",

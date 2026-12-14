@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateCollectMediatorTemplate", import("..base.EducateContextMediator"))
+local var_0_0 = class("EducateCollectMediatorTemplate", import("..base.EducateContextMediator"))
 
 var_0_0.UNLOCK = "EducateCollectMediatorTemplate.UNLOCK"
 

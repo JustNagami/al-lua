@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NieRAutomataMainPage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("NieRAutomataMainPage", import("view.activity.CorePage.CoreActivityPage"))
 
 function var_0_0.OnFirstFlush(arg_1_0)
 	arg_1_0.super.OnFirstFlush(arg_1_0)

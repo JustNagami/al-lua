@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GeZiURCoreActivityUI", import("view.activity.CorePage.Helena.HelenaCoreActivityUI"))
+local var_0_0 = class("GeZiURCoreActivityUI", import("view.activity.CorePage.Helena.HelenaCoreActivityUI"))
 local var_0_1 = "#473C2F"
 local var_0_2 = "#29323B"
 local var_0_3 = "#B39D83"

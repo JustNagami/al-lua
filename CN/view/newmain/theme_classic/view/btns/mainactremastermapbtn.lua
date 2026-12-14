@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainActRemasterMapBtn", import(".MainActMapBtn"))
+local var_0_0 = class("MainActRemasterMapBtn", import(".MainActMapBtn"))
 
 function var_0_0.GetEventName(arg_1_0)
 	return "event_remaster_map"

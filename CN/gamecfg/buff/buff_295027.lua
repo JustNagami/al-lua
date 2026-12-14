@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "航母开局预装填",
 	init_effect = "",

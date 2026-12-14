@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dInstagramMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("Dorm3dInstagramMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_DISCUSS = "Dorm3dInstagramMediator:ON_DISCUSS"
 var_0_0.ON_READ = "Dorm3dInstagramMediator:ON_READ"

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.guild_store = rawget(pg, "guild_store") or setmetatable({
 	__name = "guild_store"
 }, confNEO)

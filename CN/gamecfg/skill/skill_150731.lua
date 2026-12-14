@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "冲击之盾",
 	cd = 0,

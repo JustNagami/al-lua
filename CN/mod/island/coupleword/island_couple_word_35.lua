@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 70111,
 		say = "指挥官同志！我正准备去找岛上最可爱的装饰素材呢，你也要一起吗？"

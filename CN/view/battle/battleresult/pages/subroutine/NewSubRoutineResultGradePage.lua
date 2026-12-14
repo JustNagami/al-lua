@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewSubRoutineResultGradePage", import("..NewBattleResultGradePage"))
+local var_0_0 = class("NewSubRoutineResultGradePage", import("..NewBattleResultGradePage"))
 
 function var_0_0.GetGetObjectives(arg_1_0)
 	local var_1_0 = arg_1_0.contextData

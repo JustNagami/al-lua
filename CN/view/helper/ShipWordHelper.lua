@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipWordHelper")
+local var_0_0 = class("ShipWordHelper")
 local var_0_1 = pg.ship_skin_template
 local var_0_2 = pg.ship_skin_words
 local var_0_3 = pg.ship_skin_words_extra

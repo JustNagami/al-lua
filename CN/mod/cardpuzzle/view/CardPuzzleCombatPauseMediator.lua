@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CardPuzzleCombatPauseMediator", ContextMediator)
+local var_0_0 = class("CardPuzzleCombatPauseMediator", ContextMediator)
 
 var_0_0.QUIT_COMBAT = "QUIT_COMBAT"
 var_0_0.RESUME_COMBAT = "RESUME_COMBAT"

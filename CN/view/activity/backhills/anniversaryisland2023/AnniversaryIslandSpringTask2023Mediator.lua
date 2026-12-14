@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversaryIslandSpringTask2023Mediator", import("view.base.ContextMediator"))
+local var_0_0 = class("AnniversaryIslandSpringTask2023Mediator", import("view.base.ContextMediator"))
 
 var_0_0.SUBMIT_TASK = "activity submit task "
 var_0_0.TASK_GO = "activity task go "

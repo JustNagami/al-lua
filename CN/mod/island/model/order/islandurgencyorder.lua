@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandUrgencyOrder", import(".IslandOrder"))
+local var_0_0 = class("IslandUrgencyOrder", import(".IslandOrder"))
 
 function var_0_0.IsUrgency(arg_1_0)
 	return true

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201557,
 	name = "2025约战联动 L3 BOSS光环 回血",
 	cd = 0,

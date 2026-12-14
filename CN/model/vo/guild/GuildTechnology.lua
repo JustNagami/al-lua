@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildTechnology", import("..BaseVO"))
+local var_0_0 = class("GuildTechnology", import("..BaseVO"))
 
 var_0_0.UPGRADE_TYPE_SELF = 1
 var_0_0.UPGRADE_TYPE_PUBLIC = 2

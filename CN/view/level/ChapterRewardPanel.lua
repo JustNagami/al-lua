@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterRewardPanel", BaseSubView)
+local var_0_0 = class("ChapterRewardPanel", BaseSubView)
 
 function var_0_0.getUIName(arg_1_0)
 	return "ChapterRewardPanel"

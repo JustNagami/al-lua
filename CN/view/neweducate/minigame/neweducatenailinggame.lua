@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateNailingGame", import("view.base.BaseSubView"))
+local var_0_0 = class("NewEducateNailingGame", import("view.base.BaseSubView"))
 local var_0_1 = 125
 local var_0_2 = -25
 local var_0_3 = -115

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MetaCharacterTask")
+local var_0_0 = class("MetaCharacterTask")
 
 var_0_0.STATE_EMPTY = 1
 var_0_0.STATE_START = 2

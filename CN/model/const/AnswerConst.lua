@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnswerConst")
+local var_0_0 = class("AnswerConst")
 
 var_0_0.Chinese = 0
 var_0_0.Mathematics = 1

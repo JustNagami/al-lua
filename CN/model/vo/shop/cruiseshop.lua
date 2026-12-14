@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CruiseShop", import(".BaseShop"))
+local var_0_0 = class("CruiseShop", import(".BaseShop"))
 
 var_0_0.TYPE_SKIN = "skin"
 var_0_0.TYPE_EQUIP_SKIN = "equip_skin"

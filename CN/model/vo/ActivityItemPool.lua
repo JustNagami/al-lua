@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityItemPool", import(".BaseVO"))
+local var_0_0 = class("ActivityItemPool", import(".BaseVO"))
 local var_0_1 = pg.activity_random_award_item
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)

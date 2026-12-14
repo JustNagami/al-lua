@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainSplitPackSequence")
+local var_0_0 = class("MainSplitPackSequence")
 
 function var_0_0.Execute(arg_1_0, arg_1_1)
 	if not SplitPackHelper.Inst:IsSplitPackMode() then

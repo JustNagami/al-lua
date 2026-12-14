@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandNavigableUnit", import(".IslandSceneUnit"))
+local var_0_0 = class("IslandNavigableUnit", import(".IslandSceneUnit"))
 
 function var_0_0.WarpAgent(arg_1_0)
 	arg_1_0.agent:Warp(arg_1_0._tf.position)

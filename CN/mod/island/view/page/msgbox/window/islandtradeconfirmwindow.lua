@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTradeConfirmWindow", import(".IslandBaseMsgboxWindow"))
+local var_0_0 = class("IslandTradeConfirmWindow", import(".IslandBaseMsgboxWindow"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandTradeConfirmUI"

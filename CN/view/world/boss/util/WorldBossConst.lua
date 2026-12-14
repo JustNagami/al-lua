@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldBossConst")
+local var_0_0 = class("WorldBossConst")
 
 var_0_0.WORLD_BOSS_ITEM_ID = 100000
 var_0_0.WORLD_PAST_BOSS_ITEM_ID = 100002

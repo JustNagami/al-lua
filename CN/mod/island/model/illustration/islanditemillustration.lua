@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandItemIllustration", import(".IslandIllustration"))
+local var_0_0 = class("IslandItemIllustration", import(".IslandIllustration"))
 
 function var_0_0.GetReachPoints(arg_1_0)
 	local var_1_0 = underscore.reduce(arg_1_0:getConfig("collect_star"), 0, function(arg_2_0, arg_2_1)

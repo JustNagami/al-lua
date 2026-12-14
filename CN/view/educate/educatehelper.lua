@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateHelper")
+local var_0_0 = class("EducateHelper")
 
 function var_0_0.GetItemAddDrops(arg_1_0)
 	local var_1_0 = pg.child_item[arg_1_0.id].display

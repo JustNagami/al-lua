@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewSkinMediator", import("..base.ContextMediator"))
+local var_0_0 = class("NewSkinMediator", import("..base.ContextMediator"))
 
 var_0_0.SET_SKIN = "NewSkinMediator:SET_SKIN"
 var_0_0.ON_EXIT = "NewSkinMediator:ON_EXIT"

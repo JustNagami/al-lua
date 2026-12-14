@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026DOA三期活动 EX 距离增减伤机制",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TechnologySettingsLayer", import("..base.BaseUI"))
+local var_0_0 = class("TechnologySettingsLayer", import("..base.BaseUI"))
 
 var_0_0.TEC_PAGE_TENDENCY = 1
 var_0_0.TEC_PAGE_CATCHUP_TARGET1 = 2

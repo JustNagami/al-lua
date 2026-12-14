@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandProductConst")
+local var_0_0 = class("IslandProductConst")
 
 var_0_0.FarmlandPlaceId = 101
 var_0_0.PasturePlaceId = 102

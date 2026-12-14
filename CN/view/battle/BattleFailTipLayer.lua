@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BattleFailTipLayer", import("..base.BaseUI"))
+local var_0_0 = class("BattleFailTipLayer", import("..base.BaseUI"))
 
 var_0_0.PowerUpBtn = {
 	ShipBreakUp = 4,

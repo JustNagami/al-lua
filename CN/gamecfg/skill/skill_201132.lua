@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201132,
 	name = "2024天城航母活动 剧情战 比叡meta弹幕",
 	cd = 0,

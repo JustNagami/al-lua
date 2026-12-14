@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CheaterTavernHelper")
+local var_0_0 = class("CheaterTavernHelper")
 
 function var_0_0.GetModelDataByViewData(arg_1_0)
 	local var_1_0 = pg.island_chara_template[arg_1_0.ship_id].unit_id

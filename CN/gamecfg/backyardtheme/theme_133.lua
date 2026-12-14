@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 133,
 	furnitures_1 = {
 		{

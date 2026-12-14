@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGameMainEmojiMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("AuctionGameMainEmojiMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_CLICK_EMOJI = "AuctionGameMainEmojiMediator::ON_CLICK_EMOJI"
 var_0_0.ON_CLICK_EMOJI_SWITCH = "AuctionGameMainEmojiMediator::ON_CLICK_EMOJI_SWITCH"

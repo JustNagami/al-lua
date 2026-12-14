@@ -1,4 +1,4 @@
-﻿ys = ys or {}
+ys = ys or {}
 
 local var_0_0 = ys
 local var_0_1 = class("BattleBuffOrb", var_0_0.Battle.BattleBuffEffect)

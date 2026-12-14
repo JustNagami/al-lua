@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "春菜开局buff-弹条",
 	cd = 0,

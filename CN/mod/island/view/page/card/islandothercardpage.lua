@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandOtherCardPage", import(".IslandSelfCardPage"))
+local var_0_0 = class("IslandOtherCardPage", import(".IslandSelfCardPage"))
 
 function var_0_0.OnShow(arg_1_0, arg_1_1)
 	arg_1_0.userId = arg_1_1

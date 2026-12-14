@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.lover_reward = rawget(pg, "lover_reward") or setmetatable({
 	__name = "lover_reward"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandEvent", import(".BaseVO"))
+local var_0_0 = class("IslandEvent", import(".BaseVO"))
 
 function var_0_0.bindConfigTable(arg_1_0)
 	return pg.activity_map_event_data

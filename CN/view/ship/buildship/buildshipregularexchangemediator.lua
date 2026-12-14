@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BuildShipRegularExchangeMediator", import("...base.ContextMediator"))
+local var_0_0 = class("BuildShipRegularExchangeMediator", import("...base.ContextMediator"))
 
 var_0_0.EXCHAGNE_SHIP = "BuildShipRegularExchangeMediator.EXCHAGNE_SHIP"
 

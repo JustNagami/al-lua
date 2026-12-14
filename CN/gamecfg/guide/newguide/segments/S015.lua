@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"前往<color=#ff7d36>仓库</color>界面",
 	"去看看现有的<color=#ff7d36>设计图纸</color>吧",
 	"点击制作按钮<color=#ff7d36>制作装备</color>吧！",

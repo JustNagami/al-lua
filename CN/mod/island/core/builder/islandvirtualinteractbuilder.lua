@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandVirtualInteractBuilder", import(".IslandItemInteractBuilder"))
+local var_0_0 = class("IslandVirtualInteractBuilder", import(".IslandItemInteractBuilder"))
 
 function var_0_0.GetModule(arg_1_0, arg_1_1, arg_1_2)
 	return IslandVirtualInteractUnit.New(arg_1_1, arg_1_2)

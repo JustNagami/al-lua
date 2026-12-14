@@ -1,4 +1,4 @@
-﻿return {
+return {
 	desc_get = "",
 	name = "狭路相逢II我方生效buff+挂载敌方buff",
 	init_effect = "",

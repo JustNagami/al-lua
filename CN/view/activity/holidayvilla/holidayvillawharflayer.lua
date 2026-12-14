@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HolidayVillaWharfLayer", import("view.base.BaseUI"))
+local var_0_0 = class("HolidayVillaWharfLayer", import("view.base.BaseUI"))
 local var_0_1 = pg.activity_holiday_trans
 
 function var_0_0.getUIName(arg_1_0)

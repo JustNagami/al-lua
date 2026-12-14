@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SortGameConst")
+local var_0_0 = class("SortGameConst")
 
 var_0_0.menu_bgm = "story-richang-wavelight"
 var_0_0.game_bgm = "story-richang-wavelight"

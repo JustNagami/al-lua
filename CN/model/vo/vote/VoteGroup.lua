@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VoteGroup", import("..BaseVO"))
+local var_0_0 = class("VoteGroup", import("..BaseVO"))
 
 var_0_0.VOTE_STAGE = 1
 var_0_0.STTLEMENT_STAGE = 2

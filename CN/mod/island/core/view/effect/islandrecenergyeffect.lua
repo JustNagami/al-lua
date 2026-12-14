@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandRecEnergyEffect")
+local var_0_0 = class("IslandRecEnergyEffect")
 
 var_0_0.TYPE = 1
 

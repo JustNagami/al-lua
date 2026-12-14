@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldDetailLayer", import("..base.BaseUI"))
+local var_0_0 = class("WorldDetailLayer", import("..base.BaseUI"))
 local var_0_1 = import("..ship.FormationUI")
 
 function var_0_0.getUIName(arg_1_0)

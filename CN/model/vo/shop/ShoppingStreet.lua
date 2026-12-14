@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShoppingStreet", import(".BaseShop"))
+local var_0_0 = class("ShoppingStreet", import(".BaseShop"))
 
 function var_0_0.getRiseShopId(arg_1_0, arg_1_1)
 	for iter_1_0, iter_1_1 in ipairs(pg.shop_template.get_id_list_by_genre[arg_1_0]) do

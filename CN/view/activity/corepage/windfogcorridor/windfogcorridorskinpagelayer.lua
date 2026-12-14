@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WindFogCorridorSkinPageLayer", import("view.base.BaseUI"))
+local var_0_0 = class("WindFogCorridorSkinPageLayer", import("view.base.BaseUI"))
 local var_0_1
 
 var_0_0.FinishCount = 6

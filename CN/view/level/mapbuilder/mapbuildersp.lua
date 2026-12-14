@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MapBuilderSP", import(".MapBuilder"))
+local var_0_0 = class("MapBuilderSP", import(".MapBuilder"))
 
 var_0_0.DISPLAY = {
 	STORY = 2,

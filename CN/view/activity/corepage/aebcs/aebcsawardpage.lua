@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AEBCSAwardPage", import("view.activity.CorePage.BRS.HeiYanAwardPage"))
+local var_0_0 = class("AEBCSAwardPage", import("view.activity.CorePage.BRS.HeiYanAwardPage"))
 
 function var_0_0.InitData(arg_1_0)
 	for iter_1_0, iter_1_1 in ipairs(arg_1_0.table_Top) do

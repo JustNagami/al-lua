@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("InstagramChat", import("..BaseVO"))
+local var_0_0 = class("InstagramChat", import("..BaseVO"))
 local var_0_1 = pg.activity_ins_ship_group_template
 local var_0_2 = pg.activity_ins_chat_group
 

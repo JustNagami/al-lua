@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EnemyChaser", import("view.miniGame.gameView.RyzaMiniGame.character.MoveEnemy"))
+local var_0_0 = class("EnemyChaser", import("view.miniGame.gameView.RyzaMiniGame.character.MoveEnemy"))
 
 var_0_0.WeaponName = "Bullet"
 var_0_0.ConfigSkillCD = 10

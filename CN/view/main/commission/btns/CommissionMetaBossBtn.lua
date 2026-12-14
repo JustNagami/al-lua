@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommissionMetaBossBtn")
+local var_0_0 = class("CommissionMetaBossBtn")
 
 var_0_0.STATE_LOCK = 1
 var_0_0.STATE_NORMAL = 2

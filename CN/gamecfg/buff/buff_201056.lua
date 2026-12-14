@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "黑长门 樱花结界 月盈效果",
 	time = 0,

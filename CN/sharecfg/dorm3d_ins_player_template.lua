@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.dorm3d_ins_player_template = rawget(pg, "dorm3d_ins_player_template") or setmetatable({
 	__name = "dorm3d_ins_player_template"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2026风帆四期 沉星之渊 旋涡初始位置随机",
 	cd = 0,

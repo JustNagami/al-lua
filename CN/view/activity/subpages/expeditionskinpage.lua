@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ExpeditionSkinPage", import(".TemplatePage.SkinTemplatePage"))
+local var_0_0 = class("ExpeditionSkinPage", import(".TemplatePage.SkinTemplatePage"))
 
 function var_0_0.OnDataSetting(arg_1_0)
 	arg_1_0.nday = 0

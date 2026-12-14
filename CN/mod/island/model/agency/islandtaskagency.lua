@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTaskAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandTaskAgency", import(".IslandBaseAgency"))
 
 var_0_0.TASK_ADDED = "IslandTaskAgency.TASK_ADDED"
 var_0_0.TASK_UPDATED = "IslandTaskAgency.TASK_UPDATED"

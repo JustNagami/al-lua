@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityBossConfig", import("model.vo.BaseVO"))
+local var_0_0 = class("ActivityBossConfig", import("model.vo.BaseVO"))
 
 function var_0_0.bindConfigTable(arg_1_0)
 	return pg.activity_event_worldboss

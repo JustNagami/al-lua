@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTradePage", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandTradePage", import("...base.IslandBasePage"))
 
 var_0_0.OPEN_INVITE_PAGE = "IslandTradePage:OPEN_INVITE_PAGE"
 var_0_0.OPEN_CONFIRM_PAGE = "IslandTradePage:OPEN_CONFIRM_PAGE"

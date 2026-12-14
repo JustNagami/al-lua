@@ -1,1 +1,1 @@
-﻿return (class("SeventhInviteJPPage", import(".SeventhInvitePage")))
+return (class("SeventhInviteJPPage", import(".SeventhInvitePage")))

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityBossPreCombatMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("ActivityBossPreCombatMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_START = "PreCombatMediator:ON_START"
 var_0_0.ON_COMMIT_EDIT = "PreCombatMediator:ON_COMMIT_EDIT"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = import("...patterns.mediator.Mediator")
+local var_0_0 = import("...patterns.mediator.Mediator")
 local var_0_1 = class("StateMachine", var_0_0)
 
 var_0_1.NAME = "StateMachine"

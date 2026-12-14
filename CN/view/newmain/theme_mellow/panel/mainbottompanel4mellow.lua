@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainBottomPanel4Mellow", import("...base.MainBasePanel"))
+local var_0_0 = class("MainBottomPanel4Mellow", import("...base.MainBasePanel"))
 
 function var_0_0.GetBtns(arg_1_0)
 	return {

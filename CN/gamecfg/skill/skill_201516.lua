@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025白凤UR活动 EX 精神同步 攻击触发",
 	cd = 0,

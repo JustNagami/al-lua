@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 1.5,
 	name = "藤波发射追加鱼雷",
 	init_effect = "",

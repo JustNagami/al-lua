@@ -1,1 +1,1 @@
-﻿return (class("RuiFengSpPage", import(".TemplatePage.PreviewPtHybridTemplatePage")))
+return (class("RuiFengSpPage", import(".TemplatePage.PreviewPtHybridTemplatePage")))

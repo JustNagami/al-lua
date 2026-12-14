@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TargetCatchupPanel4", import(".BaseTargetCatchupPanel"))
+local var_0_0 = class("TargetCatchupPanel4", import(".BaseTargetCatchupPanel"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "TargetCatchupPanel4"

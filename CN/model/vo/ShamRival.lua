@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShamRival", import(".Rival"))
+local var_0_0 = class("ShamRival", import(".Rival"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	var_0_0.super.super.Ctor(arg_1_0, arg_1_1)

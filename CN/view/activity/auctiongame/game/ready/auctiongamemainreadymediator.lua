@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGameMainReadyMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("AuctionGameMainReadyMediator", import("view.base.ContextMediator"))
 
 function var_0_0.register(arg_1_0)
 	arg_1_0:sendNotification(GAME.PLAY_ROOM_LOAD_SCENE_COMPLETE)

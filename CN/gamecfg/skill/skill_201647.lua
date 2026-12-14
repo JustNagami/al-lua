@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201647,
 	name = "2025列克星敦II活动 代行者支援 D图",
 	cd = 0,

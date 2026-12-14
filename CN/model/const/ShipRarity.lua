@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipRarity")
+local var_0_0 = class("ShipRarity")
 
 var_0_0.Gray = 2
 var_0_0.Blue = 3

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "海渊下的力量",
 	time = 0,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushRankActivity", import("model.vo.Activity"))
+local var_0_0 = class("BossRushRankActivity", import("model.vo.Activity"))
 
 function var_0_0.GetScore(arg_1_0)
 	return arg_1_0.data1

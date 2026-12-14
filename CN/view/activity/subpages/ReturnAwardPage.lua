@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReturnAwardPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("ReturnAwardPage", import("...base.BaseActivityPage"))
 
 var_0_0.INVITER = 1
 var_0_0.RETURNER = 2

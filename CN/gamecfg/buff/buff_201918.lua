@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 15,
 	name = "2026虎UR活动 EX 转阶段",
 	init_effect = "bossbomb_red",

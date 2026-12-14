@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VoteExchangeMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("VoteExchangeMediator", import("view.base.ContextMediator"))
 
 var_0_0.GO_TASK = "VoteExchangeMediator:GO_TASK"
 var_0_0.SKIP_TASK = "VoteExchangeMediator:SKIP_TASK"

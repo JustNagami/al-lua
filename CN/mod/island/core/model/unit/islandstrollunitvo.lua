@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandStrollUnitVO", import(".IslandUnitVO"))
+local var_0_0 = class("IslandStrollUnitVO", import(".IslandUnitVO"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	local var_1_0 = pg.island_strollnpc[arg_1_2]

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RacingMiniGameView", import("view.miniGame.MiniGameTemplateView"))
+local var_0_0 = class("RacingMiniGameView", import("view.miniGame.MiniGameTemplateView"))
 
 var_0_0.canSelectStage = false
 

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "删除20s，换上10s",
 	time = 2,

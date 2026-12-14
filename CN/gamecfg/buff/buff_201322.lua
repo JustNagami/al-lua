@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 27,
 	name = "2025医院活动 访客限制令",
 	init_effect = "",

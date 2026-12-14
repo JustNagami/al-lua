@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateMindMediator", import(".base.EducateContextMediator"))
+local var_0_0 = class("EducateMindMediator", import(".base.EducateContextMediator"))
 
 var_0_0.ON_TASK_SUBMIT = "EducateMindMediator:ON_TASK_SUBMIT"
 

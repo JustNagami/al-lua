@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"让我们打开<color=#ff7d36>生活区</color>",
 	"<color=#ff7d36>后宅</color>从这里进入哟",
 	"这就是指挥官的<color=#ff7d36>后宅</color>啦~ 虽然现在看起来还很破旧..咳咳",

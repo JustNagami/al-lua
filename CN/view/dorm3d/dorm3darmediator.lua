@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dARMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("Dorm3dARMediator", import("view.base.ContextMediator"))
 
 var_0_0.IN_ITAR_PHOTO = "Dorm3dARMediator:IN_ITAR_PHOTO"
 var_0_0.INIT_AR_PLANE = "Dorm3dARMediator:INIT_AR_PLANE"

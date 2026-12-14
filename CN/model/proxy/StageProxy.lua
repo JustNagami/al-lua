@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StageProxy", import(".NetProxy"))
+local var_0_0 = class("StageProxy", import(".NetProxy"))
 
 var_0_0.STAGE_ADDED = "stage added"
 var_0_0.STAGE_UPDATED = "stage updated"

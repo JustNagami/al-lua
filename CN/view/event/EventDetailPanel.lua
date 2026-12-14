@@ -1,4 +1,4 @@
-﻿EventConst = require("view/event/EventConst")
+EventConst = require("view/event/EventConst")
 
 local var_0_0 = class("EventDetailPanel")
 

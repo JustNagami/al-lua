@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EnemyConductor", import("view.miniGame.gameView.RyzaMiniGame.character.MoveEnemy"))
+local var_0_0 = class("EnemyConductor", import("view.miniGame.gameView.RyzaMiniGame.character.MoveEnemy"))
 
 var_0_0.ConfigShildList = {
 	2,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dDancePrepareSubView", import("..Dorm3dGameBaseSubView"))
+local var_0_0 = class("Dorm3dDancePrepareSubView", import("..Dorm3dGameBaseSubView"))
 
 function var_0_0.Init(arg_1_0)
 	arg_1_0.prepareCucoloris = arg_1_0._tf:Find("bg/cucoloris")

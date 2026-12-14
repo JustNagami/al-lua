@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.return_giftpack_template = rawget(pg, "return_giftpack_template") or setmetatable({
 	__name = "return_giftpack_template"
 }, confNEO)

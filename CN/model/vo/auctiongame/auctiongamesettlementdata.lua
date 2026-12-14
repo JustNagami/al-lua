@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGameSettlementData")
+local var_0_0 = class("AuctionGameSettlementData")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.bidUserID = arg_1_1.bid_user_id

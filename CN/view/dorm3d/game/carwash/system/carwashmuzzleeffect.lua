@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CarWashMuzzleEffect", import("view.dorm3d.Game.CarWash.CarWashBaseSystem"))
+local var_0_0 = class("CarWashMuzzleEffect", import("view.dorm3d.Game.CarWash.CarWashBaseSystem"))
 
 var_0_0.GUN_LOOK_LERP_TIME = 0.2
 var_0_0.GUN_ROTATION_EPSILON = 0.1

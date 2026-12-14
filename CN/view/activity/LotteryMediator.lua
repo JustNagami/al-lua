@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LotteryMediator", import("..base.ContextMediator"))
+local var_0_0 = class("LotteryMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_LAUNCH = "LotteryMediator:ON_LAUNCH"
 var_0_0.ON_SWITCH = "LotteryMediator:ON_SWITCH"

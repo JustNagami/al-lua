@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EquipmentTransformTreeScene", import("view.base.BaseUI"))
+local var_0_0 = class("EquipmentTransformTreeScene", import("view.base.BaseUI"))
 local var_0_1 = "ui/EquipmentTransformTreeUI_atlas"
 
 function var_0_0.getUIName(arg_1_0)

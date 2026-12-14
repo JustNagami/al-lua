@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGameCollectionListLayer", import("view.base.BaseUI"))
+local var_0_0 = class("AuctionGameCollectionListLayer", import("view.base.BaseUI"))
 
 var_0_0.ON_SWITCH_RARITY = "AuctionGameCollectionListLayer::ON_SWITCH_RARITY"
 var_0_0.ON_SWITCH_CONTOUR = "AuctionGameCollectionListLayer::ON_SWITCH_CONTOUR"

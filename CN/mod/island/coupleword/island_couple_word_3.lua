@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 29903,
 		say = "啊，好可爱的耳朵！让柴郡摸摸好不好？"

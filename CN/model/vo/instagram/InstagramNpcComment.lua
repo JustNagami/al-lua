@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("InstagramNpcComment", import(".InstagramComment"))
+local var_0_0 = class("InstagramNpcComment", import(".InstagramComment"))
 local var_0_1 = pg.activity_ins_ship_group_template
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2, arg_1_3, arg_1_4)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipSkinCard")
+local var_0_0 = class("ShipSkinCard")
 
 function var_0_0.GetLoader(arg_1_0)
 	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()

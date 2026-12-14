@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TrackConst")
+local var_0_0 = class("TrackConst")
 
 function var_0_0.GetTrackData(arg_1_0, arg_1_1, ...)
 	return {

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("UIItemList")
+local var_0_0 = class("UIItemList")
 
 var_0_0.EventInit = 1
 var_0_0.EventUpdate = 2

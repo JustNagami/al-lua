@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandAblityAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandAblityAgency", import(".IslandBaseAgency"))
 
 var_0_0.UNLOCK_SYSTEM = "IslandAblityAgency:UNLOCK_SYSTEM"
 var_0_0.TYPE_SYSTEM = 1

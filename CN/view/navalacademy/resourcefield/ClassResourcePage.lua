@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ClassResourcePage", import(".ResourcePage"))
+local var_0_0 = class("ClassResourcePage", import(".ResourcePage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "ClassResourcePage"

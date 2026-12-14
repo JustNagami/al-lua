@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SwitchSkinMediator", import("..base.ContextMediator"))
+local var_0_0 = class("SwitchSkinMediator", import("..base.ContextMediator"))
 
 var_0_0.CHANGE_SKIN = "SwitchSkinMediator:CHANGE_SKIN"
 var_0_0.BUY_ITEM = "SwitchSkinMediator:BUY_ITEM"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LoveLetterDisplayMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("LoveLetterDisplayMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_UNLOCK_LETTER = "LoveLetterDisplayMediator.ON_UNLOCK_LETTER"
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dInstagramCard")
+local var_0_0 = class("Dorm3dInstagramCard")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0._go = arg_1_1

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.barrage_template = rawget(pg, "barrage_template") or setmetatable({
 	__name = "barrage_template"
 }, confNEO)

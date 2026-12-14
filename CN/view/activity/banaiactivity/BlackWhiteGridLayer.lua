@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BlackWhiteGridLayer", import("...base.BaseUI"))
+local var_0_0 = class("BlackWhiteGridLayer", import("...base.BaseUI"))
 local var_0_1 = "create cell"
 local var_0_2 = "reach turn cnt"
 local var_0_3 = "cell type changed"

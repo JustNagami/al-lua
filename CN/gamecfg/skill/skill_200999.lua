@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2024匹兹堡活动 X半影 次数盾结果",
 	cd = 0,

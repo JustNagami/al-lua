@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BuildShipProxy", import(".NetProxy"))
+local var_0_0 = class("BuildShipProxy", import(".NetProxy"))
 
 var_0_0.ADDED = "BuildShipProxy ADDED"
 var_0_0.TIMEUP = "BuildShipProxy TIMEUP"

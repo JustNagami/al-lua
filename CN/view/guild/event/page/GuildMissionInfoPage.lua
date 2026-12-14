@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildMissionInfoPage", import(".GuildEventBasePage"))
+local var_0_0 = class("GuildMissionInfoPage", import(".GuildEventBasePage"))
 local var_0_1 = 10001
 
 function var_0_0.AttrCnt2Desc(arg_1_0, arg_1_1)

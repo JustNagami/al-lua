@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201746,
 	name = "2026DOA三期 EX困难 召唤激光发射器",
 	cd = 0,

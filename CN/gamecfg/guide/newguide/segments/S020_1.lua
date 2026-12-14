@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"使用任务奖励<color=#ff7d36>建造新角色</color>吧",
 	"建造材料准备充足！ 点击<color=#ffde38>开始建造</color>",
 	"点击<color=#ff7d36>确定</color>开始建造"

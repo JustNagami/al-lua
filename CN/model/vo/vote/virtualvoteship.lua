@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VirtualVoteShip", import(".VoteShip"))
+local var_0_0 = class("VirtualVoteShip", import(".VoteShip"))
 
 function var_0_0.GenConfigId(arg_1_0, arg_1_1)
 	return arg_1_1

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCheaterTavernCardViewManager")
+local var_0_0 = class("IslandCheaterTavernCardViewManager")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.uiContainer = arg_1_1

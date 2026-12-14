@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EffectLaser", import("view.miniGame.gameView.RyzaMiniGame.effect.TargetEffect"))
+local var_0_0 = class("EffectLaser", import("view.miniGame.gameView.RyzaMiniGame.effect.TargetEffect"))
 
 function var_0_0.GetBaseOrder(arg_1_0)
 	if arg_1_0.mark == "N" then

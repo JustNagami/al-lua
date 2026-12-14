@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dShopMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("Dorm3dShopMediator", import("view.base.ContextMediator"))
 
 var_0_0.OPEN_DETAIL = "Dorm3dShopMediator.OPEN_DETAIL"
 var_0_0.SHOW_SHOPPING_CONFIRM_WINDOW = "Dorm3dShopMediator.SHOW_SHOPPING_CONFIRM_WINDOW"

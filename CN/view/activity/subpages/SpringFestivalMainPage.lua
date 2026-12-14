@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpringFestivalMainPage", import(".TemplatePage.PreviewTemplatePage"))
+local var_0_0 = class("SpringFestivalMainPage", import(".TemplatePage.PreviewTemplatePage"))
 local var_0_1 = {
 	2,
 	3,

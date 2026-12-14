@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WuQiFittingDisplayPage", import("view.base.BaseActivityPage"))
+local var_0_0 = class("WuQiFittingDisplayPage", import("view.base.BaseActivityPage"))
 
 var_0_0.blueprintGroupId = 39904
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandView", import(".IslandBaseView"))
+local var_0_0 = class("IslandView", import(".IslandBaseView"))
 
 function var_0_0.Init(arg_1_0)
 	arg_1_0._unitList = {}

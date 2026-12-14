@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandGenericBuilder", import(".IslandBaseBuilder"))
+local var_0_0 = class("IslandGenericBuilder", import(".IslandBaseBuilder"))
 
 function var_0_0.Load(arg_1_0, arg_1_1, arg_1_2)
 	local var_1_0 = {}

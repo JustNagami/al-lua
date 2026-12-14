@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PacGameView", import("..BaseMiniGameView"))
+local var_0_0 = class("PacGameView", import("..BaseMiniGameView"))
 local var_0_1 = 81
 
 function var_0_0.Ctor(arg_1_0)

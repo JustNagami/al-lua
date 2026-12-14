@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MetaCharacterScene", import("...base.BaseUI"))
+local var_0_0 = class("MetaCharacterScene", import("...base.BaseUI"))
 
 var_0_0.PAGES = {
 	REPAIR = 3,

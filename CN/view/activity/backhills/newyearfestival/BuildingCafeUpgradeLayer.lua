@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BuildingCafeUpgradeLayer", import(".BuildingUpgradeLayer"))
+local var_0_0 = class("BuildingCafeUpgradeLayer", import(".BuildingUpgradeLayer"))
 local var_0_1 = {
 	17,
 	18

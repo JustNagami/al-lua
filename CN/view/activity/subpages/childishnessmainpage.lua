@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChildishnessMainPage", import(".TemplatePage.PreviewTemplatePage"))
+local var_0_0 = class("ChildishnessMainPage", import(".TemplatePage.PreviewTemplatePage"))
 
 function var_0_0.OnFirstFlush(arg_1_0)
 	arg_1_0.super.OnFirstFlush(arg_1_0)

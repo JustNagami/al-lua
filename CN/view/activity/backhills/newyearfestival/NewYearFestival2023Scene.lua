@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewYearFestival2023Scene", import("..TemplateMV.BackHillTemplate"))
+local var_0_0 = class("NewYearFestival2023Scene", import("..TemplateMV.BackHillTemplate"))
 
 var_0_0.edge2area = {
 	default = "map_middle",

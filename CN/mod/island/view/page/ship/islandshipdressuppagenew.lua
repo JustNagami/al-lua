@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandShipDressUpPageNew", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandShipDressUpPageNew", import("...base.IslandBasePage"))
 
 var_0_0.CHANGE_SKIN = "IslandShipDressUpPage:CHANGE_SKIN"
 

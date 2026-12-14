@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.user_level = rawget(pg, "user_level") or setmetatable({
 	__name = "user_level"
 }, confNEO)

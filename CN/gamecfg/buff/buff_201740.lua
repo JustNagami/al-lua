@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026DOA三期活动 EX 先锋舰队额外增伤",
 	init_effect = "",

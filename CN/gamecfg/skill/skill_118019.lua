@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 118019,
 	name = "",
 	cd = 0,

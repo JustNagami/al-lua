@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipMainScene", import("...base.BaseUI"))
+local var_0_0 = class("ShipMainScene", import("...base.BaseUI"))
 local var_0_1 = 0
 local var_0_2 = 0.2
 local var_0_3 = 0.3

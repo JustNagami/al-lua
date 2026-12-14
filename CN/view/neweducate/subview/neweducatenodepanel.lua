@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateNodePanel", import("view.base.BaseSubView"))
+local var_0_0 = class("NewEducateNodePanel", import("view.base.BaseSubView"))
 
 var_0_0.NODE_TYPE = {
 	MAIN_OPTION = 104,

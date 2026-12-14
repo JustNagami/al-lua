@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CastleMainMediator", import("..base.ContextMediator"))
+local var_0_0 = class("CastleMainMediator", import("..base.ContextMediator"))
 
 var_0_0.CASTLE_ACT_OP = "castle act op"
 var_0_0.ADD_ITEM = "add item"

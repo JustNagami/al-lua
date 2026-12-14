@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandShipDressHelperMiniGameNew", import(".IslandShipDressHelperNew"))
+local var_0_0 = class("IslandShipDressHelperMiniGameNew", import(".IslandShipDressHelperNew"))
 
 function var_0_0.SetShipId(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	arg_1_0.super.SetShipId(arg_1_0, arg_1_1)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandPoolBase")
+local var_0_0 = class("IslandPoolBase")
 
 function var_0_0.Init(arg_1_0, arg_1_1)
 	arg_1_1()

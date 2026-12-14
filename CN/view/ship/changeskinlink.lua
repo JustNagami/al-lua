@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChangeSkinLink")
+local var_0_0 = class("ChangeSkinLink")
 
 var_0_0.L2D_SAVE_TEMPLATE_DISPOSE = {
 	705022,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateTask", import("model.vo.BaseVO"))
+local var_0_0 = class("EducateTask", import("model.vo.BaseVO"))
 
 var_0_0.SYSTEM_TYPE_MIND = 1
 var_0_0.SYSTEM_TYPE_TARGET = 2

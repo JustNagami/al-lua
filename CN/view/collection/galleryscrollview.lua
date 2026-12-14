@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GalleryScrollView")
+local var_0_0 = class("GalleryScrollView")
 
 var_0_0.GalleryPicGroupName = "GALLERY_PIC"
 

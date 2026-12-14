@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 50601,
 		say = "闲暇时分，不妨共赏此间风月……"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ItemInfoMediator", import("..base.ContextMediator"))
+local var_0_0 = class("ItemInfoMediator", import("..base.ContextMediator"))
 
 var_0_0.USE_ITEM = "ItemInfoMediator:USE_ITEM"
 var_0_0.COMPOSE_ITEM = "ItemInfoMediator:COMPOSE_ITEM"

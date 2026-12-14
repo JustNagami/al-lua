@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PublicGuild", import("..base.BaseGuild"))
+local var_0_0 = class("PublicGuild", import("..base.BaseGuild"))
 local var_0_1 = pg.guild_technology_template
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)

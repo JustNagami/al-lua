@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "免死标记-增加",
 	cd = 0,

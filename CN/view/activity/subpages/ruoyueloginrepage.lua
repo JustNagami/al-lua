@@ -1,1 +1,1 @@
-﻿return (class("RuoyueLoginRePage", import(".TemplatePage.LightLoginTemplatePage")))
+return (class("RuoyueLoginRePage", import(".TemplatePage.LightLoginTemplatePage")))

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandBookHelper")
+local var_0_0 = class("IslandBookHelper")
 
 function var_0_0.OnAddNewShip(arg_1_0)
 	getProxy(IslandProxy):GetIsland():GetBookAgency():OnAddNewShip(arg_1_0)

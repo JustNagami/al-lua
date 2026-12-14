@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GoldExchangeView")
+local var_0_0 = class("GoldExchangeView")
 
 var_0_0.itemid1 = 12
 var_0_0.itemid2 = 24

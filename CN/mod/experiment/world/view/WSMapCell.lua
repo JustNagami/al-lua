@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSMapCell", import("...BaseEntity"))
+local var_0_0 = class("WSMapCell", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	cell = "table",

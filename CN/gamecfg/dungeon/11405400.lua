@@ -1,4 +1,4 @@
-﻿return {
+return {
 	map_id = 10008,
 	id = 11405400,
 	stages = {

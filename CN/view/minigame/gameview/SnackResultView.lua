@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SnackResultView", import("...base.BaseSubView"))
+local var_0_0 = class("SnackResultView", import("...base.BaseSubView"))
 
 var_0_0.EXTable = {
 	[0] = 0,

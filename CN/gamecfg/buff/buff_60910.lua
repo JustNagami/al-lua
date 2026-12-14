@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "天恩浑仪",
 	time = 0,

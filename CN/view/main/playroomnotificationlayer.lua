@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayRoomNotificationLayer", import("..base.BaseUI"))
+local var_0_0 = class("PlayRoomNotificationLayer", import("..base.BaseUI"))
 
 var_0_0.InitCount = 10
 var_0_0.MaxCount = 100

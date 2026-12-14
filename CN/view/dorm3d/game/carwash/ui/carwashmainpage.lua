@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CarWashMainPage", import("view.dorm3d.Game.Dorm3dGameBaseSubView"))
+local var_0_0 = class("CarWashMainPage", import("view.dorm3d.Game.Dorm3dGameBaseSubView"))
 
 var_0_0.SHOW_BLACK_SCREEN = "CarWashMainPage.SHOW_BLACK_SCREEN"
 var_0_0.SHOW_HELP_BOX = "CarWashMainPage.SHOW_HELP_BOX"

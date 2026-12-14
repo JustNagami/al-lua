@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PileGameSignedMediator", import("...base.ContextMediator"))
+local var_0_0 = class("PileGameSignedMediator", import("...base.ContextMediator"))
 
 var_0_0.ON_GET_AWARD = "PileGameSignedMediator:ON_GET_AWARD"
 var_0_0.MINIGAME_ID = 5

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_guidepage = rawget(pg, "activity_guidepage") or setmetatable({
 	__name = "activity_guidepage"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("JiujiuYoyoPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("JiujiuYoyoPage", import("...base.BaseActivityPage"))
 local var_0_1 = PLATFORM_CODE == PLATFORM_JP or PLATFORM_CODE == PLATFORM_CHT
 
 function var_0_0.OnInit(arg_1_0)

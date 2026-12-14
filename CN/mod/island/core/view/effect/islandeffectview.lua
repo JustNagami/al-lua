@@ -1,4 +1,4 @@
-﻿local var_0_0 = import(".IslandRecEnergyEffect")
+local var_0_0 = import(".IslandRecEnergyEffect")
 local var_0_1 = class("IslandEffectView", import("..IslandBaseHudView"))
 local var_0_2 = {
 	var_0_0

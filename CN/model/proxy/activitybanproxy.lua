@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityBanProxy", import(".NetProxy"))
+local var_0_0 = class("ActivityBanProxy", import(".NetProxy"))
 
 var_0_0.TYPE = {
 	SCENE = 1

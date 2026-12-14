@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewAirFightResultGradePage", import("..NewBattleResultGradePage"))
+local var_0_0 = class("NewAirFightResultGradePage", import("..NewBattleResultGradePage"))
 
 function var_0_0.LoadGrade(arg_1_0, arg_1_1)
 	local var_1_0 = {

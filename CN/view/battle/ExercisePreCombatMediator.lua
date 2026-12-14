@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ExercisePreCombatMediator", import("..base.ContextMediator"))
+local var_0_0 = class("ExercisePreCombatMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_START = "ExercisePreCombatMediator:ON_START"
 var_0_0.ON_CHANGE_FLEET = "ExercisePreCombatMediator:ON_CHANGE_FLEET"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OtherworldMapScene", import("view.activity.BossSingle.BossSingleSceneTemplate"))
+local var_0_0 = class("OtherworldMapScene", import("view.activity.BossSingle.BossSingleSceneTemplate"))
 local var_0_1 = "otherworld_scroll_value_x"
 local var_0_2 = "otherworld_mode"
 

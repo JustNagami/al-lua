@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildMissionNode", import("...BaseVO"))
+local var_0_0 = class("GuildMissionNode", import("...BaseVO"))
 
 var_0_0.STATE_DOING = 0
 var_0_0.STATE_SUCCESS = 1

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BuildShipRemindMediator", import("...base.ContextMediator"))
+local var_0_0 = class("BuildShipRemindMediator", import("...base.ContextMediator"))
 
 var_0_0.SHOW_NEW_SHIP = "BuildShipRemindMediator.SHOW_NEW_SHIP"
 var_0_0.ON_LOCK = "BuildShipRemindMediator.ON_LOCK"

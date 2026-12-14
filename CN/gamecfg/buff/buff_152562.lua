@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "弹幕",
 	time = 0,

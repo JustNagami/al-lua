@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainActBoatAdBtn", import(".MainBaseActivityBtn"))
+local var_0_0 = class("MainActBoatAdBtn", import(".MainBaseActivityBtn"))
 
 function var_0_0.GetEventName(arg_1_0)
 	return "event_boat_ad_game"

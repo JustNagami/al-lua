@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandAutoCollectHelper")
+local var_0_0 = class("IslandAutoCollectHelper")
 
 var_0_0.SelectType = {
 	Gather = 3,

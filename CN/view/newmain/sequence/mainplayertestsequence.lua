@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainPlayerTestSequence")
+local var_0_0 = class("MainPlayerTestSequence")
 
 function var_0_0.Execute(arg_1_0, arg_1_1)
 	if ISLAND_PLAYER_TESTING then

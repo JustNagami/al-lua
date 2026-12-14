@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainActBlackFridaySalesBtn", import(".MainBaseActivityBtn"))
+local var_0_0 = class("MainActBlackFridaySalesBtn", import(".MainBaseActivityBtn"))
 
 function var_0_0.InShowTime(arg_1_0)
 	local var_1_0 = var_0_0.super.InShowTime(arg_1_0)

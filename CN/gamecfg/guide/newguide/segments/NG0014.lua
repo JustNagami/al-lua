@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"点击help按钮查看限界挑战帮助！"
 }
 

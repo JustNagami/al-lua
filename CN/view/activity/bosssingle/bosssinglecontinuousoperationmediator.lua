@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossSingleContinuousOperationMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("BossSingleContinuousOperationMediator", import("view.base.ContextMediator"))
 
 var_0_0.CONTINUE_OPERATION = "BossSingleContinuousOperationMediator:CONTINUE_OPERATION"
 var_0_0.ON_REENTER = "BossSingleContinuousOperationMediator:ON_REENTER"

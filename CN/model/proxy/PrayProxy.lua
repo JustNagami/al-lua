@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Prayproxy", import(".NetProxy"))
+local var_0_0 = class("Prayproxy", import(".NetProxy"))
 
 var_0_0.STATE_HOME = 1
 var_0_0.STATE_SELECT_POOL = 2

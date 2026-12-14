@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsAccountJPPanle", import(".SettingsBasePanel"))
+local var_0_0 = class("SettingsAccountJPPanle", import(".SettingsBasePanel"))
 
 function var_0_0.GetUIName(arg_1_0)
 	return "SettingsAccountJP"

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 5,
 	name = "2025约战联动 角色支援 鸢一折纸",
 	init_effect = "",

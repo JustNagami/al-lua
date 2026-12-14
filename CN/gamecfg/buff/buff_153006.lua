@@ -1,4 +1,4 @@
-﻿return {
+return {
 	icon = 153000,
 	name = "",
 	time = 10,

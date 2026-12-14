@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGameTaskMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("AuctionGameTaskMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_TASK_GO = "AuctionGameTaskMediator::ON_TASK_GO"
 var_0_0.ON_TASK_SUBMIT = "AuctionGameTaskMediator::ON_TASK_SUBMIT"

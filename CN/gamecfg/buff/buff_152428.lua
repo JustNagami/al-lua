@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "小锤航空点燃",
 	time = 6.1,

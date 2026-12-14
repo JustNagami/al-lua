@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TSTask")
+local var_0_0 = class("TSTask")
 
 function var_0_0.SetJob(arg_1_0, arg_1_1)
 	arg_1_0.job = arg_1_1

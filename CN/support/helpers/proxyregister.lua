@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ProxyRegister")
+local var_0_0 = class("ProxyRegister")
 
 var_0_0.SecondCall = "sec"
 var_0_0.MinuteCall = "min"

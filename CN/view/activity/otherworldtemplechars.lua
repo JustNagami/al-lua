@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OtherWorldTempleChars")
+local var_0_0 = class("OtherWorldTempleChars")
 local var_0_1 = "other_world_temple_char"
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)

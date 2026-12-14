@@ -1,4 +1,4 @@
-﻿return {
+return {
 	desc_get = "",
 	name = "迷雾强化II挂载敌方buff",
 	init_effect = "",

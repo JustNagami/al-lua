@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 295032,
 	name = "2026信标BOSS 可怖meta 跳转阶段",
 	cd = 0,

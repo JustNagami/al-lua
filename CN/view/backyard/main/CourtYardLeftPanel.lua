@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardLeftPanel", import(".CourtYardBasePanel"))
+local var_0_0 = class("CourtYardLeftPanel", import(".CourtYardBasePanel"))
 
 function var_0_0.GetUIName(arg_1_0)
 	return "main/leftPanel"

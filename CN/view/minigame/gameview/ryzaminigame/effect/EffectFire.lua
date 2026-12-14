@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EffectFire", import("view.miniGame.gameView.RyzaMiniGame.effect.TargetEffect"))
+local var_0_0 = class("EffectFire", import("view.miniGame.gameView.RyzaMiniGame.effect.TargetEffect"))
 
 function var_0_0.GetBaseOrder(arg_1_0)
 	return "floor"

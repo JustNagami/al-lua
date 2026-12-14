@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2026虎UR活动 剧情战 无限回血",
 	cd = 0,

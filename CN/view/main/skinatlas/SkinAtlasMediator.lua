@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SkinAtlasMediator", import("...base.ContextMediator"))
+local var_0_0 = class("SkinAtlasMediator", import("...base.ContextMediator"))
 
 var_0_0.OPEN_INDEX = "SkinAtlasMediator:OPEN_INDEX"
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandBaseScene", import("view.base.BaseUI"))
+local var_0_0 = class("IslandBaseScene", import("view.base.BaseUI"))
 
 var_0_0.ON_SCENE_LOADED = "IslandBaseScene:ON_SCENE_LOADED"
 var_0_0.LINK_CORE_EVENT = "IslandBaseScene:LINK_CORE_EVENT"

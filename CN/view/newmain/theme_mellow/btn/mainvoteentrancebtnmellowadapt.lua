@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainVoteEntranceBtnMellowAdapt", import(".MainCommonSpActBtnAdapt"))
+local var_0_0 = class("MainVoteEntranceBtnMellowAdapt", import(".MainCommonSpActBtnAdapt"))
 
 function var_0_0.GetContainer(arg_1_0)
 	return arg_1_0.root:Find("right")

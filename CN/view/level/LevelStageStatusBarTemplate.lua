@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LevelStageStatusBarTemplate", BaseSubPanel)
+local var_0_0 = class("LevelStageStatusBarTemplate", BaseSubPanel)
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.anim = arg_1_0._go:GetComponent(typeof(Animator))

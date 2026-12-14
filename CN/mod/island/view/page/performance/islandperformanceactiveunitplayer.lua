@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandPerformanceActiveUnitPlayer", import(".IslandBasePerformancePlayer"))
+local var_0_0 = class("IslandPerformanceActiveUnitPlayer", import(".IslandBasePerformancePlayer"))
 
 function var_0_0.Play(arg_1_0, arg_1_1, arg_1_2)
 	local var_1_0 = arg_1_1.unitType or IslandConst.UNIT_LIST_OBJ

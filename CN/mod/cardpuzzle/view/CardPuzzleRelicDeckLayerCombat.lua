@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CardPuzzleRelicDeckLayerCombat", CardPuzzleRelicDeckLayer)
+local var_0_0 = class("CardPuzzleRelicDeckLayerCombat", CardPuzzleRelicDeckLayer)
 
 function var_0_0.getUIName(arg_1_0)
 	return "CardTowerGiftDeckCombat"

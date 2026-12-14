@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LivingAreaCover", import(".BaseVO"))
+local var_0_0 = class("LivingAreaCover", import(".BaseVO"))
 
 var_0_0.TYPE_DAY = "day"
 var_0_0.TYPE_NIGHT = "night"

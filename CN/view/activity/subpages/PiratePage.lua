@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PiratePage", import("view.base.BaseActivityPage"))
+local var_0_0 = class("PiratePage", import("view.base.BaseActivityPage"))
 
 var_0_0.PROGRESS_TEXT = "%d/7"
 var_0_0.DIALOG_DELAY = 15

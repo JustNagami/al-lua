@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dBaseMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("Dorm3dBaseMediator", import("view.base.ContextMediator"))
 
 function var_0_0.GetDefaultSystemClasses()
 	return DormConst.GetDefaultSystemClasses()

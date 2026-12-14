@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025拉斐尔活动D2 代行者VII「Pulverization」 召唤小怪",
 	cd = 0,

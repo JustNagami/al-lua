@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandGoundLayerSystem", import("Mod.Island.Core.View.SceneObject.IslandSceneUnit"))
+local var_0_0 = class("IslandGoundLayerSystem", import("Mod.Island.Core.View.SceneObject.IslandSceneUnit"))
 
 function var_0_0.OnAttach(arg_1_0, arg_1_1)
 	arg_1_0.floorTileRenderer = arg_1_1:GetComponent(typeof(BLHX.Rendering.FloorTileRenderer))

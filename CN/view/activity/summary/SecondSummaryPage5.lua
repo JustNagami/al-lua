@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SecondSummaryPage5", import(".SummaryAnimationPage"))
+local var_0_0 = class("SecondSummaryPage5", import(".SummaryAnimationPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	setText(arg_1_0._tf:Find("window_share_1/name"), arg_1_0.summaryInfoVO.name)

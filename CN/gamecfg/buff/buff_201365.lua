@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "2025荷兰活动 堤坝防御带",
 	init_effect = "",

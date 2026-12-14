@@ -1,4 +1,4 @@
-﻿local var_0_0 = require("protobuf")
+local var_0_0 = require("protobuf")
 
 module("p17_pb", package.seeall)
 

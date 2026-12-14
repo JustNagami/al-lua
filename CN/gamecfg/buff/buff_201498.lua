@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 30,
 	name = "2025马塞纳活动 剧情战 指挥官技能触发",
 	init_effect = "",

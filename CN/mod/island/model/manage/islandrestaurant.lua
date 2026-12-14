@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandRestaurant", import("model.vo.BaseVO"))
+local var_0_0 = class("IslandRestaurant", import("model.vo.BaseVO"))
 
 var_0_0.STATUS = {
 	PREPARE = "prepare",

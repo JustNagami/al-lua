@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSCarryItem", import(".WSMapTransform"))
+local var_0_0 = class("WSCarryItem", import(".WSMapTransform"))
 
 var_0_0.Fields = {
 	wsMapPath = "table",

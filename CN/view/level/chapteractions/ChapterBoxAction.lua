@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterBoxAction", import(".ChapterCommonAction"))
+local var_0_0 = class("ChapterBoxAction", import(".ChapterCommonAction"))
 
 function var_0_0.applyTo(arg_1_0, arg_1_1, arg_1_2)
 	if arg_1_2 then

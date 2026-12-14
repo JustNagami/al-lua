@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGameMainSettlementMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("AuctionGameMainSettlementMediator", import("view.base.ContextMediator"))
 
 function var_0_0.register(arg_1_0)
 	local var_1_0 = getProxy(ContextProxy):getContextByMediator(AuctionGameMainMediator)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LiquorFloorBookLayer", import("view.base.BaseUI"))
+local var_0_0 = class("LiquorFloorBookLayer", import("view.base.BaseUI"))
 local var_0_1 = 3
 local var_0_2 = 3
 local var_0_3 = 1

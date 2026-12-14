@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 49905,
 		say = "指挥官，听说今天岛上要摆宴席，还有不错的饮品。"

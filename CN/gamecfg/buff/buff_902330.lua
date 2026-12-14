@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "航空作战技巧",
 	init_effect = "jinengchufared",

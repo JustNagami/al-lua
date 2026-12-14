@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFriendBlackListPage", import(".IslandFriendWhiteListPage"))
+local var_0_0 = class("IslandFriendBlackListPage", import(".IslandFriendWhiteListPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandFriendListUI4BlackList"

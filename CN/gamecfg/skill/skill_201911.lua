@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201911,
 	name = "2026虎UR活动 万众一心",
 	cd = 0,

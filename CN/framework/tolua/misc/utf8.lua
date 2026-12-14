@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	next_raw = function(arg_1_0, arg_1_1)
 		if not arg_1_1 then
 			if #arg_1_0 == 0 then

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSettingsConst")
+local var_0_0 = class("IslandSettingsConst")
 
 var_0_0.ISLAND_JOY_STICK_DEFAULT_PREFERENCE = {
 	x = 248,

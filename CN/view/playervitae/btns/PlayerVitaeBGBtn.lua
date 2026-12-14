@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerVitaeBGBtn", import(".PlayerVitaeBaseBtn"))
+local var_0_0 = class("PlayerVitaeBGBtn", import(".PlayerVitaeBaseBtn"))
 
 function var_0_0.GetBgName(arg_1_0)
 	if arg_1_0:IsHrzType() then

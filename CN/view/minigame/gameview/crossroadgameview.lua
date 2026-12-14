@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CrossRoadGameView", import("..BaseMiniGameView"))
+local var_0_0 = class("CrossRoadGameView", import("..BaseMiniGameView"))
 local var_0_1 = 89
 
 var_0_0.LEAVEL_GAME = "leavel game"

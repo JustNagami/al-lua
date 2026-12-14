@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Friend", import(".Player"))
+local var_0_0 = class("Friend", import(".Player"))
 
 var_0_0.ONLINE = 1
 var_0_0.OFFLINE = 0

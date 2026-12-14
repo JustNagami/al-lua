@@ -1,4 +1,4 @@
-﻿local var_0_0 = rawget
+local var_0_0 = rawget
 local var_0_1 = UnityEngine.Time
 local var_0_2 = tolua.gettime
 local var_0_3 = {

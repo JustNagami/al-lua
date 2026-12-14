@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewGuildResultGradePage", import("..NewBattleResultGradePage"))
+local var_0_0 = class("NewGuildResultGradePage", import("..NewBattleResultGradePage"))
 
 function var_0_0.LoadBG(arg_1_0, arg_1_1)
 	local var_1_0 = "Victory"

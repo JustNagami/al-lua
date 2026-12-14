@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "主线16章召唤烟幕发生蛋船",
 	painting = 0,

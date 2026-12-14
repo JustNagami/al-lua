@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TrainingCampMediator", import("..base.ContextMediator"))
+local var_0_0 = class("TrainingCampMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_GET = "TrainingCampMediator:ON_GET"
 var_0_0.ON_GO = "TrainingCampMediator:ON_GO"

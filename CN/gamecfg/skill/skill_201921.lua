@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2026虎UR活动 EX困难 弹幕吸血",
 	cd = 0,

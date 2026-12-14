@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RapidSeasideMedalAlbumView", import(".MedalAlbumTemplateView"))
+local var_0_0 = class("RapidSeasideMedalAlbumView", import(".MedalAlbumTemplateView"))
 
 var_0_0.GROUP_ID = 51113
 var_0_0.MEDAL_COUNT = 7

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.GuildLayerMgr = singletonClass("GuildLayerMgr")
 
 local var_0_0 = pg.GuildLayerMgr

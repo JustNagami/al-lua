@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipCalcHelper")
+local var_0_0 = class("ShipCalcHelper")
 
 function var_0_0.CalcDestoryRes(arg_1_0)
 	local var_1_0 = {}

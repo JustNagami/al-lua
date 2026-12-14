@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LittleSpeePage", import(".TemplatePage.PtTemplatePage"))
+local var_0_0 = class("LittleSpeePage", import(".TemplatePage.PtTemplatePage"))
 
 var_0_0.FILL_ANI_TIME = 0.5
 var_0_0.IMAGE_ANI_TIME = 0.5

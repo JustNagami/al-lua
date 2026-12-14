@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PuzzlaView")
+local var_0_0 = class("PuzzlaView")
 local var_0_1 = 0.3
 local var_0_2 = 0
 local var_0_3 = 5

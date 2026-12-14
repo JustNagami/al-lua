@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 30129,
 		say = "塔什干，要来比比看谁先跑到海边吗？"

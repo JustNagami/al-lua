@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BlackFriday2026AwardPage", import("view.activity.CorePage.PSS.Hei5.PSSHei5AwardPage"))
+local var_0_0 = class("BlackFriday2026AwardPage", import("view.activity.CorePage.PSS.Hei5.PSSHei5AwardPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "BlackFriday2026AwardPage"

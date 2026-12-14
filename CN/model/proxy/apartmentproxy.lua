@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ApartmentProxy", import(".NetProxy"))
+local var_0_0 = class("ApartmentProxy", import(".NetProxy"))
 
 var_0_0.UPDATE_APARTMENT = "ApartmentProxy.UPDATE_APARTMENT"
 var_0_0.UPDATE_ROOM = "ApartmentProxy.UPDATE_ROOM"

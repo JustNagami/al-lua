@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityPtData")
+local var_0_0 = class("ActivityPtData")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.dropList = arg_1_1:getDataConfig("drop_client")

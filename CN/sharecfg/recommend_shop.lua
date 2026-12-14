@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.recommend_shop = rawget(pg, "recommend_shop") or setmetatable({
 	__name = "recommend_shop"
 }, confNEO)

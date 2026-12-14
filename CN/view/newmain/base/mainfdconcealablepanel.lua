@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainFdConcealablePanel", import(".MainConcealablePanel"))
+local var_0_0 = class("MainFdConcealablePanel", import(".MainConcealablePanel"))
 
 function var_0_0.FillEmptySlot(arg_1_0, arg_1_1)
 	for iter_1_0 = 1, #arg_1_1 do

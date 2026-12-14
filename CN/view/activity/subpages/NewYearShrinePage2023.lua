@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewYearShrinePage2023", import(".NewYearShrinePage"))
+local var_0_0 = class("NewYearShrinePage2023", import(".NewYearShrinePage"))
 
 var_0_0.GO_MINI_GAME_ID = 45
 var_0_0.GO_BACKHILL_SCENE = SCENE.NEWYEAR_BACKHILL_2023

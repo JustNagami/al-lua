@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BoatAdCharControl")
+local var_0_0 = class("BoatAdCharControl")
 local var_0_1
 local var_0_2
 

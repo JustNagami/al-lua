@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewActivityBossSPResultGradePage", import(".NewActivityBossResultGradePage"))
+local var_0_0 = class("NewActivityBossSPResultGradePage", import(".NewActivityBossResultGradePage"))
 
 function var_0_0.LoadBGAndGrade(arg_1_0, arg_1_1)
 	parallelAsync({

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AsyncExcutionRequestPackage")
+local var_0_0 = class("AsyncExcutionRequestPackage")
 
 function var_0_0.Resume(arg_1_0)
 	arg_1_0.suspended = nil

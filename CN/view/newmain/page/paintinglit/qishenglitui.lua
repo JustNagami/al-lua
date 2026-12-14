@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("QiShengLitUI", import(".MainPaintingLitUI"))
+local var_0_0 = class("QiShengLitUI", import(".MainPaintingLitUI"))
 local var_0_1 = {
 	["Particle System_1"] = {
 		max_particle = 20,

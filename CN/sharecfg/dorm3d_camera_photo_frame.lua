@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.dorm3d_camera_photo_frame = rawget(pg, "dorm3d_camera_photo_frame") or setmetatable({
 	__name = "dorm3d_camera_photo_frame"
 }, confNEO)

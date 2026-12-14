@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardThemeMsgBoxPage", import(".BackYardFurnitureMsgBoxPage"))
+local var_0_0 = class("BackYardThemeMsgBoxPage", import(".BackYardFurnitureMsgBoxPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "ThemeMsgboxPage"

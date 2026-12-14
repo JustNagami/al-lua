@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Map", import(".BaseVO"))
+local var_0_0 = class("Map", import(".BaseVO"))
 
 var_0_0.INVALID = 0
 var_0_0.SCENARIO = 1

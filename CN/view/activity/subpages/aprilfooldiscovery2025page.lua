@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AprilFoolDiscovery2025Page", import(".AprilFoolDiscoveryRePage"))
+local var_0_0 = class("AprilFoolDiscovery2025Page", import(".AprilFoolDiscoveryRePage"))
 local var_0_1 = "burinteam"
 
 function var_0_0.OnInit(arg_1_0)

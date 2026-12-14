@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.cartoon = rawget(pg, "cartoon") or setmetatable({
 	__name = "cartoon"
 }, confNEO)

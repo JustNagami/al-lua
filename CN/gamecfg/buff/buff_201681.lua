@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 10,
 	name = "2025列克星敦II活动 剧情战2 我方额外单位",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm", import("..BaseVO"))
+local var_0_0 = class("Dorm", import("..BaseVO"))
 
 var_0_0.MAX_FLOOR = 2
 var_0_0.MAX_LEVEL = 4

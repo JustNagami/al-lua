@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "2026莫斯科活动 EX 困难 空袭清除标记",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025信标BOSS 夕立meta 点燃结束时去掉一层点燃计数",
 	cd = 0,

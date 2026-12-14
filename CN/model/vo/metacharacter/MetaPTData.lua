@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MetaPTData")
+local var_0_0 = class("MetaPTData")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	local var_1_0 = arg_1_1.group_id

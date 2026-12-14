@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LoveLetterActivityMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("LoveLetterActivityMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_SELECT_GROUP = "LoveLetterActivityMediator.ON_SELECT_GROUP"
 var_0_0.ON_REALIZE_GIFT = "LoveLetterActivityMediator.ON_REALIZE_GIFT"

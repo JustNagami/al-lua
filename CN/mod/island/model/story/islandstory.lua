@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandStory")
+local var_0_0 = class("IslandStory")
 
 var_0_0.MODE_BUBBLE = 9
 var_0_0.MODE_DIALOGUE = 10

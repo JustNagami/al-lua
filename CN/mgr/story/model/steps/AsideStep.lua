@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AsideStep", import(".StoryStep"))
+local var_0_0 = class("AsideStep", import(".StoryStep"))
 
 var_0_0.ASIDE_TYPE_HRZ = 1
 var_0_0.ASIDE_TYPE_VEC = 2

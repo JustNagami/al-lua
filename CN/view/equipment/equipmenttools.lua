@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	IsMatchKey = function(arg_1_0, arg_1_1)
 		if not arg_1_1 or arg_1_1 == "" then
 			return true

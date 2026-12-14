@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VeritasAcademySkinMagazinePage", import("view.activity.CorePage.CorSkinMagazineTemplatePage"))
+local var_0_0 = class("VeritasAcademySkinMagazinePage", import("view.activity.CorePage.CorSkinMagazineTemplatePage"))
 
 var_0_0.EXPAND_WIDTH = 975
 var_0_0.CLOSE_WIDTH = 221

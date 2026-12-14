@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ValentineQte2Page", import("view.base.BaseActivityPage"))
+local var_0_0 = class("ValentineQte2Page", import("view.base.BaseActivityPage"))
 
 var_0_0.MINIGAME_HUB_ID = 63
 var_0_0.MINIGAME_ID = 50

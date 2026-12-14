@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.world_port_data = rawget(pg, "world_port_data") or setmetatable({
 	__name = "world_port_data"
 }, confNEO)

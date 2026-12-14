@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CutFruitGameRunningData")
+local var_0_0 = class("CutFruitGameRunningData")
 
 function var_0_0.Ctor(arg_1_0)
 	return

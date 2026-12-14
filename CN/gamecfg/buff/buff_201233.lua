@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024春节共斗 防止先锋领舰被牵引",
 	time = 0.1,

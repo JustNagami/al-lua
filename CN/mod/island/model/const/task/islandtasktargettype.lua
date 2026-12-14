@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTaskTargetType")
+local var_0_0 = class("IslandTaskTargetType")
 
 var_0_0.INTERACTION = 1
 var_0_0.APPROACH = 2

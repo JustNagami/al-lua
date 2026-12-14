@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 20212,
 		say = "指挥官，我烤了些曲奇饼，茶也已经泡好了，先坐下来休息会儿吧。"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTaskConditionType")
+local var_0_0 = class("IslandTaskConditionType")
 
 var_0_0.GOT_ACHIEVEMENT = 1
 var_0_0.FINISH_TASK = 2

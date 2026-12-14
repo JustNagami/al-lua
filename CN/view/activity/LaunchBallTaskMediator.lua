@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LaunchBallTaskMediator", import("..base.ContextMediator"))
+local var_0_0 = class("LaunchBallTaskMediator", import("..base.ContextMediator"))
 
 var_0_0.SUBMIT_ALL = "SUBMIT_ALL"
 

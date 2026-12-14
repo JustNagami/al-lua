@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFinishDelegationCommand", pm.SimpleCommand)
+local var_0_0 = class("IslandFinishDelegationCommand", pm.SimpleCommand)
 
 var_0_0.END_DELEGATION = "IslandFinishDelegationCommand:END_DELEGATION"
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Fushun3GameConst")
+local var_0_0 = class("Fushun3GameConst")
 
 var_0_0.mini_game_leave = "mini_game_leave"
 var_0_0.mini_game_pause = "mini_game_pause"

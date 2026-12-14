@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandMsgBox", import("view.base.BaseSubView"))
+local var_0_0 = class("IslandMsgBox", import("view.base.BaseSubView"))
 
 var_0_0.TYPE_COMMON = 1
 var_0_0.TYPE_ITEM = 2

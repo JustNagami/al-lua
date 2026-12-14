@@ -1,4 +1,4 @@
-﻿return {
+return {
 	skillSlotCount = 2,
 	height = 15,
 	id = "map_101",

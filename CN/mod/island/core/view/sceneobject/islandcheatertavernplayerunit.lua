@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCheaterTavernPlayerUnit", import(".IslandSceneUnit"))
+local var_0_0 = class("IslandCheaterTavernPlayerUnit", import(".IslandSceneUnit"))
 local var_0_1 = {
 	Question = 1
 }

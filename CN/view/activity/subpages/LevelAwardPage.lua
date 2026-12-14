@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LevelAwardPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("LevelAwardPage", import("...base.BaseActivityPage"))
 
 function var_0_0.getResource(arg_1_0)
 	local var_1_0 = {

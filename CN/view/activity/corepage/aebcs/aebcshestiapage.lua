@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AEBCSHestiaPage", import("view.activity.CorePage.BRS.HeiYanPtPage"))
+local var_0_0 = class("AEBCSHestiaPage", import("view.activity.CorePage.BRS.HeiYanPtPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	var_0_0.super.OnInit(arg_1_0)

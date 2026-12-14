@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardPedestalFloorPaper", import(".CourtYardPedestalStructure"))
+local var_0_0 = class("CourtYardPedestalFloorPaper", import(".CourtYardPedestalStructure"))
 local var_0_1 = {
 	0.5,
 	0.67,

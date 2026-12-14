@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanTechnologyPlayerSkillView", import("..roleSkill.ReversePacmanTechnologyRoleSkillView"))
+local var_0_0 = class("ReversePacmanTechnologyPlayerSkillView", import("..roleSkill.ReversePacmanTechnologyRoleSkillView"))
 
 function var_0_0.Init(arg_1_0)
 	arg_1_0.itemList = {}

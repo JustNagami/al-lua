@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ManualsMapActCard")
+local var_0_0 = class("ManualsMapActCard")
 
 function var_0_0.GetLoader(arg_1_0)
 	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()

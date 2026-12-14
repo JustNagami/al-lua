@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dTrackCommand", pm.SimpleCommand)
+local var_0_0 = class("Dorm3dTrackCommand", pm.SimpleCommand)
 
 var_0_0.TYPE_DORM_ENTER = 1
 var_0_0.TYPE_DORM_TOUCH = 2

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.open_systems_limited = rawget(pg, "open_systems_limited") or setmetatable({
 	__name = "open_systems_limited"
 }, confNEO)

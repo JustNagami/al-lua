@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardWallFurniture", import(".CourtYardFurniture"))
+local var_0_0 = class("CourtYardWallFurniture", import(".CourtYardFurniture"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	pg.furniture_data_template[arg_1_2.configId or arg_1_2.id].size[2] = 1

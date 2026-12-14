@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 local var_0_1 = import(".SegmentUtil")
 local var_0_2 = 1e-06
 

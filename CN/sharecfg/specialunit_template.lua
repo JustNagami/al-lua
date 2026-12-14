@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.specialunit_template = rawget(pg, "specialunit_template") or setmetatable({
 	__name = "specialunit_template"
 }, confNEO)

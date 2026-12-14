@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "潜艇编队：先锋仅1艘时受到伤害降低",
 	time = 0,

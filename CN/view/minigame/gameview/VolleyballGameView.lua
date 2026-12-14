@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VolleyballGameView", import("..BaseMiniGameView"))
+local var_0_0 = class("VolleyballGameView", import("..BaseMiniGameView"))
 local var_0_1 = {
 	"maliluosi_2_DOA",
 	"suixiang_2_doa",

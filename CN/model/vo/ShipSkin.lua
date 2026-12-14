@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipSkin", import(".BaseVO"))
+local var_0_0 = class("ShipSkin", import(".BaseVO"))
 
 var_0_0.SKIN_TYPE_DEFAULT = -1
 var_0_0.SKIN_TYPE_COMMON_FASHION = 0

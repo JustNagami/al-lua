@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommonCalcHelper")
+local var_0_0 = class("CommonCalcHelper")
 
 function var_0_0.CalcDungeonHp(arg_1_0, arg_1_1)
 	local var_1_0 = 0

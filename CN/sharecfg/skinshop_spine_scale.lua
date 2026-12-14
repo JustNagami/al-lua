@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.skinshop_spine_scale = rawget(pg, "skinshop_spine_scale") or setmetatable({
 	__name = "skinshop_spine_scale"
 }, confNEO)

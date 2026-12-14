@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NcDoStroll", import("..base.NodeCanvasBaseTask"))
+local var_0_0 = class("NcDoStroll", import("..base.NodeCanvasBaseTask"))
 
 function var_0_0.Ctor(arg_1_0)
 	var_0_0.super.Ctor(arg_1_0)

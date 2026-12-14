@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Technology", import(".BaseVO"))
+local var_0_0 = class("Technology", import(".BaseVO"))
 
 function var_0_0.bindConfigTable(arg_1_0)
 	return pg.technology_data_template

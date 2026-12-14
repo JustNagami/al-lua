@@ -1,1 +1,1 @@
-﻿return (class("VotingResulitAward2Page", import(".VotingResulitAwardPage")))
+return (class("VotingResulitAward2Page", import(".VotingResulitAwardPage")))

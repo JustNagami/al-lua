@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LaunchBallPlayerControl")
+local var_0_0 = class("LaunchBallPlayerControl")
 local var_0_1 = {
 	{
 		id = 1,

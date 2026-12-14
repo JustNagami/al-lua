@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandQTEMiniGameMediator", import("..base.ContextMediator"))
+local var_0_0 = class("IslandQTEMiniGameMediator", import("..base.ContextMediator"))
 
 var_0_0.GAME_FINISH = "IslandQTEMiniGameMediator.GAME_FINISH"
 

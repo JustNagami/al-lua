@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ClueBuffSelectMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("ClueBuffSelectMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_FLEET_SELECT = "ClueBuffSelectMediator.ON_FLEET_SELECT"
 

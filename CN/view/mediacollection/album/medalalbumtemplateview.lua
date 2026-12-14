@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StarLightMedalAlbumView", import("view.base.BaseUI"))
+local var_0_0 = class("StarLightMedalAlbumView", import("view.base.BaseUI"))
 
 var_0_0.ICON_SCALE = 1.35
 var_0_0.MEDAL_COUNT = 8

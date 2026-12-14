@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandBaseMsgboxWindow", import("view.base.BaseSubView"))
+local var_0_0 = class("IslandBaseMsgboxWindow", import("view.base.BaseSubView"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0.view = arg_1_1

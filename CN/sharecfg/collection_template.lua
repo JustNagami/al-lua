@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.collection_template = rawget(pg, "collection_template") or setmetatable({
 	__name = "collection_template"
 }, confNEO)

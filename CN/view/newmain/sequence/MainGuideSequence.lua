@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainGuideSequence")
+local var_0_0 = class("MainGuideSequence")
 local var_0_1 = {
 	{
 		id = "NG002",

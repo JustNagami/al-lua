@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildLogInfo", import("..BaseVO"))
+local var_0_0 = class("GuildLogInfo", import("..BaseVO"))
 
 var_0_0.CMD_TYPE_JOIN = 1
 var_0_0.CMD_TYPE_SET_DUTY = 2

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BeatMonsterController")
+local var_0_0 = class("BeatMonsterController")
 
 function var_0_0.Ctor(arg_1_0)
 	arg_1_0.mediator = BeatMonsterMeidator.New(arg_1_0)

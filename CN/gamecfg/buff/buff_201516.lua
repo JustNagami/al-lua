@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 2,
 	name = "2025白凤UR活动 EX 精神同步 发射器",
 	init_effect = "",

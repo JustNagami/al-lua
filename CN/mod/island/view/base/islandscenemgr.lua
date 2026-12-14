@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSceneMgr")
+local var_0_0 = class("IslandSceneMgr")
 local var_0_1 = false
 local var_0_2 = 1
 local var_0_3 = 2

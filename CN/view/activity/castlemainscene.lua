@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CastleMainScene", import("..base.BaseUI"))
+local var_0_0 = class("CastleMainScene", import("..base.BaseUI"))
 
 var_0_0.optionsPath = {
 	"main/top/btn_home"

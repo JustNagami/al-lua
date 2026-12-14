@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 
 var_0_0.GAME_ID = 89
 var_0_0.menu_bgm = "story-richang-6"

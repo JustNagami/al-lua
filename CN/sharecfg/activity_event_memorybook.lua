@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_event_memorybook = rawget(pg, "activity_event_memorybook") or setmetatable({
 	__name = "activity_event_memorybook"
 }, confNEO)

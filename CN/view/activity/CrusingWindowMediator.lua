@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CrusingWindowMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("CrusingWindowMediator", import("view.base.ContextMediator"))
 
 var_0_0.GO_CRUSING = "CrusingWindowMediator.GO_CRUSING"
 

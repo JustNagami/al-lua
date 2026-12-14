@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "皇家财富",
 	cd = 0,

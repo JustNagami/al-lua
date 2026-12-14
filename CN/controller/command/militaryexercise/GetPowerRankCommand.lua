@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GetPowerRankCommand", pm.SimpleCommand)
+local var_0_0 = class("GetPowerRankCommand", pm.SimpleCommand)
 local var_0_1 = 100
 local var_0_2 = 5
 

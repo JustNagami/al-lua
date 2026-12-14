@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.technology_catchup_template = rawget(pg, "technology_catchup_template") or setmetatable({
 	__name = "technology_catchup_template"
 }, confNEO)

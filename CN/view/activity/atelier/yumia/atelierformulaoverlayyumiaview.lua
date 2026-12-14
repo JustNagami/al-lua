@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AtelierFormulaOverlayYumiaView", import("view.activity.Atelier.base.AtelierFormulaOverlayView"))
+local var_0_0 = class("AtelierFormulaOverlayYumiaView", import("view.activity.Atelier.base.AtelierFormulaOverlayView"))
 
 function var_0_0.InitCustom(arg_1_0)
 	setText(arg_1_0._tf:Find("closeBtn/Text"), i18n("yumia_atelier_tip6"))

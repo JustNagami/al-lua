@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldShopMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("WorldShopMediator", import("view.base.ContextMediator"))
 
 var_0_0.BUY_ITEM = "WorldShopMediator:BUY_ITEM"
 

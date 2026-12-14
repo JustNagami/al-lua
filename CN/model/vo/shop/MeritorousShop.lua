@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MeritorousShop", import(".BaseShop"))
+local var_0_0 = class("MeritorousShop", import(".BaseShop"))
 
 var_0_0.REFRESH_TYPE_AUTO = 1
 var_0_0.REFRESH_TYPE_MANUAL = 2

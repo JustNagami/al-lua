@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WinterFestival2025ShrineView", import(".Shrine2022View"))
+local var_0_0 = class("WinterFestival2025ShrineView", import(".Shrine2022View"))
 
 var_0_0.SHRINE_SELECT_SHIP_VIEW_CLS = WinterFestival2025ShrineSelectShipView
 var_0_0.SHRINE_SHIP_WORD_VIEW_CLS = WinterFestival2025ShrineShipWordView

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SaratogaWFSkinPage", import(".TemplatePage.PtTemplatePage"))
+local var_0_0 = class("SaratogaWFSkinPage", import(".TemplatePage.PtTemplatePage"))
 
 function var_0_0.OnFirstFlush(arg_1_0)
 	onButton(arg_1_0, arg_1_0.displayBtn, function()

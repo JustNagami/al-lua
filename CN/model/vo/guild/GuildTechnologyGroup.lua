@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildTechnologyGroup", import("..BaseVO"))
+local var_0_0 = class("GuildTechnologyGroup", import("..BaseVO"))
 
 var_0_0.STATE_STOP = 0
 var_0_0.STATE_START = 1

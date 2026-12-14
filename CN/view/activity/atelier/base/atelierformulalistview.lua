@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AtelierFormulaListView", import("view.base.BasePanel"))
+local var_0_0 = class("AtelierFormulaListView", import("view.base.BasePanel"))
 
 var_0_0.FilterAll = bit.bor(1, 2, 4)
 

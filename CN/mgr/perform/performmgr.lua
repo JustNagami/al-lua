@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 
 local var_0_0 = singletonClass("PerformMgr")
 

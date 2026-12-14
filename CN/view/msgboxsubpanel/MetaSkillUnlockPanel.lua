@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MetaSkillUnlockPanel", import(".MsgboxSubPanel"))
+local var_0_0 = class("MetaSkillUnlockPanel", import(".MsgboxSubPanel"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "MetaSkillUnlockBox"

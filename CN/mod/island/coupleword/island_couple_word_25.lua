@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 30311,
 		say = "指挥官，我发现了一条很适合钓鱼的溪流。"

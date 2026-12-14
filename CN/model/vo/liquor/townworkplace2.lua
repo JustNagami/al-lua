@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TownWorkplace2", import("model.vo.BaseVO"))
+local var_0_0 = class("TownWorkplace2", import("model.vo.BaseVO"))
 
 var_0_0.TYPE = {
 	ROLE = 3,

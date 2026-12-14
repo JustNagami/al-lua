@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpineAnimUtil")
+local var_0_0 = class("SpineAnimUtil")
 
 function var_0_0.GetCharAnimDirect(arg_1_0, arg_1_1, arg_1_2)
 	if not arg_1_2 or not arg_1_0 or not arg_1_1 then

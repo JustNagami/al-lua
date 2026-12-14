@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HelenaFramePage", import("view.activity.CorePage.CoreNewFrameTemplatePage"))
+local var_0_0 = class("HelenaFramePage", import("view.activity.CorePage.CoreNewFrameTemplatePage"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.super.OnInit(arg_1_0)

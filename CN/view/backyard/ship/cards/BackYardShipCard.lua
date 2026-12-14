@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardShipCard", import(".BackYardBaseCard"))
+local var_0_0 = class("BackYardShipCard", import(".BackYardBaseCard"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.info = BackYardFormationCard.New(arg_1_0._go)

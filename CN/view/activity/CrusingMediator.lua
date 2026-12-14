@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CrusingMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("CrusingMediator", import("view.base.ContextMediator"))
 
 var_0_0.UNFROZEN_MAP_UPDATE = "CrusingMediator.UN_FROZEN_MAP_UPDATE"
 var_0_0.EVENT_OPEN_TASK = "CrusingMediator.EVENT_OPEN_TASK"

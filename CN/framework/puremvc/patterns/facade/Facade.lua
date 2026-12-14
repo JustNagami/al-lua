@@ -1,4 +1,4 @@
-﻿local var_0_0 = import("...core.Controller")
+local var_0_0 = import("...core.Controller")
 local var_0_1 = import("...core.Model")
 local var_0_2 = import("...core.View")
 local var_0_3 = import("..observer.Notification")

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CastleGameChar")
+local var_0_0 = class("CastleGameChar")
 local var_0_1 = Vector3(0, 0)
 local var_0_2 = "qiye_6_SkeletonData"
 local var_0_3 = 3

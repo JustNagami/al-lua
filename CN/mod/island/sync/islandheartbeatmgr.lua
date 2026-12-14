@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandHeartBeatMgr")
+local var_0_0 = class("IslandHeartBeatMgr")
 
 function var_0_0.Ctor(arg_1_0)
 	arg_1_0.heartBeatTimer = Timer.New(function()

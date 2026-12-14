@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GalleryView", import("..base.BaseSubView"))
+local var_0_0 = class("GalleryView", import("..base.BaseSubView"))
 
 var_0_0.GalleryPicGroupName = "GALLERY_PIC"
 

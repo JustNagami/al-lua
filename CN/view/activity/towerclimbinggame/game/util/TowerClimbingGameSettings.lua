@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TowerClimbingGameSettings")
+local var_0_0 = class("TowerClimbingGameSettings")
 
 var_0_0.BLOCK_NAME = "block"
 var_0_0.STAB_NAME = "stab"

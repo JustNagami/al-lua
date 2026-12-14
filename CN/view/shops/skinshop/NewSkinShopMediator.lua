@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewSkinShopMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("NewSkinShopMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_ATLAS = "NewSkinShopMediator:ON_ATLAS"
 var_0_0.ON_INDEX = "NewSkinShopMediator:ON_INDEX"

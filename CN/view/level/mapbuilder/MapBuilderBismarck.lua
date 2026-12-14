@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MapBuilderBismarck", import(".MapBuilderShinano"))
+local var_0_0 = class("MapBuilderBismarck", import(".MapBuilderShinano"))
 
 function var_0_0.GetType(arg_1_0)
 	return MapBuilder.TYPEBISMARCK

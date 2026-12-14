@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainBaseView", import("view.base.BaseEventLogic"))
+local var_0_0 = class("MainBaseView", import("view.base.BaseEventLogic"))
 
 function var_0_0.GetLoader(arg_1_0)
 	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()

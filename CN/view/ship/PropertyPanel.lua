@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PropertyPanel")
+local var_0_0 = class("PropertyPanel")
 local var_0_1 = 24.5
 local var_0_2 = {
 	"cannon",

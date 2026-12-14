@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateTargetSetMediator", import(".base.EducateContextMediator"))
+local var_0_0 = class("EducateTargetSetMediator", import(".base.EducateContextMediator"))
 
 var_0_0.ON_TARGET_SET = "EducateTargetSetMediator:ON_TARGET_SET"
 

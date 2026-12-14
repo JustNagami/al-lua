@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSAtlasBottom", import("...BaseEntity"))
+local var_0_0 = class("WSAtlasBottom", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	rtBg = "userdata",

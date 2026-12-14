@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandObjectTaskHudHelper")
+local var_0_0 = class("IslandObjectTaskHudHelper")
 
 var_0_0.TYPE_NORMAL = 0
 var_0_0.TYPE_ACCEPT = 1

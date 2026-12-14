@@ -1,4 +1,4 @@
-﻿local var_0_0 = require("string")
+local var_0_0 = require("string")
 local var_0_1 = require("table")
 local var_0_2 = unpack or var_0_1.unpack
 local var_0_3 = _G

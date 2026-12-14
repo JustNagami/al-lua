@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanConst")
+local var_0_0 = class("ReversePacmanConst")
 
 var_0_0.TIME_INTERVAL = 0.016666666666666666
 var_0_0.GRID_SIZE = {

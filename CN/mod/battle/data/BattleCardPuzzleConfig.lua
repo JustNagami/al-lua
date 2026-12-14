@@ -1,4 +1,4 @@
-﻿ys.Battle.BattleCardPuzzleConfig = ys.Battle.BattleCardPuzzleConfig or {}
+ys.Battle.BattleCardPuzzleConfig = ys.Battle.BattleCardPuzzleConfig or {}
 
 local var_0_0 = ys.Battle.BattleCardPuzzleConfig
 

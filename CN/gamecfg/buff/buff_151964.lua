@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 5,
 	name = "5S无敌",
 	init_effect = "jinengchufablue",

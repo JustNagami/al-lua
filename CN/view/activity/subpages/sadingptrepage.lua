@@ -1,1 +1,1 @@
-﻿return (class("SaDingPtRePage", import(".TemplatePage.NewPtTemplatePage")))
+return (class("SaDingPtRePage", import(".TemplatePage.NewPtTemplatePage")))

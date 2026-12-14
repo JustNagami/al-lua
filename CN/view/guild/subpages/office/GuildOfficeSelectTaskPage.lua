@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildOfficeSelectTaskPage", import("...base.GuildBasePage"))
+local var_0_0 = class("GuildOfficeSelectTaskPage", import("...base.GuildBasePage"))
 
 function var_0_0.getTargetUI(arg_1_0)
 	return "GuildTaskSelectBluePage", "GuildTaskSelectRedPage"

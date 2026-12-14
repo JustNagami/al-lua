@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.dorm3d_dance = rawget(pg, "dorm3d_dance") or setmetatable({
 	__name = "dorm3d_dance"
 }, confNEO)

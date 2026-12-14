@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025白凤UR活动 EX 烟雾玉烟雾 满层效果",
 	init_effect = "",

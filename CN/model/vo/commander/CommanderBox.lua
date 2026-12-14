@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderBox", import("..BaseVO"))
+local var_0_0 = class("CommanderBox", import("..BaseVO"))
 
 var_0_0.STATE_EMPTY = -1
 var_0_0.STATE_WAITING = 0

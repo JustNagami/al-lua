@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandGuideChecker")
+local var_0_0 = class("IslandGuideChecker")
 
 var_0_0.MOVE_TASK_ID = 10001000
 var_0_0.FIRST_TASK_ID = 10001010
