@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "Time flew by in the blink of an eye. Now that the dance party was about to begin, students in formal attire gathered in groups around the well-lit grand hall.",
+			NextIcon = 1,
 			bgm = "story-worldα-grief",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Time flew by in the blink of an eye. Now that the dance party was about to begin, students in formal attire gathered in groups around the well-lit grand hall.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -30,13 +30,13 @@ return {
 			}
 		},
 		{
-			actor = 101271,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 101271,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Hurry, hurry!",
 			typewriter = {
 				speed = 0.05,
@@ -44,13 +44,13 @@ return {
 			}
 		},
 		{
-			actor = 101161,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 101161,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "We're gonna be late!",
 			typewriter = {
 				speed = 0.05,
@@ -58,13 +58,13 @@ return {
 			}
 		},
 		{
-			actor = 201361,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 201361,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Phew... It just took me a little while to get changed! I gotta fix the bad impression I made on everyone!",
 			typewriter = {
 				speed = 0.05,
@@ -72,13 +72,13 @@ return {
 			}
 		},
 		{
-			actor = 705110,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 705110,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Thank you all for coming to tonight's dance party. Please enjoy yourselves to your hearts' content!",
 			typewriter = {
 				speed = 0.05,
@@ -86,30 +86,30 @@ return {
 			}
 		},
 		{
-			actor = 701130,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			dir = 1,
+			bgName = "star_level_bg_600",
+			actor = 701130,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "I think I'm going to head out early.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -117,13 +117,13 @@ return {
 			}
 		},
 		{
-			actor = 101291,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 101291,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Huh?",
 			typewriter = {
 				speed = 0.05,
@@ -134,10 +134,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 701130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I've got Golem Alchemy and Magic Formation exams tomorrow, plus an interview with a potion manufacturer... I need to get to bed early.",
 			typewriter = {
@@ -146,13 +146,13 @@ return {
 			}
 		},
 		{
-			actor = 101291,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 101291,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "That's awesome! I haven't even thought about what I'll do after graduation...",
 			typewriter = {
 				speed = 0.05,
@@ -160,13 +160,13 @@ return {
 			}
 		},
 		{
-			actor = 101291,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 101291,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "You're so mature, Ozornoy!",
 			typewriter = {
 				speed = 0.05,
@@ -177,10 +177,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 701130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Mature? Come on, you're exaggerating...",
 			typewriter = {
@@ -189,13 +189,13 @@ return {
 			}
 		},
 		{
-			actor = 701130,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 701130,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "I'm just doing what I can, while I can.",
 			typewriter = {
 				speed = 0.05,
@@ -203,13 +203,13 @@ return {
 			}
 		},
 		{
-			actor = 701130,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 701130,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "I don't want to regret not doing anything when it matters.",
 			typewriter = {
 				speed = 0.05,
@@ -220,10 +220,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 701130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "What about you, Sinop? What will you do after graduation?",
 			typewriter = {
@@ -235,10 +235,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "After graduation...",
 			typewriter = {
@@ -250,10 +250,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I'm not sure.",
 			typewriter = {
@@ -262,30 +262,30 @@ return {
 			}
 		},
 		{
-			actor = 102162,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			dir = 1,
+			bgName = "star_level_bg_600",
+			actor = 102162,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Graduation is right around the corner. You're still not going to tell that transfer student how you feel?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -293,13 +293,13 @@ return {
 			}
 		},
 		{
-			actor = 102162,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 102162,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "You've been staring openly every day, but you haven't said a word...",
 			typewriter = {
 				speed = 0.05,
@@ -310,10 +310,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 201350,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "B-but what if I'm rejected? I could never do that!",
 			typewriter = {
@@ -325,10 +325,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 102162,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Quit hesitating and make your feelings known! You need to make sure you have no regrets!",
 			typewriter = {
@@ -337,13 +337,13 @@ return {
 			}
 		},
 		{
-			actor = 213010,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 213010,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "...Agreed. I'll go with you.",
 			typewriter = {
 				speed = 0.05,
@@ -353,11 +353,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_600",
-			NextIcon = 1,
 			dir = 1,
-			actor = 702130,
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_600",
+			actor = 702130,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "That's all from me, everyone.",
 			typewriter = {
@@ -365,17 +365,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -386,10 +386,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Go dance your hearts out and celebrate youth.",
 			typewriter = {
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -410,8 +410,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -422,14 +422,14 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_1104",
-			mode = 1,
 			asideType = 4,
-			spacing = 30,
+			mode = 1,
+			bgName = "star_level_bg_1104",
 			rectAlpha = 0,
+			spacing = 30,
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -449,9 +449,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_1104",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_1104",
 			spacing = 30,
 			rectAlpha = 0,
 			rectMargin = {
@@ -468,9 +468,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_1104",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_1104",
 			spacing = 30,
 			rectAlpha = 0,
 			rectMargin = {
@@ -487,9 +487,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_1104",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_1104",
 			spacing = 30,
 			rectAlpha = 0,
 			bgm = "story-visioncity-1",
@@ -507,20 +507,20 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
+			NextIcon = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Golden light engulfs the grand hall. Beside every student appears a floating grail.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = false,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -545,10 +545,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "The grail?! And so many!",
 			typewriter = {
@@ -557,13 +557,13 @@ return {
 			}
 		},
 		{
-			actor = 702130,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 702130,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Everybody, stay calm!",
 			typewriter = {
 				speed = 0.05,
@@ -571,8 +571,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -586,10 +586,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 701130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I don't want to graduate yet!",
 			typewriter = {
@@ -601,10 +601,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 201350,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "U-umm... Would you dance with me, please?",
 			typewriter = {
@@ -613,8 +613,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -625,12 +625,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			NextIcon = 1,
 			actorName = "Everyone",
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Transfer student! Transfer student!",
 			typewriter = {
 				speed = 0.05,
@@ -647,10 +647,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "This is bad. Everybody's losing control under the influence of the grails!",
 			typewriter = {
@@ -665,8 +665,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -689,13 +689,13 @@ return {
 			}
 		},
 		{
-			actor = 702130,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 702130,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Hold on tight. We need to get out of here!",
 			typewriter = {
 				speed = 0.05,

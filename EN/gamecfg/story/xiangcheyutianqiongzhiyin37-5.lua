@@ -7,21 +7,21 @@ return {
 	},
 	scripts = {
 		{
-			actor = 900191,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			nameColor = "#A9F548FF",
 			dir = 1,
-			say = "This is good. The load on the Veil is rapidly diminishing.",
 			bgm = "story-antix-past",
+			actor = 900191,
+			nameColor = "#A9F548FF",
+			say = "This is good. The load on the Veil is rapidly diminishing.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,11 +48,11 @@ return {
 			paintingNoise = true,
 			side = 0,
 			bgName = "bg_tianqiong_3",
-			hideOther = true,
-			dir = 1,
-			actorName = "Arbiter: Temperance XIV & Arbiter: The Hermit IX",
 			actor = 900286,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			hideOther = true,
+			actorName = "Arbiter: Temperance XIV & Arbiter: The Hermit IX",
 			say = "- Okay.  - Got it.",
 			typewriter = {
 				speed = 0.05,
@@ -62,8 +62,8 @@ return {
 				{
 					paintingNoise = true,
 					actor = 900287,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0

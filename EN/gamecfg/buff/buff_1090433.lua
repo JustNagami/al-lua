@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "吸引火力·妙高",
 	init_effect = "",
+	id = 1090433,
 	time = 8,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 2,
-	id = 1090433,
+	color = "blue",
 	icon = 4040,
 	last_effect = "",
 	effect_list = {
@@ -19,8 +19,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.1
+				number = -0.1,
+				attr = "injureRatio"
 			}
 		},
 		{

@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK2104",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK2104",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 79902,
-			say = "Hmm? \"Instinct Instructor\"? So that's what it's called...",
 			voice = "event:/dorm/drom3d_nakhimov_gift1_voice1/drom3d_nakhimov_gift1_voice1",
+			actorName = 79902,
+			nameColor = "#FFFFFF",
+			say = "Hmm? \"Instinct Instructor\"? So that's what it's called...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -47,10 +47,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFFFFF",
-			actorName = 79902,
-			say = "May I try it now? Left, right, left, right... My eyes won't stop drifting...",
 			voice = "event:/dorm/drom3d_nakhimov_gift1_voice2/drom3d_nakhimov_gift1_voice2",
+			actorName = 79902,
+			nameColor = "#FFFFFF",
+			say = "May I try it now? Left, right, left, right... My eyes won't stop drifting...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

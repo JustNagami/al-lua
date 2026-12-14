@@ -7,9 +7,9 @@ return {
 			style = {
 				text = "You can view the currently available events here.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -20,15 +20,15 @@ return {
 			style = {
 				text = "Open the Milestone Points tab.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/blur/toggles/content/pt",
 				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/blur/toggles/content/pt",
 				triggerType = {
 					2,
 					true

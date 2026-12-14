@@ -4,9 +4,9 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			rectMargin = {
@@ -22,8 +22,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -31,9 +31,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			rectMargin = {
@@ -50,19 +50,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			bgm = "theme-commander-ally",
 			bgName = "bg_xingguangcheng_2",
 			say = "The dream beneath the neon lights has been shattered.",
-			bgm = "theme-commander-ally",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "When Miss D smashed through the window, she also tore away the false illusions shrouding the Astral Tower, thus revealing the true form of Astrarium.",
 			typewriter = {
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "The magic circle beneath the city lights up and ascends into the sky.",
 			typewriter = {
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Everybody doing battle within the city rises up to the height of the CEO's office along with it.",
 			typewriter = {
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Miss D clings to me like a koala. Bennington, Vicksburg, Harrison, and John Rodgers are here as well.",
 			typewriter = {
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Along with the META Soobrazitelny, Saratoga, and Essex.",
 			typewriter = {
@@ -160,8 +160,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "However, Pamiat', Bristol, and Collett are nowhere to be found.",
 			typewriter = {
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Could she really be the same Essex who was working with the Ashes?",
 			typewriter = {
@@ -216,8 +216,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "This is the first time I've seen her awake ever since she fell into a coma during the \"perfect future\" incident.",
 			typewriter = {
@@ -226,8 +226,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Well, excluding all the times I'd seen her as a detective over these past days, of course.",
 			typewriter = {
@@ -397,8 +397,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Essex looks up at Richard, who floats in the distance.",
 			typewriter = {
@@ -420,8 +420,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "She smiles and waves.",
 			typewriter = {

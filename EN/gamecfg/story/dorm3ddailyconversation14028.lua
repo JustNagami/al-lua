@@ -1,22 +1,22 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DDAILYCONVERSATION14028",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION14028",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 49905,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "{dorm3d}, do you know the word \"encroach\"?",
 			typewriter = {
 				speed = 0.05,
@@ -52,11 +52,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 49905,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "It's when you step flippantly into somebody else's space and act as you please, as YOU so often do.",
 			typewriter = {
 				speed = 0.05,
@@ -92,11 +92,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 49905,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "Hehe, if you mean to encroach on my space...",
 			typewriter = {
 				speed = 0.05,
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 49905,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "Then it's only natural that I retaliate, no?",
 			typewriter = {
 				speed = 0.05,
@@ -172,11 +172,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 49905,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "Don't struggle, now. Be calm... and accept my retaliation until I'm satisfied.",
 			typewriter = {
 				speed = 0.05,

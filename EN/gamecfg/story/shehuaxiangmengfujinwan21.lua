@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"The Opulent! The Glamorous! Luxury Bay!\n\n<size=45>21 Rooftop \"Pirates\"</size>",
@@ -14,12 +14,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_164",
+			bgm = "story-villaisland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "As we continue questioning along the shore, we find another eyewitness at the hotel's outdoor pool.",
-			bgm = "story-villaisland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -29,9 +29,9 @@ return {
 				3
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -55,10 +55,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900544,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Emden did see it, yes.",
 			typewriter = {
 				speed = 0.05,
@@ -69,10 +69,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900544,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The outdoor pool offers a good view. We can see all manner of interesting things here.",
 			typewriter = {
 				speed = 0.05,
@@ -96,10 +96,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Did you see which way the seagulls were flying?",
 			typewriter = {
 				speed = 0.05,
@@ -110,10 +110,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900544,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Seagulls...? No, there were no seagulls.",
 			typewriter = {
 				speed = 0.05,
@@ -124,10 +124,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900544,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It was two people who carried the jewel.",
 			typewriter = {
 				speed = 0.05,
@@ -138,10 +138,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What?! You're saying someone stole the jewel?!",
 			typewriter = {
 				speed = 0.05,
@@ -152,10 +152,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It wasn't a coincidence after all! The thieves should be caught and brought to justice!",
 			typewriter = {
 				speed = 0.05,
@@ -166,10 +166,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But what if someone just happened to find the jewel and pick it up...?",
 			typewriter = {
 				speed = 0.05,
@@ -180,10 +180,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Unlikely. Everyone at port already knows we're looking for a jewel. No one would intentionally hide it!",
 			typewriter = {
 				speed = 0.05,
@@ -194,10 +194,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This incident is truly puzzling...",
 			typewriter = {
 				speed = 0.05,
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "Emden points to the buildings leading further into the city.",
@@ -245,10 +245,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900544,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Like pirates jumping from ship to ship.",
 			typewriter = {
 				speed = 0.05,
@@ -259,10 +259,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Pirates... jumping from roof to roof?",
 			typewriter = {
 				speed = 0.05,
@@ -286,10 +286,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900544,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "True, but they did appear pirate-like to Emden. \"Astute observation, human.\"",
 			typewriter = {
 				speed = 0.05,
@@ -297,8 +297,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "Emden is lost in thought, and then blinks, like she's remembering something.",
@@ -311,10 +311,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900544,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh... I believe those two were dressed similarly to Royal Fortune and her cohorts.",
 			typewriter = {
 				speed = 0.05,
@@ -325,10 +325,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900544,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Either way, I believe their objective was near the tourist district. \"Emden lost track of them in the streets.\"",
 			typewriter = {
 				speed = 0.05,

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_132",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "The sunset glow bathes the grandstands, the decorations and flags strung above high, and the entire circuit.",
+			bgName = "star_level_bg_132",
 			bgm = "story-cardrive-stand",
+			say = "The sunset glow bathes the grandstands, the decorations and flags strung above high, and the entire circuit.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "I came here at Bennington's invitation, but the Sunset Avenue 6-Hour Endurance Rally pre-event had already begun some time ago.",
@@ -53,10 +53,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hi, Commander! Welcome back to my channel! Lovely to see you!",
 			typewriter = {
 				speed = 0.05,
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "I hear a very familiar greeting behind me, but before I even have time to say anything, she grabs me by the hand and drags me to the center of the venue.",
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "Bennington walks backwards as she takes pictures of everything, expertly pulling me along as we go through the entrance.",
@@ -127,12 +127,12 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "bg_binhaijisu_cg1",
-			actorName = "Bennington",
 			dir = 1,
-			soundeffect = "event:/ui/kuaimen",
-			hideOther = true,
 			nameColor = "#A9F548FF",
+			bgName = "bg_binhaijisu_cg1",
+			soundeffect = "event:/ui/kuaimen",
+			actorName = "Bennington",
+			hideOther = true,
 			hidePaintObj = true,
 			say = "Time for the special event coverage! Ready for the summer race lead-up segment! And... we're filming!",
 			typewriter = {
@@ -140,17 +140,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -167,10 +167,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_binhaijisu_cg1",
-			actorName = "Bennington",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			actorName = "Bennington",
 			hidePaintObj = true,
 			say = "We're all here, the location's set up, the sunset's just right, the sea breeze is breezing by... Yep, all perfect!",
 			typewriter = {
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bennington",
+			side = 2,
 			bgName = "bg_binhaijisu_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_binhaijisu_cg1",
 			hidePaintObj = true,
 			say = "As the lights illuminating the venue change in time with the music's beat, the place's already buzzing with excitement.",
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_binhaijisu_cg1",
 			hidePaintObj = true,
 			say = "Basking in the lights, the guest MC, Vicksburg, notices our arrival and cheerfully waves the flag in her hand towards us.",
@@ -217,10 +217,10 @@ return {
 			portrait = 102360,
 			side = 2,
 			bgName = "bg_binhaijisu_cg1",
-			hidePaintObj = true,
+			actorName = "Vicksburg",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Vicksburg",
+			hidePaintObj = true,
 			say = "Heart twinkle winkle! Lucky power♪",
 			typewriter = {
 				speed = 0.05,
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_binhaijisu_cg1",
 			hidePaintObj = true,
 			say = "With a powerful drum beat and the cheers of the crowd, Vicksburg makes the whole venue vibrate with anticipation.",
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bennington",
+			side = 2,
 			bgName = "bg_binhaijisu_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -255,10 +255,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_binhaijisu_cg1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "Bennington",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The sea breeze, the sunset, the music, and the cheers... Now this is what summer is all about!",
 			typewriter = {
 				speed = 0.05,
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bennington",
+			side = 2,
 			bgName = "bg_binhaijisu_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -295,10 +295,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_binhaijisu_cg1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "Bennington",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Documenting everything and taking the time to enjoy myself... That's what my streamer sense is telling me♪",
 			typewriter = {
 				speed = 0.05,
@@ -308,28 +308,28 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_132",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What's good, everyone? Welcome to the Sunset Avenue 6-Hour Endurance Rally pre-event!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "The stage's lighting shifts from bright and warm to a simple white light, and the large screen in the center stage switches to an overhead view of the circuit and the rally logo.",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "With brisk steps, Vicksburg moves onto the main stage and waves cheerfully at the audience.",
@@ -362,10 +362,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Before I introduce our circuit, I have a big surprise for you all!",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In order to help as many people as possible enjoy the event, we've prepared a special public experience team!",
 			typewriter = {
 				speed = 0.05,
@@ -416,10 +416,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why, maybe you could be the one to rise to the top and raise the trophy?",
 			typewriter = {
 				speed = 0.05,
@@ -430,10 +430,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you feel the speed calling you right now, don't wait! Gather your courage and get started while there's still time!",
 			typewriter = {
 				speed = 0.05,
@@ -444,10 +444,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's so cool. You love racing cars, don't you, Rodgers? You're participating for sure, yes?",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh? I just came along to accompany you! Don't blow it out of proportion, please!",
 			typewriter = {
 				speed = 0.05,
@@ -469,8 +469,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "The air is positively crackling with excitement, and it rubs off onto Bennington in no time.",
@@ -483,10 +483,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey, hey, Commander! Did you hear? Isn't this, like, a crazy opportunity?",
 			typewriter = {
 				speed = 0.05,
@@ -497,10 +497,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't you wanna participate too?",
 			typewriter = {
 				speed = 0.05,
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "While I ponder, the sisters Harrison and Rodgers approach us.",
@@ -522,10 +522,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hm? Commander?",
 			typewriter = {
 				speed = 0.05,
@@ -585,8 +585,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "As soon as Bennington hears that, she turns her camera to focus on our conversation.",
@@ -599,10 +599,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, you know your way around a car, don't you?",
 			typewriter = {
 				speed = 0.05,
@@ -626,10 +626,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, come on! It'd be an uber-waste to let a super race like this just pass you by! Literally!",
 			typewriter = {
 				speed = 0.05,
@@ -637,8 +637,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "Hearing that, John Rodgers seems to make up her mind, and she comes over right away.",
@@ -651,10 +651,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, I'll have you know...",
 			typewriter = {
 				speed = 0.05,
@@ -665,10 +665,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And just so we're clear, I'm not saying this because the cheering has me hyped or anything!",
 			typewriter = {
 				speed = 0.05,
@@ -679,10 +679,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I... I thought about it really hard, and thought it might... it just might be worth it to give it a try.",
 			typewriter = {
 				speed = 0.05,
@@ -693,10 +693,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh, allow me to help as well!",
 			typewriter = {
 				speed = 0.05,
@@ -707,10 +707,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahem... Anyway, that's about it.",
 			typewriter = {
 				speed = 0.05,
@@ -721,10 +721,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Y-you're free to decline if you want. I was just curious, no pressure or anything...",
 			typewriter = {
 				speed = 0.05,
@@ -745,10 +745,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sounds like fun.",
 			typewriter = {
 				speed = 0.05,
@@ -759,10 +759,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It seems a bit sudden, but...",
 			typewriter = {
 				speed = 0.05,
@@ -786,10 +786,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What?! Just like that?!",
 			typewriter = {
 				speed = 0.05,
@@ -800,10 +800,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh yeah!",
 			typewriter = {
 				speed = 0.05,
@@ -814,10 +814,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nice! That's the summer spirit! Nothing screams summer like a last-minute challenger! Now this is content!",
 			typewriter = {
 				speed = 0.05,
@@ -859,10 +859,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hm, I can live with that.",
 			typewriter = {
 				speed = 0.05,
@@ -873,10 +873,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What a wonderful name, Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -887,10 +887,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Okay, that's settled, then! {car2026} is off to the races! I can't wait to see it high on that scoreboard!",
 			typewriter = {
 				speed = 0.05,

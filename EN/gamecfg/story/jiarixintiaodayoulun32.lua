@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_162",
+			bgm = "theme-tempest-up",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I approach the cargo unloading area and see a group of people gathered around Eldridge, holding a dowsing rod.",
-			bgm = "theme-tempest-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,12 +33,12 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It moved! So that means there's treasure under the water, right?",
 			painting = {
 				alpha = 0.3,
@@ -50,12 +50,12 @@ return {
 			}
 		},
 		{
-			actor = 101260,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101260,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mhm.",
 			painting = {
 				alpha = 0.3,
@@ -67,12 +67,12 @@ return {
 			}
 		},
 		{
-			actor = 401230,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 401230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Pirates DID live here once, so I wouldn't be too shocked to find treasure here.",
 			painting = {
 				alpha = 0.3,
@@ -84,12 +84,12 @@ return {
 			}
 		},
 		{
-			actor = 401230,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 401230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If I can be a skeptic for a second, how can a dowsing rod even detect treasure in the first place?",
 			painting = {
 				alpha = 0.3,
@@ -104,10 +104,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "By being an intricately designed invention of yours truly!",
 			painting = {
 				alpha = 0.3,
@@ -122,10 +122,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I like to call it the Handy Landy Treasure Findy! The only problem with it is that its range of targets is limited solely to treasure.",
 			painting = {
 				alpha = 0.3,
@@ -140,10 +140,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But, as it so happens, that's exactly what we need right now!",
 			painting = {
 				alpha = 0.3,
@@ -155,12 +155,12 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey, Commander! Do you want to go treasure-hunting with us? There's loot to be found in these waters!",
 			painting = {
 				alpha = 0.3,
@@ -184,27 +184,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_162",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_162",
 			say = "I called up Tempesta and had a word. They gave us permission to search to our heart's content.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -224,12 +224,12 @@ return {
 			}
 		},
 		{
-			actor = 101260,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101260,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Eldridge can't... Emits sparks.",
 			painting = {
 				alpha = 0.3,
@@ -241,12 +241,12 @@ return {
 			}
 		},
 		{
-			actor = 401230,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 401230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's true. We don't want to electrocute a whole school of fish.",
 			painting = {
 				alpha = 0.3,
@@ -258,12 +258,12 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If we need someone to go underwater, maybe we should ask Jean Bart.",
 			painting = {
 				alpha = 0.3,
@@ -275,12 +275,12 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She's associated with pirates, so she'd know where a pirate would hide their treasure!",
 			painting = {
 				alpha = 0.3,
@@ -307,10 +307,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No can do! I have to stay on land to verify how well my invention works.",
 			painting = {
 				alpha = 0.3,
@@ -322,8 +322,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -332,12 +332,12 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Jean it is, then! I'll go find her!",
 			painting = {
 				alpha = 0.3,
@@ -349,27 +349,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_162",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_162",
 			say = "Sometime later, Javelin returns with Jean Bart... who has changed into a swimsuit.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -377,8 +377,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			hidePaintObj = true,
 			say = "I get the feeling there has been a misunderstanding.",
@@ -388,8 +388,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			hidePaintObj = true,
 			say = "I pull her aside and explain the situation.",
@@ -399,12 +399,12 @@ return {
 			}
 		},
 		{
-			actor = 905012,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 905012,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...You what? I thought I'd be searchin' the shipwrecks nearby, and now ya want me to go DIVING?",
 			painting = {
 				alpha = 0.3,
@@ -419,10 +419,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905012,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You've got a submarine right here! The hell do ya need me for?",
 			painting = {
 				alpha = 0.3,
@@ -449,10 +449,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905012,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't kid yourself. It's dangerous down there. Sit your ass down and I'll do it myself.",
 			painting = {
 				alpha = 0.3,
@@ -491,10 +491,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_162",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh! That's a great idea! Let me cook something up and I'll be right back!",
 			painting = {
 				alpha = 0.3,
@@ -506,27 +506,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_134",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_134",
 			say = "Da Vinci finishes her ingenious modifications to the machine, and Jean Beart and I step inside.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -534,8 +534,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "It was designed with submarines in mind, so it's still cramped even after the changes.",
@@ -545,8 +545,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "This forces me and Jean to be practically shoulder to shoulder. At any rate, the chain drops us and into the water we go.",
@@ -559,10 +559,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Target... sighted.",
 			painting = {
 				alpha = 0.3,
@@ -577,10 +577,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You're right next to the treasure!",
 			painting = {
 				alpha = 0.3,
@@ -619,10 +619,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905012,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah?",
 			painting = {
 				alpha = 0.3,
@@ -634,8 +634,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "I was just going to nod at her to tell her to proceed, but she turns to face me instinctively after hearing her name.",
@@ -645,8 +645,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "Since we're right up against each other, my lips accidentally brush up against her cheek.",
@@ -659,10 +659,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905012,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wha–?!",
 			painting = {
 				alpha = 0.3,
@@ -674,8 +674,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -684,8 +684,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "Her cheeks turn a shade of pink, if for just a moment.",
@@ -695,12 +695,12 @@ return {
 			}
 		},
 		{
-			actor = 905012,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 905012,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I-I'm going out!",
 			painting = {
 				alpha = 0.3,
@@ -712,8 +712,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -722,8 +722,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "She puts on a da Vinci-brand diving oxygen mask and exits the machine after some fidgeting.",
@@ -733,8 +733,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "I shortly follow suit. Amongst the sand on the ocean floor, I dig out an old pocket watch.",
@@ -744,8 +744,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "A picture of a cat is engraved on the corroded lid. The watch itself, sadly, is made not of gold but ordinary metal.",
@@ -755,27 +755,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_134",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_134",
 			say = "\"Treasure\" in hand, me and Jean return to the machine.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -786,10 +786,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905012,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What a piece of junk. This what ya call treasure?",
 			painting = {
 				alpha = 0.3,
@@ -828,10 +828,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905012,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ugh, you're so corny. You tryin' to flatter me? I don't like it.",
 			painting = {
 				alpha = 0.3,
@@ -843,8 +843,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "So she says, but the next thing she does is walk up and give me a kiss just to the side of my lips.",
@@ -857,10 +857,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905012,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There. That's my idea of real treasure. Don't forget it.",
 			painting = {
 				alpha = 0.3,
@@ -872,27 +872,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_162",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_162",
 			say = "I radio da Vinci and she hoists us back up to land.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -900,8 +900,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			hidePaintObj = true,
 			say = "After taking off my diving suit, I present the old pocket watch to the aspiring treasure hunters. Jean Bart, meanwhile, turns and walks away.",
@@ -911,8 +911,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			hidePaintObj = true,
 			say = "I leave the scene to the backdrop of da Vinci shouting, \"This gives me an idea\"!",
@@ -922,8 +922,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			hidePaintObj = true,
 			say = "There is still time until the dress party starts. I'll go and get myself ready.",

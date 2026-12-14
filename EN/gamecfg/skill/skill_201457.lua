@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "2025优米雅联动 核心等级LV2",
 	cd = 0,
-	painting = 0,
-	id = 201457,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = 0,
+	id = 201457,
 	effect_list = {
 		{
 			type = "BattleSkillHeal",

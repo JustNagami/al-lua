@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			bgm = "story-richang-1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Port - Office",
-			bgm = "story-richang-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Staring puzzled at the project papers on my desk, I turn to TB for an explanation.",
@@ -60,10 +60,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Question received. The contents of this project do not clash with the previous project.",
 			typewriter = {
 				speed = 0.05,
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Before I can get another word in with TB, a voice I'm well-acquainted with cuts in.",
@@ -171,10 +171,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Did someone call, nya?",
 			typewriter = {
 				speed = 0.05,
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "With perfect timing, the green cat appears in my office, like a familiar summoned through the utterance of its name.",
@@ -235,10 +235,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Question received. Thanks to Project Identity, I have gained a tremendous amount of cognitive data.",
 			typewriter = {
 				speed = 0.05,
@@ -324,10 +324,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That being the case, I asked Akashi for assistance with drafting a new project.",
 			typewriter = {
 				speed = 0.05,
@@ -338,10 +338,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Simply put, TB's training has hit a bottleneck, nya. She needs new data, nya.",
 			typewriter = {
 				speed = 0.05,
@@ -365,10 +365,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's where the new project comes in, nya! You'll be raising someone else this time, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -392,10 +392,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We do, nya! Oceana, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -419,10 +419,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Because she's got a lot of potential inside her, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nyahaha. I got TB to fix that, nya.",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Affirmative. I have created a basic personality for her.",
 			typewriter = {
 				speed = 0.05,
@@ -545,10 +545,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If it can, I will record the results.",
 			typewriter = {
 				speed = 0.05,
@@ -654,10 +654,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Since Oceana already has a foundation to work off of, some of the earlier steps can be skipped, nya.",
 			typewriter = {
 				speed = 0.05,
@@ -694,10 +694,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's hard to say at the moment. It is a possibility that this process will not yield sufficient data to break through the bottleneck.",
 			typewriter = {
 				speed = 0.05,
@@ -781,10 +781,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ha. Ha. Ha.",
 			typewriter = {
 				speed = 0.05,
@@ -792,8 +792,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "A laugh devoid of emotion spills out from TB's mouth.",
@@ -803,8 +803,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "While it may not seem like much, it is substantial progress for her.",
@@ -814,8 +814,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "I write my signature on the documents. Akashi quickly takes them and cradles them in her arms.",
@@ -828,10 +828,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nyahaha! I'll go and get things ready then, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -842,10 +842,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Just need to fine-tune a few things, and with TB's help, I'll be done in no time, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -856,10 +856,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't worry, I won't charge you anything, nya. Not this time, anyway, nya!",
 			typewriter = {
 				speed = 0.05,

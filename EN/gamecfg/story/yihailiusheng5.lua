@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-starsea-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -25,20 +25,20 @@ return {
 			}
 		},
 		{
-			actor = 9702010,
-			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 9702010,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "In truth, even I can't explain why I got that hunch back then.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -49,10 +49,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Maybe I was frustrated that our mission had failed. Maybe I just really trusted my SG.",
 			typewriter = {
 				speed = 0.05,
@@ -63,10 +63,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Or maybe... The things I'd forgotten about were calling out to me in my heart of hearts.",
 			typewriter = {
 				speed = 0.05,
@@ -90,10 +90,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "In short, it took me three years to finally and fully repair the ring.",
 			typewriter = {
 				speed = 0.05,
@@ -117,10 +117,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "As I waited for it to charge up, I also waited for something else – an answer.",
 			typewriter = {
 				speed = 0.05,
@@ -128,12 +128,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_bsmre_16",
+			bgm = "beverly_short_inst",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The ring was filled with energy, and after such a long period of dormancy, it released a blinding light.",
-			bgm = "beverly_short_inst",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -143,17 +143,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bsmre_16",
 			hidePaintObj = true,
 			say = "Within that light, she heard the voice of an old friend.",
@@ -175,10 +175,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "It's good to see you again, Helena.",
 			typewriter = {
 				speed = 0.05,
@@ -189,10 +189,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Yorktown?",
 			typewriter = {
 				speed = 0.05,
@@ -203,10 +203,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "How is this possible? I thought you were...",
 			typewriter = {
 				speed = 0.05,
@@ -217,10 +217,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Yes. I fell before the Final Magistration, and I should have died.",
 			typewriter = {
 				speed = 0.05,
@@ -272,10 +272,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "When we launched the attack on Zero's mainframe, this ring suddenly appeared, and I got separated from the others.",
 			typewriter = {
 				speed = 0.05,
@@ -286,10 +286,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Ever since then, I'd been working to repair it.",
 			typewriter = {
 				speed = 0.05,
@@ -300,10 +300,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I finally finished, and I activated it just today – and lo and behold, here you are!",
 			typewriter = {
 				speed = 0.05,
@@ -314,10 +314,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -328,10 +328,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You might not have heard, but certain things happened between us and Antiochus ever since we went through Laplace's Demon.",
 			typewriter = {
 				speed = 0.05,
@@ -357,10 +357,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "It seems you don't remember this ring, though, do you?",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Everyone has forgotten – forgotten the most important thing.",
 			typewriter = {
 				speed = 0.05,
@@ -531,10 +531,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Frankly, I was stunned by how you all held different opinions with regards to the Magister Plan.",
 			typewriter = {
 				speed = 0.05,
@@ -575,10 +575,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You'd lost your memories, too?",
 			typewriter = {
 				speed = 0.05,
@@ -589,10 +589,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Yes. My memory loss began before the Final Magistration was carried out.",
 			typewriter = {
 				speed = 0.05,
@@ -603,10 +603,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "It happened immediately before our final battle, or possibly even before that... I don't know the exact time yet.",
 			typewriter = {
 				speed = 0.05,
@@ -647,10 +647,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "And what was the result?",
 			typewriter = {
 				speed = 0.05,
@@ -661,10 +661,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "The result is that I've established that we've lost far, far more memories than I imagined.",
 			typewriter = {
 				speed = 0.05,
@@ -705,10 +705,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "All of us should know this. We set foot inside it many times during its development phase.",
 			typewriter = {
 				speed = 0.05,
@@ -734,10 +734,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Arbiter XVI: The Tower...",
 			typewriter = {
 				speed = 0.05,
@@ -763,10 +763,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Sadly, though, I never got the chance to ask her about it. She has been dormant for a long time. This is a crucial piece of information that took me many years to uncover.",
 			typewriter = {
 				speed = 0.05,
@@ -807,10 +807,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "You want to retrieve your forgotten memories. That's not very hard to do, because everything is recorded within the Tower.",
 			typewriter = {
 				speed = 0.05,
@@ -851,10 +851,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Yeah. I do.",
 			typewriter = {
 				speed = 0.05,
@@ -865,10 +865,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I simply need to know what I've forgotten.",
 			typewriter = {
 				speed = 0.05,
@@ -879,10 +879,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I simply... need to remember.",
 			typewriter = {
 				speed = 0.05,
@@ -890,28 +890,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_1104",
+			bgm = "bgm-waterwave",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A dazzling light flowed from the ring, enveloping everything in white.",
-			bgm = "bgm-waterwave",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

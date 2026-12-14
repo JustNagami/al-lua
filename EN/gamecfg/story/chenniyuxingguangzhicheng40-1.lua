@@ -4,18 +4,18 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
-			say = "Amidst the undulating expanse of white, the girl on the throne waves at me.",
 			bgm = "theme-underheaven",
+			say = "Amidst the undulating expanse of white, the girl on the throne waves at me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			say = "Hierophant, who'd no doubt been waiting outside for the perfect opportunity to invade Astrarium, sits upon the throne.",
 			typewriter = {
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			say = "She plucks white strands from the white mass, weaves them into a crown, and places it on my head.",
 			typewriter = {
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			say = "From there, she weaves a few more.",
 			typewriter = {
@@ -245,29 +245,29 @@ return {
 			}
 		},
 		{
-			actor = 900357,
-			side = 2,
 			bgName = "bg_underheaven_0",
-			nameColor = "#BDBDBD",
+			side = 2,
 			dir = 1,
-			say = "DE▅VO▊▇UR▇▅▆ALL▇▆▅",
 			bgm = "battle-thehierophantv",
+			actor = 900357,
+			nameColor = "#BDBDBD",
+			say = "DE▅VO▊▇UR▇▅▆ALL▇▆▅",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatioByBulletTorpedo",
-				number = 0.04
+				number = 0.04,
+				attr = "injureRatioByBulletTorpedo"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = 0.04
+					number = 0.04,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = 0.046
+					number = 0.046,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = 0.052
+					number = 0.052,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = 0.06
+					number = 0.06,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = 0.066
+					number = 0.066,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = 0.072
+					number = 0.072,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = 0.08
+					number = 0.08,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = 0.086
+					number = 0.086,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = 0.092
+					number = 0.092,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -156,20 +156,20 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = 0.1
+					number = 0.1,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 10,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 152312,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152312,
+	color = "red",
 	icon = 152310,
 	last_effect = "Darkness"
 }

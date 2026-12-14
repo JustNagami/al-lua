@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Whence Flowers Bear No Fruit\n\n<size=45>13 Our Commander</size>",
@@ -17,20 +17,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_2",
 			hidePaintObj = true,
-			say = "After the ritual ended, the gap between the material world and eternity was meant to be bridged.",
 			bgm = "battle-unknown-approaching",
+			say = "After the ritual ended, the gap between the material world and eternity was meant to be bridged.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_2",
 			hidePaintObj = true,
 			say = "But the expected revival, the awaited reunion, had not come to pass.",
@@ -43,10 +43,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"When the cherry blossoms come into bloom, Amagi will emerge from the sea of flowers anew.\"",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nothing happened... Nothing at all.",
 			typewriter = {
 				speed = 0.05,
@@ -110,10 +110,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "All I revived was this damn tree, instead of my sister?",
 			typewriter = {
 				speed = 0.05,
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_2",
 			hidePaintObj = true,
 			say = "She clenched her fist around the ornament that Kaga had left behind, so hard that her hand bled.",
@@ -161,10 +161,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's why mine is gone... and Kaga's is still here...",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Saved by my sister yet again...",
 			typewriter = {
 				speed = 0.05,
@@ -189,10 +189,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Losing the last thing that she left behind for me...",
 			typewriter = {
 				speed = 0.05,
@@ -216,10 +216,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Amagi's gone, Kaga's gone, they're all gone...",
 			typewriter = {
 				speed = 0.05,
@@ -230,10 +230,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nobody will protect me anymore...",
 			typewriter = {
 				speed = 0.05,
@@ -244,10 +244,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nobody...",
 			typewriter = {
 				speed = 0.05,
@@ -271,10 +271,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Kaga... You were such a foolish girl.",
 			typewriter = {
 				speed = 0.05,
@@ -285,10 +285,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I was going insane. Why didn't you try to stop me?",
 			typewriter = {
 				speed = 0.05,
@@ -312,10 +312,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It would've... It would've been so easy...",
 			typewriter = {
 				speed = 0.05,
@@ -339,10 +339,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why did this have to happen?",
 			typewriter = {
 				speed = 0.05,
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_2",
 			hidePaintObj = true,
 			say = "A wave of black mist monsters undulated on the horizon.",
@@ -361,8 +361,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 2.4,
 					name = "chongying_m_zibao",
+					time = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -379,9 +379,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "chongying_m_zhanlie",
 					time = 3,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -398,9 +398,9 @@ return {
 					}
 				},
 				{
-					delay = 0.6,
 					name = "chongying_m_quzhu",
 					time = 3,
+					delay = 0.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -417,9 +417,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "chongying_m_qianting",
 					time = 3,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -436,9 +436,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "chongying_m_hangmu",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -496,29 +496,29 @@ return {
 			}
 		},
 		{
-			bgm = "battle-againstfate",
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "battle-againstfate",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -621,12 +621,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_bianzhihua_2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -672,8 +672,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_2",
 			hidePaintObj = true,
 			say = "Zuikaku's planes weren't the only ones there. Even more closed in from the distance.",
@@ -683,8 +683,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_2",
 			hidePaintObj = true,
 			say = "When Akagi looked carefully at the angle they came from, it became clear that they were flooding in from the rift Musashi had created.",
@@ -723,13 +723,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_bianzhihua_2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -767,10 +767,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Lady Nagato is here. And reinforcements from abroad, too!",
 			typewriter = {
 				speed = 0.05,
@@ -794,10 +794,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah! She came back with fleets from all over!",
 			typewriter = {
 				speed = 0.05,
@@ -808,10 +808,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's not too late! If we destroy the ritual circle, we can still fix this!",
 			typewriter = {
 				speed = 0.05,
@@ -861,10 +861,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"What's left\"? Everything! Or what, are you going to give up on the living now, too?!",
 			typewriter = {
 				speed = 0.05,
@@ -890,10 +890,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Lady Nagato?!",
 			typewriter = {
 				speed = 0.05,
@@ -904,10 +904,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now that the ritual has been completed, the Singularity Naraka has already manifested.",
 			typewriter = {
 				speed = 0.05,
@@ -963,10 +963,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Take that path, and you may be able to do more than save Amagi.",
 			typewriter = {
 				speed = 0.05,
@@ -992,10 +992,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You mean... my... love?",
 			typewriter = {
 				speed = 0.05,
@@ -1006,10 +1006,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course. I speak no lies.",
 			typewriter = {
 				speed = 0.05,
@@ -1035,10 +1035,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bianzhihua_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{playername}. Our Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -1046,23 +1046,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-darkplan",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1100,23 +1100,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			soundeffect = "event:/ui/fengling",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

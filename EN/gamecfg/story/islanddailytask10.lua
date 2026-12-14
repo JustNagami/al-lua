@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK10",
 	mode = 10,
+	id = "ISLANDDAILYTASK10",
 	map = {
 		{
 			100800,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "As always, you work fast, Commander.",
 			animation = "talk",
 			characterId = 100800,
 			subName = "Commercial Area Supervisor",
-			say = "As always, you work fast, Commander.",
 			face2Face = {
 				{
 					0,
@@ -35,19 +35,19 @@ return {
 			}
 		},
 		{
+			say = "This is precisely what the commercial area was lacking, and in the perfect amount, too.",
 			subName = "Commercial Area Supervisor",
 			characterId = 100800,
-			say = "This is precisely what the commercial area was lacking, and in the perfect amount, too.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "You've really helped us out. We owe our prosperity entirely to you.",
 			animation = "clap",
 			characterId = 100800,
 			subName = "Commercial Area Supervisor",
-			say = "You've really helped us out. We owe our prosperity entirely to you.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

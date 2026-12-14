@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01013",
 	mode = 10,
+	id = "ISLANDSIDE01013",
 	map = {
 		{
 			100200,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "Whew. New island requests just got... Oh, hey, Commander.",
 			animation = "rest",
 			characterId = 100200,
 			subName = "Manager of Requests",
-			say = "Whew. New island requests just got... Oh, hey, Commander.",
 			face2Face = {
 				{
 					0,
@@ -35,94 +35,94 @@ return {
 			}
 		},
 		{
+			say = "I-is this drink... for me?",
 			subName = "Manager of Requests",
 			characterId = 100200,
-			say = "I-is this drink... for me?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Yeah. It's an energy blend made just for you. As thanks from all of us.",
 			animation = "talk",
 			characterId = 0,
-			say = "Yeah. It's an energy blend made just for you. As thanks from all of us.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "That's so nice! Thank you!",
 			animation = "nod",
 			characterId = 100200,
 			subName = "Manager of Requests",
-			say = "That's so nice! Thank you!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Whoa! What an amazing taste!",
 			subName = "Manager of Requests",
 			characterId = 100200,
-			say = "Whoa! What an amazing taste!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			animation = "think",
 			say = "The undertone is so refreshing, with a faintly sweet fruit juice flavor, while the warm and fragrant meringue makes up the overtone!",
 			characterId = 100200,
 			subName = "Manager of Requests",
-			animation = "think",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "My head feels so much clearer immediately after drinking it!",
 			subName = "Manager of Requests",
 			characterId = 100200,
-			say = "My head feels so much clearer immediately after drinking it!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Say, Commander, if it's not too much to ask...",
 			animation = "shy",
 			characterId = 100200,
 			subName = "Manager of Requests",
-			say = "Say, Commander, if it's not too much to ask...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			subName = "Manager of Requests",
-			characterId = 100200,
 			say = "Could you make more of this drink? It works so well!",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
 			subName = "Manager of Requests",
 			characterId = 100200,
-			say = "And if you could make it in different flavors, I'm sure it'd be a huge hit with others, too!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "And if you could make it in different flavors, I'm sure it'd be a huge hit with others, too!",
+			subName = "Manager of Requests",
+			characterId = 100200,
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			say = "Either way, thank you so much for going through all that effort for me!",
 			animation = "clap",
 			characterId = 100200,
 			subName = "Manager of Requests",
-			say = "Either way, thank you so much for going through all that effort for me!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

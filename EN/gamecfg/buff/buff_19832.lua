@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cloakRecovery",
-				number = 2
+				number = 2,
+				attr = "cloakRecovery"
 			}
 		}
 	},
@@ -25,12 +25,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 19832,
 	time = 5,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 19832,
+	color = "red",
 	icon = 19830,
 	last_effect = ""
 }

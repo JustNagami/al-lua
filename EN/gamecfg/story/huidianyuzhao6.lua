@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,8 +15,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 3,
 			sequence = {
 				{
@@ -30,20 +30,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_170",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "After cutting my vacation short, I flew over to the capital of the Iris Orthodoxy and met briefly with Richelieu.",
+			bgName = "star_level_bg_170",
 			bgm = "story-richang-light",
+			say = "After cutting my vacation short, I flew over to the capital of the Iris Orthodoxy and met briefly with Richelieu.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "Afterwards, Clemenceau had me board a private Tribunal aircraft and flew me to the Iron Blood city of Regensburg.",
@@ -65,10 +65,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's been a while since we've last been able to enjoy each other's company.",
 			typewriter = {
 				speed = 0.05,
@@ -92,10 +92,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Haha, I suppose that's true.",
 			typewriter = {
 				speed = 0.05,
@@ -132,10 +132,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "By any chance, did you find the plane a bit cramped despite its size?",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course not, I wouldn't dare. This is just a precaution, in case something goes amiss.",
 			typewriter = {
 				speed = 0.05,
@@ -199,10 +199,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I even brought Algérie and Galissonnière along as an added layer of security.",
 			typewriter = {
 				speed = 0.05,
@@ -226,10 +226,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Have you already forgotten about what happened previously when Marco Polo and the Hierophant made their move?",
 			typewriter = {
 				speed = 0.05,
@@ -266,10 +266,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nothing gets past you, I see...",
 			typewriter = {
 				speed = 0.05,
@@ -280,10 +280,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Over the last few days, I've been perusing every last detail of the castlein the vision.",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The more I looked into it, the more I felt an unease creep over me. It's hard to put that feeling into words...",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "First of all, the terrain around the castle doesn't match what we have in reality. More accurately, it looks as if it's straight out of the past.",
 			typewriter = {
 				speed = 0.05,
@@ -335,10 +335,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There was something disconcerting about the sky as well. It felt like a malevolent gaze was lingering over me.",
 			typewriter = {
 				speed = 0.05,
@@ -362,10 +362,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There's no way to confirm that for sure, but there is the possibility that this is alluding to another superimposition event.",
 			typewriter = {
 				speed = 0.05,
@@ -389,10 +389,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course, there's always the possibility that I'm simply overpreparing due to my penchant for the dramatic, yes?",
 			typewriter = {
 				speed = 0.05,
@@ -442,10 +442,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It came from two sources; the first being Marco Polo, and the second being the results of the research conducted on \"conceptual symbolism\" at the Siren experimental site.",
 			typewriter = {
 				speed = 0.05,
@@ -495,10 +495,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The technology of the Black Sun device could allow us to delve deeper into your mind for more in-depth research.",
 			typewriter = {
 				speed = 0.05,
@@ -587,10 +587,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Indeed, that is a promising idea... Let's set some time aside to put that into action.",
 			typewriter = {
 				speed = 0.05,
@@ -598,9 +598,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_307",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "They say time flies like an airplane, and I soon found myself touching down in Regensburg City.",
 			typewriter = {
@@ -608,17 +608,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -630,8 +630,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			hidePaintObj = true,
 			say = "As soon as I stepped off the plane, Prinz Eugen, Z2, and Mainz were there to receive me on behalf of Iron Blood.",
@@ -644,10 +644,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Welcome to Iron Blood, Commander~",
 			typewriter = {
 				speed = 0.05,
@@ -658,9 +658,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hope I didn't keep all of you waiting too long.",
 			typewriter = {
 				speed = 0.05,
@@ -678,13 +678,13 @@ return {
 			}
 		},
 		{
-			actor = 403030,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 403030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's right. She was called in for a meeting with Soyuz. Apparently, they're discussing joint operation plans.",
 			typewriter = {
 				speed = 0.05,
@@ -710,10 +710,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Joint operation plans, in this day and age? Against who?",
 			typewriter = {
 				speed = 0.05,
@@ -769,10 +769,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now then, shall we get going? The castle ruins aren't far from here. It won't be a long drive.",
 			typewriter = {
 				speed = 0.05,
@@ -822,10 +822,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As I said, it's just an extra precaution. Shall we get going, Commander?",
 			typewriter = {
 				speed = 0.05,

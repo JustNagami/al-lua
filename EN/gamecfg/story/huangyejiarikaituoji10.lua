@@ -6,12 +6,12 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_176",
-			portrait = 901042,
 			dir = 1,
-			actorName = "Kersaint!",
-			bgm = "story-richang-westdaily",
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_176",
+			bgm = "story-richang-westdaily",
+			portrait = 901042,
+			actorName = "Kersaint!",
 			hidePaintObj = true,
 			say = "Eeeek! S-stoooop!",
 			typewriter = {
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "I rush over to the source of the scream and find a temporary fence. Inside of it is...",
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "While she does her best to follow my instructions, the cow's rampage gradually comes to an end.",
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "Using this opportunity, I lift up the hay bale in the corner and slowly approach the cow.",
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "I nod quietly in response, continue to approach, and put the hay down in front of the cow.",
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "Then, I step back and reach my hand out...",
@@ -257,27 +257,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_176",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_176",
 			say = "After a several-minute-long confrontation, the cow finally starts eating.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "I walk over to its side and offer my hand to the exhausted Kersaint.",
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "She takes my hand, but she's still trembling. It doesn't seem like she'll be able to get off yet.",
@@ -361,11 +361,11 @@ return {
 			}
 		},
 		{
-			actor = 901042,
 			side = 2,
 			bgName = "star_level_bg_176",
 			spine = true,
 			dir = 1,
+			actor = 901042,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "C-Commander, I'm still scared... What if I startle it and set it off again...?",
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "After a big sigh, she starts to move.",
@@ -426,8 +426,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "But as soon as she turns...",
@@ -471,9 +471,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_176",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_176",
 			actor = 901042,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -483,17 +483,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -501,8 +501,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "She slips off of the cow's back and falls into my arms.",
@@ -512,8 +512,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "The poor girl is shaking so much from the shock. When she reaches out, she clings tightly to my clothes.",

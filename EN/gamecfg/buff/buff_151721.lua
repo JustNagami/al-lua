@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "停止移动",
 	time = 1,
+	name = "停止移动",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

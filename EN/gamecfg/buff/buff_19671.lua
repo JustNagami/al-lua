@@ -13,9 +13,9 @@ return {
 				"onAttach"
 			},
 			pop = {
+				displayID = 19673,
 				painting = 1,
 				castCV = "skill",
-				displayID = 19673,
 				trigger = {
 					"onAttach"
 				},
@@ -29,8 +29,8 @@ return {
 				}
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 100
+				number = 100,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -39,8 +39,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "injureRatioByCannon",
-				number = -0.1
+				number = -0.1,
+				attr = "injureRatioByCannon"
 			}
 		}
 	},
@@ -52,9 +52,9 @@ return {
 					"onAttach"
 				},
 				pop = {
+					displayID = 19673,
 					painting = 1,
 					castCV = "skill",
-					displayID = 19673,
 					trigger = {
 						"onAttach"
 					},
@@ -68,8 +68,8 @@ return {
 					}
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 100
+					number = 100,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -78,8 +78,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.1
+					number = -0.1,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -92,9 +92,9 @@ return {
 					"onAttach"
 				},
 				pop = {
+					displayID = 19673,
 					painting = 1,
 					castCV = "skill",
-					displayID = 19673,
 					trigger = {
 						"onAttach"
 					},
@@ -108,8 +108,8 @@ return {
 					}
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 200
+					number = 200,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -118,8 +118,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.111
+					number = -0.111,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -132,9 +132,9 @@ return {
 					"onAttach"
 				},
 				pop = {
+					displayID = 19673,
 					painting = 1,
 					castCV = "skill",
-					displayID = 19673,
 					trigger = {
 						"onAttach"
 					},
@@ -148,8 +148,8 @@ return {
 					}
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 300
+					number = 300,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -158,8 +158,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.122
+					number = -0.122,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -172,9 +172,9 @@ return {
 					"onAttach"
 				},
 				pop = {
+					displayID = 19673,
 					painting = 1,
 					castCV = "skill",
-					displayID = 19673,
 					trigger = {
 						"onAttach"
 					},
@@ -188,8 +188,8 @@ return {
 					}
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 400
+					number = 400,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -198,8 +198,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.133
+					number = -0.133,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -212,9 +212,9 @@ return {
 					"onAttach"
 				},
 				pop = {
+					displayID = 19673,
 					painting = 1,
 					castCV = "skill",
-					displayID = 19673,
 					trigger = {
 						"onAttach"
 					},
@@ -228,8 +228,8 @@ return {
 					}
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 500
+					number = 500,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -238,8 +238,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.144
+					number = -0.144,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -252,9 +252,9 @@ return {
 					"onAttach"
 				},
 				pop = {
+					displayID = 19673,
 					painting = 1,
 					castCV = "skill",
-					displayID = 19673,
 					trigger = {
 						"onAttach"
 					},
@@ -268,8 +268,8 @@ return {
 					}
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 600
+					number = 600,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -278,8 +278,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.155
+					number = -0.155,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -292,9 +292,9 @@ return {
 					"onAttach"
 				},
 				pop = {
+					displayID = 19673,
 					painting = 1,
 					castCV = "skill",
-					displayID = 19673,
 					trigger = {
 						"onAttach"
 					},
@@ -308,8 +308,8 @@ return {
 					}
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 700
+					number = 700,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -318,8 +318,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.166
+					number = -0.166,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -332,9 +332,9 @@ return {
 					"onAttach"
 				},
 				pop = {
+					displayID = 19673,
 					painting = 1,
 					castCV = "skill",
-					displayID = 19673,
 					trigger = {
 						"onAttach"
 					},
@@ -348,8 +348,8 @@ return {
 					}
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 800
+					number = 800,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -358,8 +358,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.177
+					number = -0.177,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -372,9 +372,9 @@ return {
 					"onAttach"
 				},
 				pop = {
+					displayID = 19673,
 					painting = 1,
 					castCV = "skill",
-					displayID = 19673,
 					trigger = {
 						"onAttach"
 					},
@@ -388,8 +388,8 @@ return {
 					}
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 900
+					number = 900,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -398,8 +398,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.188
+					number = -0.188,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -412,9 +412,9 @@ return {
 					"onAttach"
 				},
 				pop = {
+					displayID = 19673,
 					painting = 1,
 					castCV = "skill",
-					displayID = 19673,
 					trigger = {
 						"onAttach"
 					},
@@ -428,8 +428,8 @@ return {
 					}
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1000
+					number = 1000,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -438,15 +438,15 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.2
+					number = -0.2,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "属性变更",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "提升",
 	stack = 1,

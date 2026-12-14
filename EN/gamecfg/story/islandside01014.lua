@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01014",
 	mode = 10,
+	id = "ISLANDSIDE01014",
 	map = {
 		{
 			101200,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			say = "Ah, the recipe worked this time?",
 			characterId = 101200,
 			subName = "Manager of the Café",
-			say = "Ah, the recipe worked this time?",
 			face2Face = {
 				{
 					0,
@@ -34,56 +34,56 @@ return {
 			}
 		},
 		{
+			say = "That's great to hear!",
 			animation = "happy",
 			characterId = 101200,
 			subName = "Manager of the Café",
-			say = "That's great to hear!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "Also, she had a suggestion on how to improve it...",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Well, speaking in terms of production, it's certainly possible.",
 			subName = "Manager of the Café",
 			characterId = 101200,
-			say = "Well, speaking in terms of production, it's certainly possible.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "In essence, you'd just have to take the current energy blend as a base and make different flavors of fruity energy drinks, right?",
 			animation = "think",
 			characterId = 101200,
 			subName = "Manager of the Café",
-			say = "In essence, you'd just have to take the current energy blend as a base and make different flavors of fruity energy drinks, right?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "I like the sound of that idea!",
 			subName = "Manager of the Café",
 			characterId = 101200,
-			say = "I like the sound of that idea!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Whenever you have the time, Commander, come see me and let's develop some new drinks together!",
 			animation = "clap",
 			characterId = 101200,
 			subName = "Manager of the Café",
-			say = "Whenever you have the time, Commander, come see me and let's develop some new drinks together!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

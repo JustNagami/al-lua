@@ -154,9 +154,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20220101] = {
 		ship_group = 20220,
 		name = "Peace of Mind",
-		id = 20220101,
-		type = "1",
 		unlock_desc = "Visit Sirius' private quarters 1 time.",
+		type = "1",
+		id = 20220101,
 		content = {
 			1,
 			2,
@@ -180,9 +180,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20220102] = {
 		ship_group = 20220,
 		name = "Jumping to Conclusions Again",
-		id = 20220102,
-		type = "1",
 		unlock_desc = "Collect 20 items in Sirius' private quarters.",
+		type = "1",
+		id = 20220102,
 		content = {
 			18,
 			19,
@@ -204,9 +204,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20220103] = {
 		ship_group = 20220,
 		name = "Cheer You Up",
-		id = 20220103,
-		type = "1",
 		unlock_desc = "Touch Sirius 10 times in her private quarters.",
+		type = "1",
+		id = 20220103,
 		content = {
 			33,
 			34,
@@ -229,9 +229,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20220104] = {
 		ship_group = 20220,
 		name = "Memory",
-		id = 20220104,
-		type = "1",
 		unlock_desc = "Take 2 pictures of Sirius in her private quarters.",
+		type = "1",
+		id = 20220104,
 		content = {
 			49,
 			50,
@@ -251,9 +251,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20220105] = {
 		ship_group = 20220,
 		name = "Request",
-		id = 20220105,
-		type = "1",
 		unlock_desc = "Touch Sirius at night.",
+		type = "1",
+		id = 20220105,
 		content = {
 			62,
 			63,
@@ -275,9 +275,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30221101] = {
 		ship_group = 30221,
 		name = "If You Wish for It...",
-		id = 30221101,
-		type = "1",
 		unlock_desc = "Visit Noshiro's private quarters 1 time.",
+		type = "1",
+		id = 30221101,
 		content = {
 			77,
 			78,
@@ -299,9 +299,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30221102] = {
 		ship_group = 30221,
 		name = "Reliance",
-		id = 30221102,
-		type = "1",
 		unlock_desc = "Collect 20 items in Noshiro's private quarters.",
+		type = "1",
+		id = 30221102,
 		content = {
 			92,
 			93,
@@ -324,9 +324,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30221103] = {
 		ship_group = 30221,
 		name = "Topics",
-		id = 30221103,
-		type = "1",
 		unlock_desc = "Talk to Noshiro in her private quarters 15 times.",
+		type = "1",
+		id = 30221103,
 		content = {
 			108,
 			109,
@@ -349,9 +349,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30221104] = {
 		ship_group = 30221,
 		name = "Toward the Future",
-		id = 30221104,
-		type = "1",
 		unlock_desc = "Touch Noshiro 10 times in her private quarters.",
+		type = "1",
+		id = 30221104,
 		content = {
 			124,
 			125,
@@ -373,9 +373,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30221105] = {
 		ship_group = 30221,
 		name = "The Moon is Beautiful Tonight",
-		id = 30221105,
-		type = "1",
 		unlock_desc = "Take a picture of Noshiro in her private quarters at night.",
+		type = "1",
+		id = 30221105,
 		content = {
 			139,
 			140,
@@ -398,9 +398,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903101] = {
 		ship_group = 19903,
 		name = "Before Bedtime",
-		id = 19903101,
-		type = "1",
 		unlock_desc = "Visit Anchorage's private quarters 1 time.",
+		type = "1",
+		id = 19903101,
 		content = {
 			155,
 			156,
@@ -425,9 +425,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903102] = {
 		ship_group = 19903,
 		name = "What I Want Most",
-		id = 19903102,
-		type = "1",
 		unlock_desc = "Visit Anchorage's private quarters over 2 days.",
+		type = "1",
+		id = 19903102,
 		content = {
 			173,
 			174,
@@ -453,9 +453,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903103] = {
 		ship_group = 19903,
 		name = "What's Special Is...",
-		id = 19903103,
-		type = "1",
 		unlock_desc = "Visit Anchorage's private quarters over 4 days.",
+		type = "1",
+		id = 19903103,
 		content = {
 			192,
 			193,
@@ -481,9 +481,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903104] = {
 		ship_group = 19903,
 		name = "Lost Secret",
-		id = 19903104,
-		type = "1",
 		unlock_desc = "Collect 20 items in Anchorage's private quarters.",
+		type = "1",
+		id = 19903104,
 		content = {
 			211,
 			212,
@@ -513,9 +513,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903105] = {
 		ship_group = 19903,
 		name = "I Want More",
-		id = 19903105,
-		type = "1",
 		unlock_desc = "Touch Anchorage 10 times in her private quarters.",
+		type = "1",
+		id = 19903105,
 		content = {
 			234,
 			235,
@@ -541,9 +541,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903106] = {
 		ship_group = 19903,
 		name = "The Meaning of \"Thank You\"",
-		id = 19903106,
-		type = "1",
 		unlock_desc = "Give Anchorage 5 gifts.",
+		type = "1",
+		id = 19903106,
 		content = {
 			253,
 			254,
@@ -569,9 +569,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903107] = {
 		ship_group = 19903,
 		name = "Reasons to Like",
-		id = 19903107,
-		type = "1",
 		unlock_desc = "Obtain 3 points in Anchorage's minigame.",
+		type = "1",
+		id = 19903107,
 		content = {
 			272,
 			273,
@@ -596,9 +596,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903108] = {
 		ship_group = 19903,
 		name = "Return Gift",
-		id = 19903108,
-		type = "1",
 		unlock_desc = "Give Anchorage a gift at night.",
+		type = "1",
+		id = 19903108,
 		content = {
 			290,
 			291,
@@ -624,9 +624,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[10517101] = {
 		ship_group = 10517,
 		name = "Waking Up Next to You",
-		id = 10517101,
-		type = "1",
 		unlock_desc = "Visit New Jersey's private quarters 1 time.",
+		type = "1",
+		id = 10517101,
 		content = {
 			309,
 			310,
@@ -652,9 +652,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[10517102] = {
 		ship_group = 10517,
 		name = "Scheduling Concerns",
-		id = 10517102,
-		type = "1",
 		unlock_desc = "Visit New Jersey's private quarters over 4 days.",
+		type = "1",
+		id = 10517102,
 		content = {
 			327,
 			328,
@@ -682,9 +682,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[10517103] = {
 		ship_group = 10517,
 		name = "Action Movie",
-		id = 10517103,
-		type = "1",
 		unlock_desc = "Visit New Jersey's private quarters over 7 days.",
+		type = "1",
+		id = 10517103,
 		content = {
 			348,
 			349,
@@ -708,9 +708,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[10517104] = {
 		ship_group = 10517,
 		name = "A Girl's Secrets",
-		id = 10517104,
-		type = "1",
 		unlock_desc = "Collect 20 items in New Jersey's private quarters.",
+		type = "1",
+		id = 10517104,
 		content = {
 			365,
 			366,
@@ -738,9 +738,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707101] = {
 		ship_group = 30707,
 		name = "A World for the Two of Us",
-		id = 30707101,
-		type = "1",
 		unlock_desc = "Visit Taihou's private quarters 1 time.",
+		type = "1",
+		id = 30707101,
 		content = {
 			386,
 			387,
@@ -758,9 +758,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707102] = {
 		ship_group = 30707,
 		name = "Time Slows Down",
-		id = 30707102,
-		type = "1",
 		unlock_desc = "Visit Taihou's private quarters over 2 days.",
+		type = "1",
+		id = 30707102,
 		content = {
 			397,
 			398,
@@ -780,9 +780,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707103] = {
 		ship_group = 30707,
 		name = "Made With Love",
-		id = 30707103,
-		type = "1",
 		unlock_desc = "Visit Taihou's private quarters over 4 days.",
+		type = "1",
+		id = 30707103,
 		content = {
 			410,
 			411,
@@ -802,9 +802,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707104] = {
 		ship_group = 30707,
 		name = "Pest Control",
-		id = 30707104,
-		type = "1",
 		unlock_desc = "Collect 20 items inside Taihou's private quarters.",
+		type = "1",
+		id = 30707104,
 		content = {
 			423,
 			424,
@@ -822,9 +822,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707105] = {
 		ship_group = 30707,
 		name = "Couple's Shoot",
-		id = 30707105,
-		type = "1",
 		unlock_desc = "Touch Taihou 3 times in her private quarters.",
+		type = "1",
+		id = 30707105,
 		content = {
 			434,
 			435,
@@ -842,9 +842,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707106] = {
 		ship_group = 30707,
 		name = "Kotatsu",
-		id = 30707106,
-		type = "1",
 		unlock_desc = "Give Taihou 5 gifts.",
+		type = "1",
+		id = 30707106,
 		content = {
 			445,
 			446,
@@ -868,9 +868,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707107] = {
 		ship_group = 30707,
 		name = "Laundry Day",
-		id = 30707107,
-		type = "1",
 		unlock_desc = "Visit Taihou's private quarters over 7 days.",
+		type = "1",
+		id = 30707107,
 		content = {
 			462,
 			463,
@@ -890,9 +890,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707108] = {
 		ship_group = 30707,
 		name = "Talks Over Tea",
-		id = 30707108,
-		type = "1",
 		unlock_desc = "Talk to Taihou in her private quarters 15 times.",
+		type = "1",
+		id = 30707108,
 		content = {
 			475,
 			476,
@@ -915,9 +915,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707109] = {
 		ship_group = 30707,
 		name = "Dependence and Massages",
-		id = 30707109,
-		type = "1",
 		unlock_desc = "Touch Taihou 5 times in her quarters.",
+		type = "1",
+		id = 30707109,
 		content = {
 			491,
 			492,
@@ -939,9 +939,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707110] = {
 		ship_group = 30707,
 		name = "Precious Gifts",
-		id = 30707110,
-		type = "1",
 		unlock_desc = "Give Taihou 10 gifts.",
+		type = "1",
+		id = 30707110,
 		content = {
 			506,
 			507,
@@ -963,9 +963,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905101] = {
 		ship_group = 49905,
 		name = "Bedtime Greetings",
-		id = 49905101,
-		type = "1",
 		unlock_desc = "Visit Ägir's private quarters 1 time.",
+		type = "1",
+		id = 49905101,
 		content = {
 			521,
 			522,
@@ -988,9 +988,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905102] = {
 		ship_group = 49905,
 		name = "Aquarium?",
-		id = 49905102,
-		type = "1",
 		unlock_desc = "Visit Ägir's private quarters over 2 days.",
+		type = "1",
+		id = 49905102,
 		content = {
 			537,
 			538,
@@ -1019,9 +1019,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905103] = {
 		ship_group = 49905,
 		name = "Lucky Item",
-		id = 49905103,
-		type = "1",
 		unlock_desc = "Visit Ägir's private quarters over 4 days.",
+		type = "1",
+		id = 49905103,
 		content = {
 			559,
 			560,
@@ -1049,9 +1049,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905104] = {
 		ship_group = 49905,
 		name = "Something Unnoticed",
-		id = 49905104,
-		type = "1",
 		unlock_desc = "Collect 20 items inside Ägir's private quarters.",
+		type = "1",
+		id = 49905104,
 		content = {
 			580,
 			581,
@@ -1078,9 +1078,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905105] = {
 		ship_group = 49905,
 		name = "Dependency",
-		id = 49905105,
-		type = "1",
 		unlock_desc = "Touch Ägir 3 times in her private quarters.",
+		type = "1",
+		id = 49905105,
 		content = {
 			600,
 			601,
@@ -1106,9 +1106,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905106] = {
 		ship_group = 49905,
 		name = "What's Been Taken Away",
-		id = 49905106,
-		type = "1",
 		unlock_desc = "Give Ägir 5 gifts.",
+		type = "1",
+		id = 49905106,
 		content = {
 			619,
 			620,
@@ -1128,9 +1128,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905107] = {
 		ship_group = 49905,
 		name = "Competitive to a Fault",
-		id = 49905107,
-		type = "1",
 		unlock_desc = "Visit Ägir's private quarters over 7 days.",
+		type = "1",
+		id = 49905107,
 		content = {
 			632,
 			633,
@@ -1155,9 +1155,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905108] = {
 		ship_group = 49905,
 		name = "A Night When Stars Don't Fall",
-		id = 49905108,
-		type = "1",
 		unlock_desc = "Talk to Ägir in her private quarters 15 times.",
+		type = "1",
+		id = 49905108,
 		content = {
 			650,
 			651,
@@ -1189,9 +1189,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905109] = {
 		ship_group = 49905,
 		name = "Special Treatment",
-		id = 49905109,
-		type = "1",
 		unlock_desc = "Touch Ägir 5 times in her private quarters.",
+		type = "1",
+		id = 49905109,
 		content = {
 			675,
 			676,
@@ -1216,9 +1216,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905110] = {
 		ship_group = 49905,
 		name = "\"Mistaken\" Focus",
-		id = 49905110,
-		type = "1",
 		unlock_desc = "Give Ägir 10 gifts.",
+		type = "1",
+		id = 49905110,
 		content = {
 			693,
 			694,
@@ -1244,9 +1244,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902101] = {
 		ship_group = 79902,
 		name = "Time for a Drive",
-		id = 79902101,
-		type = "1",
 		unlock_desc = "Visit Admiral Nakhimov's private quarters 1 time.",
+		type = "1",
+		id = 79902101,
 		content = {
 			712,
 			713,
@@ -1270,9 +1270,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902102] = {
 		ship_group = 79902,
 		name = "I'm Nakhimov's Cable!",
-		id = 79902102,
-		type = "1",
 		unlock_desc = "Visit Admiral Nakhimov's private quarters over 2 days.",
+		type = "1",
+		id = 79902102,
 		content = {
 			729,
 			730,
@@ -1294,9 +1294,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902103] = {
 		ship_group = 79902,
 		name = "Let's Go Fishing",
-		id = 79902103,
-		type = "1",
 		unlock_desc = "Visit Admiral Nakhimov's private quarters over 4 days.",
+		type = "1",
+		id = 79902103,
 		content = {
 			744,
 			745,
@@ -1319,9 +1319,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902104] = {
 		ship_group = 79902,
 		name = "In-Room Variables",
-		id = 79902104,
-		type = "1",
 		unlock_desc = "Collect 20 items inside Admiral Nakhimov's private quarters.",
+		type = "1",
+		id = 79902104,
 		content = {
 			760,
 			761,
@@ -1341,9 +1341,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902105] = {
 		ship_group = 79902,
 		name = "How to Coil Scientifically",
-		id = 79902105,
-		type = "1",
 		unlock_desc = "Touch Admiral Nakhimov 3 times in her private quarters.",
+		type = "1",
+		id = 79902105,
 		content = {
 			773,
 			774,
@@ -1362,9 +1362,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902106] = {
 		ship_group = 79902,
 		name = "Affection System",
-		id = 79902106,
-		type = "1",
 		unlock_desc = "Give Admiral Nakhimov 5 gifts.",
+		type = "1",
+		id = 79902106,
 		content = {
 			833,
 			834,
@@ -1382,9 +1382,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902107] = {
 		ship_group = 79902,
 		name = "Sudden Rain",
-		id = 79902107,
-		type = "1",
 		unlock_desc = "Visit Admiral Nakhimov's private quarters 7 times.",
+		type = "1",
+		id = 79902107,
 		content = {
 			799,
 			800,
@@ -1400,9 +1400,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902108] = {
 		ship_group = 79902,
 		name = "Feline Habits",
-		id = 79902108,
-		type = "1",
 		unlock_desc = "Talk to Admiral Nakhimov in her private quarters 15 times.",
+		type = "1",
+		id = 79902108,
 		content = {
 			808,
 			809,
@@ -1422,9 +1422,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902109] = {
 		ship_group = 79902,
 		name = "Relieving Fatigue",
-		id = 79902109,
-		type = "1",
 		unlock_desc = "Touch Admiral Nakhimov 5 times in her private quarters.",
+		type = "1",
+		id = 79902109,
 		content = {
 			821,
 			822,
@@ -1443,9 +1443,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902110] = {
 		ship_group = 79902,
 		name = "The Charms of Hard Work",
-		id = 79902110,
-		type = "1",
 		unlock_desc = "Give Admiral Nakhimov 10 gifts.",
+		type = "1",
+		id = 79902110,
 		content = {
 			785,
 			786,
@@ -1466,9 +1466,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707101] = {
 		ship_group = 20707,
 		name = "Prayer",
-		id = 20707101,
-		type = "1",
 		unlock_desc = "Visit Implacable's private quarters 1 time.",
+		type = "1",
+		id = 20707101,
 		content = {
 			844,
 			845,
@@ -1489,9 +1489,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707102] = {
 		ship_group = 20707,
 		name = "Special Way to Help You Sleep",
-		id = 20707102,
-		type = "1",
 		unlock_desc = "Visit Implacable's private quarters over 2 days.",
+		type = "1",
+		id = 20707102,
 		content = {
 			858,
 			859,
@@ -1509,9 +1509,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707103] = {
 		ship_group = 20707,
 		name = "Tailor-Made",
-		id = 20707103,
-		type = "1",
 		unlock_desc = "Visit Implacable's private quarters over 4 days.",
+		type = "1",
+		id = 20707103,
 		content = {
 			869,
 			870,
@@ -1529,9 +1529,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707104] = {
 		ship_group = 20707,
 		name = "Learning More",
-		id = 20707104,
-		type = "1",
 		unlock_desc = "Collect 20 items inside Implacable's private quarters.",
+		type = "1",
+		id = 20707104,
 		content = {
 			880,
 			881,
@@ -1555,9 +1555,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707105] = {
 		ship_group = 20707,
 		name = "Holiday Therapy",
-		id = 20707105,
-		type = "1",
 		unlock_desc = "Touch Implacable 3 times in her private quarters.",
+		type = "1",
+		id = 20707105,
 		content = {
 			897,
 			898,
@@ -1576,9 +1576,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707106] = {
 		ship_group = 20707,
 		name = "One Special Gift",
-		id = 20707106,
-		type = "1",
 		unlock_desc = "Give Implacable 5 gifts.",
+		type = "1",
+		id = 20707106,
 		content = {
 			909,
 			910,
@@ -1598,9 +1598,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707107] = {
 		ship_group = 20707,
 		name = "A Long Prayer",
-		id = 20707107,
-		type = "1",
 		unlock_desc = "Visit Implacable's private quarters over 7 days.",
+		type = "1",
+		id = 20707107,
 		content = {
 			922,
 			923,
@@ -1616,9 +1616,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707108] = {
 		ship_group = 20707,
 		name = "No Staying Up Late!",
-		id = 20707108,
-		type = "1",
 		unlock_desc = "Talk to Implacable in her private quarters 15 times.",
+		type = "1",
+		id = 20707108,
 		content = {
 			931,
 			932,
@@ -1637,9 +1637,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707109] = {
 		ship_group = 20707,
 		name = "Milk Tea and Special Blend",
-		id = 20707109,
-		type = "1",
 		unlock_desc = "Touch Implacable 5 times in her private quarters.",
+		type = "1",
+		id = 20707109,
 		content = {
 			943,
 			944,
@@ -1658,9 +1658,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707110] = {
 		ship_group = 20707,
 		name = "Discovering Beauty",
-		id = 20707110,
-		type = "1",
 		unlock_desc = "Give Implacable 10 gifts.",
+		type = "1",
+		id = 20707110,
 		content = {
 			955,
 			956,

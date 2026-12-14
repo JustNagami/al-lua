@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Magician of Flowers and Swords\n\n<size=45>1 Dancing Fingers</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			bgm = "story-richang-1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Port - Commander's Office",
-			bgm = "story-richang-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "My office is usually a solemn place dedicated to handling port affairs, but in this moment, there's a cheerful and excited air.",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "I watch Fleuret's hands sweep over the cards, backed by her lively laughter.",
@@ -81,10 +81,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This time, I'm really gonna astonish and amaze you!",
 			typewriter = {
 				speed = 0.05,
@@ -95,10 +95,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If I do, then you have to do a special favor for me, okay?",
 			typewriter = {
 				speed = 0.05,
@@ -122,10 +122,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmmmm... No deal! It's way more fun if it's all magical and mysterious, you know?",
 			typewriter = {
 				speed = 0.05,
@@ -149,10 +149,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "First, pick a card and commit it to memory. Try not to take too long.",
 			typewriter = {
 				speed = 0.05,
@@ -160,8 +160,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "After making the decision on her own, she puts five cards down on my desk.",
@@ -174,9 +174,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(Which one will it be?)",
 			typewriter = {
 				speed = 0.05,
@@ -197,10 +197,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Okay, I'm ready.",
 			typewriter = {
 				speed = 0.05,
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -235,13 +235,13 @@ return {
 			}
 		},
 		{
-			actor = 901050,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Focus your mind, Commander, and envision the card that you chose.",
 			typewriter = {
 				speed = 0.05,
@@ -264,8 +264,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -291,8 +291,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -336,10 +336,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The five of hearts.",
 			typewriter = {
 				speed = 0.05,
@@ -362,8 +362,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -374,8 +374,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -389,10 +389,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wow.",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Yeah. You really impressed me.",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Okay, I'm ready.",
 			typewriter = {
 				speed = 0.05,
@@ -443,8 +443,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -470,13 +470,13 @@ return {
 			}
 		},
 		{
-			actor = 901050,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Focus your mind, Commander, and envision the card that you chose.",
 			typewriter = {
 				speed = 0.05,
@@ -499,8 +499,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -526,8 +526,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -571,10 +571,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The five of hearts.",
 			typewriter = {
 				speed = 0.05,
@@ -597,8 +597,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -609,8 +609,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -624,10 +624,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wow.",
 			typewriter = {
 				speed = 0.05,
@@ -653,10 +653,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah, you impressed me. When did you swap the cards out?",
 			typewriter = {
 				speed = 0.05,
@@ -682,10 +682,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... None of the cards you showed me before are here. Not the five of hearts, and certainly none of the other four.",
 			typewriter = {
 				speed = 0.05,
@@ -726,10 +726,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I can't deny that. Sleight of hand is an important part of magic, real or not.",
 			typewriter = {
 				speed = 0.05,
@@ -740,10 +740,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Woohoo! So I win!",
 			typewriter = {
 				speed = 0.05,
@@ -767,10 +767,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I want you to go on stage and do a magic show with me!",
 			typewriter = {
 				speed = 0.05,

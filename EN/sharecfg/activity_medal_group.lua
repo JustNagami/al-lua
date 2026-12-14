@@ -37,8 +37,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[5711] = {
 		id = 5711,
 		entrance_picture = "medalAlbum/5711",
-		is_out_of_print = 0,
 		group_name = "星光下的余晖（占坑配置）",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -95,8 +95,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[5769] = {
 		id = 5769,
 		entrance_picture = "medalAlbum/5769",
-		is_out_of_print = 0,
 		group_name = "Spring Fashion Festa",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -134,8 +134,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[5812] = {
 		id = 5812,
 		entrance_picture = "medalAlbum/5812",
-		is_out_of_print = 0,
 		group_name = "Paradiso of Shackled Light",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -192,8 +192,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[5875] = {
 		id = 5875,
 		entrance_picture = "medalAlbum/5875",
-		is_out_of_print = 0,
 		group_name = "Letters from Valley Hospital",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -235,8 +235,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[5913] = {
 		id = 5913,
 		entrance_picture = "medalAlbum/5913",
-		is_out_of_print = 0,
 		group_name = "Toward Tulipa's Seas",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -293,8 +293,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[5970] = {
 		id = 5970,
 		entrance_picture = "medalAlbum/5970",
-		is_out_of_print = 0,
 		group_name = "A Rose on the High Tower",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -351,8 +351,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[5971] = {
 		id = 5971,
 		entrance_picture = "medalAlbum/5971",
-		is_out_of_print = 0,
 		group_name = "Villa Resort",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -393,8 +393,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50021] = {
 		id = 50021,
 		entrance_picture = "MedalAlbum/50021",
-		is_out_of_print = 0,
 		group_name = "The Neon City Investigator",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -432,8 +432,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50087] = {
 		id = 50087,
 		entrance_picture = "medalAlbum/50087",
-		is_out_of_print = 0,
 		group_name = "Secrets of the Abyss",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -490,8 +490,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50136] = {
 		id = 50136,
 		entrance_picture = "medalAlbum/50136",
-		is_out_of_print = 0,
 		group_name = "A Dance for Amahara Above",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -550,8 +550,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50209] = {
 		id = 50209,
 		entrance_picture = "medalAlbum/50209",
-		is_out_of_print = 0,
 		group_name = "Tempesta and Islas de Libertád",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -594,8 +594,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50295] = {
 		id = 50295,
 		entrance_picture = "medalAlbum/50295",
-		is_out_of_print = 0,
 		group_name = "A Note Through the Firmament",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -654,8 +654,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50359] = {
 		id = 50359,
 		entrance_picture = "medalAlbum/50359",
-		is_out_of_print = 0,
 		group_name = "Light & Shadow Fashion Shoot!",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -693,8 +693,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50405] = {
 		id = 50405,
 		entrance_picture = "medalAlbum/50405",
-		is_out_of_print = 0,
 		group_name = "Spring Auction Adventure",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -732,8 +732,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50441] = {
 		id = 50441,
 		entrance_picture = "medalAlbum/50441",
-		is_out_of_print = 0,
 		group_name = "Springtide Inn Online",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -776,8 +776,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50482] = {
 		id = 50482,
 		entrance_picture = "medalAlbum/50482",
-		is_out_of_print = 0,
 		group_name = "The Vagabond's Recruitment Plan",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -820,8 +820,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50607] = {
 		id = 50607,
 		entrance_picture = "MedalAlbum/50607",
-		is_out_of_print = 0,
 		group_name = "Alliance Before the Hagiobull",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -864,8 +864,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50616] = {
 		id = 50616,
 		entrance_picture = "MedalAlbum/50616",
-		is_out_of_print = 0,
 		group_name = "The Opulent! The Glamorous! Luxury Bay!",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -907,8 +907,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50659] = {
 		id = 50659,
 		entrance_picture = "MedalAlbum/50659",
-		is_out_of_print = 0,
 		group_name = "Miracle by Midnight",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -951,8 +951,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[51078] = {
 		id = 51078,
 		entrance_picture = "medalAlbum/51078",
-		is_out_of_print = 0,
 		group_name = "Authentic Horror Story: Escape from White Night Manor!",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -990,8 +990,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[51110] = {
 		id = 51110,
 		entrance_picture = "medalAlbum/51110",
-		is_out_of_print = 0,
 		group_name = "Depths of the Astrarium",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -1034,8 +1034,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[51113] = {
 		id = 51113,
 		entrance_picture = "medalAlbum/51113",
-		is_out_of_print = 0,
 		group_name = "Seaside Speedstars",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -1076,8 +1076,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[51143] = {
 		id = 51143,
 		entrance_picture = "medalAlbum/51143",
-		is_out_of_print = 0,
 		group_name = "Tales of the Paranormal",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -1120,8 +1120,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[51154] = {
 		id = 51154,
 		entrance_picture = "MedalAlbum/51154",
-		is_out_of_print = 0,
 		group_name = "A Slightly Paranormal State of Affairs",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -1163,8 +1163,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[51611] = {
 		id = 51611,
 		entrance_picture = "MedalAlbum/51611",
-		is_out_of_print = 0,
 		group_name = "Tempesta and the Corridor of Fog",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -1207,8 +1207,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[51409] = {
 		id = 51409,
 		entrance_picture = "medalAlbum/51409",
-		is_out_of_print = 0,
 		group_name = "The Transfer Student of Veritas Academy",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,

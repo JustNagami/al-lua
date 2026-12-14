@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "However, finding a way out of the encirclement proved difficult.",
 			bgm = "story-richang-refreshing",
+			say = "However, finding a way out of the encirclement proved difficult.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -68,11 +68,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "KABOOOOM!",
 			soundeffect = "event:/battle/boom2",
+			say = "KABOOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -133,8 +133,8 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 11100030,
 			dir = 1,
+			actor = 11100030,
 			nameColor = "#A9F548FF",
 			say = "Haruna! Kotegawa!",
 			typewriter = {
@@ -143,8 +143,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "It happened in an instant. Haruna and Yui were surrounded by doppelgangers and spirited away in what seemed like no time.",
 			typewriter = {

@@ -182,18 +182,18 @@ pg.base.collection_template = {}
 
 ;(function()
 	pg.base.collection_template[101] = {
-		drop_oil_max = 0,
-		exp = 60,
+		ship_num = 2,
 		time = 0,
 		type = 1,
 		collect_time = 1800,
 		title = "Vein Protection Commission Ⅰ",
-		lv = 1,
 		drop_gold_max = 40,
+		drop_oil_max = 0,
+		exp = 60,
 		oil = 0,
 		id = 101,
 		icon = "faxiankuangmai",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -227,18 +227,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[102] = {
-		drop_oil_max = 0,
-		exp = 60,
+		ship_num = 2,
 		time = 0,
 		type = 1,
 		collect_time = 1800,
 		title = "Forest Protection Commission Ⅰ",
-		lv = 1,
 		drop_gold_max = 40,
+		drop_oil_max = 0,
+		exp = 60,
 		oil = 0,
 		id = 102,
 		icon = "faxiankuangmai",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -271,18 +271,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[103] = {
-		drop_oil_max = 0,
-		exp = 600,
+		ship_num = 3,
 		time = 0,
 		type = 1,
 		collect_time = 18000,
 		title = "Small Merchant Escort",
-		lv = 1,
 		drop_gold_max = 350,
+		drop_oil_max = 0,
+		exp = 600,
 		oil = 0,
 		id = 103,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -315,18 +315,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[104] = {
-		drop_oil_max = 0,
-		exp = 120,
+		ship_num = 1,
 		time = 0,
 		type = 1,
 		collect_time = 1200,
 		title = "Short-range Sailing Training",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 120,
 		oil = 0,
 		id = 104,
 		icon = "jianduixunlian",
-		ship_num = 1,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -359,18 +359,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[105] = {
-		drop_oil_max = 0,
-		exp = 180,
+		ship_num = 1,
 		time = 0,
 		type = 1,
 		collect_time = 1800,
 		title = "Fleet Escort Exercise",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 180,
 		oil = 0,
 		id = 105,
 		icon = "jianduixunlian",
-		ship_num = 1,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -394,18 +394,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[106] = {
-		drop_oil_max = 0,
-		exp = 1000,
+		ship_num = 2,
 		time = 0,
 		type = 1,
 		collect_time = 9600,
 		title = "Coastal Defense Patrol",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 1000,
 		oil = 0,
 		id = 106,
 		icon = "jianduixunlian",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -439,18 +439,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[107] = {
-		drop_oil_max = 0,
-		exp = 1500,
+		ship_num = 2,
 		time = 0,
 		type = 1,
 		collect_time = 14400,
 		title = "Fleet Exercise Ⅰ",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 1500,
 		oil = 0,
 		id = 107,
 		icon = "jianduixunlian",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -476,18 +476,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[108] = {
-		drop_oil_max = 30,
-		exp = 120,
+		ship_num = 3,
 		time = 0,
 		type = 1,
 		collect_time = 3600,
 		title = "Small-scale Oil Extraction Ⅰ",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 30,
+		exp = 120,
 		oil = 0,
 		id = 108,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -518,18 +518,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[109] = {
-		drop_oil_max = 140,
-		exp = 480,
+		ship_num = 3,
 		time = 0,
 		type = 1,
 		collect_time = 14400,
 		title = "Mid-scale Oil Extraction Ⅰ",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 140,
+		exp = 480,
 		oil = 0,
 		id = 109,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -560,18 +560,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[110] = {
-		drop_oil_max = 300,
-		exp = 960,
+		ship_num = 3,
 		time = 0,
 		type = 1,
 		collect_time = 28800,
 		title = "Large-scale Oil Extraction Ⅰ",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 300,
+		exp = 960,
 		oil = 0,
 		id = 110,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -602,18 +602,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[201] = {
-		drop_oil_max = 0,
-		exp = 120,
+		ship_num = 3,
 		time = 0,
 		type = 1,
 		collect_time = 3600,
 		title = "Vein Protection Commission Ⅱ",
-		lv = 15,
 		drop_gold_max = 85,
+		drop_oil_max = 0,
+		exp = 120,
 		oil = 0,
 		id = 201,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -647,18 +647,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[202] = {
-		drop_oil_max = 0,
-		exp = 120,
+		ship_num = 3,
 		time = 0,
 		type = 1,
 		collect_time = 3600,
 		title = "Forest Protection Commission Ⅱ",
-		lv = 15,
 		drop_gold_max = 85,
+		drop_oil_max = 0,
+		exp = 120,
 		oil = 0,
 		id = 202,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -691,18 +691,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[203] = {
-		drop_oil_max = 0,
-		exp = 720,
+		ship_num = 4,
 		time = 0,
 		type = 1,
 		collect_time = 21600,
 		title = "Medium Merchant Escort",
-		lv = 15,
 		drop_gold_max = 450,
+		drop_oil_max = 0,
+		exp = 720,
 		oil = 0,
 		id = 203,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -736,18 +736,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[204] = {
-		drop_oil_max = 0,
-		exp = 380,
+		ship_num = 3,
 		time = 0,
 		type = 1,
 		collect_time = 3600,
 		title = "Mid-range Sailing Training",
-		lv = 15,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 380,
 		oil = 0,
 		id = 204,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -781,18 +781,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[205] = {
-		drop_oil_max = 0,
-		exp = 560,
+		ship_num = 3,
 		time = 0,
 		type = 1,
 		collect_time = 5400,
 		title = "Fleet Cargo Transport",
-		lv = 15,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 560,
 		oil = 0,
 		id = 205,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -816,18 +816,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[206] = {
-		drop_oil_max = 0,
-		exp = 1250,
+		ship_num = 4,
 		time = 0,
 		type = 1,
 		collect_time = 12000,
 		title = "Buoy Inspection",
-		lv = 15,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 1250,
 		oil = 0,
 		id = 206,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -861,18 +861,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[207] = {
-		drop_oil_max = 0,
-		exp = 1880,
+		ship_num = 4,
 		time = 0,
 		type = 1,
 		collect_time = 18000,
 		title = "Fleet Exercise Ⅱ",
-		lv = 15,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 1880,
 		oil = 0,
 		id = 207,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -896,18 +896,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[208] = {
-		drop_oil_max = 40,
-		exp = 120,
+		ship_num = 4,
 		time = 0,
 		type = 1,
 		collect_time = 3600,
 		title = "Small-scale Oil Extraction Ⅱ",
-		lv = 15,
 		drop_gold_max = 0,
+		drop_oil_max = 40,
+		exp = 120,
 		oil = 0,
 		id = 208,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -938,18 +938,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[209] = {
-		drop_oil_max = 180,
-		exp = 480,
+		ship_num = 4,
 		time = 0,
 		type = 1,
 		collect_time = 14400,
 		title = "Mid-scale Oil Extraction Ⅱ",
-		lv = 15,
 		drop_gold_max = 0,
+		drop_oil_max = 180,
+		exp = 480,
 		oil = 0,
 		id = 209,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			2,
@@ -977,18 +977,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[210] = {
-		drop_oil_max = 400,
-		exp = 960,
+		ship_num = 4,
 		time = 0,
 		type = 1,
 		collect_time = 28800,
 		title = "Large-scale Oil Extraction Ⅱ",
-		lv = 15,
 		drop_gold_max = 0,
+		drop_oil_max = 400,
+		exp = 960,
 		oil = 0,
 		id = 210,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			2,
@@ -1016,18 +1016,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[301] = {
-		drop_oil_max = 0,
-		exp = 180,
+		ship_num = 4,
 		time = 0,
 		type = 1,
 		collect_time = 5400,
 		title = "Vein Protection Commission Ⅲ",
-		lv = 40,
 		drop_gold_max = 190,
+		drop_oil_max = 0,
+		exp = 180,
 		oil = 0,
 		id = 301,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -1061,18 +1061,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[302] = {
-		drop_oil_max = 0,
-		exp = 180,
+		ship_num = 4,
 		time = 0,
 		type = 1,
 		collect_time = 5400,
 		title = "Forest Protection Commission Ⅲ",
-		lv = 40,
 		drop_gold_max = 190,
+		drop_oil_max = 0,
+		exp = 180,
 		oil = 0,
 		id = 302,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -1105,18 +1105,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[303] = {
-		drop_oil_max = 0,
-		exp = 960,
+		ship_num = 5,
 		time = 0,
 		type = 1,
 		collect_time = 28800,
 		title = "Large Merchant Escort",
-		lv = 40,
 		drop_gold_max = 660,
+		drop_oil_max = 0,
+		exp = 960,
 		oil = 0,
 		id = 303,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -1151,18 +1151,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[304] = {
-		drop_oil_max = 0,
-		exp = 750,
+		ship_num = 4,
 		time = 0,
 		type = 1,
 		collect_time = 7200,
 		title = "Long-range Sailing Training",
-		lv = 40,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 750,
 		oil = 0,
 		id = 304,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			2,
@@ -1194,18 +1194,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[305] = {
-		drop_oil_max = 0,
-		exp = 1120,
+		ship_num = 4,
 		time = 0,
 		type = 1,
 		collect_time = 10800,
 		title = "Fleet Combat Exercise",
-		lv = 40,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 1120,
 		oil = 0,
 		id = 305,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -1230,18 +1230,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[306] = {
-		drop_oil_max = 0,
-		exp = 2000,
+		ship_num = 5,
 		time = 0,
 		type = 1,
 		collect_time = 19200,
 		title = "Frontier Defense Patrol",
-		lv = 40,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 2000,
 		oil = 0,
 		id = 306,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -1277,18 +1277,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[307] = {
-		drop_oil_max = 0,
-		exp = 3000,
+		ship_num = 5,
 		time = 0,
 		type = 1,
 		collect_time = 28800,
 		title = "Fleet Exercise Ⅲ",
-		lv = 40,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 3000,
 		oil = 0,
 		id = 307,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			2,
@@ -1310,18 +1310,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[308] = {
-		drop_oil_max = 50,
-		exp = 120,
+		ship_num = 5,
 		time = 0,
 		type = 1,
 		collect_time = 3600,
 		title = "Small-scale Oil Extraction Ⅲ",
-		lv = 40,
 		drop_gold_max = 0,
+		drop_oil_max = 50,
+		exp = 120,
 		oil = 0,
 		id = 308,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -1353,18 +1353,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[309] = {
-		drop_oil_max = 220,
-		exp = 480,
+		ship_num = 5,
 		time = 0,
 		type = 1,
 		collect_time = 14400,
 		title = "Mid-scale Oil Extraction Ⅲ",
-		lv = 40,
 		drop_gold_max = 0,
+		drop_oil_max = 220,
+		exp = 480,
 		oil = 0,
 		id = 309,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			6,
@@ -1391,18 +1391,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[310] = {
-		drop_oil_max = 500,
-		exp = 960,
+		ship_num = 5,
 		time = 0,
 		type = 1,
 		collect_time = 28800,
 		title = "Large-scale Oil Extraction Ⅲ",
-		lv = 40,
 		drop_gold_max = 0,
+		drop_oil_max = 500,
+		exp = 960,
 		oil = 0,
 		id = 310,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			3,
@@ -1430,18 +1430,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[10101] = {
-		drop_oil_max = 0,
-		exp = 90,
+		ship_num = 3,
 		time = 7200,
 		type = 2,
 		collect_time = 1800,
 		title = "Aiding Vella Lavella",
-		lv = 1,
 		drop_gold_max = 80,
+		drop_oil_max = 0,
+		exp = 90,
 		oil = 5,
 		id = 10101,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 5,
 		ship_type = {
 			1,
@@ -1475,18 +1475,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10102] = {
-		drop_oil_max = 0,
-		exp = 90,
+		ship_num = 3,
 		time = 7200,
 		type = 2,
 		collect_time = 1800,
 		title = "Aiding Tyrant's Island",
-		lv = 1,
 		drop_gold_max = 80,
+		drop_oil_max = 0,
+		exp = 90,
 		oil = 5,
 		id = 10102,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 5,
 		ship_type = {
 			1,
@@ -1520,18 +1520,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10103] = {
-		drop_oil_max = 0,
-		exp = 600,
+		ship_num = 3,
 		time = 10800,
 		type = 2,
 		collect_time = 3600,
 		title = "Cargo Defense Ⅰ",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 600,
 		oil = 5,
 		id = 10103,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 5,
 		ship_type = {
 			1,
@@ -1566,18 +1566,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10104] = {
-		drop_oil_max = 0,
-		exp = 900,
+		ship_num = 3,
 		time = 10800,
 		type = 2,
 		collect_time = 5400,
 		title = "Merchant Rescue Ⅰ",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 900,
 		oil = 5,
 		id = 10104,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 5,
 		ship_type = {
 			1,
@@ -1602,18 +1602,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10105] = {
-		drop_oil_max = 80,
-		exp = 180,
+		ship_num = 3,
 		time = 19200,
 		type = 2,
 		collect_time = 3600,
 		title = "BIW Gear Transport",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 80,
+		exp = 180,
 		oil = 5,
 		id = 10105,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 5,
 		ship_type = {
 			1,
@@ -1646,18 +1646,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10106] = {
-		drop_oil_max = 80,
-		exp = 180,
+		ship_num = 3,
 		time = 19200,
 		type = 2,
 		collect_time = 3600,
 		title = "NYB Gear Transport",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 80,
+		exp = 180,
 		oil = 5,
 		id = 10106,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 5,
 		ship_type = {
 			1,
@@ -1691,18 +1691,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10201] = {
-		drop_oil_max = 0,
-		exp = 180,
+		ship_num = 3,
 		time = 7200,
 		type = 2,
 		collect_time = 3600,
 		title = "Aiding Maui",
-		lv = 15,
 		drop_gold_max = 170,
+		drop_oil_max = 0,
+		exp = 180,
 		oil = 10,
 		id = 10201,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 12,
 		ship_type = {
 			1,
@@ -1737,18 +1737,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10202] = {
-		drop_oil_max = 0,
-		exp = 180,
+		ship_num = 3,
 		time = 7200,
 		type = 2,
 		collect_time = 3600,
 		title = "Aiding Poro",
-		lv = 15,
 		drop_gold_max = 170,
+		drop_oil_max = 0,
+		exp = 180,
 		oil = 10,
 		id = 10202,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 12,
 		ship_type = {
 			1,
@@ -1783,18 +1783,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10203] = {
-		drop_oil_max = 0,
-		exp = 660,
+		ship_num = 3,
 		time = 8400,
 		type = 2,
 		collect_time = 4200,
 		title = "Destroy Enemy Scouts",
-		lv = 15,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 660,
 		oil = 10,
 		id = 10203,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 12,
 		ship_type = {
 			1,
@@ -1829,18 +1829,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10204] = {
-		drop_oil_max = 0,
-		exp = 990,
+		ship_num = 3,
 		time = 8400,
 		type = 2,
 		collect_time = 6300,
 		title = "Enemy Attack Ⅰ",
-		lv = 15,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 990,
 		oil = 10,
 		id = 10204,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 12,
 		ship_type = {
 			1,
@@ -1864,18 +1864,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10205] = {
-		drop_oil_max = 170,
-		exp = 360,
+		ship_num = 3,
 		time = 19200,
 		type = 2,
 		collect_time = 7200,
 		title = "BIW VIP Escort",
-		lv = 15,
 		drop_gold_max = 0,
+		drop_oil_max = 170,
+		exp = 360,
 		oil = 10,
 		id = 10205,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 12,
 		ship_type = {
 			2,
@@ -1906,18 +1906,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10206] = {
-		drop_oil_max = 170,
-		exp = 360,
+		ship_num = 3,
 		time = 19200,
 		type = 2,
 		collect_time = 7200,
 		title = "NYB VIP Escort",
-		lv = 15,
 		drop_gold_max = 0,
+		drop_oil_max = 170,
+		exp = 360,
 		oil = 10,
 		id = 10206,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 12,
 		ship_type = {
 			4,
@@ -1947,18 +1947,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10207] = {
-		drop_oil_max = 0,
-		exp = 1120,
+		ship_num = 3,
 		time = 21600,
 		type = 2,
 		collect_time = 10800,
 		title = "Small Launch Ceremony",
-		lv = 15,
 		drop_gold_max = 540,
+		drop_oil_max = 0,
+		exp = 1120,
 		oil = 30,
 		id = 10207,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 20,
 		ship_type = {
 			1,
@@ -1992,18 +1992,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10301] = {
-		drop_oil_max = 0,
-		exp = 240,
+		ship_num = 4,
 		time = 18000,
 		type = 2,
 		collect_time = 4800,
 		title = "Aiding Rendova Island",
-		lv = 25,
 		drop_gold_max = 240,
+		drop_oil_max = 0,
+		exp = 240,
 		oil = 15,
 		id = 10301,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 25,
 		ship_lv = 25,
 		ship_type = {
 			1,
@@ -2037,18 +2037,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10302] = {
-		drop_oil_max = 0,
-		exp = 240,
+		ship_num = 4,
 		time = 18000,
 		type = 2,
 		collect_time = 4800,
 		title = "Aiding Makira",
-		lv = 25,
 		drop_gold_max = 240,
+		drop_oil_max = 0,
+		exp = 240,
 		oil = 15,
 		id = 10302,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 25,
 		ship_lv = 25,
 		ship_type = {
 			1,
@@ -2082,18 +2082,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10303] = {
-		drop_oil_max = 0,
-		exp = 840,
+		ship_num = 4,
 		time = 12000,
 		type = 2,
 		collect_time = 5400,
 		title = "Cargo Defense Ⅱ",
-		lv = 25,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 840,
 		oil = 15,
 		id = 10303,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 25,
 		ship_lv = 25,
 		ship_type = {
 			1,
@@ -2128,18 +2128,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10304] = {
-		drop_oil_max = 0,
-		exp = 1260,
+		ship_num = 4,
 		time = 12000,
 		type = 2,
 		collect_time = 8100,
 		title = "Merchant Rescue Ⅱ",
-		lv = 25,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 1260,
 		oil = 15,
 		id = 10304,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 25,
 		ship_lv = 25,
 		ship_type = {
 			1,
@@ -2164,18 +2164,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10305] = {
-		drop_oil_max = 260,
-		exp = 540,
+		ship_num = 4,
 		time = 40800,
 		type = 2,
 		collect_time = 10800,
 		title = "BIW Handover",
-		lv = 25,
 		drop_gold_max = 0,
+		drop_oil_max = 260,
+		exp = 540,
 		oil = 15,
 		id = 10305,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 25,
 		ship_lv = 25,
 		ship_type = {
 			1,
@@ -2207,18 +2207,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10306] = {
-		drop_oil_max = 260,
-		exp = 540,
+		ship_num = 4,
 		time = 40800,
 		type = 2,
 		collect_time = 10800,
 		title = "NYB Handover",
-		lv = 25,
 		drop_gold_max = 0,
+		drop_oil_max = 260,
+		exp = 540,
 		oil = 15,
 		id = 10306,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 25,
 		ship_lv = 25,
 		ship_type = {
 			6,
@@ -2248,18 +2248,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10401] = {
-		drop_oil_max = 0,
-		exp = 300,
+		ship_num = 4,
 		time = 18000,
 		type = 2,
 		collect_time = 6000,
 		title = "Aiding Kongbanna",
-		lv = 25,
 		drop_gold_max = 300,
+		drop_oil_max = 0,
+		exp = 300,
 		oil = 20,
 		id = 10401,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 25,
 		ship_lv = 35,
 		ship_type = {
 			1,
@@ -2294,18 +2294,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10402] = {
-		drop_oil_max = 0,
-		exp = 300,
+		ship_num = 4,
 		time = 18000,
 		type = 2,
 		collect_time = 6000,
 		title = "Aiding Kapolo",
-		lv = 25,
 		drop_gold_max = 300,
+		drop_oil_max = 0,
+		exp = 300,
 		oil = 20,
 		id = 10402,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 25,
 		ship_lv = 35,
 		ship_type = {
 			1,
@@ -2340,18 +2340,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10403] = {
-		drop_oil_max = 0,
-		exp = 1125,
+		ship_num = 4,
 		time = 40800,
 		type = 2,
 		collect_time = 7200,
 		title = "Destroy Enemy Force",
-		lv = 40,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 1125,
 		oil = 20,
 		id = 10403,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 35,
 		ship_type = {
 			1,
@@ -2386,18 +2386,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10404] = {
-		drop_oil_max = 0,
-		exp = 1680,
+		ship_num = 4,
 		time = 40800,
 		type = 2,
 		collect_time = 10800,
 		title = "Enemy Attack Ⅱ",
-		lv = 40,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 1680,
 		oil = 20,
 		id = 10404,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 35,
 		ship_type = {
 			1,
@@ -2421,18 +2421,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10405] = {
-		drop_oil_max = 360,
-		exp = 720,
+		ship_num = 4,
 		time = 32400,
 		type = 2,
 		collect_time = 14400,
 		title = "BIW Holiday Escort",
-		lv = 40,
 		drop_gold_max = 0,
+		drop_oil_max = 360,
+		exp = 720,
 		oil = 20,
 		id = 10405,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 35,
 		ship_type = {
 			3,
@@ -2463,18 +2463,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10406] = {
-		drop_oil_max = 360,
-		exp = 720,
+		ship_num = 4,
 		time = 32400,
 		type = 2,
 		collect_time = 14400,
 		title = "NYB Holiday Escort",
-		lv = 40,
 		drop_gold_max = 0,
+		drop_oil_max = 360,
+		exp = 720,
 		oil = 20,
 		id = 10406,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 35,
 		ship_type = {
 			2,
@@ -2504,18 +2504,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10407] = {
-		drop_oil_max = 0,
-		exp = 2250,
+		ship_num = 4,
 		time = 43200,
 		type = 2,
 		collect_time = 21600,
 		title = "Fleet Launch Ceremony",
-		lv = 40,
 		drop_gold_max = 1040,
+		drop_oil_max = 0,
+		exp = 2250,
 		oil = 50,
 		id = 10407,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 45,
 		ship_type = {
 			2,
@@ -2547,18 +2547,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10501] = {
-		drop_oil_max = 0,
-		exp = 360,
+		ship_num = 5,
 		time = 36000,
 		type = 2,
 		collect_time = 7200,
 		title = "Aiding Manne Island",
-		lv = 60,
 		drop_gold_max = 360,
+		drop_oil_max = 0,
+		exp = 360,
 		oil = 25,
 		id = 10501,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 60,
 		ship_lv = 50,
 		ship_type = {
 			2,
@@ -2590,18 +2590,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10502] = {
-		drop_oil_max = 0,
-		exp = 360,
+		ship_num = 5,
 		time = 36000,
 		type = 2,
 		collect_time = 7200,
 		title = "Aiding St. Mary's Island",
-		lv = 60,
 		drop_gold_max = 360,
+		drop_oil_max = 0,
+		exp = 360,
 		oil = 25,
 		id = 10502,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 60,
 		ship_lv = 50,
 		ship_type = {
 			2,
@@ -2633,18 +2633,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10503] = {
-		drop_oil_max = 0,
-		exp = 1500,
+		ship_num = 5,
 		time = 62400,
 		type = 2,
 		collect_time = 9600,
 		title = "Cargo Defense Ⅲ",
-		lv = 60,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 1500,
 		oil = 25,
 		id = 10503,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 60,
 		ship_lv = 50,
 		ship_type = {
 			1,
@@ -2679,18 +2679,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10504] = {
-		drop_oil_max = 0,
-		exp = 2250,
+		ship_num = 5,
 		time = 62400,
 		type = 2,
 		collect_time = 14400,
 		title = "Merchant Rescue Ⅲ",
-		lv = 60,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 2250,
 		oil = 25,
 		id = 10504,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 60,
 		ship_lv = 50,
 		ship_type = {
 			1,
@@ -2715,18 +2715,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10505] = {
-		drop_oil_max = 540,
-		exp = 1080,
+		ship_num = 5,
 		time = 24000,
 		type = 2,
 		collect_time = 21600,
 		title = "BIW Gear Research",
-		lv = 60,
 		drop_gold_max = 0,
+		drop_oil_max = 540,
+		exp = 1080,
 		oil = 25,
 		id = 10505,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 60,
 		ship_lv = 50,
 		ship_type = {
 			4,
@@ -2757,18 +2757,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10506] = {
-		drop_oil_max = 540,
-		exp = 1080,
+		ship_num = 5,
 		time = 24000,
 		type = 2,
 		collect_time = 21600,
 		title = "NYB Gear Research",
-		lv = 60,
 		drop_gold_max = 0,
+		drop_oil_max = 540,
+		exp = 1080,
 		oil = 25,
 		id = 10506,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 60,
 		ship_lv = 50,
 		ship_type = {
 			4,
@@ -2799,18 +2799,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10601] = {
-		drop_oil_max = 0,
-		exp = 450,
+		ship_num = 5,
 		time = 36000,
 		type = 2,
 		collect_time = 9000,
 		title = "Aiding Isle of Man",
-		lv = 90,
 		drop_gold_max = 450,
+		drop_oil_max = 0,
+		exp = 450,
 		oil = 30,
 		id = 10601,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 90,
 		ship_lv = 60,
 		ship_type = {
 			2,
@@ -2842,18 +2842,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10602] = {
-		drop_oil_max = 0,
-		exp = 450,
+		ship_num = 5,
 		time = 36000,
 		type = 2,
 		collect_time = 9000,
 		title = "Aiding Kotlin Island",
-		lv = 90,
 		drop_gold_max = 450,
+		drop_oil_max = 0,
+		exp = 450,
 		oil = 30,
 		id = 10602,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 90,
 		ship_lv = 60,
 		ship_type = {
 			2,
@@ -2885,18 +2885,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10603] = {
-		drop_oil_max = 0,
-		exp = 2250,
+		ship_num = 5,
 		time = 62400,
 		type = 2,
 		collect_time = 14400,
 		title = "Destroy Enemy Elites",
-		lv = 90,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 2250,
 		oil = 30,
 		id = 10603,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 90,
 		ship_lv = 60,
 		ship_type = {
 			1,
@@ -2931,18 +2931,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10604] = {
-		drop_oil_max = 0,
-		exp = 3375,
+		ship_num = 5,
 		time = 62400,
 		type = 2,
 		collect_time = 21600,
 		title = "Enemy Attack Ⅲ",
-		lv = 90,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 3375,
 		oil = 30,
 		id = 10604,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 90,
 		ship_lv = 60,
 		ship_type = {
 			1,
@@ -2966,18 +2966,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10605] = {
-		drop_oil_max = 720,
-		exp = 1440,
+		ship_num = 5,
 		time = 64800,
 		type = 2,
 		collect_time = 28800,
 		title = "BIW Patrol Escort",
-		lv = 90,
 		drop_gold_max = 0,
+		drop_oil_max = 720,
+		exp = 1440,
 		oil = 30,
 		id = 10605,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 90,
 		ship_lv = 60,
 		ship_type = {
 			5,
@@ -3007,18 +3007,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10606] = {
-		drop_oil_max = 720,
-		exp = 1440,
+		ship_num = 5,
 		time = 64800,
 		type = 2,
 		collect_time = 28800,
 		title = "NYB Patrol Escort",
-		lv = 90,
 		drop_gold_max = 0,
+		drop_oil_max = 720,
+		exp = 1440,
 		oil = 30,
 		id = 10606,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 90,
 		ship_lv = 60,
 		ship_type = {
 			3,
@@ -3049,18 +3049,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[10607] = {
-		drop_oil_max = 0,
-		exp = 4500,
+		ship_num = 5,
 		time = 86400,
 		type = 2,
 		collect_time = 43200,
 		title = "Alliance Launch Ceremony",
-		lv = 90,
 		drop_gold_max = 2000,
+		drop_oil_max = 0,
+		exp = 4500,
 		oil = 70,
 		id = 10607,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 90,
 		ship_lv = 80,
 		ship_type = {
 			3,
@@ -3092,18 +3092,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[20101] = {
-		drop_oil_max = 0,
-		exp = 8000,
+		ship_num = 3,
 		time = 0,
 		type = 3,
 		collect_time = 28800,
 		title = "Self Training Ⅰ",
-		lv = 1,
 		drop_gold_max = 4000,
+		drop_oil_max = 0,
+		exp = 8000,
 		oil = 800,
 		id = 20101,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -3148,18 +3148,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20102] = {
-		drop_oil_max = 0,
-		exp = 12000,
+		ship_num = 4,
 		time = 0,
 		type = 3,
 		collect_time = 32400,
 		title = "Self Training Ⅱ",
-		lv = 25,
 		drop_gold_max = 5000,
+		drop_oil_max = 0,
+		exp = 12000,
 		oil = 1000,
 		id = 20102,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 25,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -3204,18 +3204,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20103] = {
-		drop_oil_max = 0,
-		exp = 18000,
+		ship_num = 5,
 		time = 0,
 		type = 3,
 		collect_time = 36000,
 		title = "Self Training Ⅲ",
-		lv = 50,
 		drop_gold_max = 6000,
+		drop_oil_max = 0,
+		exp = 18000,
 		oil = 1200,
 		id = 20103,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 70,
 		ship_type = {
 			1,
@@ -3260,18 +3260,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20104] = {
-		drop_oil_max = 0,
-		exp = 8000,
+		ship_num = 3,
 		time = 0,
 		type = 3,
 		collect_time = 28800,
 		title = "Defense Exercise Ⅰ",
-		lv = 1,
 		drop_gold_max = 4000,
+		drop_oil_max = 0,
+		exp = 8000,
 		oil = 800,
 		id = 20104,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -3316,18 +3316,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20105] = {
-		drop_oil_max = 0,
-		exp = 12000,
+		ship_num = 4,
 		time = 0,
 		type = 3,
 		collect_time = 32400,
 		title = "Defense Exercise Ⅱ",
-		lv = 25,
 		drop_gold_max = 5000,
+		drop_oil_max = 0,
+		exp = 12000,
 		oil = 1000,
 		id = 20105,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 25,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -3372,18 +3372,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20106] = {
-		drop_oil_max = 0,
-		exp = 18000,
+		ship_num = 5,
 		time = 0,
 		type = 3,
 		collect_time = 36000,
 		title = "Defense Exercise Ⅲ",
-		lv = 50,
 		drop_gold_max = 6000,
+		drop_oil_max = 0,
+		exp = 18000,
 		oil = 1200,
 		id = 20106,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 70,
 		ship_type = {
 			1,
@@ -3428,18 +3428,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20107] = {
-		drop_oil_max = 0,
-		exp = 8000,
+		ship_num = 3,
 		time = 0,
 		type = 3,
 		collect_time = 28800,
 		title = "Tactical Class Ⅰ",
-		lv = 1,
 		drop_gold_max = 4000,
+		drop_oil_max = 0,
+		exp = 8000,
 		oil = 800,
 		id = 20107,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -3484,18 +3484,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20108] = {
-		drop_oil_max = 0,
-		exp = 12000,
+		ship_num = 4,
 		time = 0,
 		type = 3,
 		collect_time = 32400,
 		title = "Tactical Class Ⅱ",
-		lv = 25,
 		drop_gold_max = 5000,
+		drop_oil_max = 0,
+		exp = 12000,
 		oil = 1000,
 		id = 20108,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 25,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -3540,18 +3540,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20109] = {
-		drop_oil_max = 0,
-		exp = 18000,
+		ship_num = 5,
 		time = 0,
 		type = 3,
 		collect_time = 36000,
 		title = "Tactical Class Ⅲ",
-		lv = 50,
 		drop_gold_max = 6000,
+		drop_oil_max = 0,
+		exp = 18000,
 		oil = 1200,
 		id = 20109,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 70,
 		ship_type = {
 			1,
@@ -3596,18 +3596,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20110] = {
-		drop_oil_max = 0,
-		exp = 8000,
+		ship_num = 3,
 		time = 0,
 		type = 3,
 		collect_time = 28800,
 		title = "Research Mission Ⅰ",
-		lv = 1,
 		drop_gold_max = 4000,
+		drop_oil_max = 0,
+		exp = 8000,
 		oil = 800,
 		id = 20110,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -3652,18 +3652,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20111] = {
-		drop_oil_max = 0,
-		exp = 12000,
+		ship_num = 4,
 		time = 0,
 		type = 3,
 		collect_time = 32400,
 		title = "Research Mission Ⅱ",
-		lv = 25,
 		drop_gold_max = 5000,
+		drop_oil_max = 0,
+		exp = 12000,
 		oil = 1000,
 		id = 20111,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 25,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -3708,18 +3708,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20112] = {
-		drop_oil_max = 0,
-		exp = 18000,
+		ship_num = 5,
 		time = 0,
 		type = 3,
 		collect_time = 36000,
 		title = "Research Mission Ⅲ",
-		lv = 50,
 		drop_gold_max = 6000,
+		drop_oil_max = 0,
+		exp = 18000,
 		oil = 1200,
 		id = 20112,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 70,
 		ship_type = {
 			1,
@@ -3764,18 +3764,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20113] = {
-		drop_oil_max = 0,
-		exp = 8000,
+		ship_num = 3,
 		time = 0,
 		type = 3,
 		collect_time = 28800,
 		title = "Cargo Transport Ⅰ",
-		lv = 1,
 		drop_gold_max = 4000,
+		drop_oil_max = 0,
+		exp = 8000,
 		oil = 800,
 		id = 20113,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -3820,18 +3820,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20114] = {
-		drop_oil_max = 0,
-		exp = 12000,
+		ship_num = 4,
 		time = 0,
 		type = 3,
 		collect_time = 32400,
 		title = "Cargo Transport Ⅱ",
-		lv = 25,
 		drop_gold_max = 5000,
+		drop_oil_max = 0,
+		exp = 12000,
 		oil = 1000,
 		id = 20114,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 25,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -3876,18 +3876,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20115] = {
-		drop_oil_max = 0,
-		exp = 18000,
+		ship_num = 5,
 		time = 0,
 		type = 3,
 		collect_time = 36000,
 		title = "Cargo Transport Ⅲ",
-		lv = 50,
 		drop_gold_max = 6000,
+		drop_oil_max = 0,
+		exp = 18000,
 		oil = 1200,
 		id = 20115,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 70,
 		ship_type = {
 			1,
@@ -3932,18 +3932,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20116] = {
-		drop_oil_max = 0,
-		exp = 8000,
+		ship_num = 3,
 		time = 0,
 		type = 3,
 		collect_time = 28800,
 		title = "Tool Prep Ⅰ",
-		lv = 1,
 		drop_gold_max = 4000,
+		drop_oil_max = 0,
+		exp = 8000,
 		oil = 800,
 		id = 20116,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -3988,18 +3988,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20117] = {
-		drop_oil_max = 0,
-		exp = 12000,
+		ship_num = 4,
 		time = 0,
 		type = 3,
 		collect_time = 32400,
 		title = "Tool Prep Ⅱ",
-		lv = 25,
 		drop_gold_max = 5000,
+		drop_oil_max = 0,
+		exp = 12000,
 		oil = 1000,
 		id = 20117,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 25,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -4044,18 +4044,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[20118] = {
-		drop_oil_max = 0,
-		exp = 18000,
+		ship_num = 5,
 		time = 0,
 		type = 3,
 		collect_time = 36000,
 		title = "Tool Prep Ⅲ",
-		lv = 50,
 		drop_gold_max = 6000,
+		drop_oil_max = 0,
+		exp = 18000,
 		oil = 1200,
 		id = 20118,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 70,
 		ship_type = {
 			1,
@@ -4100,18 +4100,18 @@ pg.base.collection_template = {}
 		special_drop = {}
 	}
 	pg.base.collection_template[30101] = {
-		drop_oil_max = 80,
-		exp = 180,
+		ship_num = 2,
 		time = 0,
 		type = 4,
 		collect_time = 3600,
 		title = "Daily Resource Extraction I",
-		lv = 1,
 		drop_gold_max = 80,
+		drop_oil_max = 80,
+		exp = 180,
 		oil = 0,
 		id = 30101,
 		icon = "faxiankuangmai",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -4165,18 +4165,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[30102] = {
-		drop_oil_max = 80,
-		exp = 180,
+		ship_num = 2,
 		time = 0,
 		type = 4,
 		collect_time = 3600,
 		title = "Daily Resource Extraction I",
-		lv = 1,
 		drop_gold_max = 80,
+		drop_oil_max = 80,
+		exp = 180,
 		oil = 0,
 		id = 30102,
 		icon = "faxiankuangmai",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -4230,18 +4230,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[30103] = {
-		drop_oil_max = 170,
-		exp = 360,
+		ship_num = 2,
 		time = 0,
 		type = 4,
 		collect_time = 7200,
 		title = "Daily Resource Extraction Ⅱ",
-		lv = 1,
 		drop_gold_max = 170,
+		drop_oil_max = 170,
+		exp = 360,
 		oil = 0,
 		id = 30103,
 		icon = "faxiankuangmai",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -4295,18 +4295,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[30104] = {
-		drop_oil_max = 170,
-		exp = 360,
+		ship_num = 2,
 		time = 0,
 		type = 4,
 		collect_time = 7200,
 		title = "Daily Resource Extraction Ⅱ",
-		lv = 1,
 		drop_gold_max = 170,
+		drop_oil_max = 170,
+		exp = 360,
 		oil = 0,
 		id = 30104,
 		icon = "faxiankuangmai",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -4360,18 +4360,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[30105] = {
-		drop_oil_max = 80,
-		exp = 180,
+		ship_num = 2,
 		time = 0,
 		type = 4,
 		collect_time = 3600,
 		title = "Daily Resource Extraction I",
-		lv = 1,
 		drop_gold_max = 80,
+		drop_oil_max = 80,
+		exp = 180,
 		oil = 0,
 		id = 30105,
 		icon = "faxiankuangmai",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -4425,18 +4425,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[30106] = {
-		drop_oil_max = 80,
-		exp = 180,
+		ship_num = 2,
 		time = 0,
 		type = 4,
 		collect_time = 3600,
 		title = "Daily Resource Extraction I",
-		lv = 1,
 		drop_gold_max = 80,
+		drop_oil_max = 80,
+		exp = 180,
 		oil = 0,
 		id = 30106,
 		icon = "faxiankuangmai",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -4490,18 +4490,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[30107] = {
-		drop_oil_max = 80,
-		exp = 180,
+		ship_num = 2,
 		time = 0,
 		type = 4,
 		collect_time = 3600,
 		title = "Daily Resource Extraction I",
-		lv = 1,
 		drop_gold_max = 80,
+		drop_oil_max = 80,
+		exp = 180,
 		oil = 0,
 		id = 30107,
 		icon = "faxiankuangmai",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -4555,18 +4555,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[30108] = {
-		drop_oil_max = 170,
-		exp = 360,
+		ship_num = 2,
 		time = 0,
 		type = 4,
 		collect_time = 7200,
 		title = "Daily Resource Extraction Ⅱ",
-		lv = 1,
 		drop_gold_max = 170,
+		drop_oil_max = 170,
+		exp = 360,
 		oil = 0,
 		id = 30108,
 		icon = "faxiankuangmai",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -4620,18 +4620,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[30109] = {
-		drop_oil_max = 170,
-		exp = 360,
+		ship_num = 2,
 		time = 0,
 		type = 4,
 		collect_time = 7200,
 		title = "Daily Resource Extraction Ⅱ",
-		lv = 1,
 		drop_gold_max = 170,
+		drop_oil_max = 170,
+		exp = 360,
 		oil = 0,
 		id = 30109,
 		icon = "faxiankuangmai",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -4685,18 +4685,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[30110] = {
-		drop_oil_max = 170,
-		exp = 360,
+		ship_num = 2,
 		time = 0,
 		type = 4,
 		collect_time = 7200,
 		title = "Daily Resource Extraction Ⅱ",
-		lv = 1,
 		drop_gold_max = 170,
+		drop_oil_max = 170,
+		exp = 360,
 		oil = 0,
 		id = 30110,
 		icon = "faxiankuangmai",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -4750,18 +4750,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[30201] = {
-		drop_oil_max = 90,
-		exp = 180,
+		ship_num = 3,
 		time = 0,
 		type = 4,
 		collect_time = 3600,
 		title = "Daily Resource Extraction Ⅲ",
-		lv = 15,
 		drop_gold_max = 90,
+		drop_oil_max = 90,
+		exp = 180,
 		oil = 0,
 		id = 30201,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -4815,18 +4815,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[30202] = {
-		drop_oil_max = 90,
-		exp = 180,
+		ship_num = 3,
 		time = 0,
 		type = 4,
 		collect_time = 3600,
 		title = "Daily Resource Extraction Ⅲ",
-		lv = 15,
 		drop_gold_max = 90,
+		drop_oil_max = 90,
+		exp = 180,
 		oil = 0,
 		id = 30202,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -4880,18 +4880,18 @@ pg.base.collection_template = {}
 		}
 	}
 	pg.base.collection_template[30203] = {
-		drop_oil_max = 200,
-		exp = 360,
+		ship_num = 3,
 		time = 0,
 		type = 4,
 		collect_time = 7200,
 		title = "Daily Resource Extraction Ⅳ",
-		lv = 15,
 		drop_gold_max = 200,
+		drop_oil_max = 200,
+		exp = 360,
 		oil = 0,
 		id = 30203,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -4947,18 +4947,18 @@ pg.base.collection_template = {}
 end)()
 ;(function()
 	pg.base.collection_template[30204] = {
-		drop_oil_max = 200,
-		exp = 360,
+		ship_num = 3,
 		time = 0,
 		type = 4,
 		collect_time = 7200,
 		title = "Daily Resource Extraction Ⅳ",
-		lv = 15,
 		drop_gold_max = 200,
+		drop_oil_max = 200,
+		exp = 360,
 		oil = 0,
 		id = 30204,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -5012,18 +5012,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30205] = {
-		drop_oil_max = 90,
-		exp = 180,
+		ship_num = 3,
 		time = 0,
 		type = 4,
 		collect_time = 3600,
 		title = "Daily Resource Extraction Ⅲ",
-		lv = 15,
 		drop_gold_max = 90,
+		drop_oil_max = 90,
+		exp = 180,
 		oil = 0,
 		id = 30205,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -5077,18 +5077,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30206] = {
-		drop_oil_max = 90,
-		exp = 180,
+		ship_num = 3,
 		time = 0,
 		type = 4,
 		collect_time = 3600,
 		title = "Daily Resource Extraction Ⅲ",
-		lv = 15,
 		drop_gold_max = 90,
+		drop_oil_max = 90,
+		exp = 180,
 		oil = 0,
 		id = 30206,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -5142,18 +5142,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30207] = {
-		drop_oil_max = 90,
-		exp = 180,
+		ship_num = 3,
 		time = 0,
 		type = 4,
 		collect_time = 3600,
 		title = "Daily Resource Extraction Ⅲ",
-		lv = 15,
 		drop_gold_max = 90,
+		drop_oil_max = 90,
+		exp = 180,
 		oil = 0,
 		id = 30207,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -5207,18 +5207,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30208] = {
-		drop_oil_max = 200,
-		exp = 360,
+		ship_num = 3,
 		time = 0,
 		type = 4,
 		collect_time = 7200,
 		title = "Daily Resource Extraction Ⅳ",
-		lv = 15,
 		drop_gold_max = 200,
+		drop_oil_max = 200,
+		exp = 360,
 		oil = 0,
 		id = 30208,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -5272,18 +5272,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30209] = {
-		drop_oil_max = 200,
-		exp = 360,
+		ship_num = 3,
 		time = 0,
 		type = 4,
 		collect_time = 7200,
 		title = "Daily Resource Extraction Ⅳ",
-		lv = 15,
 		drop_gold_max = 200,
+		drop_oil_max = 200,
+		exp = 360,
 		oil = 0,
 		id = 30209,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -5337,18 +5337,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30210] = {
-		drop_oil_max = 200,
-		exp = 360,
+		ship_num = 3,
 		time = 0,
 		type = 4,
 		collect_time = 7200,
 		title = "Daily Resource Extraction Ⅳ",
-		lv = 15,
 		drop_gold_max = 200,
+		drop_oil_max = 200,
+		exp = 360,
 		oil = 0,
 		id = 30210,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -5402,18 +5402,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30301] = {
-		drop_oil_max = 100,
-		exp = 180,
+		ship_num = 4,
 		time = 0,
 		type = 4,
 		collect_time = 3600,
 		title = "Daily Resource Extraction Ⅴ",
-		lv = 40,
 		drop_gold_max = 100,
+		drop_oil_max = 100,
+		exp = 180,
 		oil = 0,
 		id = 30301,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -5467,18 +5467,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30302] = {
-		drop_oil_max = 100,
-		exp = 180,
+		ship_num = 4,
 		time = 0,
 		type = 4,
 		collect_time = 3600,
 		title = "Daily Resource Extraction Ⅴ",
-		lv = 40,
 		drop_gold_max = 100,
+		drop_oil_max = 100,
+		exp = 180,
 		oil = 0,
 		id = 30302,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -5532,18 +5532,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30303] = {
-		drop_oil_max = 220,
-		exp = 360,
+		ship_num = 4,
 		time = 0,
 		type = 4,
 		collect_time = 7200,
 		title = "Daily Resource Extraction Ⅵ",
-		lv = 40,
 		drop_gold_max = 220,
+		drop_oil_max = 220,
+		exp = 360,
 		oil = 0,
 		id = 30303,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -5597,18 +5597,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30304] = {
-		drop_oil_max = 220,
-		exp = 360,
+		ship_num = 4,
 		time = 0,
 		type = 4,
 		collect_time = 7200,
 		title = "Daily Resource Extraction Ⅵ",
-		lv = 40,
 		drop_gold_max = 220,
+		drop_oil_max = 220,
+		exp = 360,
 		oil = 0,
 		id = 30304,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -5662,18 +5662,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30305] = {
-		drop_oil_max = 100,
-		exp = 180,
+		ship_num = 4,
 		time = 0,
 		type = 4,
 		collect_time = 3600,
 		title = "Daily Resource Extraction Ⅴ",
-		lv = 40,
 		drop_gold_max = 100,
+		drop_oil_max = 100,
+		exp = 180,
 		oil = 0,
 		id = 30305,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -5727,18 +5727,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30306] = {
-		drop_oil_max = 100,
-		exp = 180,
+		ship_num = 4,
 		time = 0,
 		type = 4,
 		collect_time = 3600,
 		title = "Daily Resource Extraction Ⅴ",
-		lv = 40,
 		drop_gold_max = 100,
+		drop_oil_max = 100,
+		exp = 180,
 		oil = 0,
 		id = 30306,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -5792,18 +5792,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30307] = {
-		drop_oil_max = 100,
-		exp = 180,
+		ship_num = 4,
 		time = 0,
 		type = 4,
 		collect_time = 3600,
 		title = "Daily Resource Extraction Ⅴ",
-		lv = 40,
 		drop_gold_max = 100,
+		drop_oil_max = 100,
+		exp = 180,
 		oil = 0,
 		id = 30307,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -5857,18 +5857,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30308] = {
-		drop_oil_max = 220,
-		exp = 360,
+		ship_num = 4,
 		time = 0,
 		type = 4,
 		collect_time = 7200,
 		title = "Daily Resource Extraction Ⅵ",
-		lv = 40,
 		drop_gold_max = 220,
+		drop_oil_max = 220,
+		exp = 360,
 		oil = 0,
 		id = 30308,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -5922,18 +5922,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30309] = {
-		drop_oil_max = 220,
-		exp = 360,
+		ship_num = 4,
 		time = 0,
 		type = 4,
 		collect_time = 7200,
 		title = "Daily Resource Extraction Ⅵ",
-		lv = 40,
 		drop_gold_max = 220,
+		drop_oil_max = 220,
+		exp = 360,
 		oil = 0,
 		id = 30309,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -5987,18 +5987,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30310] = {
-		drop_oil_max = 220,
-		exp = 360,
+		ship_num = 4,
 		time = 0,
 		type = 4,
 		collect_time = 7200,
 		title = "Daily Resource Extraction Ⅵ",
-		lv = 40,
 		drop_gold_max = 220,
+		drop_oil_max = 220,
+		exp = 360,
 		oil = 0,
 		id = 30310,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -6052,18 +6052,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30401] = {
-		drop_oil_max = 0,
-		exp = 180,
+		ship_num = 5,
 		time = 0,
 		type = 6,
 		collect_time = 3600,
 		title = "Awakening Tactical Research I ",
-		lv = 50,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 180,
 		oil = 0,
 		id = 30401,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 100,
 		ship_type = {
 			1,
@@ -6117,18 +6117,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30402] = {
-		drop_oil_max = 0,
-		exp = 180,
+		ship_num = 5,
 		time = 0,
 		type = 6,
 		collect_time = 3600,
 		title = "Awakening Tactical Research I ",
-		lv = 50,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 180,
 		oil = 0,
 		id = 30402,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 100,
 		ship_type = {
 			1,
@@ -6182,18 +6182,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30403] = {
-		drop_oil_max = 0,
-		exp = 180,
+		ship_num = 5,
 		time = 0,
 		type = 6,
 		collect_time = 3600,
 		title = "Awakening Tactical Research I ",
-		lv = 50,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 180,
 		oil = 0,
 		id = 30403,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 100,
 		ship_type = {
 			1,
@@ -6247,18 +6247,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30404] = {
-		drop_oil_max = 0,
-		exp = 180,
+		ship_num = 5,
 		time = 0,
 		type = 6,
 		collect_time = 3600,
 		title = "Awakening Tactical Research I ",
-		lv = 50,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 180,
 		oil = 0,
 		id = 30404,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 100,
 		ship_type = {
 			1,
@@ -6312,18 +6312,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30405] = {
-		drop_oil_max = 0,
-		exp = 180,
+		ship_num = 5,
 		time = 0,
 		type = 6,
 		collect_time = 3600,
 		title = "Awakening Tactical Research I ",
-		lv = 50,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 180,
 		oil = 0,
 		id = 30405,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 100,
 		ship_type = {
 			1,
@@ -6377,18 +6377,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30406] = {
-		drop_oil_max = 0,
-		exp = 360,
+		ship_num = 5,
 		time = 0,
 		type = 6,
 		collect_time = 7200,
 		title = "Awakening Tactical Research Ⅱ",
-		lv = 50,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 360,
 		oil = 0,
 		id = 30406,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 100,
 		ship_type = {
 			1,
@@ -6442,18 +6442,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30407] = {
-		drop_oil_max = 0,
-		exp = 360,
+		ship_num = 5,
 		time = 0,
 		type = 6,
 		collect_time = 7200,
 		title = "Awakening Tactical Research Ⅱ",
-		lv = 50,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 360,
 		oil = 0,
 		id = 30407,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 100,
 		ship_type = {
 			1,
@@ -6507,18 +6507,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30408] = {
-		drop_oil_max = 0,
-		exp = 360,
+		ship_num = 5,
 		time = 0,
 		type = 6,
 		collect_time = 7200,
 		title = "Awakening Tactical Research Ⅱ",
-		lv = 50,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 360,
 		oil = 0,
 		id = 30408,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 100,
 		ship_type = {
 			1,
@@ -6572,18 +6572,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30409] = {
-		drop_oil_max = 0,
-		exp = 360,
+		ship_num = 5,
 		time = 0,
 		type = 6,
 		collect_time = 7200,
 		title = "Awakening Tactical Research Ⅱ",
-		lv = 50,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 360,
 		oil = 0,
 		id = 30409,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 100,
 		ship_type = {
 			1,
@@ -6637,18 +6637,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[30410] = {
-		drop_oil_max = 0,
-		exp = 360,
+		ship_num = 5,
 		time = 0,
 		type = 6,
 		collect_time = 7200,
 		title = "Awakening Tactical Research Ⅱ",
-		lv = 50,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 360,
 		oil = 0,
 		id = 30410,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 50,
 		ship_lv = 100,
 		ship_type = {
 			1,
@@ -6702,18 +6702,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[40101] = {
-		drop_oil_max = 0,
-		exp = 720,
+		ship_num = 3,
 		time = 0,
 		type = 5,
 		collect_time = 21600,
 		title = "Small Merchant Escort",
-		lv = 1,
 		drop_gold_max = 450,
+		drop_oil_max = 0,
+		exp = 720,
 		oil = 0,
 		id = 40101,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -6746,18 +6746,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[40102] = {
-		drop_oil_max = 0,
-		exp = 2240,
+		ship_num = 2,
 		time = 0,
 		type = 5,
 		collect_time = 21600,
 		title = "Coastal Defense Patrol",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 2240,
 		oil = 0,
 		id = 40102,
 		icon = "jianduixunlian",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -6791,18 +6791,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[40103] = {
-		drop_oil_max = 0,
-		exp = 2240,
+		ship_num = 2,
 		time = 0,
 		type = 5,
 		collect_time = 21600,
 		title = "Fleet Exercise Ⅰ",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 2240,
 		oil = 0,
 		id = 40103,
 		icon = "jianduixunlian",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -6828,18 +6828,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[40104] = {
-		drop_oil_max = 300,
-		exp = 960,
+		ship_num = 3,
 		time = 0,
 		type = 5,
 		collect_time = 28800,
 		title = "Large-scale Oil Extraction Ⅰ",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 300,
+		exp = 960,
 		oil = 0,
 		id = 40104,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -6870,18 +6870,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[40105] = {
-		drop_oil_max = 0,
-		exp = 720,
+		ship_num = 3,
 		time = 0,
 		type = 5,
 		collect_time = 21600,
 		title = "Small Merchant Escort",
-		lv = 1,
 		drop_gold_max = 450,
+		drop_oil_max = 0,
+		exp = 720,
 		oil = 0,
 		id = 40105,
 		icon = "jianduixunlian",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -6914,18 +6914,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[40106] = {
-		drop_oil_max = 300,
-		exp = 960,
+		ship_num = 3,
 		time = 0,
 		type = 5,
 		collect_time = 28800,
 		title = "Large-scale Oil Extraction Ⅰ",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 300,
+		exp = 960,
 		oil = 0,
 		id = 40106,
 		icon = "faxiankuangmai",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -6956,18 +6956,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[40201] = {
-		drop_oil_max = 0,
-		exp = 840,
+		ship_num = 4,
 		time = 0,
 		type = 5,
 		collect_time = 25200,
 		title = "Medium Merchant Escort",
-		lv = 15,
 		drop_gold_max = 550,
+		drop_oil_max = 0,
+		exp = 840,
 		oil = 0,
 		id = 40201,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -7001,18 +7001,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[40202] = {
-		drop_oil_max = 0,
-		exp = 2600,
+		ship_num = 4,
 		time = 0,
 		type = 5,
 		collect_time = 25200,
 		title = "Buoy Inspection",
-		lv = 15,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 2600,
 		oil = 0,
 		id = 40202,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -7046,18 +7046,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[40203] = {
-		drop_oil_max = 0,
-		exp = 2600,
+		ship_num = 4,
 		time = 0,
 		type = 5,
 		collect_time = 25200,
 		title = "Fleet Exercise Ⅱ",
-		lv = 15,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 2600,
 		oil = 0,
 		id = 40203,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -7081,18 +7081,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[40204] = {
-		drop_oil_max = 400,
-		exp = 960,
+		ship_num = 4,
 		time = 0,
 		type = 5,
 		collect_time = 28800,
 		title = "Large-scale Oil Extraction Ⅱ",
-		lv = 15,
 		drop_gold_max = 0,
+		drop_oil_max = 400,
+		exp = 960,
 		oil = 0,
 		id = 40204,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			2,
@@ -7120,18 +7120,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[40205] = {
-		drop_oil_max = 0,
-		exp = 840,
+		ship_num = 4,
 		time = 0,
 		type = 5,
 		collect_time = 25200,
 		title = "Medium Merchant Escort",
-		lv = 15,
 		drop_gold_max = 550,
+		drop_oil_max = 0,
+		exp = 840,
 		oil = 0,
 		id = 40205,
 		icon = "jianduixunlian",
-		ship_num = 4,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			1,
@@ -7165,18 +7165,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[40206] = {
-		drop_oil_max = 400,
-		exp = 960,
+		ship_num = 4,
 		time = 0,
 		type = 5,
 		collect_time = 28800,
 		title = "Large-scale Oil Extraction Ⅱ",
-		lv = 15,
 		drop_gold_max = 0,
+		drop_oil_max = 400,
+		exp = 960,
 		oil = 0,
 		id = 40206,
 		icon = "faxiankuangmai",
-		ship_num = 4,
+		lv = 15,
 		ship_lv = 10,
 		ship_type = {
 			2,
@@ -7204,18 +7204,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[40301] = {
-		drop_oil_max = 0,
-		exp = 960,
+		ship_num = 5,
 		time = 0,
 		type = 5,
 		collect_time = 28800,
 		title = "Large Merchant Escort",
-		lv = 40,
 		drop_gold_max = 660,
+		drop_oil_max = 0,
+		exp = 960,
 		oil = 0,
 		id = 40301,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -7250,18 +7250,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[40302] = {
-		drop_oil_max = 0,
-		exp = 3000,
+		ship_num = 5,
 		time = 0,
 		type = 5,
 		collect_time = 28800,
 		title = "Frontier Defense Patrol",
-		lv = 40,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 3000,
 		oil = 0,
 		id = 40302,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -7297,18 +7297,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[40303] = {
-		drop_oil_max = 0,
-		exp = 3000,
+		ship_num = 5,
 		time = 0,
 		type = 5,
 		collect_time = 28800,
 		title = "Fleet Exercise Ⅲ",
-		lv = 40,
 		drop_gold_max = 0,
+		drop_oil_max = 0,
+		exp = 3000,
 		oil = 0,
 		id = 40303,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			2,
@@ -7330,18 +7330,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[40304] = {
-		drop_oil_max = 500,
-		exp = 960,
+		ship_num = 5,
 		time = 0,
 		type = 5,
 		collect_time = 28800,
 		title = "Large-scale Oil Extraction Ⅲ",
-		lv = 40,
 		drop_gold_max = 0,
+		drop_oil_max = 500,
+		exp = 960,
 		oil = 0,
 		id = 40304,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			3,
@@ -7369,18 +7369,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[40305] = {
-		drop_oil_max = 0,
-		exp = 960,
+		ship_num = 5,
 		time = 0,
 		type = 5,
 		collect_time = 28800,
 		title = "Large Merchant Escort",
-		lv = 40,
 		drop_gold_max = 660,
+		drop_oil_max = 0,
+		exp = 960,
 		oil = 0,
 		id = 40305,
 		icon = "jianduixunlian",
-		ship_num = 5,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			1,
@@ -7415,18 +7415,18 @@ end)()
 		}
 	}
 	pg.base.collection_template[40306] = {
-		drop_oil_max = 500,
-		exp = 960,
+		ship_num = 5,
 		time = 0,
 		type = 5,
 		collect_time = 28800,
 		title = "Large-scale Oil Extraction Ⅲ",
-		lv = 40,
 		drop_gold_max = 0,
+		drop_oil_max = 500,
+		exp = 960,
 		oil = 0,
 		id = 40306,
 		icon = "faxiankuangmai",
-		ship_num = 5,
+		lv = 40,
 		ship_lv = 30,
 		ship_type = {
 			3,
@@ -7454,18 +7454,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50001] = {
-		drop_oil_max = 0,
-		exp = 60,
+		ship_num = 2,
 		time = 0,
 		type = 0,
 		collect_time = 1800,
 		title = "(Event) Dorm Area Cleaning",
-		lv = 1,
 		drop_gold_max = 40,
+		drop_oil_max = 0,
+		exp = 60,
 		oil = 0,
 		id = 50001,
 		icon = "Collecthaixiao",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -7515,18 +7515,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50002] = {
-		drop_oil_max = 0,
-		exp = 120,
+		ship_num = 3,
 		time = 0,
 		type = 0,
 		collect_time = 3600,
 		title = "(Event) Food Preparation",
-		lv = 1,
 		drop_gold_max = 85,
+		drop_oil_max = 0,
+		exp = 120,
 		oil = 0,
 		id = 50002,
 		icon = "Collecthaixiao",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -7576,18 +7576,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50003] = {
-		drop_oil_max = 0,
-		exp = 240,
+		ship_num = 4,
 		time = 0,
 		type = 0,
 		collect_time = 7200,
 		title = "(Event) Supply Procurement",
-		lv = 1,
 		drop_gold_max = 190,
+		drop_oil_max = 0,
+		exp = 240,
 		oil = 0,
 		id = 50003,
 		icon = "Collecthaixiao",
-		ship_num = 4,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -7637,18 +7637,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50004] = {
-		drop_oil_max = 0,
-		exp = 240,
+		ship_num = 4,
 		time = 0,
 		type = 0,
 		collect_time = 7200,
 		title = "(Event) Island Patrol Route",
-		lv = 1,
 		drop_gold_max = 190,
+		drop_oil_max = 0,
+		exp = 240,
 		oil = 0,
 		id = 50004,
 		icon = "Collecthaixiao",
-		ship_num = 4,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -7698,18 +7698,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50005] = {
-		drop_oil_max = 130,
-		exp = 360,
+		ship_num = 4,
 		time = 0,
 		type = 0,
 		collect_time = 10800,
 		title = "(Event) Nature Survey",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 130,
+		exp = 360,
 		oil = 0,
 		id = 50005,
 		icon = "Collecthaixiao",
-		ship_num = 4,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -7759,18 +7759,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50006] = {
-		drop_oil_max = 180,
-		exp = 480,
+		ship_num = 5,
 		time = 0,
 		type = 0,
 		collect_time = 14400,
 		title = "(Event) Report Writing",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 180,
+		exp = 480,
 		oil = 0,
 		id = 50006,
 		icon = "Collecthaixiao",
-		ship_num = 5,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -7820,18 +7820,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50007] = {
-		drop_oil_max = 0,
-		exp = 60,
+		ship_num = 2,
 		time = 0,
 		type = 0,
 		collect_time = 1800,
 		title = "(Event) Port Cleaning",
-		lv = 1,
 		drop_gold_max = 40,
+		drop_oil_max = 0,
+		exp = 60,
 		oil = 0,
 		id = 50007,
 		icon = "Collecthaixiao",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -7881,18 +7881,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50008] = {
-		drop_oil_max = 0,
-		exp = 120,
+		ship_num = 3,
 		time = 0,
 		type = 0,
 		collect_time = 3600,
 		title = "(Event) Food Preparation",
-		lv = 1,
 		drop_gold_max = 85,
+		drop_oil_max = 0,
+		exp = 120,
 		oil = 0,
 		id = 50008,
 		icon = "Collecthaixiao",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -7942,18 +7942,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50009] = {
-		drop_oil_max = 0,
-		exp = 240,
+		ship_num = 4,
 		time = 0,
 		type = 0,
 		collect_time = 7200,
 		title = "(Event) Supply Procurement",
-		lv = 1,
 		drop_gold_max = 190,
+		drop_oil_max = 0,
+		exp = 240,
 		oil = 0,
 		id = 50009,
 		icon = "Collecthaixiao",
-		ship_num = 4,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8003,18 +8003,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50010] = {
-		drop_oil_max = 0,
-		exp = 240,
+		ship_num = 4,
 		time = 0,
 		type = 0,
 		collect_time = 7200,
 		title = "(Event) Island Patrol",
-		lv = 1,
 		drop_gold_max = 190,
+		drop_oil_max = 0,
+		exp = 240,
 		oil = 0,
 		id = 50010,
 		icon = "Collecthaixiao",
-		ship_num = 4,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8064,18 +8064,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50011] = {
-		drop_oil_max = 130,
-		exp = 360,
+		ship_num = 4,
 		time = 0,
 		type = 0,
 		collect_time = 10800,
 		title = "(Event) Nature Survey",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 130,
+		exp = 360,
 		oil = 0,
 		id = 50011,
 		icon = "Collecthaixiao",
-		ship_num = 4,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8125,18 +8125,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50012] = {
-		drop_oil_max = 180,
-		exp = 480,
+		ship_num = 5,
 		time = 0,
 		type = 0,
 		collect_time = 14400,
 		title = "(Event) Report Writing",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 180,
+		exp = 480,
 		oil = 0,
 		id = 50012,
 		icon = "Collecthaixiao",
-		ship_num = 5,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8186,18 +8186,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50013] = {
-		drop_oil_max = 0,
-		exp = 120,
+		ship_num = 3,
 		time = 0,
 		type = 0,
 		collect_time = 3600,
 		title = "(Event) Food Preparation",
-		lv = 1,
 		drop_gold_max = 85,
+		drop_oil_max = 0,
+		exp = 120,
 		oil = 0,
 		id = 50013,
 		icon = "Collecthaixiao",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8247,18 +8247,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50014] = {
-		drop_oil_max = 0,
-		exp = 240,
+		ship_num = 4,
 		time = 0,
 		type = 0,
 		collect_time = 7200,
 		title = "(Event) Island Patrol",
-		lv = 1,
 		drop_gold_max = 190,
+		drop_oil_max = 0,
+		exp = 240,
 		oil = 0,
 		id = 50014,
 		icon = "Collecthaixiao",
-		ship_num = 4,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8308,18 +8308,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50015] = {
-		drop_oil_max = 0,
-		exp = 60,
+		ship_num = 2,
 		time = 0,
 		type = 0,
 		collect_time = 1800,
 		title = "Outfit Store Inventory Check",
-		lv = 1,
 		drop_gold_max = 40,
+		drop_oil_max = 0,
+		exp = 60,
 		oil = 0,
 		id = 50015,
 		icon = "Collecthaixiao",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8369,18 +8369,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50016] = {
-		drop_oil_max = 0,
-		exp = 120,
+		ship_num = 3,
 		time = 0,
 		type = 0,
 		collect_time = 3600,
 		title = "Contracting a Manjuu DJ",
-		lv = 1,
 		drop_gold_max = 85,
+		drop_oil_max = 0,
+		exp = 120,
 		oil = 0,
 		id = 50016,
 		icon = "Collecthaixiao",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8430,18 +8430,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50017] = {
-		drop_oil_max = 0,
-		exp = 240,
+		ship_num = 4,
 		time = 0,
 		type = 0,
 		collect_time = 7200,
 		title = "Monitor Feed Checking",
-		lv = 1,
 		drop_gold_max = 190,
+		drop_oil_max = 0,
+		exp = 240,
 		oil = 0,
 		id = 50017,
 		icon = "Collecthaixiao",
-		ship_num = 4,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8491,18 +8491,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50018] = {
-		drop_oil_max = 0,
-		exp = 240,
+		ship_num = 4,
 		time = 0,
 		type = 0,
 		collect_time = 7200,
 		title = "Adjusting Stage Lights",
-		lv = 1,
 		drop_gold_max = 190,
+		drop_oil_max = 0,
+		exp = 240,
 		oil = 0,
 		id = 50018,
 		icon = "Collecthaixiao",
-		ship_num = 4,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8552,18 +8552,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50019] = {
-		drop_oil_max = 130,
-		exp = 360,
+		ship_num = 4,
 		time = 0,
 		type = 0,
 		collect_time = 10800,
 		title = "Dance Rehearsal",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 130,
+		exp = 360,
 		oil = 0,
 		id = 50019,
 		icon = "Collecthaixiao",
-		ship_num = 4,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8613,18 +8613,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50020] = {
-		drop_oil_max = 180,
-		exp = 480,
+		ship_num = 5,
 		time = 0,
 		type = 0,
 		collect_time = 14400,
 		title = "Prop Arrangement",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 180,
+		exp = 480,
 		oil = 0,
 		id = 50020,
 		icon = "Collecthaixiao",
-		ship_num = 5,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8674,18 +8674,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50021] = {
-		drop_oil_max = 0,
-		exp = 60,
+		ship_num = 2,
 		time = 0,
 		type = 0,
 		collect_time = 1800,
 		title = "Outfit Store Inventory Check",
-		lv = 1,
 		drop_gold_max = 40,
+		drop_oil_max = 0,
+		exp = 60,
 		oil = 0,
 		id = 50021,
 		icon = "Collecthaixiao",
-		ship_num = 2,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8735,18 +8735,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50022] = {
-		drop_oil_max = 0,
-		exp = 120,
+		ship_num = 3,
 		time = 0,
 		type = 0,
 		collect_time = 3600,
 		title = "Contracting a Manjuu DJ",
-		lv = 1,
 		drop_gold_max = 85,
+		drop_oil_max = 0,
+		exp = 120,
 		oil = 0,
 		id = 50022,
 		icon = "Collecthaixiao",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8796,18 +8796,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50023] = {
-		drop_oil_max = 0,
-		exp = 240,
+		ship_num = 4,
 		time = 0,
 		type = 0,
 		collect_time = 7200,
 		title = "Monitor Feed Checking",
-		lv = 1,
 		drop_gold_max = 190,
+		drop_oil_max = 0,
+		exp = 240,
 		oil = 0,
 		id = 50023,
 		icon = "Collecthaixiao",
-		ship_num = 4,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8857,18 +8857,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50024] = {
-		drop_oil_max = 0,
-		exp = 240,
+		ship_num = 4,
 		time = 0,
 		type = 0,
 		collect_time = 7200,
 		title = "Adjusting Stage Lights",
-		lv = 1,
 		drop_gold_max = 190,
+		drop_oil_max = 0,
+		exp = 240,
 		oil = 0,
 		id = 50024,
 		icon = "Collecthaixiao",
-		ship_num = 4,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8918,18 +8918,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50025] = {
-		drop_oil_max = 130,
-		exp = 360,
+		ship_num = 4,
 		time = 0,
 		type = 0,
 		collect_time = 10800,
 		title = "Dance Rehearsal",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 130,
+		exp = 360,
 		oil = 0,
 		id = 50025,
 		icon = "Collecthaixiao",
-		ship_num = 4,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -8979,18 +8979,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50026] = {
-		drop_oil_max = 180,
-		exp = 480,
+		ship_num = 5,
 		time = 0,
 		type = 0,
 		collect_time = 14400,
 		title = "Prop Arrangement",
-		lv = 1,
 		drop_gold_max = 0,
+		drop_oil_max = 180,
+		exp = 480,
 		oil = 0,
 		id = 50026,
 		icon = "Collecthaixiao",
-		ship_num = 5,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -9040,18 +9040,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50027] = {
-		drop_oil_max = 0,
-		exp = 120,
+		ship_num = 3,
 		time = 0,
 		type = 0,
 		collect_time = 3600,
 		title = "Contracting a Manjuu DJ",
-		lv = 1,
 		drop_gold_max = 85,
+		drop_oil_max = 0,
+		exp = 120,
 		oil = 0,
 		id = 50027,
 		icon = "Collecthaixiao",
-		ship_num = 3,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,
@@ -9101,18 +9101,18 @@ end)()
 		special_drop = {}
 	}
 	pg.base.collection_template[50028] = {
-		drop_oil_max = 0,
-		exp = 240,
+		ship_num = 4,
 		time = 0,
 		type = 0,
 		collect_time = 7200,
 		title = "Adjusting Stage Lights",
-		lv = 1,
 		drop_gold_max = 190,
+		drop_oil_max = 0,
+		exp = 240,
 		oil = 0,
 		id = 50028,
 		icon = "Collecthaixiao",
-		ship_num = 4,
+		lv = 1,
 		ship_lv = 1,
 		ship_type = {
 			1,

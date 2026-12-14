@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgName = "bg_youyingmicheng_4",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_youyingmicheng_4",
 			spacing = 30,
 			bgm = "battle-visioncity-1",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -55,13 +55,13 @@ return {
 			}
 		},
 		{
-			actor = 317030,
 			actorName = "Ordinary Rear Service Personnel",
-			bgName = "star_level_bg_495",
-			hidePaintObj = true,
 			side = 2,
-			NextIcon = 1,
+			bgName = "star_level_bg_495",
 			nameColor = "#A9F548FF",
+			actor = 317030,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "\"Today, I arrived at New Era City No. 5.\"",
 			typewriter = {
 				speed = 0.05,
@@ -72,17 +72,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -93,10 +93,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_495",
-			actorName = "Ordinary Rear Service Personnel",
-			NextIcon = 1,
-			actor = 317030,
 			nameColor = "#A9F548FF",
+			actorName = "Ordinary Rear Service Personnel",
+			actor = 317030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "\"Once upon a time, the people of this city were replete with goals, plans, and vision. If they could only secure capital, they would consider their life a success.\"",
 			typewriter = {
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -122,9 +122,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 307162,
 			nameColor = "#FF9B93",
+			actor = 307162,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Heehee... How interesting.",
 			typewriter = {
@@ -133,13 +133,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist",
 			dir = 1,
 			actor = 307162,
-			nameColor = "#FF9B93",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I thought that pulling out that one flimsy pillar would turn this place into utter chaos.",
 			typewriter = {
@@ -153,9 +153,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 307162,
 			nameColor = "#FF9B93",
+			actor = 307162,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "How efficient they are, erecting a new framework so swiftly.",
 			typewriter = {
@@ -169,9 +169,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "You don't seem too worried about the fact that people are assembling a resistance force.",
 			typewriter = {
@@ -180,13 +180,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist",
 			dir = 1,
 			actor = 307162,
-			nameColor = "#FF9B93",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Of course not. I'm curious about them. Is this only a temporary facade of strength? Or do they really have what it takes to escape this mess?",
 			typewriter = {
@@ -200,9 +200,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 307162,
 			nameColor = "#FF9B93",
+			actor = 307162,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "After all, temporarily regaining control is one thing – holding onto it is very different.",
 			typewriter = {

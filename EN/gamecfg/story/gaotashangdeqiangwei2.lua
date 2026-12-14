@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -19,28 +19,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_538",
+			bgm = "theme-brokenworld-sad",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A faint tremble suddenly shook the dark emptiness.",
-			bgm = "theme-brokenworld-sad",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "Under the cover of their new stealth system, Camelot – carrying Elizabeth and her entourage – appeared in the air above a great ocean, where the coordinates pointed to.",
@@ -61,11 +61,11 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_538",
 			actor = 205130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Your Majesty, this island appears to be rather dangerous.",
 			location = {
 				"Unknown location - Queen's Light's stopping point",
@@ -76,17 +76,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "Having put Camelot into its passive stealth mode, Queen Elizabeth META started the Queen's Light and led her team to a nearby island.",
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "The sky overhead had a faint ashen tinge to it, as though it was covered by smoke that would not disperse.",
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "Setting foot on the island, they saw the aftermath of a battle all over the place.",
@@ -156,10 +156,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "There's nothing here but deathly silence. Feels foreboding...",
 			typewriter = {
 				speed = 0.05,
@@ -170,10 +170,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "There is nothing on the radar either.",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I believe that we first of all need to find a continent. Any continent. A few islands alone cannot provide us with a sufficient grasp of the basic situation of this world.",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Hold on, Elizabeth. We've found something.",
 			typewriter = {
 				speed = 0.05,
@@ -225,10 +225,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "We ran a high-altitude scan with the train's onboard equipment before exiting.",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "The scan just yielded something. Care to guess what?",
 			typewriter = {
 				speed = 0.05,
@@ -266,10 +266,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "From the point of view of civilisation, yes, it's much like this island.",
 			typewriter = {
 				speed = 0.05,
@@ -280,10 +280,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Naturally, it's a different story if you include the signals from Sirens.",
 			typewriter = {
 				speed = 0.05,
@@ -307,10 +307,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "The Sirens' signals are far too weak for it to have been a reset. The signals themselves are quite unusual, possibly indicating they originate from modified Siren equipment.",
 			typewriter = {
 				speed = 0.05,
@@ -321,10 +321,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Whatever the case, those are the results of our analysis. Any second opinions?",
 			typewriter = {
 				speed = 0.05,
@@ -387,10 +387,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900488,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Bel's analysis is on point. The signals have been tampered with. It wasn't the Orthodoxy, though. The Royal Navy did it.",
 			typewriter = {
 				speed = 0.05,
@@ -401,10 +401,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900488,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Your Majesty, I think the signals are coming from the command centre of a mass-produced Siren force. The tampering method is the same as our world once used!",
 			typewriter = {
 				speed = 0.05,
@@ -415,10 +415,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Then it is possible that this world has fared a similar fate to that of Grenville's.",
 			typewriter = {
 				speed = 0.05,
@@ -442,10 +442,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "That is a possibility. We're sure to discover something if we search the area where the signals are densest.",
 			typewriter = {
 				speed = 0.05,
@@ -492,9 +492,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_538",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sheffield META returned from her excursion, took out an analyzer, and presented the small debris floating inside.",
 			typewriter = {
@@ -502,17 +502,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -528,8 +528,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "It was white and almost resembled some sort of chunk of flesh, yet it also had a luster like marble.",
@@ -547,8 +547,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "Attached to the top of the \"chunk of flesh\" was a machine made with an unidentified material. In spite of having sustained devastating damage, the debris still blinked with a blue light.",
@@ -566,29 +566,29 @@ return {
 			}
 		},
 		{
-			actor = 205010,
-			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... The colouring looks like something I've heard of before.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -612,10 +612,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702030,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I'm afraid that is difficult to determine. I've never seen a sample from these \"extradimensionals,\" you see.",
 			typewriter = {
 				speed = 0.05,
@@ -652,10 +652,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702030,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Whether it came from an \"extradimensional\" or not, I advise exercising caution.",
 			typewriter = {
 				speed = 0.05,

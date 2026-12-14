@@ -4,17 +4,17 @@ return {
 	map = {},
 	scripts = {
 		{
-			characterId = 0,
 			say = "I've hit the end of her tracks...",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Stephen must be nearby!",
 			animation = "nod",
 			characterId = 0,
-			say = "Stephen must be nearby!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

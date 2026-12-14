@@ -10,12 +10,12 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "bg_project_oceana_room1",
-			tbActor = true,
-			actorName = "Navi",
-			bgm = "qe-ova-2",
-			actor = 2001,
 			nameColor = "#A9F548FF",
+			bgName = "bg_project_oceana_room1",
+			bgm = "qe-ova-2",
+			tbActor = true,
+			actor = 2001,
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "I see, I see. {tb}. That's what you want me to call you, huh?",
 			typewriter = {
@@ -23,17 +23,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -44,10 +44,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2001,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "Alright, then from now on, you're {tb}!",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room1",
 			hidePaintObj = true,
 			say = "And so, the curtains rose on Navi's and my time spent living together.",

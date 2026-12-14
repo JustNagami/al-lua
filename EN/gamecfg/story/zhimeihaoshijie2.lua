@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -22,12 +22,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_321",
+			bgm = "story-richang-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I open my eyes to the morning sunshine and an unfamiliar ceiling.",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -37,8 +37,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "I get dressed and leave the room. Charybdis from the Royal Maids is already there outside the door, waiting for me.",
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "The words get stuck in my throat, and my train of thought halts.",
@@ -149,10 +149,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That is correct.",
 			typewriter = {
 				speed = 0.05,
@@ -176,10 +176,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Please follow me. Her Majesty awaits you for breakfast in the courtyard.",
 			typewriter = {
 				speed = 0.05,
@@ -187,9 +187,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_322",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Charybdis brings me out to the courtyard. When we arrive, Belfast and the Royal Maids have just finished preparing breakfast.",
 			typewriter = {
@@ -201,17 +201,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_322",
 			hidePaintObj = true,
 			say = "There is a long table set up on the green lawn, at which Elizabeth, Vanguard, Monarch, as well as Illustrious and her sister sit.",
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_322",
 			hidePaintObj = true,
 			say = "Despite being surrounded by smiles, I get an odd sense that something isn't quite right.",
@@ -309,10 +309,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205015,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A whale? Ladies, do you remember anything?",
 			typewriter = {
 				speed = 0.05,
@@ -336,10 +336,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We don't have any large aquariums at Scapa Flow, sadly. Perhaps at LD Harbour?",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Although, it would take a while to find one. Are you planning on staying here for an extended time, Commander?",
 			typewriter = {
 				speed = 0.05,

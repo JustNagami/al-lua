@@ -15,8 +15,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = 100
+				number = 100,
+				attr = "antiAirPower"
 			}
 		},
 		{
@@ -36,8 +36,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 152682,
+				target = "TargetSelf",
 				countType = 152680
 			}
 		}
@@ -52,8 +52,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 100
+					number = 100,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -73,8 +73,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 152682,
+					target = "TargetSelf",
 					countType = 152680
 				}
 			}
@@ -90,8 +90,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 120
+					number = 120,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -111,8 +111,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 152682,
+					target = "TargetSelf",
 					countType = 152680
 				}
 			}
@@ -128,8 +128,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 140
+					number = 140,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -149,8 +149,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 152682,
+					target = "TargetSelf",
 					countType = 152680
 				}
 			}
@@ -166,8 +166,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 160
+					number = 160,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -187,8 +187,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 152682,
+					target = "TargetSelf",
 					countType = 152680
 				}
 			}
@@ -204,8 +204,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 180
+					number = 180,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -225,8 +225,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 152682,
+					target = "TargetSelf",
 					countType = 152680
 				}
 			}
@@ -242,8 +242,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 200
+					number = 200,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -263,8 +263,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 152682,
+					target = "TargetSelf",
 					countType = 152680
 				}
 			}
@@ -280,8 +280,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 220
+					number = 220,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -301,8 +301,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 152682,
+					target = "TargetSelf",
 					countType = 152680
 				}
 			}
@@ -318,8 +318,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 240
+					number = 240,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -339,8 +339,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 152682,
+					target = "TargetSelf",
 					countType = 152680
 				}
 			}
@@ -356,8 +356,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 270
+					number = 270,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -377,8 +377,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 152682,
+					target = "TargetSelf",
 					countType = 152680
 				}
 			}
@@ -394,8 +394,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 300
+					number = 300,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -415,21 +415,21 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 152682,
+					target = "TargetSelf",
 					countType = 152680
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
-	color = "yellow",
+	id = 152682,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 5,
-	id = 152682,
+	color = "yellow",
 	icon = 152680,
 	last_effect = ""
 }

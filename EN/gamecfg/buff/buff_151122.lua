@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				number = 0.5,
-				absorb = 0.1
+				absorb = 0.1,
+				number = 0.5
 			}
 		}
 	},
@@ -28,8 +28,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.5,
-					absorb = 0.1
+					absorb = 0.1,
+					number = 0.5
 				}
 			}
 		}
@@ -43,8 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.5,
-					absorb = 0.111
+					absorb = 0.111,
+					number = 0.5
 				}
 			}
 		}
@@ -58,8 +58,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.5,
-					absorb = 0.122
+					absorb = 0.122,
+					number = 0.5
 				}
 			}
 		}
@@ -73,8 +73,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.5,
-					absorb = 0.133
+					absorb = 0.133,
+					number = 0.5
 				}
 			}
 		}
@@ -88,8 +88,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.5,
-					absorb = 0.144
+					absorb = 0.144,
+					number = 0.5
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.5,
-					absorb = 0.155
+					absorb = 0.155,
+					number = 0.5
 				}
 			}
 		}
@@ -118,8 +118,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.5,
-					absorb = 0.166
+					absorb = 0.166,
+					number = 0.5
 				}
 			}
 		}
@@ -133,8 +133,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.5,
-					absorb = 0.177
+					absorb = 0.177,
+					number = 0.5
 				}
 			}
 		}
@@ -148,8 +148,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.5,
-					absorb = 0.188
+					absorb = 0.188,
+					number = 0.5
 				}
 			}
 		}
@@ -163,15 +163,15 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.5,
-					absorb = 0.2
+					absorb = 0.2,
+					number = 0.5
 				}
 			}
 		}
 	},
-	time = 10,
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 10,
 	picture = "",
 	desc = "承受伤害+减伤",
 	stack = 1,

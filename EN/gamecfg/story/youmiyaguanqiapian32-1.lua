@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
-			say = "With their guards up yet their curiosity unmasked, the group rapidly ascended to the top of the tower.",
 			bgm = "yumia-az-battle",
+			say = "With their guards up yet their curiosity unmasked, the group rapidly ascended to the top of the tower.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			say = "Unlike all the previous times, there was nothing dividing the area at the top into clearly distinct zones.",
 			typewriter = {
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			say = "There was simply a vast space covered with water, and buildings dotting the seascape like islands.",
 			typewriter = {
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			say = "Even the expansive space overhead wasn't divided into strata like previously, extending all the way from the water to the highest point – an artificial sky shining like a green star.",
 			typewriter = {

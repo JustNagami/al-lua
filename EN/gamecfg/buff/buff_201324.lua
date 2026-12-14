@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025医院活动 特别问诊",
 	init_effect = "",
+	name = "2025医院活动 特别问诊",
+	time = 0,
 	stack = 1,
 	id = 201324,
 	picture = "",
@@ -13,9 +13,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201324,
 				time = 3,
-				target = "TargetSelf",
-				skill_id = 201324
+				target = "TargetSelf"
 			}
 		}
 	}

@@ -1,22 +1,22 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DDAILYCONVERSATION22041",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION22041",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 20707,
+			side = 2,
+			dir = 1,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "Commander, I have milk tea... but there's only one left.",
 			typewriter = {
 				speed = 0.05,
@@ -58,11 +58,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 20707,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "Huh? Do I...? Heehee, well...",
 			typewriter = {
 				speed = 0.05,
@@ -98,11 +98,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 20707,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "That's because we'll get to share the same straw~",
 			typewriter = {
 				speed = 0.05,

@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026信标BOSS 布里斯托尔meta 维度追猎 追猎效果",
 	init_effect = "",
+	name = "2026信标BOSS 布里斯托尔meta 维度追猎 追猎效果",
+	time = 0,
 	stack = 1,
 	id = 201789,
 	picture = "",

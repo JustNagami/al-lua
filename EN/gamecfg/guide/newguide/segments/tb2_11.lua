@@ -10,9 +10,9 @@ return {
 			style = {
 				text = "You have unlocked the random event feature.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -26,21 +26,21 @@ return {
 			style = {
 				text = "Tapping the Go Outside button lets you view what random events you may run into.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/normal/map",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/normal/map"
 					}
 				}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/normal/map",
 				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/normal/map",
 				fingerPos = {
 					posY = 50,
 					posX = -100
@@ -56,9 +56,9 @@ return {
 			style = {
 				text = "Here you can view what random events there are and choose whether to spend action points and start or not.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -72,9 +72,9 @@ return {
 			style = {
 				text = "Random events may yield buffs.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -88,21 +88,21 @@ return {
 			style = {
 				text = "You can always tap here to view more info about any buffs you've acquired.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "OverlayCamera/Overlay/UIMain/NewEducateInfoPanel(Clone)/fold_panel/show_btn",
-						pathIndex = -1
+						path = "OverlayCamera/Overlay/UIMain/NewEducateInfoPanel(Clone)/fold_panel/show_btn"
 					}
 				}
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/NewEducateInfoPanel(Clone)/fold_panel/show_btn",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/NewEducateInfoPanel(Clone)/fold_panel/show_btn"
 			}
 		},
 		{
@@ -114,15 +114,15 @@ return {
 			style = {
 				text = "Their duration and an explanation of their effect are also shown here.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "OverlayCamera/Overlay/UIMain/NewEducateInfoPanel(Clone)/show_panel/content/status",
-						pathIndex = -1
+						path = "OverlayCamera/Overlay/UIMain/NewEducateInfoPanel(Clone)/show_panel/content/status"
 					}
 				}
 			}
@@ -136,9 +136,9 @@ return {
 			style = {
 				text = "You have unlocked the random event feature.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -152,21 +152,21 @@ return {
 			style = {
 				text = "Tapping the Go Outside button lets you view what random events you may run into.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/normal/map",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/normal/map"
 					}
 				}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/normal/map",
 				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/normal/map",
 				fingerPos = {
 					posY = 50,
 					posX = -100
@@ -182,9 +182,9 @@ return {
 			style = {
 				text = "Here you can view what random events there are and choose whether to spend action points and start or not.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -198,9 +198,9 @@ return {
 			style = {
 				text = "Random events are a chance to gain more Tarot Cards and Readings.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -214,9 +214,9 @@ return {
 			style = {
 				text = "Select Tarot Cards and Readings to receive buffs.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}

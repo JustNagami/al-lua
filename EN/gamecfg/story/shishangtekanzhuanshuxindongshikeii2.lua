@@ -35,28 +35,28 @@ return {
 			}
 		},
 		{
-			actor = 199061,
 			side = 2,
 			bgName = "star_level_bg_160",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199061,
 			nameColor = "#A9F548FF",
 			say = "Kansas is dressed like a maid, languidly stretching over a polished counter.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 199061,
 			side = 2,
 			bgName = "star_level_bg_160",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199061,
 			nameColor = "#A9F548FF",
 			say = "Her sleepy eyes are glazed over, as if she's just woken up from a nap. They gradually focus on me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

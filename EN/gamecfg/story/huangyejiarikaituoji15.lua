@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_160",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When I go into the bar, I get a warm welcome.",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "After pushing a tattered, handwritten menu into my hands, Bell runs off while balancing a tray.",
@@ -79,9 +79,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Hey there! Took you long enough, Commander. We've been waiting for ages.",
 			typewriter = {
@@ -95,9 +95,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "C'mon, get over here!",
 			typewriter = {
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "When I notice Hornet trying to get my attention, I get up and walk–",
@@ -136,8 +136,8 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "Mysterious Woman",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "???",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Commander? Heheh... It looks like that bounty hooked one hell of a big fish.",
 			typewriter = {
@@ -146,11 +146,11 @@ return {
 			}
 		},
 		{
-			actor = 105151,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "Bounty Hunter",
-			side = 2,
+			actor = 105151,
 			actorName = "???",
 			hidePaintObj = true,
 			say = "Pleasure to meet you. I'm Indiana, a bounty hunter.",
@@ -160,11 +160,11 @@ return {
 			}
 		},
 		{
-			actor = 105151,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "Bounty Hunter",
 			dir = 1,
+			actor = 105151,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I came here to lift the curse on that mine. Commander, how about working with me?",
@@ -194,9 +194,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "Mysterious Woman",
 			dir = 1,
-			actorName = "???",
-			actor = 103281,
 			nameColor = "#A9F548FF",
+			actor = 103281,
+			actorName = "???",
 			hidePaintObj = true,
 			say = "So eager to win over the Commander... Are you just going to ignore me~?",
 			typewriter = {
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "She sits on the edge of the table, casually twirling her revolver around.",
@@ -266,9 +266,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "We already got dibs on the Commander! Isn't that right?!",
 			typewriter = {
@@ -339,9 +339,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Yeah. That nun drinking tea over there would be a good fit.",
 			typewriter = {
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "Hornet points at a corner of the tavern.",
@@ -361,8 +361,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "It's then that I realize that this tavern isn't just packed – it's full of ferocious fighters.",
@@ -398,11 +398,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "Mysterious Woman",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heheh♪ At this point, I'm happy to let the Commander choose... What do you think, Indiana?",
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "With a hearty laugh, Indiana swaggers over and claps a hand on my shoulder.",
@@ -483,11 +483,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "Mysterious Woman",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heheh~ Now, now. Give these girls back their partner, please.",
@@ -512,8 +512,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "Pittsburgh hops off the table, grabs me by the arm, and pushes me over to Hornet.",
@@ -538,11 +538,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "Mysterious Woman",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heheh, don't worry. I'm not interested in the curse. All I want is to observe your little trio's work, that's all.",
@@ -557,9 +557,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "That's cool and all, but we don't even know where to begin.",
 			typewriter = {
@@ -573,9 +573,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Can't exactly stray too far from town, either, given how often the sandstorms are these days.",
 			typewriter = {
@@ -589,9 +589,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Only the pizza from this tavern can make me feel better... Mm! Yeah, every pizza needs pineapples on top!",
 			typewriter = {
@@ -600,8 +600,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "When Hornet takes a big, happy bite of her slice of pizza, people in the tavern angrily protest her claim.",
@@ -629,9 +629,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Huh? Why? If you say so, Commander... *munch*... I'll be more careful!",
 			typewriter = {
@@ -645,9 +645,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Anyway, I'm running short on cash. Fast.",
 			typewriter = {
@@ -699,11 +699,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "Mysterious Woman",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We'll pay at the counter after.",
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "Bell's conveniently-timed entrance answers my questions.",
@@ -772,9 +772,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "How should I know? It's been like this since we got here, at least!",
 			typewriter = {
@@ -798,8 +798,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "Pittsburgh gulps down her drink and sidles over to me, seemingly tipsy.",
@@ -837,11 +837,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "Mysterious Woman",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sorry. That's enough teasing. I'll have you know that once upon a time, prices here were normal.",
@@ -920,8 +920,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "The tavern's waitress was apparently next to me for a while now.",
@@ -957,11 +957,11 @@ return {
 			}
 		},
 		{
-			actor = 101521,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "Tavern Waitress",
 			dir = 1,
+			actor = 101521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yep! She went missing at the mine. When someone finally mustered the courage to go looking for her, they just saw a single bunny nearby.",
@@ -1001,11 +1001,11 @@ return {
 			}
 		},
 		{
-			actor = 101521,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "Tavern Waitress",
 			dir = 1,
+			actor = 101521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "But I heard all of this from U-556! I only moved into this town recently, so...",
@@ -1015,11 +1015,11 @@ return {
 			}
 		},
 		{
-			actor = 101521,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "Tavern Waitress",
 			dir = 1,
+			actor = 101521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "If you're curious... Oh, she should be coming with a delivery soon. Ask her when she comes!",

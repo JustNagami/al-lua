@@ -228,14 +228,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 151391,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151391,
+	color = "blue",
 	icon = 151390,
 	last_effect = ""
 }

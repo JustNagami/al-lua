@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_cg9",
+			bgm = "story-weimu-link",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The world was engulfed in the flames of war from the X's invasion.",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg9",
 			hidePaintObj = true,
 			say = "Fortunately, the strategically placed defenses worked wonders, eliminating most of the enemy in the Gulf of Alaska.",
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg9",
 			hidePaintObj = true,
 			say = "The few stragglers that remained were dealt with at Cook Inlet's entrance and the coastal defense line by the Council's floating fleet.",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg9",
 			hidePaintObj = true,
 			say = "Still, a lucky few did manage to brave the countless kill zones and make it into calmer waters.",
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg9",
 			hidePaintObj = true,
 			say = "There, they could see the command center of the defenders, and the lights of Anchorage.",
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg9",
 			hidePaintObj = true,
 			say = "A chance to decimate their chain of command was right there, just within reach...",
@@ -87,28 +87,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "█ █ █ █",
+			side = 2,
 			bgName = "bg_tianqiong_cg10",
-			hidePaintObj = true,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "▋▌▊▊▇ ▊▇ ▊▇ ▇ ▇ ▋▌▊ ▇ ▇",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg10",
 			hidePaintObj = true,
 			say = "The monster twisted its body and let out an unusual roar.",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg10",
 			hidePaintObj = true,
 			say = "Perhaps because it sensed victory was near, or perhaps it was the pain from the scorching fire.",
@@ -138,8 +138,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg10",
 			hidePaintObj = true,
 			say = "Whatever the case, the sight in the distance vanished like a mirage, leaving only flames in its wake.",
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg10",
 			hidePaintObj = true,
 			say = "They were blue, burning as far as the eye could see, without limit or control, threatening to reduce everything to ash.",
@@ -160,29 +160,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington II",
-			bgName = "bg_tianqiong_cg11",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			bgName = "bg_tianqiong_cg11",
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Disappear.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg11",
 			hidePaintObj = true,
 			say = "Gorgeous, graceful, and silent.",
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg11",
 			hidePaintObj = true,
 			say = "This special equipment, forged painstakingly by Helena, gave Lexington the same immunity and camouflage as the Veil.",
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg11",
 			hidePaintObj = true,
 			say = "Like a veritable ghost, she went around the vector zone, burning down all her enemies one by one.",
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington II",
+			side = 2,
 			bgName = "bg_tianqiong_cg11",
 			hidePaintObj = true,
 			dir = 1,
@@ -236,8 +236,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington II",
+			side = 2,
 			bgName = "bg_tianqiong_cg11",
 			hidePaintObj = true,
 			dir = 1,
@@ -249,28 +249,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "battle-ucnf",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Meanwhile, aboard the Calabrian Pride...",
-			bgm = "battle-ucnf",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -281,10 +281,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Roger that, Lexington.",
 			typewriter = {
 				speed = 0.05,
@@ -295,10 +295,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Head to C-1107 and take care of the threat there. Working out the most efficient route for you now.",
 			typewriter = {
 				speed = 0.05,
@@ -322,10 +322,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701100,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "This is the 7th Task Force, reporting that the enemy's assault has collapsed. All units, abort your chases and return to the coastal defense line.",
 			typewriter = {
 				speed = 0.05,
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "With the help of my assistants and the focused efforts of various departments, I coordinate these fleets that have never worked together whilst making sense of the chaotic state of battle.",
@@ -344,8 +344,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "On this ever-changing battlefield composed of countless local battles, we search for one optimal solution after the next.",
@@ -368,8 +368,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "The arrival of this sudden message disrupts my tempo.",
@@ -431,8 +431,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Something pops into being in my mind, but this time, I don't want to grasp it.",
@@ -582,9 +582,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What do you mean?",
 			typewriter = {
 				speed = 0.05,
@@ -600,9 +600,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I thought if we saved test site theta, then Helena would be saved, too.",
 			typewriter = {
 				speed = 0.05,
@@ -631,9 +631,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's just... None of you said anything about that!",
 			typewriter = {
 				speed = 0.05,
@@ -649,9 +649,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There must be another way! There HAS to be!",
 			typewriter = {
 				speed = 0.05,
@@ -688,10 +688,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Just answer this one question for me: Do you want to see Helena one last time?",
 			typewriter = {
 				speed = 0.05,
@@ -715,9 +715,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's just...",
 			typewriter = {
 				speed = 0.05,
@@ -733,10 +733,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Silver Fox, please bring the Calabrian Pride to the base of the Anchorage National Observatory.",
 			typewriter = {
 				speed = 0.05,
@@ -747,10 +747,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Rodney will be there, waiting. She'll take the Commander inside the Veil.",
 			typewriter = {
 				speed = 0.05,
@@ -761,11 +761,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "...Then we had better set off at once.",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "...Then we had better set off at once.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -775,9 +775,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey, wait–",
 			typewriter = {
 				speed = 0.05,

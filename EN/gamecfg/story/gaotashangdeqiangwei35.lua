@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -19,28 +19,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
+			bgm = "theme-frederick",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "In front of the newly completed base, Friedrich der Große discussed plans for the future with Takao META.",
-			bgm = "theme-frederick",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -90,10 +90,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "However, we have assets yet to be accounted for and members yet to be collected. We must remain cautious and inconspicuous for now.",
 			typewriter = {
 				speed = 0.05,
@@ -130,10 +130,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We chose this place because it was inconspicuous. Boring is ideal for our purposes.",
 			typewriter = {
 				speed = 0.05,
@@ -209,10 +209,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Does your leader often go so long without contact? It's... anxiety-inducing.",
 			typewriter = {
 				speed = 0.05,
@@ -233,13 +233,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -249,10 +249,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705090,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Takao, Friedrich. Hiryuu just sent us a message.",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705090,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Should I have Hiryuu pass that on?",
 			typewriter = {
 				speed = 0.05,
@@ -450,10 +450,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's never good to assume, especially when your information is so clearly lacking.",
 			typewriter = {
 				speed = 0.05,
@@ -464,10 +464,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "To change the Ashes, we must free ourselves from others' manipulation.",
 			typewriter = {
 				speed = 0.05,
@@ -491,10 +491,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Maybe we'll hear news from other sources along the way.",
 			typewriter = {
 				speed = 0.05,
@@ -518,10 +518,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, how I hope she contacts us soon...",
 			typewriter = {
 				speed = 0.05,

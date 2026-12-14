@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv3_1",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It was Tempesta's fifth day on Islas de Libertád.",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "A few other decently sized fleets had arrived on the islands, and the crew of the Vengeful Queen Fleet welcomed them with open arms.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "Tempesta, however, cared little for the commotion taking place at the harbor.",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "After spending the last four days searching all the islets, Dolphin had reached a conclusion...",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "The group was disappointed, but settled for the islet with the largest size and most extensive ruins. They picked this islet and named it Tempesta Island.",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "Following this, they got in touch with Anne's crew and invited them to search through the comparatively large ruins together.",
@@ -103,11 +103,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Odds are really good that there's a super-duper cool treasure hidden in the 3rd islet's lighthouse!",
@@ -117,11 +117,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Agreed! While these islands are nice, it's also awfully dark and gloomy here. That really brings down the mood!",
@@ -146,27 +146,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "They arrived at the great lighthouse on the third islet, where they were greeted by a member of Anne's crew whom they hadn't met.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -174,11 +174,11 @@ return {
 			}
 		},
 		{
-			actor = 9600160,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "N-nice to meet you! I'm Adventure, a member of the Vengeful Queen Fleet. I'll be leading you through the lighthouse.",
@@ -188,11 +188,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Top of the hour to you, Adventure! How come we didn't meet sooner?",
@@ -217,11 +217,11 @@ return {
 			}
 		},
 		{
-			actor = 9600160,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Since I'm done with that now, I've finally got the privilege of adventuring with you all.",
@@ -276,11 +276,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "So... you're afraid of danger, yet you wanted to come along on this adventure into the ruins?",
@@ -335,11 +335,11 @@ return {
 			}
 		},
 		{
-			actor = 9600160,
 			side = 2,
-			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			bgName = "bg_jufengv3_1",
+			actor = 9600160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You need the treasure map to open the lighthouse's defensive walls, so stick close to me!",
@@ -348,17 +348,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "The group passed through several bulky gates, and then finally arrived at the base of the lighthouse.",
@@ -422,11 +422,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Let's see here...",
@@ -466,11 +466,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Nope, no way of climbing that!",
@@ -480,11 +480,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Dolphin, have you found anything?",
@@ -539,8 +539,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -596,8 +596,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "DONG DONG DONG DONG!",
@@ -637,8 +637,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

@@ -72,8 +72,8 @@ function var_0_0.didEnter(arg_8_0)
 		if arg_8_0._currentForm == var_0_0.FORM_EDIT then
 			table.insert(var_9_0, function(arg_10_0)
 				pg.MsgboxMgr.GetInstance():ShowMsgBox({
-					zIndex = -100,
 					hideNo = false,
+					zIndex = -100,
 					content = i18n("battle_preCombatLayer_save_confirm"),
 					onYes = function()
 						arg_8_0:emit(PreCombatMediator.ON_COMMIT_EDIT, function()
@@ -104,8 +104,8 @@ function var_0_0.didEnter(arg_8_0)
 		if arg_8_0._currentForm == var_0_0.FORM_EDIT then
 			table.insert(var_16_0, function(arg_17_0)
 				pg.MsgboxMgr.GetInstance():ShowMsgBox({
-					zIndex = -100,
 					hideNo = false,
+					zIndex = -100,
 					content = i18n("battle_preCombatLayer_save_march"),
 					onYes = function()
 						arg_8_0:emit(PreCombatMediator.ON_COMMIT_EDIT, function()

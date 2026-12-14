@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "",
 	init_effect = "",
+	name = "",
+	time = 0,
 	stack = 5,
 	id = 152993,
 	picture = "",

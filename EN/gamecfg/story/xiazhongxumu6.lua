@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -30,19 +30,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_guild_blue",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_guild_blue",
 			say = "After yet another meeting, Lion stretched her tired limbs.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -53,10 +53,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*yawn*... Cleopatra, when is my next meeting?",
 			typewriter = {
 				speed = 0.05,
@@ -80,10 +80,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mmgh. Too far... And climbing that high is such a pain.",
 			typewriter = {
 				speed = 0.05,
@@ -120,10 +120,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hahaha... It does give you time to rest.",
 			typewriter = {
 				speed = 0.05,
@@ -147,10 +147,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not necessary. I'm fully motivated again. Let's review the plan again.",
 			typewriter = {
 				speed = 0.05,
@@ -161,10 +161,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then I shall bring tea and refreshments.",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Right... Hey! Slow down a little!",
 			typewriter = {
 				speed = 0.05,
@@ -194,10 +194,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you make a mess on the carpet, don't expect my help when the Maid Corps haul you off for more special training.",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes, Miss Governor!",
 			typewriter = {
 				speed = 0.05,
@@ -224,22 +224,22 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			bgName = "star_level_bg_321",
+			mode = 1,
+			asideType = 4,
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -263,9 +263,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_321",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_321",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -289,9 +289,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_321",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_321",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -319,9 +319,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_321",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_321",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -355,9 +355,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -368,10 +368,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Zzzz...",
 			typewriter = {
 				speed = 0.05,
@@ -395,10 +395,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Wait, WHAT?!",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What do you mean, cancelled?! Who did this?!",
 			typewriter = {
 				speed = 0.05,
@@ -433,10 +433,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Damn it, when did I fall asleep?",
 			typewriter = {
 				speed = 0.05,
@@ -447,10 +447,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's... 3:15 now, huh? Hmm... I didn't oversleep it.",
 			typewriter = {
 				speed = 0.05,
@@ -461,10 +461,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait a second. Did you say it was cancelled?",
 			typewriter = {
 				speed = 0.05,
@@ -475,10 +475,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes. Good afternoon, Lion.",
 			typewriter = {
 				speed = 0.05,
@@ -489,10 +489,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Afternoon, Tiger.",
 			typewriter = {
 				speed = 0.05,
@@ -503,10 +503,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What happened? Why was the meeting cancelled? And why did you of all people come to tell me?",
 			typewriter = {
 				speed = 0.05,
@@ -522,10 +522,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "An anomaly has appeared in the waters around the main island. Everyone has left to investigate.",
 			typewriter = {
 				speed = 0.05,
@@ -536,10 +536,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Here's the preliminary briefing.",
 			typewriter = {
 				speed = 0.05,
@@ -547,8 +547,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "Tiger quietly set down a bundle of papers and turned to leave.",
@@ -561,10 +561,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait. You're leaving already?",
 			typewriter = {
 				speed = 0.05,
@@ -575,10 +575,10 @@ return {
 			portrait = 202380,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
+			actorName = "Tiger",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Tiger",
+			hidePaintObj = true,
 			say = "Yes. I need to investigate, too.",
 			typewriter = {
 				speed = 0.05,
@@ -602,10 +602,10 @@ return {
 			portrait = 202380,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
+			actorName = "Tiger",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Tiger",
+			hidePaintObj = true,
 			say = "Hehe. Sure – we'll meet again soon.",
 			typewriter = {
 				speed = 0.05,
@@ -613,27 +613,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_guild_blue",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_guild_blue",
 			say = "After shaking off her grogginess, Lion worriedly opened the briefing document.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -644,10 +644,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Sirens are gone now, so what kind of anomaly would warrant an all-hands investigation?",
 			typewriter = {
 				speed = 0.05,
@@ -658,10 +658,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... It's in the Channel Islands? That is close...",
 			typewriter = {
 				speed = 0.05,
@@ -672,10 +672,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Merchant vessels have vanished... Coastal defense fleets are disappearing... Every sensor that enters the area goes dark...",
 			typewriter = {
 				speed = 0.05,
@@ -686,10 +686,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "All communication with the islands has been cut off, and even optical equipment is being jammed...",
 			typewriter = {
 				speed = 0.05,
@@ -700,10 +700,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "They think... it's been pulled into a special kind of Mirror Sea?",
 			typewriter = {
 				speed = 0.05,
@@ -714,10 +714,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... The signs do seem to point to a Mirror Sea.",
 			typewriter = {
 				speed = 0.05,
@@ -728,10 +728,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But the Siren mainframes have been destroyed. What would have spawned a new Mirror Sea?",
 			typewriter = {
 				speed = 0.05,
@@ -742,10 +742,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That explains the all-hands investigation...",
 			typewriter = {
 				speed = 0.05,
@@ -756,10 +756,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Conveniently, the Mesektet just so happens to be loading up on supplies at LD Port.",
 			typewriter = {
 				speed = 0.05,
@@ -770,10 +770,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whether it's a Mirror Sea or not, I'll just have to sail in and see for myself.",
 			typewriter = {
 				speed = 0.05,
@@ -784,10 +784,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Cleopatra, prepare the Mesektet for departure!",
 			typewriter = {
 				speed = 0.05,
@@ -798,10 +798,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Looks like we get a little warm-up before the big expedition!",
 			typewriter = {
 				speed = 0.05,
@@ -812,10 +812,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes, Miss Governor!",
 			typewriter = {
 				speed = 0.05,

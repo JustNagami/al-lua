@@ -13,8 +13,8 @@ function var_0_0.GetActivity()
 end
 
 var_0_0.GoodStatu = {
-	OnSell = 1,
 	Locked = 2,
+	OnSell = 1,
 	SellOut = 3
 }
 

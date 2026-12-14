@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 8,
+			stopbgm = true,
 			blackBg = true,
 			nextBgName = "bg_underwater",
 			close = 0,
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
-			say = "Somewhere, in an unknown location...",
 			bgm = "story-mirrorheart-mystic",
+			say = "Somewhere, in an unknown location...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "When I open my eyes, I'm met with an endless expanse of blue.",
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "When I realize this, my surroundings also begin to warp around me. Familiar images and voices start to play in my head.",
@@ -108,17 +108,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -154,11 +154,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
-			bgName = "bg_underwater",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			bgName = "bg_underwater",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "This compass is the real treasure. You get it for overcoming the trial of the ruins.",
@@ -167,17 +167,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -215,9 +215,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_underwater",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The strange compass.",
 			typewriter = {
@@ -231,17 +231,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "It's the object that led me to Royal Fortune and what joined our destinies together.",
@@ -260,10 +260,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
+			side = 2,
 			say = "And now, it has appeared in this dreamscape, glowing faintly as it casts its light in a certain direction.",
 			typewriter = {
 				speed = 0.05,
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "The light grows brighter and brighter until eventually, it engulfs everything.",
@@ -294,29 +294,29 @@ return {
 			}
 		},
 		{
-			bgName = "bg_underwater",
-			mode = 8,
 			nextBgName = "star_level_bg_504",
+			mode = 8,
+			bgName = "bg_underwater",
 			blurTimeFactor = {
 				1,
 				1
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
-			say = "Then, a sea ravaged by strong gales. The compass and the light have disappeared from my hand.",
 			bgm = "theme-tempest",
+			say = "Then, a sea ravaged by strong gales. The compass and the light have disappeared from my hand.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "I'm standing on a boat that creaks as it bobs up and down on the waves. The words stop in my throat.",
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Fierce winds shriek like specters while a briny downpour pelts my skin.",
@@ -351,8 +351,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "As a commander, it is a feeling I know all too well – I am in the middle of a storm.",
@@ -362,8 +362,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "(That salty smell, the feel of the raindrops... It's all too vivid. Is this real?)",
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "(Did the compass bring me back to Tempesta's branch again?)",
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "My attention goes back to the ship I'm standing on.",
@@ -409,8 +409,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "It's far too fragile to withstand this storm and could break apart any second now.",
@@ -480,8 +480,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "As I survey my surroundings in a daze, I suddenly hear a familiar, friendly voice.",
@@ -491,8 +491,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "The next moment, a massive ship breaks through the downpour and appears before me.",
@@ -502,11 +502,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Blimey! It IS you!",
@@ -611,8 +611,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			bgm = "battle-nightmare-theme",
 			effects = {
 				{

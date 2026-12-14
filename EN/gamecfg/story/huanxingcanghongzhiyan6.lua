@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			bgm = "main-arbitrationsystem-theme",
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -72,30 +72,30 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Heehee, things are going smoothly. You have what you wanted now.",
 			bgm = "bsm-2",
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Heehee, things are going smoothly. You have what you wanted now.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -145,10 +145,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Abandon that idle curiosity, Observer.",
 			typewriter = {
 				speed = 0.05,
@@ -198,10 +198,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I repeat – abandon that idle curiosity.",
 			typewriter = {
 				speed = 0.05,

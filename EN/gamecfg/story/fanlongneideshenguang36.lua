@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_147",
+			bgm = "theme-dailyfuture",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The blinding light fades, and I find myself inside a well-lit classroom.",
-			bgm = "theme-dailyfuture",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "I look out the window. The weather is as calm as can be, with a gentle breeze blowing and sunshine pouring in.",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "Inside the classroom, however...",
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "I take a walk around the classroom. I move some chairs and desks and knock on the podium, but still, Madam M is nowhere to be seen.",
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "Gathering my courage, I grip the door to slide it aside and take a look outside, but right then...",
@@ -142,25 +142,25 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
-			say = "KNOCK KNOCK!",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "KNOCK KNOCK!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 900479,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_147",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "???",
 			side = 2,
+			bgName = "star_level_bg_147",
+			dir = 1,
+			actor = 900479,
+			actorName = "???",
+			hidePaintObj = true,
 			say = "Um, hello...",
 			typewriter = {
 				speed = 0.05,
@@ -171,10 +171,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_147",
-			actorName = "???",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900479,
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "I was told my classes will be held here today...",
 			typewriter = {
@@ -186,11 +186,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "……？！！！",
 			fontsize = 60,
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……？！！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -208,10 +208,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
+			side = 2,
 			say = "The person who knocked is someone I've seen before.",
 			typewriter = {
 				speed = 0.05,
@@ -225,25 +225,25 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhedie_1",
-			hidePaintObj = true,
-			actorName = "Bon Homme Richard Movie Ad",
-			say = "Hey, everyone! It's me, Bon Homme Richard. The Final Countdown is in theaters now!",
 			bgm = "battle-starsea-elec",
+			actorName = "Bon Homme Richard Movie Ad",
+			hidePaintObj = true,
+			say = "Hey, everyone! It's me, Bon Homme Richard. The Final Countdown is in theaters now!",
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bon Homme Richard Movie Ad",
+			side = 2,
 			bgName = "bg_zhedie_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -273,8 +273,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Deep-Voiced Narrator",
+			side = 2,
 			bgName = "bg_zhedie_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Deep-Voiced Narrator",
+			side = 2,
 			bgName = "bg_zhedie_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -297,30 +297,30 @@ return {
 			}
 		},
 		{
-			actor = 900327,
-			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#FFC960",
-			say = "That voice, that tornado... Is that Bon Homme Richard?",
 			bgm = "theme-camelot",
+			actor = 900327,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
+			say = "That voice, that tornado... Is that Bon Homme Richard?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -331,10 +331,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "There's no mistaking it! But how did she get here?",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "She's a shipgirl from our branch, and the only person in existence that the head of Antiochus – Zero – cannot write into her mainframe.",
 			typewriter = {
 				speed = 0.05,
@@ -372,10 +372,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Even with the endless information from the past Zero has access to, she cannot reconstruct Richard.",
 			typewriter = {
 				speed = 0.05,
@@ -386,10 +386,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Moreover, Richard has never been seen in any other branch as far as we know.",
 			typewriter = {
 				speed = 0.05,
@@ -400,10 +400,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "This is the first time we've laid eyes on her since her namesake incident.",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Is she after you? Why?",
 			typewriter = {
 				speed = 0.05,
@@ -428,8 +428,8 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_147",
-			bgm = "theme-dailyfuture",
 			fontsize = 60,
+			bgm = "theme-dailyfuture",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -439,17 +439,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -486,10 +486,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			blackBg = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "All of a sudden, everything rapidly breaks down before my eyes.",
 			effects = {
 				{
@@ -502,17 +502,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -520,8 +520,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "Right before I completely black out, it looks as though there's a momentary hint of confusion in Bon Homme Richard's eyes.",
@@ -531,22 +531,22 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 8,
+			blackBg = true,
 			nextBgName = "star_level_bg_542",
 			close = 0,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -558,12 +558,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
-			say = "The night is silent. I'm in bed. The ceiling greets me.",
 			bgm = "story-richang-light",
+			say = "The night is silent. I'm in bed. The ceiling greets me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

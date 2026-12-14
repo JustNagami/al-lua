@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv3_1",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Following her search from several days ago, Dolphin had been able to pin down the \"mindblowing treasure\" to one of three locations – the ancient temple on the main island, a metallic cave on Isla Segunda, and the great lighthouse on Isla Tercera.",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "Royal Fortune decided to bring Ganj-i-Sawai to the main island, where the ruins were preserved the best.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "On the way there, as they were passing by the Nebula Guardians' temporary base...",
@@ -57,9 +57,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_162",
 			factiontag = "Nebula Guardian",
 			dir = 1,
+			bgName = "star_level_bg_162",
 			actor = 9600130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -69,17 +69,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -208,11 +208,11 @@ return {
 			}
 		},
 		{
-			actor = 9600130,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "Nebula Guardian",
 			dir = 1,
+			actor = 9600130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We ought to prepare a breakthrough assault before supplies run out and morale drops.",
@@ -222,11 +222,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Right! As it so happens, Ganj-i-Sawai and I were just looking for a way to repel them.",
@@ -236,11 +236,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "If it doesn't work out, I'll tell Anne we need to break through the siege.",
@@ -250,11 +250,11 @@ return {
 			}
 		},
 		{
-			actor = 9600130,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "Nebula Guardian",
 			dir = 1,
+			actor = 9600130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The Nebula Guardians will take the vanguard.",
@@ -309,27 +309,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "The two bade goodbye to the Nebula Guardian, then headed toward Queen Anne's Revenge.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "Once she was informed of the Church's plans, she took her treasure map and went along on their treasure hunt.",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "They searched every nook and cranny of the ancient temple. Ganj-i-Sawai and Dolphin even found a couple of hidden chambers along the way.",
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "However, the ancient relic they were looking for was nowhere to be found.",
@@ -400,11 +400,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We can't give up already! There's the metallic cave to check out next!",
@@ -446,11 +446,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I have to agree. They won't breach our defences anytime soon.",
@@ -475,11 +475,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I stocked up on loads and loads of supplies before coming here! We've got curry from Crownpolis to go around!",

@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01208",
 	mode = 10,
+	id = "ISLANDSIDE01208",
 	map = {
 		{
 			101200,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "Whew. You're a big help.",
 			animation = "rest",
 			characterId = 101200,
 			subName = "Manager of the Café",
-			say = "Whew. You're a big help.",
 			face2Face = {
 				{
 					0,
@@ -35,28 +35,28 @@ return {
 			}
 		},
 		{
+			say = "Thanks, Commander. Give my thanks to Lusitania as well.",
 			subName = "Manager of the Café",
 			characterId = 101200,
-			say = "Thanks, Commander. Give my thanks to Lusitania as well.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Also, I've got a little something for you.",
 			animation = "shy",
 			characterId = 101200,
 			subName = "Manager of the Café",
-			say = "Also, I've got a little something for you.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Take this citrus coffee and share it with Lusitania!",
 			subName = "Manager of the Café",
 			characterId = 101200,
-			say = "Take this citrus coffee and share it with Lusitania!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

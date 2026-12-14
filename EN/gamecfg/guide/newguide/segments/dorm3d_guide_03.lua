@@ -6,9 +6,9 @@ return {
 			style = {
 				text = "Tapping Sirius will give you a list of options.",
 				mode = 4,
-				dir = -1,
 				char = "char",
 				posY = -269,
+				dir = -1,
 				posX = 641,
 				uiset = {}
 			},
@@ -45,15 +45,15 @@ return {
 			style = {
 				text = "You can talk to her, interact with her, and so on.",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = -207,
+				dir = 1,
 				posX = -203,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/Role",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/Role"
 					}
 				}
 			}
@@ -64,15 +64,15 @@ return {
 			style = {
 				text = "First thing's first – talk to her!",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = 107,
+				dir = 1,
 				posX = 530,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/Role/Talk",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/Role/Talk"
 			}
 		}
 	}

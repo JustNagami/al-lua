@@ -6,8 +6,8 @@ function var_0_0.Ctor(arg_1_0, arg_1_1)
 	local var_1_0 = pg.island_chara_template[arg_1_1].invite_item
 
 	var_0_0.super.Ctor(arg_1_0, {
-		time = 0,
 		num = 1,
+		time = 0,
 		id = var_1_0
 	})
 end

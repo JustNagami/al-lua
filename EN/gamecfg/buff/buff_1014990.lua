@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 3,
+				target = "TargetSelf",
 				skill_id = 1014996
 			}
 		},
@@ -29,8 +29,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				skill_id = 1014991,
 				time = 3,
+				skill_id = 1014991,
 				streakRange = {
 					0,
 					2
@@ -44,8 +44,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				skill_id = 1014992,
 				time = 3,
+				skill_id = 1014992,
 				streakRange = {
 					2,
 					4
@@ -59,8 +59,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				skill_id = 1014993,
 				time = 3,
+				skill_id = 1014993,
 				streakRange = {
 					4,
 					100
@@ -91,12 +91,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1014990,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1014990,
+	color = "red",
 	icon = 14990,
 	last_effect = ""
 }

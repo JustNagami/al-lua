@@ -6,8 +6,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_story_shengmixieer_1",
 			dir = 1,
+			bgName = "bg_story_shengmixieer_1",
 			bgm = "battle-maid",
 			actor = 202270,
 			nameColor = "#A9F548FF",
@@ -18,17 +18,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,10 +39,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Good day to you as well. Welcome to Mont-Saint-Michel.",
 			typewriter = {
 				speed = 0.05,
@@ -53,10 +53,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202270,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I've heard so much about this grand Basilica. Seeing it with my own two eyes now, I can say it's every bit as splendid as they say!",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202270,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, right! Do forgive me.",
 			typewriter = {
 				speed = 0.05,
@@ -107,10 +107,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202270,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then without further ado, let's begin, ladies.",
 			typewriter = {
 				speed = 0.05,

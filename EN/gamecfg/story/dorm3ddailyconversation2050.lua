@@ -1,18 +1,18 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DDAILYCONVERSATION2050",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION2050",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 30221,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			say = "{dorm3d}, I had a dream last night.",
@@ -22,10 +22,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30221,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
+			nameColor = "#FFFFFF",
 			say = "We were together, huddled up next to each other, and we stayed like that until the end of time.",
 			typewriter = {
 				speed = 0.05,
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30221,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			say = "I woke up feeling happy, and it didn't bother me that the dream ended.",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30221,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			say = "After all, we're already moving toward that future, aren't we?",

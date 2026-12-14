@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			bgm = "qe-ova-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Little by little, my surroundings become clear to me.",
-			bgm = "qe-ova-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room1",
 			hidePaintObj = true,
 			say = "I take a look around and discover that the layout of the whole place has changed, then take a seat on the couch.",
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room1",
 			hidePaintObj = true,
 			say = "While I'm pondering how to introduce myself, I hear a faint noise coming from the entrance.",
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room1",
 			hidePaintObj = true,
 			say = "The door opens, and a young girl steps inside.",
@@ -118,28 +118,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg1",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmph. You're the dweeb who's gonna be looking after me, eh?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -198,8 +198,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -286,8 +286,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg1",
 			hidePaintObj = true,
 			say = "While thinking that to myself, I extend a hand to her.",
@@ -310,8 +310,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg1",
 			hidePaintObj = true,
 			say = "She extends her own small hand and grasps mine.",
@@ -321,8 +321,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

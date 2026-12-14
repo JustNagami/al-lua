@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Set Sail - Treasure Voyage!\n\n<size=45>The Goal is in Sight</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_130",
+			bgm = "story-richang-13",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "As we step through the door, we are greeted by a veritable sea of treasure, as far as the eyes can see.",
-			bgm = "story-richang-13",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,10 +46,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wooooah... Anything is possible here, huh...",
 			typewriter = {
 				speed = 0.05,
@@ -60,10 +60,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh, this vase... Wait, no. The real thing's sitting in my treasure trove. This is just a replica.",
 			typewriter = {
 				speed = 0.05,
@@ -74,10 +74,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Holy moly, I've always wanted to get my hands on this out-of-circulation game.",
 			typewriter = {
 				speed = 0.05,
@@ -88,10 +88,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And this flavour of potato crisps... It's basically an urban legend!",
 			typewriter = {
 				speed = 0.05,
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			hidePaintObj = true,
 			say = "As I watch her roam the mountain of treasures, I suddenly notice some writing on the wall.",
@@ -138,10 +138,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Escape from the ghost ship with the greatest treasure in hand, and you shall be granted the greatest victory.\"",
 			typewriter = {
 				speed = 0.05,
@@ -152,10 +152,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"The greatest treasure?\" What the heck is that?",
 			typewriter = {
 				speed = 0.05,
@@ -166,10 +166,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... Any guesses?",
 			typewriter = {
 				speed = 0.05,
@@ -217,10 +217,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Maybe I'll go with the out-of-circulation game after all...",
 			typewriter = {
 				speed = 0.05,
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			hidePaintObj = true,
 			say = "Even as she grumbles, she starts sifting through the mountain of treasure.",
@@ -242,10 +242,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Can you really call a game the \"greatest\"? In terms of monetary value, definitely not...",
 			typewriter = {
 				speed = 0.05,
@@ -256,10 +256,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What about \"the greatest,\" in a literary sense? The most precious? The most influential?",
 			typewriter = {
 				speed = 0.05,
@@ -267,8 +267,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			hidePaintObj = true,
 			say = "She stops and turns to look at me.",
@@ -293,10 +293,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's nothing... I think I've made up my mind, though.",
 			typewriter = {
 				speed = 0.05,
@@ -304,8 +304,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			hidePaintObj = true,
 			say = "She sets down the discontinued game and comes over to take my hand.",
@@ -330,10 +330,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I've already made my choice.",
 			typewriter = {
 				speed = 0.05,
@@ -344,10 +344,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's go.",
 			typewriter = {
 				speed = 0.05,
@@ -355,8 +355,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			hidePaintObj = true,
 			say = "Hand-in-hand, the two of us leave the treasure vault through a different door.",

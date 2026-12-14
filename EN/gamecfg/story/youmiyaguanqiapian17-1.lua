@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_596",
+			bgm = "yumia-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The girls boarded the destroyer and sailed onward, eventually finding a sign floating on the water.",
-			bgm = "yumia-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900517,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She's even leaving signs out on this huge lake! That girl's wild!",
 			typewriter = {
 				speed = 0.05,
@@ -63,10 +63,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Monster attacks...",
 			typewriter = {
 				speed = 0.05,
@@ -77,10 +77,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Did she mean from the giant group of monsters over there?",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900519,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "D-did she just... transform?!",
 			typewriter = {
 				speed = 0.05,
@@ -117,10 +117,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whoa! I'd be scared if I were the enemy!",
 			typewriter = {
 				speed = 0.05,
@@ -131,10 +131,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Whaddya call that shapeshiftin' ability of yours?",
 			typewriter = {
 				speed = 0.05,

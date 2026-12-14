@@ -1,6 +1,6 @@
 return {
-	id = "ISLAND1001020_1",
 	mode = 10,
+	id = "ISLAND1001020_1",
 	map = {
 		{
 			3120100,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			say = "Hmm? The machine stopped working. I wanted to call more people in.",
 			characterId = 0,
 			camera = "StoryCamera5",
-			say = "Hmm? The machine stopped working. I wanted to call more people in.",
 			face2Face = {
 				{
 					0,
@@ -34,26 +34,26 @@ return {
 			}
 		},
 		{
+			say = "Too bad, nya... The rules of the Singularity don't allow it. You have to wait between each permit you issue, nya.",
 			animation = "shakehead",
 			characterId = 3120100,
-			say = "Too bad, nya... The rules of the Singularity don't allow it. You have to wait between each permit you issue, nya.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 3120100,
 			say = "But don't worry! You'll have plenty of people helping out around the island before you know it, nya!",
+			characterId = 3120100,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "For now, let's go back to the harbor to meet our new development partner, nya!",
 			animation = "clap",
 			characterId = 3120100,
-			say = "For now, let's go back to the harbor to meet our new development partner, nya!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

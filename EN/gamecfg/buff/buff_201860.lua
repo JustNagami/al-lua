@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "2026本宁顿活动 EX困难 吹风阶段 随时间解除污染状态",
 	init_effect = "",
+	name = "2026本宁顿活动 EX困难 吹风阶段 随时间解除污染状态",
+	time = 3,
 	stack = 1,
 	id = 201857,
 	picture = "",
@@ -14,9 +14,9 @@ return {
 				"onStack"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				maxTargetNumber = 0,
 				skill_id = 201853,
-				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"

@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			bgm = "qe-ova-4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Guided by an interest fostered by her handicrafts classes, Navi immediately jumped into the world of machine maintenance after graduating.",
-			bgm = "qe-ova-4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,27 +36,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg37",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg37",
 			say = "Inside her equipment storage filled with all kinds of mechanical parts, she sits at her workbench.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg37",
 			hidePaintObj = true,
 			say = "She holds a blueprint in each hand, her gaze switching between the two, trying to figure out which is the most optimal solution.",
@@ -88,8 +88,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg37",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -100,8 +100,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg37",
 			hidePaintObj = true,
 			say = "Her voice comes through muffled on account of the wrench she's holding with her mouth.",
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg37",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg37",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -148,8 +148,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg37",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -160,8 +160,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg37",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

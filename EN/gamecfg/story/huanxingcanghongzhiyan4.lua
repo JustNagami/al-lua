@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -24,14 +24,14 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "*yaaawn*... Sooo bored...",
 			bgm = "story-6",
+			actor = 900233,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "*yaaawn*... Sooo bored...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -103,12 +103,12 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900233,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Graaah! Goddammit!",
 			typewriter = {
 				speed = 0.05,
@@ -116,8 +116,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "Purifier anxiously rolled back and forth on the carpet, then suddenly stopped and got up, having remembered something.",
@@ -215,8 +215,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "In a rush, she accessed her database and saw that all the information was being removed before her eyes.",
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "She sent out command after command to remedy the situation, but it was for nothing. Her data kept on being transferred away.",
@@ -263,8 +263,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "Then, once the process was complete, she herself received a command – to self-destruct.",
@@ -274,12 +274,12 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900233,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What?! Wait, don–",
 			typewriter = {
 				speed = 0.05,
@@ -287,8 +287,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -297,29 +297,29 @@ return {
 			}
 		},
 		{
-			bgm = "battle-eagleunion",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "Just like that, Purifier's mainframe turned into a spectacular display of fireworks.",
 			soundeffect = "event:/battle/boom2",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Just like that, Purifier's mainframe turned into a spectacular display of fireworks.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Only a day ago, the South Pacific feared her name. Now, her personality was no longer a part of this world.",

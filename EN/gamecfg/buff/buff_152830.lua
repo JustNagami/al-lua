@@ -35,10 +35,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				maxWeaponNumber = 0,
-				target = "TargetSelf",
 				skill_id = 152831,
+				maxWeaponNumber = 0,
 				check_weapon = true,
+				target = "TargetSelf",
 				index = {
 					1
 				},
@@ -61,12 +61,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152830,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152830,
+	color = "red",
 	icon = 152830,
 	last_effect = ""
 }

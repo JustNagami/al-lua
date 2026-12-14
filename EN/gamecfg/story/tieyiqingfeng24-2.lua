@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 900011,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			actorName = "Tester",
 			side = 2,
-			say = "This is your final warning. Take your fleet and retreat now.",
+			bgName = "star_level_bg_504",
 			bgm = "battle-donghuang-static",
+			actor = 900011,
+			actorName = "Tester",
+			hidePaintObj = true,
+			say = "This is your final warning. Take your fleet and retreat now.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,12 +35,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -124,13 +124,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -140,10 +140,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, numerous Tester vessels have been spotted on our course.",
 			typewriter = {
 				speed = 0.05,
@@ -166,10 +166,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Easily.",
 			typewriter = {
 				speed = 0.05,
@@ -180,10 +180,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We're seeing Tester vessels here as well. There's a dozen or more of them!",
 			typewriter = {
 				speed = 0.05,

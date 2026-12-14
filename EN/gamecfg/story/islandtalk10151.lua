@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10151",
 	mode = 9,
+	id = "ISLANDTALK10151",
 	map = {
 		{
 			101500,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "Mystery Trader",
 			say = "My goods ain't cheap, y'know!",
 			characterId = 101500,
 			animation = "amaze",
-			subName = "Mystery Trader",
 			face2Face = {
 				{
 					0,

@@ -219,17 +219,17 @@ pg.base.child2_plan = {}
 
 ;(function()
 	pg.base.child2_plan[1101] = {
-		type = 1,
-		name = "Play Ballgame",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_1",
-		result_node = 20001,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_1",
+		type = 1,
 		name_2 = "Play Ballgame",
 		id = 1101,
 		group_id = 1,
-		level = 1,
+		name = "Play Ballgame",
+		result_node = 20001,
 		cost = {
 			{
 				2,
@@ -254,17 +254,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1102] = {
-		type = 1,
-		name = "Play with Wooden Blocks",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_2",
-		result_node = 20003,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_2",
+		type = 1,
 		name_2 = "Play with Wooden Blocks",
 		id = 1102,
 		group_id = 2,
-		level = 1,
+		name = "Play with Wooden Blocks",
+		result_node = 20003,
 		cost = {
 			{
 				2,
@@ -289,17 +289,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1103] = {
-		type = 1,
-		name = "Read",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_3",
-		result_node = 20005,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_3",
+		type = 1,
 		name_2 = "Read",
 		id = 1103,
 		group_id = 3,
-		level = 1,
+		name = "Read",
+		result_node = 20005,
 		cost = {
 			{
 				2,
@@ -324,17 +324,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1104] = {
-		type = 1,
-		name = "Have a Think",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_4",
-		result_node = 20007,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_4",
+		type = 1,
 		name_2 = "Have a Think",
 		id = 1104,
 		group_id = 4,
-		level = 1,
+		name = "Have a Think",
+		result_node = 20007,
 		cost = {
 			{
 				2,
@@ -359,17 +359,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1105] = {
-		type = 2,
-		name = "Dance Practice",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_5",
-		result_node = 20009,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_5",
+		type = 2,
 		name_2 = "Dance Practice",
 		id = 1105,
 		group_id = 5,
-		level = 1,
+		name = "Dance Practice",
+		result_node = 20009,
 		cost = {},
 		level_condition = {},
 		condition_desc = {},
@@ -383,17 +383,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1106] = {
-		type = 2,
-		name = "Do Housework",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_6",
-		result_node = 20011,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_6",
+		type = 2,
 		name_2 = "Do Housework",
 		id = 1106,
 		group_id = 6,
-		level = 1,
+		name = "Do Housework",
+		result_node = 20011,
 		cost = {},
 		level_condition = {},
 		condition_desc = {},
@@ -407,17 +407,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1107] = {
-		type = 1,
-		name = "Fitness Work Lv. 1",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_7",
-		result_node = 20013,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_7",
+		type = 1,
 		name_2 = "Fitness Work",
 		id = 1107,
 		group_id = 7,
-		level = 1,
+		name = "Fitness Work Lv. 1",
+		result_node = 20013,
 		cost = {
 			{
 				2,
@@ -464,17 +464,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1108] = {
-		type = 1,
-		name = "Fitness Work Lv. 2",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_7",
-		result_node = 20015,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_square_7",
+		type = 1,
 		name_2 = "Fitness Work",
 		id = 1108,
 		group_id = 7,
-		level = 2,
+		name = "Fitness Work Lv. 2",
+		result_node = 20015,
 		cost = {
 			{
 				2,
@@ -521,17 +521,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1109] = {
-		type = 1,
-		name = "Fitness Work Max Lv.",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_7",
-		result_node = 20017,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_square_7",
+		type = 1,
 		name_2 = "Fitness Work",
 		id = 1109,
 		group_id = 7,
-		level = 3,
+		name = "Fitness Work Max Lv.",
+		result_node = 20017,
 		cost = {
 			{
 				2,
@@ -559,17 +559,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1110] = {
-		type = 1,
-		name = "Dexterity Work Lv. 1",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_8",
-		result_node = 20019,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_8",
+		type = 1,
 		name_2 = "Dexterity Work",
 		id = 1110,
 		group_id = 8,
-		level = 1,
+		name = "Dexterity Work Lv. 1",
+		result_node = 20019,
 		cost = {
 			{
 				2,
@@ -616,17 +616,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1111] = {
-		type = 1,
-		name = "Dexterity Work Lv. 2",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_8",
-		result_node = 20021,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_square_8",
+		type = 1,
 		name_2 = "Dexterity Work",
 		id = 1111,
 		group_id = 8,
-		level = 2,
+		name = "Dexterity Work Lv. 2",
+		result_node = 20021,
 		cost = {
 			{
 				2,
@@ -673,17 +673,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1112] = {
-		type = 1,
-		name = "Dexterity Work Max Lv.",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_8",
-		result_node = 20023,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_square_8",
+		type = 1,
 		name_2 = "Dexterity Work",
 		id = 1112,
 		group_id = 8,
-		level = 3,
+		name = "Dexterity Work Max Lv.",
+		result_node = 20023,
 		cost = {
 			{
 				2,
@@ -711,17 +711,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1113] = {
-		type = 1,
-		name = "Knowledge Work Lv. 1",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_9",
-		result_node = 20025,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_9",
+		type = 1,
 		name_2 = "Knowledge Work",
 		id = 1113,
 		group_id = 9,
-		level = 1,
+		name = "Knowledge Work Lv. 1",
+		result_node = 20025,
 		cost = {
 			{
 				2,
@@ -768,17 +768,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1114] = {
-		type = 1,
-		name = "Knowledge Work Lv. 2",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_9",
-		result_node = 20027,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_square_9",
+		type = 1,
 		name_2 = "Knowledge Work",
 		id = 1114,
 		group_id = 9,
-		level = 2,
+		name = "Knowledge Work Lv. 2",
+		result_node = 20027,
 		cost = {
 			{
 				2,
@@ -825,17 +825,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1115] = {
-		type = 1,
-		name = "Knowledge Work Max Lv.",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_9",
-		result_node = 20029,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_square_9",
+		type = 1,
 		name_2 = "Knowledge Work",
 		id = 1115,
 		group_id = 9,
-		level = 3,
+		name = "Knowledge Work Max Lv.",
+		result_node = 20029,
 		cost = {
 			{
 				2,
@@ -863,17 +863,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1116] = {
-		type = 1,
-		name = "Sensitivity Work Lv. 1",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_10",
-		result_node = 20031,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_10",
+		type = 1,
 		name_2 = "Sensitivity Work",
 		id = 1116,
 		group_id = 10,
-		level = 1,
+		name = "Sensitivity Work Lv. 1",
+		result_node = 20031,
 		cost = {
 			{
 				2,
@@ -920,17 +920,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1117] = {
-		type = 1,
-		name = "Sensitivity Work Lv. 2",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_10",
-		result_node = 20033,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_square_10",
+		type = 1,
 		name_2 = "Sensitivity Work",
 		id = 1117,
 		group_id = 10,
-		level = 2,
+		name = "Sensitivity Work Lv. 2",
+		result_node = 20033,
 		cost = {
 			{
 				2,
@@ -977,17 +977,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1118] = {
-		type = 1,
-		name = "Sensitivity Work Max Lv.",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_10",
-		result_node = 20035,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_square_10",
+		type = 1,
 		name_2 = "Sensitivity Work",
 		id = 1118,
 		group_id = 10,
-		level = 3,
+		name = "Sensitivity Work Max Lv.",
+		result_node = 20035,
 		cost = {
 			{
 				2,
@@ -1015,17 +1015,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1119] = {
-		type = 2,
-		name = "Cheerful Dance",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_12",
-		result_node = 20037,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_12",
+		type = 2,
 		name_2 = "Cheerful Dance",
 		id = 1119,
 		group_id = 11,
-		level = 1,
+		name = "Cheerful Dance",
+		result_node = 20037,
 		cost = {},
 		level_condition = {},
 		condition_desc = {},
@@ -1039,17 +1039,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1122] = {
-		type = 2,
-		name = "Farmhand",
 		replace_type_show = 1,
 		icon_rectangle = "plan_rectangle_11",
-		result_node = 20039,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_11",
+		type = 2,
 		name_2 = "Farmhand",
 		id = 1122,
 		group_id = 12,
-		level = 1,
+		name = "Farmhand",
+		result_node = 20039,
 		cost = {},
 		level_condition = {},
 		condition_desc = {},
@@ -1063,17 +1063,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[3001] = {
-		type = 1,
-		name = "Walk",
 		replace_type_show = 2,
 		icon_rectangle = "plan_rectangle_15",
-		result_node = 20501,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_15",
+		type = 1,
 		name_2 = "Walk",
 		id = 3001,
 		group_id = 30,
-		level = 1,
+		name = "Walk",
+		result_node = 20501,
 		cost = {},
 		level_condition = {},
 		condition_desc = {},
@@ -1087,17 +1087,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[3002] = {
-		type = 1,
-		name = "Walk",
 		replace_type_show = 2,
 		icon_rectangle = "plan_rectangle_15",
-		result_node = 20503,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_square_15",
+		type = 1,
 		name_2 = "Walk",
 		id = 3002,
 		group_id = 30,
-		level = 2,
+		name = "Walk",
+		result_node = 20503,
 		cost = {},
 		level_condition = {},
 		condition_desc = {},
@@ -1111,17 +1111,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[3003] = {
-		type = 1,
-		name = "Walk",
 		replace_type_show = 2,
 		icon_rectangle = "plan_rectangle_15",
-		result_node = 20505,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_square_15",
+		type = 1,
 		name_2 = "Walk",
 		id = 3003,
 		group_id = 30,
-		level = 3,
+		name = "Walk",
+		result_node = 20505,
 		cost = {},
 		level_condition = {},
 		condition_desc = {},
@@ -1135,17 +1135,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[3107] = {
-		type = 1,
-		name = "Fitness Work Lv. 1",
 		replace_type_show = 3,
 		icon_rectangle = "plan_rectangle_7",
-		result_node = 20513,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_7",
+		type = 1,
 		name_2 = "Fitness Work",
 		id = 3107,
 		group_id = 15,
-		level = 1,
+		name = "Fitness Work Lv. 1",
+		result_node = 20513,
 		cost = {
 			{
 				2,
@@ -1170,17 +1170,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[3108] = {
-		type = 1,
-		name = "Fitness Work Lv. 2",
 		replace_type_show = 3,
 		icon_rectangle = "plan_rectangle_7",
-		result_node = 20515,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_square_7",
+		type = 1,
 		name_2 = "Fitness Work",
 		id = 3108,
 		group_id = 15,
-		level = 2,
+		name = "Fitness Work Lv. 2",
+		result_node = 20515,
 		cost = {
 			{
 				2,
@@ -1205,17 +1205,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[3109] = {
-		type = 1,
-		name = "Fitness Work Max Lv.",
 		replace_type_show = 3,
 		icon_rectangle = "plan_rectangle_7",
-		result_node = 20517,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_square_7",
+		type = 1,
 		name_2 = "Fitness Work",
 		id = 3109,
 		group_id = 15,
-		level = 3,
+		name = "Fitness Work Max Lv.",
+		result_node = 20517,
 		cost = {
 			{
 				2,
@@ -1240,17 +1240,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[3110] = {
-		type = 1,
-		name = "Dexterity Work Lv. 1",
 		replace_type_show = 3,
 		icon_rectangle = "plan_rectangle_8",
-		result_node = 20519,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_8",
+		type = 1,
 		name_2 = "Dexterity Work",
 		id = 3110,
 		group_id = 16,
-		level = 1,
+		name = "Dexterity Work Lv. 1",
+		result_node = 20519,
 		cost = {
 			{
 				2,
@@ -1275,17 +1275,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[3111] = {
-		type = 1,
-		name = "Dexterity Work Lv. 2",
 		replace_type_show = 3,
 		icon_rectangle = "plan_rectangle_8",
-		result_node = 20521,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_square_8",
+		type = 1,
 		name_2 = "Dexterity Work",
 		id = 3111,
 		group_id = 16,
-		level = 2,
+		name = "Dexterity Work Lv. 2",
+		result_node = 20521,
 		cost = {
 			{
 				2,
@@ -1310,17 +1310,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[3112] = {
-		type = 1,
-		name = "Dexterity Work Max Lv.",
 		replace_type_show = 3,
 		icon_rectangle = "plan_rectangle_8",
-		result_node = 20523,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_square_8",
+		type = 1,
 		name_2 = "Dexterity Work",
 		id = 3112,
 		group_id = 16,
-		level = 3,
+		name = "Dexterity Work Max Lv.",
+		result_node = 20523,
 		cost = {
 			{
 				2,
@@ -1345,17 +1345,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[3113] = {
-		type = 1,
-		name = "Knowledge Work Lv. 1",
 		replace_type_show = 3,
 		icon_rectangle = "plan_rectangle_9",
-		result_node = 20525,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_9",
+		type = 1,
 		name_2 = "Knowledge Work",
 		id = 3113,
 		group_id = 17,
-		level = 1,
+		name = "Knowledge Work Lv. 1",
+		result_node = 20525,
 		cost = {
 			{
 				2,
@@ -1380,17 +1380,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[3114] = {
-		type = 1,
-		name = "Knowledge Work Lv. 2",
 		replace_type_show = 3,
 		icon_rectangle = "plan_rectangle_9",
-		result_node = 20527,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_square_9",
+		type = 1,
 		name_2 = "Knowledge Work",
 		id = 3114,
 		group_id = 17,
-		level = 2,
+		name = "Knowledge Work Lv. 2",
+		result_node = 20527,
 		cost = {
 			{
 				2,
@@ -1415,17 +1415,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[3115] = {
-		type = 1,
-		name = "Knowledge Work Max Lv.",
 		replace_type_show = 3,
 		icon_rectangle = "plan_rectangle_9",
-		result_node = 20529,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_square_9",
+		type = 1,
 		name_2 = "Knowledge Work",
 		id = 3115,
 		group_id = 17,
-		level = 3,
+		name = "Knowledge Work Max Lv.",
+		result_node = 20529,
 		cost = {
 			{
 				2,
@@ -1450,17 +1450,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[3116] = {
-		type = 1,
-		name = "Sensitivity Work Lv. 1",
 		replace_type_show = 3,
 		icon_rectangle = "plan_rectangle_10",
-		result_node = 20531,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_square_10",
+		type = 1,
 		name_2 = "Sensitivity Work",
 		id = 3116,
 		group_id = 18,
-		level = 1,
+		name = "Sensitivity Work Lv. 1",
+		result_node = 20531,
 		cost = {
 			{
 				2,
@@ -1485,17 +1485,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[3117] = {
-		type = 1,
-		name = "Sensitivity Work Lv. 2",
 		replace_type_show = 3,
 		icon_rectangle = "plan_rectangle_10",
-		result_node = 20533,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_square_10",
+		type = 1,
 		name_2 = "Sensitivity Work",
 		id = 3117,
 		group_id = 18,
-		level = 2,
+		name = "Sensitivity Work Lv. 2",
+		result_node = 20533,
 		cost = {
 			{
 				2,
@@ -1520,17 +1520,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[3118] = {
-		type = 1,
-		name = "Sensitivity Work Max Lv.",
 		replace_type_show = 3,
 		icon_rectangle = "plan_rectangle_10",
-		result_node = 20535,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_square_10",
+		type = 1,
 		name_2 = "Sensitivity Work",
 		id = 3118,
 		group_id = 18,
-		level = 3,
+		name = "Sensitivity Work Max Lv.",
+		result_node = 20535,
 		cost = {
 			{
 				2,
@@ -1555,17 +1555,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1201] = {
-		type = 1,
-		name = "Play Ballgame",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_1",
-		result_node = 3700001,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_1",
+		type = 1,
 		name_2 = "Play Ballgame",
 		id = 1201,
 		group_id = 101,
-		level = 1,
+		name = "Play Ballgame",
+		result_node = 3700001,
 		cost = {
 			{
 				2,
@@ -1590,17 +1590,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1202] = {
-		type = 1,
-		name = "Play with Wooden Blocks",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_2",
-		result_node = 3700003,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_2",
+		type = 1,
 		name_2 = "Play with Wooden Blocks",
 		id = 1202,
 		group_id = 102,
-		level = 1,
+		name = "Play with Wooden Blocks",
+		result_node = 3700003,
 		cost = {
 			{
 				2,
@@ -1625,17 +1625,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1203] = {
-		type = 1,
-		name = "Read",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_3",
-		result_node = 3700005,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_3",
+		type = 1,
 		name_2 = "Read",
 		id = 1203,
 		group_id = 103,
-		level = 1,
+		name = "Read",
+		result_node = 3700005,
 		cost = {
 			{
 				2,
@@ -1660,17 +1660,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1204] = {
-		type = 1,
-		name = "Have a Think",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_4",
-		result_node = 3700007,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_4",
+		type = 1,
 		name_2 = "Have a Think",
 		id = 1204,
 		group_id = 104,
-		level = 1,
+		name = "Have a Think",
+		result_node = 3700007,
 		cost = {
 			{
 				2,
@@ -1695,17 +1695,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1205] = {
-		type = 2,
-		name = "Dance Practice",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_5",
-		result_node = 3700009,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_5",
+		type = 2,
 		name_2 = "Dance Practice",
 		id = 1205,
 		group_id = 105,
-		level = 1,
+		name = "Dance Practice",
+		result_node = 3700009,
 		cost = {},
 		level_condition = {},
 		condition_desc = {},
@@ -1719,17 +1719,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1206] = {
-		type = 2,
-		name = "Do Housework",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_6",
-		result_node = 3700011,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_6",
+		type = 2,
 		name_2 = "Do Housework",
 		id = 1206,
 		group_id = 106,
-		level = 1,
+		name = "Do Housework",
+		result_node = 3700011,
 		cost = {},
 		level_condition = {},
 		condition_desc = {},
@@ -1743,17 +1743,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1207] = {
-		type = 1,
-		name = "Fitness Work Lv. 1",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_7",
-		result_node = 3700013,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_7",
+		type = 1,
 		name_2 = "Fitness Work",
 		id = 1207,
 		group_id = 107,
-		level = 1,
+		name = "Fitness Work Lv. 1",
+		result_node = 3700013,
 		cost = {
 			{
 				2,
@@ -1800,17 +1800,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1208] = {
-		type = 1,
-		name = "Fitness Work Lv. 2",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_7",
-		result_node = 3700015,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_explorer_square_7",
+		type = 1,
 		name_2 = "Fitness Work",
 		id = 1208,
 		group_id = 107,
-		level = 2,
+		name = "Fitness Work Lv. 2",
+		result_node = 3700015,
 		cost = {
 			{
 				2,
@@ -1857,17 +1857,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1209] = {
-		type = 1,
-		name = "Fitness Work Max Lv.",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_7",
-		result_node = 3700017,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_explorer_square_7",
+		type = 1,
 		name_2 = "Fitness Work",
 		id = 1209,
 		group_id = 107,
-		level = 3,
+		name = "Fitness Work Max Lv.",
+		result_node = 3700017,
 		cost = {
 			{
 				2,
@@ -1895,17 +1895,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1210] = {
-		type = 1,
-		name = "Dexterity Work Lv. 1",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_8",
-		result_node = 3700019,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_8",
+		type = 1,
 		name_2 = "Dexterity Work",
 		id = 1210,
 		group_id = 108,
-		level = 1,
+		name = "Dexterity Work Lv. 1",
+		result_node = 3700019,
 		cost = {
 			{
 				2,
@@ -1952,17 +1952,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1211] = {
-		type = 1,
-		name = "Dexterity Work Lv. 2",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_8",
-		result_node = 3700021,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_explorer_square_8",
+		type = 1,
 		name_2 = "Dexterity Work",
 		id = 1211,
 		group_id = 108,
-		level = 2,
+		name = "Dexterity Work Lv. 2",
+		result_node = 3700021,
 		cost = {
 			{
 				2,
@@ -2009,17 +2009,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1212] = {
-		type = 1,
-		name = "Dexterity Work Max Lv.",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_8",
-		result_node = 3700023,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_explorer_square_8",
+		type = 1,
 		name_2 = "Dexterity Work",
 		id = 1212,
 		group_id = 108,
-		level = 3,
+		name = "Dexterity Work Max Lv.",
+		result_node = 3700023,
 		cost = {
 			{
 				2,
@@ -2047,17 +2047,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1213] = {
-		type = 1,
-		name = "Knowledge Work Lv. 1",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_9",
-		result_node = 3700025,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_9",
+		type = 1,
 		name_2 = "Knowledge Work",
 		id = 1213,
 		group_id = 109,
-		level = 1,
+		name = "Knowledge Work Lv. 1",
+		result_node = 3700025,
 		cost = {
 			{
 				2,
@@ -2104,17 +2104,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1214] = {
-		type = 1,
-		name = "Knowledge Work Lv. 2",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_9",
-		result_node = 3700027,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_explorer_square_9",
+		type = 1,
 		name_2 = "Knowledge Work",
 		id = 1214,
 		group_id = 109,
-		level = 2,
+		name = "Knowledge Work Lv. 2",
+		result_node = 3700027,
 		cost = {
 			{
 				2,
@@ -2161,17 +2161,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1215] = {
-		type = 1,
-		name = "Knowledge Work Max Lv.",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_9",
-		result_node = 3700029,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_explorer_square_9",
+		type = 1,
 		name_2 = "Knowledge Work",
 		id = 1215,
 		group_id = 109,
-		level = 3,
+		name = "Knowledge Work Max Lv.",
+		result_node = 3700029,
 		cost = {
 			{
 				2,
@@ -2199,17 +2199,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1216] = {
-		type = 1,
-		name = "Sensitivity Work Lv. 1",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_10",
-		result_node = 3700031,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_10",
+		type = 1,
 		name_2 = "Sensitivity Work",
 		id = 1216,
 		group_id = 110,
-		level = 1,
+		name = "Sensitivity Work Lv. 1",
+		result_node = 3700031,
 		cost = {
 			{
 				2,
@@ -2256,17 +2256,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1217] = {
-		type = 1,
-		name = "Sensitivity Work Lv. 2",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_10",
-		result_node = 3700033,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_explorer_square_10",
+		type = 1,
 		name_2 = "Sensitivity Work",
 		id = 1217,
 		group_id = 110,
-		level = 2,
+		name = "Sensitivity Work Lv. 2",
+		result_node = 3700033,
 		cost = {
 			{
 				2,
@@ -2313,17 +2313,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1218] = {
-		type = 1,
-		name = "Sensitivity Work Max Lv.",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_10",
-		result_node = 3700035,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_explorer_square_10",
+		type = 1,
 		name_2 = "Sensitivity Work",
 		id = 1218,
 		group_id = 110,
-		level = 3,
+		name = "Sensitivity Work Max Lv.",
+		result_node = 3700035,
 		cost = {
 			{
 				2,
@@ -2351,17 +2351,17 @@ pg.base.child2_plan = {}
 		}
 	}
 	pg.base.child2_plan[1219] = {
-		type = 2,
-		name = "Cheerful Dance",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_12",
-		result_node = 3700037,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_12",
+		type = 2,
 		name_2 = "Cheerful Dance",
 		id = 1219,
 		group_id = 111,
-		level = 1,
+		name = "Cheerful Dance",
+		result_node = 3700037,
 		cost = {},
 		level_condition = {},
 		condition_desc = {},
@@ -2375,17 +2375,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1222] = {
-		type = 2,
-		name = "Farmhand",
 		replace_type_show = 1,
 		icon_rectangle = "plan_explorer_rectangle_11",
-		result_node = 3700039,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_11",
+		type = 2,
 		name_2 = "Farmhand",
 		id = 1222,
 		group_id = 112,
-		level = 1,
+		name = "Farmhand",
+		result_node = 3700039,
 		cost = {},
 		level_condition = {},
 		condition_desc = {},
@@ -2399,17 +2399,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1223] = {
-		type = 1,
-		name = "Free Exploration",
 		replace_type_show = 2,
 		icon_rectangle = "plan_explorer_rectangle_15",
-		result_node = 3700501,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_15",
+		type = 1,
 		name_2 = "Free Exploration",
 		id = 1223,
 		group_id = 130,
-		level = 1,
+		name = "Free Exploration",
+		result_node = 3700501,
 		cost = {},
 		level_condition = {},
 		condition_desc = {},
@@ -2423,17 +2423,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1224] = {
-		type = 1,
-		name = "Free Exploration",
 		replace_type_show = 2,
 		icon_rectangle = "plan_explorer_rectangle_15",
-		result_node = 3700503,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_explorer_square_15",
+		type = 1,
 		name_2 = "Free Exploration",
 		id = 1224,
 		group_id = 130,
-		level = 2,
+		name = "Free Exploration",
+		result_node = 3700503,
 		cost = {},
 		level_condition = {},
 		condition_desc = {},
@@ -2447,17 +2447,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1225] = {
-		type = 1,
-		name = "Free Exploration",
 		replace_type_show = 2,
 		icon_rectangle = "plan_explorer_rectangle_15",
-		result_node = 3700505,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_explorer_square_15",
+		type = 1,
 		name_2 = "Free Exploration",
 		id = 1225,
 		group_id = 130,
-		level = 3,
+		name = "Free Exploration",
+		result_node = 3700505,
 		cost = {},
 		level_condition = {},
 		condition_desc = {},
@@ -2471,17 +2471,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1226] = {
-		type = 1,
-		name = "Fitness Work Lv. 1",
 		replace_type_show = 3,
 		icon_rectangle = "plan_explorer_rectangle_7",
-		result_node = 3700513,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_7",
+		type = 1,
 		name_2 = "Fitness Work",
 		id = 1226,
 		group_id = 115,
-		level = 1,
+		name = "Fitness Work Lv. 1",
+		result_node = 3700513,
 		cost = {
 			{
 				2,
@@ -2506,17 +2506,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1227] = {
-		type = 1,
-		name = "Fitness Work Lv. 2",
 		replace_type_show = 3,
 		icon_rectangle = "plan_explorer_rectangle_7",
-		result_node = 3700515,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_explorer_square_7",
+		type = 1,
 		name_2 = "Fitness Work",
 		id = 1227,
 		group_id = 115,
-		level = 2,
+		name = "Fitness Work Lv. 2",
+		result_node = 3700515,
 		cost = {
 			{
 				2,
@@ -2541,17 +2541,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1228] = {
-		type = 1,
-		name = "Fitness Work Max Lv.",
 		replace_type_show = 3,
 		icon_rectangle = "plan_explorer_rectangle_7",
-		result_node = 3700517,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_explorer_square_7",
+		type = 1,
 		name_2 = "Fitness Work",
 		id = 1228,
 		group_id = 115,
-		level = 3,
+		name = "Fitness Work Max Lv.",
+		result_node = 3700517,
 		cost = {
 			{
 				2,
@@ -2576,17 +2576,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1229] = {
-		type = 1,
-		name = "Dexterity Work Lv. 1",
 		replace_type_show = 3,
 		icon_rectangle = "plan_explorer_rectangle_8",
-		result_node = 3700519,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_8",
+		type = 1,
 		name_2 = "Dexterity Work",
 		id = 1229,
 		group_id = 116,
-		level = 1,
+		name = "Dexterity Work Lv. 1",
+		result_node = 3700519,
 		cost = {
 			{
 				2,
@@ -2611,17 +2611,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1230] = {
-		type = 1,
-		name = "Dexterity Work Lv. 2",
 		replace_type_show = 3,
 		icon_rectangle = "plan_explorer_rectangle_8",
-		result_node = 3700521,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_explorer_square_8",
+		type = 1,
 		name_2 = "Dexterity Work",
 		id = 1230,
 		group_id = 116,
-		level = 2,
+		name = "Dexterity Work Lv. 2",
+		result_node = 3700521,
 		cost = {
 			{
 				2,
@@ -2646,17 +2646,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1231] = {
-		type = 1,
-		name = "Dexterity Work Max Lv.",
 		replace_type_show = 3,
 		icon_rectangle = "plan_explorer_rectangle_8",
-		result_node = 3700523,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_explorer_square_8",
+		type = 1,
 		name_2 = "Dexterity Work",
 		id = 1231,
 		group_id = 116,
-		level = 3,
+		name = "Dexterity Work Max Lv.",
+		result_node = 3700523,
 		cost = {
 			{
 				2,
@@ -2681,17 +2681,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1232] = {
-		type = 1,
-		name = "Knowledge Work Lv. 1",
 		replace_type_show = 3,
 		icon_rectangle = "plan_explorer_rectangle_9",
-		result_node = 3700525,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_9",
+		type = 1,
 		name_2 = "Knowledge Work",
 		id = 1232,
 		group_id = 117,
-		level = 1,
+		name = "Knowledge Work Lv. 1",
+		result_node = 3700525,
 		cost = {
 			{
 				2,
@@ -2716,17 +2716,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1233] = {
-		type = 1,
-		name = "Knowledge Work Lv. 2",
 		replace_type_show = 3,
 		icon_rectangle = "plan_explorer_rectangle_9",
-		result_node = 3700527,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_explorer_square_9",
+		type = 1,
 		name_2 = "Knowledge Work",
 		id = 1233,
 		group_id = 117,
-		level = 2,
+		name = "Knowledge Work Lv. 2",
+		result_node = 3700527,
 		cost = {
 			{
 				2,
@@ -2751,17 +2751,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1234] = {
-		type = 1,
-		name = "Knowledge Work Max Lv.",
 		replace_type_show = 3,
 		icon_rectangle = "plan_explorer_rectangle_9",
-		result_node = 3700529,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_explorer_square_9",
+		type = 1,
 		name_2 = "Knowledge Work",
 		id = 1234,
 		group_id = 117,
-		level = 3,
+		name = "Knowledge Work Max Lv.",
+		result_node = 3700529,
 		cost = {
 			{
 				2,
@@ -2786,17 +2786,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1235] = {
-		type = 1,
-		name = "Sensitivity Work Lv. 1",
 		replace_type_show = 3,
 		icon_rectangle = "plan_explorer_rectangle_10",
-		result_node = 3700531,
+		level = 1,
 		is_show = 1,
 		icon_square = "plan_explorer_square_10",
+		type = 1,
 		name_2 = "Sensitivity Work",
 		id = 1235,
 		group_id = 118,
-		level = 1,
+		name = "Sensitivity Work Lv. 1",
+		result_node = 3700531,
 		cost = {
 			{
 				2,
@@ -2821,17 +2821,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1236] = {
-		type = 1,
-		name = "Sensitivity Work Lv. 2",
 		replace_type_show = 3,
 		icon_rectangle = "plan_explorer_rectangle_10",
-		result_node = 3700533,
+		level = 2,
 		is_show = 1,
 		icon_square = "plan_explorer_square_10",
+		type = 1,
 		name_2 = "Sensitivity Work",
 		id = 1236,
 		group_id = 118,
-		level = 2,
+		name = "Sensitivity Work Lv. 2",
+		result_node = 3700533,
 		cost = {
 			{
 				2,
@@ -2856,17 +2856,17 @@ pg.base.child2_plan = {}
 		replace_type = {}
 	}
 	pg.base.child2_plan[1237] = {
-		type = 1,
-		name = "Sensitivity Work Max Lv.",
 		replace_type_show = 3,
 		icon_rectangle = "plan_explorer_rectangle_10",
-		result_node = 3700535,
+		level = 3,
 		is_show = 1,
 		icon_square = "plan_explorer_square_10",
+		type = 1,
 		name_2 = "Sensitivity Work",
 		id = 1237,
 		group_id = 118,
-		level = 3,
+		name = "Sensitivity Work Max Lv.",
+		result_node = 3700535,
 		cost = {
 			{
 				2,

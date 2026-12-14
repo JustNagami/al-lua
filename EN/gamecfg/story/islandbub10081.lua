@@ -10,10 +10,10 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
-			characterId = 100800,
-			animation = "note",
+			say = "The restocking order needs to be processed urgently.",
 			hideType = 2,
-			say = "The restocking order needs to be processed urgently."
+			characterId = 100800,
+			animation = "note"
 		}
 	}
 }

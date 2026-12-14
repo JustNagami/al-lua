@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Evening comes, and the lights around port turn on. After reviewing my last batch of paperwork, I finally catch a breather and skim the surveys again.",
+			bgName = "bg_story_task_2",
 			bgm = "story-richang-10",
+			say = "Evening comes, and the lights around port turn on. After reviewing my last batch of paperwork, I finally catch a breather and skim the surveys again.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "One with pink text pops out at me.",
@@ -62,11 +62,11 @@ return {
 		{
 			portrait = 499100,
 			side = 2,
-			nameColor = "#A9F548FF",
+			actorName = "Mecklenburg",
 			dir = 1,
 			blackBg = true,
 			bgm = "story-dazy-style",
-			actorName = "Mecklenburg",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "To the Nachthexe, the concept of a vacation is but the whispers of mere mortals!",
 			typewriter = {
@@ -74,8 +74,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -85,11 +85,11 @@ return {
 		{
 			expression = 8,
 			side = 2,
+			nameColor = "#A9F548FF",
 			portrait = 499100,
-			actorName = "Mecklenburg",
 			dir = 1,
 			blackBg = true,
-			nameColor = "#A9F548FF",
+			actorName = "Mecklenburg",
 			hidePaintObj = true,
 			say = "What I require is a party that will rip through the silent night! A ball! The ultimate banquet!",
 			typewriter = {
@@ -100,11 +100,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			nameColor = "#A9F548FF",
 			portrait = 499100,
-			actorName = "Mecklenburg",
 			dir = 1,
 			blackBg = true,
-			nameColor = "#A9F548FF",
+			actorName = "Mecklenburg",
 			hidePaintObj = true,
 			say = "Let electric guitars roar, drumbeats shake the earth, and the Nachthexe's melody of might and revelry echo through all of Luxury Bay!",
 			typewriter = {
@@ -116,18 +116,18 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A party, a ball... Entertainment...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "I lean back into my chair and mentally sift through the list of suggestions I've received over these few days.",
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "The coolness of ice cream, fragrance of fine wine, joy of shopping, revelry of a party... Various images and sensations swirl into a picture of one vacation.",
@@ -198,9 +198,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			bgName = "bg_story_task_2",
 			paintingNoise = true,
-			dir = 1,
 			actor = 601090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -210,17 +210,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "BANG!",
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Once again, the door to my office is thrown open. Z52 rushes in with anxiety written all over her face.",
@@ -383,10 +383,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Neither one! That's not it – I realized something important!",
 			typewriter = {
 				speed = 0.05,
@@ -394,8 +394,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "With utter sincerity in her eyes, she grasps my hands tightly.",
@@ -408,10 +408,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "All those times I had to turn back weren't because of bad navigation OR hunger!",
 			typewriter = {
 				speed = 0.05,
@@ -422,10 +422,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It was because my most important treasure is still waiting at port!",
 			typewriter = {
 				speed = 0.05,
@@ -449,10 +449,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah! I mean you, Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -460,8 +460,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Z52 gazes at me with a beaming smile.",
@@ -474,10 +474,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's go together, Commander! We're setting off for Luxury Bay, you and me!",
 			typewriter = {
 				speed = 0.05,
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "I'm deeply touched by the clear excitement in her eyes, but I take her by the shoulder and hold her in place she can drag me off.",
@@ -496,8 +496,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "The flight carrying everyone to Luxury Bay leaves in less than twenty-four hours.",

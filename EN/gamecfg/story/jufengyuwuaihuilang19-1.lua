@@ -6,9 +6,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_525",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			bgName = "star_level_bg_525",
 			actorScale = 0.6,
 			bgm = "theme-fogsea",
 			actor = 9600010,
@@ -19,9 +19,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					number = 3
@@ -56,8 +56,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0.65,
 					dur = 0.1,
 					number = 3
@@ -73,8 +73,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 1.3,
 					dur = 0.1,
 					number = 3
@@ -82,9 +82,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
+			side = 2,
 			say = "When I wake up, I see Royal Fortune rushing in.",
 			typewriter = {
 				speed = 0.05,
@@ -196,17 +196,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -218,8 +218,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
 			say = "As soon as I step onto the deck, I'm overwhelmed by the scene before me.",
 			typewriter = {
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
 			say = "In the distance, a girl carried by two sea serpents sizes us up coldly.",
 			typewriter = {
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
 			say = "Meanwhile, the shipgirls have taken up a combat formation around The Great Royal Fortune.",
 			typewriter = {
@@ -248,8 +248,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
 			say = "Selimiye holds the rear, Queen Anne's Revenge stands at the center, and Riyala Bey and Járnbarðinn have taken the vanguard.",
 			typewriter = {
@@ -258,8 +258,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Ormrinn Langi",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg3",
 			factiontag = "Echo of the Deep",
 			dir = 1,
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Ormrinn Langi",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg3",
 			factiontag = "Echo of the Deep",
 			dir = 1,
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Ormrinn Langi",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg3",
 			factiontag = "Echo of the Deep",
 			dir = 1,
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Ormrinn Langi",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg3",
 			factiontag = "Echo of the Deep",
 			dir = 1,
@@ -324,8 +324,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
 			say = "She waves her hand, prompting one serpent to launch an attack on Riyala Bey.",
 			typewriter = {
@@ -334,11 +334,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
-			say = "KABOOOOM!",
 			soundeffect = "event:/battle/boom2",
+			say = "KABOOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -386,9 +386,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "Nebula Guardian",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			actor = 9600180,
 			nameColor = "#A9F548FF",
 			say = "Not happening!",
@@ -397,17 +397,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -420,8 +420,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "Having sustained a heavy blow, the serpent's tail recoiled back into the water.",
 			typewriter = {
@@ -470,8 +470,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "Rather than simply hiding behind everybody, Selimiye is holding a glowing crystal ball and chanting to it.",
 			typewriter = {
@@ -480,8 +480,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "Seemingly as a result, the fog around has all but cleared.",
 			typewriter = {
@@ -546,14 +546,14 @@ return {
 			}
 		},
 		{
-			actor = 9600200,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Echo of the Deep",
 			dir = 1,
+			fontsize = 24,
+			actor = 9600200,
 			nameColor = "#FF9B93",
 			say = "Oh... I suppose that may be true.",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -593,11 +593,11 @@ return {
 			}
 		},
 		{
-			actor = 9600200,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Echo of the Deep",
 			dir = 1,
+			actor = 9600200,
 			nameColor = "#FF9B93",
 			say = "If you want to complain, then go ask the one who did it.",
 			typewriter = {
@@ -651,11 +651,11 @@ return {
 			}
 		},
 		{
-			actor = 9600200,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Echo of the Deep",
 			dir = 1,
+			actor = 9600200,
 			nameColor = "#FF9B93",
 			say = "I'm fed up. Either leave or get ready for a fight!",
 			typewriter = {
@@ -717,8 +717,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "The two serpents assume an offensive stance again as the white-haired girl readies her weapon.",
 			typewriter = {

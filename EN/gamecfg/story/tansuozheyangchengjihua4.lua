@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_108",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "It's night at the amusement park. The merry-go-round glows with a magical light.",
+			bgName = "star_level_bg_108",
 			bgm = "qe-ova-2",
+			say = "It's night at the amusement park. The merry-go-round glows with a magical light.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_108",
 			hidePaintObj = true,
 			say = "At the edge of that light, Lora stands and looks up, dazzled by the twinkling scene before her.",
@@ -56,10 +56,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_108",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Maybe... a little...",
 			typewriter = {
@@ -71,10 +71,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_108",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "But... I'm scared to do it... all alone...",
 			typewriter = {
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_108",
 			hidePaintObj = true,
 			say = "Her voice turns quieter with each word. She folds her fingers anxiously, yet her gaze is fixated on the beautiful wooden horses moving up and down.",
@@ -110,10 +110,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "star_level_bg_108",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "...Okay!",
 			typewriter = {
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg36",
 			mode = 1,
+			bgName = "bg_project_explorer_cg36",
 			sequence = {
 				{
 					"",
@@ -131,17 +131,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			say = "As a light waltz plays in the background, Lora mounts the white horse next to me, and then we set off, riding \"side by side.\"",
@@ -160,8 +160,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			say = "Carefully, she squeezes the handrail and occasionally takes a glance at me. A glimmer of subdued excitement shines in her eyes.",
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -207,8 +207,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			say = "Without a hint of hesitation, I take hold of her extended little hand.",
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			say = "She happily shakes the hand of mine that is holding hers with a relieved look, like that of a small animal having found an owner to rely on.",
@@ -266,27 +266,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_108",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_108",
 			say = "The music finally stops, and the wooden horses slowly come to a halt. Lora lets go of my hand, an expression of slight reluctance on her face.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -297,10 +297,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_108",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "{tb}... N-next time, I wanna ride this glowy merry-go-round again while you hold my hand!",
 			typewriter = {

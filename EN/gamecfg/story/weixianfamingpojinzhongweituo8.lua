@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 205010,
-			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Hmm? So this is the invention meant to enhance my royal charisma?",
 			bgm = "story-richang-rosy-short",
+			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Hmm? So this is the invention meant to enhance my royal charisma?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -38,10 +38,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yep! It's my newly completed More-y Glory Aura Booster~",
 			typewriter = {
 				speed = 0.05,
@@ -52,10 +52,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wear this, and you'll glow all the time as proof of your majesty!",
 			typewriter = {
 				speed = 0.05,
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "When she puts the More-y Glory Aura Booster on her head, soft light surrounds her.",
@@ -126,27 +126,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task_2",
 			say = "That night, Lala and I are arranging our list of requests as of late.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -170,10 +170,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm fine~! This is giving me lots of interesting data, and it's still not dark outside...",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait, what? It's REALLY late. Why is it not dark yet?",
 			typewriter = {
 				speed = 0.05,
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "The door to my office is thrown open. A humanoid avatar of pure light enters.",
@@ -209,10 +209,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Aaack! Too bright!",
 			typewriter = {
 				speed = 0.05,
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "It took a while to get our little queen to give up on her noble ideal of \"letting the port bathe in the queen's light, day or night.\"",
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "After we'd adjusted the More-y Glory Aura Booster to a more appropriate brightness level, the sun had finally set on the port once more.",

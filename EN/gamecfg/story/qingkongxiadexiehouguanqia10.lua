@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
+			bgm = "danmachi-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hestia and Ryu continued their exploration of the Virtual Tower.",
-			bgm = "danmachi-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -21,17 +21,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -42,11 +42,11 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "Miss Elf, looks like there are monsters guarding the building up ahead.",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -57,13 +57,13 @@ return {
 			}
 		},
 		{
-			actor = 900528,
+			say = "You think there could be food and supplies inside it, maybe?",
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900528,
 			nameColor = "#A9F548FF",
-			say = "You think there could be food and supplies inside it, maybe?",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -90,10 +90,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900529,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This group is about as numerous as the last, so please stay here and wait.",
 			typewriter = {
 				speed = 0.05,
@@ -104,11 +104,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "Will do. Watch yourself in there!",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -119,28 +119,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -190,10 +190,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900529,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That should be all of them.",
 			typewriter = {
 				speed = 0.05,
@@ -201,31 +201,13 @@ return {
 			}
 		},
 		{
-			actor = 900528,
-			side = 2,
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			say = "Whoa! Impressive as always! Way to go.",
-			actorPosition = {
-				x = -200,
-				y = 0
-			},
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
-			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900528,
-			say = "Yep, this looks like a warehouse alright. Gold, treasure, and all kinds of weapons.",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -239,10 +221,28 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			say = "Yep, this looks like a warehouse alright. Gold, treasure, and all kinds of weapons.",
 			dir = 1,
+			actor = 900528,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			actorPosition = {
+				x = -200,
+				y = 0
+			},
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			expression = 1,
+			side = 2,
+			bgName = "star_level_bg_650",
+			dir = 1,
 			actor = 900529,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Weapons the likes of which I've never seen, at that. I'll see if there's anything we can use.",
 			typewriter = {
 				speed = 0.05,
@@ -253,11 +253,11 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "You do that. I'll take the gold and– Huh? What's this?",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -268,14 +268,14 @@ return {
 			}
 		},
 		{
-			actor = 403090,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "If I'm not mistaken, the last thing you see in the video is a pair of riggings!",
 			bgm = "danmachi-az-story",
+			actor = 403090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "If I'm not mistaken, the last thing you see in the video is a pair of riggings!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -287,17 +287,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -321,10 +321,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "On the topic of riggings, is that dragon next to you a rigging as well?",
 			typewriter = {
 				speed = 0.05,
@@ -335,10 +335,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah! This is Eisen, my semi-biological rigging!",
 			typewriter = {
 				speed = 0.05,
@@ -349,10 +349,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Riggings come in all shapes and sizes... Truly fascinating.",
 			typewriter = {
 				speed = 0.05,

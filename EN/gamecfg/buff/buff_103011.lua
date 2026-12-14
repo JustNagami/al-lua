@@ -14,8 +14,8 @@ return {
 			},
 			arg_list = {
 				group = 103010,
-				attr = "damageRatioByAmmoType_1",
-				number = 0.2
+				number = 0.2,
+				attr = "damageRatioByAmmoType_1"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 			},
 			arg_list = {
 				group = 103010,
-				attr = "damageReduceFromAmmoType_1",
-				number = 0.2
+				number = 0.2,
+				attr = "damageReduceFromAmmoType_1"
 			}
 		}
 	},
@@ -39,8 +39,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageRatioByAmmoType_1",
-					number = 0.1
+					number = 0.1,
+					attr = "damageRatioByAmmoType_1"
 				}
 			},
 			{
@@ -50,34 +50,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageReduceFromAmmoType_1",
-					number = 0.1
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					group = 103010,
-					attr = "damageRatioByAmmoType_1",
-					number = 0.111
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					group = 103010,
-					attr = "damageReduceFromAmmoType_1",
-					number = 0.111
+					number = 0.1,
+					attr = "damageReduceFromAmmoType_1"
 				}
 			}
 		}
@@ -91,8 +65,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageRatioByAmmoType_1",
-					number = 0.122
+					number = 0.111,
+					attr = "damageRatioByAmmoType_1"
 				}
 			},
 			{
@@ -102,8 +76,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageReduceFromAmmoType_1",
-					number = 0.122
+					number = 0.111,
+					attr = "damageReduceFromAmmoType_1"
 				}
 			}
 		}
@@ -117,8 +91,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageRatioByAmmoType_1",
-					number = 0.133
+					number = 0.122,
+					attr = "damageRatioByAmmoType_1"
 				}
 			},
 			{
@@ -128,8 +102,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageReduceFromAmmoType_1",
-					number = 0.133
+					number = 0.122,
+					attr = "damageReduceFromAmmoType_1"
 				}
 			}
 		}
@@ -143,8 +117,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageRatioByAmmoType_1",
-					number = 0.144
+					number = 0.133,
+					attr = "damageRatioByAmmoType_1"
 				}
 			},
 			{
@@ -154,8 +128,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageReduceFromAmmoType_1",
-					number = 0.144
+					number = 0.133,
+					attr = "damageReduceFromAmmoType_1"
 				}
 			}
 		}
@@ -169,8 +143,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageRatioByAmmoType_1",
-					number = 0.155
+					number = 0.144,
+					attr = "damageRatioByAmmoType_1"
 				}
 			},
 			{
@@ -180,8 +154,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageReduceFromAmmoType_1",
-					number = 0.155
+					number = 0.144,
+					attr = "damageReduceFromAmmoType_1"
 				}
 			}
 		}
@@ -195,8 +169,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageRatioByAmmoType_1",
-					number = 0.166
+					number = 0.155,
+					attr = "damageRatioByAmmoType_1"
 				}
 			},
 			{
@@ -206,8 +180,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageReduceFromAmmoType_1",
-					number = 0.166
+					number = 0.155,
+					attr = "damageReduceFromAmmoType_1"
 				}
 			}
 		}
@@ -221,8 +195,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageRatioByAmmoType_1",
-					number = 0.177
+					number = 0.166,
+					attr = "damageRatioByAmmoType_1"
 				}
 			},
 			{
@@ -232,8 +206,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageReduceFromAmmoType_1",
-					number = 0.177
+					number = 0.166,
+					attr = "damageReduceFromAmmoType_1"
 				}
 			}
 		}
@@ -247,8 +221,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageRatioByAmmoType_1",
-					number = 0.188
+					number = 0.177,
+					attr = "damageRatioByAmmoType_1"
 				}
 			},
 			{
@@ -258,8 +232,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageReduceFromAmmoType_1",
-					number = 0.188
+					number = 0.177,
+					attr = "damageReduceFromAmmoType_1"
 				}
 			}
 		}
@@ -273,8 +247,8 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageRatioByAmmoType_1",
-					number = 0.2
+					number = 0.188,
+					attr = "damageRatioByAmmoType_1"
 				}
 			},
 			{
@@ -284,20 +258,46 @@ return {
 				},
 				arg_list = {
 					group = 103010,
-					attr = "damageReduceFromAmmoType_1",
-					number = 0.2
+					number = 0.188,
+					attr = "damageReduceFromAmmoType_1"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					group = 103010,
+					number = 0.2,
+					attr = "damageRatioByAmmoType_1"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					group = 103010,
+					number = 0.2,
+					attr = "damageReduceFromAmmoType_1"
+				}
+			}
+		}
+	},
 	name = "四神变幻",
 	init_effect = "",
-	color = "yellow",
+	id = 103011,
+	time = 0,
 	picture = "",
 	desc = "通常弹伤害提高",
 	stack = 1,
-	id = 103011,
+	color = "yellow",
 	icon = 103010,
 	last_effect = ""
 }

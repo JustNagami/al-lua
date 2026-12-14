@@ -40,8 +40,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 151293,
-				target = "TargetSelf",
-				time = 10
+				time = 10,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -50,9 +50,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				minTargetNumber = 2,
-				time = 10,
 				skill_id = 151299,
+				time = 10,
+				minTargetNumber = 2,
 				check_target = {
 					"TargetAllHarm"
 				}
@@ -72,12 +72,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151290,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151290,
+	color = "blue",
 	icon = 151290,
 	last_effect = ""
 }

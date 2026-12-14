@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 107020,
-			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Let's commemorate this day worth celebrating!",
 			bgm = "main-christmas",
+			actor = 107020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Let's commemorate this day worth celebrating!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -29,10 +29,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Glasses up! Cheers, everyone!",
 			typewriter = {
 				speed = 0.05,
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "In a holiday house by the beachside, a lively party was taking place.",
@@ -104,10 +104,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This joint operation between several factions exposed several issues we have.",
 			typewriter = {
 				speed = 0.05,
@@ -118,10 +118,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A large part of our victory was owed to the fact that we caught her by surprise. The Sirens are gonna bolster their mainframes' defenses from now on.",
 			typewriter = {
 				speed = 0.05,
@@ -145,10 +145,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Still, let's not focus too much on the war right now! We've got a rare day off to enjoy.",
 			typewriter = {
 				speed = 0.05,
@@ -159,10 +159,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Exactly. We haven't had a get-together like this in ages since we set out on our counteroffensive!",
 			typewriter = {
 				speed = 0.05,
@@ -173,10 +173,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A few years ago, nobody could've imagined things would be going this well for us, and it's all thanks to Helena META!",
 			typewriter = {
 				speed = 0.05,
@@ -199,10 +199,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Heehee. You're all exaggerating.",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do you call our world that because the Sirens have been conducting all kinds of experiments here?",
 			typewriter = {
 				speed = 0.05,
@@ -253,10 +253,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Well... Strictly speaking, not exactly.",
 			typewriter = {
 				speed = 0.05,
@@ -280,10 +280,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You can even infer the contents of their premade plans to a certain degree based on the serial number and management coordinates they assign to a test site.",
 			typewriter = {
 				speed = 0.05,
@@ -346,10 +346,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I don't know yet. It was Tester's mainframe we took out, so it wouldn't record that information.",
 			typewriter = {
 				speed = 0.05,
@@ -386,10 +386,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Sirens must wield power beyond imagination to have turned countless worlds into just test sites.",
 			typewriter = {
 				speed = 0.05,
@@ -426,10 +426,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sigh*... Once this war with the Sirens ends, I need an extended vacation.",
 			typewriter = {
 				speed = 0.05,
@@ -465,10 +465,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee. I'll make the arrangements when that time comes. Let's all go on a globe-spanning journey!",
 			typewriter = {
 				speed = 0.05,
@@ -476,27 +476,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_598",
 			say = "Time flew, and the next thing they knew, the night had grown late.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -504,8 +504,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "Some were content to retire to bed, while others stayed up to keep enjoying the party.",
@@ -515,8 +515,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "Helena, however, did neither of those – she lay on the rooftop terrace, quietly gazing at the stars.",
@@ -555,10 +555,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey, SG... Do you really think there'll come a day when we've beaten the Sirens?",
 			typewriter = {
 				speed = 0.05,
@@ -569,10 +569,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -635,10 +635,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's not like that...",
 			typewriter = {
 				speed = 0.05,
@@ -649,10 +649,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Heehee. I know how you feel.",
 			typewriter = {
 				speed = 0.05,

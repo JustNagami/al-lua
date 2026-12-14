@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_underwater",
+			bgm = "story-richang-7",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "As we slowly descend into the water, sunlight filters through and shines on me and Lung Wu, casting mottled shadows and shimmering specks below.",
-			bgm = "story-richang-7",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "The water's buoyancy gently supports my body, giving me a sense of weightlessness.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "The world around me gradually comes into focus – colorful fish dart by as a magnificent coral reef unfolds before my eyes like a vibrant garden.",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "I hold Lung Wu's hand as we dive deeper, the light surrounding us gradually becoming dimmer, the color of the water around us becoming more muted as well.",
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "The sunhat that had been perched atop the girl's head earlier is slowly drifting away through the water, but she seems too enraptured by the beautiful scenery to notice.",
@@ -115,8 +115,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "While we're talking, I take the opportunity to pop up and grab her hat.",
@@ -265,6 +265,7 @@ return {
 			}
 		},
 		{
+			recallOption = true,
 			side = 2,
 			bgName = "bg_underwater",
 			factiontag = "Underwater Communication",
@@ -272,7 +273,6 @@ return {
 			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			recallOption = true,
 			say = "Well...",
 			typewriter = {
 				speed = 0.05,
@@ -338,8 +338,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -408,8 +408,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -518,8 +518,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -773,8 +773,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "After hearing my words, Lung Wu nods, then turns towards the corals below and waves them goodbye.",
@@ -803,8 +803,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "The colorful corals continue to sway in the gentle current, almost as if waving back.",

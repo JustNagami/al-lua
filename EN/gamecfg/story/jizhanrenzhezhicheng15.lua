@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
-			say = "After the repairs on the armory were complete, we set up numerous traps in important places as a measure against enemy attacks.",
 			bgm = "sk-az-pv2",
+			say = "After the repairs on the armory were complete, we set up numerous traps in important places as a measure against enemy attacks.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			say = "To make sure I don't accidentally trigger them, I went to confirm their placements after they'd been set.",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			say = "Then, just as I was about to leave, I suddenly heard the swish sound of a string being swiftly pulled in a certain room, followed by a startled yelp.",
 			typewriter = {
@@ -57,25 +57,25 @@ return {
 		{
 			actor = 317021,
 			side = 2,
-			bgName = "star_level_bg_517",
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_517",
 			say = "You there! You! Yes, the Good Samaritan!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -99,8 +99,8 @@ return {
 			bgName = "star_level_bg_517",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "The young ninja caught in the string trap dangles left and right, like a suspended pendulum.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -135,8 +135,8 @@ return {
 			bgName = "star_level_bg_517",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Despite being hung upside down, the girl maintains an upbeat attitude.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -285,10 +285,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_517",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 317021,
 			nameColor = "#A9F548FF",
 			say = "Are you one of the Ninja Five?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -322,11 +322,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_517",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 317021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Before I decide whether to accept your surrender or not, I've got a question. What \"something much bigger and sublimer\" were you talking about a minute ago?",
 			typewriter = {
 				speed = 0.05,
@@ -371,11 +371,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_517",
-			actor = 317021,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 317021,
 			nameColor = "#A9F548FF",
 			say = "Her lips curve into a sly smile, and she starts rocking her body in a light rhythm different from just a moment ago.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -7,8 +7,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 100
+				number = 100,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -28,8 +28,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 14932,
+				target = "TargetSelf",
 				countType = 14933
 			}
 		},
@@ -40,8 +40,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 14930,
+				target = "TargetSelf",
 				countType = 14933
 			}
 		}
@@ -55,8 +55,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 100
+					number = 100,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -76,8 +76,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14932,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			},
@@ -88,8 +88,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14930,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			}
@@ -104,8 +104,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 140
+					number = 140,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -125,8 +125,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14932,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			},
@@ -137,8 +137,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14930,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			}
@@ -153,8 +153,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 180
+					number = 180,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -174,8 +174,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14932,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			},
@@ -186,8 +186,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14930,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			}
@@ -202,8 +202,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 220
+					number = 220,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -223,8 +223,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14932,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			},
@@ -235,8 +235,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14930,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			}
@@ -251,8 +251,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 260
+					number = 260,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -272,8 +272,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14932,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			},
@@ -284,8 +284,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14930,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			}
@@ -300,8 +300,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 300
+					number = 300,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -321,8 +321,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14932,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			},
@@ -333,8 +333,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14930,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			}
@@ -349,8 +349,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 350
+					number = 350,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -370,8 +370,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14932,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			},
@@ -382,8 +382,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14930,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			}
@@ -398,8 +398,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 400
+					number = 400,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -419,8 +419,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14932,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			},
@@ -431,8 +431,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14930,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			}
@@ -447,8 +447,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 450
+					number = 450,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -468,8 +468,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14932,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			},
@@ -480,8 +480,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14930,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			}
@@ -496,8 +496,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 500
+					number = 500,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -517,8 +517,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14932,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			},
@@ -529,20 +529,20 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 14930,
+					target = "TargetSelf",
 					countType = 14933
 				}
 			}
 		}
 	},
-	color = "red",
+	id = 14933,
 	name = "炮击提升",
 	time = 0,
 	picture = "",
 	desc = "炮击提高",
 	stack = 4,
-	id = 14933,
+	color = "red",
 	icon = 14933,
 	last_effect = ""
 }

@@ -23,8 +23,8 @@ function var_0_0.OnInit(arg_3_0)
 	onButton(arg_3_0, arg_3_0.applyBtn, function()
 		pg.MsgboxMgr.GetInstance():ShowMsgBox({
 			hideNo = true,
-			limit = 20,
 			yesText = "text_confirm",
+			limit = 20,
 			type = MSGBOX_TYPE_INPUT,
 			placeholder = i18n("guild_request_msg_placeholder"),
 			title = i18n("guild_request_msg_title"),

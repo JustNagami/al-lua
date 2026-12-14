@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -16,9 +16,9 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-seaandsun-soft",
 			sequence = {
 				{
@@ -36,11 +36,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hey, you've not left your cabin since dinnertime.",
@@ -49,17 +49,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "She gives me a sidelong glance while I fill out another mission-related paper.",
@@ -122,11 +122,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You know, I don't think you've had a moment's rest since you got here.",
@@ -224,8 +224,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "CLUNK!",
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "The cabin door opens, and a large pirate hat comes into view as Whydah peeks in.",
@@ -304,11 +304,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Well, uh... It's been acting up for a while now. I've tried to speak to it, but it won't respond.",
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			recallOption = true,
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -413,10 +413,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(It looks undamaged, and I don't smell any fried wires.)",
 			typewriter = {
 				speed = 0.05,
@@ -427,10 +427,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Terminal, boot up!",
 			typewriter = {
 				speed = 0.05,
@@ -438,8 +438,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -509,11 +509,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "Treasure Hunter",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Want me to smack it? Who knows – might fix it!",
@@ -523,8 +523,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "Portsmouth starts twirling the bottle in her hand.",
@@ -549,8 +549,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -559,11 +559,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "Treasure Hunter",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ahahaha! I'm just kiddin'! Don't get so worked up, lass!",
@@ -630,11 +630,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Darn...",
@@ -644,8 +644,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "Whydah hangs her head in low spirits.",
@@ -699,8 +699,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "THUD!",
@@ -724,11 +724,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Whuh?",
@@ -768,28 +768,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_cg3",
+			bgm = "main-seaandsun",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "THUD!",
-			bgm = "main-seaandsun",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -797,8 +797,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg3",
 			hidePaintObj = true,
 			say = "I knock on the desk, and it jumps again.",
@@ -853,8 +853,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg4",
 			hidePaintObj = true,
 			say = "THUNK!",
@@ -863,17 +863,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -881,8 +881,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg4",
 			hidePaintObj = true,
 			say = "Then, the cabinet doors under the desk fly open.",
@@ -892,9 +892,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "Rookie Pirate",
 			dir = 1,
 			actor = 9600110,
@@ -907,9 +907,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "Rookie Pirate",
 			dir = 1,
 			actor = 9600110,
@@ -999,9 +999,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "Rookie Pirate",
 			dir = 1,
 			actor = 9600110,
@@ -1030,9 +1030,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "Rookie Pirate",
 			dir = 1,
 			actor = 9600110,
@@ -1077,9 +1077,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "Rookie Pirate",
 			dir = 1,
 			actor = 9600110,
@@ -1092,9 +1092,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "Rookie Pirate",
 			dir = 1,
 			actor = 9600110,
@@ -1137,9 +1137,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "Rookie Pirate",
 			dir = 1,
 			actor = 9600110,
@@ -1152,9 +1152,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "Rookie Pirate",
 			dir = 1,
 			actor = 9600110,
@@ -1247,9 +1247,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "Rookie Pirate",
 			dir = 1,
 			actor = 9600110,
@@ -1342,9 +1342,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_cg5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Royal Fortune, Whydah, and Portsmouth Adventure all leave the cabin one by one. Only Dolphin remains, sitting under the table.",
 			typewriter = {
@@ -1352,17 +1352,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1380,9 +1380,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg5",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg5",
 			factiontag = "Rookie Pirate",
 			dir = 1,
 			actor = 9600110,
@@ -1395,9 +1395,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg5",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg5",
 			factiontag = "Rookie Pirate",
 			dir = 1,
 			actor = 9600110,
@@ -1425,9 +1425,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg5",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg5",
 			factiontag = "Rookie Pirate",
 			dir = 1,
 			actor = 9600110,

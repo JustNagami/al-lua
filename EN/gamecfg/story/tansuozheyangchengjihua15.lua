@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Lora twirls in front of the mirror, causing her skirt to billow slightly.",
+			bgName = "bg_project_explorer_room2",
 			bgm = "qe-ova-13",
+			say = "Lora twirls in front of the mirror, causing her skirt to billow slightly.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,14 +29,14 @@ return {
 			}
 		},
 		{
-			actor = 3003,
 			nameColor = "#A9F548FF",
-			bgName = "bg_project_explorer_room2",
-			hidePaintObj = true,
-			actorName = "Lora",
 			side = 2,
-			say = "Uniform, check! Hair, check! I'm in perfect condition today!",
+			bgName = "bg_project_explorer_room2",
 			tbActor = true,
+			actor = 3003,
+			actorName = "Lora",
+			hidePaintObj = true,
+			say = "Uniform, check! Hair, check! I'm in perfect condition today!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -46,10 +46,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_project_explorer_room2",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3003,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "{tb}, I'm off to school!",
 			typewriter = {
@@ -61,10 +61,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_project_explorer_room2",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3003,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Huh? It's raining... I'd better throw on my rain boots.",
 			typewriter = {
@@ -89,10 +89,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_project_explorer_room2",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3003,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "I'm not a little kid anymore. I can go on my own!",
 			typewriter = {
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room2",
 			hidePaintObj = true,
 			say = "So she says, but a different idea seems to come to mind. Her eyes suddenly light up.",
@@ -115,10 +115,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_project_explorer_room2",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3003,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Hehe, if you wanna walk me there, then I'd love to take you up on that!",
 			typewriter = {
@@ -143,10 +143,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_project_explorer_room2",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3003,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Yaaay!",
 			typewriter = {
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg4",
 			mode = 1,
+			bgName = "bg_project_explorer_cg4",
 			sequence = {
 				{
 					"",
@@ -164,17 +164,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			say = "Raindrops tap a gentle rhythm onto the umbrella as Lora walks next to me, wearing a yellow raincoat.",
@@ -193,8 +193,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -205,8 +205,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			say = "After a while, she notices that I've lagged behind her, so she stops and offers me her hand.",
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			say = "She takes a step closer, hand still outstretched, as if not willing to take no for an answer.",
@@ -325,8 +325,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			say = "I shake my head in resignation and take her hand.",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			say = "Cold raindrops trickle down her fingers, but her palm is warm. In this moment, our hands interlock without reservation.",
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -371,8 +371,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			say = "Her laughter is like the cheeriest melody amidst the pitter-patter of the rain.",

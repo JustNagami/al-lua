@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "theme-fogsea",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,19 +27,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_598",
 			say = "After a while, Selimiye used her divination to find a calm stretch of sea to surface in.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,11 +47,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Phew! What a getaway.",
@@ -61,11 +61,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Libertypolis",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Just a shame we couldn't get out of this damn fog.",
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "Distorted stars still hang above us, and the fog shows no sign of letting up any time soon.",
@@ -147,10 +147,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Capture the WHAT?",
 			typewriter = {
 				speed = 0.05,
@@ -158,27 +158,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_598",
 			say = "We explain what we heard to everybody.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -229,11 +229,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heheh, fate whispered into my ear...",
@@ -347,11 +347,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Libertypolis",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Oh? I'm surprised somebody else took notice.",
@@ -391,11 +391,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Let's take a bit of a detour together.",

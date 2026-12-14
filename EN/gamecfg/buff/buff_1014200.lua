@@ -6,10 +6,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				target = "TargetSelf",
 				skill_id = 1014200,
+				minWeaponNumber = 1,
 				check_weapon = true,
+				target = "TargetSelf",
 				index = {
 					1
 				},
@@ -25,10 +25,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				target = "TargetSelf",
 				skill_id = 1014200,
+				minWeaponNumber = 1,
 				check_weapon = true,
+				target = "TargetSelf",
 				index = {
 					1
 				},
@@ -44,10 +44,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				target = "TargetSelf",
 				skill_id = 1014201,
+				minWeaponNumber = 1,
 				check_weapon = true,
+				target = "TargetSelf",
 				index = {
 					1
 				},
@@ -63,8 +63,8 @@ return {
 				"onFoeDying"
 			},
 			arg_list = {
-				countTarget = 1,
 				killer = "self",
+				countTarget = 1,
 				countType = 1014200
 			}
 		},
@@ -75,8 +75,8 @@ return {
 			},
 			arg_list = {
 				quota = 3,
-				target = "TargetSelf",
 				skill_id = 1014202,
+				target = "TargetSelf",
 				countType = 1014200
 			}
 		}
@@ -91,14 +91,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 1014200,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1014200,
+	color = "red",
 	icon = 14200,
 	last_effect = ""
 }

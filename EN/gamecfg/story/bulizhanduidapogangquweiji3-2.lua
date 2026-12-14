@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-battle-16bit-sfc",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The remaining two bulins followed the map forward.",
-			bgm = "story-battle-16bit-sfc",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "The hive cluster was mazelike with many forking paths, but the map always kept them on the shortest route to their objective.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "All they had to do was go through the long corridor up ahead to reach the server room of TC, the super ai.",
@@ -55,29 +55,29 @@ return {
 			}
 		},
 		{
-			actor = 100020,
-			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We just gotta go through here and we'll be in the server room, bulin!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -163,30 +163,30 @@ return {
 			}
 		},
 		{
-			actor = 100001,
-			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Annihilation Armament Mode engaged, bulin!",
 			bgm = "login-2022401us",
+			actor = 100001,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Annihilation Armament Mode engaged, bulin!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -194,8 +194,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -220,10 +220,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 100001,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hurry up and go, bulin! I'll watch your back, bulin!",
 			typewriter = {
 				speed = 0.05,
@@ -244,8 +244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "And so, the second oldest bulin stepped up to the plate and opened a path for her sister while she stayed behind.",

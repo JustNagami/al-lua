@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "A light flickers on, signaling a successful restart of the Startrace Beacon.",
+			bgName = "star_level_bg_598",
 			bgm = "story-fogsea-light",
+			say = "A light flickers on, signaling a successful restart of the Startrace Beacon.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "Instantly after, a beam of starlight rises straight from the sea to the sky, illuminating the surrounding fog for a mere moment.",
@@ -36,11 +36,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Crownpolis",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "So this is an activated beacon... It's as beautiful as a star that has fallen into the water.",
@@ -50,11 +50,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Crownpolis",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I've never seen one in person before.",
@@ -64,11 +64,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It's pretty, I'll give you that!",
@@ -155,11 +155,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The guidance we received was directing us toward the observatory all along!",
@@ -199,11 +199,11 @@ return {
 			}
 		},
 		{
-			actor = 9600180,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Nebula Guardian",
 			dir = 1,
+			actor = 9600180,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Nebula Guardians occasionally patrol there, so I remember it well.",
@@ -243,11 +243,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "If I had to guess, maybe it has to do with the stellar inversion?",
@@ -362,11 +362,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When I say \"disarray,\" that's very literal – the stars' alignment has been muddled, which also muddles the alignment of sea regions.",
@@ -376,11 +376,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Two regions from opposite sides of the world could end up adjacent as a result of the shuffle.",
@@ -510,11 +510,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heheh. Stellapolis must have noticed an omen. That's why they sent a delegation to Crownpolis!",
@@ -557,27 +557,27 @@ return {
 			portrait = 9600120,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actorName = "???",
-			say = "Hmm... So Stellapolis and Crownpolis were behind this, all along.",
 			bgm = "story-tempest-freedom",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Hmm... So Stellapolis and Crownpolis were behind this, all along.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -585,8 +585,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "A cold voice echoes from the distant darkness.",
@@ -596,8 +596,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "In no time, Járnbarðinn, ready and waiting, lunges forth and swings her scythe.",
@@ -622,28 +622,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "KABOOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -735,8 +735,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "Anne narrows her eyes, sizing up each of us as she waits for an opening.",
@@ -746,8 +746,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "Her gaze locks on me for a moment before turning to Riyala Bey.",
@@ -772,11 +772,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Libertypolis",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I choose you.",
@@ -801,12 +801,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_598",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -852,8 +852,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "Another violent bang follows. Finally, Royal Fortune's attention is drawn to the situation at hand.",
@@ -923,11 +923,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I'm neutral!",
@@ -952,11 +952,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Queen Anne's Revenge! Captain of the Vengeful Queen fleet and leader of Libertypolis!",
@@ -996,11 +996,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Did you bring a vessel with you?",
@@ -1010,11 +1010,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Libertypolis",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "...What?",
@@ -1024,28 +1024,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_525",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Through Royal Fortune's mediation, Anne and Járnbarðinn reached a temporary truce.",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1053,8 +1053,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "After that, the girls exchanged information with our newest guest.",
@@ -1064,8 +1064,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "Crownpolis had issued a summons before the anomaly – notably, before the arrival of Stellapolis's delegation.",
@@ -1075,8 +1075,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "If Stellapolis's delegation was there to deliver a warning, then what was the summons for?",
@@ -1086,8 +1086,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "Many questions remained, but Royal Fortune was still the only person present with a vessel.",
@@ -1097,8 +1097,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "That meant the rest of us were only passengers. Our lives were in her hands, which meant that she called the shots.",
@@ -1123,11 +1123,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Libertypolis",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "No wonder it reached as far as Islas de Libertád.",
@@ -1167,11 +1167,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heh, fair. You must have gotten careless now that you've got a base of operations.",

@@ -16,8 +16,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.01
+					number = 0.01,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -26,8 +26,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.1
+					number = 0.1,
+					attr = "cri"
 				}
 			},
 			{
@@ -36,8 +36,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.1
+					number = 0.1,
+					attr = "cri"
 				}
 			},
 			{
@@ -46,8 +46,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.2
+					number = 0.2,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -56,8 +56,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.2
+					number = 0.2,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -71,8 +71,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.02
+					number = 0.02,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -81,8 +81,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.111
+					number = 0.111,
+					attr = "cri"
 				}
 			},
 			{
@@ -91,8 +91,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.111
+					number = 0.111,
+					attr = "cri"
 				}
 			},
 			{
@@ -101,8 +101,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.222
+					number = 0.222,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -111,8 +111,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.222
+					number = 0.222,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.03
+					number = 0.03,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -136,8 +136,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.122
+					number = 0.122,
+					attr = "cri"
 				}
 			},
 			{
@@ -146,8 +146,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.122
+					number = 0.122,
+					attr = "cri"
 				}
 			},
 			{
@@ -156,8 +156,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.244
+					number = 0.244,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -166,8 +166,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.244
+					number = 0.244,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -181,8 +181,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.04
+					number = 0.04,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -191,8 +191,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.133
+					number = 0.133,
+					attr = "cri"
 				}
 			},
 			{
@@ -201,8 +201,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.133
+					number = 0.133,
+					attr = "cri"
 				}
 			},
 			{
@@ -211,8 +211,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.266
+					number = 0.266,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -221,8 +221,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.266
+					number = 0.266,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -236,8 +236,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.05
+					number = 0.05,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -246,8 +246,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.144
+					number = 0.144,
+					attr = "cri"
 				}
 			},
 			{
@@ -256,8 +256,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.144
+					number = 0.144,
+					attr = "cri"
 				}
 			},
 			{
@@ -266,8 +266,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.288
+					number = 0.288,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -276,8 +276,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.288
+					number = 0.288,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -291,8 +291,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.06
+					number = 0.06,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -301,8 +301,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.155
+					number = 0.155,
+					attr = "cri"
 				}
 			},
 			{
@@ -311,8 +311,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.155
+					number = 0.155,
+					attr = "cri"
 				}
 			},
 			{
@@ -321,8 +321,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.31
+					number = 0.31,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -331,8 +331,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.31
+					number = 0.31,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -346,8 +346,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.07
+					number = 0.07,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -356,8 +356,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.166
+					number = 0.166,
+					attr = "cri"
 				}
 			},
 			{
@@ -366,8 +366,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.166
+					number = 0.166,
+					attr = "cri"
 				}
 			},
 			{
@@ -376,8 +376,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.332
+					number = 0.332,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -386,8 +386,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.332
+					number = 0.332,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -401,8 +401,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.08
+					number = 0.08,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -411,8 +411,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.177
+					number = 0.177,
+					attr = "cri"
 				}
 			},
 			{
@@ -421,8 +421,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.177
+					number = 0.177,
+					attr = "cri"
 				}
 			},
 			{
@@ -431,8 +431,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.354
+					number = 0.354,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -441,8 +441,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.354
+					number = 0.354,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -456,8 +456,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.09
+					number = 0.09,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -466,8 +466,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.188
+					number = 0.188,
+					attr = "cri"
 				}
 			},
 			{
@@ -476,8 +476,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.188
+					number = 0.188,
+					attr = "cri"
 				}
 			},
 			{
@@ -486,8 +486,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.376
+					number = 0.376,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -496,8 +496,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.376
+					number = 0.376,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -511,8 +511,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.1
+					number = 0.1,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -521,8 +521,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.2
+					number = 0.2,
+					attr = "cri"
 				}
 			},
 			{
@@ -531,8 +531,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.2
+					number = 0.2,
+					attr = "cri"
 				}
 			},
 			{
@@ -541,8 +541,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.4
+					number = 0.4,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -551,20 +551,20 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.4
+					number = 0.4,
+					attr = "criDamage"
 				}
 			}
 		}
 	},
-	time = 6,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 190031,
+	time = 6,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 190031,
+	color = "red",
 	icon = 190030,
 	last_effect = ""
 }

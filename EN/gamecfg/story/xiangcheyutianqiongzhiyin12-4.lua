@@ -8,8 +8,8 @@ return {
 			bgName = "star_level_bg_596",
 			soundeffect = "event:/battle/boom2",
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -66,19 +66,19 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 9705040,
 			dir = 1,
+			bgm = "story-commander-up",
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "...What?!",
-			bgm = "story-commander-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "Using an attack method that disrupts spatial stability, Essex forcibly dismantled the existential structure of the corrosion phenomenon.",
 			typewriter = {
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "While the immediate threat vanished in an instant, the group was then thrown into a more pressing crisis.",
 			typewriter = {
@@ -160,9 +160,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
+			side = 2,
 			say = "Enterprise META's rigging seemed to be connected to a vast array of devices within its storage space.",
 			typewriter = {
 				speed = 0.05,
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "She activated one of these devices, which gradually brought the spatial anomaly in the whole area under control.",
 			typewriter = {

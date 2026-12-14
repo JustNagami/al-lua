@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 903030,
-			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "All our forces have either been neutralized or suffered heavy damage... That was a very close match.",
 			bgm = "battle-ironblood-brisk",
+			actor = 903030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "All our forces have either been neutralized or suffered heavy damage... That was a very close match.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -38,10 +38,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 903030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What's more... it looks like they earned slightly more points than us.",
 			typewriter = {
 				speed = 0.05,
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "The Iron Blood fleet regrouped, then pulled out of the exercise area.",
@@ -115,10 +115,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 903030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Up next – Sardegna. They'll be our last opponent on the defensive.",
 			typewriter = {
 				speed = 0.05,
@@ -155,10 +155,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You don't want to shoot your bolt too soon, or the next three battles as the defenders will be a struggle.",
 			typewriter = {
 				speed = 0.05,

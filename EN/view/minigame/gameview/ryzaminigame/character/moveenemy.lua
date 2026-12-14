@@ -169,8 +169,8 @@ function var_0_0.PlayDead(arg_13_0)
 end
 
 var_0_0.loopDic = {
-	Wait = true,
-	Move = true
+	Move = true,
+	Wait = true
 }
 
 function var_0_0.GetUIHeight(arg_14_0)

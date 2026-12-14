@@ -49,9 +49,9 @@ return {
 	{
 		time = 1.5
 	},
-	init_effect = "",
-	name = "",
 	time = 0.5,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "航速变为0",
 	stack = 1,

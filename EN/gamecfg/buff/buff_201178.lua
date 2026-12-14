@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "2024大凤meta 领域期间我方损失单位会令BOSS进一步增强",
 	init_effect = "",
+	name = "2024大凤meta 领域期间我方损失单位会令BOSS进一步增强",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 99,
 	id = 201178,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffAddAttr",
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.1
+				number = 0.1,
+				attr = "damageRatioBullet"
 			}
 		}
 	}

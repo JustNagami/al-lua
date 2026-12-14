@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 16291,
-				exceptCaster = true,
 				target = "TargetShipTypeFriendly",
+				exceptCaster = true,
 				ship_type_list = {
 					6,
 					7
@@ -49,12 +49,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 16290,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 16290,
+	color = "yellow",
 	icon = 16290,
 	last_effect = ""
 }

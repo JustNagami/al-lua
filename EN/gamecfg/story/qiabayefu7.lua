@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Bonded Together\n\n<size=45>Proof that You're Mine</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_3",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Port - Office",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "I close the door and turn to Chapayev. She's leaning against my desk and smiling expectantly at me.",
@@ -70,10 +70,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wow, how forward you are behind closed doors.",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Or are you at the limit of your restraint?",
 			typewriter = {
 				speed = 0.05,
@@ -111,10 +111,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee. That was the promise.",
 			typewriter = {
 				speed = 0.05,
@@ -125,10 +125,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "How do you plan to do it? Where will you begin?",
 			typewriter = {
 				speed = 0.05,
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "Her tone is provocative. Without hesitation, I reach my hand into her pocket and find the gift – a fluffy collar.",
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "The metal clasp on it sparkles faintly in the light.",
@@ -171,10 +171,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do I wear this?",
 			typewriter = {
 				speed = 0.05,
@@ -200,10 +200,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This is surprising...",
 			typewriter = {
 				speed = 0.05,
@@ -229,10 +229,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Something tells me you're not very bothered by it~",
 			typewriter = {
 				speed = 0.05,
@@ -240,8 +240,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "She takes the collar, slowly lifts it up, and gazes at my neck.",
@@ -254,10 +254,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So? Want me to put it on you, Commander?",
 			typewriter = {
 				speed = 0.05,
@@ -281,10 +281,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If I do, it's because it is a big deal. Come on, don't be shy~",
 			typewriter = {
 				speed = 0.05,
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "Her fingertips brush against my neck, and with a cool touch, the metal clasp is fastened.",
@@ -306,10 +306,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There... Mhm. It suits you even better than I'd imagined.",
 			typewriter = {
 				speed = 0.05,
@@ -333,10 +333,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I mean that it's exactly what I expected.",
 			typewriter = {
 				speed = 0.05,
@@ -344,8 +344,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "She smiles meaningfully as her gaze travels down to my chest.",
@@ -371,10 +371,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You say that as if you've lost♪",
 			typewriter = {
 				speed = 0.05,
@@ -382,8 +382,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "When Chapayev leans forward, her breath brushes against my ear, leaving a soft whisper to linger within.",
@@ -396,10 +396,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now that you've accepted being mine... How about I come closer?",
 			typewriter = {
 				speed = 0.05,
@@ -407,8 +407,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "Her fingers trace from shoulder to collar clasp, before tightening it slightly.",
@@ -434,10 +434,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes?",
 			typewriter = {
 				speed = 0.05,
@@ -461,10 +461,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh? How, I wonder... I can't wait to find out♡",
 			typewriter = {
 				speed = 0.05,

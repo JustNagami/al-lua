@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2025拉斐尔活动 新EX模式我方判定更改",
 	time = 1.1,
+	name = "2025拉斐尔活动 新EX模式我方判定更改",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201252,
-				minTargetNumber = 3,
 				target = "TargetSelf",
+				minTargetNumber = 3,
 				check_target = {
 					"TargetPlayerVanguardFleet"
 				}
@@ -30,8 +30,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201253,
-				maxTargetNumber = 2,
 				target = "TargetSelf",
+				maxTargetNumber = 2,
 				check_target = {
 					"TargetPlayerVanguardFleet"
 				}

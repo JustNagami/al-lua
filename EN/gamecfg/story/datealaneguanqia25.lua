@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_595",
-			say = "The Fraxinus AL breaks through the labyrinth and leaps forth into a vast space.",
 			bgm = "battle-dos-onstage",
+			nameColor = "#A9F548FF",
+			say = "The Fraxinus AL breaks through the labyrinth and leaps forth into a vast space.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -18,17 +18,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			say = "Unlike the complex, confined labyrinth that had surrounded us earlier, this place looked more like the theater of a large-scale conventional battle.",
 			typewriter = {
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			say = "The girl clad in crimson and black runs freely through the Siren forces, creating one explosion after another, her hand waving gently through the air... as if greeting us.",
 			typewriter = {

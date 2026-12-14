@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_595",
+			side = 2,
+			bgm = "battle-thechariotvii",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Amidst ceaseless explosions, the great beast of condensed red and black fog launched a relentless attack on the prey trapped within it.",
-			bgm = "battle-thechariotvii",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -29,9 +29,9 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				}
 			},
 			typewriter = {
@@ -69,32 +69,32 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_598",
-			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			factiontag = "Sardegna Ecclesia",
 			actor = 699010,
+			bgName = "star_level_bg_598",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Once again! Commencing the final quenching stage of the plan!",
 			effects = {
 				{
-					active = false,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = false
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

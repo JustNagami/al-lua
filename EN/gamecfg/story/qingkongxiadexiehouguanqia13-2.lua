@@ -7,11 +7,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_650",
-			actor = 11400010,
 			dir = 1,
+			bgm = "danmachi-az-story",
+			actor = 11400010,
 			nameColor = "#A9F548FF",
 			say = "I can't deal any damage, but I sure can provide some good support!",
-			bgm = "danmachi-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -23,17 +23,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			say = "Sometime later...",
 			typewriter = {
@@ -173,17 +173,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -194,10 +194,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why's that? What's wrong with going up?",
 			typewriter = {
 				speed = 0.05,
@@ -205,12 +205,12 @@ return {
 			}
 		},
 		{
-			actor = 607020,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 607020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The higher you go in the Virtual Tower, the more dangerous it gets, and the surface of the floor grows as well.",
 			typewriter = {
 				speed = 0.05,
@@ -225,10 +225,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The opposite of how the Dungeon of Orario functions. Then it seems we picked the right path.",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yep!",
 			typewriter = {
 				speed = 0.05,

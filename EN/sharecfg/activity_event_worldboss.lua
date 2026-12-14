@@ -25,18 +25,18 @@ pg.base.activity_event_worldboss = {}
 ;(function()
 	pg.base.activity_event_worldboss[1] = {
 		group_num = 1,
+		submarine_num = 1,
+		expedition_both_buff = "",
 		stage_hp = "",
 		time = "stop",
-		expedition_both_buff = "",
+		ticket = 0,
+		damage_resource = 2001,
+		normal_expedition = "",
 		ex_expedition = 0,
 		expedition_buff = "",
 		extrachallenge_id = 0,
 		normal_expedition_drop_num = "",
-		normal_expedition = "",
-		damage_resource = 2001,
 		id = 1,
-		ticket = 0,
-		submarine_num = 1,
 		boss_id = {
 			2
 		},
@@ -179,10 +179,10 @@ pg.base.activity_event_worldboss = {}
 	}
 	pg.base.activity_event_worldboss[2] = {
 		group_num = 1,
-		damage_resource = 2002,
+		submarine_num = 1,
 		time = "stop",
 		ticket = 2003,
-		submarine_num = 1,
+		damage_resource = 2002,
 		ex_expedition = 1260004,
 		extrachallenge_id = 0,
 		id = 2,
@@ -282,10 +282,10 @@ pg.base.activity_event_worldboss = {}
 	}
 	pg.base.activity_event_worldboss[3] = {
 		group_num = 1,
-		damage_resource = 2004,
+		submarine_num = 1,
 		time = "stop",
 		ticket = 2005,
-		submarine_num = 1,
+		damage_resource = 2004,
 		ex_expedition = 1320401,
 		extrachallenge_id = 0,
 		id = 3,
@@ -385,10 +385,10 @@ pg.base.activity_event_worldboss = {}
 	}
 	pg.base.activity_event_worldboss[4] = {
 		group_num = 1,
-		damage_resource = 2006,
+		submarine_num = 1,
 		time = "stop",
 		ticket = 2007,
-		submarine_num = 1,
+		damage_resource = 2006,
 		ex_expedition = 1410004,
 		extrachallenge_id = 0,
 		id = 4,
@@ -488,10 +488,10 @@ pg.base.activity_event_worldboss = {}
 	}
 	pg.base.activity_event_worldboss[5] = {
 		group_num = 1,
-		damage_resource = 2008,
+		submarine_num = 1,
 		time = "stop",
 		ticket = 2009,
-		submarine_num = 1,
+		damage_resource = 2008,
 		ex_expedition = 1260004,
 		extrachallenge_id = 0,
 		id = 5,
@@ -591,10 +591,10 @@ pg.base.activity_event_worldboss = {}
 	}
 	pg.base.activity_event_worldboss[6] = {
 		group_num = 1,
-		damage_resource = 2010,
+		submarine_num = 1,
 		time = "stop",
 		ticket = 2011,
-		submarine_num = 1,
+		damage_resource = 2010,
 		ex_expedition = 1610004,
 		extrachallenge_id = 0,
 		id = 6,
@@ -694,10 +694,10 @@ pg.base.activity_event_worldboss = {}
 	}
 	pg.base.activity_event_worldboss[7] = {
 		group_num = 1,
-		damage_resource = 2006,
+		submarine_num = 1,
 		time = "stop",
 		ticket = 2007,
-		submarine_num = 1,
+		damage_resource = 2006,
 		ex_expedition = 1410004,
 		extrachallenge_id = 0,
 		id = 7,
@@ -797,10 +797,10 @@ pg.base.activity_event_worldboss = {}
 	}
 	pg.base.activity_event_worldboss[8] = {
 		group_num = 1,
-		damage_resource = 2012,
+		submarine_num = 1,
 		time = "stop",
 		ticket = 2013,
-		submarine_num = 1,
+		damage_resource = 2012,
 		ex_expedition = 1659004,
 		extrachallenge_id = 0,
 		id = 8,
@@ -901,12 +901,12 @@ pg.base.activity_event_worldboss = {}
 	}
 	pg.base.activity_event_worldboss[9] = {
 		group_num = 1,
+		submarine_num = 1,
+		ticket = 2015,
 		damage_resource = 2014,
 		ex_expedition = 1689004,
-		ticket = 2015,
-		submarine_num = 1,
-		id = 9,
 		extrachallenge_id = 0,
+		id = 9,
 		boss_id = {
 			8
 		},
@@ -1029,12 +1029,12 @@ pg.base.activity_event_worldboss = {}
 	}
 	pg.base.activity_event_worldboss[10] = {
 		group_num = 1,
+		submarine_num = 1,
+		ticket = 2017,
 		damage_resource = 2016,
 		ex_expedition = 1709004,
-		ticket = 2017,
-		submarine_num = 1,
-		id = 10,
 		extrachallenge_id = 0,
+		id = 10,
 		boss_id = {
 			9
 		},
@@ -1157,10 +1157,10 @@ pg.base.activity_event_worldboss = {}
 	}
 	pg.base.activity_event_worldboss[11] = {
 		group_num = 1,
-		damage_resource = 2018,
+		submarine_num = 1,
 		time = "stop",
 		ticket = 2019,
-		submarine_num = 1,
+		damage_resource = 2018,
 		ex_expedition = 1729004,
 		extrachallenge_id = 1,
 		id = 11,
@@ -1260,12 +1260,12 @@ pg.base.activity_event_worldboss = {}
 	}
 	pg.base.activity_event_worldboss[12] = {
 		group_num = 1,
+		submarine_num = 1,
+		ticket = 2021,
 		damage_resource = 2020,
 		ex_expedition = 1789004,
-		ticket = 2021,
-		submarine_num = 1,
-		id = 12,
 		extrachallenge_id = 2,
+		id = 12,
 		boss_id = {
 			11
 		},
@@ -1388,12 +1388,12 @@ pg.base.activity_event_worldboss = {}
 	}
 	pg.base.activity_event_worldboss[13] = {
 		group_num = 1,
+		submarine_num = 1,
+		ticket = 2023,
 		damage_resource = 2022,
 		ex_expedition = 1889004,
-		ticket = 2023,
-		submarine_num = 1,
-		id = 13,
 		extrachallenge_id = 3,
+		id = 13,
 		boss_id = {
 			12
 		},
@@ -1516,10 +1516,10 @@ pg.base.activity_event_worldboss = {}
 	}
 	pg.base.activity_event_worldboss[14] = {
 		group_num = 1,
-		damage_resource = 2024,
+		submarine_num = 1,
 		time = "stop",
 		ticket = 2025,
-		submarine_num = 1,
+		damage_resource = 2024,
 		ex_expedition = 1999904,
 		extrachallenge_id = 4,
 		id = 14,
@@ -1619,12 +1619,12 @@ pg.base.activity_event_worldboss = {}
 	}
 	pg.base.activity_event_worldboss[15] = {
 		group_num = 1,
+		submarine_num = 1,
+		ticket = 2027,
 		damage_resource = 2026,
 		ex_expedition = 2059004,
-		ticket = 2027,
-		submarine_num = 1,
-		id = 15,
 		extrachallenge_id = 5,
+		id = 15,
 		boss_id = {
 			20
 		},

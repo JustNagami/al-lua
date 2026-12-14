@@ -1,22 +1,22 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DHELLO2011",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO2011",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
-			actorName = 30221,
-			nameColor = "#FFFFFF",
-			hidePaintObj = true,
-			say = "How do you want to spend the day, {dorm3d}? I'm happy to read a book, have some tea, or do anything with you. It's just... I was so busy getting ready for you that I haven't got the time to clean the place.",
 			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello11",
+			actorName = 30221,
+			hidePaintObj = true,
+			side = 2,
+			nameColor = "#FFFFFF",
+			say = "How do you want to spend the day, {dorm3d}? I'm happy to read a book, have some tea, or do anything with you. It's just... I was so busy getting ready for you that I haven't got the time to clean the place.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

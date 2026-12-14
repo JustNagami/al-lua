@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			hidePainting = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			soundeffect = "event:/battle/boom2",
-			say = "KABOOOM!",
+			hidePainting = true,
 			bgm = "battle-eagleunion",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -74,13 +74,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Harutsuki! You okay?",
 			typewriter = {
 				speed = 0.05,
@@ -88,13 +88,13 @@ return {
 			}
 		},
 		{
-			actor = 301570,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 301570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I-I'm fine, thank you!",
 			typewriter = {
 				speed = 0.05,
@@ -102,13 +102,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "These Type IV Sirens mean business. Don't let your guard down.",
 			typewriter = {
 				speed = 0.05,
@@ -116,13 +116,13 @@ return {
 			}
 		},
 		{
-			actor = 301570,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 301570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Okay! I'll be careful.",
 			typewriter = {
 				speed = 0.05,
@@ -130,13 +130,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Come with me. We're gonna regroup with the Sakurans.",
 			typewriter = {
 				speed = 0.05,
@@ -144,13 +144,13 @@ return {
 			}
 		},
 		{
-			actor = 301570,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 301570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As you say!",
 			typewriter = {
 				speed = 0.05,
@@ -158,13 +158,13 @@ return {
 			}
 		},
 		{
-			actor = 301570,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 301570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait! Indiana, behind you!",
 			typewriter = {
 				speed = 0.05,
@@ -172,13 +172,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "God dammit! Turn around for one second and they rush you like hyenas!",
 			typewriter = {
 				speed = 0.05,
@@ -186,13 +186,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Think you can catch me off guard?!",
 			typewriter = {
 				speed = 0.05,
@@ -200,9 +200,9 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
-			mode = 1,
 			bgName = "bg_tieyiqingfeng_cg9",
+			mode = 1,
+			hidePainting = true,
 			sequence = {
 				{
 					"",
@@ -210,17 +210,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -228,13 +228,13 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
-			side = 2,
 			bgName = "bg_tieyiqingfeng_cg9",
-			hidePaintObj = true,
+			side = 2,
+			hidePainting = true,
 			nameColor = "#A9F548FF",
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -280,13 +280,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg9",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Another Tester vessel destroyed. One point for me.",
 			typewriter = {
 				speed = 0.05,
@@ -294,13 +294,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg9",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Phew. Sure looks like that enemy stronghold is getting cooked.",
 			typewriter = {
 				speed = 0.05,
@@ -308,13 +308,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg9",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This'll be done in no time at this rate. Hahah.",
 			typewriter = {
 				speed = 0.05,
@@ -324,8 +324,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "bg_tieyiqingfeng_5",
 			dir = 1,
+			bgName = "bg_tieyiqingfeng_5",
 			bgm = "theme-designfleet-vii",
 			actor = 102160,
 			nameColor = "#A9F548FF",
@@ -336,17 +336,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -397,10 +397,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sending you the recon data I took. Take a look.",
 			typewriter = {
 				speed = 0.05,
@@ -408,8 +408,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "Hornet sends me a picture and a set of coordinates.",
@@ -419,8 +419,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "The picture depicts a great rupture suspended above the sea, almost like someone punched a giant hole through space.",
@@ -430,8 +430,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "On the other side of the hole, there are thousands of faintly glowing lines, and in the background, a sprawling city of steel situated in a sea of electronics.",
@@ -444,10 +444,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is that really it? Her mainframe?",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She's showing it for the whole world to see?",
 			typewriter = {
 				speed = 0.05,
@@ -469,29 +469,29 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#FF9B93",
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			actorName = "Tester",
 			side = 2,
+			bgName = "bg_story_tower",
+			actor = 900011,
+			actorName = "Tester",
+			hidePaintObj = true,
 			say = "Invasion prevention plan must be executed... Storm must be reconstructed...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -525,29 +525,29 @@ return {
 			}
 		},
 		{
-			actor = 101520,
-			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 101520,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Cleanup\"? That sounds bad!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -584,10 +584,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why the hell is she escalating like this?! We aren't even after her damn mainframe!",
 			typewriter = {
 				speed = 0.05,
@@ -595,8 +595,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -618,29 +618,29 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#FF9B93",
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			actorName = "Tester",
 			side = 2,
+			bgName = "bg_story_tower",
+			actor = 900011,
+			actorName = "Tester",
+			hidePaintObj = true,
 			say = "REQUEST DENIED.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -700,12 +700,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_tower",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -751,13 +751,13 @@ return {
 			}
 		},
 		{
-			actorName = "Amagi",
+			nameColor = "#FF9B93",
 			side = 2,
-			bgName = "bg_tieyiqingfeng_5",
 			dir = 1,
+			bgName = "bg_tieyiqingfeng_5",
 			bgm = "theme-akagi-inside",
 			actor = 900445,
-			nameColor = "#FF9B93",
+			actorName = "Amagi",
 			hidePaintObj = true,
 			say = "Oh dear. You should see a repairman about that.",
 			typewriter = {
@@ -765,17 +765,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -783,8 +783,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "From seemingly nowhere, the Amagi doppelganger appeared.",
@@ -794,8 +794,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "With that, the final Tester vessel on the path toward her mainframe was destroyed instantaneously.",
@@ -805,13 +805,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "I'll make good use of your mainframe, if you don't mind.",
 			typewriter = {
 				speed = 0.05,
@@ -819,8 +819,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "Dark tendrils pulsated forth from her fox mask.",
@@ -830,8 +830,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "Black mist shot through the air, aiming for the rift in space where the wrecks of Tester and her ships lay.",
@@ -841,8 +841,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "But, just as they were about to enter the rift, they hit an invisible wall, sending sparks flying.",
@@ -852,8 +852,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "Meanwhile, more of the black mist had covered the wreckages of the mass-produced ships. It pulled them together, transmutating them into a single, enormous vessel.",
@@ -863,29 +863,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -911,10 +911,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She is trying to seize control of Tester's mainframe and connect the Watatsumi to her false Sacred Sakura!",
 			typewriter = {
 				speed = 0.05,
@@ -937,30 +937,30 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			dir = 1,
+			bgName = "bg_tieyiqingfeng_5",
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Computational resources. A soul. A body...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -968,13 +968,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Now I have them all.",
 			typewriter = {
 				speed = 0.05,
@@ -982,13 +982,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Orochi! Reveal yourself to me!",
 			typewriter = {
 				speed = 0.05,
@@ -996,10 +996,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
+			side = 2,
 			say = "The sea was blanketed in the black mist of corrosion. It first became a gust, then a tornado, then assumed its final form as a corrosion entity.",
 			typewriter = {
 				speed = 0.05,
@@ -1007,15 +1007,15 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				}
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "The colossal battleship dubbed \"Orochi\" radiated a foreboding crimson light, its form distorting.",
@@ -1025,8 +1025,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "Then, it shrunk down, taking the form of a human.",
@@ -1036,8 +1036,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "First, there was one, then two, then three, ten, a hundred...",
@@ -1047,8 +1047,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 4,
 					name = "tiancheng_x",
+					time = 4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1065,9 +1065,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1084,9 +1084,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1103,9 +1103,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1122,9 +1122,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1143,8 +1143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "Finally, a crimson crowd of people stood there ominously, like an army of Pawns.",
@@ -1154,8 +1154,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 4,
 					name = "tiancheng_x",
+					time = 4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1172,9 +1172,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1191,9 +1191,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1210,9 +1210,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1229,9 +1229,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1268,10 +1268,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nor are they Pawns, nor are they ships... and they're certainly not people!",
 			typewriter = {
 				speed = 0.05,
@@ -1314,8 +1314,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Many Amagis",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -1326,8 +1326,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 4,
 					name = "tiancheng_x",
+					time = 4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1344,9 +1344,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1363,9 +1363,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1382,9 +1382,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1401,9 +1401,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1422,8 +1422,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Many Amagis",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -1434,8 +1434,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 4,
 					name = "tiancheng_x",
+					time = 4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1452,9 +1452,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1471,9 +1471,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1490,9 +1490,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1509,9 +1509,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1530,8 +1530,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Many Amagis",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -1542,8 +1542,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 4,
 					name = "tiancheng_x",
+					time = 4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1560,9 +1560,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1579,9 +1579,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1598,9 +1598,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1617,9 +1617,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1638,8 +1638,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "Cacophonous laughter echoed across the sea.",

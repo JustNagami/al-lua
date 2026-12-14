@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-richang-refreshing",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Port - Academy",
-			bgm = "story-richang-refreshing",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Yui Kotegawa marched through the halls of the academy, ever vigilant of her surroundings.",
@@ -47,10 +47,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Good. Everything here is in perfect order. It's just as peaceful as the student admin back at Sainan High School.",
 			typewriter = {
 				speed = 0.05,
@@ -88,8 +88,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "A sudden cry from the kitchen down the hall broke through the peace and quiet.",
@@ -102,10 +102,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Over there...",
 			typewriter = {
 				speed = 0.05,
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "She rushed for the kitchen.",
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "When she got there, she flung the door open–",
@@ -135,27 +135,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_606",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_606",
 			say = "And before her eyes was something that could only be described as a mess.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "Scattered cooking implements. Ayase, scrambling to follow an eel that rolled all over the floor. And Asanagi, holding a pot lid in its path, ready to ambush.",
@@ -190,10 +190,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Umm, what's going on here...?",
 			typewriter = {
 				speed = 0.05,
@@ -230,10 +230,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm not sure I can catch it myself, but I'll do my best to help!",
 			typewriter = {
 				speed = 0.05,
@@ -241,8 +241,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "Yui stifled her breathing and positioned herself to corner it alongside Ayase, hoping to drive it into a place where Asanagi could catch it in the pot lid.",
@@ -268,10 +268,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Shh....",
 			typewriter = {
 				speed = 0.05,
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "Yui gave a quiet signal and took a single, decisive step forward...",
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "But then, the eel – which had just been rolling and slithering until now – somehow jumped directly up into the air...",
@@ -301,8 +301,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "...And landed right onto Yui.",
@@ -315,10 +315,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Eeeeeek!",
 			typewriter = {
 				speed = 0.05,
@@ -326,8 +326,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -339,10 +339,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "G-geez! Why'd this have to happen to me?!",
 			typewriter = {
 				speed = 0.05,
@@ -350,8 +350,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -360,8 +360,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "The more she scrambled to grab the eel, the more easily it slipped out of her grasp.",
@@ -374,10 +374,10 @@ return {
 			expression = 12,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ewww, it's so slippery... Gross!",
 			typewriter = {
 				speed = 0.05,
@@ -400,8 +400,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "The Royal Maid Liverpool gallantly rushed onto the scene and suppressed the feisty eel in no time.",
@@ -414,10 +414,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Thanks... You basically saved my life.",
 			typewriter = {
 				speed = 0.05,
@@ -428,10 +428,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301900,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hah! You have my gratitude – for now!",
 			typewriter = {
 				speed = 0.05,
@@ -442,10 +442,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No problem at all♪ By the way, are you cooking that eel?",
 			typewriter = {
 				speed = 0.05,
@@ -469,10 +469,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I even scared poor Kotegawa here, and it ended up with her getting her clothes dirty... Oh, I'm so sorry.",
 			typewriter = {
 				speed = 0.05,
@@ -483,10 +483,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't worry about it. I can just wash these.",
 			typewriter = {
 				speed = 0.05,
@@ -497,10 +497,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I insist on worrying about it! You're a dear guest to our port, and here I go causing you trouble.",
 			typewriter = {
 				speed = 0.05,
@@ -511,10 +511,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I-I know! I'm going to cook this eel. Would you like some as apology?",
 			typewriter = {
 				speed = 0.05,
@@ -525,10 +525,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well...",
 			typewriter = {
 				speed = 0.05,
@@ -552,10 +552,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I won't just teach you to cook it – Kotegawa, I'll impart to you the ultimate secrets of eel cuisine☆",
 			typewriter = {
 				speed = 0.05,
@@ -566,10 +566,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301900,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey! Who said anything about teaching?!",
 			typewriter = {
 				speed = 0.05,
@@ -580,10 +580,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As they say, \"Teach a shipgirl to fish, you feed her for a lifetime.\"",
 			typewriter = {
 				speed = 0.05,
@@ -620,10 +620,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "E-excuse me! Liverpool, could you please teach me, too?",
 			typewriter = {
 				speed = 0.05,
@@ -634,10 +634,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Umm, Atago and the others tell me that being a good cook is part of being a good bride...",
 			typewriter = {
 				speed = 0.05,
@@ -648,10 +648,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A-a good bride?! I don't...",
 			typewriter = {
 				speed = 0.05,
@@ -659,8 +659,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "Despite her initial attempts to refuse, Yui was overwhelmed by their enthusiasm.",
@@ -670,8 +670,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "As such, she ended up staying, being treated to eel, and learning how to cook it Liverpool-style.",

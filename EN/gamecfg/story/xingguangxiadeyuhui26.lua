@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_301",
+			bgm = "battle-ironblood-defence",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Two hours later...",
-			bgm = "battle-ironblood-defence",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "The radiation purger worked, and we managed to purify a batch of mineralized energy.",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "We left cleaning up the enemy force to our allies while Rumey, Duisburg, and Hipper accompanied me to the energy tower.",
@@ -88,8 +88,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "Unsurprisingly, Hipper is suspicious at best.",
@@ -112,8 +112,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "By drawing out the shared attributes between mineralized energy and the Watatsumi, and by imbuing emotion into the result, it can be turned into an item that affects a shipgirl's hull and boosts her firepower.",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "Instead of trying to explain such a high-level concept, however, I opt to show rather than tell.",
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "Recalling the method that Akagi taught me, I raise the mineral fragment and touch it to my forehead.",
@@ -158,28 +158,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "My mind seems to collapse, and I realize that I'm somewhere else.",
-			hidePaintObj = true,
 			blackBg = true,
 			bgm = "story-startravel",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "My mind seems to collapse, and I realize that I'm somewhere else.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "The void stretches on endlessly in all directions. Time and orientation mean nothing here.",
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "My hazy mind starts melting, assimilating into the never-ending void.",
@@ -261,13 +261,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
+			blackBg = true,
+			soundeffect = "event:/ui/fengling",
 			stopbgm = true,
 			hidePaintObj = true,
 			say = "As my consciousness starts to fade, I hear the familiar sound of wind chimes.",
-			blackBg = true,
-			soundeffect = "event:/ui/fengling",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -280,30 +280,30 @@ return {
 			}
 		},
 		{
-			actor = 403010,
-			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#5CFFC0",
-			say = "Ugh, why do you keep asking me what gifts I'd like?",
 			bgm = "bgm-waterwave",
+			actor = 403010,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
+			say = "Ugh, why do you keep asking me what gifts I'd like?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -314,10 +314,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CFFC0",
 			actor = 403010,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Are you stupid?!",
 			typewriter = {
 				speed = 0.05,
@@ -328,10 +328,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CFFC0",
 			actor = 403010,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Hmph! Fine, but I'll only tell you just this once!",
 			typewriter = {
 				speed = 0.05,
@@ -355,27 +355,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "(What was that?)",
 			bgm = "battle-ironblood-defence",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "(What was that?)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "I witness a strange scene, but it quickly slips from my memories.",
@@ -394,8 +394,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "I look up in confusion. Everyone around me is just as surprised.",
@@ -421,10 +421,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander... You did it that easily?!",
 			typewriter = {
 				speed = 0.05,
@@ -448,10 +448,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Unscientific.",
 			typewriter = {
 				speed = 0.05,
@@ -472,8 +472,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "Their comments make me realize that the mineral in my hand has turned into a small box.",
@@ -626,27 +626,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_yuhui_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_yuhui_3",
 			say = "Rumey and I worked together to prepare HQ's defenses as fast as humanly possible.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -654,8 +654,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_3",
 			hidePaintObj = true,
 			say = "After that, I went to the Eternal Star and used the console to switch the Mirror Sea to defense mode.",

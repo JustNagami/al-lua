@@ -1,21 +1,21 @@
 local var_0_0 = class("AtelierFormulaCircle", import("model.vo.BaseVO"))
 
 var_0_0.TYPE = {
-	ELEMENT = 6,
+	NONE = 5,
 	SAIREN = 3,
 	ELEMENT_CATEGORY = 8,
 	BASE = 1,
-	NORMAL = 2,
-	ANY = 4,
 	CATEGORY = 7,
-	NONE = 5
+	ELEMENT = 6,
+	NORMAL = 2,
+	ANY = 4
 }
 var_0_0.ELEMENT_TYPE = {
-	PYRO = 1,
+	CRYO = 2,
 	SAIREN = 5,
 	ELECTRO = 3,
 	ANEMO = 4,
-	CRYO = 2,
+	PYRO = 1,
 	ANY = 0
 }
 var_0_0.ELEMENT_NAME = {}

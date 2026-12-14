@@ -9,9 +9,9 @@ return {
 			bgName = "star_level_bg_504",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "???",
 			bgm = "story-temepest-2",
 			nameColor = "#FF9B93",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "GRAAAAGHHH!",
 			typewriter = {
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_haigu_boss01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.75
@@ -72,12 +72,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -168,28 +168,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "story-tempest-marching",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The shipgirls hoisted sails and, after a long while, finally shook off the pursuers.",
-			bgm = "story-tempest-marching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -197,8 +197,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "While they're out of the woods now, they haven't turned their backs on Whydah's hideout yet.",
@@ -253,11 +253,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Beats me. Maybe she escaped without them noticing?",
@@ -327,11 +327,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Rushing in blindly is not the way to do it, though! We need a plan!",
@@ -341,8 +341,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "While the girls hold a heated debate aboard the Great Royal Fortune, an abrupt event shakes the sea.",
@@ -352,28 +352,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_jufengv2_cg1",
+			side = 2,
+			bgm = "theme-ganjisawai",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "BOOOM! BOOOM! ",
-			bgm = "theme-ganjisawai",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -381,8 +381,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg1",
 			hidePaintObj = true,
 			say = "A magnificent and enormous battleship emerges from the fog, thundering explosions from its guns tearing through the air.",
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg1",
 			hidePaintObj = true,
 			say = "Dozens upon dozens of cannons erupt with black smoke, firing red-hot cast iron balls at the enemy.",
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg1",
 			hidePaintObj = true,
 			say = "In but the blink of an eye, the ghost fleet and the skelebeasts are decimated.",
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -603,8 +603,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -615,8 +615,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -677,9 +677,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg1",
 			factiontag = "Treasure Ship Captain",
 			dir = 1,
 			actor = 9600070,
@@ -693,9 +693,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg1",
 			factiontag = "Treasure Ship Captain",
 			dir = 1,
 			actor = 9600070,
@@ -709,27 +709,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_504",
 			say = "WHOOSH!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -737,8 +737,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "She picks up two little girls and throws them our way.",
@@ -748,11 +748,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "AAAAAAHHHHHHH!",
@@ -762,13 +762,13 @@ return {
 			}
 		},
 		{
-			actorName = "???",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "？？？",
 			dir = 1,
 			actor = 9600110,
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Wheeeee! I'm flying!",
 			typewriter = {
@@ -777,8 +777,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "They sail in a perfect arc through the air. Whydah hits the deck like a sack of potatoes.",
@@ -788,8 +788,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "The other girl, meanwhile, nimbly lands on her feet next to me.",
@@ -799,13 +799,13 @@ return {
 			}
 		},
 		{
-			actorName = "???",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "？？？",
 			dir = 1,
 			actor = 9600110,
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Heehee! Another happy landing!",
 			typewriter = {
@@ -844,11 +844,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Okay enough. She came to my rescue as soon as the fighting started.",
@@ -888,11 +888,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The Grimoire, huh...",
@@ -1105,8 +1105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "When she finishes, she turns her ship around and starts heading off.",
@@ -1174,8 +1174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "The rudder of her great vessel turns, and she vanishes into the mist in an instant.",
@@ -1185,11 +1185,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Golden Tempesta",
 			dir = 1,
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Even the Church has become engrossed in hunting for treasure...",
@@ -1271,11 +1271,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We'd better hurry if we're gonna!",
@@ -1401,11 +1401,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Aye-aye. Tempesta, get your things in order!",
@@ -1445,8 +1445,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1470,8 +1470,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

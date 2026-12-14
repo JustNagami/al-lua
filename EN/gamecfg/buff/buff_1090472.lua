@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 2000
+				number = 2000,
+				attr = "loadSpeed"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 2000
+				number = 2000,
+				attr = "cannonPower"
 			}
 		}
 	},
@@ -39,8 +39,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 2000
+					number = 2000,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -50,34 +50,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2000
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 2220
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "cannonPower",
-					number = 2220
+					number = 2000,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -91,8 +65,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 2440
+					number = 2220,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -102,8 +76,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2440
+					number = 2220,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -117,8 +91,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 2660
+					number = 2440,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -128,8 +102,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2660
+					number = 2440,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -143,8 +117,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 2880
+					number = 2660,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -154,8 +128,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2880
+					number = 2660,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -169,8 +143,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 3100
+					number = 2880,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -180,8 +154,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 3100
+					number = 2880,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -195,8 +169,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 3320
+					number = 3100,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -206,8 +180,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 3320
+					number = 3100,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -221,8 +195,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 3540
+					number = 3320,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -232,8 +206,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 3540
+					number = 3320,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -247,8 +221,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 3760
+					number = 3540,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -258,8 +232,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 3760
+					number = 3540,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -273,8 +247,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 4000
+					number = 3760,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -284,20 +258,46 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 4000
+					number = 3760,
+					attr = "cannonPower"
 				}
 			}
 		}
 	},
-	time = 10,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 4000,
+					attr = "loadSpeed"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 4000,
+					attr = "cannonPower"
+				}
+			}
+		}
+	},
 	name = "快速装填",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 2000,
+	time = 10,
 	picture = "",
 	desc = "装填提高",
 	stack = 1,
-	id = 2000,
+	color = "red",
 	icon = 2000,
 	last_effect = ""
 }

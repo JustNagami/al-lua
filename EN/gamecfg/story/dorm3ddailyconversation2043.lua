@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DDAILYCONVERSATION2043",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION2043",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 30221,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
+			nameColor = "#FFFFFF",
 			say = "I learned a little magic trick, {dorm3d}.",
 			typewriter = {
 				speed = 0.05,
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30221,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			say = "Close your eyes.",
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30221,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			say = "Heehee. You really fell for it.",
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30221,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			say = "I can't do magic, if you didn't already guess.",
@@ -86,10 +86,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "Something with the softness of a feather graces my lips, and I feel her breath on my cheek.",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "Something with the softness of a feather graces my lips, and I feel her breath on my cheek.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

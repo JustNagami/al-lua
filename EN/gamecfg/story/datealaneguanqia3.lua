@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,12 +40,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "The surrounding Siren fleets could do nothing but disintegrate in the face of the overwhelming firepower of the Eagle Union's fleet. After that, we finally got to speak with the airship's owner.",
@@ -105,10 +105,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "???",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You're packing a pretty solid punch yourselves.",
 			typewriter = {
 				speed = 0.05,
@@ -132,10 +132,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You must be the commander of this fleet. What do you want me to call you?",
 			typewriter = {
 				speed = 0.05,
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Since otherworldly visitors are frequent visitors to the port, we've created a manual for first-time encounters with them.",
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "This, combined with the fact that she is a commander, allowed us to swiftly exchange information.",
@@ -216,10 +216,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I figured it was a replica. I suppose I'll call it Pseudo-Fraxinus, then.",
 			typewriter = {
 				speed = 0.05,
@@ -230,10 +230,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Speaking of ships, surely this isn't your entire fleet. You did say you were going to sweep through this whole area.",
 			typewriter = {
 				speed = 0.05,
@@ -368,10 +368,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I see... And what do you know about Spirits?",
 			typewriter = {
 				speed = 0.05,
@@ -407,10 +407,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Because when you saw me fight earlier, I wasn't using my full power.",
 			typewriter = {
 				speed = 0.05,
@@ -421,10 +421,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, glad we're on the same side, Commander!",
 			typewriter = {
 				speed = 0.05,

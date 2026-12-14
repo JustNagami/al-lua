@@ -21,12 +21,12 @@ return {
 	{},
 	{},
 	{},
-	time = 5,
-	name = "",
 	init_effect = "",
+	name = "",
+	time = 5,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 20007,
-	picture = "",
-	last_effect = "",
-	desc = ""
+	last_effect = ""
 }

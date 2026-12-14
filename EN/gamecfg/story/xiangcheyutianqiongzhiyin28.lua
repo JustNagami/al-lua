@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "theme-weimu",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tianqiong_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tianqiong_1",
 			say = "Hornet META had never actually met her sister – Enterprise META.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "And in the same vein, no one in this world had met a member of the Council through a War Protocol.",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "It seems that even in a test site directly supervised by the Arbiter Program, some limits cannot be overcome.",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "Fortunately, things were going well for Silver Fox.",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "She successfully rebooted the Moon vessel and came in contact with the overseer of this transboundary experiment – Empress.",
@@ -92,30 +92,30 @@ return {
 			}
 		},
 		{
-			actor = 900191,
-			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "It's been one unexpected thing after the next today...",
 			bgm = "theme-uc",
+			actor = 900191,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "It's been one unexpected thing after the next today...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -156,11 +156,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You've changed so much. All of you.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -170,11 +170,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nobody could've imagined that the Antiochus system, once used to support shipgirls in combat, would grow to this extent...",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -184,11 +184,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "The Council would've been proud of you.",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "The Council would've been proud of you.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -211,11 +211,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "We'd better get down to business. My privileges were validated without issue, I take it?",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "We'd better get down to business. My privileges were validated without issue, I take it?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -238,11 +238,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "What about the Mysterious One's privileges?",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "What about the Mysterious One's privileges?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -304,11 +304,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Very well. In that case, how much am I able to do with my existing privileges?",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Very well. In that case, how much am I able to do with my existing privileges?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -318,11 +318,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "The Council must have surely placed some restrictions on these powers in the end.",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "The Council must have surely placed some restrictions on these powers in the end.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -358,11 +358,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heh... Denying anything that might interfere with the Magister Plan. That sounds exactly like what they would do.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -372,11 +372,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let me ask you this, then: To what extent has the experiment spiraled out of control?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -386,11 +386,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "We want to preserve test site theta. Are there any plans that can be executed toward this goal?",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "We want to preserve test site theta. Are there any plans that can be executed toward this goal?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -660,11 +660,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Really? The supplies I need should be beyond the technological capabilities of this simulated world.",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Really? The supplies I need should be beyond the technological capabilities of this simulated world.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -713,11 +713,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "...Thank you.",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "...Thank you.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -737,28 +737,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "theme-weimu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Once the conversation with the Antiochus was over, I start tallying up the forces I have and begin preparing for the defensive battle ahead of us.",
-			bgm = "theme-weimu",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -766,8 +766,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Just then, an unexpected group approaches me.",
@@ -777,29 +777,29 @@ return {
 			}
 		},
 		{
-			actor = 900072,
 			nameColor = "#FFC960",
-			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			actorName = "Enterprise META",
 			side = 2,
+			bgName = "star_level_bg_306",
+			actor = 900072,
+			actorName = "Enterprise META",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -833,8 +833,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "The group is none other than the META versions of Yorktown, Enterprise, and Hornet.",
@@ -922,8 +922,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "As soon as she finishes speaking, she makes her exit without turning back.",
@@ -936,10 +936,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Heh... I wish she wouldn't be so rebellious.",
 			typewriter = {
 				speed = 0.05,
@@ -989,10 +989,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Luckily, using the Compiling Field, I can keep us all in a stable resculpting state.",
 			typewriter = {
 				speed = 0.05,
@@ -1003,10 +1003,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "All of us can fight without issue. Well, all of us except Rodney.",
 			typewriter = {
 				speed = 0.05,
@@ -1030,10 +1030,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "No, not quite. One-sided reliance cannot be called cooperation.",
 			typewriter = {
 				speed = 0.05,
@@ -1057,10 +1057,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "I'm sure you've seen a similar place to the resting room in your dreams.",
 			typewriter = {
 				speed = 0.05,
@@ -1084,10 +1084,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Or perhaps you could name it after our organization – the Framework of Logic. If it needs a name.",
 			typewriter = {
 				speed = 0.05,
@@ -1124,10 +1124,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Oh, right. Well, a huge battle's gonna break out near Anchorage, right?",
 			typewriter = {
 				speed = 0.05,
@@ -1138,10 +1138,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "We're a Task Force serving the Council, so we gotta follow their orders... which in this case should mean following Silver Fox's orders.",
 			typewriter = {
 				speed = 0.05,
@@ -1152,10 +1152,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Except she said that we're all supposed to follow YOUR orders, so...",
 			typewriter = {
 				speed = 0.05,

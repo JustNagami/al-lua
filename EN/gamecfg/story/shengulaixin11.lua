@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Letters from Valley Hospital\n\n<size=45>11 Epilogue</size>",
@@ -19,8 +19,8 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_308",
 			dir = 1,
+			bgName = "star_level_bg_308",
 			bgm = "story-hospital-light",
 			actor = 107130,
 			nameColor = "#A9F548FF",
@@ -31,17 +31,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,10 +52,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The ending where the bloodkin's glory is restored was quite excellent.",
 			typewriter = {
 				speed = 0.05,
@@ -79,10 +79,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, you worked hardest of all. Come out and accept your praise!",
 			typewriter = {
 				speed = 0.05,
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_308",
 			hidePaintObj = true,
 			say = "As though that was the signal, an invisible curtain falls and all the \"actors\" who had left the scene returned one by one onto the stage.",
@@ -117,10 +117,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101530,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A-and obviously I didn't train at all, outside of the expected practice with the other actors!",
 			typewriter = {
 				speed = 0.05,
@@ -144,10 +144,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Even though this was my first time doing an event like this, I can say it's got the same kind of thrill as a good adventure.",
 			typewriter = {
 				speed = 0.05,
@@ -158,10 +158,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's a shame I never got to use my stuff, though. Like my first aid kits, multitools, mountaineering ropes, or waterproof tent...",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sigh*... It's already over. Bummer.",
 			typewriter = {
 				speed = 0.05,
@@ -225,10 +225,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I barely got to spend any time with the Commander...",
 			typewriter = {
 				speed = 0.05,
@@ -249,13 +249,13 @@ return {
 			}
 		},
 		{
-			actor = 901070,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_308",
-			actorName = "Mogador & Suzuya",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 901070,
+			actorName = "Mogador & Suzuya",
 			hidePaintObj = true,
 			say = "- You just don't get it!  - You don't understand.",
 			typewriter = {
@@ -274,13 +274,13 @@ return {
 			}
 		},
 		{
-			actor = 702070,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_308",
-			actorName = "Voroshilov & Akagi",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 702070,
+			actorName = "Voroshilov & Akagi",
 			hidePaintObj = true,
 			say = "- She's right. - Agreed.",
 			typewriter = {
@@ -302,10 +302,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Excuse me?",
 			typewriter = {
 				speed = 0.05,
@@ -316,10 +316,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I don't... understand?",
 			typewriter = {
 				speed = 0.05,
@@ -330,10 +330,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But... it was I who wrote the script!",
 			typewriter = {
 				speed = 0.05,
@@ -341,8 +341,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -351,8 +351,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{

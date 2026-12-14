@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 902260,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 902260,
+	color = "blue",
 	icon = 902260,
 	last_effect = "",
 	effect_list = {
@@ -16,8 +16,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
 				number = 0.2,
+				attr = "cri",
 				index = {
 					1
 				}
@@ -29,8 +29,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "chargeBulletAccuracy",
-				number = 4
+				number = 4,
+				attr = "chargeBulletAccuracy"
 			}
 		}
 	}

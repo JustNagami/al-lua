@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_112",
+			bgm = "qe-ova-4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It's another day where Navi has \"forced\" me to do sports with her.",
-			bgm = "qe-ova-4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "Although she is as discourteous as ever, she is clearly showing more consideration for me than she used to.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "We arrived at the tennis court and did some warm-up exercises, then started a game right off the bat.",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "After a 30-minute-long back-and-forth, she was finally starting to pant for air.",
@@ -66,27 +66,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg12",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg12",
 			say = "Her tennis clothes are soaked through, sticking to her skin.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg12",
 			hidePaintObj = true,
 			say = "She grabs the rim of her top and uses it to wipe sweat from her brow.",
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -167,8 +167,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg12",
 			hidePaintObj = true,
 			say = "She flicks her sweaty hair and tries to look composed.",
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -190,27 +190,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_112",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_112",
 			say = "Our sweat-inducing afternoon at the tennis court was over before we knew it.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -218,8 +218,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "As the sun started to set, we packed our things and headed for home.",
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "Although she should've been exhausted after all this, she seemed strangely content. That made me feel like this wasn't a bad way to spend a day.",

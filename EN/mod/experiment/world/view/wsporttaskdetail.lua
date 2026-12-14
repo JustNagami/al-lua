@@ -1,8 +1,8 @@
 local var_0_0 = class("WSPortTaskDetail", import("...BaseEntity"))
 
 var_0_0.Fields = {
-	task = "table",
 	onCancel = "function",
+	task = "table",
 	transform = "userdata"
 }
 

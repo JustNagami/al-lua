@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "Sardegna Ecclesia - Cathedral",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_501",
+			bgm = "battle-shenguang-freely",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Following Trento's and Bolzano's failed ambush, the group safely arrived back in Rome.",
-			bgm = "battle-shenguang-freely",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "The moment they returned to the cathedral, they were swamped with report after report, more and more coming in every minute.",
@@ -284,11 +284,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hmm... It's clear what they're after. The Lattice of God's Light.",
@@ -352,11 +352,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(Corroding and converting... So METAmorphosis isn't solely a destructive force.)",
@@ -396,11 +396,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(But wait... Andrea said something about \"breaking free from God's cage,\" or whatever. So she means freeing themselves of the Sirens' control.)",
@@ -469,11 +469,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I'm just wondering – will the Lattice of God's Light be rendered unusable if all the captured nodes thus far were destroyed?",
@@ -596,11 +596,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Wait... I've got it! I know why they're capturing the nodes rather than destroying them, despite their goal of \"freeing themselves\"!",
@@ -682,11 +682,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "They haven't captured all of these nodes so they can keep the Lattice of God's Light under their control forever.",
@@ -711,11 +711,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The more nodes they convert, the higher the likelihood that her plan will succeed.",
@@ -768,11 +768,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "She wanted us to think we were in for a protracted war and concentrate our troops in Rome so she could eliminate us in one fell swoop!",
@@ -839,11 +839,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Carry out the what now?",
@@ -853,24 +853,24 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_500",
+			bgm = "battle-shenguang-holy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After a cursory look at some documents and having finished the necessary preparations, Marco Polo and Raffaello traversed a tunnel under the cathedral toward where the Rite was to be held.",
-			bgm = "battle-shenguang-holy",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -886,8 +886,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "The Rite of the Final Judgment – it was a ceremonial procedure that was discovered in the Armory of God that Marco Polo previously opened. The place where the Rite was to be held was discovered on the same day.",
@@ -897,8 +897,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "The Rite was to be performed by the Apostle alone, and Marco Polo was not to be accompanied by anyone.",
@@ -908,8 +908,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "Yet, for some reason, she decided to take advantage of the chaos and bring Raffaello with her.",
@@ -919,8 +919,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "After walking through the tunnel for some time, they arrived in a large room with an atmosphere much like that of the Armory of God.",
@@ -945,11 +945,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_500",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yes. Just wait over here. I'll go have a look.",
@@ -959,27 +959,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "Marco Polo walked up to the hall's center and gazed up at the massive sculpture before her that radiated a holy light.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -987,11 +987,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A bit over the top if you ask me, but...",
@@ -1001,8 +1001,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Gazing back down, she saw what clearly looked to be a Siren-made control device, blue patterns sticking out from its black, metallic surface.",
@@ -1027,8 +1027,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "For the Rite of the Final Judgment, the chosen shipgirl Apostle would first interface directly with the doomsday device left by God and overcome the trials it presented.",
@@ -1038,8 +1038,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Should she emerge triumphant, the doomsday device would awaken the divine armies resting all across the archipelago and smite all of the Ecclesia's foes, letting God's light shine forever.",
@@ -1049,11 +1049,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Alright. Let's see what this thing wants me to do.",
@@ -1063,8 +1063,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "The instant that she put her hands on the doomsday device, her surroundings changed completely.",
@@ -1074,23 +1074,23 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_shenguang_2",
-			asideType = 4,
 			bgm = "story-shenguang-holy",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1134,28 +1134,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "battle-shenguang-holy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A while later, Marco Polo regained consciousness.",
-			bgm = "battle-shenguang-holy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1163,11 +1163,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "...\"On the seventh day, God's light shone forever upon the world.\"",
@@ -1192,11 +1192,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "They want to free themselves, so they were going to plunge the Holy See into crisis, leaving me with no option but to assist them in achieving their goals...",
@@ -1221,11 +1221,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I mustn't allow the power gathered through the Rite to go to waste...",
@@ -1250,28 +1250,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "theme-marcopolo",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "With a plan in mind, Marco Polo returned to Raffaello.",
-			bgm = "theme-marcopolo",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1294,11 +1294,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Of course, but I have an even better plan.",
@@ -1353,11 +1353,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Alright, then let's suppose Andrea came to you with money and a commission. Would you draw for her or not?",
@@ -1427,27 +1427,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "After Marco Polo had given Raffaello as much detail as she could possibly muster and even a few diagrams she made herself, Raffaello finally understood what to draw.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1530,11 +1530,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "And who would know better about God and rituals than the Apostle herself?",
@@ -1544,11 +1544,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Republic of Florence",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Nobody. 'Cause you're the Apostle.",

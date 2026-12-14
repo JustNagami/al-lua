@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.015
+				number = 0.015,
+				attr = "damageRatioBullet"
 			}
 		}
 	},
@@ -57,41 +57,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.015
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddBuff",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					minTargetNumber = 1,
-					buff_id = 111096,
-					target = "TargetSelf",
-					check_target = {
-						"TargetSelf",
-						"TargetShipTag"
-					},
-					ship_tag_list = {
-						"MOMOproject"
-					}
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.018
+					number = 0.015,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -123,8 +90,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.021
+					number = 0.018,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -156,8 +123,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.025
+					number = 0.021,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -189,8 +156,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.028
+					number = 0.025,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -222,8 +189,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.031
+					number = 0.028,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -255,8 +222,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.035
+					number = 0.031,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -288,8 +255,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.039
+					number = 0.035,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -321,8 +288,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.043
+					number = 0.039,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -354,20 +321,53 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.05
+					number = 0.043,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddBuff",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					minTargetNumber = 1,
+					buff_id = 111096,
+					target = "TargetSelf",
+					check_target = {
+						"TargetSelf",
+						"TargetShipTag"
+					},
+					ship_tag_list = {
+						"MOMOproject"
+					}
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 0.05,
+					attr = "damageRatioBullet"
+				}
+			}
+		}
+	},
 	time = 10,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 111095,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 111095,
+	color = "red",
 	icon = 111090,
 	last_effect = ""
 }

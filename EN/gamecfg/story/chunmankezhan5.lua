@@ -17,9 +17,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "To celebrate the inn's roaring success, Moskva and Chen Hai hold a banquet for all of the staff.",
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "On the way there, my path is unexpectedly blocked.",
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Implacable",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Hindenburg",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "Out of thin air, I hear a comforting string melody.",
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "Implacable and Hindenburg circle the stage's central pillar, showing off their supple figures.",
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Implacable",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Implacable",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Hindenburg",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "As the girls onstage focus their attention on me, my eyes are drawn to them in turn, as if being pulled by powerful magic.",
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "Finally, amidst the rapid strumming of the pipa, they stop – and, as if possessed, I begin walking toward the stage.",
@@ -158,8 +158,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Implacable",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -171,8 +171,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Hindenburg",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -197,8 +197,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Implacable",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Hindenburg",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "As I linger in the aftermath of the show, the girls sidle over and stand on either side of me.",
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "Amidst laughter and mirth, the party rages on. And what a beautiful sight it is.",
@@ -245,27 +245,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_197",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_197",
 			say = "Elsewhere...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -276,10 +276,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502037,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A three-flavor spring roll, huh? ...Bleh, spicy.",
 			typewriter = {
 				speed = 0.05,
@@ -287,13 +287,13 @@ return {
 			}
 		},
 		{
-			actor = 501050,
+			say = "I brushed a layer of chili oil on them. If we're celebrating our growing success, then our dishes should be just as vibrant!",
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501050,
 			nameColor = "#A9F548FF",
-			say = "I brushed a layer of chili oil on them. If we're celebrating our growing success, then our dishes should be just as vibrant!",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -100,
 				y = -100
@@ -317,13 +317,13 @@ return {
 			}
 		},
 		{
-			actor = 501050,
+			say = "Don't worry. There's plenty of lobster and roast duck to go around, and they're not spicy at all. Just wait 'til you see how they look, too!",
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501050,
 			nameColor = "#A9F548FF",
-			say = "Don't worry. There's plenty of lobster and roast duck to go around, and they're not spicy at all. Just wait 'til you see how they look, too!",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -100,
 				y = -100
@@ -350,10 +350,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Being able to witness this place grow step by step from its start as a tiny inn... It's been incredible!",
 			typewriter = {
 				speed = 0.05,
@@ -364,10 +364,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Agreed. The system has passed countless stability tests, too, and its performance is exemplary. Fantastic work.",
 			typewriter = {
 				speed = 0.05,
@@ -404,10 +404,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'd say this round of tests can be called a success.",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Still, if you're in the mood, we can extend this game for as long as you'd like.",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What do you think, Comrade Manager?",
 			typewriter = {
 				speed = 0.05,
@@ -456,10 +456,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh, I thought so. We were just here for the test at first, but... it's a good excuse to relax and have some fun.",
 			typewriter = {
 				speed = 0.05,
@@ -470,10 +470,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In that case, my dear friend, may you have a wonderful time in this inn.",
 			typewriter = {
 				speed = 0.05,

@@ -29,8 +29,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = -500
+				number = -500,
+				attr = "dodgeRate"
 			}
 		}
 	},
@@ -65,8 +65,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = -500
+					number = -500,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -102,8 +102,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = -500
+					number = -500,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -139,8 +139,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = -500
+					number = -500,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -176,8 +176,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = -500
+					number = -500,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -213,8 +213,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = -500
+					number = -500,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -250,8 +250,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = -500
+					number = -500,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -287,8 +287,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = -500
+					number = -500,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -324,8 +324,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = -500
+					number = -500,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -361,8 +361,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = -500
+					number = -500,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -398,15 +398,15 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = -500
+					number = -500,
+					attr = "dodgeRate"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "减速",
 	time = 4,
+	name = "减速",
+	init_effect = "",
 	picture = "",
 	desc = "4s减速",
 	stack = 1,

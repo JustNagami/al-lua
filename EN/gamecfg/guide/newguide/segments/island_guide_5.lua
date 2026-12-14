@@ -7,9 +7,9 @@ return {
 			style = {
 				text = "Developing the island and completing daily plans earns you Island Development EXP.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = -320,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -20,9 +20,9 @@ return {
 			style = {
 				text = "Raise Island Dev Lv to unlock more Island content.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = -320,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}

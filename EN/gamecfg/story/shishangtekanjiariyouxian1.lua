@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
-			say = "The time is late, and there's a rustling sound as someone searches around for something.",
 			bgm = "bar-soft",
+			say = "The time is late, and there's a rustling sound as someone searches around for something.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			say = "I gently open the door and head in the direction of the noise.",
 			typewriter = {
@@ -50,8 +50,8 @@ return {
 			bgName = "star_level_bg_146",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Guided by the faint light radiating from the open refrigerator, I find the source – it's Anchorage, rummaging around the fridge's contents.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -88,10 +88,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 199033,
 			actorName = "{playername}",
 			say = "Grabbing a late-night snack?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -114,11 +114,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			actor = 199033,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199033,
 			nameColor = "#A9F548FF",
 			say = "Hearing my voice makes her jolt. She looks over to face me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -155,10 +155,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 199033,
 			actorName = "{playername}",
 			say = "Sure.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -194,11 +194,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_146",
-			actor = 199033,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199033,
 			nameColor = "#A9F548FF",
 			say = "She picks up the pack of strawberry milk and carefully pours its contents into a cup.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -234,11 +234,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_146",
-			actor = 199033,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199033,
 			nameColor = "#A9F548FF",
 			say = "In her enthusiasm, she pours too much milk, causing it to spill.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -261,11 +261,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			actor = 199033,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199033,
 			nameColor = "#A9F548FF",
 			say = "The sensation of the cold liquid trickling down her skin makes her flap about in a panic. She looks up at me for help.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -327,11 +327,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_146",
-			actor = 199033,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199033,
 			nameColor = "#A9F548FF",
 			say = "She licks the corner of her mouth then presents her milk-stained cheek to me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

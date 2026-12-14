@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			bgName = "bg_yumia_3",
 			asideType = 1,
 			bgm = "yumia-az-theme-pv",
@@ -25,28 +25,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_596",
+			bgm = "yumia-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The following day, the girls employed the same method as last time to activate the elevator in the L1 area.",
-			bgm = "yumia-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			hidePaintObj = true,
 			say = "Aside from the fact that they were getting further and further away from the treasure hunter duo's ship, everything was going quite well.",
@@ -94,10 +94,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Agreed. We just made it back to the sea, so I'm not too keen to be stuck on land again.",
 			typewriter = {
 				speed = 0.05,
@@ -108,10 +108,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Personally, I don't mind one or the other.",
 			typewriter = {
 				speed = 0.05,

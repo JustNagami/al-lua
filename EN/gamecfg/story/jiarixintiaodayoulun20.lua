@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_148",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I've come to the ammo storage, as the schedule dictates.",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,12 +33,12 @@ return {
 			}
 		},
 		{
-			actor = 202081,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202081,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As the most powerful naval organization in history, our each and every battle is equally important.",
 			painting = {
 				alpha = 0.3,
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "The lights switch on with a click, and Sheffield steps forth from between the shadows and the light.",
@@ -64,10 +64,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202081,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Even a minor mistake can prove fatal. Therefore, we must always be alert and aware of everything on the battlefield.",
 			painting = {
 				alpha = 0.3,
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "Next, Sheffield and Nevada also come forth.",
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "That makes it one maid-slash-undercover-agent, one cowgirl, and one plainclothed hacker.",
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "Of the three, only Nevada and Sheffield are carrying weapons. This motley crew really doesn't really scream, \"powerful naval organization.\"",
@@ -112,12 +112,12 @@ return {
 			}
 		},
 		{
-			actor = 102161,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102161,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahem. I know what you're thinking. You shouldn't judge a book by its cover.",
 			painting = {
 				alpha = 0.3,
@@ -129,12 +129,12 @@ return {
 			}
 		},
 		{
-			actor = 105019,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 105019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hahah! Damn right. Just 'cause I'm dressed for the Wild West doesn't mean I can't fight!",
 			painting = {
 				alpha = 0.3,
@@ -149,10 +149,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202081,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Master, I hope you aren't harbouring doubts about our ability as soldiers.",
 			painting = {
 				alpha = 0.3,
@@ -224,12 +224,12 @@ return {
 			}
 		},
 		{
-			actor = 202081,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202081,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I do not. However, if you would like to have some, you are free to try to steal it from the enemy.",
 			painting = {
 				alpha = 0.3,
@@ -241,12 +241,12 @@ return {
 			}
 		},
 		{
-			actor = 105019,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 105019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Good idea! Now you got me fired up.",
 			painting = {
 				alpha = 0.3,
@@ -258,8 +258,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "While we've been talking, Memphis has been tapping away at the tablet in her hands.",
@@ -269,12 +269,12 @@ return {
 			}
 		},
 		{
-			actor = 102161,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102161,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The signal has been isolated. Area ahead, all clear.",
 			painting = {
 				alpha = 0.3,
@@ -286,12 +286,12 @@ return {
 			}
 		},
 		{
-			actor = 202081,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202081,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Unit 141, commencing escort mission. Master, we will now pass through an active fire zone. Please don't stray too far from us.",
 			painting = {
 				alpha = 0.3,
@@ -309,12 +309,12 @@ return {
 			}
 		},
 		{
-			actor = 105019,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 105019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hah! You're gettin' it, young'un!",
 			painting = {
 				alpha = 0.3,
@@ -326,27 +326,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_148",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_148",
 			say = "It was smooth sailing to the next safehouse after Memphis blocked the signal from Soyuz. Or so I thought...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -354,12 +354,12 @@ return {
 			}
 		},
 		{
-			actor = 718011,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 718011,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You are surrounded! Lay down your arms and surrender!",
 			painting = {
 				alpha = 0.3,
@@ -374,10 +374,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202081,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Tsk. They've already sniffed us out...",
 			painting = {
 				alpha = 0.3,
@@ -398,17 +398,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -416,12 +416,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Nevada",
+			side = 2,
 			bgName = "bg_niceship_cg1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Memphis, can't you do somethin' with them fancy-schmancy hacking skills?",
 			painting = {
 				alpha = 0.3,
@@ -433,12 +433,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Memphis",
+			side = 2,
 			bgName = "bg_niceship_cg1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "They don't have any equipment hooked up to the 'net. There's nothing TO hack.",
 			painting = {
 				alpha = 0.3,
@@ -450,12 +450,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Memphis",
+			side = 2,
 			bgName = "bg_niceship_cg1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "All I can do is shut down their comms channel. That'll at least slow them down.",
 			painting = {
 				alpha = 0.3,
@@ -539,12 +539,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Memphis",
+			side = 2,
 			bgName = "bg_niceship_cg1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I can, but TB will catch on to me in no time. At most we'll get 30 seconds.",
 			painting = {
 				alpha = 0.3,
@@ -568,27 +568,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_148",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_148",
 			say = "Using the cameras, I manage to pinpoint Kronshtadt's location. I give Sheffield and Nevada the signal to move.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -596,12 +596,12 @@ return {
 			}
 		},
 		{
-			actor = 202081,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202081,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Understood.",
 			painting = {
 				alpha = 0.3,
@@ -613,12 +613,12 @@ return {
 			}
 		},
 		{
-			actor = 105019,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 105019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Comin' right up!",
 			painting = {
 				alpha = 0.3,
@@ -630,8 +630,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "Nevada provides covering fire while Sheffield runs faster than the eye can see, getting right behind Kronshtadt.",
@@ -653,8 +653,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "CLACK CLACK!",
@@ -664,8 +664,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "I hear the distinct sound of heels hitting the ground amidst the gunfire.",
@@ -678,10 +678,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Didn't you hear, Comrade Commander? You're surrounded.",
 			painting = {
 				alpha = 0.3,
@@ -723,8 +723,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "I take out the stuffed Arctic hare I bought before the drill and throw it at Soyuz.",
@@ -737,10 +737,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh!",
 			painting = {
 				alpha = 0.3,
@@ -755,10 +755,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh my god! It's so adorable!",
 			painting = {
 				alpha = 0.3,
@@ -770,12 +770,12 @@ return {
 			}
 		},
 		{
-			actor = 202081,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202081,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			painting = {
 				alpha = 0.3,
@@ -790,10 +790,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102161,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "THAT'S what you meant by \"secret weapon\"?",
 			painting = {
 				alpha = 0.3,
@@ -805,12 +805,12 @@ return {
 			}
 		},
 		{
-			actor = 105019,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 105019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, butter my butt and call me a biscuit...",
 			painting = {
 				alpha = 0.3,
@@ -822,12 +822,12 @@ return {
 			}
 		},
 		{
-			actor = 202081,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202081,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If it works, it works. Let's get out of here while we have the chance.",
 			painting = {
 				alpha = 0.3,
@@ -839,27 +839,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_148",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_148",
 			say = "And so, the security drill ended with a surprising twist.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -867,8 +867,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "While in truth it didn't have much to do with security, everyone enjoyed it. That's what matters to me.",
@@ -878,8 +878,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "Time for a short break, then I'll go somewhere else on the ship.",

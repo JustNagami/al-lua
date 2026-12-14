@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_1_KagaBBSP",
-				number = 0.05
+				number = 0.05,
+				attr = "DMG_FROM_TAG_1_KagaBBSP"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_KagaBBSP",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_1_KagaBBSP"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_KagaBBSP",
-					number = 0.061
+					number = 0.061,
+					attr = "DMG_FROM_TAG_1_KagaBBSP"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_KagaBBSP",
-					number = 0.072
+					number = 0.072,
+					attr = "DMG_FROM_TAG_1_KagaBBSP"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_KagaBBSP",
-					number = 0.083
+					number = 0.083,
+					attr = "DMG_FROM_TAG_1_KagaBBSP"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_KagaBBSP",
-					number = 0.094
+					number = 0.094,
+					attr = "DMG_FROM_TAG_1_KagaBBSP"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_KagaBBSP",
-					number = 0.105
+					number = 0.105,
+					attr = "DMG_FROM_TAG_1_KagaBBSP"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_KagaBBSP",
-					number = 0.116
+					number = 0.116,
+					attr = "DMG_FROM_TAG_1_KagaBBSP"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_KagaBBSP",
-					number = 0.127
+					number = 0.127,
+					attr = "DMG_FROM_TAG_1_KagaBBSP"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_KagaBBSP",
-					number = 0.138
+					number = 0.138,
+					attr = "DMG_FROM_TAG_1_KagaBBSP"
 				}
 			}
 		}
@@ -156,8 +156,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_KagaBBSP",
-					number = 0.15
+					number = 0.15,
+					attr = "DMG_FROM_TAG_1_KagaBBSP"
 				}
 			}
 		}
@@ -165,12 +165,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1011814,
 	time = 8,
-	color = "blue",
 	picture = "",
 	desc = "受到的来自加贺BB的伤害提高",
 	stack = 1,
-	id = 1011814,
+	color = "blue",
 	icon = 11810,
 	last_effect = "Darkness"
 }

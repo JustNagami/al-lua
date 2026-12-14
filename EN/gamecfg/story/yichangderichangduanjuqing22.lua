@@ -30,12 +30,12 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299035,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "You're not getting out of here until you play with me to my heart's content!",
 			typewriter = {
 				speed = 0.05,
@@ -53,13 +53,13 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 299035,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Heehee! Yay! You're super sweet to me♪",
 			typewriter = {
 				speed = 0.05,
@@ -69,11 +69,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 2,
 			actor = 299035,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Work? Geez!",
 			typewriter = {
@@ -84,11 +84,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 2,
 			actor = 299035,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "What work could ever be more important than me?",
 			typewriter = {

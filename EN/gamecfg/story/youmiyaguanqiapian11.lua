@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			bgName = "bg_yumia_2",
 			asideType = 1,
 			bgm = "yumia-az-theme-pv",
@@ -25,28 +25,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_307",
+			bgm = "yumia-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When the party took the elevator above the tower's entrance area, a gleaming blue lake came into view.",
-			bgm = "yumia-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,10 +72,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"The lake is at its peak water level. Its water is potable, and tasty fish inhabit it.\"",
 			typewriter = {
 				speed = 0.05,
@@ -86,10 +86,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900518,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Tasty fish, eh? We were so busy repairing that elevator that we forgot to eat.",
 			typewriter = {
 				speed = 0.05,
@@ -126,10 +126,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We'll need people to collect firewood, set up tents, and the like. Or do you think we can build shelter with fish?",
 			typewriter = {
 				speed = 0.05,
@@ -140,10 +140,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900517,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then I'll go get the firewood!",
 			typewriter = {
 				speed = 0.05,
@@ -180,10 +180,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm not much of a fisher... but I can pitch a tent or two!",
 			typewriter = {
 				speed = 0.05,
@@ -207,10 +207,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900519,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll help, too...",
 			typewriter = {
 				speed = 0.05,
@@ -221,10 +221,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Great! With our combined powers, we'll build the fanciest tent ever seen!",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900519,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*nods*",
 			typewriter = {
 				speed = 0.05,
@@ -285,12 +285,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, let's hop to it! Just you wait – first catch is going to be mine!",
 			typewriter = {
 				speed = 0.05,
@@ -298,8 +298,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 1,
 					x = 2500
@@ -307,12 +307,12 @@ return {
 			}
 		},
 		{
-			actor = 9600090,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A fishing competition with treasure hunters? Count me in.",
 			typewriter = {
 				speed = 0.05,
@@ -320,8 +320,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 1,
 					x = 2500
@@ -332,10 +332,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That does sound like fun! Can I join?",
 			typewriter = {
 				speed = 0.05,
@@ -343,8 +343,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 1,
 					x = -2500
@@ -352,27 +352,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_307",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_307",
 			say = "Shortly after...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -448,10 +448,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "By the way, I cooked this a little while ago for the survey. Please give it a taste!",
 			typewriter = {
 				speed = 0.05,
@@ -462,10 +462,10 @@ return {
 			portrait = 501020,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Fu Shun",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey, uh... did everything in this meal really come from the lake?",
 			typewriter = {
 				speed = 0.05,
@@ -480,17 +480,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -501,10 +501,10 @@ return {
 			portrait = 501020,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
+			actorName = "Fu Shun",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Fu Shun",
+			hidePaintObj = true,
 			say = "But... aren't there chestnuts in it?",
 			typewriter = {
 				speed = 0.05,
@@ -523,10 +523,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's right! I fished up some pretty big ones just the other day.",
 			typewriter = {
 				speed = 0.05,
@@ -550,10 +550,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah!",
 			typewriter = {
 				speed = 0.05,

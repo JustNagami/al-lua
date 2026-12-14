@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024瑞凤活动 朱红秘境",
 	time = 0,
+	name = "2024瑞凤活动 朱红秘境",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 2000
+				number = 2000,
+				attr = "loadSpeed"
 			}
 		}
 	}

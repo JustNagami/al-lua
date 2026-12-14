@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_1",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -68,9 +68,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "Assistant Officer, CID1",
 			dir = 1,
+			bgName = "star_level_bg_169",
 			bgm = "story-spycity-fashion",
 			actor = 401131,
 			nameColor = "#A9F548FF",
@@ -81,17 +81,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -118,10 +118,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "A break period... Do people normally play computer games when they're on break?",
 			typewriter = {
@@ -134,10 +134,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "You don't do this at the port, too, do you?",
 			typewriter = {
@@ -191,11 +191,11 @@ return {
 			}
 		},
 		{
-			actor = 401131,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Assistant Officer, CID1",
 			dir = 1,
+			actor = 401131,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Chief Impero herself approved this!",
@@ -209,10 +209,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "She did?",
 			typewriter = {
@@ -241,10 +241,10 @@ return {
 			bgName = "star_level_bg_169",
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Impero, of all people... Actually, I can see her doing that.",
 			typewriter = {
@@ -273,10 +273,10 @@ return {
 			bgName = "star_level_bg_169",
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "(Do I get straight to the point, or do I let her take the indirect route?)",
 			typewriter = {
@@ -317,10 +317,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Let me ask you this, then. When your supervisor goes off-premise during work hours, how do you know where she's going?",
 			typewriter = {
@@ -335,10 +335,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "You must have seen it through the surveillance cameras.",
 			typewriter = {
@@ -353,10 +353,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "If you're surveilling everyone at all times but haven't reported anything, then you must be the infiltrator.",
 			typewriter = {
@@ -385,11 +385,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Hard-working, you say?",
 			typewriter = {
@@ -402,11 +402,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Okay, then are you aware that the surveillance tapes here have been tampered with?",
 			typewriter = {
@@ -437,10 +437,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Well... Yes. You're the one who did it, no?",
 			typewriter = {
@@ -471,10 +471,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Let's approach this differently. Are you able to investigate who did it?",
 			typewriter = {
@@ -536,10 +536,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Right. Let's pull up yesterday's video, then. We can watch it together.",
 			typewriter = {
@@ -568,11 +568,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Sure. You know what would make for a fun date? Me getting a look at that encrypted data.",
 			typewriter = {
@@ -603,10 +603,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "A strategic one, of course.",
 			typewriter = {
@@ -669,10 +669,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I can stand, thanks. What's the password?",
 			typewriter = {
@@ -703,10 +703,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Incorrect password.",
 			typewriter = {
@@ -784,10 +784,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Nope. Incorrect password.",
 			typewriter = {
@@ -818,10 +818,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Huh?",
 			typewriter = {
@@ -852,10 +852,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Okay... PASSWORD it is, then.",
 			typewriter = {
@@ -870,10 +870,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Wait. It worked?",
 			typewriter = {
@@ -900,28 +900,28 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "Director",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Akashi",
+			factiontag = "Director",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_169",
 			say = "Aaand cut, nya!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

@@ -22,8 +22,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -31,8 +31,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "The girl, faced with a pile of documents stacked high, made a confused expression.",
@@ -71,10 +71,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(The Special SG Ragar Upgrade Project...)",
 			typewriter = {
 				speed = 0.05,
@@ -85,10 +85,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(This is a lot of documents... Something feels odd about Anzeel saying this by herself.)",
 			typewriter = {
 				speed = 0.05,
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "She squinted with concentration at her surroundings, and they again took on a new form.",
@@ -107,14 +107,14 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			side = 2,
 			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "In the design, the Tower, at number 16, holds a transcendent position over the entire Antiochus system.",
 			bgm = "theme-aostelab",
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "In the design, the Tower, at number 16, holds a transcendent position over the entire Antiochus system.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -124,17 +124,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -285,25 +285,25 @@ return {
 			}
 		},
 		{
-			nextBgName = "star_level_bg_555",
 			mode = 8,
 			bgName = "bg_aostelab_2",
+			nextBgName = "star_level_bg_555",
 			blurTimeFactor = {
 				0.7,
 				1
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -311,20 +311,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_555",
 			hidePaintObj = true,
-			say = "The girl was pushed to the brink of passing out due to the onset of an intense headache.",
 			bgm = "story-memory-grief",
+			say = "The girl was pushed to the brink of passing out due to the onset of an intense headache.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_555",
 			hidePaintObj = true,
 			say = "When she just barely managed to open her eyes, those last surroundings were completely gone.",
@@ -337,10 +337,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_555",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Anzeel... Aoste... The Commander... The laboratory...",
 			typewriter = {
 				speed = 0.05,
@@ -377,10 +377,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_555",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is this... a ship's cabin?",
 			typewriter = {
 				speed = 0.05,
@@ -388,20 +388,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_555",
 			hidePaintObj = true,
-			say = "*knock knock knock*",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "*knock knock knock*",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_555",
 			hidePaintObj = true,
 			say = "The sudden knocking on the door startled the girl so much that her heart skipped a beat.",
@@ -411,8 +411,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_555",
 			hidePaintObj = true,
 			say = "For some reason, though, she was conflicted by two strong urges – both to open the door, and to not touch it no matter what.",
@@ -422,8 +422,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_555",
 			hidePaintObj = true,
 			say = "As she stood there, hesitating, the door opened from the other side.",
@@ -435,27 +435,27 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "star_level_bg_555",
-			hidePaintObj = true,
-			actorName = "          ",
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_555",
+			actorName = "          ",
+			hidePaintObj = true,
 			say = "Noticed you didn't look so good today, so I thought I'd check on you.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -492,10 +492,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_555",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(The final battle?! Is this that nightmare again?!)",
 			typewriter = {
 				speed = 0.05,
@@ -511,10 +511,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_555",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do NOT go into the final battle! The plan WILL fail!",
 			typewriter = {
 				speed = 0.05,
@@ -540,8 +540,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_555",
 			hidePaintObj = true,
 			say = "She could not stifle her tears from overflowing.",
@@ -567,10 +567,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_555",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The final battle will end in defeat... They're all going to be sacrificed in it...",
 			typewriter = {
 				speed = 0.05,
@@ -581,10 +581,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_555",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We'll have no choice but to run for our dear lives... leaving everyone else behind...",
 			typewriter = {
 				speed = 0.05,
@@ -592,12 +592,12 @@ return {
 			}
 		},
 		{
-			actor = 102050,
 			side = 2,
 			bgName = "star_level_bg_555",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We were supposed to protect the world... We were supposed to protect all of you!",
 			typewriter = {
 				speed = 0.05,
@@ -613,26 +613,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_555",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -669,10 +669,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_555",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Please, Commander... Don't go!",
 			typewriter = {
 				speed = 0.05,
@@ -693,8 +693,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_555",
 			hidePaintObj = true,
 			say = "The girl wrapped her arms tightly around the person before her.",
@@ -707,9 +707,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_555",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -740,27 +740,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_555",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_555",
 			say = "Her balance lost, the girl fell to the ground.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -768,8 +768,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_555",
 			hidePaintObj = true,
 			say = "She brushed away her tears, and looked vacantly around her.",
@@ -779,8 +779,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_555",
 			hidePaintObj = true,
 			say = "How can this narrow cabin feel so vast and empty?",

@@ -17,8 +17,8 @@ function var_0_0.Execute(arg_2_0, arg_2_1)
 
 	if var_0_1() and GraphApiHelper.IsUsingOpenGL() then
 		pg.MsgboxMgr.GetInstance():ShowMsgBox({
-			hideClose = true,
 			showStopRemind = true,
+			hideClose = true,
 			type = MSGBOX_TYPE_NORMAL,
 			title = pg.MsgboxMgr.TITLE_INFORMATION,
 			content = i18n("openGLerror_warning"),

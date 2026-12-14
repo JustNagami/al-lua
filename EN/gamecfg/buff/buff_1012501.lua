@@ -173,14 +173,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "巴丹地狱猫",
 	time = 0,
-	color = "red",
+	name = "巴丹地狱猫",
+	init_effect = "",
+	id = 1012501,
 	picture = "",
 	desc = "装备效率提高",
 	stack = 1,
-	id = 1012501,
+	color = "red",
 	icon = 12500,
 	last_effect = ""
 }

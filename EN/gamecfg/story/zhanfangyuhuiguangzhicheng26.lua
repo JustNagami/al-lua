@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_huiguangzhicheng_3",
+			bgm = "theme-underheaven",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "We move to the plaza, where we unexpectedly come face to face with Hatakaze META.",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_3",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "We meet at last, Commander.",
 			painting = {
@@ -53,8 +53,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_3",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "Need I introduce myself?",
 			painting = {
@@ -82,8 +82,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_3",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "That I am, yes.",
 			painting = {
@@ -111,8 +111,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_3",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "Correct. Its defeat means little to me. It was no more than a ripple on the lake that is this illusory space.",
 			painting = {
@@ -128,8 +128,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_3",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "Though, I must admit, you've surprised me.",
 			painting = {
@@ -144,9 +144,9 @@ return {
 		{
 			actor = 9701030,
 			side = 2,
-			bgName = "bg_huiguangzhicheng_3",
 			nameColor = "#BDBDBD",
 			dir = 1,
+			bgName = "bg_huiguangzhicheng_3",
 			say = "And caused me some headaches, too.",
 			painting = {
 				alpha = 0.3,
@@ -161,8 +161,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_3",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "You must've seen her. The one who calls herself \"Rodney,\" who lives in that illusion.",
 			painting = {
@@ -177,9 +177,9 @@ return {
 		{
 			actor = 9701030,
 			side = 2,
-			bgName = "bg_huiguangzhicheng_3",
 			nameColor = "#BDBDBD",
 			dir = 1,
+			bgName = "bg_huiguangzhicheng_3",
 			say = "If she'd only let the cocoon incubate, she would have been reborn as a god with immense power over this world.",
 			painting = {
 				alpha = 0.3,
@@ -194,8 +194,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_3",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "Yet, she rejected that. She stopped it.",
 			painting = {
@@ -211,8 +211,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_3",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "She destroyed the cocoon and her own destiny.",
 			painting = {
@@ -228,8 +228,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_3",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "You made her choose this. Am I wrong?",
 			painting = {
@@ -259,9 +259,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_3",
-			actor = 9701030,
 			dir = 1,
 			optionFlag = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "You do not need to answer.",
 			painting = {
@@ -277,9 +277,9 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_3",
-			actor = 9701030,
 			dir = 1,
 			optionFlag = 2,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "I thought as much.",
 			painting = {
@@ -295,9 +295,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_3",
-			actor = 9701030,
 			dir = 1,
 			optionFlag = 3,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "So why did you make her choose the worst possible thing?",
 			painting = {
@@ -313,8 +313,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_3",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "Your actions have wasted a tremendous amount of resources.",
 			painting = {
@@ -330,8 +330,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_3",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "So, I claimed the fragments of the cocoon and this entire city of death and I will make the most of them.",
 			painting = {
@@ -344,8 +344,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_3",
 			hidePaintObj = true,
 			say = "With those words, the corrosion covering the basilica comes to life and begins to squirm.",
@@ -355,8 +355,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_3",
 			hidePaintObj = true,
 			say = "The thousands upon thousands of white roots extend toward the sky, chanting in a silent hymn.",
@@ -366,28 +366,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_huiguangzhicheng_4",
+			bgm = "theme-thehierophantv",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "Suddenly, the Martyrium's golden light takes on a foreboding purple color.",
-			bgm = "theme-thehierophantv",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -434,8 +434,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_4",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "×ĚŃřźşÉí",
 			painting = {
@@ -487,10 +487,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "She's trying to seize control of the Martyrium!",
 			painting = {
 				alpha = 0.3,
@@ -502,8 +502,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -527,10 +527,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "No! I don't have a translation function!",
 			painting = {
 				alpha = 0.3,
@@ -542,8 +542,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -567,10 +567,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I can try, but who's gonna protect you if I have to fight her?",
 			painting = {
 				alpha = 0.3,
@@ -582,8 +582,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -604,8 +604,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_4",
 			hidePaintObj = true,
 			say = "Hatakaze continues speaking in tongues, glaring at me all the while.",
@@ -618,8 +618,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_4",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "śřşó",
 			painting = {
@@ -635,8 +635,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_4",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "ÓÚ´Ë´ŚŐŔˇĹ°É",
 			painting = {
@@ -649,28 +649,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
+			bgm = "story-thehierophantv",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "She spreads her hands out, and the marble wings do the same.",
-			bgm = "story-thehierophantv",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -678,8 +678,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_5",
 			hidePaintObj = true,
 			say = "The massive crystal emits a pulse of light, and a white figure descends from the heavens.",
@@ -716,8 +716,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "Heehee. How keen of you.",
 			painting = {
@@ -732,9 +732,9 @@ return {
 		{
 			actor = 9701030,
 			side = 2,
-			bgName = "bg_huiguangzhicheng_5",
 			nameColor = "#BDBDBD",
 			dir = 1,
+			bgName = "bg_huiguangzhicheng_5",
 			say = "I used the cocoon fragments to raise a complex, in turn using that to create merely a false copy of her.",
 			painting = {
 				alpha = 0.3,
@@ -749,8 +749,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 9701030,
 			dir = 1,
+			actor = 9701030,
 			nameColor = "#BDBDBD",
 			say = "Still, impressive – don't you think?",
 			painting = {
@@ -763,27 +763,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
-			bgName = "bg_huiguangzhicheng_cg8",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
+			bgName = "bg_huiguangzhicheng_cg8",
 			say = "She carries a presence so powerful that it makes the light around her seem dull.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -791,8 +791,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_cg8",
 			hidePaintObj = true,
 			say = "Her expression, blank. Her hands, joined in prayer. The wind blows through her hair and carries her gently flapping wings.",
@@ -802,8 +802,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_cg8",
 			hidePaintObj = true,
 			say = "Rodney – a being whose aura surpasses even the Martyrium – hovers there solemnly.",
@@ -813,12 +813,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
-			bgName = "bg_huiguangzhicheng_cg9",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			bgName = "bg_huiguangzhicheng_cg9",
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "She did not cause the spatial impact event.",
 			painting = {
 				alpha = 0.3,
@@ -829,17 +829,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -847,12 +847,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg9",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "This Rodney is a puppet. An artificial body born by forcibly anchoring the invisible.",
 			painting = {
 				alpha = 0.3,
@@ -864,12 +864,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg9",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Still, she wields unbelievable power...",
 			painting = {
 				alpha = 0.3,
@@ -881,12 +881,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg9",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "We cannot believe it... No one should be capable of what she is!",
 			painting = {
 				alpha = 0.3,
@@ -898,14 +898,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
-			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#FFC960",
-			say = "Look at you, staring all slackjawed. You know so very little.",
+			bgName = "bg_huiguangzhicheng_cg10",
 			bgm = "theme-arbitrator-tower",
+			nameColor = "#FFC960",
+			hidePaintObj = true,
+			say = "Look at you, staring all slackjawed. You know so very little.",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -915,17 +915,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -933,12 +933,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "And you know so very little about manners, insolent pillock.",
 			painting = {
 				alpha = 0.3,
@@ -950,12 +950,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "How did you evade our detection? Who are you?",
 			painting = {
 				alpha = 0.3,
@@ -967,12 +967,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "A true ally of the Commander. Unlike you.",
 			painting = {
 				alpha = 0.3,
@@ -984,12 +984,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Tell me, why did you bring the Commander to such a dangerous place? What were you trying to achieve?",
 			painting = {
 				alpha = 0.3,
@@ -1001,12 +1001,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "We have no obligation to answer you.",
 			painting = {
 				alpha = 0.3,
@@ -1018,12 +1018,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "However, if you are an ally of the Commander, you are potentially our ally as well.",
 			painting = {
 				alpha = 0.3,
@@ -1035,12 +1035,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "We shall tell you this much – the Commander is instrumental to overcoming the crisis test site beta faces, and as such, had to know about this place.",
 			painting = {
 				alpha = 0.3,
@@ -1052,12 +1052,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "And not just know, but to see it firsthand.",
 			painting = {
 				alpha = 0.3,
@@ -1069,12 +1069,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Has no one ever told you that knowing too much is dangerous?",
 			painting = {
 				alpha = 0.3,
@@ -1086,12 +1086,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "The alpha timeline, the Antiochus's true purpose, the X...",
 			painting = {
 				alpha = 0.3,
@@ -1103,12 +1103,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "The Commander isn't ready to know about all these things! It's too soon!",
 			painting = {
 				alpha = 0.3,
@@ -1120,12 +1120,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "\"Too soon\"?",
 			painting = {
 				alpha = 0.3,
@@ -1137,12 +1137,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Richard and the Arbiters are fighting at the gates to test site beta as we speak, and you think it's \"too soon\"?",
 			painting = {
 				alpha = 0.3,
@@ -1154,12 +1154,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "We think you're plain overprotective.",
 			painting = {
 				alpha = 0.3,
@@ -1171,12 +1171,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You don't know anything about \"overprotective.\"",
 			painting = {
 				alpha = 0.3,
@@ -1188,12 +1188,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "But us arguing here won't do any good. I'll just ask you this – was it your subordinates that tried to stop me?",
 			painting = {
 				alpha = 0.3,
@@ -1205,12 +1205,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "We would've never even known you existed had you not shown yourself. How could we possibly do anything against you?",
 			painting = {
 				alpha = 0.3,
@@ -1222,12 +1222,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg10",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "...Fine.",
 			painting = {
 				alpha = 0.3,
@@ -1239,29 +1239,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Wichita META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
-			hidePaintObj = true,
-			nameColor = "#FFC960",
-			say = "Is that... Helena?",
 			bgm = "battle-ashes-theme",
+			nameColor = "#FFC960",
+			hidePaintObj = true,
+			say = "Is that... Helena?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1269,12 +1269,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Not the Helena you know, for the record.",
 			painting = {
 				alpha = 0.3,
@@ -1286,8 +1286,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Wichita META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -1298,8 +1298,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Wichita META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -1310,12 +1310,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "If you have questions, this is not the time. I won't answer them.",
 			painting = {
 				alpha = 0.3,
@@ -1327,8 +1327,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Wichita META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -1339,8 +1339,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Wichita META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -1351,12 +1351,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Neither. I'm here to protect the Commander.",
 			painting = {
 				alpha = 0.3,
@@ -1368,8 +1368,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Wichita META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -1380,12 +1380,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I know what you want to ask. I'm not going to answer.",
 			painting = {
 				alpha = 0.3,
@@ -1397,8 +1397,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Wichita META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -1409,8 +1409,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Wichita META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -1421,12 +1421,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I won't stop you.",
 			painting = {
 				alpha = 0.3,
@@ -1438,12 +1438,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Neither shall we. We only want the whale, then we'll head home.",
 			painting = {
 				alpha = 0.3,
@@ -1455,12 +1455,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "The Commander is coming with me.",
 			painting = {
 				alpha = 0.3,
@@ -1472,12 +1472,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "And leave without the rest of us? We don't think so.",
 			painting = {
 				alpha = 0.3,
@@ -1489,12 +1489,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg11",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "......",
 			painting = {
 				alpha = 0.3,
@@ -1506,14 +1506,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Arbiter: The Devil XV",
-			bgName = "bg_huiguangzhicheng_cg12",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#FF9B93",
-			say = "Evening, ladies! Hope there's room for one more at your little table.",
+			bgName = "bg_huiguangzhicheng_cg12",
 			bgm = "theme-thedevilxv",
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
+			say = "Evening, ladies! Hope there's room for one more at your little table.",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -1523,17 +1523,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1541,12 +1541,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg12",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You...!",
 			painting = {
 				alpha = 0.3,
@@ -1558,8 +1558,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Wichita META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg12",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -1570,12 +1570,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Arbiter: The Devil XV",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg12",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Duh. Who walks out when a show's about to reach its climax?",
 			painting = {
 				alpha = 0.3,
@@ -1587,8 +1587,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Wichita META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg12",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -1599,12 +1599,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Arbiter: The Devil XV",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg12",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Ahahaha! You and what army?",
 			painting = {
 				alpha = 0.3,
@@ -1616,12 +1616,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Arbiter: The Devil XV",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg12",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "I'll bet you wouldn't last even 30 minutes against that Rodney.",
 			painting = {
 				alpha = 0.3,
@@ -1633,12 +1633,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Arbiter: The Devil XV",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg12",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Even if you did, your precious Commander would be long dead by then.",
 			painting = {
 				alpha = 0.3,
@@ -1650,12 +1650,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Arbiter: The Devil XV",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg12",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Won't have to bear seeing you all keel over one by one here then, at least.",
 			painting = {
 				alpha = 0.3,
@@ -1667,12 +1667,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg12",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "We will protect our servant. Can we count on you lot?",
 			painting = {
 				alpha = 0.3,
@@ -1684,8 +1684,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Wichita META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg12",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -1696,12 +1696,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg12",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "...Fine. Just this once.",
 			painting = {
 				alpha = 0.3,
@@ -1713,12 +1713,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Arbiter: The Devil XV",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg12",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Heehee. Everyone's on the same page, eh?",
 			painting = {
 				alpha = 0.3,
@@ -1730,12 +1730,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Arbiter: The Devil XV",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg12",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Good. Then let's finish this show with a bang!",
 			painting = {
 				alpha = 0.3,

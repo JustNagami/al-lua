@@ -7,8 +7,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.035
+				number = 0.035,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 400
+				number = 400,
+				attr = "loadSpeed"
 			}
 		}
 	},
@@ -32,8 +32,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.035
+					number = 0.035,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -43,34 +43,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 400
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.04
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 460
+					number = 400,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -84,8 +58,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.045
+					number = 0.04,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -95,8 +69,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 520
+					number = 460,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -110,8 +84,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.05
+					number = 0.045,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -121,8 +95,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 600
+					number = 520,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -136,8 +110,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.055
+					number = 0.05,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -147,8 +121,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 660
+					number = 600,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -162,8 +136,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.06
+					number = 0.055,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -173,8 +147,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 720
+					number = 660,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -188,8 +162,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.065
+					number = 0.06,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -199,8 +173,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 800
+					number = 720,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -214,8 +188,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.07
+					number = 0.065,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -225,8 +199,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 860
+					number = 800,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -240,8 +214,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.075
+					number = 0.07,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -251,8 +225,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 920
+					number = 860,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -266,8 +240,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.08
+					number = 0.075,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -277,15 +251,41 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1000
+					number = 920,
+					attr = "loadSpeed"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 0.08,
+					attr = "damageRatioBullet"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "loadSpeed"
+				}
+			}
+		}
+	},
 	time = 0,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 3,

@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			soundeffect = "event:/ui/kuaimen",
+			bgm = "battle-roma-sky",
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
+			soundeffect = "event:/ui/kuaimen",
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*snap*!",
-			bgm = "battle-roma-sky",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -55,10 +55,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whoa! Look how cool they look! You might win a Pulitzer for this one!",
 			typewriter = {
 				speed = 0.05,
@@ -69,10 +69,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I reckon so, too!",
 			typewriter = {
 				speed = 0.05,
@@ -93,12 +93,12 @@ return {
 			}
 		},
 		{
-			actor = 601080,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 601080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not JUST a journalist – I'm also one of your opponents! Name's Alfredo Oriani. This is Captain Pompey, and that's Giuseppe Garibaldi.",
 			typewriter = {
 				speed = 0.05,
@@ -106,8 +106,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -119,10 +119,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 602020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Greetings.",
 			typewriter = {
 				speed = 0.05,
@@ -133,10 +133,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Prepare yourself, challengers! The great Captain Pompey shall take you on!",
 			typewriter = {
 				speed = 0.05,
@@ -147,10 +147,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Draw your swords and show me your shimmering blades!",
 			typewriter = {
 				speed = 0.05,
@@ -200,10 +200,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes, just like that!",
 			typewriter = {
 				speed = 0.05,
@@ -211,12 +211,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
-			say = "*snap*!",
 			soundeffect = "event:/ui/kuaimen",
+			say = "*snap*!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -261,10 +261,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Could you take this at least a LITTLE seriously?",
 			typewriter = {
 				speed = 0.05,
@@ -275,10 +275,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 903030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Also, aren't YOU the challengers here? You're in Orthodoxy waters, so...",
 			typewriter = {
 				speed = 0.05,
@@ -289,10 +289,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well said! But enough words! It's time to do battle!",
 			typewriter = {
 				speed = 0.05,

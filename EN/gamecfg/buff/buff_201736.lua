@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026信标BOSS 雷根斯堡meta 阶段式胜利效果",
 	init_effect = "",
+	name = "2026信标BOSS 雷根斯堡meta 阶段式胜利效果",
+	time = 0,
 	stack = 1,
 	id = 201736,
 	picture = "",

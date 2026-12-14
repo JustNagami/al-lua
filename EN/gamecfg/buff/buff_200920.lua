@@ -26,14 +26,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "2024阿尔萨斯活动 死神之桥 本体",
 	time = 12,
-	color = "yellow",
+	name = "2024阿尔萨斯活动 死神之桥 本体",
+	init_effect = "",
+	id = 200920,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 200920,
+	color = "yellow",
 	icon = 200920,
 	last_effect = ""
 }

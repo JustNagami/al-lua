@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151729,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 15,
-	id = 151729,
+	color = "red",
 	icon = 151720,
 	last_effect = "",
 	effect_list = {
@@ -19,8 +19,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 100
+				number = 100,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -31,8 +31,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 100
+				number = 100,
+				attr = "loadSpeed"
 			}
 		},
 		{

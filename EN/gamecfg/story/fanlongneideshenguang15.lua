@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "Kingdom of Naples - Borderlands",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_1",
+			bgm = "story-shenguang-holy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Inside the fort's command center, the empress of the Eternal Night was organizing the latest intel.",
-			bgm = "story-shenguang-holy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -50,11 +50,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "The Banner of Eternal Night is deploying as planned. Night has already fallen on five of the member states, including the Dukedom of Milan.",
@@ -64,11 +64,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "As agreed, Milan will not mobilize, and the Genoan fleet is already on its way to Florence.",
@@ -78,11 +78,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "The Republic of Venice has split in two, and its march on the Ecclesia's territory has begun. It's but a matter of time before they raise the Banner.",
@@ -92,11 +92,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "We certainly got the jump on the Holy See. It's just a shame we couldn't kill Marco Polo.",
@@ -106,11 +106,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Yes, it is deplorable.",
@@ -120,11 +120,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "The Apostle was born by a prophecy from God... We slightly underestimated her capabilities in battle.",
@@ -134,11 +134,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Also, I'm concerned by that strange \"power of disintegration\" that Trento alluded to.",
@@ -148,11 +148,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "The Holy See may be steadily gaining control of more powerful divine weapons based on this \"key.\"",
@@ -162,11 +162,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "There is one more thing.",
@@ -176,11 +176,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "We've confirmed that a divine army is sealed inside the Armory of God that was opened the other day. Their combat capabilities are unknown.",
@@ -190,11 +190,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Which is to say, there's a good chance that we will grapple with more divine troops than we anticipated.",
@@ -204,11 +204,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Share this information with Cavour and see what Milan thinks.",
@@ -218,11 +218,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "What matters more than anything else is that the Banner is raised.",
@@ -232,11 +232,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "If we can't completely convert the Lattice of God's Light into the Domain of Eternal Night, we can't get the power needed to engage the divine army on equal footing.",
@@ -246,11 +246,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "The power Marco Polo demonstrated may come to pose a threat to the Domain.",
@@ -260,11 +260,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "I entrust general command to you.",
@@ -274,11 +274,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "I'm going to head to the front line and launch the assault on Rome. I'll meet the Holy See in person.",

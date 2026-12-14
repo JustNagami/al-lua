@@ -46,8 +46,8 @@ var_0_0.CHANGE_SKIN_LINK_DATA = {
 				type = var_0_0.change_parameter_link_skin,
 				link_parameter = {
 					{
-						name = "touch_drag1",
 						num = 0,
+						name = "touch_drag1",
 						match = true
 					}
 				}
@@ -57,8 +57,8 @@ var_0_0.CHANGE_SKIN_LINK_DATA = {
 				type = var_0_0.change_parameter_link_skin,
 				link_parameter = {
 					{
-						name = "touch_drag1",
 						num = 1,
+						name = "touch_drag1",
 						match = true
 					}
 				}
@@ -75,13 +75,13 @@ var_0_0.CHANGE_SKIN_LINK_DATA = {
 				type = var_0_0.change_parameter_link_skin,
 				link_parameter = {
 					{
-						name = "touch_drag1",
 						num = 1,
+						name = "touch_drag1",
 						match = true
 					},
 					{
-						name = "touch_drag2",
 						num = 1,
+						name = "touch_drag2",
 						match = true
 					}
 				}
@@ -91,13 +91,13 @@ var_0_0.CHANGE_SKIN_LINK_DATA = {
 				type = var_0_0.change_parameter_link_skin,
 				link_parameter = {
 					{
-						name = "touch_drag1",
 						num = 0,
+						name = "touch_drag1",
 						match = true
 					},
 					{
-						name = "touch_drag1",
 						num = 0,
+						name = "touch_drag1",
 						match = true
 					}
 				}
@@ -107,13 +107,13 @@ var_0_0.CHANGE_SKIN_LINK_DATA = {
 				type = var_0_0.change_parameter_link_skin,
 				link_parameter = {
 					{
-						name = "touch_drag1",
 						num = 1,
+						name = "touch_drag1",
 						match = true
 					},
 					{
-						name = "touch_drag2",
 						num = 0,
+						name = "touch_drag2",
 						match = true
 					}
 				}
@@ -129,18 +129,18 @@ var_0_0.CHANGE_SKIN_LINK_DATA = {
 				type = var_0_0.change_parameter_link_slot,
 				link_parameter = {
 					{
+						num = 0,
 						name = "touch_drag7",
-						num = 0,
 						match = true
 					},
 					{
+						num = 0,
 						name = "touch_drag1",
-						num = 0,
 						match = true
 					},
 					{
-						name = "touch_drag2",
 						num = 0,
+						name = "touch_drag2",
 						match = true
 					}
 				},
@@ -275,18 +275,18 @@ var_0_0.CHANGE_SKIN_LINK_DATA = {
 				type = var_0_0.change_parameter_link_slot,
 				link_parameter = {
 					{
-						name = "touch_drag7",
 						num = 1,
+						name = "touch_drag7",
 						match = true
 					},
 					{
+						num = 0,
 						name = "touch_drag1",
-						num = 0,
 						match = true
 					},
 					{
-						name = "touch_drag2",
 						num = 0,
+						name = "touch_drag2",
 						match = true
 					}
 				},
@@ -421,18 +421,18 @@ var_0_0.CHANGE_SKIN_LINK_DATA = {
 				type = var_0_0.change_parameter_link_slot,
 				link_parameter = {
 					{
+						num = 0,
 						name = "touch_drag7",
-						num = 0,
 						match = true
 					},
 					{
-						name = "touch_drag1",
 						num = 1,
+						name = "touch_drag1",
 						match = true
 					},
 					{
-						name = "touch_drag2",
 						num = 0,
+						name = "touch_drag2",
 						match = true
 					}
 				},
@@ -567,18 +567,18 @@ var_0_0.CHANGE_SKIN_LINK_DATA = {
 				type = var_0_0.change_parameter_link_slot,
 				link_parameter = {
 					{
+						num = 1,
 						name = "touch_drag7",
-						num = 1,
 						match = true
 					},
 					{
+						num = 1,
 						name = "touch_drag1",
-						num = 1,
 						match = true
 					},
 					{
-						name = "touch_drag2",
 						num = 0,
+						name = "touch_drag2",
 						match = true
 					}
 				},
@@ -713,18 +713,18 @@ var_0_0.CHANGE_SKIN_LINK_DATA = {
 				type = var_0_0.change_parameter_link_slot,
 				link_parameter = {
 					{
+						num = 0,
 						name = "touch_drag7",
-						num = 0,
 						match = true
 					},
 					{
+						num = 0,
 						name = "touch_drag1",
-						num = 0,
 						match = true
 					},
 					{
-						name = "touch_drag2",
 						num = 1,
+						name = "touch_drag2",
 						match = true
 					}
 				},
@@ -859,18 +859,18 @@ var_0_0.CHANGE_SKIN_LINK_DATA = {
 				type = var_0_0.change_parameter_link_slot,
 				link_parameter = {
 					{
+						num = 1,
 						name = "touch_drag7",
-						num = 1,
 						match = true
 					},
 					{
-						name = "touch_drag1",
 						num = 0,
+						name = "touch_drag1",
 						match = true
 					},
 					{
-						name = "touch_drag2",
 						num = 1,
+						name = "touch_drag2",
 						match = true
 					}
 				},
@@ -1005,18 +1005,18 @@ var_0_0.CHANGE_SKIN_LINK_DATA = {
 				type = var_0_0.change_parameter_link_slot,
 				link_parameter = {
 					{
-						name = "touch_drag7",
 						num = 0,
+						name = "touch_drag7",
 						match = true
 					},
 					{
+						num = 1,
 						name = "touch_drag1",
-						num = 1,
 						match = true
 					},
 					{
-						name = "touch_drag2",
 						num = 1,
+						name = "touch_drag2",
 						match = true
 					}
 				},
@@ -1151,18 +1151,18 @@ var_0_0.CHANGE_SKIN_LINK_DATA = {
 				type = var_0_0.change_parameter_link_slot,
 				link_parameter = {
 					{
+						num = 1,
 						name = "touch_drag7",
-						num = 1,
 						match = true
 					},
 					{
+						num = 1,
 						name = "touch_drag1",
-						num = 1,
 						match = true
 					},
 					{
-						name = "touch_drag2",
 						num = 1,
+						name = "touch_drag2",
 						match = true
 					}
 				},

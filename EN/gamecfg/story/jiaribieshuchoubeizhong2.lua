@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Planning the Villa Vacation\n\n<size=45>2 Negotiation Strategy</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
-			say = "After a lot of thinking, I came to the conclusion that having our yearly vacation on an island resort wasn't such a bad idea.",
 			bgm = "story-richang-13",
+			say = "After a lot of thinking, I came to the conclusion that having our yearly vacation on an island resort wasn't such a bad idea.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "This brings us to today, in my office...",
@@ -40,26 +40,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...And that's the long and short of it. What do you all think?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -96,10 +96,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Um, Enterprise, I get the feeling she's picturing something completely different...",
 			typewriter = {
 				speed = 0.05,
@@ -253,10 +253,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll bet Akashi hiked this vacation's price as high as she could!",
 			typewriter = {
 				speed = 0.05,
@@ -267,10 +267,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah, I don't think we should let her rip us off like this.",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Come on, I know how badly you all wanna go, it's written all over your faces!",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But, in the eyes of that shrewd business cat, this looks exactly like an open invitation to set any price she pleases!",
 			typewriter = {
 				speed = 0.05,
@@ -322,10 +322,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We're not just gonna sit here and let her scam us, are we?",
 			typewriter = {
 				speed = 0.05,
@@ -397,12 +397,12 @@ return {
 			}
 		},
 		{
-			actor = 102340,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102340,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh! Now go and nitpick this thing to heck! For our wallets!",
 			typewriter = {
 				speed = 0.05,
@@ -423,10 +423,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, sometimes you just have to take the bull by the horns. Or the cat.",
 			typewriter = {
 				speed = 0.05,
@@ -436,11 +436,11 @@ return {
 		{
 			portrait = 102160,
 			side = 2,
-			bgName = "bg_story_task_2",
-			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_story_task_2",
 			fontsize = 60,
 			actorName = "Memphis",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Come on, people! Let's give this our all!",
 			typewriter = {
@@ -448,17 +448,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -471,11 +471,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			actorName = "Everyone",
+			hidePaintObj = true,
 			say = "YEAH!",
 			typewriter = {
 				speed = 0.05,
@@ -494,9 +494,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sometime later...",
 			typewriter = {
@@ -504,17 +504,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -531,10 +531,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, I'm here, nya. Finished your inspection yet, nya?",
 			typewriter = {
 				speed = 0.05,
@@ -545,10 +545,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Nya? What do you mean you found 2,743 issues, nya?!",
 			typewriter = {
 				speed = 0.05,
@@ -559,10 +559,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I... I have to respond to ALL of them, nya?!",
 			typewriter = {
 				speed = 0.05,
@@ -586,10 +586,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, I think it's best to go through all the issues in painstaking detail.",
 			typewriter = {
 				speed = 0.05,
@@ -600,10 +600,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...How about 15%, nya?",
 			typewriter = {
 				speed = 0.05,
@@ -626,10 +626,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll give you 20%, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -640,10 +640,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I wonder how the construction of new buildings on Seabreeze Island is progressing.",
 			typewriter = {
 				speed = 0.05,
@@ -654,10 +654,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "25%, nya!!",
 			typewriter = {
 				speed = 0.05,
@@ -680,10 +680,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Okay, 30%, nya!!!",
 			typewriter = {
 				speed = 0.05,
@@ -707,10 +707,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I also really want to go on this vacation, so this is your final chance – what's your price?",
 			typewriter = {
 				speed = 0.05,
@@ -721,10 +721,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "40%! A 40% discount, nya! I can't afford to go any lower, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -732,8 +732,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -758,10 +758,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sob*... *sniff*... Nya...",
 			typewriter = {
 				speed = 0.05,
@@ -769,8 +769,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -808,10 +808,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And no regrets or cancelations, nya! Thank you for your patronyage!",
 			typewriter = {
 				speed = 0.05,
@@ -819,8 +819,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Then, Akashi bolted out at breakneck speed, and our vacation destination was officially set in stone.",

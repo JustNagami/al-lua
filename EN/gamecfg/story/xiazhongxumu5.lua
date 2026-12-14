@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "story-hrr",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -31,19 +31,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_501",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_501",
 			say = "The bishop in black sat at her office desk, handling paperwork as efficiently as ever.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -67,10 +67,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Following the netherworld's disappearance, the world is undergoing a post-war renaissance.",
 			typewriter = {
 				speed = 0.05,
@@ -81,10 +81,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But we still haven't found a way to reverse the corrosion of the land we've lost.",
 			typewriter = {
 				speed = 0.05,
@@ -95,10 +95,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Based on the Compiling Field's interpretations, it may not be possible at all.",
 			typewriter = {
 				speed = 0.05,
@@ -109,10 +109,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Even if it keeps up public morale, we can't go on lying forever.",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The revival of the nexus test site will require more land and power...",
 			typewriter = {
 				speed = 0.05,
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "Lost in thought, Clemenceau idly sketched a drawing on the paper before her.",
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "It was a black sun hanging above a cathedral.",
@@ -156,28 +156,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_501",
+			soundeffect = "event:/ui/didi",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "BEEP BEEP!",
-			soundeffect = "event:/ui/didi",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -188,10 +188,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is this... an alert from the Black Sun's automated monitoring system?",
 			typewriter = {
 				speed = 0.05,
@@ -202,10 +202,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Has the space been breached? That's odd... The conceptual anchors haven't detected any anomalies.",
 			typewriter = {
 				speed = 0.05,
@@ -216,10 +216,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heh... Maybe the absence of anomalies is the biggest anomaly of all. I'd best be fully prepared before I investigate.",
 			typewriter = {
 				speed = 0.05,
@@ -227,28 +227,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_firedust_5",
+			bgm = "theme-vichy-church",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The Black Sun hung high overhead, casting cold light upon the world.",
-			bgm = "theme-vichy-church",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -272,10 +272,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 905020,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Now to check the alert logs...",
 			typewriter = {
 				speed = 0.05,
@@ -286,10 +286,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 905020,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Hm? There are no logs... The Black Sun system never alerted anything in the first place.",
 			typewriter = {
 				speed = 0.05,
@@ -300,10 +300,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 905020,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "No... This must be deception, too. Are they trying to make me dismiss it as my imagination?",
 			typewriter = {
 				speed = 0.05,
@@ -324,29 +324,29 @@ return {
 			}
 		},
 		{
-			actor = 900565,
-			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
-			nameColor = "#FFC960",
-			say = "I am Clemenceau, Cardinal of the Order of the Black Sun.",
+			side = 2,
 			bgm = "theme-vichy-slaughter",
+			actor = 900565,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
+			say = "I am Clemenceau, Cardinal of the Order of the Black Sun.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -367,10 +367,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_5",
 			hidePaintObj = true,
+			side = 2,
 			say = "A golden shockwave ran through the space, vaporizing the wisps of crimson-black smoke around her.",
 			typewriter = {
 				speed = 0.05,
@@ -461,8 +461,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Recording",
+			side = 2,
 			bgName = "bg_firedust_5",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -474,8 +474,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Recording",
+			side = 2,
 			bgName = "bg_firedust_5",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",

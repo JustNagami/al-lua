@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_525",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When the light dissipated, Royal Fortune awakened in bed.",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "She shot up, nearly sending Terminal flying in the process.",
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "However, nobody else was there.",
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "After that complaint, she slapped herself in the cheeks a few times.",
@@ -156,27 +156,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_177",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_177",
 			say = "While she gathered personnel and prepared for the day's adventure, a commotion happened to break out at the main island's gathering place.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Yesterday's sudden crisis had led to an impressive display of teamwork among the isles's fleets.",
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "However, the coming of a new day made them restless and rowdy once again.",
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Fights broke out over patrol schedules, distrust over the Nebula Guardians and the Church of the Goddess, and perceived unfairness in resource allocation.",
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Fortunately, Queen Anne's Revenge was well prepared for this. She resolved these issues swiftly. Armed with overwhelming support from the various fleets, she established a set of provisional regulations for Islas de Libertád.",
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Once all was settled, she left them and set sail for Isla Segunda with the Tempesta and Church of the Goddess fleets in search of the day's treasure.",
@@ -239,9 +239,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_jufengv3_1",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sheer rock cliffs towered a hundred meters high, forming a natural barrier around the second island.",
 			typewriter = {
@@ -249,17 +249,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "However, the treasure map opened the way inside for the well-equipped explorers, revealing its secrets.",
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "The island's interior was ancient ruins, and the rock walls were a mere facade that concealed them.",
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "Labyrinthine passages stretched in all directions, even to the clifftops above and depths below. That explained half of why Queen Anne's Revenge had dubbed this place the metallic \"cave.\"",
@@ -304,11 +304,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Following a preliminary investigation of the area above, we've managed to find some valuable supplies.",
@@ -318,11 +318,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "This is where I found the star map drawn on the invitation – the Resonant Star Chart.",
@@ -332,11 +332,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It was after I discovered these items resembling entry tickets that I thought to send the invitation.",
@@ -376,11 +376,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Unfortunately, even I don't know if it conceals any hidden rooms like the ancient temple.",
@@ -405,11 +405,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hah, don't even bother. I have a more efficient solution!",
@@ -419,11 +419,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Terminal, scan the cave's structure and discover any hidden passages for us!",
@@ -448,8 +448,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grimoire Terminal",
+			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Ancient Artifact",
 			hidePaintObj = true,
@@ -461,8 +461,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grimoire Terminal",
+			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Ancient Artifact",
 			hidePaintObj = true,
@@ -474,8 +474,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grimoire Terminal",
+			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Ancient Artifact",
 			hidePaintObj = true,
@@ -487,8 +487,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grimoire Terminal",
+			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Ancient Artifact",
 			hidePaintObj = true,
@@ -500,8 +500,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "All except for Royal Fortune watched on in slack-jawed surprise as a map of the area was projected in mid-air.",
@@ -511,11 +511,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Anne, did you draw a map last time you came here? Let's compare them for differences!",
@@ -525,27 +525,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "Upon comparing the two maps, the group discovered several differences between them.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -553,8 +553,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "With Terminal's help, they took a quick tour of all the hidden rooms.",
@@ -564,8 +564,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "They found veritable troves of ancient relics, though their uses were unclear at best.",
@@ -575,8 +575,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "Their greatest rewards, however, were a bounty of high-quality ancient alloys and ancient crystals – objects that could power the Polises' walls, Temples of the Goddess, and virtually all of the ancient ruins sites in Islas de Libertád.",
@@ -586,8 +586,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "And though by accident, Dolphin managed to deploy the massive cannons hidden in the rock walls, bolstering the island's defenses.",
@@ -597,8 +597,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "However, the Goddess-level relic that Ganj-i-Sawai spoke of was nowhere to be found.",
@@ -608,8 +608,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "This left just one final place to be searched.",

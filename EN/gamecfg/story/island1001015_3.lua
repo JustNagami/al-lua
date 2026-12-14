@@ -4,18 +4,18 @@ return {
 	map = {},
 	scripts = {
 		{
+			animation = "nod",
 			say = "(Hmm. This should be it. Camouflaging an elevator as a display case – now that's clever.)",
 			characterId = 0,
 			camera = "StoryCamera3",
-			animation = "nod",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "(Let's see... Are these the controls?)",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

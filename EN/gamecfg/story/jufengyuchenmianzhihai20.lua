@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_539",
+			bgm = "story-temepest-1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A whistle blew and sails were hoisted. The weather was ideal for a voyage.",
-			bgm = "story-temepest-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "The treasure hunters of Tempesta stand on the deck, their red hair blowing in the wind.",
@@ -44,11 +44,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_539",
 			factiontag = "The Freespirited Tempesta",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Aahh! Nothin' beats the sea breeze!",
@@ -163,11 +163,11 @@ return {
 			}
 		},
 		{
-			actor = 9600090,
 			side = 2,
 			bgName = "star_level_bg_539",
 			factiontag = "The Freespirited Tempesta",
 			dir = 1,
+			actor = 9600090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Don't you want to know what?",
@@ -237,11 +237,11 @@ return {
 			}
 		},
 		{
-			actor = 9600090,
 			side = 2,
 			bgName = "star_level_bg_539",
 			factiontag = "The Freespirited Tempesta",
 			dir = 1,
+			actor = 9600090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You heard me.",
@@ -281,11 +281,11 @@ return {
 			}
 		},
 		{
-			actor = 9600090,
 			side = 2,
 			bgName = "star_level_bg_539",
 			factiontag = "The Freespirited Tempesta",
 			dir = 1,
+			actor = 9600090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "By spreading the story of Tempesta and the Sleeping Sea.",

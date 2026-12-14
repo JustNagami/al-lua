@@ -9,9 +9,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_663",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_663",
 			bgm = "story-richang-5",
 			actor = 705101,
 			nameColor = "#A9F548FF",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -65,10 +65,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Weren't you excited to come here together?",
 			typewriter = {
 				speed = 0.05,
@@ -104,14 +104,14 @@ return {
 			}
 		},
 		{
-			actor = 705101,
 			side = 2,
 			bgName = "star_level_bg_663",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705101,
 			nameColor = "#A9F548FF",
 			say = "Moonlight falls on the water's ripples.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -179,10 +179,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_663",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "We're at a water park, and you're focused on the ropes?",
 			typewriter = {
 				speed = 0.05,
@@ -251,10 +251,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "We haven't even done anything yet...",
 			typewriter = {
 				speed = 0.05,
@@ -397,10 +397,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "(Okay, but this looks way too real...)",
 			typewriter = {
 				speed = 0.05,
@@ -413,10 +413,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Uhh, Sinop... Are you okay?",
 			typewriter = {
 				speed = 0.05,
@@ -544,10 +544,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Are you alright?",
 			typewriter = {
 				speed = 0.05,
@@ -632,10 +632,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Gotta make it nice and tight so it doesn't come undone again.",
 			typewriter = {
 				speed = 0.05,

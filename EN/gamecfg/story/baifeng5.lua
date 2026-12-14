@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_191",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Before long, a perfectly round ball of lustrous incense lies atop a silk handkerchief.",
+			bgName = "star_level_bg_191",
 			bgm = "story-richang-quiet",
+			say = "Before long, a perfectly round ball of lustrous incense lies atop a silk handkerchief.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "Hakuhou smiles lovingly upon it, satisfied with our work.",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "She plucks the ball from the handkerchief and places it in the incense burner. After a moment, a wisp of smoke rises, filling the room with fragrance.",
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "It's remarkably similar to the smell of the courtyard from earlier, though softer, and with a lingering aftertaste.",
@@ -132,10 +132,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Almost like it's far from enough.",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "While we're at it, Commander, why don't we play a little incense game together?",
 			typewriter = {
 				speed = 0.05,
@@ -186,10 +186,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "While there are three scenes, there is one boat to carry us through them.",
 			typewriter = {
 				speed = 0.05,
@@ -197,8 +197,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "She leans forward slightly and brushes her fingertips up my chest and to my neck, releasing the scent there.",
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "Along with a tinge of her own fragrance.",
@@ -222,10 +222,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do you smell that? This scent contains your own warmth, though mixed with my traces.",
 			typewriter = {
 				speed = 0.05,
@@ -236,10 +236,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Our breaths will melt together, creating the boat that carries your consciousness.",
 			typewriter = {
 				speed = 0.05,
@@ -250,10 +250,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "To prevent yourself from getting lost in the scenery, you must first memorize the vessel's aroma.",
 			typewriter = {
 				speed = 0.05,
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "With a flick of her wrist, she wafts the aroma rising from the burner in my direction.",
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "I close my eyes and slowly inhale the scent.",
@@ -296,8 +296,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "For a moment, it's as if I've been transported to the courtyard. I hear water rushing through bamboo, and I see leaves dancing in the wind.",
@@ -320,10 +320,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wow. It's like we turned back time.",
 			typewriter = {
 				speed = 0.05,
@@ -331,13 +331,13 @@ return {
 			}
 		},
 		{
-			actor = 307160,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That feeling means that your ship has made a smooth entrance upon the scene.",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It smells good, but... I feel a little light-headed. Like I'm in a dream, or something.",
 			typewriter = {
 				speed = 0.05,
@@ -407,10 +407,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "However, we've only just begun. Please join me as we journey to ever deeper elegance.",
 			typewriter = {
 				speed = 0.05,
@@ -421,10 +421,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't worry. I will be here to watch over you so that you never lose your way.",
 			typewriter = {
 				speed = 0.05,
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "Hakuhou's voice turns gentler, washing over my ears like the tide.",
@@ -443,8 +443,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "My thoughts slow down as my sense of smell sharpens.",

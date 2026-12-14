@@ -1,12 +1,12 @@
 return {
-	hideRecord = true,
 	mode = 2,
-	dialogbox = 3,
 	once = true,
-	id = "SAICHEDAFUWENGEVENTV2-bunao2",
-	skipTip = false,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	dialogbox = 3,
+	id = "SAICHEDAFUWENGEVENTV2-bunao2",
+	skipTip = false,
 	scripts = {
 		{
 			portrait = "event_icon_5",

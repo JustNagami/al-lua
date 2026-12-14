@@ -25,8 +25,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "cri",
 				number = 0.01,
+				attr = "cri",
 				index = {
 					1
 				}
@@ -39,8 +39,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 100
+				number = 100,
+				attr = "attackRating"
 			}
 		},
 		{
@@ -85,8 +85,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.01,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -99,8 +99,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 100
+					number = 100,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -146,8 +146,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.0109,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -160,8 +160,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 109
+					number = 109,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -207,8 +207,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.0118,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -221,8 +221,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 118
+					number = 118,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -268,8 +268,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.013,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -282,8 +282,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 130
+					number = 130,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -329,8 +329,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.0139,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -343,8 +343,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 139
+					number = 139,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -390,8 +390,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.0148,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -404,8 +404,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 148
+					number = 148,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -451,8 +451,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.016,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -465,8 +465,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 160
+					number = 160,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -512,8 +512,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.0172,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -526,8 +526,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 172
+					number = 172,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -573,8 +573,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.0184,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -587,8 +587,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 184
+					number = 184,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -634,8 +634,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.02,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -648,8 +648,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 200
+					number = 200,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -675,9 +675,9 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "",
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 10,

@@ -14,11 +14,11 @@ pg.base.dorm3d_dance = {}
 ;(function()
 	pg.base.dorm3d_dance[10517] = {
 		default_camera = "dance_camera1",
+		song_name = "Charming Encounter",
 		director_name = "[sequence]",
 		timeline_scene = "Dance_10517",
-		finish_anim = "weixiao",
 		id = 10517,
-		song_name = "Charming Encounter",
+		finish_anim = "weixiao",
 		cucoloris_group = {
 			{
 				101,
@@ -49,11 +49,11 @@ pg.base.dorm3d_dance = {}
 	}
 	pg.base.dorm3d_dance[30707] = {
 		default_camera = "dance_camera1",
+		song_name = "Today's Phoenix_shade",
 		director_name = "[sequence]",
 		timeline_scene = "Dance_30707",
-		finish_anim = "weixiao",
 		id = 30707,
-		song_name = "Today's Phoenix_shade",
+		finish_anim = "weixiao",
 		cucoloris_group = {
 			{
 				201,
@@ -84,11 +84,11 @@ pg.base.dorm3d_dance = {}
 	}
 	pg.base.dorm3d_dance[49905] = {
 		default_camera = "dance_camera1",
+		song_name = "The Deep Beckons",
 		director_name = "[sequence]",
 		timeline_scene = "Dance_49905",
-		finish_anim = "weixiao",
 		id = 49905,
-		song_name = "The Deep Beckons",
+		finish_anim = "weixiao",
 		cucoloris_group = {
 			{
 				301,
@@ -119,11 +119,11 @@ pg.base.dorm3d_dance = {}
 	}
 	pg.base.dorm3d_dance[20220] = {
 		default_camera = "dance_camera1",
+		song_name = "Poolside Rhythm",
 		director_name = "[sequence]",
 		timeline_scene = "Dance_20220",
-		finish_anim = "weixiao",
 		id = 20220,
-		song_name = "Poolside Rhythm",
+		finish_anim = "weixiao",
 		cucoloris_group = {
 			{
 				401,

@@ -103,8 +103,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[1001] = {
 		name = "Bedroom",
 		record_time = 60,
-		id = 1001,
 		room_id = 1,
+		id = 1001,
 		watch_camera = "Bed",
 		regular_anim = {
 			{
@@ -166,8 +166,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[1002] = {
 		name = "Dining Area",
 		record_time = 60,
-		id = 1002,
 		room_id = 1,
+		id = 1002,
 		watch_camera = "Table",
 		regular_anim = {
 			{
@@ -225,8 +225,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[1003] = {
 		name = "Living Area",
 		record_time = 60,
-		id = 1003,
 		room_id = 1,
+		id = 1003,
 		watch_camera = "Chair",
 		regular_anim = {
 			{
@@ -292,8 +292,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[2001] = {
 		name = "Bedroom",
 		record_time = 60,
-		id = 2001,
 		room_id = 2,
+		id = 2001,
 		watch_camera = "Bed",
 		regular_anim = {
 			{
@@ -356,8 +356,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[2002] = {
 		name = "Dining Area",
 		record_time = 60,
-		id = 2002,
 		room_id = 2,
+		id = 2002,
 		watch_camera = "Table",
 		regular_anim = {
 			{
@@ -420,8 +420,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[2003] = {
 		name = "Living Area",
 		record_time = 60,
-		id = 2003,
 		room_id = 2,
+		id = 2003,
 		watch_camera = "Chair",
 		regular_anim = {
 			{
@@ -488,8 +488,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[3001] = {
 		name = "Bedroom",
 		record_time = 60,
-		id = 3001,
 		room_id = 3,
+		id = 3001,
 		watch_camera = "Bed",
 		regular_anim = {
 			{
@@ -559,8 +559,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[3002] = {
 		name = "Amusement Area",
 		record_time = 60,
-		id = 3002,
 		room_id = 3,
+		id = 3002,
 		watch_camera = "Table",
 		regular_anim = {
 			{
@@ -626,8 +626,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[3003] = {
 		name = "Living Area",
 		record_time = 60,
-		id = 3003,
 		room_id = 3,
+		id = 3003,
 		watch_camera = "Chair",
 		regular_anim = {
 			{
@@ -693,8 +693,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[4001] = {
 		name = "Beach Chair",
 		record_time = 60,
-		id = 4001,
 		room_id = 4,
+		id = 4001,
 		watch_camera = "Tianlangxing",
 		regular_anim = {
 			{
@@ -760,8 +760,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[4002] = {
 		name = "Beach Parasol",
 		record_time = 60,
-		id = 4002,
 		room_id = 4,
+		id = 4002,
 		watch_camera = "Nengdai",
 		regular_anim = {
 			{
@@ -827,8 +827,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[4003] = {
 		name = "Beach",
 		record_time = 60,
-		id = 4003,
 		room_id = 4,
+		id = 4003,
 		watch_camera = "Ankeleiqi",
 		regular_anim = {
 			{
@@ -894,8 +894,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[11001] = {
 		name = "Bedroom",
 		record_time = 60,
-		id = 11001,
 		room_id = 11,
+		id = 11001,
 		watch_camera = "Bed",
 		regular_anim = {
 			{
@@ -959,8 +959,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[11002] = {
 		name = "Dining Area",
 		record_time = 60,
-		id = 11002,
 		room_id = 11,
+		id = 11002,
 		watch_camera = "Table",
 		regular_anim = {
 			{
@@ -1024,8 +1024,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[11003] = {
 		name = "Living Area",
 		record_time = 60,
-		id = 11003,
 		room_id = 11,
+		id = 11003,
 		watch_camera = "Chair",
 		regular_anim = {
 			{
@@ -1093,8 +1093,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[12001] = {
 		name = "Bedroom",
 		record_time = 60,
-		id = 12001,
 		room_id = 12,
+		id = 12001,
 		watch_camera = "Bed",
 		regular_anim = {
 			{
@@ -1163,8 +1163,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[12002] = {
 		name = "Dining Area",
 		record_time = 60,
-		id = 12002,
 		room_id = 12,
+		id = 12002,
 		watch_camera = "Table",
 		regular_anim = {
 			{
@@ -1229,8 +1229,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[12003] = {
 		name = "Living Area",
 		record_time = 60,
-		id = 12003,
 		room_id = 12,
+		id = 12003,
 		watch_camera = "Chair",
 		regular_anim = {
 			{
@@ -1303,8 +1303,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[14001] = {
 		name = "Bedroom",
 		record_time = 60,
-		id = 14001,
 		room_id = 14,
+		id = 14001,
 		watch_camera = "Bed",
 		regular_anim = {
 			{
@@ -1373,8 +1373,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[14002] = {
 		name = "Study",
 		record_time = 60,
-		id = 14002,
 		room_id = 14,
+		id = 14002,
 		watch_camera = "Table",
 		regular_anim = {
 			{
@@ -1439,8 +1439,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[14003] = {
 		name = "Parlor",
 		record_time = 60,
-		id = 14003,
 		room_id = 14,
+		id = 14003,
 		watch_camera = "Chair",
 		regular_anim = {
 			{
@@ -1505,8 +1505,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[16001] = {
 		name = "Stage",
 		record_time = 60,
-		id = 16001,
 		room_id = 16,
+		id = 16001,
 		watch_camera = "xinzexi",
 		regular_anim = {
 			{
@@ -1582,8 +1582,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[16002] = {
 		name = "Bar Counter",
 		record_time = 60,
-		id = 16002,
 		room_id = 16,
+		id = 16002,
 		watch_camera = "dafeng",
 		regular_anim = {
 			{
@@ -1659,8 +1659,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[16003] = {
 		name = "Box Seats",
 		record_time = 60,
-		id = 16003,
 		room_id = 16,
+		id = 16003,
 		watch_camera = "aijier",
 		regular_anim = {
 			{
@@ -1736,8 +1736,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[16004] = {
 		name = "Recreational Space",
 		record_time = 60,
-		id = 16004,
 		room_id = 16,
+		id = 16004,
 		watch_camera = "tianlangxing",
 		regular_anim = {
 			{
@@ -1813,8 +1813,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[21001] = {
 		name = "Bedroom",
 		record_time = 60,
-		id = 21001,
 		room_id = 21,
+		id = 21001,
 		watch_camera = "Bed",
 		regular_anim = {
 			{
@@ -1879,8 +1879,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[21002] = {
 		name = "Workshop",
 		record_time = 60,
-		id = 21002,
 		room_id = 21,
+		id = 21002,
 		watch_camera = "Table",
 		regular_anim = {
 			{
@@ -1945,8 +1945,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[21003] = {
 		name = "Living Room",
 		record_time = 60,
-		id = 21003,
 		room_id = 21,
+		id = 21003,
 		watch_camera = "Chair",
 		regular_anim = {
 			{
@@ -2007,8 +2007,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[26001] = {
 		name = "Parking Area",
 		record_time = 60,
-		id = 26001,
 		room_id = 26,
+		id = 26001,
 		watch_camera = "Parking",
 		regular_anim = {
 			{
@@ -2064,8 +2064,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[26002] = {
 		name = "Rest Area",
 		record_time = 60,
-		id = 26002,
 		room_id = 26,
+		id = 26002,
 		watch_camera = "Relax",
 		regular_anim = {
 			{
@@ -2111,8 +2111,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[26003] = {
 		name = "Training Area",
 		record_time = 60,
-		id = 26003,
 		room_id = 26,
+		id = 26003,
 		watch_camera = "Train",
 		regular_anim = {
 			{
@@ -2158,8 +2158,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[22001] = {
 		name = "Bedroom",
 		record_time = 60,
-		id = 22001,
 		room_id = 22,
+		id = 22001,
 		watch_camera = "Bed",
 		regular_anim = {
 			{
@@ -2220,8 +2220,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[22002] = {
 		name = "Study",
 		record_time = 60,
-		id = 22002,
 		room_id = 22,
+		id = 22002,
 		watch_camera = "Table",
 		regular_anim = {
 			{
@@ -2286,8 +2286,8 @@ pg.base.dorm3d_camera_zone_template = {}
 	pg.base.dorm3d_camera_zone_template[22003] = {
 		name = "Living Room",
 		record_time = 60,
-		id = 22003,
 		room_id = 22,
+		id = 22003,
 		watch_camera = "Chair",
 		regular_anim = {
 			{

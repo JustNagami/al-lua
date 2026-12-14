@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_aircraft_future",
+			bgm = "story-richang-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "As the light fades, my mind finally clears up.",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "Far from it, I'm refreshed, as if I've just had the best sleep of my life.",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "Whatever the intent behind that was, it turned out for the better for me.",
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "I gaze out the window to find bushes, weeds, and the mangled ruins of a palace.",
@@ -166,13 +166,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
+			hidePainting = true,
 			dir = 1,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "Nngh... Is this the Tribunal's Hand?",
 			typewriter = {
 				speed = 0.05,
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "There's a familiar voice.",
@@ -194,10 +194,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Oh? Commander...? I thought you all went home already.",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Am I dreaming right now?",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "With you...? What did you mean?",
 			typewriter = {
 				speed = 0.05,
@@ -262,10 +262,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Wait a second! With you... D-does that mean this isn't a dream, and I've really left with you?!",
 			typewriter = {
 				speed = 0.05,
@@ -273,8 +273,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -286,10 +286,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "How could this have happened?!",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Ooh... Now that you mention it, that does make sense! You haven't paid me yet!",
 			typewriter = {
 				speed = 0.05,
@@ -345,10 +345,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Can I have my money now?",
 			typewriter = {
 				speed = 0.05,
@@ -372,10 +372,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Extend it?",
 			typewriter = {
 				speed = 0.05,
@@ -399,10 +399,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "A mercenary contract that goes beyond worlds... That sounds cool! I'd love to!",
 			typewriter = {
 				speed = 0.05,

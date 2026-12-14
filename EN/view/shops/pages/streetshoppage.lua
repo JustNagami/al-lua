@@ -149,9 +149,9 @@ function var_0_0.RefreshUI(arg_14_0)
 		local var_19_1 = ShopConst.GetShopConfig(var_19_0)
 
 		pg.MsgboxMgr.GetInstance():ShowMsgBox({
-			noText = "text_cancel",
-			hideNo = false,
 			yesText = "text_confirm",
+			hideNo = false,
+			noText = "text_cancel",
 			content = i18n("refresh_shopStreet_question", i18n("word_" .. id2res(var_19_1.resource_type) .. "_icon"), var_19_1.resource_num, arg_14_0.shop.flashCount),
 			onYes = function()
 				arg_14_0:emit(NewShopMainMediator.REFRESH_STREET_SHOP, var_19_0)

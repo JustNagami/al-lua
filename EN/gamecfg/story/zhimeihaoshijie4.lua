@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -22,14 +22,14 @@ return {
 			}
 		},
 		{
-			actor = 107060,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "We have located all of the Sirens' hidden test sites across the Pacific.",
 			bgm = "battle-eagleunion",
+			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "We have located all of the Sirens' hidden test sites across the Pacific.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -39,8 +39,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -51,10 +51,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now it is time to clear them out in one fell swoop and restore peace to this ocean.",
 			typewriter = {
 				speed = 0.05,
@@ -87,27 +87,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_luoxuan_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_luoxuan_1",
 			say = "There are operations taking place across the world to eliminate the remnants of the Sirens.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_luoxuan_1",
 			hidePaintObj = true,
 			say = "Among all the regions, the one with the largest remnant force is the Pacific Ocean.",
@@ -126,8 +126,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_luoxuan_1",
 			hidePaintObj = true,
 			say = "It's for that reason that I've returned to PH Harbor to resume a duty that I haven't performed in a long time – that of a fleet commander.",
@@ -211,27 +211,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_555",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_555",
 			say = "Later that night...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_555",
 			hidePaintObj = true,
 			say = "During my voyage with the fleet, I had something I hadn't experienced in a while – a dream.",
@@ -250,28 +250,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_491",
+			bgm = "story-amahara-stage3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A figure draped in red was running through a field of dark clouds.",
-			bgm = "story-amahara-stage3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "She was cradling the Watatsumi, a faint light emitting from her body.",
@@ -316,8 +316,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "Her expression was contorted with panic, like something was chasing her from behind.",
@@ -330,10 +330,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Please... Please make haste!",
 			typewriter = {
 				speed = 0.05,
@@ -341,28 +341,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "bgm-waterwave",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Pure white enveloped the world in an instant. Akagi, the dark clouds, and everything else were gone.",
-			bgm = "bgm-waterwave",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

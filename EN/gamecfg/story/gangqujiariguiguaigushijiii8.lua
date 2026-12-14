@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
-			say = "I am a modest alchemist, and I'm a little different from others.",
 			bgm = "story-ghostnight-fascinsting",
+			say = "I am a modest alchemist, and I'm a little different from others.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
 			say = "In truth, an alchemical experiment of mine went awry, and for some reason, it sent me to a strange new land.",
 			typewriter = {
@@ -84,11 +84,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "This is my disciple, who I recently took on. She used to be a \"shrine maiden,\" whatever that is.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -98,11 +98,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "Under my guidance, she has made slow but steady strides toward becoming an excellent alchemist.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -150,11 +150,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_192",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301572,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Did you never see any ghosts when you were a shrine maiden?",
 			typewriter = {
 				speed = 0.05,
@@ -203,11 +203,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "She gives me an awkward smile. Just as I reach out to pat her head, the flames of the candles standing on the table suddenly flicker.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -229,28 +229,28 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			bgName = "star_level_bg_192",
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "Everything goes dark for a moment, only to return to normal just a blink of the eye later.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -261,11 +261,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "She releases her embrace around me, her cheeks red and flushed. Out of sheer embarrassment, she turns her back to me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -313,11 +313,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "Translucent creatures with adorable looks hover near the door, staring at us while looking slightly afraid.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -327,11 +327,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "Harutsuki grasps my fingers, her eyes glowing with excitement.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -341,11 +341,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "Sensing that we mean them no harm, the ghostly creatures slowly approach us.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

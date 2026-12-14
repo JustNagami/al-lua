@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_596",
-			nameColor = "#A9F548FF",
 			dir = 1,
-			say = "Um...",
 			bgm = "theme-frederick",
+			actor = 699010,
+			nameColor = "#A9F548FF",
+			say = "Um...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -132,8 +132,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 699010,
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			say = "Ahem... Okay! So you heard!",
 			typewriter = {
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "The air trembled, and the giant, silver-white phantom and the mighty-looking aircraft appeared behind Marco Polo.",
 			typewriter = {
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "Although she wasn't sure why, Marco Polo sensed an immensely oppressive aura coming from Friedrich der Große's calm look.",
 			typewriter = {
@@ -218,8 +218,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "She felt almost like she'd descend into an eternal hell if she made even one mistake.",
 			typewriter = {
@@ -256,8 +256,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 699010,
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			say = "Ohohoho!",
 			typewriter = {

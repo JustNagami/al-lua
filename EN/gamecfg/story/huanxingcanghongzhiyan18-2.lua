@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-commander-up",
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-commander-up",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -76,10 +76,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hah! Be reduced to ashes!",
 			typewriter = {
 				speed = 0.05,
@@ -147,27 +147,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_canghongzhiyan_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_canghongzhiyan_3",
 			say = "It's not long before all the invading spawns of corruption have been mopped up.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_3",
 			hidePaintObj = true,
 			say = "Akagi's mood has done a complete U-turn – she smiles as she turns to me and Amagi for approval.",
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_3",
 			hidePaintObj = true,
 			say = "But then, tragedy strikes...",
@@ -203,9 +203,9 @@ return {
 			portrait = 102050,
 			dir = 1,
 			hidePainting = true,
-			paintingNoise = true,
 			actor = 102050,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
 			hidePaintObj = true,
 			say = "Ambush! Look out!",
 			typewriter = {
@@ -238,10 +238,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_3",
 			hidePaintObj = true,
+			side = 2,
 			say = "From the distance, a crimson shimmer comes flying straight toward my command vessel.",
 			typewriter = {
 				speed = 0.05,
@@ -258,10 +258,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -269,8 +269,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -279,10 +279,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_3",
 			hidePaintObj = true,
+			side = 2,
 			say = "The girls promptly jump in the way, blocking the path of the object.",
 			typewriter = {
 				speed = 0.05,
@@ -309,12 +309,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_3",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -363,9 +363,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 305070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Coward! Resorted to dirty tricks, huh?!",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_3",
 			hidePaintObj = true,
+			side = 2,
 			say = "Kaga aims her cannons and fires a volley, but the crimson light changes course and dodges.",
 			typewriter = {
 				speed = 0.05,
@@ -395,8 +395,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_3",
 			hidePaintObj = true,
 			say = "It locks on to a new target – Amagi – and speeds up.",
@@ -419,10 +419,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_3",
 			hidePaintObj = true,
+			side = 2,
 			say = "Akagi rushes to her sister's side and gets between her and the crimson light, using her own body as a shield.",
 			typewriter = {
 				speed = 0.05,
@@ -436,28 +436,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "Before she can get a word out, the world segment is instantly shrouded in darkness.",
-			hidePaintObj = true,
 			blackBg = true,
 			bgm = "theme-akagi-meta",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Before she can get a word out, the world segment is instantly shrouded in darkness.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -465,8 +465,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "Even so, a faint voice reaches my ears.",
@@ -482,8 +482,8 @@ return {
 			portrait = 307010,
 			dir = 1,
 			blackBg = true,
-			actor = 307010,
 			portraitNoise = true,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Commander... I'm sorry...",
@@ -499,8 +499,8 @@ return {
 			portrait = 307010,
 			dir = 1,
 			blackBg = true,
-			actor = 307010,
 			portraitNoise = true,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "At least this is a fitting end for someone who committed such grave sins in the name of obsession.",
@@ -516,8 +516,8 @@ return {
 			portrait = 307010,
 			dir = 1,
 			blackBg = true,
-			actor = 307010,
 			portraitNoise = true,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Thank you... Thank you for being kind to me to the very end...",
@@ -533,8 +533,8 @@ return {
 			portrait = 307010,
 			dir = 1,
 			blackBg = true,
-			actor = 307010,
 			portraitNoise = true,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Protect... them...",
@@ -550,8 +550,8 @@ return {
 			portrait = 307010,
 			dir = 1,
 			blackBg = true,
-			actor = 307010,
 			portraitNoise = true,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Kaga, Amagi, and all the rest... Protect them...",
@@ -561,27 +561,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_canghongzhiyan_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_canghongzhiyan_3",
 			say = "When the light comes back, Akagi is nowhere to be seen.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

@@ -30,8 +30,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
+				skill_id = 151121,
 				hpUpperBound = 0.9,
-				skill_id = 151121,
 				target = "TargetSelf",
 				check_target = {
 					"TargetSelf"
@@ -46,8 +46,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
+				skill_id = 151121,
 				hpUpperBound = 0.8,
-				skill_id = 151121,
 				target = "TargetSelf",
 				check_target = {
 					"TargetSelf"
@@ -62,8 +62,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				hpUpperBound = 0.7,
 				skill_id = 151121,
+				hpUpperBound = 0.7,
 				target = "TargetSelf",
 				check_target = {
 					"TargetSelf"
@@ -81,14 +81,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 151120,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151120,
+	color = "yellow",
 	icon = 151120,
 	last_effect = ""
 }

@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10131",
 	mode = 9,
+	id = "ISLANDTALK10131",
 	map = {
 		{
 			101300,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "Get-Together Island Guide",
 			animation = "hi",
 			characterId = 101300,
 			say = "Welcome to the best party in the world! We've got tasty food, drinks, and rare treasure! I'm here if you ever need guidance!",
-			subName = "Get-Together Island Guide",
 			face2Face = {
 				{
 					0,

@@ -1,12 +1,12 @@
 return {
-	time = 12,
-	name = "2025黑岩联动 剧情战 黑岩前排交替触发特殊弹幕",
 	init_effect = "",
+	name = "2025黑岩联动 剧情战 黑岩前排交替触发特殊弹幕",
+	time = 12,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201454,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffNewWeapon",
@@ -24,9 +24,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201453,
 				time = 3,
-				target = "TargetSelf",
-				skill_id = 201453
+				target = "TargetSelf"
 			}
 		},
 		{

@@ -305,14 +305,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 150581,
 	picture = "",
 	desc = "装备效率提高",
 	stack = 1,
-	id = 150581,
+	color = "red",
 	icon = 150850,
 	last_effect = ""
 }

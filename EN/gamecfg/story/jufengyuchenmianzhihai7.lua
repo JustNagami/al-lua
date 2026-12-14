@@ -9,9 +9,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			bgm = "theme-tempest-up",
 			actor = 9600010,
 			nameColor = "#A9F548FF",
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Royal Fortune stares dumbfoundedly at the little stranger who landed on her deck along with Whydah.",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "The girl, Dolphin, tilts her head slightly to the side.",
@@ -92,11 +92,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Golden Tempesta",
 			dir = 1,
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Come again?",
@@ -106,11 +106,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Really? We finally got a new member?",
@@ -120,11 +120,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ohh, you're a new recruit. I'm Royal Fortune! I'm your leader!",
@@ -134,11 +134,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Rookie Pirate",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Wow! The leader! Hi there!",
@@ -148,11 +148,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Treasure Hunter",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hold on a minute. I thought ya were a treasure hunter?",
@@ -162,11 +162,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Dolphin! I've heard that name before! Didn't think she'd be as small as li'l Whydah here, though.",
@@ -176,11 +176,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heeey! Hands off my hat!",
@@ -205,11 +205,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You've been dying for a new member, haven't you? Well, this little girl came here from far away, and she's honest and adorable, to boot.",
@@ -219,11 +219,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "She's from far away?",
@@ -263,11 +263,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Rookie Pirate",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That's when Ganj-i-Sawai came to rescue us, and the rest you already know!",
@@ -277,11 +277,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Did you hear that? Our little Whydah got us our first-ever new member!",
@@ -291,11 +291,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ugh! I worked my arse off, and Whydah just gets one for free!",
@@ -305,11 +305,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Still, I'm impressed you found her. She's our second-hardest-to-find member.",
@@ -349,11 +349,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Why, it's none other than...",
@@ -363,8 +363,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Royal Fortune points her finger at me with a snap.",
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "The little girl takes my hand and shakes it with all her strength.",
@@ -445,8 +445,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Dolphin slightly cocks her head and shoots me a confused look.",
@@ -471,11 +471,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "All you need to remember is that I'm the NUMBER ONE leader of Tempesta! Okay?",
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "She prefaces with the phrase \"number one\" to make this point absolutely clear.",
@@ -510,11 +510,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Rookie Pirate",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Okay.",
@@ -524,8 +524,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Dolphin nods in understanding, and Royal Fortune hands her a thick book titled, \"The Tempesta Pact.\"",
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "And so, we resume our journey to the Fountain of Youth, with a new member along for the ride.",

@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "battle-eagleunion",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_guild_blue_n",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_guild_blue_n",
 			say = "Following the Sky Veil incident, I quickly set out on the return journey back to the Orthodoxy.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "Thanks to the knowledge I gained in the brighter world, combined with all the factions' renewed awareness of the threat that the X poses...",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "The new round of meetings surrounding the Azur Lane's reformation went surprisingly smoothly.",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "Three months passed, and finally, the endless meetings had come to an end.",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "As of today, our fractured alliance will become whole again.",
@@ -92,30 +92,30 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington II",
-			bgName = "bg_tianqiong_cg17",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Two paths have now become one.",
+			bgName = "bg_tianqiong_cg17",
 			bgm = "battle-newwind",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Two paths have now become one.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -188,8 +188,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -227,27 +227,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_guild_blue_n",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_guild_blue_n",
 			say = "A very familiar speech resounds from the podium.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "It's not exactly like I remember it, though. The speaker is slightly different, as are the contents of the speech. They prove that what I'm seeing isn't from a fabricated world.",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "This is reality. The reality we arrived at through our own efforts.",
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "That's why I've decided to go up on stage as well this time.",
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "To deliver the perfect ending to these meetings, and to summarize the past and look toward the future – as the Commander of the Azur Lane.",
@@ -299,9 +299,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg3",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_tianqiong_cg3",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -310,17 +310,17 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -354,9 +354,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg3",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_tianqiong_cg3",
 			spacing = 30,
 			rectMargin = {
 				100,

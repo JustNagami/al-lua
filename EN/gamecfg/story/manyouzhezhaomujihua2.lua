@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
+			bgm = "story-wanderingcity-future",
 			side = 2,
 			spine = true,
 			withoutActorName = true,
 			blackBg = true,
-			bgm = "story-wanderingcity-future",
+			hideRecordIco = true,
 			actor = 307171,
 			nameColor = "#A9F548FF",
 			say = "Unryuu throws herself backward. City lights shine through her waters, making her glow like a kaleidoscope.",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 307171,
 			side = 2,
 			bgName = "star_level_bg_154",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 307171,
 			nameColor = "#A9F548FF",
 			say = "A great flower blooms in the night sky, before dissolving into the deep darkness.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -53,10 +53,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Unryuu, situation report.",
 			typewriter = {
 				speed = 0.05,
@@ -64,14 +64,14 @@ return {
 			}
 		},
 		{
-			actor = 307171,
 			side = 2,
 			bgName = "star_level_bg_154",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 307171,
 			nameColor = "#A9F548FF",
 			say = "As water, she easily slips through door cracks and ventilation ducts. Nothing can halt her advance, and indeed, she reaches her target in no time.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -95,10 +95,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Stay vigilant. Once you have the data, get out of there.",
 			typewriter = {
 				speed = 0.05,
@@ -140,10 +140,10 @@ return {
 			bgName = "star_level_bg_154",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Is this a trap?",
 			typewriter = {
 				speed = 0.05,
@@ -170,10 +170,10 @@ return {
 			bgName = "star_level_bg_154",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Get out of there! Hurry!",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			bgName = "star_level_bg_154",
 			spine = true,
 			withoutActorName = true,
-			soundeffect = "event:/battle/boom2",
 			hideRecordIco = true,
 			actor = 307171,
 			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			say = "KABOOOOM!",
 			typewriter = {
 				speed = 0.05,
@@ -280,8 +280,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "As flames billow up from the level below, I hear a grating noise through my communicator.",
@@ -291,9 +291,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_154",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_154",
 			spacing = 30,
 			soundeffect = "event:/ui/didi",
 			rectMargin = {
@@ -326,8 +326,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "The crimson system alert fills my vision. Just as I'm trying to grasp the situation, I hear a voice.",
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			dir = 1,
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			dir = 1,
@@ -363,8 +363,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "The world before me flickers harshly. Red lights shine eerily from the neon abyss.",
@@ -387,8 +387,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			dir = 1,
@@ -400,8 +400,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			dir = 1,
@@ -413,9 +413,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_154",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_154",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -443,9 +443,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_154",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_154",
 			spacing = 30,
 			rectMargin = {
 				100,

@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_190",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "The next day...",
+			bgName = "star_level_bg_190",
 			bgm = "story-richang-sooth",
+			say = "The next day...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "I slowly open my eyes amidst a faint aroma.",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "When I try to move my body – which is as heavy as if I'm hungover – I realize that I'm in a gentle embrace.",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "The woman lying next to me smiles.",
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "Morning sunlight beams through the folding screen, illuminating her eyes and the tips of her hair.",
@@ -130,10 +130,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do you remember last night's game?",
 			typewriter = {
 				speed = 0.05,
@@ -170,10 +170,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Besides, even when memory fades, the body and senses will still remember.",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "For example, the scent on you now...",
 			typewriter = {
 				speed = 0.05,
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "I sniff a few times. Indeed, my skin and clothes are still tinged with that unmistakable fragrance from last night.",
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "There's a significant gleam in her eyes.",
@@ -246,10 +246,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "After all, it's a fragrance that I created to linger just for you... It will remain with you for a long time to come.",
 			typewriter = {
 				speed = 0.05,
@@ -260,10 +260,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You could consider it... a brand I've left on you.",
 			typewriter = {
 				speed = 0.05,
@@ -287,10 +287,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee... It would be more accurate to say that I'd hoped it would happen.",
 			typewriter = {
 				speed = 0.05,
@@ -314,10 +314,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That way, even when you leave, you'll be followed and embraced by my scent.",
 			typewriter = {
 				speed = 0.05,
@@ -328,10 +328,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Keeping you away from all the commotion and troubles you'd otherwise be faced with...",
 			typewriter = {
 				speed = 0.05,
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "She leans closer. Her voice is still a murmur, but I notice that it's unusually serious.",
@@ -353,10 +353,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "After all, I've left my mark on you forevermore.",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Our endless dream... has only just begun.",
 			typewriter = {
 				speed = 0.05,

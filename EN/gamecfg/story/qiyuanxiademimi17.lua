@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_156",
+			bgm = "theme-highseasfleet-reborn",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Layer Two of Aberrinth - Palace of Pandemonium, some time later...",
-			bgm = "theme-highseasfleet-reborn",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -91,11 +91,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
 			say = "Character: Deutschland. Also known as the Demon Princess. Leader of the monsters on the second layer and lord of the Palace of Pandemonium.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -105,11 +105,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
 			say = "She was a top graduate of Uroboros Magic Academy's 1st class.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -119,11 +119,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
 			say = "She is also a noble and a descendant of the elder elves.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -133,11 +133,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "She came to this place on an important mission. You and she have had fun adventuring together in the past.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "She came to this place on an important mission. You and she have had fun adventuring together in the past.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -264,10 +264,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So it's not the craziest thing in the world that you might've been together on the 1st team.",
 			typewriter = {
 				speed = 0.05,
@@ -473,10 +473,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We might as well keep moving if you don't know right now.",
 			typewriter = {
 				speed = 0.05,

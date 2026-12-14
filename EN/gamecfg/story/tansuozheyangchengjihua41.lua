@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
-			say = "I used to make coffee in the morning for Lora a lot. As time went on, coffee came to hold a special place in her heart.",
 			bgm = "qe-ova-3",
+			say = "I used to make coffee in the morning for Lora a lot. As time went on, coffee came to hold a special place in her heart.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "After graduating, she chose to become a barista, perhaps as a gentle response to that sentiment.",
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg22",
 			mode = 1,
+			bgName = "bg_project_explorer_cg22",
 			sequence = {
 				{
 					"",
@@ -39,17 +39,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg22",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg22",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg22",
 			hidePaintObj = true,
 			say = "The coffee machine hums quietly, and streams of steam rise. It's quiet enough that I can even hear her breathing.",
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg22",
 			hidePaintObj = true,
 			say = "She extracts the coffee with a practiced technique, whisks the milk, and adds latte art before presenting the finished drink to me.",
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg22",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg22",
 			hidePaintObj = true,
 			say = "I thank her and take the cup of coffee, after which she lets out a slightly concerned gasp.",
@@ -152,8 +152,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg22",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -164,8 +164,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg22",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg22",
 			hidePaintObj = true,
 			say = "Gently, she takes my hands and gives me a somewhat embarrassed smile.",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg22",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

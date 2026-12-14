@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "extraAntiAirRange",
-				number = 5
+				number = 5,
+				attr = "extraAntiAirRange"
 			}
 		},
 		{
@@ -28,10 +28,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				skill_id = 190140,
+				target = "TargetSelf",
 				count = 1,
 				countType = 190140,
-				target = "TargetSelf"
+				skill_id = 190140
 			}
 		},
 		{
@@ -40,10 +40,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				target = "TargetSelf",
 				skill_id = 190141,
+				minWeaponNumber = 1,
 				check_weapon = true,
+				target = "TargetSelf",
 				label = {
 					"IJN"
 				}
@@ -223,12 +223,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 190140,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 190140,
+	color = "red",
 	icon = 190140,
 	last_effect = ""
 }

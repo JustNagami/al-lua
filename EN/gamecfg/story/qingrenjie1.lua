@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			bgm = "battle-boss-1",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,9 +50,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Three shipgirls fling open my office door and run in with anxious looks on their faces.",
@@ -123,14 +123,14 @@ return {
 			}
 		},
 		{
-			actor = 808010,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "There's a Valentine's chocolate crisis!",
 			fontsize = 60,
+			actor = 808010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "There's a Valentine's chocolate crisis!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -171,10 +171,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's not just that... Even the molds used to make chocolate and all candies with chocolate inside have sold out.",
 			typewriter = {
 				speed = 0.05,
@@ -247,30 +247,30 @@ return {
 			}
 		},
 		{
-			actor = 401230,
 			side = 2,
-			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Z23 to Laffey! Please respond! Shelves A2, C1, and D2 need to be restocked ASAP!",
+			bgName = "star_level_bg_171",
 			bgm = "story-richang-1",
+			actor = 401230,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Z23 to Laffey! Please respond! Shelves A2, C1, and D2 need to be restocked ASAP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -285,10 +285,10 @@ return {
 			portrait = 101170,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "Laffey",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Laffey",
+			hidePaintObj = true,
 			say = "Zzz...",
 			typewriter = {
 				speed = 0.05,
@@ -312,10 +312,10 @@ return {
 			portrait = 101170,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "Laffey",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Laffey",
+			hidePaintObj = true,
 			say = "Stock shelves... with chocolate... Zzz...",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			portrait = 201210,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "Javelin",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Javelin",
+			hidePaintObj = true,
 			say = "Javelin to Z23! Laffey's down and out.",
 			typewriter = {
 				speed = 0.05,
@@ -340,10 +340,10 @@ return {
 			portrait = 201210,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "Javelin",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Javelin",
+			hidePaintObj = true,
 			say = "Also, our stock is empty.",
 			typewriter = {
 				speed = 0.05,
@@ -364,8 +364,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "I walk into the port's chocolate shop.",
@@ -375,8 +375,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "Despite the many posters inside advertising Valentine's Day chocolate, all the shelves are empty.",
@@ -464,12 +464,12 @@ return {
 			}
 		},
 		{
-			actor = 401230,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 401230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes, let's do this! Let's save Valentine's Day!",
 			typewriter = {
 				speed = 0.05,
@@ -495,8 +495,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "After mulling it over for a while, I make a call to a somewhat unusual \"supplier,\" if you could call her that.",
@@ -509,10 +509,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Request for chocolate supplies received. Initiating transport protocol.",
 			typewriter = {
 				speed = 0.05,
@@ -520,8 +520,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "There's a great rumble in the distance that draws closer. Then, several huge containers equipped with parachutes come to a slow landing in the open area outside the shop.",
@@ -560,10 +560,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A sharp increase in the port's chocolate consumption was previously recorded.",
 			typewriter = {
 				speed = 0.05,
@@ -574,10 +574,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In response to this, I employed an emergency protocol to buy chocolate in bulk as a reserve stock.",
 			typewriter = {
 				speed = 0.05,
@@ -637,8 +637,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "Thanks to TB's support, the chocolate supply issue has been solved for now.",
@@ -648,8 +648,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "However, it remains to be seen whether this will be enough to satiate the surge of customers that will come tomorrow.",
@@ -659,8 +659,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "We need to prepare as best as we can for that...",

@@ -81,9 +81,9 @@ function var_0_0.CreateScoreTF(arg_5_0, arg_5_1, arg_5_2)
 	end
 
 	table.insert(arg_5_0._scoreTfTweenDic, {
+		step = 0,
 		finish = false,
 		show = 0.3,
-		step = 0,
 		tf = var_5_0,
 		start = arg_5_2
 	})

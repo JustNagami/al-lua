@@ -16,8 +16,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1500
+					number = 1500,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -31,8 +31,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1660
+					number = 1660,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -46,8 +46,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1820
+					number = 1820,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -61,8 +61,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1980
+					number = 1980,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -76,8 +76,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2140
+					number = 2140,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -91,8 +91,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2300
+					number = 2300,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -106,8 +106,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2460
+					number = 2460,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -121,8 +121,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2640
+					number = 2640,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -136,8 +136,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2820
+					number = 2820,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -151,15 +151,15 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 3000
+					number = 3000,
+					attr = "dodgeRate"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 0,
 	picture = "",
 	desc = "自身机动上升",
 	stack = 1,

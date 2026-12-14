@@ -139,9 +139,9 @@ end
 
 function var_0_0.OnPass(arg_18_0)
 	arg_18_0.contextData.miniMsgBox:ExecuteAction("Show", {
-		yes_text = "btn_next",
-		effect = true,
 		model = true,
+		effect = true,
+		yes_text = "btn_next",
 		content = i18n("sculpture_drawline_done"),
 		onYes = function()
 			arg_18_0:emit(SculptureMediator.ON_DRAW_SCULPTURE, arg_18_0.id)

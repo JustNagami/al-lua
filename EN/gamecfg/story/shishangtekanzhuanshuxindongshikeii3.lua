@@ -90,10 +90,10 @@ return {
 			bgName = "star_level_bg_590",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401992,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "...I did book this room, didn't I? What are you doing here?",
 			typewriter = {
 				speed = 0.05,
@@ -162,10 +162,10 @@ return {
 			bgName = "star_level_bg_590",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401992,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "...",
 			typewriter = {
 				speed = 0.05,
@@ -178,10 +178,10 @@ return {
 			bgName = "star_level_bg_590",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401992,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "So... Basically, you can't move?",
 			typewriter = {
 				speed = 0.05,
@@ -205,9 +205,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_590",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_590",
 			actor = 401992,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -217,17 +217,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -255,10 +255,10 @@ return {
 			bgName = "star_level_bg_590",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401992,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I doubt you'll be escaping that any time soon. Need some help?",
 			typewriter = {
 				speed = 0.05,
@@ -310,14 +310,14 @@ return {
 			}
 		},
 		{
-			actor = 401992,
 			side = 2,
 			bgName = "star_level_bg_590",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 401992,
 			nameColor = "#A9F548FF",
 			say = "The belt tightens once more, and her arms are returned to her back. She buries her face in a pillow, struggling to catch her breath.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -410,9 +410,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_590",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_590",
 			hideRecordIco = true,
 			actor = 401992,
 			nameColor = "#A9F548FF",
@@ -423,17 +423,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -460,10 +460,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_590",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401992,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Are you sure you don't need my help? I'm about to get going.",
 			typewriter = {
 				speed = 0.05,

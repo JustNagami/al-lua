@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			bgm = "qe-ova-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Navi's love for animals led her to become a veterinarian.",
-			bgm = "qe-ova-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room3",
 			hidePaintObj = true,
 			say = "Today, after having breakfast, she took me to the park to perform a routine examination on the wild animals there.",
@@ -44,27 +44,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg32",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg32",
 			say = "She sits on a bench, lovingly yet quickly inspecting the animals around her.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			say = "Holding a cuddly orange tabby in her lap, she gently puts a stethoscope to its chest.",
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			say = "The cat is docile, lying there relaxed and letting her perform the examination without any fuss.",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			say = "A second orange tabby is huddled up next to her, sleeping soundly, while a tuxedo cat watches her work with marked curiosity.",
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			say = "Another pair of cats lingers across from the bench, silently observing Navi.",
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			say = "As she says that, she smiles warmly.",

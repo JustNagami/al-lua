@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_154",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "The Thorn City municipal management building – the heart of its rules and orders – silently stands tall in the darkness.",
+			bgName = "star_level_bg_154",
 			bgm = "story-wanderingcity-pv",
+			say = "The Thorn City municipal management building – the heart of its rules and orders – silently stands tall in the darkness.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "The hour hand strikes midnight, and chaos erupts across the city all at once.",
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "The traffic signal system gets jammed, turning all the lights red on the main street. Streetlights suddenly go out in several blocks, casting surveillance feeds into darkness.",
@@ -76,27 +76,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_306",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_306",
 			say = "Unryuu transforms into a surging torrent of water, covering me while I rush toward the management building.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "She decimates all of the automated defenses before guiding me through the last security gate. Finally, we reach the citywide broadcasting center.",
@@ -118,10 +118,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, the analogue radio isn't under the system's control. We have one minute to ourselves!",
 			typewriter = {
 				speed = 0.05,
@@ -142,8 +142,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Unryuu overwrites the broadcasting privileges, then simultaneously sends me the go-ahead signal and turns up the volume slider.",
@@ -166,8 +166,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "My voice travels on the radio waves across Thorn City's night sky.",
@@ -245,10 +245,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It worked... You actually did it! You can expect a generous reward from me later.",
 			typewriter = {
 				speed = 0.05,
@@ -272,10 +272,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait... Calling on all players to resist the system?! Talk about a simple yet effective strategy.",
 			typewriter = {
 				speed = 0.05,
@@ -286,10 +286,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmph. Only you can work this kind of magic on people, Commander. I'll concede that you won – this time!",
 			typewriter = {
 				speed = 0.05,
@@ -297,11 +297,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -335,20 +335,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Feeling the gravity of the real world weighing on me, I breathe a sigh of relief.",
+			bgName = "bg_story_task_2",
 			bgm = "story-richang-1",
+			say = "Feeling the gravity of the real world weighing on me, I breathe a sigh of relief.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -372,10 +372,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That was peak entertainment, nya! I'm gonna use this as the foundation for the official release trailer, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -399,10 +399,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You bet, nya! This \"bug\" in the game has given me loads of new ideas, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -413,10 +413,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now just to deal with Long Island, nya! Once I get my hands on her, I'm gonna make her work overtime as my QA tester, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -424,11 +424,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

@@ -16,8 +16,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 0.2,
-				skill_id = 111014
+				skill_id = 111014,
+				time = 0.2
 			}
 		},
 		{
@@ -27,8 +27,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 2,
-				skill_id = 111013
+				skill_id = 111013,
+				time = 2
 			}
 		}
 	},
@@ -45,12 +45,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 111012,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 111012,
+	color = "blue",
 	icon = 111010,
 	last_effect = ""
 }

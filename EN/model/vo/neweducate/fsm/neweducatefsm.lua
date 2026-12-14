@@ -4,15 +4,15 @@ var_0_0.SYSTEM = {
 	PLAN = 5,
 	MIND = 9,
 	FAIL = 999,
-	ASSESS = 6,
-	MAP = 4,
-	CHOOSE = 10,
+	EVENT = 1,
 	ENDING = 8,
 	PHASE = 7,
+	ASSESS = 6,
+	MAP = 4,
 	TOPIC = 3,
+	CHOOSE = 10,
 	TALENT = 2,
-	INIT = 0,
-	EVENT = 1
+	INIT = 0
 }
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)

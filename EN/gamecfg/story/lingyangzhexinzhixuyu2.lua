@@ -8,13 +8,13 @@ return {
 	},
 	scripts = {
 		{
-			actor = -2,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
-			actorName = "Navi",
-			bgm = "qe-ova-4",
 			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
+			bgm = "qe-ova-4",
+			actor = -2,
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "The forecast said the weather's gonna be good today. We should have an amazing view of the stars tonight!",
 			typewriter = {
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,10 +43,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
 			actor = -2,
 			actorName = "Navi",
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			important = true,
 			hidePaintObj = true,
 			say = "{tb}, whaddya say we go up on the roof and watch them?",
@@ -71,11 +71,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 1,
 			actor = -2,
 			actorName = "Navi",
-			optionFlag = 1,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Wow, what a coward! Where's your sense of adventure?",
 			typewriter = {
@@ -87,10 +87,10 @@ return {
 			actor = 0,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			dynamicBgType = -2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You can still see lots of stars from the balcony.",
 			typewriter = {
 				speed = 0.05,
@@ -101,11 +101,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 1,
 			actor = -2,
 			actorName = "Navi",
-			optionFlag = 1,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hmph! You are such a boring dweeb, I swear!",
 			typewriter = {
@@ -117,11 +117,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 2,
 			actor = -2,
 			actorName = "Navi",
-			optionFlag = 2,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Oh really? I didn't think you had the adventurer's spirit in you, dweeb!",
 			typewriter = {
@@ -133,11 +133,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 2,
 			actor = -2,
 			actorName = "Navi",
-			optionFlag = 2,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Alright, we'll go with your spot!",
 			typewriter = {

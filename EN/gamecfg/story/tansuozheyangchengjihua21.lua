@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Morning sunlight shines through the curtains and falls on Lora, who's eating breakfast.",
+			bgName = "bg_project_explorer_room3",
 			bgm = "qe-ova-2",
+			say = "Morning sunlight shines through the curtains and falls on Lora, who's eating breakfast.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "I suddenly notice something – that her shirt sleeves are too short, and her skirt's rim is too tight just above her knees.",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "Lora nods, a look of anticipation on her face.",
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg30",
 			mode = 1,
+			bgName = "bg_project_explorer_cg30",
 			sequence = {
 				{
 					"",
@@ -86,17 +86,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			say = "The clothing store's interior is brightly lit, with various clothes adorning its hangers.",
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			say = "Saying that, carries off the clothes into a dressing room. Once she comes back out, she has changed into an off-shoulder t-shirt and shorts.",
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			say = "She picks up a round-necked t-shirt. It's a cropped style that highlights her waistline.",
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -248,8 +248,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			say = "She blinks blankly at me, then suddenly breaks into a light snicker.",
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -321,27 +321,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_171",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_171",
 			say = "Ultimately, we both concede and manage to strike a compromise.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -349,14 +349,14 @@ return {
 			}
 		},
 		{
-			actor = 3200,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_171",
-			hidePaintObj = true,
-			actorName = "Lora",
 			side = 2,
-			say = "Yes... These look trendy while still being \"safe.\"",
+			bgName = "star_level_bg_171",
 			tbActor = true,
+			actor = 3200,
+			actorName = "Lora",
+			hidePaintObj = true,
+			say = "Yes... These look trendy while still being \"safe.\"",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

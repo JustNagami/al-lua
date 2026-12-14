@@ -9,11 +9,11 @@ return {
 		{
 			actor = 900520,
 			side = 2,
+			blackBg = true,
+			bgm = "story-darkplan",
 			nameColor = "#FEF15E",
 			hidePaintObj = true,
 			say = "Well? It's not like you imagined, is it?",
-			blackBg = true,
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -25,17 +25,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,12 +115,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "It's silent. It's dark.",
-			hidePaintObj = true,
 			blackBg = true,
 			bgm = "story-startravel",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "It's silent. It's dark.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -132,17 +132,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "It's vast. It's endless.",
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "Time and direction seem to have lost all meaning.",
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "My consciousness tears apart, melts, and forms countless, thin branches that scatter through this void that stretches on forever.",
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "At the ends of every little branch, I see it – the end.",
@@ -194,27 +194,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_zhuiluo_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_zhuiluo_2",
 			say = "Strengthless soldiers, burning tanks, sunken battleships, crumbled towers.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -222,8 +222,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "Tsunamis, earthquakes, illusory light, volcanoes, meteors, miasmic mist.",
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "A black storm ravaging the land, a great wall of silver that connects sea and sky...",
@@ -244,8 +244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "The branches link with each other, weaving together the entire world.",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "The scenery before me becomes more and more vivid. My consciousness begins to merge with this calamity.",
@@ -331,9 +331,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				700,
@@ -348,17 +348,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -369,11 +369,11 @@ return {
 			portrait = 102059,
 			side = 2,
 			bgName = "star_level_bg_493",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actorName = "Helena",
-			say = "What is this place?",
 			bgm = "bgm-waterwave",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "What is this place?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -383,17 +383,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 3,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 3,
 				dur = 3,
 				black = true,
+				delay = 3,
 				alpha = {
 					1,
 					0
@@ -417,9 +417,9 @@ return {
 			portrait = 102059,
 			side = 2,
 			bgName = "star_level_bg_493",
-			hidePaintObj = true,
-			actorName = "Helena",
 			nameColor = "#A9F548FF",
+			actorName = "Helena",
+			hidePaintObj = true,
 			say = "Commandeeer!",
 			typewriter = {
 				speed = 0.05,

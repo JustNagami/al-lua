@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-dailyfuture-soft",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,19 +32,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_529",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_529",
 			say = "With the permits for costumes and stage equipment procured, our next step was the advertising permit.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_529",
 			hidePaintObj = true,
 			say = "Bennington could handle the promotional videos just fine herself, but we'd need the permit to actually run them.",
@@ -66,10 +66,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Professor Detective, let's get to work on our next mission!",
 			typewriter = {
 				speed = 0.05,
@@ -79,11 +79,11 @@ return {
 		{
 			portrait = "GREEN",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_529",
+			bgm = "theme-richard-white",
 			hideRecordIco = true,
 			actorName = "Administrator Green",
-			bgm = "theme-richard-white",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You want an advertising permit...?",
 			typewriter = {
@@ -91,17 +91,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -112,11 +112,11 @@ return {
 			portrait = "GREEN",
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
-			actorName = "Administrator Green",
 			nameColor = "#A9F548FF",
-			say = "Advertising permits... Always advertising permits...",
 			hideRecordIco = true,
+			actorName = "Administrator Green",
+			hidePaintObj = true,
+			say = "Advertising permits... Always advertising permits...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -126,9 +126,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...",
 			typewriter = {
 				speed = 0.05,
@@ -149,11 +149,11 @@ return {
 			portrait = "GREEN",
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
-			actorName = "Administrator Green",
 			nameColor = "#A9F548FF",
-			say = "Ahem... Have you heard of the cursed business cards?",
 			hideRecordIco = true,
+			actorName = "Administrator Green",
+			hidePaintObj = true,
+			say = "Ahem... Have you heard of the cursed business cards?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -163,10 +163,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What's that? Another anomaly?",
 			typewriter = {
 				speed = 0.05,
@@ -177,11 +177,11 @@ return {
 			portrait = "GREEN",
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
-			actorName = "Administrator Green",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Administrator Green",
+			hidePaintObj = true,
 			say = "Lately, strange cards have been appearing in the western industrial district of the lower city.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -191,11 +191,11 @@ return {
 			portrait = "GREEN",
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
-			actorName = "Administrator Green",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Administrator Green",
+			hidePaintObj = true,
 			say = "All of them are labeled with the name of a company that nobody has ever heard of...",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -205,11 +205,11 @@ return {
 			portrait = "GREEN",
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
-			actorName = "Administrator Green",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Administrator Green",
+			hidePaintObj = true,
 			say = "This might sound like a joke, but... if you pick up even one of those cards, you wake up locked in an abandoned factory!",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -219,11 +219,11 @@ return {
 			portrait = "GREEN",
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
-			actorName = "Administrator Green",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Administrator Green",
+			hidePaintObj = true,
 			say = "Then, you can never leave unless you collect three of the same cards.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -233,11 +233,11 @@ return {
 			portrait = "GREEN",
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
-			actorName = "Administrator Green",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Administrator Green",
+			hidePaintObj = true,
 			say = "Several people have already gone missing. Alone, that's already common in anomalies.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -247,11 +247,11 @@ return {
 			portrait = "GREEN",
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
-			actorName = "Administrator Green",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Administrator Green",
+			hidePaintObj = true,
 			say = "But the problem is that people are getting too scared to look at regular advertising flyers anymore!",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -261,11 +261,11 @@ return {
 			portrait = "GREEN",
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
-			actorName = "Administrator Green",
 			nameColor = "#A9F548FF",
-			say = "This anomaly is having serious effects on the city's advertising industry. It has to be dealt with at once!",
 			hideRecordIco = true,
+			actorName = "Administrator Green",
+			hidePaintObj = true,
+			say = "This anomaly is having serious effects on the city's advertising industry. It has to be dealt with at once!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -275,10 +275,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Alriiight! Mission accepted – dealing with the cursed business cards!",
 			typewriter = {
 				speed = 0.05,
@@ -289,10 +289,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Professor Detective, go get everyone. We'll meet up outside of the industrial district.",
 			typewriter = {
 				speed = 0.05,
@@ -303,10 +303,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, and call Miss Detective, too!",
 			typewriter = {
 				speed = 0.05,
@@ -314,13 +314,13 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-whiterichard-chasing",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -342,19 +342,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_301",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_301",
 			say = "The industrial district was much larger than I'd anticipated. However, most of the factories were abandoned, leaving little foot traffic.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -362,8 +362,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "Hazy fog hung above. Even though it was just past lunch time, it was as dark as twilight.",
@@ -376,10 +376,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This place has total anomaly vibes... Recording now!",
 			typewriter = {
 				speed = 0.05,
@@ -390,10 +390,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hello, hello! Long time no see, viewers. It's your favorite rookie vlogger, Bennington!",
 			typewriter = {
 				speed = 0.05,
@@ -404,10 +404,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Remember not to get me and the Professor!",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't worry!",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Okay, question!",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I know we're not supposed to pick up the bad cards, but how are we supposed to know which ones are bad?",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Judge based on whether you recognize the company showed on it~",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But I don't know any companies...",
 			typewriter = {
 				speed = 0.05,
@@ -488,10 +488,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, my...",
 			typewriter = {
 				speed = 0.05,
@@ -528,10 +528,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whoa... That's brilliant! No wonder you're a detective.",
 			typewriter = {
 				speed = 0.05,
@@ -542,10 +542,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh. Let's all split up and find out where these cards are coming from!",
 			typewriter = {
 				speed = 0.05,
@@ -556,10 +556,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's go, Brilliant Professor Detective~",
 			typewriter = {
 				speed = 0.05,
@@ -607,28 +607,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_301",
+			bgm = "battle-starcity-rhythm",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We walked alongside the greenery for a while until we spotted a few suspicious cards.",
-			bgm = "battle-starcity-rhythm",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -640,27 +640,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_logo_oxs",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_logo_oxs",
 			say = "The supersonic passenger plane has made its triumphant return! Just today, the Supernova, a supersonic passenger aircraft developed by the OXS Trade Alliance, completed its maiden flight...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -694,27 +694,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_logo_rotwolf",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_logo_rotwolf",
 			say = "Choose Rotwolf Security Group! Let us provide you and your loved ones with the highest level of security services!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -722,27 +722,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_logo_croweheed",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_logo_croweheed",
 			say = "The heated debate over next-generation KAN-SEN rigging continues to rage. The Croweheed Group announced in a press release that the official name for this novel type of armament will be...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -753,10 +753,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Professor!",
 			typewriter = {
 				speed = 0.05,
@@ -788,10 +788,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You just picked up a business card, didn't you?",
 			typewriter = {
 				speed = 0.05,
@@ -808,9 +808,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Oh.",
 			typewriter = {
 				speed = 0.05,
@@ -832,9 +832,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Damn... I was so focused on reading it that I forgot.",
 			typewriter = {
 				speed = 0.05,
@@ -851,10 +851,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hahaha... I can't believe YOU would make a mistake!",
 			typewriter = {
 				speed = 0.05,
@@ -862,8 +862,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "Richard laughs in an attempt to ease my awkwardness. Then, she casually swipes the card from my hand.",
@@ -889,10 +889,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't you worry~ We're switching to plan B.",
 			typewriter = {
 				speed = 0.05,
@@ -903,10 +903,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll let the others know. Everybody will pick up a card, and we'll be able to investigate the factory instead!",
 			typewriter = {
 				speed = 0.05,

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Consultation Corner's Day Off\n\n<size=45>6 Off-Day Leisure</size>",
@@ -14,12 +14,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
-			say = "I have one card in my hand, and Bremerton has two, one of which is the old maid.",
 			bgm = "story-richang-4",
+			say = "I have one card in my hand, and Bremerton has two, one of which is the old maid.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -115,13 +115,13 @@ return {
 			}
 		},
 		{
-			actor = 103244,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 103244,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's rare for me to win against you. I wanna keep my undefeated record for the day!",
 			typewriter = {
 				speed = 0.05,
@@ -132,10 +132,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's change games now!",
 			typewriter = {
 				speed = 0.05,
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "After that, we play board games for a while... until she stretches and yawns.",
@@ -157,10 +157,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Phew... Playing games can be exhausting~ How about we find something more relaxing to do?",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Such as... watching movies, or something!",
 			typewriter = {
 				speed = 0.05,
@@ -194,27 +194,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_109",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_109",
 			say = "In this movie, the characters talk about their troubles, overcome the pain in their hearts, and ultimately accept each other in the end.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -222,8 +222,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "Bremerton clings to my arm and rests her head on my shoulder.",
@@ -236,10 +236,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh. It all comes down to being open with each other.",
 			typewriter = {
 				speed = 0.05,
@@ -250,10 +250,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "When it comes to solving problems or relieving stress, you need to tell people how you feel...",
 			typewriter = {
 				speed = 0.05,
@@ -264,10 +264,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I've been listening to other people's problems all this time, and I'm just now realizing... I guess I've been pretty dense, for once.",
 			typewriter = {
 				speed = 0.05,
@@ -315,10 +315,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Also... Thanks a lot for today, Commander...",
 			typewriter = {
 				speed = 0.05,
@@ -329,10 +329,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You set aside a day off for me, stayed with me the whole time...",
 			typewriter = {
 				speed = 0.05,
@@ -343,10 +343,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Zzzzz...",
 			typewriter = {
 				speed = 0.05,
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "On this warm night, backed by the gentle sound of movie music, she falls asleep on my shoulder.",
@@ -377,8 +377,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "That faint smile on her face makes her look very satisfied and relaxed, indeed.",

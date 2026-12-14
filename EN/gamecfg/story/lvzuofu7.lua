@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Sweet Dreams, Come Back to Me\n\n<size=45>7 Good Night, Lützow</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_146",
+			bgm = "story-richang-8",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Port - Lützow's Quarters",
-			bgm = "story-richang-8",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			hidePaintObj = true,
 			say = "As I awake from my slumber, it takes me a hot second to grasp where I am.",
@@ -70,10 +70,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahah! Good evening, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I got all your papers done. You can go back to sleep if you wanna.",
 			typewriter = {
 				speed = 0.05,
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			hidePaintObj = true,
 			say = "The lamp on her desk paints her in a soft, orange glow.",
@@ -135,10 +135,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nuh-uh, nothing like that. I was just pretending to be asleep.",
 			typewriter = {
 				speed = 0.05,
@@ -162,10 +162,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yup. You spent the whole day trying to fix my insomnia, and I didn't want you to leave thinking that you failed.",
 			typewriter = {
 				speed = 0.05,
@@ -176,10 +176,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But hey, let's forget about that. I'm not tired anyway, so I might as well help with your papers, right?",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Besides, this is what a secretary's supposed to do to begin with. Sorry for making you work overtime.",
 			typewriter = {
 				speed = 0.05,
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			hidePaintObj = true,
 			say = "*grumble*...",
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			hidePaintObj = true,
 			say = "Our stomachs both grumble at the same time.",
@@ -252,10 +252,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahaha. Sounds like someone's hungry.",
 			typewriter = {
 				speed = 0.05,
@@ -266,10 +266,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Makes sense. I went straight to bed when I got home, and I assume you haven't eaten anything either, right?",
 			typewriter = {
 				speed = 0.05,
@@ -306,10 +306,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's two of us who've gone without dinner, then.",
 			typewriter = {
 				speed = 0.05,
@@ -346,10 +346,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Alright, then I'll help with–",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			hidePaintObj = true,
 			say = "By the time the food is done and I return, I find Lützow is already asleep on the couch, wrapped under her blanket.",
@@ -394,8 +394,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			hidePaintObj = true,
 			say = "She looks so at rest, her eyelashes moving faintly in rhythm to her breathing.",
@@ -431,27 +431,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_136",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_136",
 			say = "Port - Lützow's Quarters",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -459,8 +459,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "Light crept through the curtains, painting thin shadows on the floor.",
@@ -470,8 +470,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "Lützow slowly opened her eyes. She then realized that she was in her bed, under bedsheets as opposed to her blanket.",
@@ -497,10 +497,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_136",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Pretty sure I fell asleep on the couch...",
 			typewriter = {
 				speed = 0.05,
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "A glass of still-slightly-warm milk stood on the table beside her bed.",
@@ -519,8 +519,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "On the glass, there was a post-it note attached.",
@@ -530,8 +530,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "\"I've rescheduled your work for today. You can come in later. Remember to drink your milk.\"",
@@ -541,8 +541,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "Unbeknownst even to herself, her lips curved into a tender smile.",
@@ -555,10 +555,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_136",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sigh*... Well, you're the boss...",
 			typewriter = {
 				speed = 0.05,
@@ -579,8 +579,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "After downing the whole glass of milk, she tightly hugged her shark pillow and dove in under the sheets.",
@@ -593,10 +593,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_136",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll come to help when I wake up. I promise I won't slack off this time...",
 			typewriter = {
 				speed = 0.05,
@@ -604,8 +604,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "Saying a warm promise under her breath, she once again drifted off into a comfortable slumber.",
@@ -615,8 +615,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "Her insomnia was finally cured thanks to the Commander's kind and snuggly efforts.",
@@ -626,8 +626,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "As to the cause of it, who can say...",
@@ -637,8 +637,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "Perhaps this bout of restlessness came from a place of love – a place even she can't describe with words.",

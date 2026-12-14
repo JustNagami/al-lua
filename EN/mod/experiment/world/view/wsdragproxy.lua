@@ -2,19 +2,19 @@ local var_0_0 = class("WSDragProxy", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	map = "table",
-	transform = "userdata",
-	leftExtend = "number",
 	gid = "number",
-	longPressTrigger = "userdata",
 	topExtend = "number",
+	transform = "userdata",
+	longPressTrigger = "userdata",
+	leftExtend = "number",
 	twFocusId = "number",
 	dragTrigger = "userdata",
 	wsTimer = "table",
 	onDragFunction = "function",
 	isDraging = "boolean",
-	rightExtend = "number",
+	bottomExtend = "number",
 	callInfo = "table",
-	bottomExtend = "number"
+	rightExtend = "number"
 }
 
 function var_0_0.Setup(arg_1_0, arg_1_1)

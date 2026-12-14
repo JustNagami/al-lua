@@ -16,8 +16,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 801471,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -34,8 +34,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.6,
-				target = "TargetSelf",
 				skill_id = 801472,
+				target = "TargetSelf",
 				quota = 1
 			}
 		}
@@ -50,14 +50,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 801470,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801470,
+	color = "red",
 	icon = 801470,
 	last_effect = ""
 }

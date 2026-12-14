@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				rant = 7000,
-				target = "TargetSelf",
-				skill_id = 16972
+				skill_id = 16972,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 				},
 				arg_list = {
 					rant = 7000,
-					target = "TargetSelf",
-					skill_id = 16972
+					skill_id = 16972,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 				},
 				arg_list = {
 					rant = 7330,
-					target = "TargetSelf",
-					skill_id = 16972
+					skill_id = 16972,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 				},
 				arg_list = {
 					rant = 7660,
-					target = "TargetSelf",
-					skill_id = 16972
+					skill_id = 16972,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 				},
 				arg_list = {
 					rant = 7990,
-					target = "TargetSelf",
-					skill_id = 16972
+					skill_id = 16972,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 				},
 				arg_list = {
 					rant = 8320,
-					target = "TargetSelf",
-					skill_id = 16972
+					skill_id = 16972,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 				},
 				arg_list = {
 					rant = 8650,
-					target = "TargetSelf",
-					skill_id = 16972
+					skill_id = 16972,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 				},
 				arg_list = {
 					rant = 9080,
-					target = "TargetSelf",
-					skill_id = 16972
+					skill_id = 16972,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 				},
 				arg_list = {
 					rant = 9310,
-					target = "TargetSelf",
-					skill_id = 16972
+					skill_id = 16972,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 				},
 				arg_list = {
 					rant = 9640,
-					target = "TargetSelf",
-					skill_id = 16972
+					skill_id = 16972,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -156,8 +156,8 @@ return {
 				},
 				arg_list = {
 					rant = 10000,
-					target = "TargetSelf",
-					skill_id = 16972
+					skill_id = 16972,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -165,12 +165,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 16971,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 16971,
+	color = "red",
 	icon = 16970,
 	last_effect = ""
 }

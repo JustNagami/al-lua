@@ -4,23 +4,23 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_5",
-			say = "Once the plan was set in stone, the shipgirls all sprung into action.",
 			bgm = "battle-thechariotvii",
+			nameColor = "#A9F548FF",
+			say = "Once the plan was set in stone, the shipgirls all sprung into action.",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_5",
 			say = "In the truest sense, the Sardegnia League had united as one for the first time ever. They had become something worthy of the title of \"league.\"",
 			typewriter = {
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_5",
 			say = "HQ issued orders one after the next while the shipgirls intercepted the three separate fleets of Sirens.",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_5",
 			say = "What's more, the core node hosting the Domain of Eternal Night on the island was very clearly signaling an intention to destroy Rome.",
 			typewriter = {
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_5",
 			say = "This borderline provocation naturally drew the attention and fire of the Sirens' defense system.",
 			typewriter = {

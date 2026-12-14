@@ -1,7 +1,7 @@
 return {
-	time = 1,
-	name = "2026本宁顿活动 侵蚀性络合物",
 	init_effect = "",
+	name = "2026本宁顿活动 侵蚀性络合物",
+	time = 1,
 	stack = 1,
 	id = 201827,
 	picture = "",

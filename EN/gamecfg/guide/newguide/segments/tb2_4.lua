@@ -10,21 +10,21 @@ return {
 			style = {
 				text = "Talking with Navi raises her Affection.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 1,
-						path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/favor",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/favor"
 					}
 				}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/favor",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/favor"
 			}
 		},
 		{
@@ -37,15 +37,15 @@ return {
 			style = {
 				text = "Tap here to view her current level of Affection.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "OverlayCamera/Overlay/UIMain/NewEducateFavorPanel(Clone)/favor_panel/panel",
-						pathIndex = -1
+						path = "OverlayCamera/Overlay/UIMain/NewEducateFavorPanel(Clone)/favor_panel/panel"
 					}
 				}
 			}
@@ -60,9 +60,9 @@ return {
 			style = {
 				text = "Each level of Affection gained comes with bonus rewards.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -76,15 +76,15 @@ return {
 			style = {
 				text = "Tap the screen to return.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/NewEducateFavorPanel(Clone)/favor_panel",
 				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/NewEducateFavorPanel(Clone)/favor_panel",
 				fingerPos = {
 					posY = 0,
 					posX = 400
@@ -100,21 +100,21 @@ return {
 			style = {
 				text = "Talking with Lora raises her Affection.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 1,
-						path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/favor",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/favor"
 					}
 				}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/favor",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/adapt/favor"
 			}
 		},
 		{
@@ -127,15 +127,15 @@ return {
 			style = {
 				text = "Tap here to view her current level of Affection.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "OverlayCamera/Overlay/UIMain/NewEducateFavorPanel(Clone)/favor_panel/panel",
-						pathIndex = -1
+						path = "OverlayCamera/Overlay/UIMain/NewEducateFavorPanel(Clone)/favor_panel/panel"
 					}
 				}
 			}
@@ -150,9 +150,9 @@ return {
 			style = {
 				text = "Each level of Affection gained comes with bonus rewards.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -166,15 +166,15 @@ return {
 			style = {
 				text = "Tap the screen to return.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/NewEducateFavorPanel(Clone)/favor_panel",
 				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/NewEducateFavorPanel(Clone)/favor_panel",
 				fingerPos = {
 					posY = 0,
 					posX = 400

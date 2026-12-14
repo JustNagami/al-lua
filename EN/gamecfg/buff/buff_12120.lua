@@ -16,10 +16,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				target = "TargetSelf",
 				skill_id = 12121,
+				minWeaponNumber = 1,
 				check_weapon = true,
+				target = "TargetSelf",
 				index = {
 					2
 				},
@@ -42,12 +42,12 @@ return {
 	desc_get = "",
 	name = "命运一击",
 	init_effect = "",
+	id = 12120,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 12120,
+	color = "red",
 	icon = 12120,
 	last_effect = ""
 }

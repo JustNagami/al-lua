@@ -1,9 +1,9 @@
 return {
-	skillSlotCount = 2,
+	width = 21,
 	height = 20,
 	id = "map_107",
 	duration = 85,
-	width = 21,
+	skillSlotCount = 2,
 	ratingThresholds = {
 		74,
 		56,
@@ -951,74 +951,74 @@ return {
 	},
 	spawnPoints = {
 		{
-			y = 2,
+			monsterConfigId = 2802,
 			x = 5,
-			monsterConfigId = 2802
+			y = 2
 		},
 		{
-			y = 2,
+			monsterConfigId = 2807,
 			x = 6,
-			monsterConfigId = 2807
+			y = 2
 		},
 		{
-			y = 2,
+			monsterConfigId = 2809,
 			x = 7,
-			monsterConfigId = 2809
+			y = 2
 		},
 		{
-			y = 2,
+			monsterConfigId = 2810,
 			x = 8,
-			monsterConfigId = 2810
+			y = 2
 		},
 		{
-			y = 2,
+			monsterConfigId = 2812,
 			x = 9,
-			monsterConfigId = 2812
+			y = 2
 		},
 		{
-			y = 2,
+			monsterConfigId = 2801,
 			x = 10,
-			monsterConfigId = 2801
+			y = 2
 		},
 		{
-			y = 2,
+			monsterConfigId = 2804,
 			x = 11,
-			monsterConfigId = 2804
+			y = 2
 		},
 		{
-			y = 2,
+			monsterConfigId = 2802,
 			x = 12,
-			monsterConfigId = 2802
+			y = 2
 		},
 		{
-			y = 2,
+			monsterConfigId = 2807,
 			x = 13,
-			monsterConfigId = 2807
+			y = 2
 		},
 		{
-			y = 2,
+			monsterConfigId = 2809,
 			x = 14,
-			monsterConfigId = 2809
+			y = 2
 		},
 		{
-			y = 2,
+			monsterConfigId = 2810,
 			x = 15,
-			monsterConfigId = 2810
+			y = 2
 		},
 		{
-			y = 2,
+			monsterConfigId = 2812,
 			x = 16,
-			monsterConfigId = 2812
+			y = 2
 		},
 		{
-			y = 2,
+			monsterConfigId = 2801,
 			x = 17,
-			monsterConfigId = 2801
+			y = 2
 		},
 		{
-			y = 2,
+			monsterConfigId = 2804,
 			x = 18,
-			monsterConfigId = 2804
+			y = 2
 		}
 	}
 }

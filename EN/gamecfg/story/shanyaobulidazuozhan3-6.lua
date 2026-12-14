@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -31,13 +31,13 @@ return {
 			}
 		},
 		{
-			actorName = "Lord of Evil",
+			nameColor = "#FF9B93",
 			side = 2,
-			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
+			bgName = "star_level_bg_596",
 			bgm = "theme-vanguard",
 			actor = 900233,
-			nameColor = "#FF9B93",
+			actorName = "Lord of Evil",
 			hidePaintObj = true,
 			say = "Mwahaha! This is it for you!",
 			typewriter = {
@@ -45,9 +45,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -55,11 +55,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We've heard that three times by now...",
@@ -73,9 +73,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			actorName = "Lord of Evil",
-			actor = 900233,
 			nameColor = "#FF9B93",
+			actor = 900233,
+			actorName = "Lord of Evil",
 			hidePaintObj = true,
 			say = "Ahem... The Omni-Cube is a symbol of power! It doesn't belong in the hands of the weak!",
 			typewriter = {
@@ -88,9 +88,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			actorName = "Lord of Evil",
-			actor = 900233,
 			nameColor = "#FF9B93",
+			actor = 900233,
+			actorName = "Lord of Evil",
 			hidePaintObj = true,
 			say = "I am the Lord of Evil, and thus better suited for it than any of you! I WILL make the Cube mine, no matter the cost!",
 			typewriter = {
@@ -104,11 +104,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Not on our watch! We're going to thwart your evil ambitions right here, right now!",
@@ -118,11 +118,11 @@ return {
 			}
 		},
 		{
-			actor = 100002,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "magic★buli",
 			dir = 1,
+			actor = 100002,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "In the name of love, peace, friendship, justice – *breathes in* – and all bulins, I will destroy you, buli!",
@@ -141,9 +141,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			actorName = "Lord of Evil",
-			actor = 900233,
 			nameColor = "#FF9B93",
+			actor = 900233,
+			actorName = "Lord of Evil",
 			hidePaintObj = true,
 			say = "Hmph! As they say – winners become complacent, and the complacent are bound to lose!",
 			typewriter = {
@@ -152,11 +152,11 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			side = 2,
+			actor = 900233,
 			actorName = "Lord of Evil",
 			hidePaintObj = true,
 			say = "Just 'cause you beat the last two doesn't mean you'll win again!",
@@ -170,9 +170,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			actorName = "Lord of Evil",
-			actor = 900233,
 			nameColor = "#FF9B93",
+			actor = 900233,
+			actorName = "Lord of Evil",
 			hidePaintObj = true,
 			say = "Face your doom!",
 			typewriter = {

@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10161",
 	mode = 9,
+	id = "ISLANDTALK10161",
 	map = {
 		{
 			101600,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "Seasonal Director",
 			animation = "curious",
 			characterId = 101600,
 			say = "Is there anything I can assist with?",
-			subName = "Seasonal Director",
 			face2Face = {
 				{
 					0,

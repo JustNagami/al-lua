@@ -8,8 +8,8 @@ return {
 			asideType = 1,
 			bgm = "theme-amahara-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -39,20 +39,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_524",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Situated at the crossroads of the six Golden Routes, Crownpolis was naturally the first stop on the way to the New World.",
+			bgName = "star_level_bg_524",
 			bgm = "theme-crownpolis",
+			say = "Situated at the crossroads of the six Golden Routes, Crownpolis was naturally the first stop on the way to the New World.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			hidePaintObj = true,
 			say = "It was peerless among the Polises for its prosperity. Countless would go bankrupt for the opportunity to become a citizen.",
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			hidePaintObj = true,
 			say = "However, one small figure rushed desperately to escape, hiding among merchant ships.",
@@ -84,9 +84,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_539",
 			factiontag = "Crownpolis",
 			dir = 1,
+			bgName = "star_level_bg_539",
 			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -96,17 +96,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "She glanced back at the palace in the distance, unable to contain her smirk.",
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "After confirming that nobody had followed her, the girl accelerated toward a distant horizon of song and freedom.",
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "Suddenly, Riyala recalled something she had seen before her departure.",
@@ -241,11 +241,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_539",
 			factiontag = "Crownpolis",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Stellapolis sent a top-class delegation over. I wonder what that was for...",
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "She was too busy daydreaming about her brilliant future to notice an approaching presence.",
@@ -331,8 +331,8 @@ return {
 			bgName = "star_level_bg_539",
 			factiontag = "Nebula Guardian",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Járnbarðinn",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Target found. Approaching.",
 			typewriter = {
@@ -346,8 +346,8 @@ return {
 			bgName = "star_level_bg_539",
 			factiontag = "Nebula Guardian",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Járnbarðinn",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Estimated interception in... five minutes.",
 			typewriter = {
@@ -358,9 +358,9 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_539",
 			factiontag = "Crownpolis",
 			dir = 1,
+			bgName = "star_level_bg_539",
 			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -370,17 +370,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -388,8 +388,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "Finally, she noticed the impending danger.",
@@ -449,27 +449,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_504",
 			say = "Just then, the sky darkened.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -492,8 +492,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "It was not merely clouds blocking out the sun, but the sky itself distorting and changing.",
@@ -503,8 +503,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Stars typically concealed during the day appeared one after another, before slowly sinking toward the sea.",
@@ -553,8 +553,8 @@ return {
 			asideType = 1,
 			bgm = "theme-amahara-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -588,8 +588,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

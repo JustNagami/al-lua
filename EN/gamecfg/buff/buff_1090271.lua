@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = 1500
+				number = 1500,
+				attr = "torpedoPower"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = 1500
+				number = 1500,
+				attr = "antiAirPower"
 			}
 		}
 	},
@@ -36,8 +36,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 1500
+					number = 1500,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -46,32 +46,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1500
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "torpedoPower",
-					number = 1650
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "antiAirPower",
-					number = 1650
+					number = 1500,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -84,8 +60,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 1750
+					number = 1650,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -94,8 +70,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1750
+					number = 1650,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -108,8 +84,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 1850
+					number = 1750,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -118,8 +94,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1850
+					number = 1750,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -132,8 +108,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 1950
+					number = 1850,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -142,8 +118,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1950
+					number = 1850,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -156,8 +132,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 2050
+					number = 1950,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -166,8 +142,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2050
+					number = 1950,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -180,8 +156,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 2150
+					number = 2050,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -190,8 +166,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2150
+					number = 2050,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -204,8 +180,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 2250
+					number = 2150,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -214,8 +190,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2150
+					number = 2150,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -228,8 +204,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 2350
+					number = 2250,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -238,8 +214,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2350
+					number = 2150,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -252,8 +228,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 2500
+					number = 2350,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -262,20 +238,44 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2500
+					number = 2350,
+					attr = "antiAirPower"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 2500,
+					attr = "torpedoPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 2500,
+					attr = "antiAirPower"
+				}
+			}
+		}
+	},
 	name = "战术指挥",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 1090271,
+	time = 0,
 	picture = "",
 	desc = "提高雷击,防空属性",
 	stack = 1,
-	id = 1090271,
+	color = "red",
 	icon = 1050,
 	last_effect = ""
 }

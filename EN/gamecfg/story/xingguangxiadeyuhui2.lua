@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_595",
+			bgm = "story-ironblood-strong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Riding aboard Z52's mass-produced ship, the three shipgirls embarked into the Rising Tide and began salvaging materials.",
-			bgm = "story-ironblood-strong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "By the time the eastward sky turned bright, they made way for home, storage loaded full of salvage.",
@@ -69,10 +69,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Dang, this was a HUGE haul! Rumey is gonna jump for joy!",
 			typewriter = {
 				speed = 0.05,
@@ -96,10 +96,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I've marked it on the map so others can come and finish the job.",
 			typewriter = {
 				speed = 0.05,
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "After an evening of hard work, the girls have all gathered in the ship's break room.",
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Duisburg takes out seven-or-so bottles and what looks like some bread and places them on the table.",
@@ -132,10 +132,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wow, that's a lot of food! We're really treating ourselves tonight, huh?",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course. A smashing success of a mission deserves to be celebrated.",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Y-yay!",
 			typewriter = {
 				speed = 0.05,
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Duisburg grabs a piece of bread with one hand and a bottle with the other. She squeezes the bottle, wringing out the paste-like contents onto the bread.",
@@ -237,10 +237,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's schweinshaxe. Aren't you going to try it?",
 			typewriter = {
 				speed = 0.05,
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Even though the word does ring a bell, I'm still dumbstruck.",
@@ -288,9 +288,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(But the paste in question? Could you really call that \"food\"?)",
 			typewriter = {
 				speed = 0.05,
@@ -306,10 +306,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What's up? You look like you've never seen a squeeze tube before.",
 			typewriter = {
 				speed = 0.05,
@@ -320,10 +320,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee. I know what you're thinking – sorry, you won't find the real deal anywhere around here.",
 			typewriter = {
 				speed = 0.05,
@@ -344,8 +344,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Duisburg puts down her bottle – or whatever it is – and takes a bite of her condimented bread.",
@@ -358,10 +358,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mmm, delicious! This is so good!",
 			typewriter = {
 				speed = 0.05,
@@ -369,8 +369,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Paying no heed to my state of disbelief, she spreads the schweinshaxe paste onto another piece of bread and presents it to me.",
@@ -393,8 +393,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "I accept the bread and bite into it.",
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Initially, it just tastes like bread with a mystery spread, but it gradually takes on the taste and texture of meat.",
@@ -418,10 +418,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What did I tell you? Pretty good, right?",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's mass-produced synthetic food, but it does taste amazing.",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This bread isn't any ordinary bread, either.",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It changes taste according to the type of paste you put on it.",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, also... I wouldn't recommend using more than one flavor of paste at a time.",
 			typewriter = {
 				speed = 0.05,
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "With a smile, she opens several of the bottle-tube-things in succession. Somehow, it actually starts to smell like there is a lavish feast on the table.",
@@ -499,10 +499,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Got lots of questions, don't you? Let's hear them while we dig in.",
 			typewriter = {
 				speed = 0.05,
@@ -513,10 +513,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			recallOption = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -676,10 +676,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "On islands? Isn't that much harder to defend against a seaborne enemy compared to staying inland?",
 			typewriter = {
 				speed = 0.05,
@@ -687,13 +687,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It is. We shipgirls excel at fighting at sea, though, so yeah.",
 			typewriter = {
 				speed = 0.05,
@@ -731,13 +731,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It might be hard to imagine it all. You'll understand when we get there.",
 			typewriter = {
 				speed = 0.05,
@@ -763,10 +763,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It occurs so frequently that you've given it a name?",
 			typewriter = {
 				speed = 0.05,
@@ -897,10 +897,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait, advanced tech? Are you saying that technology was more advanced then than it is now?",
 			typewriter = {
 				speed = 0.05,
@@ -908,13 +908,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's a world of difference. That's why we're extremely grateful when they happen – as long as it's not near a base.",
 			typewriter = {
 				speed = 0.05,
@@ -952,13 +952,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Her full name is Fritz Rumey. She's the leader of our Resistance.",
 			typewriter = {
 				speed = 0.05,
@@ -969,10 +969,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 3,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She's a shipgirl like you, I assume?",
 			typewriter = {
 				speed = 0.05,
@@ -995,13 +995,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In fact, most factions in the war have a shipgirl for a leader.",
 			typewriter = {
 				speed = 0.05,
@@ -1024,13 +1024,13 @@ return {
 			}
 		},
 		{
-			actor = 401520,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 401520,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A badass! And super strong!",
 			typewriter = {
 				speed = 0.05,
@@ -1053,13 +1053,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What an honor!",
 			typewriter = {
 				speed = 0.05,
@@ -1067,27 +1067,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_597",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_597",
 			say = "The relaxed mood carried on while the warship sailed forward without incident.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1095,8 +1095,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "On the way, I saw a handful of desolate islands emitting a strange glow dotting the landscape.",
@@ -1106,8 +1106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "Duisburg told me those islands used to be strongholds belonging to the Resistance.",
@@ -1117,8 +1117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "However, they were attacked with radioactive weapons and the soil was permanently contaminated.",
@@ -1128,8 +1128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "Shipgirls don't last long in irradiated environments, to say nothing of humans.",
@@ -1139,8 +1139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "They did have de-radiation equipment, but wear and tear finally broke the last serviceable one 20 years ago. As such, the island had to be abandoned.",
@@ -1150,8 +1150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "Following that, they became no-go zones, effectively treated the same as bases belonging to the extradimensionals.",
@@ -1161,28 +1161,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_1",
+			bgm = "battle-ironblood-defence",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hours have passed onboard. The evening sun shines, and the air in front of the warship seems to bend.",
-			bgm = "battle-ironblood-defence",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1190,8 +1190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "Then, without any warning, a number of cross-shaped objects appear in the air.",
@@ -1227,8 +1227,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "The mechanical giants hang in the light of the setting sun, making not as much as a peep.",
@@ -1238,8 +1238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "Their appearances do not jog anything in my memory, and I cannot even imagine what functions they possess.",
@@ -1265,10 +1265,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "They, along with the Mirror Sea, are relics that have been here for over a hundred years. It's a mystery how they still work.",
 			typewriter = {
 				speed = 0.05,
@@ -1279,10 +1279,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not only are they mind-blowingly sturdy, they also possess exceptional camouflage.",
 			typewriter = {
 				speed = 0.05,
@@ -1293,10 +1293,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's for those reasons that Rumey picked this location for our base.",
 			typewriter = {
 				speed = 0.05,
@@ -1307,10 +1307,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Word of advice, though – don't get too close to them.",
 			typewriter = {
 				speed = 0.05,
@@ -1321,10 +1321,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "They're simply following ancient programs. All we can do is provide upkeep.",
 			typewriter = {
 				speed = 0.05,
@@ -1348,10 +1348,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Anyway, see that building over there?",
 			typewriter = {
 				speed = 0.05,
@@ -1359,8 +1359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "Off in the distance, a massive island rests in the water.",
@@ -1370,8 +1370,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "Though not as jaw-dropping as the Eternal Stars, the building that sits at the island's center still commands awe.",
@@ -1384,10 +1384,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's the Resistance's headquarters.",
 			typewriter = {
 				speed = 0.05,

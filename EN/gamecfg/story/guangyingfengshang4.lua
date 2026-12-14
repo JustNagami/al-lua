@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_319",
-			say = "I arrive at the set prepared for Ugolino. It's a room that has been decorated warmly.",
 			bgm = "story-richang-sooth",
+			say = "I arrive at the set prepared for Ugolino. It's a room that has been decorated warmly.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_319",
 			say = "At the center of it, several eye-catching claw machines have been set up, each one filled with various stuffed animals.",
 			typewriter = {
@@ -40,11 +40,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "Ugolino stands in front of one of them, her hands gently placed on the glass as she stares intently inside.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -54,11 +54,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Which one do you want? I'll get it for you.",
 			typewriter = {
 				speed = 0.05,
@@ -93,11 +93,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "Although she brushes off my offer, I can see her eyes are fixated on a pink stuffed rabbit.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -107,11 +107,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It's no biggie. Besides, I wanna test if I've got the skill to get one.",
 			typewriter = {
 				speed = 0.05,
@@ -134,11 +134,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Guessing you mean it's prone to breaking. Don't worry, I'll be gentle.",
 			typewriter = {
 				speed = 0.05,
@@ -149,11 +149,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "I insert a coin, operate the control stick, and then push the button. The claw descends right on target, firmly grasping the pink bunny... only to drop it as it rises back up.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -175,11 +175,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It's not over yet. One more try.",
 			typewriter = {
 				speed = 0.05,
@@ -190,11 +190,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "A second attempt, a third attempt... a tenth attempt – every time, it drops it right at the last moment.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -204,11 +204,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "Ugolino's expression gradually turns more and more dour, with little wrinkles forming on her brow.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -230,11 +230,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "She takes out her stethoscope, skillfully opens the machine's unlocked door, and carefully slips into the pile of stuffed animals.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -244,11 +244,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You could just... do that?",
 			typewriter = {
 				speed = 0.05,
@@ -309,8 +309,8 @@ return {
 			bgName = "star_level_bg_319",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "I press the button again. The claw slowly descends again and grasps not a stuffed animal, but Ugolino's left hand.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -332,11 +332,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "Gently, the claw rises, carrying her wrist with it.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -346,11 +346,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "Unlike last time, however, the claw refuses to let go.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -384,11 +384,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Yeah. Looks like your treatment worked like a charm.",
 			typewriter = {
 				speed = 0.05,
@@ -399,11 +399,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "It's a spectacular sight – as the claw holds her wrist in the air, she has a look of confusion in her eyes, and her cheeks are faintly flushed.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -413,11 +413,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "I raise my camera and press the shutter before she has time to process anything.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -435,14 +435,14 @@ return {
 			}
 		},
 		{
-			actor = 601121,
+			soundeffect = "event:/ui/kuaimen",
 			side = 2,
 			bgName = "star_level_bg_319",
-			hideRecordIco = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "Immediately after the click of the shutter, the claw loosens its grip and lets go of her.",
-			soundeffect = "event:/ui/kuaimen",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -460,8 +460,8 @@ return {
 			bgName = "star_level_bg_319",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Before I even look at the photo, I rush over to her. As she falls into my arms, she looks up at the swaying claw in a puzzled manner.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

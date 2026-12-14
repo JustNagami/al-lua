@@ -10,12 +10,12 @@ return {
 		{
 			expression = 6,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room3",
+			dynamicBgType = -2,
+			bgm = "qe-ova-4",
 			actor = -2,
 			actorName = "Navi",
-			bgm = "qe-ova-4",
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hey, {tb}. I know you've been busting your butt lately, so I made a special fruit juice blend for you ♪",
 			typewriter = {
@@ -23,17 +23,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -44,10 +44,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
 			actor = -2,
 			actorName = "Navi",
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I promise it's delicious, even if it looks a little weird!",
 			typewriter = {
@@ -59,10 +59,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
 			actor = -2,
 			actorName = "Navi",
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It's my original recipe, so it can't NOT be good!",
 			typewriter = {
@@ -74,10 +74,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
 			actor = -2,
 			actorName = "Navi",
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			important = true,
 			hidePaintObj = true,
 			say = "Try it. I guarantee you'll never forget the taste!",
@@ -102,11 +102,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 1,
 			actor = -2,
 			actorName = "Navi",
-			optionFlag = 1,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Come ooon... You're so lame.",
 			typewriter = {
@@ -118,11 +118,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 2,
 			actor = -2,
 			actorName = "Navi",
-			optionFlag = 2,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Oh boy, today's gonna be interesting ♪",
 			typewriter = {

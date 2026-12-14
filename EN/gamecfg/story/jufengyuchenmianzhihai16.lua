@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			bgName = "bg_jufengv2_2",
+			side = 2,
 			dir = 1,
 			actorScale = 1.3,
 			bgm = "theme-tempest-up",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -45,10 +45,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "I greet the girls as they rush inside the room hosting the central unit.",
 			typewriter = {
 				speed = 0.05,
@@ -113,11 +113,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Even if it was a real pain...",
@@ -142,11 +142,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "She took her ship, right, and then she just... Ahahahaha!",
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grimoire Terminal",
+			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "Ancient Artifact",
 			hidePaintObj = true,
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "Whydah runs up and pulls the tablet into her embrace.",
@@ -255,11 +255,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "The Golden Tempesta",
 			dir = 1,
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "......",
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "Martinho's words get everyone else's attention. The girls all look at Fancy, who's next to me.",
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "Fancy raises her chin, satisfied with that introduction.",
@@ -408,21 +408,21 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -452,8 +452,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -467,11 +467,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
-			bgName = "bg_jufengv2_2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			bgName = "bg_jufengv2_2",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Can you believe it? The Goddess was an ancient artifact, just like the Fountain of Youth.",
@@ -480,17 +480,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -513,11 +513,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The Church must've known that for ages. Why didn't you tell us?",
@@ -653,11 +653,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sod that. I'm not joining any bloody church.",
@@ -696,11 +696,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You didn't. You just gave us the facts.",
@@ -725,11 +725,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Assuming this thing really is a threat and a burden, why should we waste time voting on what to do with it?",
@@ -739,8 +739,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "Royal Fortune winks playfully at me.",
@@ -765,11 +765,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Do we bring it back to normal, or do we wreck it?",
@@ -839,11 +839,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I don't really care either way.",
@@ -898,11 +898,11 @@ return {
 			}
 		},
 		{
-			actor = 9600090,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "Treasure Hunter",
 			dir = 1,
+			actor = 9600090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Fixing it is the obvious thing to do.",
@@ -942,11 +942,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "See, Sawai? It's unanimous, and nobody even had to join any church!",
@@ -986,8 +986,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grimoire Terminal",
+			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "Ancient Artifact",
 			hidePaintObj = true,
@@ -999,8 +999,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grimoire Terminal",
+			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "Ancient Artifact",
 			hidePaintObj = true,
@@ -1042,11 +1042,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "*yaaawn*... You do that... I'm gonna catch some z's...",
@@ -1071,11 +1071,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "Treasure Hunter",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Fancy! Fancy, ya there?",
@@ -1085,11 +1085,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Pardon?",
@@ -1114,11 +1114,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "Treasure Hunter",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "There a pantry or pub 'round here? Got any grub 'n' spirits?",
@@ -1143,11 +1143,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yes. Those are everywhere.",
@@ -1157,11 +1157,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "Treasure Hunter",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Jackpot! Get in there! Where're they at?",
@@ -1171,8 +1171,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1211,11 +1211,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "Treasure Hunter",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Brilliant name for a bar! Let's go!",
@@ -1225,8 +1225,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO21001",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO21001",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 79902,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_nakhimov_hello1/drom3d_nakhimov_hello1",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "Thanks for all of your hard work, Commander. Would you like me to check your condition?",
-			voice = "event:/dorm/drom3d_nakhimov_hello1/drom3d_nakhimov_hello1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

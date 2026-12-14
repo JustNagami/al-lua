@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "神药球",
 	time = 0,
-	color = "red",
+	name = "神药球",
+	init_effect = "",
+	id = 60899,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60899,
+	color = "red",
 	icon = 60890,
 	last_effect = "",
 	effect_list = {

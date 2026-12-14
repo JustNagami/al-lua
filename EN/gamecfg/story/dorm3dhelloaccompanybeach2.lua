@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLOACCOMPANYBEACH2",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLOACCOMPANYBEACH2",
 	scripts = {
 		{
-			side = 2,
 			actorName = 20220,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/Tianlangxing_dorm3d_tone1/drom3d_sirus_wait_table1",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "Hm? You're wondering what I'm drawing?\nWell, I tried to draw you, but it didn't turn out so well... Instead, I made a heart to symbolise my feelings for you.",
-			voice = "event:/dorm/Tianlangxing_dorm3d_tone1/drom3d_sirus_wait_table1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

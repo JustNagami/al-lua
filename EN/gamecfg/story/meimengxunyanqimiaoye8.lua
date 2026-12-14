@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_664",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "I stand before the circus's tightly-shut gate, facing the knight and lion statues before me.",
+			bgName = "star_level_bg_664",
 			bgm = "theme-magicalnight-mystic",
+			say = "I stand before the circus's tightly-shut gate, facing the knight and lion statues before me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,11 +39,11 @@ return {
 			}
 		},
 		{
-			actor = 801061,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "Animal Trainer",
 			dir = 1,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We're here, Commander! Everyone came.",
@@ -67,11 +67,11 @@ return {
 			}
 		},
 		{
-			actor = 608022,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "Genius Inventor",
 			dir = 1,
+			actor = 608022,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hehehe, how inspired! Breaking through obstacles together as a team... You've really got an inventor's spirit!",
@@ -81,11 +81,11 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "Painter",
 			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Let's face it together! No matter what, I refuse to be separated from my ringmaster again♡",
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "As if sensing our intent, the lion statue twitches its ears, and the knight statue's eye gleams.",
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "From their shadows emerge two figures.",
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 403103,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "Magician",
 			dir = 1,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Oho. What a nice little troupe you brought.",
@@ -146,11 +146,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "???",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "So you've made your final decision. Do you plan to leave with everyone?",
@@ -188,11 +188,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "???",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That's a brave decision, but how will you deal with the obstacles before you?",
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "Right on cue, the lion and knight statues come to life and stand to block the gate.",
@@ -242,11 +242,11 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "Painter",
 			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Leave it to me! Sometimes, paintings can be more real than real life!",
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "She swings her paintbrush, sketching a small figure into existence.",
@@ -267,8 +267,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "More precisely, it's... a girl holding a bottle of milk.",
@@ -281,10 +281,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_664",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh... Whaaat?! Is it my turn already? Ahem!",
 			typewriter = {
 				speed = 0.05,
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "The girl quickly wipes the milk off of her mouth and hides the bottle behind her back, trying to give off a threatening air.",
@@ -306,10 +306,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_664",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Peureux, give me my arms! Your job is done here, so you may go! Hurry off!",
 			typewriter = {
 				speed = 0.05,
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "The great knight statue pauses and then vanishes along with the girl.",
@@ -328,11 +328,11 @@ return {
 			}
 		},
 		{
-			actor = 801061,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "Animal Trainer",
 			dir = 1,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Alright, then I'll handle this big ol' lion!",
@@ -357,8 +357,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "She waves the meat in front of the lion, which is instantly captivated. It thus follows her, happily sniffing along the way.",
@@ -398,11 +398,11 @@ return {
 			}
 		},
 		{
-			actor = 608022,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "Genius Inventor",
 			dir = 1,
+			actor = 608022,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Great idea! I happen to have a crazy explosive on hand!",
@@ -499,11 +499,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "???",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I see... Well. Congratulations, {playername}. You've reached the boundary between dream and reality.",
@@ -528,8 +528,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "Despite that, I don't move yet. I stay there and keep my eyes fixed on her.",
@@ -655,11 +655,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "Deputy Ringmaster",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Gosh... Every choice you make reveals new possibilities I'd never even imagined.",
@@ -699,8 +699,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "They approach and take my hands.",
@@ -710,11 +710,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "Deputy Ringmaster",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "This time... You won't forget us, will you? Heehee.",
@@ -739,8 +739,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "The circus gate slowly opens, bathing us all in sunlight.",
@@ -750,8 +750,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "Everyone who had only existed in this story before... steps forth, ready to begin a new life.",

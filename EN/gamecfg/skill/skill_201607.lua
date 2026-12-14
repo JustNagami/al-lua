@@ -1,20 +1,20 @@
 return {
-	id = 201607,
-	name = "2025约战联动 角色支援 夜刀神十香",
 	cd = 0,
+	name = "2025约战联动 角色支援 夜刀神十香",
 	painting = 0,
+	id = 201607,
 	effect_list = {
 		{
 			target_choise = "TargetSelf",
 			type = "BattleSkillCLSArea",
 			arg_list = {
-				effect = "shixiang_hengsao",
 				life_time = 0.5,
 				move_type = 1,
-				range = 45,
+				effect = "shixiang_hengsao",
 				speed_x = 0,
-				damage_param_a = 200,
+				range = 45,
 				damage_param_b = 0,
+				damage_param_a = 200,
 				damage_tag_list = {
 					"Yatogami Tōka"
 				},
@@ -29,11 +29,11 @@ return {
 			type = "BattleSkillFire",
 			arg_list = {
 				emitter = "BattleBulletEmitter",
-				delay = 0.6,
 				weapon_id = 3335006,
+				delay = 0.6,
 				attack_attribute_convert = {
-					attr_type = "fleetGS",
 					A = 80,
+					attr_type = "fleetGS",
 					B = 400
 				}
 			}

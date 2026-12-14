@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DGIFTAVG21041",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTAVG21041",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			actorName = 79902,
-			side = 2,
 			wait = 1,
-			hidePaintObj = true,
-			nameColor = "#FFFFFF",
-			say = "Commander, regarding the Instinct Instructor you gave me... It may interfere with the equipment in my workshop.",
+			side = 2,
+			actorName = 79902,
 			voice = "event:/dorm/drom3d_nakhimov_gift_timeline01_voice1/drom3d_nakhimov_gift_timeline01_voice1",
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
+			say = "Commander, regarding the Instinct Instructor you gave me... It may interfere with the equipment in my workshop.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -53,14 +53,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 79902,
+			side = 2,
 			wait = 1,
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFFFFF",
-			say = "I'd like you to help me test it to ensure its safety.",
 			voice = "event:/dorm/drom3d_nakhimov_gift_timeline01_voice2/drom3d_nakhimov_gift_timeline01_voice2",
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
+			say = "I'd like you to help me test it to ensure its safety.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

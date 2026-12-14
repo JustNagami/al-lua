@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "self"
+				killer = "self",
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "child"
+				killer = "child",
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -31,8 +31,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "self"
+				killer = "self",
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -42,8 +42,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "child"
+				killer = "child",
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -55,8 +55,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "self"
+				killer = "self",
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -66,8 +66,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "child"
+				killer = "child",
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -79,8 +79,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "self"
+				killer = "self",
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -90,8 +90,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "child"
+				killer = "child",
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -103,8 +103,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "self"
+				killer = "self",
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -114,8 +114,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "child"
+				killer = "child",
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -127,8 +127,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "self"
+				killer = "self",
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -138,8 +138,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "child"
+				killer = "child",
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -151,8 +151,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "self"
+				killer = "self",
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -162,8 +162,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 17822,
-				target = "TargetSelf",
-				killer = "child"
+				killer = "child",
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -175,8 +175,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "self"
+				killer = "self",
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -186,8 +186,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 17822,
-				target = "TargetSelf",
-				killer = "child"
+				killer = "child",
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -199,8 +199,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "self"
+				killer = "self",
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -210,8 +210,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "child"
+				killer = "child",
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -223,8 +223,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "self"
+				killer = "self",
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -234,8 +234,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "child"
+				killer = "child",
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -247,8 +247,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "self"
+				killer = "self",
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -258,19 +258,19 @@ return {
 			},
 			arg_list = {
 				buff_id = 801213,
-				target = "TargetSelf",
-				killer = "child"
+				killer = "child",
+				target = "TargetSelf"
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "",
+	name = "",
+	init_effect = "",
+	id = 801216,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801216,
+	color = "",
 	icon = 801210,
 	last_effect = ""
 }

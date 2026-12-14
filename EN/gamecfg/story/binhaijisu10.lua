@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_186",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "The start goes smoothly, and now, I'm facing the first corner.",
+			bgName = "star_level_bg_186",
 			bgm = "story-cardrive-stand",
+			say = "The start goes smoothly, and now, I'm facing the first corner.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "I hug the inside line and hit the brakes at the right time, perfectly hitting the clipping point.",
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "The cars behind me start catching up. They're all vying for the optimal line, but I don't let go of my lead.",
@@ -94,10 +94,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107097,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Good going! Keep up your pace.",
 			typewriter = {
 				speed = 0.05,
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "For the first few laps, the car maintains a consistent performance.",
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "I put down my guard a little to avoid wearing down the tires too soon.",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "But now I'm realizing how different this is from the qualifiers.",
@@ -138,8 +138,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "How far do I push the car for one lap? How much should I take care of not wearing out the tires? What kind of pace should I aim for?",
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "A firm sense of endurance and how to pace myself suddenly gain a lot more weight in this race's outcome.",
@@ -176,10 +176,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She came out of that corner with great traction, and she took the lead in the long straight!",
 			typewriter = {
 				speed = 0.05,
@@ -203,10 +203,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Aah, this is the real deal! Having the lead at the start doesn't mean it's easy to maintain!",
 			typewriter = {
 				speed = 0.05,
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "Enterprise's movements show no hesitation and incredible precision. There's virtually no fat to cut in her maneuvering.",
@@ -252,10 +252,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107097,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In long endurance races like this, the more experienced runners will keep improving their lap times.",
 			typewriter = {
 				speed = 0.05,
@@ -266,10 +266,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107097,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, you should...",
 			typewriter = {
 				speed = 0.05,
@@ -293,10 +293,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107097,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You know it.",
 			typewriter = {
 				speed = 0.05,
@@ -304,8 +304,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "But the situation does not improve.",
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "I manage to defend my spot once, but I end up having to give way twice. My lack of experience makes itself apparent as the other drivers whiz ahead of me.",
@@ -329,10 +329,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "An hour and a half has passed since the race started! The situation for each team looks very different now!",
 			typewriter = {
 				speed = 0.05,
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "Our ranking on the big leaderboard shows we've dropped down to sixth place.",
@@ -377,8 +377,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "The initial illusion of victory was short lived, fading the longer the race continues.",
@@ -388,8 +388,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "But I manage to keep my composure.",
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "Because I realize now that this is a race that can't be won with one person's power alone.",

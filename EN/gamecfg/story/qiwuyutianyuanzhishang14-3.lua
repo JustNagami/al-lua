@@ -17,17 +17,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "bg_amahara_cg6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
-			say = "▂▃▆▂▃▆▇▂▃▇█▆▆▇▇▆▇",
 			fontsize = 60,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
+			say = "▂▃▆▂▃▆▇▂▃▇█▆▆▇▇▆▇",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -60,10 +60,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_amahara_cg6",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actorName = "Minase",
 			say = "This dragon isn't like the formless corruption we've seen so far...",
 			typewriter = {
@@ -78,8 +78,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Minase",
+			side = 2,
 			bgName = "bg_amahara_cg6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Minase",
+			side = 2,
 			bgName = "bg_amahara_cg6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Taekaze",
+			side = 2,
 			bgName = "bg_amahara_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "I-404",
+			side = 2,
 			bgName = "bg_amahara_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "I-404",
+			side = 2,
 			bgName = "bg_amahara_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "I-404",
+			side = 2,
 			bgName = "bg_amahara_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "I-404",
+			side = 2,
 			bgName = "bg_amahara_cg6",
 			hidePaintObj = true,
 			dir = 1,

@@ -1,7 +1,7 @@
 return {
 	{
-		characterId = 90111,
-		say = "Fweh? Time for work already? But I wanna sleep..."
+		say = "Fweh? Time for work already? But I wanna sleep...",
+		characterId = 90111
 	},
 	{
 		emoji = 12,

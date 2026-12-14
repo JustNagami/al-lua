@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_underheaven_0",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Thus, the red and black fog that embodied the Eternal Night vanished in an instant.",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			say = "The world lit up with the light of faith, and a sacred silence filled the air from horizon to horizon.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			say = "In the midst of the pure white, the chorus resounded.",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Chorus",
+			side = 2,
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -82,11 +82,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "\"O Army of God, heed my command.\"",
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Chorus",
+			side = 2,
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Chorus",
+			side = 2,
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",

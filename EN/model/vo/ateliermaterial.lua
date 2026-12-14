@@ -1,19 +1,19 @@
 local var_0_0 = class("AtelierMaterial", import("model.vo.BaseVO"))
 
 var_0_0.TYPE = {
-	STRENGTHEN = 5,
+	MOD = 3,
 	SAIREN = 4,
-	NORMAL = 1,
+	STRENGTHEN = 5,
 	NEUTRALIZER = 2,
 	TOOL = 6,
-	MOD = 3
+	NORMAL = 1
 }
 var_0_0.ELEMENT_TYPE = {
-	CRYO = 2,
+	PYRO = 1,
 	SAIREN = 5,
 	ELECTRO = 3,
 	ANEMO = 4,
-	PYRO = 1
+	CRYO = 2
 }
 
 function var_0_0.Ctor(arg_1_0, ...)

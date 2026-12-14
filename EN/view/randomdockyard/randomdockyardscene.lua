@@ -69,8 +69,8 @@ function var_0_0.InitDefault(arg_4_0)
 	}
 	arg_4_0.msgBoxTitle = {
 		[var_0_0.MODE_VIEW] = {
-			cn = "",
-			en = ""
+			en = "",
+			cn = ""
 		},
 		[var_0_0.MODE_ADD] = {
 			en = "ADD",

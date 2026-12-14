@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.1
+				number = 0.1,
+				attr = "damageRatioBullet"
 			}
 		}
 	},
@@ -24,12 +24,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 10151815,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 10151815,
+	color = "blue",
 	icon = 151810,
 	last_effect = ""
 }

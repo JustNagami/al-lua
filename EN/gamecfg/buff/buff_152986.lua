@@ -8,8 +8,8 @@ return {
 			},
 			arg_list = {
 				quota = 5,
-				target = "TargetSelf",
-				skill_id = 152983
+				skill_id = 152983,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -26,12 +26,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152986,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152986,
+	color = "red",
 	icon = 152960,
 	last_effect = ""
 }

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
+			bgm = "yumia-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Once the Energy Tuner was placed in the designated location, the elevator whirred to life.",
-			bgm = "yumia-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -62,10 +62,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Me, too.",
 			typewriter = {
 				speed = 0.05,
@@ -102,10 +102,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It isn't quite the same as the mana I use for alchemy, but if you can't even sense the pseudo-mana, then it's going to be difficult for you to imitate my style...",
 			typewriter = {
 				speed = 0.05,
@@ -126,14 +126,14 @@ return {
 			}
 		},
 		{
-			actor = 201390,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Fwee-fwee! Cheer up! Onward and upward!",
 			soundeffect = "event:/ui/koushao",
+			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Fwee-fwee! Cheer up! Onward and upward!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -143,10 +143,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait. If we're going to climb, then what do we do about the ship?",
 			typewriter = {
 				speed = 0.05,
@@ -157,10 +157,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900518,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We'll just have to leave it.",
 			typewriter = {
 				speed = 0.05,
@@ -223,10 +223,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -237,10 +237,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900517,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What about the supplies in the rest area? Should we take them?",
 			typewriter = {
 				speed = 0.05,
@@ -290,10 +290,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Lenja, can you help me?",
 			typewriter = {
 				speed = 0.05,
@@ -304,10 +304,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900519,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "O-okay! I'm happy to help, Yumia!",
 			typewriter = {
 				speed = 0.05,

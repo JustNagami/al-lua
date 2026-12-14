@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				rant = 1500,
-				skill_id = 150360,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				skill_id = 150360
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 				},
 				arg_list = {
 					rant = 1500,
-					skill_id = 150360,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 150360
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 				},
 				arg_list = {
 					rant = 1660,
-					skill_id = 150360,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 150360
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 				},
 				arg_list = {
 					rant = 1820,
-					skill_id = 150360,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 150360
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 				},
 				arg_list = {
 					rant = 1980,
-					skill_id = 150360,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 150360
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 				},
 				arg_list = {
 					rant = 2140,
-					skill_id = 150360,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 150360
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 				},
 				arg_list = {
 					rant = 2300,
-					skill_id = 150360,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 150360
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 				},
 				arg_list = {
 					rant = 2460,
-					skill_id = 150360,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 150360
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 				},
 				arg_list = {
 					rant = 2640,
-					skill_id = 150360,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 150360
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 				},
 				arg_list = {
 					rant = 2820,
-					skill_id = 150360,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 150360
 				}
 			}
 		}
@@ -156,20 +156,20 @@ return {
 				},
 				arg_list = {
 					rant = 3000,
-					skill_id = 150360,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 150360
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "烟雾弹",
 	time = 1,
-	color = "blue",
+	name = "烟雾弹",
+	init_effect = "",
+	id = 150362,
 	picture = "",
 	desc = "概率发动",
 	stack = 1,
-	id = 150362,
+	color = "blue",
 	icon = 150360,
 	last_effect = ""
 }

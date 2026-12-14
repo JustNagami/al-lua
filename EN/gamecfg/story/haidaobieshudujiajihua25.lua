@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
-			say = "One beautiful afternoon, Lion and I take a peaceful walk to the beach.",
 			bgm = "story-villaisland-night",
+			say = "One beautiful afternoon, Lion and I take a peaceful walk to the beach.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -66,10 +66,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_106",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 205161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Taking a break already? That isn't like you.",
 			typewriter = {
@@ -176,10 +176,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_106",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 205161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I'd be happy to.",
 			typewriter = {
@@ -188,14 +188,14 @@ return {
 			}
 		},
 		{
-			actor = 205161,
 			side = 2,
 			bgName = "star_level_bg_106",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "She takes suntan lotion out of her bag and hands it to me before removing her beach shawl.",
 			hideRecordIco = true,
+			actor = 205161,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "She takes suntan lotion out of her bag and hands it to me before removing her beach shawl.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -257,11 +257,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_106",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 205161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I practiced putting suntan lotion on. Sit back and relax, and that's reward enough for me.",
 			typewriter = {
@@ -273,10 +273,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_106",
-			live2d = "headtouch",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 205161,
+			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "Heheh... Alright, then. Sounds good to me.",
 			typewriter = {
 				speed = 0.05,
@@ -287,10 +287,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_106",
-			live2d = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 205161,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "But if you satisfy me, there might just be a surprise waiting for you.",
 			typewriter = {
 				speed = 0.05,
@@ -302,11 +302,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_106",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 205161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "If something happens, there might be trouble.",
 			typewriter = {
@@ -318,10 +318,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_106",
-			live2d = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 205161,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Such as...?",
 			typewriter = {
 				speed = 0.05,
@@ -333,11 +333,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_106",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 205161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Like an enemy attack? You can't exactly fight like that.",
 			typewriter = {
@@ -349,10 +349,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_106",
-			live2d = "headtouch",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 205161,
+			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "Never showing vulnerability, even in such a relaxed moment... You really are a warrior, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_106",
-			live2d = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 205161,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "I like you more and more.",
 			typewriter = {
 				speed = 0.05,

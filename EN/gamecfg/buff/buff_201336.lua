@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025医院活动 探索计数 1层效果",
 	init_effect = "",
+	name = "2025医院活动 探索计数 1层效果",
+	time = 0,
 	stack = 1,
 	id = 201336,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.2
+				number = 0.2,
+				attr = "damageRatioBullet"
 			}
 		}
 	}

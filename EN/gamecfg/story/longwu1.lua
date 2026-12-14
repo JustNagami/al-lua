@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"From Farm to Fork!\n\n<size=45>1 Farmlandia</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_3",
+			bgm = "story-richang-7",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Just as I wrap up work for the day and prepare to leave the office, I hear light footsteps coming down the hall.",
-			bgm = "story-richang-7",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "In the blink of an eye, a small figure pops up right in front of my doorway.",
@@ -57,10 +57,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*pant*, *pant*... Thank goodness, I barely made it in time...",
 			typewriter = {
 				speed = 0.05,
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "Lung Wu shakes her head as she bends over to catch her breath.",
@@ -95,10 +95,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No, don't worry, it's nothing bad.",
 			typewriter = {
 				speed = 0.05,
@@ -109,10 +109,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I actually wanted to come earlier in the afternoon, but I got so wrapped up in my recipe research... Next thing I knew, it was already getting dark and so I had to hurry over!",
 			typewriter = {
 				speed = 0.05,
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "Lung Wu hands me a flyer with some flashy text printed on it:",
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "\"Farmlandia Grand Opening! Special Tour for Two: Enjoy 2 Days and 1 Night of the Best Countryside Views!\"",
@@ -184,10 +184,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes, that's the one! I wanted to go take a look because it might give me inspiration to cook up some new recipes.",
 			typewriter = {
 				speed = 0.05,
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "Lung Wu looks at me timidly with upturned eyes, her tail wagging around anxiously like a puppy.",
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "The girl's eyes light up with joy.",
@@ -243,10 +243,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then, let's meet here on Saturday morning!",
 			typewriter = {
 				speed = 0.05,
@@ -257,10 +257,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll whip up some snacks for us to enjoy on the road ♪",
 			typewriter = {
 				speed = 0.05,

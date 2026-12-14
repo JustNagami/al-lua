@@ -7,30 +7,30 @@ return {
 	},
 	scripts = {
 		{
-			actor = 11400010,
-			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "And that's the long and short of it!",
 			bgm = "danmachi-az-story",
+			actor = 11400010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "And that's the long and short of it!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "The twintailed stranger donning a rigging stands in the Virtual Tower's observation site and declares her explanation finished.",
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Just a while prior, I received news from the Virtual Tower that another visitor from another world had arrived, so I led a fleet here in haste.",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Upon my arrival, I found two figures: A girl named Hestia who's already gotten chummy with the fleet stationed here, as well as a girl named Ryu who's still alert and cautious.",
@@ -87,10 +87,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I guess we conquered your weird tower. It was a total breeze thanks to Miss Elf here.",
 			typewriter = {
 				speed = 0.05,
@@ -101,10 +101,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We also got our hands on loads of goodies, like this gear, for instance. One of you said it's called a \"rigging,\" right? It's perfect for me.",
 			typewriter = {
 				speed = 0.05,
@@ -128,10 +128,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The ladies at the observation site told us that you are {playername}, and you have charge of this area. Correct?",
 			typewriter = {
 				speed = 0.05,
@@ -233,10 +233,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As you wish. I can recount the things that transpired in the Tower for you right now.",
 			typewriter = {
 				speed = 0.05,
@@ -260,10 +260,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I see. It's a bit like reflecting upon one's battles.",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh, yeah! 'Cause I'm a professional like that!",
 			typewriter = {
 				speed = 0.05,
@@ -376,28 +376,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			soundeffect = "event:/ui/kuaimen",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "And so begins our otherworldly interview with the two otherworldly visitors.",
-			soundeffect = "event:/ui/kuaimen",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

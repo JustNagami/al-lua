@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_515",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "On her third morning in the city, Javelin was awakened by the sound of a notification.",
+			bgName = "star_level_bg_515",
 			bgm = "login_us_0401",
+			say = "On her third morning in the city, Javelin was awakened by the sound of a notification.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Device",
+			side = 2,
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Device",
+			side = 2,
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "She bolted upright, causing her to once again bump her knee. Pain and joy rushed through her in equal measure.",
@@ -123,11 +123,11 @@ return {
 			}
 		},
 		{
-			actor = 199040,
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "Boss",
 			dir = 1,
+			bgName = "star_level_bg_169",
+			actor = 199040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We offer better benefits than our competitors, with a two-day weekend and meals and accommodations provided.",
@@ -136,17 +136,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "An office building in the middle of the central business district shone gloriously in the sunlight. The boss, Kearsarge, guided Javelin toward the office area as she explained the company's perks and plans alike.",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "The office area was about fifty square meters, with dozens of computers stuffed into the space. However, nobody sat in front of any of them.",
@@ -230,11 +230,11 @@ return {
 			}
 		},
 		{
-			actor = 199040,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Boss",
 			dir = 1,
+			actor = 199040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Remember this. Every morning, at 9:00 AM, you must turn on every computer and ensure that they're running properly.",
@@ -244,8 +244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "After sidestepping the question, she showed Javelin to her seat and then departed.",
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Without paying it too much mind, Javelin turned the computers on one by one, returned to her seat, and opened the company's intranet system.",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Instantly after, a chat window appeared onscreen.",
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Orage (Resigned)",
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Javelin opened a direct message window. Before she could say anything, however, she received a message from Orage first.",
@@ -478,29 +478,29 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oof, I'm hungry... I should've eaten some of that white rice. Let me see if anybody replied to the other applications I sent out...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Javelin closed her eyes and put her hands together in prayer before opening her phone.",
@@ -519,8 +519,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Project assistant role... No response.",
@@ -530,8 +530,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Sales role... No response.",
@@ -541,8 +541,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Community cleaning role... Nothing there, either?!",
@@ -604,8 +604,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "She opened the job board and looked for info on the company.",
@@ -641,8 +641,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Realizing that she needed to verify the truth for herself, Javelin contacted the company's online customer support.",
@@ -691,8 +691,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Javelin did not ask further questions. She put down her phone, which displayed her conversation with customer service. The last sentence was a direct message from them that said...",
@@ -702,12 +702,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
-			say = "RUN AWAY AS FAST AS YOU CAN!",
 			fontsize = 60,
+			say = "RUN AWAY AS FAST AS YOU CAN!",
 			dialogShake = {
 				speed = 0.08,
 				x = 15,

@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_490",
+			bgm = "story-amahara-stage2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Our cloud set forth once more.",
-			bgm = "story-amahara-stage2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,
 			say = "This time, the Sakurans didn't jump onto any other clouds, and as a result, our momentum wasn't nearly the same as it was before.",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,
 			say = "Instead, the shipgirls and I rode the little cloud and flew quietly and steadily.",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,
 			say = "That was, until I was suddenly hit with the sensation that we'd entered an open space.",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,
 			say = "Despite the surroundings not changing much, I could sense it – we had gone into a space that was new.",
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,
 			say = "Once I became conscious of it, my surroundings took on a whole new look.",
@@ -91,12 +91,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_amahara_1",
+			bgm = "story-amahara-stage1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The palaces that appear before us are far beyond everything we'd seen before, both in scale and majesty.",
-			bgm = "story-amahara-stage1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -106,17 +106,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_1",
 			hidePaintObj = true,
 			say = "They float on top of a veritable sea of clouds, as do the mountains, rivers, greenery, and trees.",
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_1",
 			hidePaintObj = true,
 			say = "If one were to liken Ama no Tobira to a city above the clouds, then it'd be no exaggeration to say this is a fantasy land in the clouds.",
@@ -162,10 +162,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_amahara_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh? It seems that you already noticed this before I pointed it out, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -291,10 +291,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_amahara_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ama no Tobira was always made to be the entrance to the Sky Realm. Although it was designed to be as spacious as could be, it's still no more than what its name suggests in our language – a door to heaven.",
 			typewriter = {
 				speed = 0.05,
@@ -305,10 +305,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_amahara_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The grand Sky Realm is different, however. It is a domain that floats above our earthly world.",
 			typewriter = {
 				speed = 0.05,
@@ -332,10 +332,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_amahara_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It was developed piece by piece until it finally became worthy of its name.",
 			typewriter = {
 				speed = 0.05,
@@ -359,10 +359,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_amahara_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "One might say that it quite literally experiences daily growth.",
 			typewriter = {
 				speed = 0.05,
@@ -386,10 +386,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_amahara_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh? How did you deduce that?",
 			typewriter = {
 				speed = 0.05,
@@ -426,10 +426,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_amahara_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 317020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No, we can't do that. We've mostly been going on patrols to minimize risks.",
 			typewriter = {
 				speed = 0.05,
@@ -453,10 +453,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_amahara_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Would you care to guess?",
 			typewriter = {
 				speed = 0.05,
@@ -545,10 +545,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_amahara_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -559,10 +559,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_amahara_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You're forgetting someone.",
 			typewriter = {
 				speed = 0.05,
@@ -586,10 +586,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_amahara_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, are you excluding me on purpose?",
 			typewriter = {
 				speed = 0.05,
@@ -613,10 +613,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_amahara_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Please, I'm not grumpy because of you. Don't overthink things.",
 			typewriter = {
 				speed = 0.05,
@@ -624,8 +624,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_1",
 			hidePaintObj = true,
 			say = "Akagi gazes into the depths of the clouds, then neatly puts the topic to rest.",
@@ -638,10 +638,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_amahara_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wow, you guessed it on your first try. Heehee. I'm starting to develop some respect for you, Commander.",
 			typewriter = {
 				speed = 0.05,

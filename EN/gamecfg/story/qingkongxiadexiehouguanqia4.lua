@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
+			bgm = "battle-dos-onstage",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Same as before, Hestia continued exploring the mazelike complex of buildings.",
-			bgm = "battle-dos-onstage",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -21,17 +21,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
+				dur = 1,
+				black = true,
 				delay = 1,
-				dur = 1,
-				black = true,
 				alpha = {
 					1,
 					0
@@ -42,11 +42,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "Hmm... Done searching this place. No exit.",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -60,11 +60,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "There's the central area, but that's where the monsters have made their nest, so that's a no-go.",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -78,11 +78,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "Hmm. Standing here and agonizing over it won't help, so I guess I'll try to dig my way out.",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -95,12 +95,12 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "I can't dig through this...",
+			bgName = "star_level_bg_650",
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -110,17 +110,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -131,11 +131,11 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "The walls and the ground are rock-hard! I can't even dent 'em!",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -149,11 +149,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "Urgh...",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -167,11 +167,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "Welp, there's no other way. I've just gotta get lucky.",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -184,12 +184,12 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "Hm? Someone's already defeated all the monsters here?",
+			bgName = "star_level_bg_650",
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -199,17 +199,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -217,13 +217,13 @@ return {
 			}
 		},
 		{
-			actor = 900528,
+			say = "Then that means... there might be other adventurers in here!",
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900528,
 			nameColor = "#A9F548FF",
-			say = "Then that means... there might be other adventurers in here!",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -234,12 +234,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "HISSS...",
 			typewriter = {
 				speed = 0.05,
@@ -247,8 +247,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "sairenzhongxun_6",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -270,11 +270,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "Huh?! Monsters?!",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -290,13 +290,13 @@ return {
 			}
 		},
 		{
-			actor = 900529,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "???",
 			side = 2,
+			bgName = "star_level_bg_650",
+			dir = 1,
+			actor = 900529,
+			actorName = "???",
+			hidePaintObj = true,
 			say = "Get down!",
 			typewriter = {
 				speed = 0.05,
@@ -308,8 +308,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 0.6,
 					x = -2000
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "A green figure flashed by, and the wounded monster collapsed before it could do anything.",
@@ -328,13 +328,13 @@ return {
 			}
 		},
 		{
-			actor = 900528,
+			say = "What the hell?! Wait... It's you, Miss Elf!",
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900528,
 			nameColor = "#A9F548FF",
-			say = "What the hell?! Wait... It's you, Miss Elf!",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -348,10 +348,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900529,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Lady Hestia? What are you doing in this place?",
 			typewriter = {
 				speed = 0.05,
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "Before Hestia could even answer, an unsettling noise came from behind Ryu. She turned around to see a horde of monsters closing in on them.",
@@ -385,8 +385,8 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_306",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			bgm = "danmachi-az-story",
 			actor = 118020,
 			nameColor = "#A9F548FF",
@@ -397,17 +397,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -450,10 +450,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sure. Go ahead.",
 			typewriter = {
 				speed = 0.05,

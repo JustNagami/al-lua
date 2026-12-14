@@ -6,9 +6,9 @@ return {
 				"onFoeDying"
 			},
 			arg_list = {
+				skill_id = 902370,
 				killer = "self",
-				target = "TargetSelf",
-				skill_id = 902370
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -25,12 +25,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 902370,
 	time = 0,
-	color = "",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 902370,
+	color = "",
 	icon = 902370,
 	last_effect = ""
 }

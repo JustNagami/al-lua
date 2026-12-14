@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "doa-az-story-1",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -34,20 +34,20 @@ return {
 		{
 			portrait = "RED",
 			side = 2,
-			bgName = "star_level_bg_194",
-			hidePaintObj = true,
-			actorName = "Security Guard Red",
 			nameColor = "#A9F548FF",
-			say = "What? Having second thoughts now? Let's do it already!",
+			bgName = "star_level_bg_194",
 			hideRecordIco = true,
+			actorName = "Security Guard Red",
+			hidePaintObj = true,
+			say = "What? Having second thoughts now? Let's do it already!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -58,10 +58,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_194",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Get 'em, Professor Detective! You're the arm-wrestling champion!",
 			typewriter = {
 				speed = 0.05,
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_194",
 			hidePaintObj = true,
 			say = "Somehow, I've found myself in a mysterious place, inexplicably engaged in an arm-wrestling match with a security guard.",
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_194",
 			hidePaintObj = true,
 			say = "How did I get myself into this mess? Well...",
@@ -104,14 +104,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -134,19 +134,19 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's our story. Could you please approve a venue usage permit for our show?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -163,11 +163,11 @@ return {
 			portrait = "GREY",
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
-			actorName = "Administrator Grey",
 			nameColor = "#A9F548FF",
-			say = "How depressing... Our city of dreams has been overtaken by shadow...",
 			hideRecordIco = true,
+			actorName = "Administrator Grey",
+			hidePaintObj = true,
+			say = "How depressing... Our city of dreams has been overtaken by shadow...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -177,10 +177,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Um... Come again?",
 			typewriter = {
 				speed = 0.05,
@@ -191,11 +191,11 @@ return {
 			portrait = "GREY",
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
-			actorName = "Administrator Grey",
 			nameColor = "#A9F548FF",
-			say = "There are too many wishes in this city for one person to grant... *sigh*... Depressing.",
 			hideRecordIco = true,
+			actorName = "Administrator Grey",
+			hidePaintObj = true,
+			say = "There are too many wishes in this city for one person to grant... *sigh*... Depressing.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -218,11 +218,11 @@ return {
 			portrait = "GREY",
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
-			actorName = "Administrator Grey",
 			nameColor = "#A9F548FF",
-			say = "Find a community where wishes remain unfulfilled, and grant them...",
 			hideRecordIco = true,
+			actorName = "Administrator Grey",
+			hidePaintObj = true,
+			say = "Find a community where wishes remain unfulfilled, and grant them...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -232,11 +232,11 @@ return {
 			portrait = "GREY",
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
-			actorName = "Administrator Grey",
 			nameColor = "#A9F548FF",
-			say = "Do that, and you can have a permit...",
 			hideRecordIco = true,
+			actorName = "Administrator Grey",
+			hidePaintObj = true,
+			say = "Do that, and you can have a permit...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -246,10 +246,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Like community service?",
 			typewriter = {
 				speed = 0.05,
@@ -273,26 +273,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_194",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Your wish is... to have an arm-wrestling match with somebody?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -319,11 +319,11 @@ return {
 			portrait = "RED",
 			side = 2,
 			bgName = "star_level_bg_194",
-			hidePaintObj = true,
-			actorName = "Security Guard Red",
 			nameColor = "#A9F548FF",
-			say = "Heh. Better hope I don't break your arm off!",
 			hideRecordIco = true,
+			actorName = "Security Guard Red",
+			hidePaintObj = true,
+			say = "Heh. Better hope I don't break your arm off!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -332,28 +332,28 @@ return {
 		{
 			portrait = "RED",
 			side = 2,
-			bgName = "star_level_bg_194",
-			hidePaintObj = true,
-			actorName = "Security Guard Red",
 			nameColor = "#A9F548FF",
-			say = "I can't believe I lost...",
+			bgName = "star_level_bg_194",
 			hideRecordIco = true,
+			actorName = "Security Guard Red",
+			hidePaintObj = true,
+			say = "I can't believe I lost...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -364,19 +364,19 @@ return {
 			portrait = "RED",
 			side = 2,
 			bgName = "star_level_bg_194",
-			hidePaintObj = true,
-			actorName = "Security Guard Red",
 			nameColor = "#A9F548FF",
-			say = "It takes a real master to hide your skills... I have no regrets.",
 			hideRecordIco = true,
+			actorName = "Security Guard Red",
+			hidePaintObj = true,
+			say = "It takes a real master to hide your skills... I have no regrets.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_194",
 			hidePaintObj = true,
 			say = "Security Guard Red vanishes into particles of light.",
@@ -389,10 +389,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_194",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Great job, Professor Detective! Let's head on to the next request!",
 			typewriter = {
 				speed = 0.05,
@@ -402,28 +402,28 @@ return {
 		{
 			portrait = "BLUE",
 			side = 2,
-			bgName = "star_level_bg_178",
-			hidePaintObj = true,
-			actorName = "Beggar Blue",
 			nameColor = "#A9F548FF",
-			say = "Are there no kind souls in the world...?",
+			bgName = "star_level_bg_178",
 			hideRecordIco = true,
+			actorName = "Beggar Blue",
+			hidePaintObj = true,
+			say = "Are there no kind souls in the world...?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -438,10 +438,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Your kind souls have arrived!",
 			typewriter = {
 				speed = 0.05,
@@ -452,10 +452,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Here you go. We hope this helps~",
 			typewriter = {
 				speed = 0.05,
@@ -471,28 +471,28 @@ return {
 		{
 			portrait = "BLUE",
 			side = 2,
-			bgName = "star_level_bg_178",
-			hidePaintObj = true,
-			actorName = "Beggar Blue",
 			nameColor = "#A9F548FF",
-			say = "Finally, a helping hand... Thank you so much.",
+			bgName = "star_level_bg_178",
 			hideRecordIco = true,
+			actorName = "Beggar Blue",
+			hidePaintObj = true,
+			say = "Finally, a helping hand... Thank you so much.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -500,8 +500,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "Beggar Blue vanishes into particles of light.",
@@ -514,10 +514,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Neeext!",
 			typewriter = {
 				speed = 0.05,
@@ -527,28 +527,28 @@ return {
 		{
 			portrait = "YELLOW",
 			side = 2,
-			bgName = "star_level_bg_583",
-			hidePaintObj = true,
-			actorName = "Aristocrat Yellow",
 			nameColor = "#A9F548FF",
-			say = "Wh-who's there! Help me! HEEEELP!",
+			bgName = "star_level_bg_583",
 			hideRecordIco = true,
+			actorName = "Aristocrat Yellow",
+			hidePaintObj = true,
+			say = "Wh-who's there! Help me! HEEEELP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -563,10 +563,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't worry! We'll untie you right now!",
 			typewriter = {
 				speed = 0.05,
@@ -582,28 +582,28 @@ return {
 		{
 			portrait = "YELLOW",
 			side = 2,
-			bgName = "star_level_bg_583",
-			hidePaintObj = true,
-			actorName = "Aristocrat Yellow",
 			nameColor = "#A9F548FF",
-			say = "Finally, I'm saved... Thank goodness for you.",
+			bgName = "star_level_bg_583",
 			hideRecordIco = true,
+			actorName = "Aristocrat Yellow",
+			hidePaintObj = true,
+			say = "Finally, I'm saved... Thank goodness for you.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -611,8 +611,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "Aristocrat Yellow vanishes into particles of light.",
@@ -625,10 +625,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's go see who needs our help next!",
 			typewriter = {
 				speed = 0.05,
@@ -638,28 +638,28 @@ return {
 		{
 			portrait = "BLACK",
 			side = 2,
-			bgName = "star_level_bg_178",
-			hidePaintObj = true,
-			actorName = "Juvenile Black",
 			nameColor = "#A9F548FF",
-			say = "Somebody, heeelp. My kitty got on the roof and won't come down...",
+			bgName = "star_level_bg_178",
 			hideRecordIco = true,
+			actorName = "Juvenile Black",
+			hidePaintObj = true,
+			say = "Somebody, heeelp. My kitty got on the roof and won't come down...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -674,10 +674,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101560,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You can ride Error XIII up to the roof.",
 			typewriter = {
 				speed = 0.05,
@@ -693,28 +693,28 @@ return {
 		{
 			portrait = "BLACK",
 			side = 2,
-			bgName = "star_level_bg_178",
-			hidePaintObj = true,
-			actorName = "Juvenile Black",
 			nameColor = "#A9F548FF",
-			say = "Wow, thank you! Now I can be happy...",
+			bgName = "star_level_bg_178",
 			hideRecordIco = true,
+			actorName = "Juvenile Black",
+			hidePaintObj = true,
+			say = "Wow, thank you! Now I can be happy...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -722,8 +722,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "Juvenile Black vanishes into particles of light.",
@@ -749,10 +749,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I fear we won't be done until all of the wishes in this community are granted.",
 			typewriter = {
 				speed = 0.05,
@@ -775,28 +775,28 @@ return {
 		{
 			portrait = "GREEN",
 			side = 2,
-			bgName = "star_level_bg_305",
-			hidePaintObj = true,
-			actorName = "Tailor Green",
 			nameColor = "#A9F548FF",
-			say = "I'm hurt... Can anybody please help me clean my chimney?",
+			bgName = "star_level_bg_305",
 			hideRecordIco = true,
+			actorName = "Tailor Green",
+			hidePaintObj = true,
+			say = "I'm hurt... Can anybody please help me clean my chimney?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -824,9 +824,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I sure hope this is the last one.",
 			typewriter = {
 				speed = 0.05,
@@ -842,28 +842,28 @@ return {
 		{
 			portrait = "GREEN",
 			side = 2,
-			bgName = "star_level_bg_305",
-			hidePaintObj = true,
-			actorName = "Tailor Green",
 			nameColor = "#A9F548FF",
-			say = "It's as clean as a whistle... Thank you.",
+			bgName = "star_level_bg_305",
 			hideRecordIco = true,
+			actorName = "Tailor Green",
+			hidePaintObj = true,
+			say = "It's as clean as a whistle... Thank you.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -871,8 +871,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "Tailor Green vanishes into particles of light. Suddenly, Administrator Grey appears.",
@@ -885,11 +885,11 @@ return {
 			portrait = "GREY",
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
-			actorName = "Administrator Grey",
 			nameColor = "#A9F548FF",
-			say = "You're kind-hearted people. The test is over.",
 			hideRecordIco = true,
+			actorName = "Administrator Grey",
+			hidePaintObj = true,
+			say = "You're kind-hearted people. The test is over.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -899,19 +899,19 @@ return {
 			portrait = "GREY",
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
-			actorName = "Administrator Grey",
 			nameColor = "#A9F548FF",
-			say = "Here's your reward: one venue usage permit.",
 			hideRecordIco = true,
+			actorName = "Administrator Grey",
+			hidePaintObj = true,
+			say = "Here's your reward: one venue usage permit.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "With that, Administrator Grey, too, vanishes into particles of light.",
@@ -924,10 +924,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Great work, everybody~ That's one more permit in the bag!",
 			typewriter = {
 				speed = 0.05,
@@ -951,10 +951,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, this was certainly one anomaly worth recording.",
 			typewriter = {
 				speed = 0.05,
@@ -965,10 +965,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'd better write up a new entry.",
 			typewriter = {
 				speed = 0.05,

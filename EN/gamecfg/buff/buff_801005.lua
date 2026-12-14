@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				rant = 4000,
-				target = "TargetSelf",
-				skill_id = 801000
+				skill_id = 801000,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 				},
 				arg_list = {
 					rant = 4000,
-					target = "TargetSelf",
-					skill_id = 801000
+					skill_id = 801000,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 				},
 				arg_list = {
 					rant = 4330,
-					target = "TargetSelf",
-					skill_id = 801000
+					skill_id = 801000,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 				},
 				arg_list = {
 					rant = 4660,
-					target = "TargetSelf",
-					skill_id = 801000
+					skill_id = 801000,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 				},
 				arg_list = {
 					rant = 4990,
-					target = "TargetSelf",
-					skill_id = 801000
+					skill_id = 801000,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 				},
 				arg_list = {
 					rant = 5320,
-					target = "TargetSelf",
-					skill_id = 801000
+					skill_id = 801000,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 				},
 				arg_list = {
 					rant = 5650,
-					target = "TargetSelf",
-					skill_id = 801000
+					skill_id = 801000,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 				},
 				arg_list = {
 					rant = 5980,
-					target = "TargetSelf",
-					skill_id = 801000
+					skill_id = 801000,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 				},
 				arg_list = {
 					rant = 6310,
-					target = "TargetSelf",
-					skill_id = 801000
+					skill_id = 801000,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 				},
 				arg_list = {
 					rant = 6640,
-					target = "TargetSelf",
-					skill_id = 801000
+					skill_id = 801000,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -156,20 +156,20 @@ return {
 				},
 				arg_list = {
 					rant = 7000,
-					target = "TargetSelf",
-					skill_id = 801000
+					skill_id = 801000,
+					target = "TargetSelf"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 5,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 801005,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801005,
+	color = "red",
 	icon = 801000,
 	last_effect = ""
 }

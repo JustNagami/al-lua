@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"A Bond Woven by Thread\n\n<size=45>7 Blossoms on the Fabric of Your Heart</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_509",
+			bgm = "newyear2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sakura Garden - Beneath a tree",
-			bgm = "newyear2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,10 +43,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
+			side = 2,
 			say = "Pale-pink petals blanket the stone path like snow. Watarase lays out the blue costume on the sunlit carpet, where the tear stands out even more.",
 			typewriter = {
 				speed = 0.05,
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "She sits on her knees, skillfully using a sewing needle to mend it.",
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "Meanwhile, I lean on a nearby sakura tree, retrieving various tools and threads for her as needed. Each time the wind blows, petals fall and dot the fabric.",
@@ -85,10 +85,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's a large tear, so it's going to take more than mending. And it might open back up onstage...",
 			typewriter = {
 				speed = 0.05,
@@ -99,10 +99,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll have to reinforce it with fabric of the same color on the inside.",
 			typewriter = {
 				speed = 0.05,
@@ -139,10 +139,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sigh*... Despite my best efforts to make the repair inconspicuous, it does affect the original design profile.",
 			typewriter = {
 				speed = 0.05,
@@ -153,10 +153,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And the embroidery I worked so hard on cuts off here...",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Memories... Yes, if you say so.",
 			typewriter = {
 				speed = 0.05,
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "Her eyelashes droop sadly. Unconsciously, my fingers flip through the script to a page I know by heart.",
@@ -231,10 +231,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"If you are imprisoned so, then let my sword be that which frees you!\"",
 			typewriter = {
 				speed = 0.05,
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "She keeps up her sewing efforts and replies without missing a beat.",
@@ -269,10 +269,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "True. I suppose I would be more likely to say that than would Princess Shirataki.",
 			typewriter = {
 				speed = 0.05,
@@ -306,8 +306,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "I continue flipping through pages and idly reading my lines.",
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "Each time, she replies without hesitation and without stopping her work.",
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "As the final stitch is sewn, sunset dyes the golden thread crimson. The fresh stitches gleam in the light.",
@@ -381,10 +381,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'd like to include that kind of uniqueness in our performance.",
 			typewriter = {
 				speed = 0.05,
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "She gently plucks the script from my hand, opens it to the last page, and rips off the perfect ending she'd envisioned.",
@@ -432,10 +432,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Thus, year after year...\"",
 			typewriter = {
 				speed = 0.05,
@@ -443,8 +443,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "Watarase touches a cherry blossom petal that's fallen onto my shoulder and then leans her head on me.",
@@ -454,8 +454,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "Tired yet satisfied with her work, she sets our script aside and leaves that unfinished final chapter to be carried on the winds.",

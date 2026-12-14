@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-ironblood-light",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "As the bright whiteness fades away, my consciousness is cast into the darkness.",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			mode = 8,
 			blackBg = true,
+			mode = 8,
 			nextBgName = "bg_story_task",
 			blurTimeFactor = {
 				0.7,
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "When I open my eyes again, I'm greeted by the ceiling of the break room, instilling in me an awareness of the flow of time.",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "The communicator by my bedside is blinking. I press the on button and hear a voice message from Duisburg.",
@@ -112,10 +112,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "These will let us finally accomplish our goal of fixing our radiation purgers.",
 			typewriter = {
 				speed = 0.05,
@@ -138,8 +138,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "She enthusiastically told me about the fruits of their salvage operation. It was all the same as before day three.",
@@ -214,27 +214,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "Since I already had many ideas, I managed to finish the battle plan in roughly three hours.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "The next thing I did was call Duisburg and ask her to schedule my meeting with Rumey earlier.",
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Although she was naturally stunned by my sudden suggestion, she nevertheless passed my word on to Rumey out of curiosity.",
@@ -264,9 +264,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_300",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Approximately 30 minutes later...",
 			typewriter = {
@@ -278,17 +278,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -299,10 +299,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...A change to my operation plan?",
 			typewriter = {
 				speed = 0.05,
@@ -310,8 +310,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "Since I already knew how she thinks, I rushed through the introductions before immediately presenting my revised plan.",
@@ -324,10 +324,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm. This is an interesting direction.",
 			typewriter = {
 				speed = 0.05,
@@ -335,8 +335,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "My revisions focus on three things: The concentration of our forces, additional scouting of the area, and units committed to collecting samples.",
@@ -346,8 +346,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "These will improve our probability of completing our main objectives at the cost of potential secondary gains throughout the operation.",
@@ -360,10 +360,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You came up with all of this solely because Duisburg called you?",
 			typewriter = {
 				speed = 0.05,
@@ -374,10 +374,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You must have been truly a one-of-a-kind commander prior to your amnesia.",
 			typewriter = {
 				speed = 0.05,
@@ -385,8 +385,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "Needless to say, she is oblivious to the reasons behind this new plan.",
@@ -396,8 +396,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "I decide not to say anything in response to her compliment to avoid introducing more complexity.",
@@ -410,10 +410,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Still, your plan seemingly takes the presence of an enemy ambush for granted.",
 			typewriter = {
 				speed = 0.05,
@@ -424,10 +424,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why is that?",
 			typewriter = {
 				speed = 0.05,
@@ -448,8 +448,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "Her gaze holds me under scrutiny, but I calmly reply with my prepared response.",
@@ -498,8 +498,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "Thankfully, my identity as a commander from a different time and place lends me enough prestige for Rumey to accept my proposal.",
@@ -512,10 +512,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Your plan is a most valuable one. I will include your changes to mine.",
 			typewriter = {
 				speed = 0.05,
@@ -526,10 +526,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Furthermore, I want you in command of my main force during the operation in three days. Will you accept the responsibility?",
 			typewriter = {
 				speed = 0.05,
@@ -553,10 +553,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Excellent. For choosing to stay with the Resistance, I am much obliged.",
 			typewriter = {
 				speed = 0.05,
@@ -567,10 +567,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let us speak again later. Right now, I must concentrate on my address.",
 			typewriter = {
 				speed = 0.05,
@@ -591,8 +591,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "Despite my slight hesitance, I tell her about my idea to investigate the Eternal Stars and gather intel on both our enemies and the Sirens.",
@@ -602,8 +602,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "To my surprise, she readily approves of it.",

@@ -9,11 +9,11 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_515",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
+			bgName = "star_level_bg_515",
 			bgm = "doa-az-story-1",
+			hideRecordIco = true,
 			actor = 10600131,
 			nameColor = "#A9F548FF",
 			say = "In the afternoon, the reference room is so quiet that I can hear the gliding of a pencil over paper. Tsukushi sits in front of a drawing board, brow furrowed.",
@@ -22,9 +22,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -52,10 +52,10 @@ return {
 			bgName = "star_level_bg_515",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Got writer's block?",
 			typewriter = {
 				speed = 0.05,
@@ -109,10 +109,10 @@ return {
 			bgName = "star_level_bg_515",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You're struggling that much? What kind of scene is it?",
 			typewriter = {
 				speed = 0.05,
@@ -164,10 +164,10 @@ return {
 			bgName = "star_level_bg_515",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Heart-fluttery, eh?",
 			typewriter = {
 				speed = 0.05,
@@ -180,10 +180,10 @@ return {
 			bgName = "star_level_bg_515",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You created these characters. Have you tried putting yourself in the heroine's shoes for a moment?",
 			typewriter = {
 				speed = 0.05,
@@ -237,10 +237,10 @@ return {
 			bgName = "star_level_bg_515",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Yeah. If you were in her position right now, what would you most want to say to the other person?",
 			typewriter = {
 				speed = 0.05,
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			say = "Before the sentence is even over, she whips around and flees, leaving me alone with a swaying door and the pages of her draft scattered across the floor.",
 			typewriter = {
@@ -495,8 +495,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			say = "I gaze for a moment at the door. When I look down at my feet, I spot a drawing of a blushing girl.",
 			typewriter = {
@@ -508,10 +508,10 @@ return {
 			portrait = "zhihuiguan",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
+			say = "What's gotten into her?",
 			side = 2,
 			actorName = "{playername}",
 			hideRecordIco = true,
-			say = "What's gotten into her?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -2,27 +2,27 @@ return {
 	uiEffect = "",
 	name = "全弹发射LV2",
 	cd = 10,
-	painting = 0,
-	id = 20001,
 	picture = "0",
 	aniEffect = "",
 	desc = "主炮额外二轮攻击",
+	painting = 0,
+	id = 20001,
 	effect_list = {
 		{
-			type = "BattleSkillWeaponFire",
-			casterAniEffect = "",
-			target_choise = "TargetHarmRandom",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillWeaponFire",
+			target_choise = "TargetHarmRandom",
 			arg_list = {
 				delay = 1,
 				weaponType = "ChargeWeapon"
 			}
 		},
 		{
-			type = "BattleSkillWeaponFire",
-			casterAniEffect = "",
-			target_choise = "TargetHarmRandomByWeight",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillWeaponFire",
+			target_choise = "TargetHarmRandomByWeight",
 			arg_list = {
 				delay = 2,
 				weaponType = "ChargeWeapon"

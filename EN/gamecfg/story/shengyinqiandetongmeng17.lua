@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-mirrorheart-mystic",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_548",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_548",
 			say = "U-2501 descended alone into the black depths.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_548",
 			hidePaintObj = true,
 			say = "To the untrained eye, this area would look like uniform darkness – but her eyes revealed a distinct spectrum.",
@@ -74,11 +74,11 @@ return {
 			}
 		},
 		{
-			actor = 408150,
 			side = 2,
 			bgName = "star_level_bg_548",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 408150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(At first, I couldn't distinguish anything. The next time, it was fuzzy... and this time, I can see everything clearly.)",
@@ -88,11 +88,11 @@ return {
 			}
 		},
 		{
-			actor = 408150,
 			side = 2,
 			bgName = "star_level_bg_548",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 408150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(Deep purple, dark blue, crimson... The netherworld really is woven from endless malice.)",
@@ -162,27 +162,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_548",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_548",
 			say = "With the colors of the abyss vivid and its currents clearly discernible, U-2501's deep-dive went smoothly.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_548",
 			hidePaintObj = true,
 			say = "It didn't take long at all for her to reach her previous maximum depth.",
@@ -201,11 +201,11 @@ return {
 			}
 		},
 		{
-			actor = 408150,
 			side = 2,
 			bgName = "star_level_bg_548",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 408150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(I've still got energy to spare.)",
@@ -275,22 +275,22 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -308,20 +308,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_549",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Upon leaving Avignon, Clemenceau opted not to use the waterways to head to Reims. Instead, she passed beyond the borders of the Holy Unitas Empire and stepped directly into the netherworld.",
+			bgName = "star_level_bg_549",
 			bgm = "theme-clemenceau",
+			say = "Upon leaving Avignon, Clemenceau opted not to use the waterways to head to Reims. Instead, she passed beyond the borders of the Holy Unitas Empire and stepped directly into the netherworld.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -332,10 +332,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_549",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "By judgment's name, witness the path forward.",
 			typewriter = {
 				speed = 0.05,
@@ -343,9 +343,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_firedust_5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The Black Sun hung overhead, scattering the Sin Shadows.",
 			typewriter = {
@@ -353,17 +353,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -371,9 +371,9 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					interlayer = 1001,
 					name = "yuanzhou_juqing01",
-					interlayer = 1001
+					active = true
 				},
 				{
 					active = true,
@@ -395,8 +395,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_5",
 			hidePaintObj = true,
 			say = "After leisurely recording some notes, she looked up into the distant sky.",
@@ -422,10 +422,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Algérie. La Galissonnière. Your thoughts on this third-generation system?",
 			typewriter = {
 				speed = 0.05,
@@ -436,10 +436,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9703020,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I feel lighter than I ever have before.",
 			typewriter = {
 				speed = 0.05,
@@ -450,10 +450,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9703020,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "The side effects had already been taken care of in the second incarnation, but those violent urges still plagued me throughout the process of Ascension.",
 			typewriter = {
 				speed = 0.05,
@@ -503,10 +503,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "How should I put it... It's like the METAmorphosis feels purer?",
 			typewriter = {
 				speed = 0.05,
@@ -517,10 +517,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I see... There's something anomalous about this environment.",
 			typewriter = {
 				speed = 0.05,
@@ -531,10 +531,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9703020,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "How do you mean?",
 			typewriter = {
 				speed = 0.05,
@@ -545,10 +545,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The only change between these two generations was the addition of the rigging-integration technology.",
 			typewriter = {
 				speed = 0.05,
@@ -559,10 +559,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If anything feels different, it would be a product of the netherworld test environment.",
 			typewriter = {
 				speed = 0.05,
@@ -573,10 +573,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Perhaps this entire test site is one great Black Sun, and the netherworld is only a manifestation of it...",
 			typewriter = {
 				speed = 0.05,
@@ -587,10 +587,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do you girls understand the technological concepts behind Ascension?",
 			typewriter = {
 				speed = 0.05,
@@ -601,10 +601,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9703020,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "The concepts... Is it not simply utilizing the irradiation from Origin Cubes to induce METAmorphosis?",
 			typewriter = {
 				speed = 0.05,
@@ -641,10 +641,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Try deactivating the Ascension. Let's see the results for ourselves.",
 			typewriter = {
 				speed = 0.05,
@@ -667,28 +667,28 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_firedust_5",
 			actor = 902010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ascension deactivated... Wait. Who are you?!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -699,10 +699,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = ".........",
 			typewriter = {
 				speed = 0.05,
@@ -713,10 +713,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 903020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "One appeared by me, too. Is she... my shadow?",
 			typewriter = {
 				speed = 0.05,
@@ -727,10 +727,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9703020,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = ".........",
 			typewriter = {
 				speed = 0.05,
@@ -741,10 +741,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's the truth of the Ascension, the very source of the power you've been wielding.",
 			typewriter = {
 				speed = 0.05,
@@ -768,10 +768,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 902010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Suddenly, I feel guilty.",
 			typewriter = {
 				speed = 0.05,
@@ -782,10 +782,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You hardly have to worry about it. You're borrowing from a concept, not an individual–",
 			typewriter = {
 				speed = 0.05,
@@ -793,12 +793,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_firedust_5",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -844,8 +844,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_5",
 			hidePaintObj = true,
 			say = "After a striking impact, a fissure appeared on the surface of the Black Sun.",
@@ -858,10 +858,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 903020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Clemenceau, there's something massive over there!",
 			typewriter = {
 				speed = 0.05,
@@ -872,10 +872,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 902010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is it... a black tower?",
 			typewriter = {
 				speed = 0.05,
@@ -886,10 +886,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Tower...",
 			typewriter = {
 				speed = 0.05,
@@ -900,10 +900,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Damn it all. We're suspending the operation. Withdraw at once!",
 			typewriter = {
 				speed = 0.05,

@@ -90,12 +90,12 @@ return {
 	desc_get = "",
 	name = "海与新的旅程",
 	init_effect = "",
+	id = 151420,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151420,
+	color = "red",
 	icon = 151420,
 	last_effect = ""
 }

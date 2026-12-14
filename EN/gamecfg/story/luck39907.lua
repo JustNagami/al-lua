@@ -1,8 +1,8 @@
 return {
-	id = "LUCK39907",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK39907",
+	fadein = 1.5,
 	scripts = {
 		{
 			actor = 399070,
@@ -38,8 +38,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 399070,
 			dir = 1,
+			actor = 399070,
 			say = "“Releasing anchors... Even in the most perilous of battles, I'll keep you safe.",
 			painting = {
 				alpha = 0.3,
@@ -54,8 +54,8 @@ return {
 			expression = 4,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 399070,
 			dir = 1,
+			actor = 399070,
 			say = "I hope you're as excited for our future together as I am.",
 			painting = {
 				alpha = 0.3,

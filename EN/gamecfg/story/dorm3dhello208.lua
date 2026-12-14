@@ -1,22 +1,22 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DHELLO208",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO208",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
-			actorName = 30221,
-			nameColor = "#FFFFFF",
-			hidePaintObj = true,
-			say = "You've come, {dorm3d}. Make yourself at home. Incidentally... haven't you been sitting around too much lately? What do you say we do some simple indoor exercises today?",
 			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello8",
+			actorName = 30221,
+			hidePaintObj = true,
+			side = 2,
+			nameColor = "#FFFFFF",
+			say = "You've come, {dorm3d}. Make yourself at home. Incidentally... haven't you been sitting around too much lately? What do you say we do some simple indoor exercises today?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

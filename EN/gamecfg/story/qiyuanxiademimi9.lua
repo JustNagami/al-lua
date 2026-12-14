@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Layer One of Aberrinth - Lightbane Tundra",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Le Hardi",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Le Hardi",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Le Hardi",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -78,10 +78,10 @@ return {
 			portrait = 101271,
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			hidePaintObj = true,
+			actorName = "Bailey",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Bailey",
+			hidePaintObj = true,
 			say = "There! She's the monster!",
 			typewriter = {
 				speed = 0.05,
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Le Hardi",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Le Hardi",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Le Hardi",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Le Hardi",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -141,12 +141,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -195,10 +195,10 @@ return {
 			portrait = 101161,
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			hidePaintObj = true,
+			actorName = "Benson",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Benson",
+			hidePaintObj = true,
 			say = "Yikes... Monsters like that one attack without warning. Help! You need to take her down!",
 			typewriter = {
 				speed = 0.05,
@@ -219,12 +219,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Le Hardi",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "C-Commander? Is that really you?",
 			typewriter = {
 				speed = 0.05,
@@ -245,10 +245,10 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			actorName = "Codex Magicus",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
-			nameColor = "#A9F548FF",
+			actorName = "Codex Magicus",
 			hidePaintObj = true,
 			say = "Character Supplement: A former member of the 91st Aberrinth Exploration Team. She has fought alone on this layer ever since it disbanded.",
 			typewriter = {
@@ -260,10 +260,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Le Hardi. A former member of the 91st Aberrinth Exploration Team. She has fought alone on this layer ever since it disbanded.",
 			typewriter = {
 				speed = 0.05,
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Le Hardi",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Le Hardi",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -310,8 +310,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Le Hardi",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Le Hardi",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -336,8 +336,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Le Hardi",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -365,10 +365,10 @@ return {
 			portrait = 804010,
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			hidePaintObj = true,
+			actorName = "Masséna",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Masséna",
+			hidePaintObj = true,
 			say = "Sounds hectic, but also like a lot of fun!",
 			typewriter = {
 				speed = 0.05,
@@ -379,10 +379,10 @@ return {
 			portrait = 206080,
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			hidePaintObj = true,
+			actorName = "Theseus",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Theseus",
+			hidePaintObj = true,
 			say = "Do you know her, Commander?",
 			typewriter = {
 				speed = 0.05,
@@ -406,10 +406,10 @@ return {
 			portrait = 807020,
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			hidePaintObj = true,
+			actorName = "Painlevé",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Painlevé",
+			hidePaintObj = true,
 			say = "Huh? You were on the team... together?",
 			typewriter = {
 				speed = 0.05,
@@ -419,28 +419,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_581",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, I remember now! You were among the best graduates at the 91st graduation ceremony!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -451,10 +451,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now that you mention it... Hmm. Was Le Hardi sitting with the Commander, then?",
 			typewriter = {
 				speed = 0.05,
@@ -465,10 +465,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why couldn't we remember that until now, though?",
 			typewriter = {
 				speed = 0.05,
@@ -479,10 +479,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is it the result of sinister magic? Or...",
 			typewriter = {
 				speed = 0.05,
@@ -493,10 +493,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ah! Commander! They're trying to escape!",
 			typewriter = {
 				speed = 0.05,
@@ -520,10 +520,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 101161,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Nooo... We'll share useful information with you! J-just spare us, please!",
 			typewriter = {
 				speed = 0.05,
@@ -547,10 +547,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101161,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We serve the Winter General Bois Belleau, so we know her schedule! We can help you get through Frostheim undetected!",
 			typewriter = {
 				speed = 0.05,
@@ -561,10 +561,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What part of that is useful? Everybody knows the Winter General's schedule.",
 			typewriter = {
 				speed = 0.05,
@@ -588,10 +588,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101161,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh. If that's all you know, then the intel we have on offer will blow you away!",
 			typewriter = {
 				speed = 0.05,
@@ -602,10 +602,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101271,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Get this – the Winter General is on a leave of absence!",
 			typewriter = {
 				speed = 0.05,
@@ -616,10 +616,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Leave... of absence?",
 			typewriter = {
 				speed = 0.05,
@@ -669,10 +669,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, no... If we infiltrate her fortress according to her old schedule, then we're guaranteed to run into her!",
 			typewriter = {
 				speed = 0.05,
@@ -683,10 +683,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What a cunning monster!",
 			typewriter = {
 				speed = 0.05,
@@ -697,10 +697,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101161,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah! She's really cunning!",
 			typewriter = {
 				speed = 0.05,
@@ -711,10 +711,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101271,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Good luck with your planning. We're gonna just go.",
 			typewriter = {
 				speed = 0.05,
@@ -738,10 +738,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101161,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wh-what could that possibly be?",
 			typewriter = {
 				speed = 0.05,
@@ -752,10 +752,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The carrot pie. You're not about to break your promise, are you?",
 			typewriter = {
 				speed = 0.05,
@@ -779,10 +779,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh, I knew something good would happen if I came along. Well... You'd best hurry up.",
 			typewriter = {
 				speed = 0.05,

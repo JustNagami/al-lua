@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#FFC960",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
+			bgm = "theme-glorious-meta",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "The Rose Tower's glow became brighter and brighter as the charging continued.",
-			bgm = "theme-glorious-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -19,17 +19,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
+			nameColor = "#FFC960",
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			say = "The sky was illuminated faintly, providing a novel backdrop to this pre-battle tea time.",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grenville META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grenville META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grenville META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grenville META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -209,8 +209,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grenville META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grenville META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grenville META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grenville META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -281,8 +281,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grenville META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grenville META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Grenville META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -341,8 +341,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -353,8 +353,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -365,8 +365,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -377,8 +377,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -389,8 +389,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -401,8 +401,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -416,10 +416,10 @@ return {
 			portrait = 9713010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Erebus META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Erebus META",
+			hidePaintObj = true,
 			say = "My past isn't much to talk about.",
 			typewriter = {
 				speed = 0.05,
@@ -430,10 +430,10 @@ return {
 			portrait = 9713010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Erebus META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Erebus META",
+			hidePaintObj = true,
 			say = "I was wounded in a brutal battle. In my despair, I chose METAmorphosis. Later, Her Majesty came and made me stable.",
 			typewriter = {
 				speed = 0.05,
@@ -444,10 +444,10 @@ return {
 			portrait = 9713010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Erebus META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Erebus META",
+			hidePaintObj = true,
 			say = "I've fought under her ever since then.",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			portrait = 9713010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Erebus META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Erebus META",
+			hidePaintObj = true,
 			say = "As for my world, it fared better. The Sirens were defeated before they completed their reset.",
 			typewriter = {
 				speed = 0.05,
@@ -472,10 +472,10 @@ return {
 			portrait = 9713010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Erebus META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Erebus META",
+			hidePaintObj = true,
 			say = "Hunter, on the other hand – you were even luckier, weren't you?",
 			typewriter = {
 				speed = 0.05,
@@ -486,10 +486,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Hunter META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Hunter META",
+			hidePaintObj = true,
 			say = "A sudden mention...",
 			typewriter = {
 				speed = 0.05,
@@ -500,10 +500,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Hunter META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Hunter META",
+			hidePaintObj = true,
 			say = "Yes. My world was a bit unique.",
 			typewriter = {
 				speed = 0.05,
@@ -514,10 +514,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Hunter META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Hunter META",
+			hidePaintObj = true,
 			say = "Having walked this path with Her Majesty for as long as I have, it's become apparent how absurdly lucky we were.",
 			typewriter = {
 				speed = 0.05,
@@ -528,10 +528,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Hunter META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Hunter META",
+			hidePaintObj = true,
 			say = "Much like this place, we initially coexisted with the Sirens and got on well.",
 			typewriter = {
 				speed = 0.05,
@@ -542,10 +542,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Hunter META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Hunter META",
+			hidePaintObj = true,
 			say = "That is, until X's influence began to spread, and mimic entities popped up across the globe.",
 			typewriter = {
 				speed = 0.05,
@@ -556,10 +556,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Hunter META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Hunter META",
+			hidePaintObj = true,
 			say = "In any other case, we would've either fought the entities and barely come out on top, or we'd have been annihilated.",
 			typewriter = {
 				speed = 0.05,
@@ -570,10 +570,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Hunter META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Hunter META",
+			hidePaintObj = true,
 			say = "However, almost as soon as the fighting began, an Arbiter appeared.",
 			typewriter = {
 				speed = 0.05,
@@ -584,10 +584,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Hunter META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Hunter META",
+			hidePaintObj = true,
 			say = "She chose to fight the entities with us, and completely expelled all of them from our world before they could propagate.",
 			typewriter = {
 				speed = 0.05,
@@ -598,10 +598,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Hunter META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Hunter META",
+			hidePaintObj = true,
 			say = "The Arbiter then made a decision. All the experiments on our world would end, the experimentation branch would be dissolved, and our very test site would be excluded from the Antiochus' database.",
 			typewriter = {
 				speed = 0.05,
@@ -612,10 +612,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Hunter META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Hunter META",
+			hidePaintObj = true,
 			say = "To do this required a worldwide cognitive alteration, erasing every last trace of Antiochus and X.",
 			typewriter = {
 				speed = 0.05,
@@ -626,10 +626,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Hunter META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Hunter META",
+			hidePaintObj = true,
 			say = "Then there was I. I had already seen the truth and could not choose ignorance.",
 			typewriter = {
 				speed = 0.05,
@@ -640,10 +640,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Hunter META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Hunter META",
+			hidePaintObj = true,
 			say = "So the Arbiter brought me with her. I can remember naught after that point.",
 			typewriter = {
 				speed = 0.05,
@@ -654,10 +654,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Hunter META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Hunter META",
+			hidePaintObj = true,
 			say = "Everything that happened after that and which Arbiter it was that saved me – all of it, gone.",
 			typewriter = {
 				speed = 0.05,
@@ -668,10 +668,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Hunter META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Hunter META",
+			hidePaintObj = true,
 			say = "What I do remember is wandering the wasteland by myself, followed by meeting Her Majesty and Miss D.",
 			typewriter = {
 				speed = 0.05,
@@ -682,10 +682,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "Hunter META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Hunter META",
+			hidePaintObj = true,
 			say = "Ever since that day, I've fought by her side.",
 			typewriter = {
 				speed = 0.05,
@@ -693,8 +693,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -705,8 +705,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -717,8 +717,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -729,8 +729,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Sheffield META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -741,8 +741,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Sheffield META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -753,8 +753,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Sheffield META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -765,8 +765,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Sheffield META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -777,8 +777,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Sheffield META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -789,8 +789,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -801,8 +801,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -813,8 +813,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -825,8 +825,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -837,8 +837,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -849,8 +849,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Queen Elizabeth META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -861,8 +861,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -873,8 +873,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
+			nameColor = "#FFC960",
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			say = "Glorious pauses for a moment, then takes a silent sip of her tea.",
@@ -884,8 +884,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Glorious META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -896,27 +896,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
-			bgName = "bg_gaotaqiangwei_5",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
+			bgName = "bg_gaotaqiangwei_5",
 			say = "At that moment, the Rose Tower pierced the sky with its light. The clouds that covered the Royal Islands for a hundred years cleared up for the first time.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -924,8 +924,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
+			nameColor = "#FFC960",
 			bgName = "bg_gaotaqiangwei_5",
 			hidePaintObj = true,
 			say = "It was though the earth, the hills, the rivers, everything that remained in this land had some sort of connection to the Rose Tower.",
@@ -935,8 +935,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
+			nameColor = "#FFC960",
 			bgName = "bg_gaotaqiangwei_5",
 			hidePaintObj = true,
 			say = "The Rose Tower existed on the Royal Islands, and the Royal Islands also existed inside the Rose Tower.",
@@ -946,8 +946,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
+			nameColor = "#FFC960",
 			bgName = "bg_gaotaqiangwei_5",
 			hidePaintObj = true,
 			say = "As for Glorious, she turned into specks of light and disappeared into thin air as soon as the tower's light shone.",
@@ -960,10 +960,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_5",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			actor = 900488,
 			actorName = "Grenville META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Huh?! Glorious is gone!",
 			typewriter = {
 				speed = 0.05,
@@ -974,10 +974,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "*sigh*... We knew this was coming.",
 			typewriter = {
 				speed = 0.05,
@@ -988,10 +988,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Don't worry about her. She just retreated inside the tower to fulfill the duty imposed on her.",
 			typewriter = {
 				speed = 0.05,
@@ -1002,10 +1002,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "...We'd better prepare ourselves, too.",
 			typewriter = {
 				speed = 0.05,
@@ -1016,10 +1016,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Come. The battle is starting.",
 			typewriter = {
 				speed = 0.05,

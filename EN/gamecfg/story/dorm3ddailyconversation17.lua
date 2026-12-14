@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DDAILYCONVERSATION17",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION17",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			optionFlag = 1,
 			side = 0,
-			say = "Is there something on your mind?s",
 			hidePaintObj = true,
+			optionFlag = 1,
+			say = "Is there something on your mind?s",
 			options = {
 				{
 					content = "Is there something on your mind?",
@@ -24,11 +24,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 20220,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "Oh, um, I'm thinking about the clouds.",
 			typewriter = {
 				speed = 0.05,
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 20220,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			dir = 1,
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 20220,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			dir = 1,

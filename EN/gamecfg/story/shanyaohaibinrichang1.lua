@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_539",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "doa-az-story-1",
+			hideRecordIco = true,
 			actor = 10600101,
 			nameColor = "#A9F548FF",
 			say = "As I stroll along the coast in the late afternoon, I happen to see a familiar figure.",
@@ -25,9 +25,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 10600101,
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600101,
 			nameColor = "#A9F548FF",
 			say = "Elise lies in a hammock, gazing quietly at the distant horizon.",
-			hideRecordIco = true,
 			spinePos = {
 				-250.5,
 				100
@@ -74,9 +74,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_539",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_539",
 			actor = 10600101,
 			nameColor = "#A9F548FF",
 			say = "Commander? What a coincidence. Shouldn't you be working at this hour?",
@@ -89,17 +89,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -111,11 +111,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
+			actorName = "{playername}",
 			expression = 8,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 10600101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I just hit a nice stopping point. On break, I see?",
 			spinePos = {
 				-250.5,
@@ -240,11 +240,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
+			actorName = "{playername}",
 			expression = 8,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 10600101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You could say you're putting what you've learned into practice.",
 			spinePos = {
 				-250.5,
@@ -333,11 +333,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
+			actorName = "{playername}",
 			expression = 8,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 10600101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "They're right. You look a lot more relaxed than usual.",
 			spinePos = {
 				-250.5,
@@ -426,11 +426,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
+			actorName = "{playername}",
 			expression = 5,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 10600101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It is calming, I'll give you that. Especially with you.",
 			spinePos = {
 				-250.5,

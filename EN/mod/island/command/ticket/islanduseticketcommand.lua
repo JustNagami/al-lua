@@ -1,8 +1,8 @@
 local var_0_0 = class("IslandUseTicketCommand", pm.SimpleCommand)
 
 var_0_0.TYPES = {
-	MANAGE = 3,
 	SHIP_ORDER = 2,
+	MANAGE = 3,
 	SHIP_ORDER_RELOAD = 5,
 	ORDER_CD = 1,
 	APPOINT = 4

@@ -16,12 +16,12 @@ return {
 	{},
 	{},
 	{},
-	time = 1,
-	name = "2024tolove联动 剧情战触发（通过敌方发射器触发）",
 	init_effect = "",
+	name = "2024tolove联动 剧情战触发（通过敌方发射器触发）",
+	time = 1,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201169,
-	picture = "",
-	last_effect = "",
-	desc = ""
+	last_effect = ""
 }

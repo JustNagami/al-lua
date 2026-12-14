@@ -4,13 +4,13 @@ return {
 			target_choise = "TargetSelf",
 			type = "BattleSkillCLSArea",
 			arg_list = {
-				effect = "qingdan_yuanxing",
 				life_time = 0.2,
 				move_type = 1,
-				range = 35,
+				effect = "qingdan_yuanxing",
 				speed_x = 0,
-				damage_param_a = 100,
+				range = 35,
 				damage_param_b = 0,
+				damage_param_a = 100,
 				damage_tag_list = {
 					"Ozornoy"
 				},
@@ -27,13 +27,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "qingdan_yuanxing",
 					life_time = 0.2,
 					move_type = 1,
-					range = 35,
+					effect = "qingdan_yuanxing",
 					speed_x = 0,
+					range = 35,
+					damage_param_b = 0,
 					damage_param_a = 100,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Ozornoy"
 					},
@@ -51,13 +51,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "qingdan_yuanxing",
 					life_time = 0.2,
 					move_type = 1,
-					range = 35,
+					effect = "qingdan_yuanxing",
 					speed_x = 0,
+					range = 35,
+					damage_param_b = 0,
 					damage_param_a = 120,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Ozornoy"
 					},
@@ -75,13 +75,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "qingdan_yuanxing",
 					life_time = 0.2,
 					move_type = 1,
+					effect = "qingdan_yuanxing",
+					speed_x = 0,
 					range = 35,
-					speed_x = 0,
+					damage_param_b = 0,
 					damage_param_a = 140,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Ozornoy"
 					},
@@ -99,13 +99,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "qingdan_yuanxing",
 					life_time = 0.2,
 					move_type = 1,
-					range = 40,
+					effect = "qingdan_yuanxing",
 					speed_x = 0,
+					range = 40,
+					damage_param_b = 0,
 					damage_param_a = 150,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Ozornoy"
 					},
@@ -123,13 +123,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "qingdan_yuanxing",
 					life_time = 0.2,
 					move_type = 1,
-					range = 40,
+					effect = "qingdan_yuanxing",
 					speed_x = 0,
+					range = 40,
+					damage_param_b = 0,
 					damage_param_a = 180,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Ozornoy"
 					},
@@ -147,13 +147,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "qingdan_yuanxing",
 					life_time = 0.2,
 					move_type = 1,
+					effect = "qingdan_yuanxing",
+					speed_x = 0,
 					range = 40,
-					speed_x = 0,
+					damage_param_b = 0,
 					damage_param_a = 200,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Ozornoy"
 					},
@@ -171,13 +171,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "qingdan_yuanxing",
 					life_time = 0.2,
 					move_type = 1,
-					range = 45,
+					effect = "qingdan_yuanxing",
 					speed_x = 0,
+					range = 45,
+					damage_param_b = 0,
 					damage_param_a = 225,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Ozornoy"
 					},
@@ -195,13 +195,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "qingdan_yuanxing",
 					life_time = 0.2,
 					move_type = 1,
-					range = 45,
+					effect = "qingdan_yuanxing",
 					speed_x = 0,
+					range = 45,
+					damage_param_b = 0,
 					damage_param_a = 250,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Ozornoy"
 					},
@@ -219,13 +219,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "qingdan_yuanxing",
 					life_time = 0.2,
 					move_type = 1,
-					range = 45,
+					effect = "qingdan_yuanxing",
 					speed_x = 0,
+					range = 45,
+					damage_param_b = 0,
 					damage_param_a = 275,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Ozornoy"
 					},
@@ -243,13 +243,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "qingdan_yuanxing",
 					life_time = 0.2,
 					move_type = 1,
-					range = 45,
+					effect = "qingdan_yuanxing",
 					speed_x = 0,
-					damage_param_a = 300,
+					range = 45,
 					damage_param_b = 0,
+					damage_param_a = 300,
 					damage_tag_list = {
 						"Ozornoy"
 					},

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"The Opulent! The Glamorous! Luxury Bay!\n\n<size=45>16 Special Filming Plan</size>",
@@ -14,12 +14,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_178",
+			bgm = "story-richang-wavelight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Public Area – Spice Market",
-			bgm = "story-richang-wavelight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -29,9 +29,9 @@ return {
 				3
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -42,10 +42,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_178",
-			portrait = 203030,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Kent",
+			dir = 1,
+			portrait = 203030,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Mogador, Krasny Kavkaz, do you read?",
 			typewriter = {
@@ -70,10 +70,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Phew... I'm a little nervous...",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_178",
-			portrait = 203030,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Kent",
+			dir = 1,
+			portrait = 203030,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Then let's go over the topic of today's special! Our task is to find the Commander hiding in this land rich with spicy aroma!",
 			typewriter = {
@@ -99,10 +99,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_178",
-			portrait = 203030,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Kent",
+			dir = 1,
+			portrait = 203030,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Feel free to begin whenever you're ready, you two! And keep your broadcast gear on!",
 			typewriter = {
@@ -114,10 +114,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_178",
-			portrait = 203030,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Kent",
+			dir = 1,
+			portrait = 203030,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You absolutely need it to prove who wins!",
 			typewriter = {
@@ -129,10 +129,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... But there really are so many aromas in the air here...",
 			typewriter = {
 				speed = 0.05,
@@ -143,10 +143,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901071,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Cinnamon, cardamom, thyme...",
 			typewriter = {
 				speed = 0.05,
@@ -157,10 +157,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I wonder where the Commander is hiding.",
 			typewriter = {
 				speed = 0.05,
@@ -171,10 +171,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901071,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(Breathes in) Aaah... Haaa... Found you, Commander♡",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(Breathes in) Me too... It's coming from that direction? Aaah♡",
 			typewriter = {
 				speed = 0.05,
@@ -199,10 +199,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_178",
-			portrait = 203030,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Kent",
+			dir = 1,
+			portrait = 203030,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That's the spirit, give it your all!",
 			typewriter = {
@@ -211,27 +211,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_178",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_178",
 			say = "Mogador picks a route that won't disrupt the others hanging out in town.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -255,10 +255,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...They stopped? Turned back half-way?",
 			typewriter = {
 				speed = 0.05,
@@ -269,10 +269,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901071,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then let's keep going...",
 			typewriter = {
 				speed = 0.05,
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "Startled by Gallant's voice, the two turn around.",
@@ -322,10 +322,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You've been moving between stalls, picking security camera blind spots... Acting very suspicious! Please come with me for questioning!",
 			typewriter = {
 				speed = 0.05,
@@ -336,10 +336,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh my... I thought we gave you the slip earlier...",
 			typewriter = {
 				speed = 0.05,
@@ -350,10 +350,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh, I had a police dog distract you two and let it go off on its own so I could follow you two unnoticed!",
 			typewriter = {
 				speed = 0.05,
@@ -364,10 +364,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now, cooperate with the interrogation! Or else I might have to sound the alarm!",
 			typewriter = {
 				speed = 0.05,
@@ -375,8 +375,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "The moment Gallant is about to call for backup, a mysterious, delicate fragrance wafts through the air.",
@@ -386,8 +386,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "Hai Chou suddenly emerges from under the canopy of a spice shop, carrying an old-styled incense burner.",
@@ -400,10 +400,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hello, Gallant. I prepared a special relaxing fragrance for you, as appreciation for all your hard work patrolling these streets. Would you like to try it?",
 			typewriter = {
 				speed = 0.05,
@@ -411,8 +411,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "Hai Chou casually holds up the incense burner to Gallant, who curiously sniffs it...",
@@ -425,10 +425,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Woah! It smells real nice!",
 			typewriter = {
 				speed = 0.05,
@@ -436,8 +436,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "In the moment Gallant is completely entranced by the aroma, Hai Chou shoots a glance at Mogador and Krasny Kavkaz.",
@@ -450,10 +450,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(Go while I have her distracted.)",
 			typewriter = {
 				speed = 0.05,
@@ -463,11 +463,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_305",
-			portrait = 203030,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_305",
 			actorName = "Kent",
+			portrait = 203030,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That was close! Thankfully, our show's special agent made it in time!",
 			typewriter = {
@@ -475,17 +475,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -496,10 +496,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_305",
-			portrait = 203030,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Kent",
+			dir = 1,
+			portrait = 203030,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ah! Gallant is coming to... Hurry and hide!",
 			typewriter = {
@@ -547,8 +547,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "However, the two of them immediately hit a snag when trying to climb over the fence.",
@@ -561,10 +561,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901071,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Geez... At least take off that blindfold when you're mounting the fence... *sniff*... this smell...",
 			typewriter = {
 				speed = 0.05,
@@ -575,10 +575,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahhh, I smell the Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -615,10 +615,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_305",
-			portrait = 203030,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Kent",
+			dir = 1,
+			portrait = 203030,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Commander detected! Everyone, follow Kent to the Commander's side♪",
 			typewriter = {

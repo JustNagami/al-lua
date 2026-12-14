@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_539",
+			bgm = "story-island-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Blue skies, white clouds, and a dreamlike paradise surrounded by the sea. The Samoan Islands care little for the change of seasons.",
-			bgm = "story-island-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "Among these tropics was a girl, piloting an aircraft.",
@@ -47,10 +47,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Results: Mild winds, 83% humidity, which is 3% higher than yesterday; temperature is 80 degrees Fahrenheit, more or less the same as measured at the same time yesterday.",
 			typewriter = {
 				speed = 0.05,
@@ -74,10 +74,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The probability of rainfall is 1% within the next 8 hours, 15% within the next 16, and 23% within the next 24.",
 			typewriter = {
 				speed = 0.05,
@@ -101,10 +101,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Daaamn, talk about professional. Don't need a weather station when you've got Fargo!",
 			typewriter = {
 				speed = 0.05,
@@ -141,10 +141,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I meant it as a joke.",
 			typewriter = {
 				speed = 0.05,
@@ -155,10 +155,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sure didn't sound like one!",
 			typewriter = {
 				speed = 0.05,
@@ -166,8 +166,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -179,10 +179,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh. That might be because I'm still practicing my facial expressions. Let me raise my happiness index by 200%. Ahem...",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I just wanted to say something sillyyy! Don't take everything so seriouslyyy!",
 			typewriter = {
 				speed = 0.05,
@@ -207,11 +207,11 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "star_level_bg_539",
-			hideOther = true,
-			dir = 1,
-			actorName = "Herring & Bell",
 			actor = 108090,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			hideOther = true,
+			actorName = "Herring & Bell",
 			hidePaintObj = true,
 			say = "……\n……",
 			typewriter = {
@@ -262,10 +262,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Anyhow, we know the weather's gonna stay good now. Will make things easier for us.",
 			typewriter = {
 				speed = 0.05,
@@ -276,10 +276,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Y'all ready to go?",
 			typewriter = {
 				speed = 0.05,
@@ -313,13 +313,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -372,10 +372,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "How are things going on your end?",
 			typewriter = {
 				speed = 0.05,
@@ -386,10 +386,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Relaaax, we've got everything we'll need and lots of it. On another note, what's Indiana up to?",
 			typewriter = {
 				speed = 0.05,
@@ -400,10 +400,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She went into the forest to gather wood.",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wood? What for?",
 			typewriter = {
 				speed = 0.05,
@@ -456,10 +456,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You could just have asked me to bring you more. I'm a logistics expert, remember?",
 			typewriter = {
 				speed = 0.05,
@@ -567,10 +567,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes? What about it?",
 			typewriter = {
 				speed = 0.05,
@@ -607,10 +607,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let Indiana have her fun. I can make canned herring taste good even with plain ol' firewood.",
 			typewriter = {
 				speed = 0.05,
@@ -621,10 +621,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I believe in you.",
 			typewriter = {
 				speed = 0.05,
@@ -702,10 +702,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let the picnic begin! It's time to clear the name of canned herring and prove how good it really is!",
 			typewriter = {
 				speed = 0.05,
@@ -716,10 +716,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Onward, to a future where herring is herr-king!",
 			typewriter = {
 				speed = 0.05,
@@ -727,8 +727,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -737,8 +737,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-island-soft",
@@ -766,9 +766,9 @@ return {
 			}
 		},
 		{
-			blackbg = true,
 			mode = 1,
 			stopbgm = true,
+			blackbg = true,
 			effects = {
 				{
 					active = true,

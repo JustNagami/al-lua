@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Whence Flowers Bear No Fruit\n\n<size=45>7 Planning Interference</size>",
@@ -14,12 +14,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
-			say = "The meeting in the reception room approached its end.",
 			bgm = "theme-shinanometa",
+			say = "The meeting in the reception room approached its end.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -68,10 +68,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Prime Barrier will prevent any entry as long as the ritual is in progress. We – no, our whole country – will be completely isolated.",
 			typewriter = {
 				speed = 0.05,
@@ -82,10 +82,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No external help can come unless we open a seam from the inside.",
 			typewriter = {
 				speed = 0.05,
@@ -109,10 +109,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Using the connection between the Watatsumi and the Yamato class, I can travel directly into the circle.",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mikasa, I trust you to look after our comrades.",
 			typewriter = {
 				speed = 0.05,
@@ -137,10 +137,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ideally, I will be able to stop Akagi's ritual myself...",
 			typewriter = {
 				speed = 0.05,
@@ -151,10 +151,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But, in the event that I fail, I will zap a hole in the barrier. That will be the time for you to execute your plan.",
 			typewriter = {
 				speed = 0.05,
@@ -178,10 +178,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No matter what happens to me, you have Lady Nagato, Shinano, and many other capable allies. The Sakura Empire's future will not be lost today.",
 			typewriter = {
 				speed = 0.05,
@@ -192,10 +192,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That will be all.",
 			typewriter = {
 				speed = 0.05,
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
 			say = "Musashi unilaterally made her decision, stood up, and left.",
@@ -214,28 +214,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_192",
+			bgm = "musashi-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Meanwhile, outside...",
-			bgm = "musashi-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -282,12 +282,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Aw, crap!",
 			typewriter = {
 				speed = 0.05,
@@ -300,29 +300,29 @@ return {
 			}
 		},
 		{
-			actor = 305100,
-			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -369,8 +369,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
 			hidePaintObj = true,
 			say = "After that, Musashi left without another word.",
@@ -419,27 +419,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_510",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_510",
 			say = "Zuikaku ran out of the hallway and found Zuihou keeping watch over an area of the mansion.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -447,8 +447,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_510",
 			hidePaintObj = true,
 			say = "Upon hearing the scoop, even the bubbly bird began racking her brain.",
@@ -474,10 +474,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Chirp... Akagi's circle is there, right?",
 			typewriter = {
 				speed = 0.05,
@@ -501,10 +501,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Also, Musashi said that only the Yamato class can teleport there because they have a connection with Watatsumi, right?",
 			typewriter = {
 				speed = 0.05,
@@ -528,10 +528,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, I know! Just a while back, I asked Shimanto how to teleport in the sacred tree's domain, and she gave me this token!",
 			typewriter = {
 				speed = 0.05,
@@ -555,10 +555,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Chirp! Good thing I took such good care of it. Now I can really help you out!",
 			typewriter = {
 				speed = 0.05,
@@ -566,12 +566,12 @@ return {
 			}
 		},
 		{
-			actor = 306040,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Here you go, Zuikaku! Use this, and go catch her!",
 			typewriter = {
 				speed = 0.05,
@@ -651,28 +651,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_510",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's see... This one's from Unzen...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -680,12 +680,12 @@ return {
 			}
 		},
 		{
-			actor = 306040,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I got this one from Ibuki...",
 			typewriter = {
 				speed = 0.05,
@@ -706,10 +706,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mikasa gave me this one... This one was Lady Nagato... And Yamato, and Musashi...",
 			typewriter = {
 				speed = 0.05,
@@ -727,12 +727,12 @@ return {
 			}
 		},
 		{
-			actor = 306040,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This one's from Akagi... One from Kaga, one from Tosa... Houshou...",
 			typewriter = {
 				speed = 0.05,
@@ -753,10 +753,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... Hrmm...",
 			typewriter = {
 				speed = 0.05,
@@ -774,10 +774,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_510",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "One by one, Zuihou takes out various odds and ends and clutters the table with them.",
 			effects = {
 				{
@@ -795,12 +795,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(I-is there anyone in the country who hasn't given her something?)",
 			effects = {
 				{
@@ -831,23 +831,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-akagi-inside",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

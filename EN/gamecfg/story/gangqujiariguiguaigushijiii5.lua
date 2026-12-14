@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
-			say = "A few days ago, Kronshtadt and I came to this abandoned village to investigate an inexplicable curse that affects this place.",
 			bgm = "story-ghostnight-fascinsting",
+			say = "A few days ago, Kronshtadt and I came to this abandoned village to investigate an inexplicable curse that affects this place.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			say = "However, she hasn't yet shown up at the time we agreed to meet today. Concerned, I decided to go and check on her.",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			say = "I knock on the door.",
 			typewriter = {
@@ -109,9 +109,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_542",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_542",
 			hideRecordIco = true,
 			actor = 718012,
 			nameColor = "#A9F548FF",
@@ -121,17 +121,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -199,10 +199,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_542",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 718012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Nothing happened in all the prior days during our investigation, and now, all of a sudden... this.",
 			typewriter = {
 				speed = 0.05,
@@ -214,10 +214,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_542",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 718012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Don't tell me it's what I think it is...",
 			typewriter = {
 				speed = 0.05,
@@ -370,10 +370,10 @@ return {
 			bgName = "star_level_bg_542",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 718012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Don't worry. I won't leave you.",
 			typewriter = {
 				speed = 0.05,

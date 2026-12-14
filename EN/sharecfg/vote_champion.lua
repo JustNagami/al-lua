@@ -38,72 +38,72 @@ pg.base.vote_champion = {}
 		ship_group = 30405,
 		task = 31042,
 		rank = 1,
-		id = 4,
 		group = 2019,
+		id = 4,
 		story = "RENQITIANCHENG"
 	}
 	pg.base.vote_champion[5] = {
 		ship_group = 10117,
 		task = 31043,
 		rank = 2,
-		id = 5,
 		group = 2019,
+		id = 5,
 		story = "RENQILAFEI"
 	}
 	pg.base.vote_champion[6] = {
 		ship_group = 40501,
 		task = 31044,
 		rank = 3,
-		id = 6,
 		group = 2019,
+		id = 6,
 		story = "RENQIBISIMAI"
 	}
 	pg.base.vote_champion[7] = {
 		ship_group = 10517,
 		task = 31045,
 		rank = 1,
-		id = 7,
 		group = 2021,
+		id = 7,
 		story = "RENQIXINZEXI"
 	}
 	pg.base.vote_champion[8] = {
 		ship_group = 40303,
 		task = 31046,
 		rank = 2,
-		id = 8,
 		group = 2021,
+		id = 8,
 		story = "RENQIOUGEN"
 	}
 	pg.base.vote_champion[9] = {
 		ship_group = 49902,
 		task = 31047,
 		rank = 3,
-		id = 9,
 		group = 2021,
+		id = 9,
 		story = "RENQIFEITELIEDADI"
 	}
 	pg.base.vote_champion[10] = {
 		ship_group = 30708,
 		task = 31048,
 		rank = 1,
-		id = 10,
 		group = 2023,
+		id = 10,
 		story = "RENQIXINNONG"
 	}
 	pg.base.vote_champion[11] = {
 		ship_group = 49905,
 		task = 31049,
 		rank = 2,
-		id = 11,
 		group = 2023,
+		id = 11,
 		story = "RENQIAIJIER"
 	}
 	pg.base.vote_champion[12] = {
 		ship_group = 19904,
 		task = 31050,
 		rank = 3,
-		id = 12,
 		group = 2023,
+		id = 12,
 		story = "RENQIQIERSHAZHI"
 	}
 end)()

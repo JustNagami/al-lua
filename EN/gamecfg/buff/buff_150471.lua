@@ -16,8 +16,8 @@ return {
 				attr = "damageRatioBullet",
 				displacement_convert_dynamic = {
 					rate = 0.00106,
-					base = 35,
 					max = 0.08,
+					base = 35,
 					check_caster = {
 						"TargetSelf"
 					}
@@ -36,8 +36,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00106,
-						base = 35,
 						max = 0.08,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -53,8 +53,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00106,
-						base = 35,
 						max = 0.08,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -70,8 +70,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00106,
-						base = 35,
 						max = 0.08,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -91,8 +91,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.0012,
-						base = 35,
 						max = 0.091,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -108,8 +108,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.0012,
-						base = 35,
 						max = 0.091,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -125,8 +125,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.0012,
-						base = 35,
 						max = 0.091,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -146,8 +146,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00136,
-						base = 35,
 						max = 0.102,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -163,8 +163,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00136,
-						base = 35,
 						max = 0.102,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -180,8 +180,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00136,
-						base = 35,
 						max = 0.102,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -201,8 +201,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.0015,
-						base = 35,
 						max = 0.113,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -218,8 +218,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.0015,
-						base = 35,
 						max = 0.113,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -235,8 +235,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.0015,
-						base = 35,
 						max = 0.113,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -256,8 +256,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00165,
-						base = 35,
 						max = 0.124,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -273,8 +273,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00165,
-						base = 35,
 						max = 0.124,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -290,8 +290,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00165,
-						base = 35,
 						max = 0.124,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -311,8 +311,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00179,
-						base = 35,
 						max = 0.135,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -328,8 +328,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00179,
-						base = 35,
 						max = 0.135,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -345,8 +345,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00179,
-						base = 35,
 						max = 0.135,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -366,8 +366,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00195,
-						base = 35,
 						max = 0.146,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -383,8 +383,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00195,
-						base = 35,
 						max = 0.146,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -400,8 +400,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00195,
-						base = 35,
 						max = 0.146,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -421,8 +421,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00211,
-						base = 35,
 						max = 0.157,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -438,8 +438,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00211,
-						base = 35,
 						max = 0.157,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -455,8 +455,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00211,
-						base = 35,
 						max = 0.157,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -476,8 +476,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00227,
-						base = 35,
 						max = 0.168,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -493,8 +493,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00227,
-						base = 35,
 						max = 0.168,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -510,8 +510,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.00227,
-						base = 35,
 						max = 0.168,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -531,8 +531,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.0024,
-						base = 35,
 						max = 0.18,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -548,8 +548,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.0024,
-						base = 35,
 						max = 0.18,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -565,8 +565,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert_dynamic = {
 						rate = 0.0024,
-						base = 35,
 						max = 0.18,
+						base = 35,
 						check_caster = {
 							"TargetSelf"
 						}
@@ -575,14 +575,14 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 150471,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150471,
+	color = "red",
 	icon = 150470,
 	last_effect = ""
 }

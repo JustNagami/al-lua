@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "battle-unknown-approaching",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Waters surrounding the Naraka Singularity",
-			bgm = "battle-unknown-approaching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "After the Commander and Nagato entered Naraka, the ships remaining outside quickly fell into formation under Enterprise's leadership.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "As expected, Naraka's power swelled over time. As more and more rifts began to form, increasingly powerful enemies started spilling out.",
@@ -58,10 +58,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hostile presence incoming – most likely, a command unit. High threat levels likely; please proceed with caution.",
 			typewriter = {
 				speed = 0.05,
@@ -69,17 +69,17 @@ return {
 			}
 		},
 		{
-			nameColor = "#FF9B93",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			shakeTime = 3,
+			nameColor = "#FF9B93",
 			actorName = "Roaring Beast",
+			shakeTime = 3,
+			hidePaintObj = true,
 			say = "KRAAAAAAR! KRAAAAAAAR!",
 			movableNode = {
 				{
-					time = 1000,
 					name = "chongying_m_boss01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 2
@@ -175,10 +175,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We are most familiar with the source of this beast's power, after all.",
 			typewriter = {
 				speed = 0.05,
@@ -202,10 +202,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The locations of these weak points, as well as the method of attacking them, might be quite different from what you'd expect.",
 			typewriter = {
 				speed = 0.05,
@@ -216,10 +216,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I would be more than glad to put on a demonstration for you.",
 			typewriter = {
 				speed = 0.05,
@@ -230,10 +230,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "L-Lady Daisen?! I can't believe someone so illustrious would come to our aid...",
 			typewriter = {
 				speed = 0.05,
@@ -257,10 +257,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In that case, allow me to lead the charge!",
 			typewriter = {
 				speed = 0.05,
@@ -268,9 +268,9 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
-			mode = 1,
 			bgName = "bg_canghongzhiyan_cg7",
+			mode = 1,
+			hidePainting = true,
 			sequence = {
 				{
 					"",
@@ -278,17 +278,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -371,13 +371,13 @@ return {
 			}
 		},
 		{
-			actor = 501020,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg7",
+			dir = 1,
+			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Woo! Looks like things are starting to get interesting around here!",
 			typewriter = {
 				speed = 0.05,
@@ -385,13 +385,13 @@ return {
 			}
 		},
 		{
-			actor = 501020,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg7",
+			dir = 1,
+			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's go go go time!",
 			typewriter = {
 				speed = 0.05,

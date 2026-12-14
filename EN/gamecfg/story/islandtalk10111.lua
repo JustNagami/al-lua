@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10101",
 	mode = 9,
+	id = "ISLANDTALK10101",
 	map = {
 		{
 			101100,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "Manager of the Orchard",
 			animation = "hi",
 			characterId = 101100,
 			say = "Heehee – welcome to the orchard! Do you have any questions? I'm all ears.",
-			subName = "Manager of the Orchard",
 			face2Face = {
 				{
 					0,

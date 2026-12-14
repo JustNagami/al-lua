@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_515",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "The next morning, Javelin woke up before her alarm could go off.",
+			bgName = "star_level_bg_515",
 			bgm = "story-nonightcity",
+			say = "The next morning, Javelin woke up before her alarm could go off.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "More precisely, she'd been jolted awake after rolling over and slamming her knee into an item next to her bed.",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "She stood before the bathroom mirror, making herself presentable for the day as she psyched herself up.",
@@ -97,27 +97,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_169",
 			say = "The office building's glass walls reflected dazzling light.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Clad in a suit, Javelin stood perfectly straight before her interviewer. Said interviewer, Alvitr, scanned her resume with a professional smile.",
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Just as she tried to recite the self-introduction template she'd read online, Alvitr cut her off.",
@@ -373,29 +373,29 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sniffle*... I'm done for. Why are HR people so much meaner than the interview simulation games?!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "After complaining to herself, she turned around and spotted Z23 coming out of another conference room.",
@@ -505,8 +505,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "After eating a delicious lunch and taking a breather, Javelin would begin a long chain of painful interviews.",
@@ -516,29 +516,29 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Thank you for meeting with me today! My name is Javelin, and I'm a recent graduate...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -546,11 +546,11 @@ return {
 			}
 		},
 		{
-			actor = 203011,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Interviewer",
 			dir = 1,
+			actor = 203011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I understand that the job description SAYS we prefer recent graduates, but we require three years of experience minimum. I'm sorry.",
@@ -560,8 +560,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "At the next interview...",
@@ -584,11 +584,11 @@ return {
 			}
 		},
 		{
-			actor = 205074,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Interviewer",
 			dir = 1,
+			actor = 205074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Your enthusiasm is noted, but we need people who can independently handle entire projects from start to finish.",
@@ -598,8 +598,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "At the next interview...",
@@ -622,11 +622,11 @@ return {
 			}
 		},
 		{
-			actor = 106014,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Interviewer",
 			dir = 1,
+			actor = 106014,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "While it is listed as an assistant position, you may be required to lead a team in the future, so you'll need project management experience~",
@@ -636,8 +636,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "At the next interview...",
@@ -660,11 +660,11 @@ return {
 			}
 		},
 		{
-			actor = 702012,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Interviewer",
 			dir = 1,
+			actor = 702012,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Experience with student-run clubs... Hmm, I like your gumption. Still, that doesn't really align with our smart business ecosystem coordinator role...",
@@ -674,29 +674,29 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why... Why can't I pass a single interview?!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -803,27 +803,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_523",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_523",
 			say = "That evening, Javelin sat down on the steps outside of a convenience store, eating discounted onigiri.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -831,8 +831,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			say = "Resume optimization had eaten through the rest of her savings. At this point, even she couldn't make sense of the exaggerated language on her own resume.",

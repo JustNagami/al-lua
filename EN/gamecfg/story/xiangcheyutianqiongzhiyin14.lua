@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "On our third day here, Lexington and I took a flight to Seattle.",
+			bgName = "star_level_bg_598",
 			bgm = "story-date-light",
+			say = "On our third day here, Lexington and I took a flight to Seattle.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "The bird's-eye view from the plane gave me a new perspective on this world's advancement and prosperity.",
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "That night, we boarded a cruiser at Seattle's port and began our journey to Anchorage.",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "Along the way, we forgot our troubles and just focused on enjoying each other's company.",
@@ -57,27 +57,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_597",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_597",
 			say = "Time flies when you're having fun. Before we knew it, the sun was rising on the third day of our journey.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "In the hazy morning, I was stunned by the Anchorage I saw. It was a bustling metropolis the likes of which I couldn't have imagined.",
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "When the ferry docked, Lexington and I met with the fleet garrisoned there.",
@@ -107,14 +107,14 @@ return {
 			}
 		},
 		{
-			actor = 101100,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Welcome to the city of Anchorage! I'm William D. Porter, captain of the 7th Task Force's William D. Porter squadron!",
 			bgm = "story-dailyfuture-soft",
+			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Welcome to the city of Anchorage! I'm William D. Porter, captain of the 7th Task Force's William D. Porter squadron!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -124,17 +124,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -171,10 +171,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Umm, well... I guess we can go with that for now.",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Have the other VIPs arrived yet?",
 			typewriter = {
 				speed = 0.05,
@@ -212,10 +212,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Incidentally, the optimal viewing period will be a week from now.",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We'll be careful. Thank you for the warning.",
 			typewriter = {
 				speed = 0.05,
@@ -253,10 +253,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It looks like we have a free week to ourselves, Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -293,10 +293,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do you have any recommendations for sights to see?",
 			typewriter = {
 				speed = 0.05,
@@ -499,10 +499,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So, in short... Every place is worth visiting?",
 			typewriter = {
 				speed = 0.05,
@@ -513,9 +513,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 102350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's right!",
 			typewriter = {
 				speed = 0.05,
@@ -523,8 +523,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -536,10 +536,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee. I think we're in for the vacation of our lives, Commander.",
 			typewriter = {
 				speed = 0.05,

@@ -140,14 +140,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 1014092,
 	picture = "",
 	desc = "增加防空炮",
 	stack = 1,
-	id = 1014092,
+	color = "yellow",
 	icon = 14090,
 	last_effect = ""
 }

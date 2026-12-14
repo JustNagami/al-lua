@@ -15,18 +15,18 @@ pg.base.recommend_shop = {}
 
 ;(function()
 	pg.base.recommend_shop[1] = {
-		shop_id = 1,
+		pic = "",
 		time = "always",
 		shop_type = 1,
 		id = 1,
-		pic = "",
+		shop_id = 1,
 		order = 6
 	}
 	pg.base.recommend_shop[2] = {
-		shop_id = 1019,
+		pic = "",
 		shop_type = 1,
 		id = 2,
-		pic = "",
+		shop_id = 1019,
 		order = 7,
 		time = {
 			{
@@ -56,10 +56,10 @@ pg.base.recommend_shop = {}
 		}
 	}
 	pg.base.recommend_shop[5] = {
-		shop_id = 168,
+		pic = "",
 		shop_type = 1,
 		id = 5,
-		pic = "",
+		shop_id = 168,
 		order = 3,
 		time = {
 			{
@@ -89,10 +89,10 @@ pg.base.recommend_shop = {}
 		}
 	}
 	pg.base.recommend_shop[6] = {
-		shop_id = 92,
+		pic = "",
 		shop_type = 1,
 		id = 6,
-		pic = "",
+		shop_id = 92,
 		order = 4,
 		time = {
 			{
@@ -122,10 +122,10 @@ pg.base.recommend_shop = {}
 		}
 	}
 	pg.base.recommend_shop[7] = {
-		shop_id = 158,
+		pic = "",
 		shop_type = 1,
 		id = 7,
-		pic = "",
+		shop_id = 158,
 		order = 1,
 		time = {
 			{
@@ -155,10 +155,10 @@ pg.base.recommend_shop = {}
 		}
 	}
 	pg.base.recommend_shop[8] = {
-		shop_id = 94,
+		pic = "",
 		shop_type = 1,
 		id = 8,
-		pic = "",
+		shop_id = 94,
 		order = 2,
 		time = {
 			{

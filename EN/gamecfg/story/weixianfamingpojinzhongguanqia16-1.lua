@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
-			say = "With everyone's help, Golden Darkness was able to rescue Yui and Haruna.",
 			bgm = "story-richang-6",
+			say = "With everyone's help, Golden Darkness was able to rescue Yui and Haruna.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "Lala finished fiddling with the device and smiled in satisfaction. She'd made quite a bit of progress in the course of the battle.",
 			typewriter = {
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "Enemies sunk one after another, backed by the roaring of cannons. Lala took every opportunity to snatch up the Energy Stones that appeared.",
 			typewriter = {
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "Before the Deviluke sisters could give chase, Queen Elizabeth ordered them to stop.",
 			typewriter = {
@@ -236,8 +236,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_boss01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "In the direction she pointed, an intimidating figure was approaching at alarming speed.",
 			typewriter = {
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "It resembled Lala, yet it had a dangerous air totally unlike hers... A doppelganger.",
 			typewriter = {
@@ -356,8 +356,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tolove_2",
-			actor = 11100010,
 			dir = 1,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
 			say = "Is this Questy MacGuffin's final challenge?!",
 			typewriter = {
@@ -366,8 +366,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

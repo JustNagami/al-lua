@@ -1,11 +1,11 @@
 return {
-	time = 0,
-	name = "2025信标BOSS 夕立meta 点燃带来的减伤（附带特效用于显示点燃单位存在个数）",
 	init_effect = "",
+	name = "2025信标BOSS 夕立meta 点燃带来的减伤（附带特效用于显示点燃单位存在个数）",
+	time = 0,
+	last_effect_cld_scale = true,
+	picture = "",
 	stack = 10,
 	id = 201509,
-	picture = "",
-	last_effect_cld_scale = true,
 	last_effect = "None",
 	last_effect_stack_list = {
 		"None",
@@ -28,8 +28,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.1
+				number = -0.1,
+				attr = "injureRatio"
 			}
 		},
 		{

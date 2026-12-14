@@ -35,9 +35,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 1010962,
 				target = "TargetSelf",
-				time = 15,
-				skill_id = 1010962
+				time = 15
 			}
 		}
 	},
@@ -54,12 +54,12 @@ return {
 	desc_get = "",
 	name = "特型领舰",
 	init_effect = "",
+	id = 1010960,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1010960,
+	color = "yellow",
 	icon = 10960,
 	last_effect = ""
 }

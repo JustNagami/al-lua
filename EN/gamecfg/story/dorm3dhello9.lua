@@ -1,18 +1,18 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DHELLO9",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO9",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			actorName = 20220,
 			nameColor = "#FFFFFF",
+			actorName = 20220,
 			say = "You're finally here, honourable {dorm3d}. I always look forward to our time together. Shall I relieve your exhaustion with a massage first?",
 			typewriter = {
 				speed = 0.05,

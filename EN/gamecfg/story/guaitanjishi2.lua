@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -20,21 +20,21 @@ return {
 		{
 			portrait = 202371,
 			side = 2,
-			bgName = "star_level_bg_308",
 			factiontag = "Hospital Director",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			bgm = "story-hospital-light",
+			bgName = "star_level_bg_308",
 			actorName = "Superb",
+			bgm = "story-hospital-light",
+			nameColor = "#A9F548FF",
 			say = "I'll go and finish the admission paperwork. Head Nurse Plymouth, please keep a close eye on the Commander until I'm done♪",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -42,25 +42,25 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_308",
-			live2d = "home",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "I hear Superb walking away, leaving me and Plymouth alone in the room.",
 			hideRecordIco = true,
+			actor = 299052,
+			nameColor = "#A9F548FF",
+			live2d = "home",
+			say = "I hear Superb walking away, leaving me and Plymouth alone in the room.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "Head Nurse",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I'll be your personal nurse then, Commander.",
@@ -73,10 +73,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_308",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "(I have to get out of here while I can... My situation will only be much worse when Superb gets back.)",
 			typewriter = {
@@ -85,14 +85,14 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_308",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "With my limbs tied up with tape, all I can do is move my head to look around the room.",
 			hideRecordIco = true,
+			actor = 299052,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "With my limbs tied up with tape, all I can do is move my head to look around the room.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -118,10 +118,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "...I'm a bit thirsty. Can you get me some water?",
 			typewriter = {
@@ -239,10 +239,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Mmfh–?! ...Gulp, gulp...",
 			typewriter = {
@@ -345,10 +345,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "First aid?",
 			typewriter = {
@@ -417,11 +417,11 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "Head Nurse",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Commander, do you still feel unwell?",
@@ -450,10 +450,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Being taped up like this... really hurts.",
 			typewriter = {
@@ -481,10 +481,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Could you loosen it up a little?",
 			typewriter = {
@@ -508,14 +508,14 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_308",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "That went better than expected. Plymouth obediently bends over and undoes all the tape.",
 			hideRecordIco = true,
+			actor = 299052,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "That went better than expected. Plymouth obediently bends over and undoes all the tape.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -525,10 +525,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_308",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "That feels much better. Thank you, Plymouth.",
 			typewriter = {
@@ -556,10 +556,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "All right, let's move together, then.",
 			typewriter = {

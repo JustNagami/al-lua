@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
-			say = "With my work done for now, I decided to take a little break at the beach.",
 			bgm = "story-villaisland-night",
+			say = "With my work done for now, I decided to take a little break at the beach.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			say = "The changing room looks empty, so I go in to change into my swimwear.",
 			typewriter = {
@@ -45,28 +45,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
 			blackBg = true,
+			nameColor = "#A9F548FF",
 			say = "Guess who!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "The playful voice is accompanied by a unique fragrance.",
 			typewriter = {
@@ -94,10 +94,10 @@ return {
 			}
 		},
 		{
-			actor = 202361,
+			spine = true,
 			side = 2,
 			bgName = "bg_story_task",
-			spine = true,
+			actor = 202361,
 			nameColor = "#A9F548FF",
 			say = "Well done~ I knew you'd guess right, Commander.",
 			typewriter = {
@@ -105,17 +105,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -123,28 +123,28 @@ return {
 			}
 		},
 		{
-			actor = 202361,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202361,
 			nameColor = "#A9F548FF",
 			say = "My eyes are uncovered, and the long hair tickling my neck finally relents.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 202361,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202361,
 			nameColor = "#A9F548FF",
 			say = "I turn to follow the scent and find that Trinidad has already retreated behind a curtain in the changing room.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -281,10 +281,10 @@ return {
 			bgName = "bg_story_task",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Very nice. It suits you.",
 			typewriter = {
 				speed = 0.05,
@@ -336,10 +336,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "There's a mirror behind you. I already knew, sorry.",
 			typewriter = {
 				speed = 0.05,
@@ -364,8 +364,8 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			actor = 202361,
 			optionFlag = 1,
+			actor = 202361,
 			nameColor = "#A9F548FF",
 			say = "But I didn't expect that you were also a hunter lurking in the shadows...",
 			typewriter = {
@@ -380,10 +380,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I think you'll see the reason behind you.",
 			typewriter = {
 				speed = 0.05,
@@ -408,8 +408,8 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			actor = 202361,
 			optionFlag = 2,
+			actor = 202361,
 			nameColor = "#A9F548FF",
 			say = "If you knew, why didn't you tell me? You're such a meanie~",
 			typewriter = {
@@ -449,10 +449,10 @@ return {
 			bgName = "bg_story_task",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Make it up to you? How, exactly?",
 			typewriter = {
 				speed = 0.05,

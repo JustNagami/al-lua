@@ -2,14 +2,14 @@ return {
 	hideRecord = true,
 	dialogbox = 2,
 	mode = 2,
-	alpha = 0,
 	id = "DORM3DDAILYCONVERSATION86",
+	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
 	scripts = {
 		{
-			actorName = 20220,
 			nameColor = "#FFFFFF",
+			actorName = 20220,
 			say = "嗯？主人想知道Sirius有没有考虑过换个发型？",
 			typewriter = {
 				speed = 0.05,
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			actorName = 20220,
 			nameColor = "#FFFFFF",
+			actorName = 20220,
 			say = "这倒是从来没有考虑过呢……",
 			typewriter = {
 				speed = 0.05,
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			actorName = 20220,
 			nameColor = "#FFFFFF",
+			actorName = 20220,
 			say = "短发很方便打理，也不会影响到战斗。",
 			typewriter = {
 				speed = 0.05,
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			actorName = 20220,
 			nameColor = "#FFFFFF",
+			actorName = 20220,
 			say = "真是实用主义的发言啊",
 			typewriter = {
 				speed = 0.05,
@@ -67,8 +67,8 @@ return {
 			}
 		},
 		{
-			actorName = 20220,
 			nameColor = "#FFFFFF",
+			actorName = 20220,
 			say = "毕竟是女仆嘛。",
 			typewriter = {
 				speed = 0.05,
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			actorName = 20220,
 			nameColor = "#FFFFFF",
+			actorName = 20220,
 			say = "为了更好的侍奉主人，节约自身一切不必要的时间也是必修课哦。",
 			typewriter = {
 				speed = 0.05,
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			actorName = 20220,
 			nameColor = "#FFFFFF",
+			actorName = 20220,
 			say = "而且，Sirius也希望侍奉在您身边的时间能够更长一些，我骄傲的主人……",
 			typewriter = {
 				speed = 0.05,

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			bgm = "story-richang-rosy-short",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When it's time to give Long Island her invention, Lala is unusually hesitant.",
-			bgm = "story-richang-rosy-short",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey, so... This spray makes it so people gradually stop perceiving you. Don't overuse it, okay?",
 			typewriter = {
 				speed = 0.05,
@@ -76,10 +76,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, she already left... Maybe I should've stopped her and explained it better?",
 			typewriter = {
 				speed = 0.05,
@@ -100,27 +100,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "Some days later, I'm wandering around the port with Lala when we happen upon a strange building.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -157,10 +157,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task",
-			actorName = "???",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 106010,
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "C-Comm–...!",
 			typewriter = {
@@ -169,8 +169,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Thinking I'd just heard a voice, I search the room until, suddenly, my foot hits something.",
@@ -183,10 +183,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh... Wait, my Sneaky-Stealthy Prowler? Why is that here?",
 			typewriter = {
 				speed = 0.05,
@@ -197,10 +197,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh. I think I let someone borrow it... Ack! It's empty already?",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task",
-			actorName = "???",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 106010,
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "H-help...! M-my ghostly form...",
 			typewriter = {
@@ -226,10 +226,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's bad. When you use too much of this stuff, people don't just stop perceiving you. They forget you entirely...",
 			typewriter = {
 				speed = 0.05,
@@ -266,10 +266,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... Sneaky-Stealthy Prowler's effects do wear off over time, so they should return to normal eventually.",
 			typewriter = {
 				speed = 0.05,
@@ -280,10 +280,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, well! Let's get outta here.",
 			typewriter = {
 				speed = 0.05,

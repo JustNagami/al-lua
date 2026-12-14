@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tianqiong_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "On my way to the Anchorage City Defense Headquarters, I suddenly receive a strange call from Memphis META.",
+			bgName = "bg_tianqiong_1",
 			bgm = "story-weimu-link",
+			say = "On my way to the Anchorage City Defense Headquarters, I suddenly receive a strange call from Memphis META.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -43,10 +43,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Based on her positional data, I think she's heading toward... you.",
 			typewriter = {
 				speed = 0.05,
@@ -69,8 +69,8 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "bg_tianqiong_1",
 			dir = 1,
+			bgName = "bg_tianqiong_1",
 			bgm = "theme-marcopolo",
 			actor = 107250,
 			nameColor = "#A9F548FF",
@@ -81,17 +81,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -106,10 +106,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "What are you– Oh, you're not kidding. What's she doing up there?",
 			typewriter = {
 				speed = 0.05,
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg4",
 			mode = 1,
+			bgName = "bg_tianqiong_cg4",
 			sequence = {
 				{
 					"",
@@ -139,17 +139,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -160,10 +160,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "Marco Polo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
+			hidePaintObj = true,
 			say = "Ohohoho! At long last, your Apostle has returned!",
 			typewriter = {
 				speed = 0.05,
@@ -179,10 +179,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "Marco Polo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
+			hidePaintObj = true,
 			say = "Kneel, feeble commoners, and tremble before my absolute power!",
 			typewriter = {
 				speed = 0.05,
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg4",
 			hidePaintObj = true,
 			say = "Standing on a street lamp a stone's throw away and draped in a cape, a woman shouted an introduction fit for a supervillain.",
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg4",
 			hidePaintObj = true,
 			say = "Dun-dun-dun! It is none other than Marco Polo!",
@@ -225,10 +225,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			nameColor = "#A9F548FF",
+			actorName = "Marco Polo",
 			dir = 1,
 			optionFlag = 1,
-			actorName = "Marco Polo",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Why, yes! It is me, Marco Polo!",
 			typewriter = {
@@ -240,10 +240,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			nameColor = "#A9F548FF",
+			actorName = "Marco Polo",
 			dir = 1,
 			optionFlag = 2,
-			actorName = "Marco Polo",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It is from the brilliance of my own mind. The pressure I exude is palpable, is it not?",
 			typewriter = {
@@ -255,10 +255,10 @@ return {
 			portrait = 101550,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "Clarence K. Bronson",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Clarence K. Bronson",
+			hidePaintObj = true,
 			say = "You know this weirdo, Commander?",
 			typewriter = {
 				speed = 0.05,
@@ -269,10 +269,10 @@ return {
 			portrait = 101550,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "Clarence K. Bronson",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Clarence K. Bronson",
+			hidePaintObj = true,
 			say = "Then... is she here to support us?",
 			typewriter = {
 				speed = 0.05,
@@ -306,12 +306,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "William D. Porter",
+			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whoooa! That looks so cool! I wanna do that!",
 			typewriter = {
 				speed = 0.05,
@@ -324,8 +324,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Pasadena",
+			side = 2,
 			bgName = "bg_tianqiong_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -344,10 +344,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "Marco Polo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
+			hidePaintObj = true,
 			say = "Do you hear that, Commander? There ARE people in the world who grasp my greatness!",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "Marco Polo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
+			hidePaintObj = true,
 			say = "You need no longer be afraid, for the magnificent Apostle Marco Polo is here to assist!",
 			typewriter = {
 				speed = 0.05,
@@ -372,10 +372,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "Marco Polo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
+			hidePaintObj = true,
 			say = "Now, behold!",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg5",
 			mode = 1,
+			bgName = "bg_tianqiong_cg5",
 			sequence = {
 				{
 					"",
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg5",
 			hidePaintObj = true,
 			say = "The air trembles, and a giant, silver-white phantom comes into existence behind Marco Polo.",
@@ -410,8 +410,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg5",
 			hidePaintObj = true,
 			say = "Along with it, a translucent silver wand appears at the same time.",
@@ -421,12 +421,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "William D. Porter",
+			side = 2,
 			bgName = "bg_tianqiong_cg5",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Holy cow! What is THAT?!",
 			typewriter = {
 				speed = 0.05,
@@ -439,8 +439,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Clarence K. Bronson",
+			side = 2,
 			bgName = "bg_tianqiong_cg5",
 			hidePaintObj = true,
 			dir = 1,
@@ -455,10 +455,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg5",
-			hidePaintObj = true,
+			actorName = "Marco Polo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
+			hidePaintObj = true,
 			say = "Wrooong!",
 			typewriter = {
 				speed = 0.05,
@@ -469,10 +469,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg5",
-			hidePaintObj = true,
+			actorName = "Marco Polo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
+			hidePaintObj = true,
 			say = "This is power!",
 			typewriter = {
 				speed = 0.05,
@@ -488,10 +488,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg5",
-			hidePaintObj = true,
+			actorName = "Marco Polo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
+			hidePaintObj = true,
 			say = "My power! A symbol of my power!",
 			typewriter = {
 				speed = 0.05,
@@ -502,10 +502,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg5",
-			hidePaintObj = true,
+			actorName = "Marco Polo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
+			hidePaintObj = true,
 			say = "Oh, but that's not all!",
 			typewriter = {
 				speed = 0.05,
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg6",
 			mode = 1,
+			bgName = "bg_tianqiong_cg6",
 			sequence = {
 				{
 					"",
@@ -529,8 +529,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg6",
 			hidePaintObj = true,
 			say = "As the trembling in the air grows bigger, a mighty-looking aircraft appears – then another, then another.",
@@ -543,10 +543,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg6",
-			hidePaintObj = true,
+			actorName = "Marco Polo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
+			hidePaintObj = true,
 			say = "Ohohoho! Revel in the sight of my power!",
 			typewriter = {
 				speed = 0.05,
@@ -562,10 +562,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg6",
-			hidePaintObj = true,
+			actorName = "Marco Polo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
+			hidePaintObj = true,
 			say = "Ahaha!",
 			typewriter = {
 				speed = 0.05,
@@ -581,10 +581,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg6",
-			hidePaintObj = true,
+			actorName = "Marco Polo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
+			hidePaintObj = true,
 			say = "Ahahaha!",
 			typewriter = {
 				speed = 0.05,
@@ -606,10 +606,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg6",
-			hidePaintObj = true,
+			actorName = "Marco Polo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
+			hidePaintObj = true,
 			say = "Ahahaha... Wait...",
 			typewriter = {
 				speed = 0.05,
@@ -631,10 +631,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg6",
-			hidePaintObj = true,
+			actorName = "Marco Polo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
+			hidePaintObj = true,
 			say = "How do I get down from this street light?",
 			typewriter = {
 				speed = 0.05,
@@ -655,8 +655,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg6",
 			hidePaintObj = true,
 			say = "The first thing that appeared by Marco Polo's side was a projection of Hierophant, followed by Devil's aircraft.",
@@ -666,8 +666,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg6",
 			hidePaintObj = true,
 			say = "I've always felt that something was weird about Hierophant. Could it be that she somehow caught a glimpse of the perfect future?",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg6",
 			hidePaintObj = true,
 			say = "I suppose it doesn't matter now. The more people we have at our side, the greater our odds of victory.",
@@ -688,8 +688,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg6",
 			hidePaintObj = true,
 			say = "Even if it's Marco Polo we're talking about, it's better than no one coming to our aid... right?",

@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "2025拉斐尔活动 剧情战触发 马可波罗支援强化BUFF",
 	init_effect = "",
+	name = "2025拉斐尔活动 剧情战触发 马可波罗支援强化BUFF",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201301,
-	picture = "",
 	last_effect = "zhihuiRing02_buff",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffAddAttr",
@@ -15,8 +15,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 1
+				number = 1,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -26,8 +26,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.5
+				number = 0.5,
+				attr = "injureRatio"
 			}
 		}
 	}

@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_111",
+			bgm = "story-newsakura",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After Helena META and I had our talk, I informed the Sakurans that I would accept their invitation to Ama no Tobira.",
-			bgm = "story-newsakura",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "After an entire day of preparation, Helena and I set off towards that mysterious place on the fifth day since our arrival.",
@@ -47,28 +47,28 @@ return {
 			}
 		},
 		{
-			actor = 102059,
-			side = 2,
 			bgName = "star_level_bg_537",
-			hidePaintObj = true,
+			side = 2,
+			actor = 102059,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What is this place we're heading to, Commander? A harbor?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_537",
 			hidePaintObj = true,
 			say = "Our journey was a series of surprises from the very start.",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_537",
 			hidePaintObj = true,
 			say = "I'd thought we'd go to a mountain concealing some enormous underground facility, but instead we made a beeline for a harbor.",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_537",
 			hidePaintObj = true,
 			say = "Then, the Sakurans guided us away from the mainland.",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_537",
 			hidePaintObj = true,
 			say = "Helena and I began making guesses as to our route. That was when we noticed that the scenery outside the window had changed while we weren't looking.",
@@ -123,27 +123,27 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 102059,
-			say = "Did we... just enter a Mirror Sea?",
 			bgm = "map-longgong",
+			actor = 102059,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Did we... just enter a Mirror Sea?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "It is divided by two arterial roads running from east to west and north to south, and is arranged into three distinct circular areas from the inside to the outside.",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "Each area does not form a unified whole, but rather is subdivided into further areas of varying sizes due to the waterways running across it.",
@@ -198,8 +198,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "Buildings radiating golden light dot the cityscape, following the layout rule of short on the outside and tall on the inside.",
@@ -209,8 +209,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "Finally, at its centermost point stands an enormous tower that pierces through nature and the clouds.",
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "The files on the Sakura Empire that I read had a name for it – the Dragon Palace.",
@@ -231,29 +231,29 @@ return {
 			}
 		},
 		{
-			actor = 305080,
-			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 305080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander {playername}, Helena, you must go through the palace you see now to reach Ama no Tobira.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -277,10 +277,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The sluice leading further in has been opened. Once you enter, the ones appointed by the Venerable Three will escort you the rest of the way.",
 			typewriter = {
 				speed = 0.05,
@@ -304,10 +304,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No. I haven't been permitted to enter the premises.",
 			typewriter = {
 				speed = 0.05,
@@ -357,10 +357,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It didn't always take so long to enter it... until the Naraka incident happened, during which the Palace suffered extensive damage.",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Due to the importance of the ritual, certain unique environmental modifications were added when Yamato conducted emergency repairs.",
 			typewriter = {
 				speed = 0.05,
@@ -385,10 +385,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "These turned the Dragon Palace into a genuine extension of Ama no Tobira, which, needless to say, necessitated stricter management.",
 			typewriter = {
 				speed = 0.05,
@@ -422,27 +422,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_daofeng_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_daofeng_2",
 			say = "And so, Helena and I boarded a command vessel and passed through the Dragon Palace's open sluice.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -450,8 +450,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "The instant the sluice closes, our surroundings once again change dramatically.",
@@ -464,27 +464,27 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 102059,
-			say = "Commander, we're... We're under the sea, somehow!",
 			bgm = "theme-longgong-another",
+			actor = 102059,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Commander, we're... We're under the sea, somehow!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -492,8 +492,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_3",
 			hidePaintObj = true,
 			say = "Looking up, I see that the blue sky has turned into dim seawater.",
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_3",
 			hidePaintObj = true,
 			say = "Countless fish are drawn to the light emitted by the city. They form schools and swim around the outside of the protective barrier.",
@@ -566,10 +566,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I am Daisen, and this lady beside me is Shimanto. We shall be your guides.",
 			typewriter = {
 				speed = 0.05,
@@ -645,10 +645,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The files you read were simply a little out of date.",
 			typewriter = {
 				speed = 0.05,
@@ -672,10 +672,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As such, it's no wonder that it's capable of trivial things like diving and resurfacing in an instant.",
 			typewriter = {
 				speed = 0.05,
@@ -764,10 +764,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There's no need to bother with either of those things. The Dragon Palace has a doorway that connects directly to Ama no Tobira, so we just need to go through that.",
 			typewriter = {
 				speed = 0.05,
@@ -804,9 +804,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(Wait, no!)",
 			typewriter = {
 				speed = 0.05,
@@ -887,10 +887,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ama no Tobira doesn't exist in the physical world. Only the doorway does.",
 			typewriter = {
 				speed = 0.05,
@@ -901,10 +901,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you're wondering why the doorway was set up in this place, you'd have to ask Lady Yamato why she did that, because I don't know.",
 			typewriter = {
 				speed = 0.05,
@@ -954,10 +954,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "By extension, you will enter Ama no Tobira by going through the doorway, just as you went under the sea by passing through the sluice.",
 			typewriter = {
 				speed = 0.05,
@@ -981,10 +981,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No, there is but one Dragon Palace. Impossible feats such as this are made possible by it no longer being a worldly place.",
 			typewriter = {
 				speed = 0.05,
@@ -1060,10 +1060,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In the past... it took much, much longer than it does now.",
 			typewriter = {
 				speed = 0.05,
@@ -1087,10 +1087,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Entering it was beyond my abilities at the time.",
 			typewriter = {
 				speed = 0.05,
@@ -1114,10 +1114,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Furthermore, the entrance was originally established here per Lady Yamato's orders to ensure the Rite of Resurrection went smoothly.",
 			typewriter = {
 				speed = 0.05,
@@ -1154,10 +1154,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ah, apologies. Listen to me, rambling on!",
 			typewriter = {
 				speed = 0.05,
@@ -1168,10 +1168,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This way, please, Commander and Helena.",
 			typewriter = {
 				speed = 0.05,
@@ -1179,27 +1179,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_daofeng_4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_daofeng_4",
 			say = "For a long time now, the Sakura Empire has had little contact with other factions, whilst being a place shrouded in mystery.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1207,8 +1207,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "Among said mysteries, those involving Yamato are all the more baffling.",
@@ -1218,8 +1218,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "Beyond her name and the fact that she's a shipgirl, the higher-ups of the Azur Lane currently possess zero valuable knowledge on her.",
@@ -1229,8 +1229,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "Even during the Naraka incident, which she played an instrumental role in, nobody actually saw her in person.",
@@ -1240,8 +1240,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "\"The Rite of Resurrection.\" A mere four words with an impact that cannot be overstated.",
@@ -1251,8 +1251,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "A resurrection is not the same as a shipgirl being incapacitated in battle and brought back for repairs so she can return to the front line.",
@@ -1262,8 +1262,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "Many Sakuran shipgirls suffered grave wounds in the Naraka incident. Some even had their bodies completely destroyed.",
@@ -1273,8 +1273,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "Ordinarily, it would be impossible to make a recovery in such a case, even if the shipgirl received repairs... and yet, Yamato made the impossible happen.",
@@ -1284,8 +1284,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "By literally resurrecting them solely relying on their \"souls\" – the sum of all the information that should be stored within their hulls, no less.",
@@ -1295,8 +1295,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "Regardless of how she awakened them, the mere fact that she managed to preserve every bit of information that should've vanished in a blink is, by itself, immensely thought-provoking.",
@@ -1306,8 +1306,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "Especially so after witnessing that brilliant glow the Rose Tower released in its final moments...",
@@ -1317,8 +1317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "Yamato is most likely up to something incredible – and I can't wait to see it.",
@@ -1328,9 +1328,9 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			bgm = "story-amahara-stage1",
 			sequence = {
 				{
@@ -1388,8 +1388,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

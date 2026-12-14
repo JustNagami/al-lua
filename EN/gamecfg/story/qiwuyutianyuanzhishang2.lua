@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_490",
+			bgm = "story-amahara-stage2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After passing through the gate, the scenery changes in a flash.",
-			bgm = "story-amahara-stage2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,
 			say = "Much to our surprise, Helena and I walk in a sea of golden clouds.",
@@ -76,12 +76,12 @@ return {
 			}
 		},
 		{
-			actor = 317020,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 317020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Welcome to Ama no Tobira!",
 			typewriter = {
 				speed = 0.05,
@@ -89,8 +89,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -99,10 +99,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,
+			side = 2,
 			say = "Bang!",
 			typewriter = {
 				speed = 0.05,
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,
 			say = "Party poppers hidden within the clouds go off en masse. Confetti pours down like sparks, glittering and then vanishing without a trace.",
@@ -135,9 +135,9 @@ return {
 			actor = 317020,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander {playername}, I'm I-404, and this is Taekaze and Minase. We'll be escorting you together.",
 			typewriter = {
 				speed = 0.05,
@@ -166,10 +166,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 317020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nice to meet you, too.",
 			typewriter = {
 				speed = 0.05,
@@ -180,10 +180,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301920,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's be friends!",
 			typewriter = {
 				speed = 0.05,
@@ -191,8 +191,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,
 			say = "This journey had left me on edge. The enthusiasm and energy with which they greet us soothes my tense nerves.",
@@ -218,10 +218,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 317020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A hospitality relay race? Yeah, that sounds about right!",
 			typewriter = {
 				speed = 0.05,
@@ -258,10 +258,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 317020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Another is that Ama no Tobira is preparing for a special ceremony that needs the environment to remain stable.",
 			typewriter = {
 				speed = 0.05,
@@ -272,10 +272,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 317020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And for that, the fewer people that come or go, the better.",
 			typewriter = {
 				speed = 0.05,
@@ -312,10 +312,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 317020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do either of you have any thoughts on seeing this mystical place in person?",
 			typewriter = {
 				speed = 0.05,
@@ -391,10 +391,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 317020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahahaha! Yeah, I thought the same thing.",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 317020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You're right about it being closed off, for sure. As for your impression of it being spacious – well, you'll see later.",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 317020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What about you, Helena?",
 			typewriter = {
 				speed = 0.05,
@@ -459,10 +459,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 317020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Exactly! That soothing vibe is without a doubt authentic.",
 			typewriter = {
 				speed = 0.05,
@@ -486,10 +486,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 317020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Just being here soothes your mind, relieves stress, and lifts your mood.",
 			typewriter = {
 				speed = 0.05,
@@ -526,10 +526,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 317020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Man, thank gosh for Ama no Tobira! It makes me never want to go back.",
 			typewriter = {
 				speed = 0.05,
@@ -592,10 +592,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 317020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heh. To complete the task given to us by the Venerable Three, duh.",
 			typewriter = {
 				speed = 0.05,
@@ -619,10 +619,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 317020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Anyway, come along, you two! Follow me!",
 			typewriter = {
 				speed = 0.05,

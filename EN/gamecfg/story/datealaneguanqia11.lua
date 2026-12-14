@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "theme-bismark-reborn",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Origami, Z2, and Z13 went together around the fake Tengu City for a while.",
-			bgm = "theme-bismark-reborn",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -19,17 +19,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "They stopped at a shelter and made preparations, exchanged intel, and rehearsed rigging usage. As they were practicing, they eventually came across what appeared to be an enemy stronghold.",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "The moment they decided to investigate further, an airship came into their view.",
@@ -62,10 +62,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What the– An airship?!",
 			typewriter = {
 				speed = 0.05,
@@ -76,10 +76,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, I should've expected as much from a world you said got \"rewritten.\"",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It seems Kotori has already joined forces with your port.",
 			typewriter = {
 				speed = 0.05,
@@ -114,28 +114,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_211",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Possibly thanks to Fraxinus AL's relaying, the adventure squad's long-unresponsive communicators finally came back online.",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -146,10 +146,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Seems like Origami went with a patrol fleet of yours and not only obtained tons of intel, but even figured out where the enemy's stronghold is.",
 			typewriter = {
 				speed = 0.05,

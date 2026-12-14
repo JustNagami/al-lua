@@ -17,9 +17,9 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 19800,
 				minWeaponNumber = 1,
 				check_weapon = true,
+				skill_id = 19800,
 				index = {
 					3
 				},
@@ -34,9 +34,9 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 19803,
 				maxWeaponNumber = 0,
 				check_weapon = true,
+				skill_id = 19803,
 				index = {
 					3
 				},
@@ -59,12 +59,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 19800,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 19800,
+	color = "red",
 	icon = 19800,
 	last_effect = ""
 }

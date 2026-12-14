@@ -192,8 +192,8 @@ pg.base.dorm3d_ins_unlock = {}
 ;(function()
 	pg.base.dorm3d_ins_unlock[1] = {
 		text = "Visit Sirius' private quarters 1 time.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 1,
 		id = 1,
 		content = 20220101,
@@ -201,8 +201,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[2] = {
 		text = "Collect 20 items in Sirius' private quarters.",
-		trigger_id = 0,
 		trigger_num = 20,
+		trigger_id = 0,
 		type = 1,
 		id = 2,
 		content = 20220102,
@@ -210,8 +210,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[3] = {
 		text = "Interact with Sirius in her private quarters 10 times.",
-		trigger_id = 0,
 		trigger_num = 10,
+		trigger_id = 0,
 		type = 1,
 		id = 3,
 		content = 20220103,
@@ -219,8 +219,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[4] = {
 		text = "Take 2 pictures of Sirius in her private quarters.",
-		trigger_id = 0,
 		trigger_num = 2,
+		trigger_id = 0,
 		type = 1,
 		id = 4,
 		content = 20220104,
@@ -228,8 +228,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[5] = {
 		text = "Interact with Sirius in her private quarters at night.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 1,
 		id = 5,
 		content = 20220105,
@@ -237,8 +237,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[6] = {
 		text = "Visit Noshiro's private quarters 1 time.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 1,
 		id = 6,
 		content = 30221101,
@@ -246,8 +246,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[7] = {
 		text = "Collect 20 items in Noshiro's private quarters.",
-		trigger_id = 0,
 		trigger_num = 20,
+		trigger_id = 0,
 		type = 1,
 		id = 7,
 		content = 30221102,
@@ -255,8 +255,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[8] = {
 		text = "Talk to Noshiro in her private quarters 15 times.",
-		trigger_id = 0,
 		trigger_num = 15,
+		trigger_id = 0,
 		type = 1,
 		id = 8,
 		content = 30221103,
@@ -264,8 +264,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[9] = {
 		text = "Interact with Noshiro in her private quarters 10 times.",
-		trigger_id = 0,
 		trigger_num = 10,
+		trigger_id = 0,
 		type = 1,
 		id = 9,
 		content = 30221104,
@@ -273,8 +273,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[10] = {
 		text = "Take a picture of Noshiro in her private quarters at night.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 1,
 		id = 10,
 		content = 30221105,
@@ -282,8 +282,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[11] = {
 		text = "Visit Anchorage's private quarters 1 time.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 1,
 		id = 11,
 		content = 19903101,
@@ -291,8 +291,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[12] = {
 		text = "Visit Anchorage's private quarters over 2 days.",
-		trigger_id = 0,
 		trigger_num = 2,
+		trigger_id = 0,
 		type = 1,
 		id = 12,
 		content = 19903102,
@@ -300,8 +300,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[13] = {
 		text = "Visit Anchorage's private quarters over 4 days.",
-		trigger_id = 0,
 		trigger_num = 4,
+		trigger_id = 0,
 		type = 1,
 		id = 13,
 		content = 19903103,
@@ -309,8 +309,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[14] = {
 		text = "Collect 20 items in Anchorage's private quarters.",
-		trigger_id = 0,
 		trigger_num = 20,
+		trigger_id = 0,
 		type = 1,
 		id = 14,
 		content = 19903104,
@@ -318,8 +318,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[15] = {
 		text = "Interact with Anchorage in her private quarters 10 times.",
-		trigger_id = 0,
 		trigger_num = 10,
+		trigger_id = 0,
 		type = 1,
 		id = 15,
 		content = 19903105,
@@ -327,8 +327,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[16] = {
 		text = "Give Anchorage 5 gifts.",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 1,
 		id = 16,
 		content = 19903106,
@@ -336,8 +336,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[17] = {
 		text = "Obtain 3 points in Anchorage's minigame.",
-		trigger_id = 0,
 		trigger_num = 3,
+		trigger_id = 0,
 		type = 1,
 		id = 17,
 		content = 19903107,
@@ -345,8 +345,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[18] = {
 		text = "Give Anchorage a gift at night.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 1,
 		id = 18,
 		content = 19903108,
@@ -354,8 +354,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[19] = {
 		text = "Reach Intimacy Lv. 5 with Sirius.",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 3,
 		id = 19,
 		content = 20220201,
@@ -363,8 +363,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[20] = {
 		text = "Reach Intimacy Lv. 5 with Noshiro.",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 3,
 		id = 20,
 		content = 30221201,
@@ -372,8 +372,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[21] = {
 		text = "Reach Intimacy Lv. 5 with Anchorage.",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 3,
 		id = 21,
 		content = 19903201,
@@ -381,8 +381,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[22] = {
 		text = "Reach Intimacy Lv. 10 with Anchorage.",
-		trigger_id = 0,
 		trigger_num = 10,
+		trigger_id = 0,
 		type = 3,
 		id = 22,
 		content = 19903202,
@@ -390,8 +390,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[10517101] = {
 		text = "Visit New Jersey's private quarters 1 time.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 1,
 		id = 10517101,
 		content = 10517101,
@@ -399,8 +399,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[10517102] = {
 		text = "Visit New Jersey's private quarters over 4 days.",
-		trigger_id = 0,
 		trigger_num = 4,
+		trigger_id = 0,
 		type = 1,
 		id = 10517102,
 		content = 10517102,
@@ -408,8 +408,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[10517103] = {
 		text = "Visit New Jersey's private quarters over 7 days.",
-		trigger_id = 0,
 		trigger_num = 7,
+		trigger_id = 0,
 		type = 1,
 		id = 10517103,
 		content = 10517103,
@@ -417,8 +417,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[10517104] = {
 		text = "Collect 20 items in New Jersey's private quarters.",
-		trigger_id = 0,
 		trigger_num = 20,
+		trigger_id = 0,
 		type = 1,
 		id = 10517104,
 		content = 10517104,
@@ -426,8 +426,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[10517201] = {
 		text = "Reach New Jersey Intimacy Lv. 5",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 3,
 		id = 10517201,
 		content = 10517201,
@@ -435,8 +435,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[10517202] = {
 		text = "Reach New Jersey Intimacy Lv. 10",
-		trigger_id = 0,
 		trigger_num = 10,
+		trigger_id = 0,
 		type = 3,
 		id = 10517202,
 		content = 10517202,
@@ -444,8 +444,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[10517203] = {
 		text = "Reach New Jersey Intimacy Lv. 11",
-		trigger_id = 0,
 		trigger_num = 11,
+		trigger_id = 0,
 		type = 3,
 		id = 10517203,
 		content = 10517203,
@@ -453,8 +453,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[10517301] = {
 		text = "Visit New Jersey's private quarters 1 time.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 2,
 		id = 10517301,
 		content = 10517301,
@@ -462,8 +462,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[10517302] = {
 		text = "Reach New Jersey Intimacy Lv. 12",
-		trigger_id = 0,
 		trigger_num = 12,
+		trigger_id = 0,
 		type = 2,
 		id = 10517302,
 		content = 10517302,
@@ -471,8 +471,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[30707101] = {
 		text = "Visit Taihou's private quarters 1 time.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 1,
 		id = 30707101,
 		content = 30707101,
@@ -480,8 +480,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[30707102] = {
 		text = "Visit Taihou's private quarters over 2 days.",
-		trigger_id = 0,
 		trigger_num = 2,
+		trigger_id = 0,
 		type = 1,
 		id = 30707102,
 		content = 30707102,
@@ -489,8 +489,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[30707103] = {
 		text = "Visit Taihou's private quarters over 4 days.",
-		trigger_id = 0,
 		trigger_num = 4,
+		trigger_id = 0,
 		type = 1,
 		id = 30707103,
 		content = 30707103,
@@ -498,8 +498,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[30707104] = {
 		text = "Collect 20 items inside Taihou's private quarters.",
-		trigger_id = 0,
 		trigger_num = 20,
+		trigger_id = 0,
 		type = 1,
 		id = 30707104,
 		content = 30707104,
@@ -507,8 +507,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[30707105] = {
 		text = "Interact with Taihou 3 times in her private quarters.",
-		trigger_id = 0,
 		trigger_num = 3,
+		trigger_id = 0,
 		type = 1,
 		id = 30707105,
 		content = 30707105,
@@ -516,8 +516,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[30707106] = {
 		text = "Give Taihou 5 gifts.",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 1,
 		id = 30707106,
 		content = 30707106,
@@ -525,8 +525,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[30707107] = {
 		text = "Visit Taihou's private quarters over 7 days.",
-		trigger_id = 0,
 		trigger_num = 7,
+		trigger_id = 0,
 		type = 1,
 		id = 30707107,
 		content = 30707107,
@@ -534,8 +534,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[30707108] = {
 		text = "Talk to Taihou in her private quarters 15 times.",
-		trigger_id = 0,
 		trigger_num = 15,
+		trigger_id = 0,
 		type = 1,
 		id = 30707108,
 		content = 30707108,
@@ -543,8 +543,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[30707109] = {
 		text = "Interact with Taihou 5 times in her quarters.",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 1,
 		id = 30707109,
 		content = 30707109,
@@ -552,8 +552,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[30707110] = {
 		text = "Give Taihou 10 gifts.",
-		trigger_id = 0,
 		trigger_num = 10,
+		trigger_id = 0,
 		type = 1,
 		id = 30707110,
 		content = 30707110,
@@ -561,8 +561,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[30707201] = {
 		text = "Reach Intimacy Lv. 5 with Taihou.",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 3,
 		id = 30707201,
 		content = 30707201,
@@ -570,8 +570,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[30707202] = {
 		text = "Reach Intimacy Lv. 10 with Taihou.",
-		trigger_id = 0,
 		trigger_num = 10,
+		trigger_id = 0,
 		type = 3,
 		id = 30707202,
 		content = 30707202,
@@ -579,8 +579,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[30707301] = {
 		text = "Visit Taihou's private quarters 1 time.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 2,
 		id = 30707301,
 		content = 30707301,
@@ -588,8 +588,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[30707302] = {
 		text = "Reach Intimacy Lv. 12 with Taihou.",
-		trigger_id = 0,
 		trigger_num = 12,
+		trigger_id = 0,
 		type = 2,
 		id = 30707302,
 		content = 30707302,
@@ -597,8 +597,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[49905101] = {
 		text = "Visit Ägir's private quarters 1 time.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 1,
 		id = 49905101,
 		content = 49905101,
@@ -606,8 +606,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[49905102] = {
 		text = "Visit Ägir's private quarters over 2 days.",
-		trigger_id = 0,
 		trigger_num = 2,
+		trigger_id = 0,
 		type = 1,
 		id = 49905102,
 		content = 49905102,
@@ -615,8 +615,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[49905103] = {
 		text = "Visit Ägir's private quarters over 4 days.",
-		trigger_id = 0,
 		trigger_num = 4,
+		trigger_id = 0,
 		type = 1,
 		id = 49905103,
 		content = 49905103,
@@ -624,8 +624,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[49905104] = {
 		text = "Collect 20 items inside Ägir's private quarters.",
-		trigger_id = 0,
 		trigger_num = 20,
+		trigger_id = 0,
 		type = 1,
 		id = 49905104,
 		content = 49905104,
@@ -633,8 +633,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[49905105] = {
 		text = "Interact with Ägir 3 times in her private quarters.",
-		trigger_id = 0,
 		trigger_num = 3,
+		trigger_id = 0,
 		type = 1,
 		id = 49905105,
 		content = 49905105,
@@ -642,8 +642,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[49905106] = {
 		text = "Give Ägir 5 gifts.",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 1,
 		id = 49905106,
 		content = 49905106,
@@ -651,8 +651,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[49905107] = {
 		text = "Visit Ägir's private quarters over 7 days.",
-		trigger_id = 0,
 		trigger_num = 7,
+		trigger_id = 0,
 		type = 1,
 		id = 49905107,
 		content = 49905107,
@@ -660,8 +660,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[49905108] = {
 		text = "Talk to Ägir in her private quarters 15 times.",
-		trigger_id = 0,
 		trigger_num = 15,
+		trigger_id = 0,
 		type = 1,
 		id = 49905108,
 		content = 49905108,
@@ -669,8 +669,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[49905109] = {
 		text = "Interact with Ägir 5 times in her private quarters.",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 1,
 		id = 49905109,
 		content = 49905109,
@@ -678,8 +678,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[49905110] = {
 		text = "Give Ägir 10 gifts.",
-		trigger_id = 0,
 		trigger_num = 10,
+		trigger_id = 0,
 		type = 1,
 		id = 49905110,
 		content = 49905110,
@@ -687,8 +687,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[49905201] = {
 		text = "Reach Ägir Intimacy Lv. 5",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 3,
 		id = 49905201,
 		content = 49905201,
@@ -696,8 +696,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[49905202] = {
 		text = "Reach Ägir Intimacy Lv. 10",
-		trigger_id = 0,
 		trigger_num = 10,
+		trigger_id = 0,
 		type = 3,
 		id = 49905202,
 		content = 49905202,
@@ -705,8 +705,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[49905301] = {
 		text = "Visit Ägir's private quarters 1 time.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 2,
 		id = 49905301,
 		content = 49905301,
@@ -714,8 +714,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[49905302] = {
 		text = "Reach Ägir Intimacy Lv. 12",
-		trigger_id = 0,
 		trigger_num = 12,
+		trigger_id = 0,
 		type = 2,
 		id = 49905302,
 		content = 49905302,
@@ -723,8 +723,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[79902101] = {
 		text = "Visit Admiral Nakhimov's private quarters 1 time.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 1,
 		id = 79902101,
 		content = 79902101,
@@ -732,8 +732,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[79902102] = {
 		text = "Visit Admiral Nakhimov's private quarters over 2 days.",
-		trigger_id = 0,
 		trigger_num = 2,
+		trigger_id = 0,
 		type = 1,
 		id = 79902102,
 		content = 79902102,
@@ -741,8 +741,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[79902103] = {
 		text = "Visit Admiral Nakhimov's private quarters over 4 days.",
-		trigger_id = 0,
 		trigger_num = 4,
+		trigger_id = 0,
 		type = 1,
 		id = 79902103,
 		content = 79902103,
@@ -750,8 +750,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[79902104] = {
 		text = "Collect 20 items inside Admiral Nakhimov's private quarters.",
-		trigger_id = 0,
 		trigger_num = 20,
+		trigger_id = 0,
 		type = 1,
 		id = 79902104,
 		content = 79902104,
@@ -759,8 +759,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[79902105] = {
 		text = "Interact with Admiral Nakhimov 3 times in her private quarters.",
-		trigger_id = 0,
 		trigger_num = 3,
+		trigger_id = 0,
 		type = 1,
 		id = 79902105,
 		content = 79902105,
@@ -768,8 +768,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[79902106] = {
 		text = "Give Admiral Nakhimov 10 gifts",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 1,
 		id = 79902106,
 		content = 79902106,
@@ -777,8 +777,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[79902107] = {
 		text = "Visit Admiral Nakhimov's private quarters over 7 days.",
-		trigger_id = 0,
 		trigger_num = 7,
+		trigger_id = 0,
 		type = 1,
 		id = 79902107,
 		content = 79902107,
@@ -786,8 +786,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[79902108] = {
 		text = "Talk to Admiral Nakhimov in her private quarters 15 times.",
-		trigger_id = 0,
 		trigger_num = 15,
+		trigger_id = 0,
 		type = 1,
 		id = 79902108,
 		content = 79902108,
@@ -795,8 +795,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[79902109] = {
 		text = "Interact with Admiral Nakhimov 5 times in her private quarters.",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 1,
 		id = 79902109,
 		content = 79902109,
@@ -804,8 +804,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[79902110] = {
 		text = "Give Admiral Nakhimov 5 gifts",
-		trigger_id = 0,
 		trigger_num = 10,
+		trigger_id = 0,
 		type = 1,
 		id = 79902110,
 		content = 79902110,
@@ -813,8 +813,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[79902201] = {
 		text = "Reach Admiral Nakhimov Intimacy Lv.5",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 3,
 		id = 79902201,
 		content = 79902201,
@@ -822,8 +822,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[79902202] = {
 		text = "Reach Admiral Nakhimov Intimacy Lv.10",
-		trigger_id = 0,
 		trigger_num = 10,
+		trigger_id = 0,
 		type = 3,
 		id = 79902202,
 		content = 79902202,
@@ -831,8 +831,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[79902301] = {
 		text = "Visit Admiral Nakhimov's private quarters 1 time.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 2,
 		id = 79902301,
 		content = 79902301,
@@ -840,8 +840,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[79902302] = {
 		text = "Reach Admiral Nakhimov Intimacy Lv.12",
-		trigger_id = 0,
 		trigger_num = 12,
+		trigger_id = 0,
 		type = 2,
 		id = 79902302,
 		content = 79902302,
@@ -849,8 +849,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[20707101] = {
 		text = "Visit Implacable's private quarters 1 time.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 1,
 		id = 20707101,
 		content = 20707101,
@@ -858,8 +858,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[20707102] = {
 		text = "Visit Implacable's private quarters over 2 days.",
-		trigger_id = 0,
 		trigger_num = 2,
+		trigger_id = 0,
 		type = 1,
 		id = 20707102,
 		content = 20707102,
@@ -867,8 +867,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[20707103] = {
 		text = "Visit Implacable's private quarters over 4 days.",
-		trigger_id = 0,
 		trigger_num = 4,
+		trigger_id = 0,
 		type = 1,
 		id = 20707103,
 		content = 20707103,
@@ -876,8 +876,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[20707104] = {
 		text = "Collect 20 items inside Implacable's private quarters.",
-		trigger_id = 0,
 		trigger_num = 20,
+		trigger_id = 0,
 		type = 1,
 		id = 20707104,
 		content = 20707104,
@@ -885,8 +885,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[20707105] = {
 		text = "Interact with Implacable 3 times in her private quarters.",
-		trigger_id = 0,
 		trigger_num = 3,
+		trigger_id = 0,
 		type = 1,
 		id = 20707105,
 		content = 20707105,
@@ -894,8 +894,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[20707106] = {
 		text = "Give Implacable 5 gifts.",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 1,
 		id = 20707106,
 		content = 20707106,
@@ -903,8 +903,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[20707107] = {
 		text = "Visit Implacable's private quarters over 7 days.",
-		trigger_id = 0,
 		trigger_num = 7,
+		trigger_id = 0,
 		type = 1,
 		id = 20707107,
 		content = 20707107,
@@ -912,8 +912,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[20707108] = {
 		text = "Talk to Implacable in her private quarters 15 times.",
-		trigger_id = 0,
 		trigger_num = 15,
+		trigger_id = 0,
 		type = 1,
 		id = 20707108,
 		content = 20707108,
@@ -921,8 +921,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[20707109] = {
 		text = "Interact with Implacable 5 times in her private quarters.",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 1,
 		id = 20707109,
 		content = 20707109,
@@ -930,8 +930,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[20707110] = {
 		text = "Give Implacable 10 gifts.",
-		trigger_id = 0,
 		trigger_num = 10,
+		trigger_id = 0,
 		type = 1,
 		id = 20707110,
 		content = 20707110,
@@ -939,8 +939,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[20707201] = {
 		text = "Reach Implacable Intimacy Lv. 5",
-		trigger_id = 0,
 		trigger_num = 5,
+		trigger_id = 0,
 		type = 3,
 		id = 20707201,
 		content = 20707201,
@@ -948,8 +948,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[20707202] = {
 		text = "Reach Implacable Intimacy Lv. 10",
-		trigger_id = 0,
 		trigger_num = 10,
+		trigger_id = 0,
 		type = 3,
 		id = 20707202,
 		content = 20707202,
@@ -957,8 +957,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[20707301] = {
 		text = "Visit Implacable's private quarters 1 time.",
-		trigger_id = 0,
 		trigger_num = 1,
+		trigger_id = 0,
 		type = 2,
 		id = 20707301,
 		content = 20707301,
@@ -966,8 +966,8 @@ pg.base.dorm3d_ins_unlock = {}
 	}
 	pg.base.dorm3d_ins_unlock[20707302] = {
 		text = "Reach Implacable Intimacy Lv. 12",
-		trigger_id = 0,
 		trigger_num = 12,
+		trigger_id = 0,
 		type = 2,
 		id = 20707302,
 		content = 20707302,

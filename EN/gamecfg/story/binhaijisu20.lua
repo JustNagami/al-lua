@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_109",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "After swapping drivers mid-race, I come to the lounge and find it illuminated by only one table lamp.",
+			bgName = "star_level_bg_109",
 			bgm = "story-nonightcity",
+			say = "After swapping drivers mid-race, I come to the lounge and find it illuminated by only one table lamp.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,13 +28,13 @@ return {
 			}
 		},
 		{
-			actor = 102311,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_109",
-			actorName = "Laffey II & Houston II",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 102311,
+			actorName = "Laffey II & Houston II",
 			hidePaintObj = true,
 			say = "Good job on the track, Commander.",
 			typewriter = {
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "Houston and Laffey wear bunny outfits complete with ears. Next to them, the table is piled high with energy bars, bananas, electrolyte water, and chocolate snacks.",
@@ -96,10 +96,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102311,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We put together this energy supply station for you. Where do you wanna start?",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101511,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I looked up a guide to endurance racing... Houston picked out the items...",
 			typewriter = {
 				speed = 0.05,
@@ -137,10 +137,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102311,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Energy bars give a quick stamina boost, and electrolyte water helps rehydrate your lost fluids. Oh, and get this!",
 			typewriter = {
 				speed = 0.05,
@@ -148,8 +148,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "She pulls out a chocolate stick and holds it up to my lips.",
@@ -162,10 +162,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102311,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sugar is the perfect fuel to keep fighting through the second half!",
 			typewriter = {
 				speed = 0.05,
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "Laffey takes another chocolate stick and holds it up as well. That makes two being offered to me from either direction.",
@@ -197,13 +197,13 @@ return {
 			}
 		},
 		{
-			actor = 102311,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_109",
-			actorName = "Laffey II & Houston II",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 102311,
+			actorName = "Laffey II & Houston II",
 			hidePaintObj = true,
 			say = "Open up, Commander. Say \"ahh.\"",
 			typewriter = {
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "The sweetness of chocolate fills my mouth, perfectly complemented by that crispy texture.",
@@ -239,10 +239,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102311,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yay! Now, next up...",
 			typewriter = {
 				speed = 0.05,
@@ -253,10 +253,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101511,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I wanna eat, too... with the Commander...",
 			typewriter = {
 				speed = 0.05,
@@ -264,8 +264,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "Laffey rubs her eyes, pulls another chocolate stick from the box, and holds it in her mouth.",
@@ -278,10 +278,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102311,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hm? Commander, um... Okay, I'll do it, too.",
 			typewriter = {
 				speed = 0.05,
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "Houston follows suit, holding a stick in her mouth likewise. She blushes all the way to her ears, her words coming out mumbled.",
@@ -303,10 +303,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101511,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This should... help you refill your energy faster...",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102311,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Th-that's right! If we all eat together, the recovery effect will double!",
 			typewriter = {
 				speed = 0.05,
@@ -328,13 +328,13 @@ return {
 			}
 		},
 		{
-			actor = 102311,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_109",
-			actorName = "Laffey II & Houston II",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 102311,
+			actorName = "Laffey II & Houston II",
 			hidePaintObj = true,
 			say = "Commander~",
 			typewriter = {
@@ -356,8 +356,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "I can already taste the chocolate again.",

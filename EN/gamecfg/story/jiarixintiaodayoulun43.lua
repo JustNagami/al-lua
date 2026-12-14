@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Pleasure, Leisure, and Treasure\n\n<size=45>43 Set Sail for Summer Treasure</size>",
@@ -17,28 +17,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_133",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "My legs take on a mind of their own and bring me to the lido pool.",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -106,11 +106,11 @@ return {
 			}
 		},
 		{
-			withoutActorName = true,
-			side = 2,
-			bgName = "star_level_bg_133",
-			spine = true,
 			spineOrderIndex = 1,
+			side = 2,
+			spine = true,
+			withoutActorName = true,
+			bgName = "star_level_bg_133",
 			hideRecordIco = true,
 			actor = 599012,
 			nameColor = "#A9F548FF",
@@ -121,17 +121,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -139,14 +139,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "This cruise was more than just a surprise. It went far beyond what I expected.",
 			typewriter = {
@@ -174,14 +174,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Nothing much. It just occurred to me, is all.",
 			typewriter = {
@@ -209,14 +209,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Okay... Well, the restaurant is incredible, the cabins are comfortable, and I'm enjoying the wide array of leisure facilities.",
 			typewriter = {
@@ -225,14 +225,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The pool is very tasteful, too, and the water temperature is perfect. It's convenient how you set up a rest area and drink bar right next to it, too.",
 			typewriter = {
@@ -260,11 +260,11 @@ return {
 			}
 		},
 		{
-			actor = 599012,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			dir = 1,
+			actor = 599012,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It's made of quality materials with slip-resistant treatment, so it's great to walk on.",
@@ -316,14 +316,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Oh?",
 			typewriter = {
@@ -351,14 +351,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "What I don't like? This is starting to sound like some kind of post-purchase survey...",
 			typewriter = {
@@ -424,14 +424,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The next one?",
 			typewriter = {
@@ -478,14 +478,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "But we have a cruise ship already.",
 			typewriter = {
@@ -551,11 +551,11 @@ return {
 			}
 		},
 		{
-			withoutActorName = true,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			spineOrderIndex = 1,
+			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 599012,
 			nameColor = "#A9F548FF",

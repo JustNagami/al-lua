@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Whence Flowers Bear No Fruit\n\n<size=45>2 Trailing the Mountains</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
-			say = "Nagato and her fleet left for the Solomon Islands on a sudden redeployment.",
 			bgm = "story-richang-light",
+			say = "Nagato and her fleet left for the Solomon Islands on a sudden redeployment.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "Right before that, though, Zuikaku paid a visit to Mutsu, and she suddenly \"fell ill.\"",
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "With the guardian fox's sister in need of a caretaker, Zuikaku was allowed to remain on the mainland.",
@@ -48,27 +48,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_509",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_509",
 			say = "Somewhere, in the Sakura Islands...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -102,12 +102,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Finally, I have the golden opportunity to properly investigate what they've been scheming!",
 			typewriter = {
 				speed = 0.05,
@@ -159,27 +159,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_520",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_520",
 			say = "Sakura Islands - Yakumoyama",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "Yakumoyama has long since been famous as a sightseeing area.",
@@ -198,8 +198,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "However, it has been fenced off ever since it was declared a holy site following the last Great War.",
@@ -209,8 +209,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "Zuikaku trailed Musashi and Mikasa along the mountain path as they passed several checkpoints along the way.",
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "Then, she could do little but watch as their figures faded into the distance.",
@@ -365,29 +365,29 @@ return {
 			}
 		},
 		{
-			actor = 307060,
-			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Shhh! Keep your voice down!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -424,10 +424,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why were you hiding in the bushes?",
 			typewriter = {
 				speed = 0.05,
@@ -435,12 +435,12 @@ return {
 			}
 		},
 		{
-			actor = 306040,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Did you find something fun back there?",
 			typewriter = {
 				speed = 0.05,
@@ -469,10 +469,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ooh! A fun mission! Tell me!",
 			typewriter = {
 				speed = 0.05,
@@ -498,29 +498,29 @@ return {
 			}
 		},
 		{
-			actor = 306040,
-			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ohh, I get it! You're here to do sightseeing around the mountain!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -557,10 +557,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Uh-huh! It does!",
 			typewriter = {
 				speed = 0.05,
@@ -607,12 +607,12 @@ return {
 			}
 		},
 		{
-			actor = 306040,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you wanna come with me, hide in the wagon. I'll bring you in in secret!",
 			typewriter = {
 				speed = 0.05,
@@ -625,12 +625,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You'll do that for me? Thanks so much!",
 			typewriter = {
 				speed = 0.05,
@@ -646,10 +646,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee! You're welcome!",
 			typewriter = {
 				speed = 0.05,
@@ -657,28 +657,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_531",
+			bgm = "map-longgong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Thanks to that slip of paper, trailing Mikasa and Musashi got much easier for Zuikaku.",
-			bgm = "map-longgong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -686,8 +686,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_531",
 			hidePaintObj = true,
 			say = "After she and Zuihou followed the mountain path to its end, they came across a modest yet majestic wooden building.",
@@ -713,10 +713,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_531",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I've gotta go see Shiranui now, so it's time for you to get off.",
 			typewriter = {
 				speed = 0.05,
@@ -737,27 +737,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_191",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_191",
 			say = "Following the path Zuihou pointed out, Zuikaku quickly found her way to the side of the building.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -843,12 +843,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ugh, I can't hear them... I wish I could sneak inside!",
 			typewriter = {
 				speed = 0.05,
@@ -861,29 +861,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't think I don't see you eavesdropping!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -891,8 +891,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "Without any warning, Zuikaku's eyes were covered by someone behind her.",
@@ -902,8 +902,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			hidePainting = true,
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -915,12 +915,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 307060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Zuihou! Cut it out!",
 			typewriter = {
 				speed = 0.05,
@@ -933,29 +933,29 @@ return {
 			}
 		},
 		{
-			actor = 306040,
-			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Chirp! You actually got it on the first try!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -963,12 +963,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Shhh! Be quiet! And don't freak me out like that...",
 			typewriter = {
 				speed = 0.05,
@@ -984,10 +984,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's okay! They can't hear us from the inside.",
 			typewriter = {
 				speed = 0.05,
@@ -1047,28 +1047,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_532",
+			bgm = "story-richang-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sometime later...",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1092,10 +1092,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_532",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I don't think it's THAT weird that she's here.",
 			typewriter = {
 				speed = 0.05,
@@ -1158,10 +1158,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_532",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Because Musashi and Mikasa wouldn't come all the way out here if she didn't.",
 			typewriter = {
 				speed = 0.05,
@@ -1211,10 +1211,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_532",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Shh! More wagons are coming!",
 			typewriter = {
 				speed = 0.05,
@@ -1222,8 +1222,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_532",
 			hidePaintObj = true,
 			say = "Zuihou signaled for Zuikaku to hide, then quickly ran off to talk to the driver at the head of the line.",
@@ -1233,8 +1233,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_532",
 			hidePaintObj = true,
 			say = "Zuikaku watched as the wagons drove by, and noticed the small flags flying above their headlights.",
@@ -1244,8 +1244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_532",
 			hidePaintObj = true,
 			say = "They were blue and featured a peculiar emblem – Tosa's emblem.",
@@ -1284,10 +1284,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_532",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mhm! This sure is a busy evening.",
 			typewriter = {
 				speed = 0.05,
@@ -1334,23 +1334,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-akagi-inside",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

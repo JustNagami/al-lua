@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DGIFTAVG22041",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTAVG22041",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			actorName = 20707,
-			side = 2,
 			wait = 1,
-			hidePaintObj = true,
-			nameColor = "#FFFFFF",
-			say = "Commander... All the cravings I have here are because of you.",
+			side = 2,
+			actorName = 20707,
 			voice = "event:/dorm/drom3d_implacable_gift_timeline01_voice1/drom3d_implacable_gift_timeline01_voice1",
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
+			say = "Commander... All the cravings I have here are because of you.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {

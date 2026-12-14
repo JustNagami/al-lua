@@ -1,7 +1,7 @@
 return {
 	{
-		type = 3,
-		name = "ISLAND1001020_1"
+		name = "ISLAND1001020_1",
+		type = 3
 	},
 	{
 		objId = 10020003,

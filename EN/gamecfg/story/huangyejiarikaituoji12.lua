@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_164",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I visit the pool and find Friedrich der Große in the midst of relaxation.",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,11 +36,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = "login",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "login",
 			say = "What a time for us to meet, my child. Could this be fate?",
 			typewriter = {
 				speed = 0.05,
@@ -51,11 +51,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Or did you come specifically to find me?",
 			typewriter = {
 				speed = 0.05,
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "Lying down on a pool air mattress, she languidly stirs the water with her fingers.",
@@ -87,12 +87,12 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Heehee. You do look rather tired. Come, rest.",
 			typewriter = {
 				speed = 0.05,
@@ -103,12 +103,12 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Your honesty is much appreciated, my child.",
 			typewriter = {
 				speed = 0.05,
@@ -119,12 +119,12 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = "touch",
+			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "touch",
 			say = "Come... for your reward, please.",
 			typewriter = {
 				speed = 0.05,
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 499022,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
 			dir = 1,
+			actor = 499022,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Eat cherries, have a drink, and relax.",
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "Red liquid ripples in her glass. On closer inspection, her golden eyes look a tiny bit hazy.",
@@ -196,11 +196,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Aww. Are you worried about me? Heehee...",
 			typewriter = {
 				speed = 0.05,
@@ -211,11 +211,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = "main1",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "main1",
 			say = "It's okay. I'm not drunk at all.",
 			typewriter = {
 				speed = 0.05,
@@ -226,11 +226,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Now, the fireworks have started. Come, my child, and watch by my side.",
 			typewriter = {
 				speed = 0.05,
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "I walk over to her as directed.",
@@ -252,11 +252,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "You're just standing... Are you anxious?",
 			typewriter = {
 				speed = 0.05,
@@ -267,11 +267,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Then have a drink. The alcohol by volume is low.",
 			typewriter = {
 				speed = 0.05,
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "Friedrich passes me a goblet. I can still see the outlines of her lips on it.",
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -315,12 +315,12 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "There are simpler ways to sate your desires, my child.",
 			typewriter = {
 				speed = 0.05,
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -343,12 +343,12 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Is someone feeling shy? Heehee.",
 			typewriter = {
 				speed = 0.05,
@@ -371,11 +371,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "The sunlight is dazzling today, and the wind and sand batter me so... My skin may just be sensitive from the weather here.",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "She sits up. The translucent black veil she's wearing gives a glimpse of her bare skin.",
@@ -397,11 +397,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "You're staring... Do you want another cherry?",
 			typewriter = {
 				speed = 0.05,
@@ -421,8 +421,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "Before I can answer, she feeds me a cherry.",
@@ -435,11 +435,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Sweet, isn't it?",
 			typewriter = {
 				speed = 0.05,
@@ -447,8 +447,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "I open my mouth and accept the refreshing sweetness.",
@@ -473,11 +473,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Heehee. Now that you're mentioning it, I do feel a little chilly.",
 			typewriter = {
 				speed = 0.05,
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "Instead of fixing her \"clothes,\" though, she pats the empty space next to her.",
@@ -499,11 +499,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Lie down with me. Share your warmth, my child.",
 			typewriter = {
 				speed = 0.05,
@@ -511,8 +511,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "Fireworks burst in the sky above, reflecting gloriously in the pool below.",
@@ -525,11 +525,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Now, my child, until this summer night's end...",
 			typewriter = {
 				speed = 0.05,
@@ -540,11 +540,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = "touch2",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "touch2",
 			say = "Indulge yourself in my arms...",
 			typewriter = {
 				speed = 0.05,

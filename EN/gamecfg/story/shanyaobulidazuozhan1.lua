@@ -8,8 +8,8 @@ return {
 			asideType = 1,
 			bgm = "login-20250401us",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -35,9 +35,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			rectMargin = {
@@ -54,19 +54,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_149",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_149",
 			say = "Once every 60 years, the Omni-Cube appears in the world, granting a single wish before vanishing again.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_149",
 			hidePaintObj = true,
 			say = "Whenever it arrives, the world's most powerful warriors vie for this supreme treasure fiercely.",
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_149",
 			hidePaintObj = true,
 			say = "Now, the Omni-Cube has appeared again.",
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_149",
 			hidePaintObj = true,
 			say = "After besting countless rivals, seven competitors have made it to destiny's final destination.",
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_149",
 			hidePaintObj = true,
 			say = "These competitors are...",
@@ -118,9 +118,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			rectMargin = {
@@ -130,8 +130,8 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -145,11 +145,11 @@ return {
 			}
 		},
 		{
-			actor = 100011,
-			side = 2,
 			bgName = "star_level_bg_149",
+			side = 2,
 			factiontag = "golden★purin",
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I have the golden spirit on my side and WILL get the Omni-Cube for the sake of world peace, purin!",
@@ -158,9 +158,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -168,9 +168,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			rectMargin = {
@@ -180,8 +180,8 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -195,11 +195,11 @@ return {
 			}
 		},
 		{
-			actor = 100002,
-			side = 2,
 			bgName = "star_level_bg_149",
+			side = 2,
 			factiontag = "magic★buli",
 			dir = 1,
+			actor = 100002,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I WILL get the Omni-Cube to protect love and uphold justice, buli!",
@@ -208,9 +208,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -218,9 +218,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			rectMargin = {
@@ -230,8 +230,8 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -245,11 +245,11 @@ return {
 			}
 		},
 		{
-			actor = 100020,
-			side = 2,
 			bgName = "star_level_bg_149",
+			side = 2,
 			factiontag = "super★burin",
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "What they said, bulin. I WILL get the Omni-Cube, bulin!",
@@ -258,9 +258,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -268,9 +268,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			rectMargin = {
@@ -280,8 +280,8 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -295,11 +295,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
-			side = 2,
 			bgName = "star_level_bg_149",
+			side = 2,
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I WILL get the Omni-Cube to become a true legend and prove myself worthy of my sword!",
@@ -308,9 +308,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -318,9 +318,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			rectMargin = {
@@ -330,8 +330,8 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -345,11 +345,11 @@ return {
 			}
 		},
 		{
-			actor = 403130,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_149",
-			factiontag = "iron★claw",
 			side = 2,
+			factiontag = "iron★claw",
+			bgName = "star_level_bg_149",
+			actor = 403130,
 			actorName = "Iron Claw Demon",
 			hidePaintObj = true,
 			say = "I WILL get the Omni-Cube to snatch up all the candy in the world!",
@@ -358,9 +358,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -368,9 +368,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			rectMargin = {
@@ -380,8 +380,8 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -395,11 +395,11 @@ return {
 			}
 		},
 		{
-			actor = 900480,
-			side = 2,
 			bgName = "star_level_bg_149",
+			side = 2,
 			factiontag = "the★contingency",
 			dir = 1,
+			actor = 900480,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "I WILL get the Omni-Cube to achieve a world ruled by AI!",
@@ -408,9 +408,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -418,9 +418,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			rectMargin = {
@@ -430,8 +430,8 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -445,11 +445,11 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_149",
-			factiontag = "demon★king",
 			side = 2,
+			factiontag = "demon★king",
+			bgName = "star_level_bg_149",
+			actor = 900233,
 			actorName = "Lord of Evil",
 			hidePaintObj = true,
 			say = "Mwahaha! I WILL get the Omni-Cube and conquer the world!",
@@ -458,9 +458,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			sequence = {
 				{
 					"Number 1: The Golden Bulin",
@@ -502,9 +502,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			rectMargin = {

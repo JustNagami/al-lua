@@ -17,12 +17,12 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299035,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Hee hee, do you like surprises like this?",
 			typewriter = {
 				speed = 0.05,
@@ -40,13 +40,13 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 299035,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Whoa, you look a little shook...",
 			typewriter = {
 				speed = 0.05,
@@ -54,13 +54,13 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 299035,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Seeing you all defenseless like that gets me a little frisky~♪",
 			typewriter = {
 				speed = 0.05,
@@ -68,13 +68,13 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 299035,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "I can keep going if you like it so much!",
 			typewriter = {
 				speed = 0.05,
@@ -82,13 +82,13 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 299035,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Though... I really wanna snuggle together right now♪",
 			typewriter = {
 				speed = 0.05,

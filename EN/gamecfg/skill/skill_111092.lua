@@ -1,13 +1,13 @@
 return {
 	uiEffect = "",
-	id = 111092,
 	cd = 0,
+	id = 111092,
 	desc = "",
 	effect_list = {
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
 			target_choise = {
 				"TargetAllHelp"
 			},

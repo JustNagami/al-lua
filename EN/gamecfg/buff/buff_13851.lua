@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "oxyMax",
-				number = 2
+				number = 2,
+				attr = "oxyMax"
 			}
 		}
 	},
@@ -26,8 +26,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 2
+					number = 2,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -40,8 +40,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 4
+					number = 4,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -54,8 +54,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 6
+					number = 6,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -68,8 +68,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 8
+					number = 8,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -82,8 +82,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 10
+					number = 10,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 12
+					number = 12,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -110,8 +110,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 14
+					number = 14,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -124,8 +124,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 16
+					number = 16,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -138,8 +138,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 18
+					number = 18,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -152,20 +152,20 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 20
+					number = 20,
+					attr = "oxyMax"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
-	color = "red",
+	id = 13851,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 13851,
+	color = "red",
 	icon = 13850,
 	last_effect = ""
 }

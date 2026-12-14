@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-shenguang-holy",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_hrr_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_hrr_2",
 			say = "Marco Polo's actions were swift and decisive.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_2",
 			hidePaintObj = true,
 			say = "Only five minutes after she'd leapt out of the cabin, the world began to change.",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_2",
 			hidePaintObj = true,
 			say = "Blinding light surged from the netherworld, creating a faint outline of the Apennine Peninsula.",
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_2",
 			hidePaintObj = true,
 			say = "I gaze at the light in the distance.",
@@ -94,27 +94,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_hrr_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_hrr_2",
 			say = "However, before I realize it, I'm engulfed as well.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -122,28 +122,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "battle-theemperoriv-question",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Amidst the boundless white, I make out three indistinct figures.",
-			bgm = "battle-theemperoriv-question",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -154,10 +154,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
+			nameColor = "#FEF15E",
 			actor = 900357,
 			actorName = "???",
-			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "▇▆▆▇▆▆▆▆▇",
 			typewriter = {
 				speed = 0.05,
@@ -168,10 +168,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_499",
-			actorName = "???",
+			nameColor = "#FEF15E",
 			dir = 1,
 			actor = 900335,
-			nameColor = "#FEF15E",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "▆▇▆▆▆▆▇▇▆",
 			typewriter = {
@@ -210,10 +210,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
+			nameColor = "#FEF15E",
 			actor = 900357,
 			actorName = "Arbiter: The Hierophant V",
-			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "▆▇▆▆▆▆▇▇▆▆▆",
 			typewriter = {
 				speed = 0.05,
@@ -224,10 +224,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FEF15E",
 			actor = 900335,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "▆▆▆▇▇▆▆▇▆▆▇▆▆▇▆",
 			typewriter = {
 				speed = 0.05,
@@ -343,28 +343,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-unknown-undefined",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I try to scrutinize the figure before me, but suddenly, there's a booming roar.",
-			bgm = "theme-unknown-undefined",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -372,56 +372,56 @@ return {
 			}
 		},
 		{
-			actor = 900530,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 900530,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It came from a bundle of light floating in midair.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 900530,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Radiance more dazzling than the sun overloaded my five senses, as if to prevent me from learning anything more.",
 			hideRecordIco = true,
+			actor = 900530,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Radiance more dazzling than the sun overloaded my five senses, as if to prevent me from learning anything more.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_aircraft_future",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The world shatters. I realize that I'm in the Tribunal's Hand again.",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -429,8 +429,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "Ever-intensifying light radiates from the peninsula, but no matter how I observe it, I can't get that mysterious vision to come back.",

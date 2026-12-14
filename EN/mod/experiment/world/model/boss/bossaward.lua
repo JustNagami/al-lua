@@ -2,11 +2,11 @@ local var_0_0 = class("BossAward", import("....BaseEntity"))
 
 var_0_0.Fields = {
 	bossId = "number",
-	config = "table",
+	duetime = "number",
 	rank = "number",
-	level = "number",
+	config = "table",
 	acceptTime = "number",
-	duetime = "number"
+	level = "number"
 }
 
 function var_0_0.Setup(arg_1_0, arg_1_1)

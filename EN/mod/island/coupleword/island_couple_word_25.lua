@@ -1,10 +1,10 @@
 return {
 	{
-		characterId = 30311,
-		say = "Commander, I found a stream that's perfect for fishing."
+		say = "Commander, I found a stream that's perfect for fishing.",
+		characterId = 30311
 	},
 	{
-		characterId = 30311,
-		say = "I've prepared all the fishing gear. Would you like to join me?"
+		say = "I've prepared all the fishing gear. Would you like to join me?",
+		characterId = 30311
 	}
 }

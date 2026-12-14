@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Port - Office.",
+			bgName = "bg_story_task_3",
 			bgm = "story-richang-light",
+			say = "Port - Office.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "We leave the terrace, but instead of going back to her room, she sits down on the sofa and starts writing in her diary.",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "I go back to work on my remaining documents. The silence of the office is only broken by the occasional page turning, or the scratching of a pen gliding on paper.",
@@ -108,10 +108,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This poem is still not done... And you're not leaving either.",
 			typewriter = {
 				speed = 0.05,
@@ -122,10 +122,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I ask for your permission to stay by your side until it's time to go.",
 			typewriter = {
 				speed = 0.05,
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "The night grows darker, and the light from the table lamp casts a gentle glow over the office. The sound of pens gliding is more marked as well.",
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "Once I'm done with the last document, my eyelids grow heavy. Before long, I drift away.",
@@ -157,18 +157,18 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			actor = 0,
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(It feels like... someone is taking the documents I fell asleep on from under me.)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -202,19 +202,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task_3",
 			say = "I wake up, no idea how long it's been. As I rise, a lovely fragrance drifts its way into my nose.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -253,10 +253,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, I didn't mean to disturb your sleep.",
 			typewriter = {
 				speed = 0.05,
@@ -282,10 +282,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I just... I was using your sleeping face as inspiration for a poem...",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Just like I draw from the moonlight and the sea breeze at times... I wanted to draw from this serene, fleeting moment.",
 			typewriter = {
 				speed = 0.05,
@@ -351,10 +351,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -380,10 +380,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The night grows late... It is a bit chilly here.",
 			typewriter = {
 				speed = 0.05,
@@ -409,10 +409,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...It seems like I can add greed to my list of sins.",
 			typewriter = {
 				speed = 0.05,
@@ -423,10 +423,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I know this moment is fleeting, but I wish for it to last longer.",
 			typewriter = {
 				speed = 0.05,
@@ -450,10 +450,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Commander?",
 			typewriter = {
 				speed = 0.05,
@@ -492,10 +492,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you say such things... This might be a very sinful night indeed, for us both.",
 			typewriter = {
 				speed = 0.05,
@@ -521,10 +521,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander... Let me draw inspiration from you... until... dawn breaks.",
 			typewriter = {
 				speed = 0.05,
@@ -545,36 +545,36 @@ return {
 			}
 		},
 		{
-			actor = 899020,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 899020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Champagne's breathing becomes calmer, and she drifts into a sweet sleep.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 899020,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "And I turn my attention to the paper in her hand.",
 			hideRecordIco = true,
+			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "And I turn my attention to the paper in her hand.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "On the back of it, there's but a single, finely written line.",
@@ -584,8 +584,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "\"The wind beckons... Now is the time for dreams.\"",

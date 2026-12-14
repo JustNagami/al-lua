@@ -1,8 +1,8 @@
 return {
-	id = 201104,
-	name = "2024天城航母活动 EX 一阶段转场",
 	cd = 0,
+	name = "2024天城航母活动 EX 一阶段转场",
 	painting = 0,
+	id = 201104,
 	effect_list = {
 		{
 			type = "BattleSkillEditCustomWarning",
@@ -22,8 +22,8 @@ return {
 				delay = 1,
 				effect = "shanshuo",
 				casterRelativeCorrdinate = {
-					hrz = 0,
-					vrt = -10
+					vrt = -10,
+					hrz = 0
 				}
 			}
 		}

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -20,9 +20,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			bgName = "bg_jufengv3_1",
 			bgm = "battle-nightmare-theme",
 			actor = 9600150,
 			nameColor = "#A9F548FF",
@@ -33,17 +33,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -66,11 +66,11 @@ return {
 			}
 		},
 		{
-			actor = 9600150,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Oh! Look! Land! There really are isles off in the distance!",
@@ -155,11 +155,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Oh, shut it. I've got a bloody billion chests. It'd be impossible to keep track of them all.",
@@ -169,11 +169,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "What matters is that these isles don't appear on any regular maps and that there's no sign of inhabitants.",
@@ -318,11 +318,11 @@ return {
 			}
 		},
 		{
-			actor = 9600160,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Or maybe \"the Treasure Isles\"? The map does claim that there are loads of buried treasure there, after all.",
@@ -347,11 +347,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "As captain of the Vengeful Queen, and based on the isles' proximity to Mar del Demonios, I hereby name them...",
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,
@@ -385,17 +385,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

@@ -6,10 +6,10 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
-				maxHPRatio = 0.2,
+				countType = 201559,
 				keep = true,
 				countTarget = 1,
-				countType = 201559
+				maxHPRatio = 0.2
 			}
 		},
 		{
@@ -26,9 +26,9 @@ return {
 	},
 	{},
 	{},
-	time = 0,
-	name = "2025约战联动 L4 BOSS 反击弹幕",
 	init_effect = "",
+	name = "2025约战联动 L4 BOSS 反击弹幕",
+	time = 0,
 	stack = 1,
 	id = 201559,
 	picture = "",

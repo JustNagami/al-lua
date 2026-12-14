@@ -13,9 +13,9 @@ return {
 			style = {
 				text = "Start by heading to the living area.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
@@ -36,9 +36,9 @@ return {
 			style = {
 				text = "Tap to head to the Island Planner.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 200,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}

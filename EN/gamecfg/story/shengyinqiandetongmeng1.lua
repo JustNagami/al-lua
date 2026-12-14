@@ -4,9 +4,9 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			bgm = "story-hrr",
 			sequence = {
 				{
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,
@@ -63,8 +63,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -72,19 +72,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_1104",
+			bgm = "theme-starsea-core",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Amidst the radiant light, all went silent.",
-			bgm = "theme-starsea-core",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					1,
 					0
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "Everything dissolved into a void, as if my very senses had been plucked out of me.",
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "I gaze into the pure white before me. It gazes back.",
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "After some unknown stretch of time, the world finally regains its color.",
@@ -146,8 +146,8 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_aircraft_future",
 			dir = 1,
+			bgName = "bg_aircraft_future",
 			bgm = "battle-shenguang-holy",
 			actor = 102160,
 			nameColor = "#A9F548FF",
@@ -158,17 +158,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "As my vision returns to me, I'm met with concerned looks from Memphis and Helena.",
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "I turn and look outside the window. Sunlight shines on the fields around us. Nothing seems unusual about the grass.",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "Except...",
@@ -280,9 +280,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Someone's been taking awfully good care of the lawn. The castle seems pretty well lived-in...",
 			typewriter = {
 				speed = 0.05,
@@ -299,10 +299,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's certainly one possibility.",
 			typewriter = {
 				speed = 0.05,
@@ -310,8 +310,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "Right on cue, Clemenceau's voice flows through the intercom by my seat.",
@@ -379,8 +379,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "A display suddenly descends from the ceiling, showing a structural diagram of the plane.",
@@ -393,10 +393,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now, let's begin.",
 			typewriter = {
 				speed = 0.05,
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "A rhythmic vibration radiates through the cabin, and the diagram onscreen begins to transform.",
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "All of the modules on the aircraft start to change, from the nose to the wings to the engine.",
@@ -426,8 +426,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "It's not like parts simply being rearranged either – certain modules disappear, while others materialize as if they had always been there.",
@@ -437,8 +437,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "The changes quickly become evident inside the cabin as well. The floors and walls re-form in real time, the interior becoming more and more spacious.",
@@ -448,8 +448,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "In only a matter of minutes, the comfortable cabin interior has completely transformed into a functional command center with panoramic visibility.",
@@ -459,8 +459,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "Indeed, the plane I had arrived in has now turned into a juggernaut of a mobile command center.",
@@ -544,10 +544,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Just as these sorts of airplanes cannot take off without a runway, you can consider it as an underlying principle of its \"concept.\"",
 			typewriter = {
 				speed = 0.05,
@@ -558,10 +558,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I must say though, seeing Queen Elizabeth's train did give me a flash of inspiration.",
 			typewriter = {
 				speed = 0.05,
@@ -599,8 +599,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "A hologram pops up from the central console. It seems Clemenceau can control it even from outside the plane.",
@@ -625,8 +625,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "A black region clearly incongruous with the surrounding greenery can be seen in the picture.",
@@ -636,8 +636,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "Its edges are artificial, like a swamp cut directly out of the earth.",
@@ -797,10 +797,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Though it's not out of the realm of possibility, it would be safer for me to handle it manually due to the severe lack of terrain data.",
 			typewriter = {
 				speed = 0.05,
@@ -826,10 +826,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now then, shall we depart?",
 			typewriter = {
 				speed = 0.05,

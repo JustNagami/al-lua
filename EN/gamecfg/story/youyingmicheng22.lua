@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			NextIcon = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "Amatsukaze and Javelin have been positioned to defend the Council of Eight together with its members. Meanwhile, Tiger and I rush to the upper floor's control room where the Research Tower's Reboot Device is located.",
+			NextIcon = 1,
 			bgm = "story-memory-grief",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Amatsukaze and Javelin have been positioned to defend the Council of Eight together with its members. Meanwhile, Tiger and I rush to the upper floor's control room where the Research Tower's Reboot Device is located.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -26,8 +26,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -43,9 +43,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Can you keep going?",
 			typewriter = {
@@ -57,10 +57,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course.",
 			typewriter = {
 				speed = 0.05,
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -85,9 +85,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Commander?",
 			typewriter = {
@@ -99,10 +99,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Just a little dizzy...",
 			typewriter = {
 				speed = 0.05,
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -139,9 +139,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Commander... You're regressing.",
 			typewriter = {
@@ -155,9 +155,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "It seems the effects become more potent with proximity to the core.",
 			typewriter = {
@@ -169,10 +169,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We're almost there. There's no time to lose.",
 			typewriter = {
 				speed = 0.05,
@@ -180,13 +180,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Poltergeist",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Yes, I'm right there with you.",
 			typewriter = {
@@ -195,28 +195,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Each step feels like climbing up a wall that drains more and more of my energy.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -224,8 +224,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -236,13 +236,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Poltergeist",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Commander, look. There's a lever next to the base of the device. Maybe that's the main switch.",
 			typewriter = {
@@ -254,10 +254,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We can operate it manually? Well, that's easier than expected.",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hngh!",
 			typewriter = {
 				speed = 0.05,
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -303,8 +303,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -351,8 +351,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -368,9 +368,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Don't listen to it.",
 			typewriter = {
@@ -384,9 +384,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Commander, you can't let it fool you.",
 			typewriter = {
@@ -395,13 +395,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Poltergeist",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "You can fight it. I know you can.",
 			typewriter = {
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -428,8 +428,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -440,8 +440,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -452,8 +452,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_youyingmicheng_cg4",
 			mode = 1,
+			bgName = "bg_youyingmicheng_cg4",
 			sequence = {
 				{
 					"",
@@ -461,17 +461,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -479,13 +479,13 @@ return {
 			}
 		},
 		{
-			actorName = "Tiger",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "Poltergeist",
 			dir = 1,
+			actorName = "Tiger",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "...It's okay.",
 			typewriter = {
@@ -494,13 +494,13 @@ return {
 			}
 		},
 		{
-			actorName = "Tiger",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "Poltergeist",
 			dir = 1,
+			actorName = "Tiger",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You've done everything you can, Commander.",
 			typewriter = {
@@ -509,13 +509,13 @@ return {
 			}
 		},
 		{
-			actorName = "Tiger",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "Poltergeist",
 			dir = 1,
+			actorName = "Tiger",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "This is not a problem you can solve on your own anymore.",
 			typewriter = {
@@ -524,13 +524,13 @@ return {
 			}
 		},
 		{
-			actorName = "Tiger",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "Poltergeist",
 			dir = 1,
+			actorName = "Tiger",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "but I know you're not the kind of person to simply stand down.",
 			typewriter = {
@@ -539,13 +539,13 @@ return {
 			}
 		},
 		{
-			actorName = "Tiger",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "Poltergeist",
 			dir = 1,
+			actorName = "Tiger",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "So let me help you.",
 			typewriter = {
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -569,10 +569,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Tiger, your body!",
 			typewriter = {
 				speed = 0.05,
@@ -580,13 +580,13 @@ return {
 			}
 		},
 		{
-			actorName = "Tiger",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "Poltergeist",
 			dir = 1,
+			actorName = "Tiger",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yes. Turning fully corporeal means certain death. Disappearance.",
 			typewriter = {
@@ -595,13 +595,13 @@ return {
 			}
 		},
 		{
-			actorName = "Tiger",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "Poltergeist",
 			dir = 1,
+			actorName = "Tiger",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "But this is no time to hesitate.",
 			typewriter = {
@@ -610,13 +610,13 @@ return {
 			}
 		},
 		{
-			actorName = "Tiger",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "Poltergeist",
 			dir = 1,
+			actorName = "Tiger",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "So don't look back now. Let me fight by your side.",
 			typewriter = {
@@ -625,8 +625,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -637,8 +637,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -649,8 +649,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_youyingmicheng_cg5",
 			mode = 1,
+			bgName = "bg_youyingmicheng_cg5",
 			sequence = {
 				{
 					"",
@@ -658,17 +658,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -676,8 +676,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -688,13 +688,13 @@ return {
 			}
 		},
 		{
-			actorName = "Tiger",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			factiontag = "Poltergeist",
 			dir = 1,
+			actorName = "Tiger",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We made it... Commander...",
 			typewriter = {
@@ -703,13 +703,13 @@ return {
 			}
 		},
 		{
-			actorName = "Tiger",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			factiontag = "Poltergeist",
 			dir = 1,
+			actorName = "Tiger",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ugh... This hurts more than I imagined it would...",
 			typewriter = {
@@ -718,13 +718,13 @@ return {
 			}
 		},
 		{
-			actorName = "Tiger",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			factiontag = "Poltergeist",
 			dir = 1,
+			actorName = "Tiger",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "But this pain... It's nothing compared to the alternative...",
 			typewriter = {
@@ -733,13 +733,13 @@ return {
 			}
 		},
 		{
-			actorName = "Tiger",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			factiontag = "Poltergeist",
 			dir = 1,
+			actorName = "Tiger",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Having been able to connect with you so deeply at this very moment...",
 			typewriter = {
@@ -748,13 +748,13 @@ return {
 			}
 		},
 		{
-			actorName = "Tiger",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			factiontag = "Poltergeist",
 			dir = 1,
+			actorName = "Tiger",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That feeling... It's more precious to me than life itself...",
 			typewriter = {
@@ -763,13 +763,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
-			hidePaintObj = true,
+			actorName = "Tiger",
 			dir = 1,
 			NextIcon = 1,
-			actorName = "Tiger",
+			hidePaintObj = true,
 			say = "This is it... The perfect resonance I sought this whole time...",
 			typewriter = {
 				speed = 0.05,

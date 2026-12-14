@@ -88,8 +88,8 @@ local var_0_3 = {
 	groupList = {
 		{
 			dropdown = false,
-			titleTxt = "indexsort_label",
 			titleENTxt = "indexsort_labeleng",
+			titleTxt = "indexsort_label",
 			tags = {
 				"labelIndex"
 			}

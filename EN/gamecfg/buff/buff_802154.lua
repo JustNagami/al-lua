@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "antiSubPower",
-				number = 100
+				number = 100,
+				attr = "antiSubPower"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 100
+					number = 100,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 200
+					number = 200,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 300
+					number = 300,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 400
+					number = 400,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 500
+					number = 500,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 600
+					number = 600,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 700
+					number = 700,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 800
+					number = 800,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 900
+					number = 900,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -156,20 +156,20 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 1000
+					number = 1000,
+					attr = "antiSubPower"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 5,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 802154,
 	picture = "",
 	desc = "先锋反潜提高",
 	stack = 1,
-	id = 802154,
+	color = "yellow",
 	icon = 802150,
 	last_effect = ""
 }

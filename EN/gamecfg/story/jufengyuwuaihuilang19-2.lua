@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			bgm = "theme-crownpolis",
 			say = "KABOOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "Our cannon fire dealt severe damage to the two serpents. Meanwhile, Ormrinn Langi's attacks failed to make a dent.",
 			typewriter = {
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "Ormrinn Langi orders her serpents to stop attacking and thinks the matter over. The others likewise cease attacking.",
 			typewriter = {
@@ -225,27 +225,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
-			say = "Suddenly, Selimiye's crystal ball flares brightly. Three rays of dazzling light pierce the sky in the distance.",
 			bgm = "theme-ganjisawai",
+			say = "Suddenly, Selimiye's crystal ball flares brightly. Three rays of dazzling light pierce the sky in the distance.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -267,8 +267,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "Starlight dispels the sea fog, and the observatory's island appears on the horizon again. The chasms beneath the water rear their ugly heads, as well.",
 			typewriter = {
@@ -277,9 +277,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
+			side = 2,
 			say = "However, before the suction can begin, golden curtains of light appear beneath the water's surface and seal off the chasms. The perilous waters instantly become calm.",
 			typewriter = {
 				speed = 0.05,
@@ -307,11 +307,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
-			say = "KABOOOOM!",
 			soundeffect = "event:/battle/boom2",
+			say = "KABOOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,8 +357,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			say = "A massive ship clad in bright light emerges from the depths and fires off a volley at the serpents.",
 			typewriter = {
@@ -386,8 +386,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			say = "That alone knocks them down into the water, creating tall waves as they fall.",
 			typewriter = {
@@ -414,11 +414,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_524",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "I'm sorry! It took a while to prepare, so our reinforcements were delayed!",
@@ -428,11 +428,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_524",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "O abominations of the deep, prepare to meet your end!",
@@ -456,8 +456,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			say = "Upon being faced with this eager new foe, Ormrinn Langi realizes her disadvantage and quickly dives into the water to flee.",
 			typewriter = {
@@ -499,8 +499,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

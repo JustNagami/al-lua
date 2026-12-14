@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Intoxicating Feelings\n\n<size=45>4 The Secret to Tenderness</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_506",
+			bgm = "story-richang-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Vineyard - Restaurant",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			dir = 1,
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "Dunkerque stands between light and shadow, seemingly enveloped in a mysterious aura.",
@@ -82,10 +82,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My inviting you today... wasn't just to get you out for a change of scenery.",
 			typewriter = {
 				speed = 0.05,
@@ -96,10 +96,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I've always thought of how I can make the perfect confection just for you.",
 			typewriter = {
 				speed = 0.05,
@@ -136,10 +136,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I want them all to suit you perfectly.",
 			typewriter = {
 				speed = 0.05,
@@ -163,10 +163,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "About every little thing today.",
 			typewriter = {
 				speed = 0.05,
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "She opens her notebook and shows me the contents.",
@@ -185,8 +185,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "Among her notes are a few well-drawn pastry designs.",
@@ -199,10 +199,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I drafted these before.",
 			typewriter = {
 				speed = 0.05,
@@ -213,10 +213,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But I plan to calibrate them based on today's inspiration and my notes on your preferences.",
 			typewriter = {
 				speed = 0.05,
@@ -224,8 +224,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "Alongside drawings of different desserts, the page is filled with countless little brainstormed ideas jotted in the margins.",
@@ -264,10 +264,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course, there's room to improve any of them.",
 			typewriter = {
 				speed = 0.05,
@@ -288,10 +288,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's up to you. Leave the thinking to the professionals, and all.",
 			typewriter = {
 				speed = 0.05,
@@ -299,13 +299,13 @@ return {
 			}
 		},
 		{
-			actor = 904010,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 904010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But if you have any ideas...",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you're baking them for me, then I should help out.",
 			typewriter = {
 				speed = 0.05,
@@ -372,8 +372,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "We sit at the table and adjust her recipes together, one by one.",
@@ -386,10 +386,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... The original idea was a white grape mousse mille-feuille.",
 			typewriter = {
 				speed = 0.05,
@@ -400,10 +400,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "With white grape jelly between layers of puff pastry and mousse...",
 			typewriter = {
 				speed = 0.05,
@@ -466,10 +466,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A greengage mousse cake... that could be the one.",
 			typewriter = {
 				speed = 0.05,
@@ -480,10 +480,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It would maintain the mouthfeel while also having a lighter flavor.",
 			typewriter = {
 				speed = 0.05,
@@ -507,10 +507,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And this one... I wanted to make rum baba that incorporates the mellow flavor of Cabernet.",
 			typewriter = {
 				speed = 0.05,
@@ -521,10 +521,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But now, I'm starting to think that a bolder combination is in order.",
 			typewriter = {
 				speed = 0.05,
@@ -548,10 +548,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "For example, sprinkling lightly roasted sea salt caramel crumble on a Cabernet jam tart.",
 			typewriter = {
 				speed = 0.05,
@@ -562,10 +562,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Adding some saltiness to the mellow, sweet flavor...",
 			typewriter = {
 				speed = 0.05,
@@ -602,10 +602,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "See? You do understand, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -613,8 +613,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "She scribbles a few more notes.",
@@ -624,8 +624,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "Her fingertips tremble a little... as if her excitement is uncontainable.",

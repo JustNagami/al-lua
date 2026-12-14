@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "theme-marcopolo",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After five rounds of revision, Marco Polo finally found herself satisfied.",
-			bgm = "theme-marcopolo",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -98,11 +98,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heheh... I plan to modify the Rite of the Final Judgment to yield new results!",
@@ -177,11 +177,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Republic of Florence",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "But to be honest... the God in this painting is strange. Like, really weird.",
@@ -206,11 +206,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I won't hide the truth from you. Andrea's talk of stories and cages? It's all true.",
@@ -280,11 +280,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "This very world is but another of their twisted test sites.",
@@ -309,11 +309,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "\"Cage\" is an apt descriptor for this world, really.",
@@ -353,11 +353,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Da Vinci realized it, too. Otherwise, you two wouldn't use \"brain power\" to describe the so-called power of faith. To be quite honest, I happen to like that phrase.",
@@ -412,11 +412,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "She panicked when she learned of my appearance, because she thought I would mobilize the divine army.",
@@ -441,11 +441,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Republic of Florence",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Umm... DO you want to fight, Your Grace?",
@@ -455,11 +455,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Absolutely not!",
@@ -579,11 +579,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heheh, I might've failed last time, but I am the kind of woman who knows how to learn from mistakes!",
@@ -638,11 +638,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It's a long story. I'll tell you another time.",
@@ -652,11 +652,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Republic of Florence",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Okay, what about the whole deceit thing? What are we doing?",
@@ -681,11 +681,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Republic of Florence",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Then let's get Carducci and the others involved! They won't say it out loud, but I know how they feel, so don't worry!",
@@ -710,11 +710,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Go back to them and tell them there was an issue with the Rite. Have them come to me.",

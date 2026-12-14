@@ -13,8 +13,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
 				number = 0.1,
+				attr = "cri",
 				index = {
 					1
 				}
@@ -26,8 +26,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				bulletRange = 95,
 				weaponRange = 95,
+				bulletRange = 95,
 				index = {
 					2
 				}
@@ -53,8 +53,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.1,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -66,8 +66,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 95,
 					weaponRange = 95,
+					bulletRange = 95,
 					index = {
 						2
 					}
@@ -94,8 +94,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.111,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -107,8 +107,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 95,
 					weaponRange = 95,
+					bulletRange = 95,
 					index = {
 						2
 					}
@@ -135,8 +135,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.122,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -148,8 +148,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 95,
 					weaponRange = 95,
+					bulletRange = 95,
 					index = {
 						2
 					}
@@ -176,8 +176,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.133,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -189,8 +189,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 95,
 					weaponRange = 95,
+					bulletRange = 95,
 					index = {
 						2
 					}
@@ -217,8 +217,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.144,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -230,8 +230,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 95,
 					weaponRange = 95,
+					bulletRange = 95,
 					index = {
 						2
 					}
@@ -258,8 +258,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.155,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -271,8 +271,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 95,
 					weaponRange = 95,
+					bulletRange = 95,
 					index = {
 						2
 					}
@@ -299,8 +299,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.166,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -312,8 +312,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 95,
 					weaponRange = 95,
+					bulletRange = 95,
 					index = {
 						2
 					}
@@ -340,8 +340,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.177,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -353,8 +353,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 95,
 					weaponRange = 95,
+					bulletRange = 95,
 					index = {
 						2
 					}
@@ -381,8 +381,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.188,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -394,8 +394,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 95,
 					weaponRange = 95,
+					bulletRange = 95,
 					index = {
 						2
 					}
@@ -422,8 +422,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.2,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -435,8 +435,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 95,
 					weaponRange = 95,
+					bulletRange = 95,
 					index = {
 						2
 					}
@@ -455,14 +455,14 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 151613,
+	time = 0,
 	picture = "",
 	desc = "主炮暴击，副炮射程强化，主炮装填缩短",
 	stack = 1,
-	id = 151613,
+	color = "red",
 	icon = 151610,
 	last_effect = ""
 }

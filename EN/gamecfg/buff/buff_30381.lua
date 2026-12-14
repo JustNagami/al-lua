@@ -20,8 +20,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30381,
+				target = "TargetSelf",
 				countType = 30380
 			}
 		}
@@ -32,12 +32,12 @@ return {
 	desc_get = "主炮每进行22次攻击，触发专属弹幕-朴茨茅斯冒险号I",
 	name = "专属弹幕-朴茨茅斯冒险号I",
 	init_effect = "",
+	id = 30381,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "主炮每进行22次攻击，触发专属弹幕-朴茨茅斯冒险号I",
 	stack = 1,
-	id = 30381,
+	color = "red",
 	icon = 30380,
 	last_effect = ""
 }

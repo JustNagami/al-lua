@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
-			say = "Tonight, the bar is dead silent. Only the space behind the counter is illuminated by a soft, amber glow.",
 			bgm = "doa-az-story-1",
+			say = "Tonight, the bar is dead silent. Only the space behind the counter is illuminated by a soft, amber glow.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,28 +27,28 @@ return {
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "I came here to order a drink from Shandy before bed, but when I arrive, I'm stunned by the sight of a bathtub behind the counter.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "Amidst the steam rising from it, Shandy languidly leans on the edge. Orange peels and rosemary leaves float in the water.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -57,9 +57,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_145",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_145",
 			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "Oh? Welcome, Commander... I was just wondering who my first customer of the night would be.",
@@ -68,17 +68,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -100,14 +100,14 @@ return {
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "She brushes her wet hair back and rests her arms on the edge of the tub. Water droplets trickle down her shoulders and drip into the tub.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -155,14 +155,14 @@ return {
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "Shandy's fingers stroke the surface of the water. Ripples catch the light, casting an uneven glow on her eyes.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -186,10 +186,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You mean... like that?",
 			typewriter = {
 				speed = 0.05,
@@ -258,10 +258,10 @@ return {
 			bgName = "star_level_bg_145",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Did you know I was coming?",
 			typewriter = {
 				speed = 0.05,
@@ -283,28 +283,28 @@ return {
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "The sound of ice falling into a glass echoes in the dark room. Shandy skillfully shakes the cocktail shaker, drawing a graceful arc with each motion.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "She then pours the cocktail into the chilled glass, before garnishing it with fresh mint and lime.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -344,10 +344,10 @@ return {
 			bgName = "star_level_bg_145",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Yeah. This one tastes even smoother than usual.",
 			typewriter = {
 				speed = 0.05,
@@ -369,14 +369,14 @@ return {
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "I slowly drain my drink. The cocktail's soothing warmth and the steam from the bathtub seem to melt together.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

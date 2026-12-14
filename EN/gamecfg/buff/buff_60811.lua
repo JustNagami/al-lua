@@ -1,12 +1,12 @@
 return {
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 60811,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60811,
+	color = "red",
 	icon = 60810,
 	last_effect = "",
 	blink = {
@@ -24,8 +24,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = 500
+				number = 500,
+				attr = "torpedoPower"
 			}
 		},
 		{
@@ -35,8 +35,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				skill_id = 60811,
-				time = 30
+				time = 30,
+				skill_id = 60811
 			}
 		}
 	}

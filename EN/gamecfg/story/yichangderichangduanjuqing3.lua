@@ -7,10 +7,10 @@ return {
 			expression = 2,
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
-			NextIcon = 1,
 			actor = 202381,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Commander, have you noticed my wings? I feel they're not shining as bright as they used to.",
 			typewriter = {
 				speed = 0.05,
@@ -21,10 +21,10 @@ return {
 			expression = 2,
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
-			NextIcon = 1,
 			actor = 202381,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Do you know why that might be?",
 			typewriter = {
 				speed = 0.05,
@@ -42,13 +42,13 @@ return {
 			}
 		},
 		{
-			actor = 202381,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 202381,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "I may not have been getting as much sleep as I should...",
 			typewriter = {
 				speed = 0.05,
@@ -56,13 +56,13 @@ return {
 			}
 		},
 		{
-			actor = 202381,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 202381,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "I guess even a star's brilliance fades when they're exhausted.",
 			typewriter = {
 				speed = 0.05,
@@ -72,11 +72,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 202381,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "So, to regain that luster... Commander, could you keep me company in getting some rest?",
 			typewriter = {
@@ -85,13 +85,13 @@ return {
 			}
 		},
 		{
-			actor = 202381,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 202381,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "I see...",
 			typewriter = {
 				speed = 0.05,
@@ -99,13 +99,13 @@ return {
 			}
 		},
 		{
-			actor = 202381,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 202381,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "I may be overthinking things.",
 			typewriter = {
 				speed = 0.05,

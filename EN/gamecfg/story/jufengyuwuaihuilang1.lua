@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgName = "star_level_bg_594",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_594",
 			spacing = 30,
 			bgm = "theme-amahara-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -34,10 +34,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "???",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Boundless, vast.",
 			typewriter = {
@@ -46,9 +46,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_594",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -64,13 +64,13 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "???",
 			side = 2,
+			bgName = "star_level_bg_594",
+			dir = 1,
+			actor = 9600170,
+			actorName = "???",
+			hidePaintObj = true,
 			say = "Truly boundless, immeasurably vast.",
 			typewriter = {
 				speed = 0.05,
@@ -78,13 +78,13 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "???",
 			side = 2,
+			bgName = "star_level_bg_594",
+			dir = 1,
+			actor = 9600170,
+			actorName = "???",
+			hidePaintObj = true,
 			say = "Gathering the strength of the Polises, waiting countless years...",
 			typewriter = {
 				speed = 0.05,
@@ -95,10 +95,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "???",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Watching stars upon the water, until finally...",
 			typewriter = {
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_594",
 			hidePaintObj = true,
 			say = "A blue-haired girl stopped amidst the white sand and gazed up at the starry sky, seemingly close enough to touch.",
@@ -118,13 +118,13 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_594",
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -144,22 +144,22 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "???",
 			side = 2,
+			bgName = "star_level_bg_594",
+			dir = 1,
+			actor = 9600170,
+			actorName = "???",
+			hidePaintObj = true,
 			say = "Watching... Guiding... All to glimpse the interstellar route...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -167,8 +167,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_594",
 			hidePaintObj = true,
 			say = "In the depths of the cosmos, something began to flicker amidst the stars.",
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
 			mode = 1,
+			bgName = "star_level_bg_594",
 			sequence = {
 				{
 					"",
@@ -197,10 +197,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "???",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Oh?",
 			typewriter = {
@@ -223,10 +223,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "???",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "A clue emerges... Observation time exceeding safe bounds by 30%. Recording...",
 			typewriter = {
@@ -235,13 +235,13 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_594",
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
 			mode = 1,
+			bgName = "star_level_bg_594",
 			sequence = {
 				{
 					"",
@@ -277,13 +277,13 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "???",
 			side = 2,
+			bgName = "star_level_bg_594",
+			dir = 1,
+			actor = 9600170,
+			actorName = "???",
+			hidePaintObj = true,
 			say = "...A voice?",
 			typewriter = {
 				speed = 0.05,
@@ -297,13 +297,13 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "???",
 			side = 2,
+			bgName = "star_level_bg_594",
+			dir = 1,
+			actor = 9600170,
+			actorName = "???",
+			hidePaintObj = true,
 			say = "The tri-layer soundproofing array is functioning normally... Likewise for the central insulator.",
 			typewriter = {
 				speed = 0.05,
@@ -314,10 +314,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "???",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "But this voice is getting through my observation!",
 			typewriter = {
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_594",
 			hidePaintObj = true,
 			say = "Darkness poured down from the stars, polluting the sea and soiling the white sands.",
@@ -345,10 +345,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "???",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "With such contamination, the guidance should be terminated...",
 			typewriter = {
@@ -360,10 +360,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "???",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "But there's no time left to wait for another chance.",
 			typewriter = {
@@ -372,8 +372,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_594",
 			hidePaintObj = true,
 			say = "Merkuriy steeled herself and faced the encroaching darkness head-on.",
@@ -386,10 +386,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "???",
+			nameColor = "#FEF15E",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#FEF15E",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "I am Merkuriy, your interstellar guide. What can I do for you?",
 			typewriter = {

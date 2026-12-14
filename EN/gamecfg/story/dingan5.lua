@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"A Disastrous Investment\n\n<size=45>The Big Loss Plan 2.0</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_704",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Port - Alleyway",
+			bgName = "star_level_bg_704",
 			bgm = "story-richang-8",
+			say = "Port - Alleyway",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "Ting An walks to the side and pushes open an old, wooden door.",
@@ -62,10 +62,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But of course. Welcome to our new shop – a secondhand shop that's REALLY guaranteed to lose money!",
 			typewriter = {
 				speed = 0.05,
@@ -89,10 +89,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's not all. This time, I'm going for an even more direct route to failure: buy high, sell low!",
 			typewriter = {
 				speed = 0.05,
@@ -129,10 +129,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As partners, let us launch the grand opening of our secondhand shop!",
 			typewriter = {
 				speed = 0.05,
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "Without waiting for my response, she covers my eyes with her hand. Deprived of my sight, the mixture of her scent and that of the old, wooden building becomes even clearer.",
@@ -163,8 +163,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -174,11 +174,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 519010,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 519010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now, Commander, have faith in me.",
 			typewriter = {
 				speed = 0.05,
@@ -188,11 +188,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 519010,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 519010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll guide you to each item in our collection and place your hand on it. Tell me how much you think it's worth, based purely on what you feel.",
 			typewriter = {
 				speed = 0.05,
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "Taking my hand, she leads me forward. The first thing I touch is some kind of cold, metal object with intricate carvings.",
@@ -239,11 +239,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 519010,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 519010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This is a Rococo-style silver case, and it was very expensive. What do you think it should be priced at?",
 			typewriter = {
 				speed = 0.05,
@@ -266,11 +266,11 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 519010,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 519010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh? You'd put it that low?",
 			typewriter = {
 				speed = 0.05,
@@ -293,11 +293,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 519010,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 519010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sigh*... If you say so, then I'll put this at a 90%-off clearance price.",
 			typewriter = {
 				speed = 0.05,
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "With that, Ting An guides me to another item. This one is warm, smooth, and has elegant curves.",
@@ -318,11 +318,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 519010,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 519010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What of this one? Its surface is very smooth, right? Touch it.",
 			typewriter = {
 				speed = 0.05,
@@ -371,11 +371,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 519010,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 519010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Urk... I will leave that up to you. Our goal is to lose money, after all.",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "The darkness sharpens my senses. Her hand hesitates for a moment, and she seems to close the distance between us just a little.",
@@ -396,11 +396,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 519010,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 519010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The next item... may require more careful evaluation.",
 			typewriter = {
 				speed = 0.05,
@@ -408,8 +408,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "Instead of putting my hand directly on the object, she gently lifts and opens my hand.",
@@ -419,8 +419,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "Then, she places her hand in mine. Her fingers are slightly chilly, but her palm is warm.",
@@ -432,11 +432,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 519010,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 519010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What do you think? Would you like to... hold onto it forever?",
 			typewriter = {
 				speed = 0.05,
@@ -444,8 +444,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "Her question is direct – perhaps even challenging in its seriousness. As if she's waiting for a real appraisal.",
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "I give her a firm answer. She pauses for a moment, then gently removes the hand covering my eyes.",
@@ -479,19 +479,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_704",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_704",
 			say = "When I open them, she's standing in front of me with flushed cheeks.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -502,10 +502,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahem... There are other items that need your appraisal. We'd best get back to work.",
 			typewriter = {
 				speed = 0.05,
@@ -516,10 +516,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This time, I just know we'll succeed at failing!",
 			typewriter = {
 				speed = 0.05,
@@ -527,8 +527,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "She picks up her ledger and puts pen to paper. Never once does she let go of my hand after that.",

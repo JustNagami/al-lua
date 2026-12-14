@@ -9,10 +9,10 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillFire",
-			casterAniEffect = "",
-			target_choise = "TargetNil",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillFire",
+			target_choise = "TargetNil",
 			arg_list = {
 				weapon_id = 170241,
 				emitter = "BattleBulletEmitter"
@@ -22,10 +22,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 170241,
 					emitter = "BattleBulletEmitter"
@@ -36,8 +36,8 @@ return {
 	uiEffect = "",
 	name = "逐光之焰-基洛夫M",
 	cd = 0,
-	painting = 1,
-	id = 801051,
 	picture = "0",
-	desc = "逐光之焰-基洛夫M"
+	desc = "逐光之焰-基洛夫M",
+	painting = 1,
+	id = 801051
 }

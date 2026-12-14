@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "2026风帆四期 剧情战 我方支援蛋船",
 	cd = 0,
-	painting = 0,
-	id = 201951,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = 0,
+	id = 201951,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -83,10 +83,10 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 1.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 1.5,
 							setAI = 20006
 						},
 						{
@@ -117,10 +117,10 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 1.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 1.5,
 							setAI = 20006
 						},
 						{
@@ -151,10 +151,10 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 1.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 1.5,
 							setAI = 20006
 						},
 						{
@@ -185,10 +185,10 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 1.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 1.5,
 							setAI = 20006
 						},
 						{

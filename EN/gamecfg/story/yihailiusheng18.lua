@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-helena",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -25,20 +25,20 @@ return {
 			}
 		},
 		{
-			actor = 9702010,
-			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 9702010,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I've used my SG to take control of the Tower.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -62,10 +62,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "First, we mastered the means of controlling the resculpting process.",
 			typewriter = {
 				speed = 0.05,
@@ -89,10 +89,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Meanwhile, I mined the Tower for useful intelligence and simulated every possible future.",
 			typewriter = {
 				speed = 0.05,
@@ -129,10 +129,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I became certain that you were the you I remembered...",
 			typewriter = {
 				speed = 0.05,
@@ -156,10 +156,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Of course, you know all about what happened after that.",
 			typewriter = {
 				speed = 0.05,
@@ -196,10 +196,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "All until that recent mishap...",
 			typewriter = {
 				speed = 0.05,
@@ -210,10 +210,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "...When you perceived the cage prematurely and broke through it.",
 			typewriter = {
 				speed = 0.05,
@@ -237,10 +237,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "But that doesn't change the fact that we came this far together.",
 			typewriter = {
 				speed = 0.05,

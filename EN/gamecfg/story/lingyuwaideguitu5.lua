@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Return From the Beyond\n\n<size=45>5 The Third Strike</size>",
@@ -17,10 +17,10 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
+			blackBg = true,
 			mode = 1,
 			asideType = 3,
-			blackBg = true,
+			bgmDelay = 2,
 			bgm = "battle-eagleunion",
 			sequence = {
 				{
@@ -47,21 +47,21 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Onboard Broadcast System",
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "BWEEE! BWEEE!",
 			soundeffect = "event:/ui/jingbaodi",
+			say = "BWEEE! BWEEE!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "The wail of a siren wakes me from my slumber.",
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -129,10 +129,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "According to our META allies, they look like the corruption-born entities we encountered in the world segment.",
 			typewriter = {
 				speed = 0.05,
@@ -158,10 +158,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whatever the case, Akagi and Observer are working to shake them off.",
 			typewriter = {
 				speed = 0.05,
@@ -172,10 +172,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As for everyone else–",
 			typewriter = {
 				speed = 0.05,
@@ -183,12 +183,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_task",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -293,26 +293,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(First a surge, now an ambush... This place is becoming more and more dangerous.)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -333,13 +333,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Strange Sound",
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "SHUFFLE...",
 			soundeffect = "event:/ui/xipai",
+			say = "SHUFFLE...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -372,27 +372,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			blackBg = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Darkness swallows my mind in the blink of an eye.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -406,12 +406,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			say = "KABOOOM!",
-			hidePaintObj = true,
+			side = 2,
 			blackBg = true,
 			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -470,28 +470,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
+			bgm = "story-antix-past",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "In the darkness, strands of light take form one after the next.",
-			bgm = "story-antix-past",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -499,8 +499,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "Their radiance is like auroras – like galaxies – like bright lanes in the sea.",
@@ -510,8 +510,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "Massive warships line up within the light, advancing bravely as a torrent of steel.",
@@ -547,8 +547,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "Their opponents are distorted and warped like monsters from a nightmare, with white exteriors like fresh snow.",
@@ -558,8 +558,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "Brandishing innumerable feelers and claws, they halt the line of warships, slowly but surely diminishing their numbers.",
@@ -684,8 +684,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "The holograms of the Moon and the Empress disappear.",
@@ -721,8 +721,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			shakeTime = 3,
@@ -736,10 +736,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			actor = 0,
 			nameColor = "#A9F548FF",
 			shakeTime = 3,
-			actor = 0,
+			hidePaintObj = true,
 			say = "(What now?!)",
 			typewriter = {
 				speed = 0.05,
@@ -747,8 +747,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			shakeTime = 3,
@@ -759,28 +759,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_1104",
+			side = 2,
+			bgm = "beverly_short_inst",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Then, once again, the trembling slows down and weakens before stopping altogether.",
-			bgm = "beverly_short_inst",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -794,8 +794,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "It's almost like someone anticipated this happening and prepared a countermeasure.",
@@ -805,8 +805,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "Back at the sea of blue flowers, the silver-haired woman shows herself again.",
@@ -855,8 +855,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "The white light blots out the flowers and the woman, heedless of my cries.",
@@ -866,28 +866,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When my vision returns to me, I'm back in the break room again.",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -911,10 +911,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "That's the first thing you ask after fainting?",
 			typewriter = {
 				speed = 0.05,
@@ -925,10 +925,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Well, good news. You got away safely.",
 			typewriter = {
 				speed = 0.05,
@@ -939,10 +939,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "I'm more worried about you, though. This is the third time it's happened now, no?",
 			typewriter = {
 				speed = 0.05,
@@ -1005,10 +1005,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Something else must be causing it, then. Something within Naraka itself that we don't know about.",
 			typewriter = {
 				speed = 0.05,
@@ -1019,10 +1019,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Helena said she'll take care of it, but we'll have to wait and see.",
 			typewriter = {
 				speed = 0.05,
@@ -1043,28 +1043,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_593",
+			bgm = "beverly_short_inst",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "At the same time, in a special space...",
-			bgm = "beverly_short_inst",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1075,10 +1075,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "That's three times now... Thank goodness you're here.",
 			typewriter = {
 				speed = 0.05,
@@ -1089,10 +1089,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Helena, the anomalies inside Naraka aren't natural. Someone is deliberately causing them.",
 			typewriter = {
 				speed = 0.05,
@@ -1103,10 +1103,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "They're trying to destabilize your escape route.",
 			typewriter = {
 				speed = 0.05,
@@ -1117,10 +1117,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Who's doing it?",
 			typewriter = {
 				speed = 0.05,
@@ -1131,10 +1131,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "I don't know.",
 			typewriter = {
 				speed = 0.05,
@@ -1145,10 +1145,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "My only guess is that it may be the same person who caused you trouble in the Martyrium.",
 			typewriter = {
 				speed = 0.05,
@@ -1159,10 +1159,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "The same person?",
 			typewriter = {
 				speed = 0.05,
@@ -1173,10 +1173,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "No, that can't be. The data the Tower's collected is completely different. The intensity and the energy waves are nothing like it, either. There's no way they come from the same source.",
 			typewriter = {
 				speed = 0.05,
@@ -1187,10 +1187,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "That doesn't mean much. The data you get from Naraka is different every time.",
 			typewriter = {
 				speed = 0.05,
@@ -1201,10 +1201,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Yes, and that's why I thought the anomalies were sporadic. They...",
 			typewriter = {
 				speed = 0.05,
@@ -1215,10 +1215,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -1229,10 +1229,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Are you suggesting our enemy has mastered multiple methods of offense and they're stronger than us?",
 			typewriter = {
 				speed = 0.05,
@@ -1256,10 +1256,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "...Whatever the case, this route is too dangerous.",
 			typewriter = {
 				speed = 0.05,
@@ -1270,10 +1270,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Luckily, Shinano's talisman links her to the Watatsumi. We can use her as the key to open the locked passage.",
 			typewriter = {
 				speed = 0.05,
@@ -1284,10 +1284,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "No! Many people will die if you do that! Not just recreations from the world segment, but real people!",
 			typewriter = {
 				speed = 0.05,
@@ -1298,10 +1298,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "So what if they die?",
 			typewriter = {
 				speed = 0.05,
@@ -1312,10 +1312,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "The Commander will never forgive you for it.",
 			typewriter = {
 				speed = 0.05,
@@ -1326,10 +1326,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -1340,10 +1340,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "The Commander doesn't have to know.",
 			typewriter = {
 				speed = 0.05,
@@ -1354,10 +1354,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "I'll personally tell the Commander if you do it.",
 			typewriter = {
 				speed = 0.05,
@@ -1368,10 +1368,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "What do you want me to do, then? Just take the risk?!",
 			typewriter = {
 				speed = 0.05,
@@ -1382,10 +1382,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Nothing is without risk. There will always be things you can't control.",
 			typewriter = {
 				speed = 0.05,
@@ -1396,10 +1396,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I don't WANT things to be out of my control.",
 			typewriter = {
 				speed = 0.05,
@@ -1423,10 +1423,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "...Hold on to this for me.",
 			typewriter = {
 				speed = 0.05,
@@ -1437,10 +1437,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "What are you doing?",
 			typewriter = {
 				speed = 0.05,
@@ -1451,10 +1451,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_593",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Concentrating fully on navigation. I'm getting us out of here immediately!",
 			typewriter = {
 				speed = 0.05,

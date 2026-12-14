@@ -29,10 +29,10 @@ pg.base.island_dress_colordiff_template = {}
 
 ;(function()
 	pg.base.island_dress_colordiff_template[104000101] = {
-		color_icon = "color_104000101",
 		related_dress = 0,
 		model = "island/character/9001/prefab/9001_02_hair_component_desc_ext_mat_0",
 		id = 104000101,
+		color_icon = "color_104000101",
 		belongto_dress = 1040001,
 		cost = {
 			{
@@ -42,10 +42,10 @@ pg.base.island_dress_colordiff_template = {}
 		}
 	}
 	pg.base.island_dress_colordiff_template[104000102] = {
-		color_icon = "color_104000102",
 		related_dress = 0,
 		model = "island/character/9001/prefab/9001_02_hair_component_desc_ext_mat_1",
 		id = 104000102,
+		color_icon = "color_104000102",
 		belongto_dress = 1040001,
 		cost = {
 			{
@@ -55,10 +55,10 @@ pg.base.island_dress_colordiff_template = {}
 		}
 	}
 	pg.base.island_dress_colordiff_template[104000201] = {
-		color_icon = "color_104000101",
 		related_dress = 0,
 		model = "island/character/9001/prefab/9001_01_hair_component_desc_ext_mat_0",
 		id = 104000201,
+		color_icon = "color_104000101",
 		belongto_dress = 1040002,
 		cost = {
 			{
@@ -68,10 +68,10 @@ pg.base.island_dress_colordiff_template = {}
 		}
 	}
 	pg.base.island_dress_colordiff_template[104000202] = {
-		color_icon = "color_104000102",
 		related_dress = 0,
 		model = "island/character/9001/prefab/9001_01_hair_component_desc_ext_mat_1",
 		id = 104000202,
+		color_icon = "color_104000102",
 		belongto_dress = 1040002,
 		cost = {
 			{
@@ -81,10 +81,10 @@ pg.base.island_dress_colordiff_template = {}
 		}
 	}
 	pg.base.island_dress_colordiff_template[104000301] = {
-		color_icon = "color_104000101",
 		related_dress = 0,
 		model = "island/character/9001/prefab/9001_00_hair_component_desc_ext_mat_0",
 		id = 104000301,
+		color_icon = "color_104000101",
 		belongto_dress = 1040003,
 		cost = {
 			{
@@ -94,10 +94,10 @@ pg.base.island_dress_colordiff_template = {}
 		}
 	}
 	pg.base.island_dress_colordiff_template[104000302] = {
-		color_icon = "color_104000102",
 		related_dress = 0,
 		model = "island/character/9001/prefab/9001_00_hair_component_desc_ext_mat_1",
 		id = 104000302,
+		color_icon = "color_104000102",
 		belongto_dress = 1040003,
 		cost = {
 			{

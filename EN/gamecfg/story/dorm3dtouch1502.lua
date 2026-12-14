@@ -2,16 +2,16 @@ return {
 	hideRecord = true,
 	dialogbox = 2,
 	mode = 2,
-	alpha = 0,
 	id = "DORM3DTOUCH1502",
+	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 20220,
-			say = "Now just to move my body, like so... Mmgh.",
 			voice = "event:/dorm/Tianlangxing_dorm3d_tone/touch08",
+			actorName = 20220,
+			nameColor = "#FFFFFF",
+			say = "Now just to move my body, like so... Mmgh.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

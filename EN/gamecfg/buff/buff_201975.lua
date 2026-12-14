@@ -1,7 +1,7 @@
 return {
-	time = 10,
-	name = "2026信标BOSS 可怖meta 咏唱成功（最后一次）",
 	init_effect = "",
+	name = "2026信标BOSS 可怖meta 咏唱成功（最后一次）",
+	time = 10,
 	stack = 1,
 	id = 201975,
 	picture = "",

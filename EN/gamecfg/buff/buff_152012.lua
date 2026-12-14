@@ -60,12 +60,12 @@ return {
 	desc_get = "",
 	name = "内置CD+最大触发次数处理",
 	init_effect = "",
+	id = 152012,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 5,
-	id = 152012,
+	color = "red",
 	icon = 152012,
 	last_effect = ""
 }

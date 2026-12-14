@@ -123,381 +123,381 @@ pg.base.child2_memory = {}
 
 ;(function()
 	pg.base.child2_memory[101] = {
-		desc = "Nice to Meet You?",
+		lua = "LINGYANGZHEYANGCHENGJIHUA3",
 		character = 1,
 		id = 101,
 		pic = "bg_project_oceana_cg1",
-		lua = "LINGYANGZHEYANGCHENGJIHUA3"
+		desc = "Nice to Meet You?"
 	}
 	pg.base.child2_memory[102] = {
-		desc = "Her Other Side",
+		lua = "LINGYANGZHEYANGCHENGJIHUA6",
 		character = 1,
 		id = 102,
 		pic = "bg_project_oceana_cg2",
-		lua = "LINGYANGZHEYANGCHENGJIHUA6"
+		desc = "Her Other Side"
 	}
 	pg.base.child2_memory[103] = {
-		desc = "New Hobby? 1",
+		lua = "LINGYANGZHEYANGCHENGJIHUA8",
 		character = 1,
 		id = 103,
 		pic = "bg_project_oceana_cg3",
-		lua = "LINGYANGZHEYANGCHENGJIHUA8"
+		desc = "New Hobby? 1"
 	}
 	pg.base.child2_memory[104] = {
-		desc = "New Hobby? 2",
+		lua = "LINGYANGZHEYANGCHENGJIHUA9",
 		character = 1,
 		id = 104,
 		pic = "bg_project_oceana_cg4",
-		lua = "LINGYANGZHEYANGCHENGJIHUA9"
+		desc = "New Hobby? 2"
 	}
 	pg.base.child2_memory[105] = {
-		desc = "Outdoor Activities 1",
+		lua = "LINGYANGZHEYANGCHENGJIHUA10",
 		character = 1,
 		id = 105,
 		pic = "bg_project_oceana_cg5",
-		lua = "LINGYANGZHEYANGCHENGJIHUA10"
+		desc = "Outdoor Activities 1"
 	}
 	pg.base.child2_memory[106] = {
-		desc = "Outdoor Activities 2",
+		lua = "LINGYANGZHEYANGCHENGJIHUA11",
 		character = 1,
 		id = 106,
 		pic = "bg_project_oceana_cg6",
-		lua = "LINGYANGZHEYANGCHENGJIHUA11"
+		desc = "Outdoor Activities 2"
 	}
 	pg.base.child2_memory[107] = {
-		desc = "Extracurricular Activities? 1",
+		lua = "LINGYANGZHEYANGCHENGJIHUA12",
 		character = 1,
 		id = 107,
 		pic = "bg_project_oceana_cg7",
-		lua = "LINGYANGZHEYANGCHENGJIHUA12"
+		desc = "Extracurricular Activities? 1"
 	}
 	pg.base.child2_memory[108] = {
-		desc = "Extracurricular Activities? 2",
+		lua = "LINGYANGZHEYANGCHENGJIHUA13",
 		character = 1,
 		id = 108,
 		pic = "bg_project_oceana_cg7",
-		lua = "LINGYANGZHEYANGCHENGJIHUA13"
+		desc = "Extracurricular Activities? 2"
 	}
 	pg.base.child2_memory[109] = {
-		desc = "Time for Ourselves 1",
+		lua = "LINGYANGZHEYANGCHENGJIHUA14",
 		character = 1,
 		id = 109,
 		pic = "bg_project_oceana_cg8",
-		lua = "LINGYANGZHEYANGCHENGJIHUA14"
+		desc = "Time for Ourselves 1"
 	}
 	pg.base.child2_memory[110] = {
-		desc = "Time for Ourselves 2",
+		lua = "LINGYANGZHEYANGCHENGJIHUA15",
 		character = 1,
 		id = 110,
 		pic = "bg_project_oceana_cg9",
-		lua = "LINGYANGZHEYANGCHENGJIHUA15"
+		desc = "Time for Ourselves 2"
 	}
 	pg.base.child2_memory[111] = {
-		desc = "Master of Balance",
+		lua = "LINGYANGZHEYANGCHENGJIHUA16",
 		character = 1,
 		id = 111,
 		pic = "bg_project_oceana_cg10",
-		lua = "LINGYANGZHEYANGCHENGJIHUA16"
+		desc = "Master of Balance"
 	}
 	pg.base.child2_memory[112] = {
-		desc = "Fixing the Old",
+		lua = "LINGYANGZHEYANGCHENGJIHUA17",
 		character = 1,
 		id = 112,
 		pic = "bg_project_oceana_cg11",
-		lua = "LINGYANGZHEYANGCHENGJIHUA17"
+		desc = "Fixing the Old"
 	}
 	pg.base.child2_memory[113] = {
-		desc = "Tennis Showdown",
+		lua = "LINGYANGZHEYANGCHENGJIHUA18",
 		character = 1,
 		id = 113,
 		pic = "bg_project_oceana_cg12",
-		lua = "LINGYANGZHEYANGCHENGJIHUA18"
+		desc = "Tennis Showdown"
 	}
 	pg.base.child2_memory[114] = {
-		desc = "Girly Things?",
+		lua = "LINGYANGZHEYANGCHENGJIHUA19",
 		character = 1,
 		id = 114,
 		pic = "bg_project_oceana_cg13",
-		lua = "LINGYANGZHEYANGCHENGJIHUA19"
+		desc = "Girly Things?"
 	}
 	pg.base.child2_memory[115] = {
-		desc = "Planning for the Future 1",
+		lua = "LINGYANGZHEYANGCHENGJIHUA20",
 		character = 1,
 		id = 115,
 		pic = "bg_project_oceana_cg14",
-		lua = "LINGYANGZHEYANGCHENGJIHUA20"
+		desc = "Planning for the Future 1"
 	}
 	pg.base.child2_memory[116] = {
-		desc = "Planning for the Future 2",
+		lua = "LINGYANGZHEYANGCHENGJIHUA21",
 		character = 1,
 		id = 116,
 		pic = "bg_project_oceana_cg14",
-		lua = "LINGYANGZHEYANGCHENGJIHUA21"
+		desc = "Planning for the Future 2"
 	}
 	pg.base.child2_memory[117] = {
-		desc = "New Beginnings",
+		lua = "LINGYANGZHEYANGCHENGJIHUA22",
 		character = 1,
 		id = 117,
 		pic = "bg_project_oceana_cg15",
-		lua = "LINGYANGZHEYANGCHENGJIHUA22"
+		desc = "New Beginnings"
 	}
 	pg.base.child2_memory[118] = {
-		desc = "The Drink Dispute",
+		lua = "LINGYANGZHEYANGCHENGJIHUA23",
 		character = 1,
 		id = 118,
 		pic = "bg_project_oceana_cg16",
-		lua = "LINGYANGZHEYANGCHENGJIHUA23"
+		desc = "The Drink Dispute"
 	}
 	pg.base.child2_memory[119] = {
-		desc = "Flash of Inspiration",
+		lua = "LINGYANGZHEYANGCHENGJIHUA24",
 		character = 1,
 		id = 119,
 		pic = "bg_project_oceana_cg17",
-		lua = "LINGYANGZHEYANGCHENGJIHUA24"
+		desc = "Flash of Inspiration"
 	}
 	pg.base.child2_memory[120] = {
-		desc = "Secret Recipe",
+		lua = "LINGYANGZHEYANGCHENGJIHUA25",
 		character = 1,
 		id = 120,
 		pic = "bg_project_oceana_cg18",
-		lua = "LINGYANGZHEYANGCHENGJIHUA25"
+		desc = "Secret Recipe"
 	}
 	pg.base.child2_memory[121] = {
-		desc = "Our Day-to-Day Life",
+		lua = "LINGYANGZHEYANGCHENGJIHUA26",
 		character = 1,
 		id = 121,
 		pic = "bg_project_oceana_cg19",
-		lua = "LINGYANGZHEYANGCHENGJIHUA26"
+		desc = "Our Day-to-Day Life"
 	}
 	pg.base.child2_memory[122] = {
-		desc = "Late-Night Endeavor",
+		lua = "LINGYANGZHEYANGCHENGJIHUA27",
 		character = 1,
 		id = 122,
 		pic = "bg_project_oceana_cg20",
-		lua = "LINGYANGZHEYANGCHENGJIHUA27"
+		desc = "Late-Night Endeavor"
 	}
 	pg.base.child2_memory[123] = {
-		desc = "Hard Worker",
+		lua = "LINGYANGZHEYANGCHENGJIHUA28",
 		character = 1,
 		id = 123,
 		pic = "bg_project_oceana_cg21",
-		lua = "LINGYANGZHEYANGCHENGJIHUA28"
+		desc = "Hard Worker"
 	}
 	pg.base.child2_memory[124] = {
-		desc = "A Future With You 1",
+		lua = "LINGYANGZHEYANGCHENGJIHUA29",
 		character = 1,
 		id = 124,
 		pic = "bg_project_oceana_cg22",
-		lua = "LINGYANGZHEYANGCHENGJIHUA29"
+		desc = "A Future With You 1"
 	}
 	pg.base.child2_memory[125] = {
-		desc = "A Future With You 2",
+		lua = "LINGYANGZHEYANGCHENGJIHUA30",
 		character = 1,
 		id = 125,
 		pic = "bg_project_oceana_cg22",
-		lua = "LINGYANGZHEYANGCHENGJIHUA30"
+		desc = "A Future With You 2"
 	}
 	pg.base.child2_memory[201] = {
-		desc = "Commence Project Identity: Explorer!",
+		lua = "TANSUOZHEYANGCHENGJIHUA1",
 		character = 2,
 		id = 201,
 		pic = "bg_project_explorer_cg33",
-		lua = "TANSUOZHEYANGCHENGJIHUA1"
+		desc = "Commence Project Identity: Explorer!"
 	}
 	pg.base.child2_memory[202] = {
-		desc = "A Timid First Day of School",
+		lua = "TANSUOZHEYANGCHENGJIHUA3",
 		character = 2,
 		id = 202,
 		pic = "bg_project_explorer_cg38",
-		lua = "TANSUOZHEYANGCHENGJIHUA3"
+		desc = "A Timid First Day of School"
 	}
 	pg.base.child2_memory[203] = {
-		desc = "Merry-Go-Round",
+		lua = "TANSUOZHEYANGCHENGJIHUA4",
 		character = 2,
 		id = 203,
 		pic = "bg_project_explorer_cg36",
-		lua = "TANSUOZHEYANGCHENGJIHUA4"
+		desc = "Merry-Go-Round"
 	}
 	pg.base.child2_memory[204] = {
-		desc = "Warmth in the Winter",
+		lua = "TANSUOZHEYANGCHENGJIHUA5",
 		character = 2,
 		id = 204,
 		pic = "bg_project_explorer_cg37",
-		lua = "TANSUOZHEYANGCHENGJIHUA5"
+		desc = "Warmth in the Winter"
 	}
 	pg.base.child2_memory[205] = {
-		desc = "A Day with the Rabbits",
+		lua = "TANSUOZHEYANGCHENGJIHUA6",
 		character = 2,
 		id = 205,
 		pic = "bg_project_explorer_cg34",
-		lua = "TANSUOZHEYANGCHENGJIHUA6"
+		desc = "A Day with the Rabbits"
 	}
 	pg.base.child2_memory[206] = {
-		desc = "Beneath the Blossoms",
+		lua = "TANSUOZHEYANGCHENGJIHUA7",
 		character = 2,
 		id = 206,
 		pic = "bg_project_explorer_cg35",
-		lua = "TANSUOZHEYANGCHENGJIHUA7"
+		desc = "Beneath the Blossoms"
 	}
 	pg.base.child2_memory[207] = {
-		desc = "A Promise on the Swing",
+		lua = "TANSUOZHEYANGCHENGJIHUA8",
 		character = 2,
 		id = 207,
 		pic = "bg_project_explorer_cg39",
-		lua = "TANSUOZHEYANGCHENGJIHUA8"
+		desc = "A Promise on the Swing"
 	}
 	pg.base.child2_memory[208] = {
-		desc = "Lighthearted Expectation I",
+		lua = "TANSUOZHEYANGCHENGJIHUA9",
 		character = 2,
 		id = 208,
 		pic = "bg_project_explorer_cg9",
-		lua = "TANSUOZHEYANGCHENGJIHUA9"
+		desc = "Lighthearted Expectation I"
 	}
 	pg.base.child2_memory[209] = {
-		desc = "Lighthearted Expectation II",
+		lua = "TANSUOZHEYANGCHENGJIHUA10",
 		character = 2,
 		id = 209,
 		pic = "bg_project_explorer_cg9",
-		lua = "TANSUOZHEYANGCHENGJIHUA10"
+		desc = "Lighthearted Expectation II"
 	}
 	pg.base.child2_memory[210] = {
-		desc = "Splash Fight!",
+		lua = "TANSUOZHEYANGCHENGJIHUA11",
 		character = 2,
 		id = 210,
 		pic = "bg_project_explorer_cg2",
-		lua = "TANSUOZHEYANGCHENGJIHUA11"
+		desc = "Splash Fight!"
 	}
 	pg.base.child2_memory[211] = {
-		desc = "The Taste of Rhino Beetles",
+		lua = "TANSUOZHEYANGCHENGJIHUA12",
 		character = 2,
 		id = 211,
 		pic = "bg_project_explorer_cg6",
-		lua = "TANSUOZHEYANGCHENGJIHUA12"
+		desc = "The Taste of Rhino Beetles"
 	}
 	pg.base.child2_memory[212] = {
-		desc = "Late-Night Repairs",
+		lua = "TANSUOZHEYANGCHENGJIHUA13",
 		character = 2,
 		id = 212,
 		pic = "bg_project_explorer_cg7",
-		lua = "TANSUOZHEYANGCHENGJIHUA13"
+		desc = "Late-Night Repairs"
 	}
 	pg.base.child2_memory[213] = {
-		desc = "What's in a Painting",
+		lua = "TANSUOZHEYANGCHENGJIHUA14",
 		character = 2,
 		id = 213,
 		pic = "bg_project_explorer_cg1",
-		lua = "TANSUOZHEYANGCHENGJIHUA14"
+		desc = "What's in a Painting"
 	}
 	pg.base.child2_memory[214] = {
-		desc = "A Moment in the Rain",
+		lua = "TANSUOZHEYANGCHENGJIHUA15",
 		character = 2,
 		id = 214,
 		pic = "bg_project_explorer_cg4",
-		lua = "TANSUOZHEYANGCHENGJIHUA15"
+		desc = "A Moment in the Rain"
 	}
 	pg.base.child2_memory[215] = {
-		desc = "Preserving a Beautiful Winter",
+		lua = "TANSUOZHEYANGCHENGJIHUA16",
 		character = 2,
 		id = 215,
 		pic = "bg_project_explorer_cg3",
-		lua = "TANSUOZHEYANGCHENGJIHUA16"
+		desc = "Preserving a Beautiful Winter"
 	}
 	pg.base.child2_memory[216] = {
-		desc = "First Mate's Maiden Voyage",
+		lua = "TANSUOZHEYANGCHENGJIHUA17",
 		character = 2,
 		id = 216,
 		pic = "bg_project_explorer_cg5",
-		lua = "TANSUOZHEYANGCHENGJIHUA17"
+		desc = "First Mate's Maiden Voyage"
 	}
 	pg.base.child2_memory[217] = {
-		desc = "Toward the Future with My Dearest I",
+		lua = "TANSUOZHEYANGCHENGJIHUA18",
 		character = 2,
 		id = 217,
 		pic = "bg_project_explorer_cg8",
-		lua = "TANSUOZHEYANGCHENGJIHUA18"
+		desc = "Toward the Future with My Dearest I"
 	}
 	pg.base.child2_memory[218] = {
-		desc = "Toward the Future with My Dearest II",
+		lua = "TANSUOZHEYANGCHENGJIHUA19",
 		character = 2,
 		id = 218,
 		pic = "bg_project_explorer_cg8",
-		lua = "TANSUOZHEYANGCHENGJIHUA19"
+		desc = "Toward the Future with My Dearest II"
 	}
 	pg.base.child2_memory[219] = {
-		desc = "The First Step to Looking Fashionable I",
+		lua = "TANSUOZHEYANGCHENGJIHUA20",
 		character = 2,
 		id = 219,
 		pic = "bg_project_explorer_cg30",
-		lua = "TANSUOZHEYANGCHENGJIHUA20"
+		desc = "The First Step to Looking Fashionable I"
 	}
 	pg.base.child2_memory[220] = {
-		desc = "The First Step to Looking Fashionable II",
+		lua = "TANSUOZHEYANGCHENGJIHUA21",
 		character = 2,
 		id = 220,
 		pic = "bg_project_explorer_cg30",
-		lua = "TANSUOZHEYANGCHENGJIHUA21"
+		desc = "The First Step to Looking Fashionable II"
 	}
 	pg.base.child2_memory[221] = {
-		desc = "A Girl's Secrets",
+		lua = "TANSUOZHEYANGCHENGJIHUA22",
 		character = 2,
 		id = 221,
 		pic = "bg_project_explorer_cg27",
-		lua = "TANSUOZHEYANGCHENGJIHUA22"
+		desc = "A Girl's Secrets"
 	}
 	pg.base.child2_memory[222] = {
-		desc = "The Reflections of a Heart",
+		lua = "TANSUOZHEYANGCHENGJIHUA23",
 		character = 2,
 		id = 222,
 		pic = "bg_project_explorer_cg29",
-		lua = "TANSUOZHEYANGCHENGJIHUA23"
+		desc = "The Reflections of a Heart"
 	}
 	pg.base.child2_memory[223] = {
-		desc = "The Feelings Behind the Strings",
+		lua = "TANSUOZHEYANGCHENGJIHUA24",
 		character = 2,
 		id = 223,
 		pic = "bg_project_explorer_cg28",
-		lua = "TANSUOZHEYANGCHENGJIHUA24"
+		desc = "The Feelings Behind the Strings"
 	}
 	pg.base.child2_memory[224] = {
-		desc = "This Sweetness Is for You",
+		lua = "TANSUOZHEYANGCHENGJIHUA25",
 		character = 2,
 		id = 224,
 		pic = "bg_project_explorer_cg24",
-		lua = "TANSUOZHEYANGCHENGJIHUA25"
+		desc = "This Sweetness Is for You"
 	}
 	pg.base.child2_memory[225] = {
-		desc = "Spring, Preserved in Pictures",
+		lua = "TANSUOZHEYANGCHENGJIHUA26",
 		character = 2,
 		id = 225,
 		pic = "bg_project_explorer_cg25",
-		lua = "TANSUOZHEYANGCHENGJIHUA26"
+		desc = "Spring, Preserved in Pictures"
 	}
 	pg.base.child2_memory[226] = {
-		desc = "Her First Reading",
+		lua = "TANSUOZHEYANGCHENGJIHUA27",
 		character = 2,
 		id = 226,
 		pic = "bg_project_explorer_cg26",
-		lua = "TANSUOZHEYANGCHENGJIHUA27"
+		desc = "Her First Reading"
 	}
 	pg.base.child2_memory[227] = {
-		desc = "A Future Together I",
+		lua = "TANSUOZHEYANGCHENGJIHUA28",
 		character = 2,
 		id = 227,
 		pic = "bg_project_explorer_cg31",
-		lua = "TANSUOZHEYANGCHENGJIHUA28"
+		desc = "A Future Together I"
 	}
 	pg.base.child2_memory[228] = {
-		desc = "A Future Together II",
+		lua = "TANSUOZHEYANGCHENGJIHUA29",
 		character = 2,
 		id = 228,
 		pic = "bg_project_explorer_cg31",
-		lua = "TANSUOZHEYANGCHENGJIHUA29"
+		desc = "A Future Together II"
 	}
 	pg.base.child2_memory[229] = {
-		desc = "A Fresh Start",
+		lua = "TANSUOZHEYANGCHENGJIHUA30",
 		character = 2,
 		id = 229,
 		pic = "bg_project_explorer_cg32",
-		lua = "TANSUOZHEYANGCHENGJIHUA30"
+		desc = "A Fresh Start"
 	}
 end)()

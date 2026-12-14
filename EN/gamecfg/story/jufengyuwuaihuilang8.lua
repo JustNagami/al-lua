@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "theme-fogsea",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,19 +27,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_528",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_528",
 			say = "After we'd set foot on the island and entered the ruins, the scenery abruptly changed.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "Despite its outward appearance, the facility was mostly intact, save for some partial damage.",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "In a large hall engraved with magical circles, a holographic projection played, repeatedly reenacting the final moments of what seemed to be an attack.",
@@ -89,11 +89,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heheh, I get it! This is Stellapolis's illusory camouflage!",
@@ -103,11 +103,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When a Startrace Beacon is damaged, it automatically uses this technology to exaggerate the scale of the destruction!",
@@ -192,27 +192,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_528",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_528",
 			say = "While the others split up to search the facility, I decide to take a closer look at what's in front of me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -276,8 +276,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "Guided by instinct, I head to a broken magic circle and reach out to touch it.",
@@ -287,14 +287,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -314,20 +314,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_zhuguang_6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "A swarm of Siren drones quietly work amidst the sea of ruins.",
+			bgName = "bg_zhuguang_6",
 			bgm = "story-tempest-oldpast",
+			say = "A swarm of Siren drones quietly work amidst the sea of ruins.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -349,8 +349,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_6",
 			hidePaintObj = true,
 			say = "What I witness baffles me.",
@@ -360,8 +360,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_6",
 			hidePaintObj = true,
 			say = "It looks like a Siren test site, but there's something alien about it.",
@@ -371,8 +371,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_6",
 			hidePaintObj = true,
 			say = "It's a chilling sensation – silence evocative of death and desolation, like a tomb.",
@@ -466,14 +466,14 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			nameColor = "#FEF15E",
-			bgName = "bg_zhuguang_6",
 			side = 2,
+			bgName = "bg_zhuguang_6",
 			dir = 1,
+			bgm = "theme-amahara-core",
+			actor = 9600170,
 			actorName = "???",
 			say = "The truth is sealed within the stars' reflections...",
-			bgm = "theme-amahara-core",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -500,8 +500,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_6",
 			hidePaintObj = true,
 			say = "A figure suddenly and unnaturally barges into the recording.",
@@ -550,27 +550,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_528",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_528",
 			say = "The light fades, and the world returns to normal.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -620,28 +620,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_528",
+			bgm = "story-tempest-marching",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Meanwhile...",
-			bgm = "story-tempest-marching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -649,11 +649,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heheheh. The damage to the beacon is much lighter than we once thought!",
@@ -663,11 +663,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Repairs should go smoothly! In theory, anyway!",
@@ -695,10 +695,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Umm... It might go well if I can fix it, but I can't promise that I'll be able to fix it without issue...?",
 			typewriter = {
 				speed = 0.05,
@@ -736,11 +736,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yeah...",
@@ -768,10 +768,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wow... No wonder you got dragged into this while doing an assignment.",
 			typewriter = {
 				speed = 0.05,
@@ -779,11 +779,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "Crownpolis",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I will help you! I happened to study the Startrace Beacons a little bit in Crownpolis.",

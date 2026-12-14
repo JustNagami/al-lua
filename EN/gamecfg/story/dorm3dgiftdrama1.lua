@@ -2,8 +2,8 @@ return {
 	hideRecord = true,
 	dialogbox = 2,
 	mode = 2,
-	alpha = 0,
 	id = "DORM3DDAILYCONVERSATION4",
+	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
 	scripts = {
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"片刻之后",

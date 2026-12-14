@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_180",
+			bgm = "login_us_0401",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "On the final night before our return, Detective Essex summons me one last time. This time, we meet on the unloading deck.",
-			bgm = "login_us_0401",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,11 +35,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_180",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You finally arrive, Commander. Are you ready to begin our final investigation?",
 			painting = {
 				alpha = 0.3,
@@ -50,17 +50,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_180",
 			hidePaintObj = true,
 			say = "\"Essex\" smiles, waiting for my reply.",
@@ -85,12 +85,12 @@ return {
 			}
 		},
 		{
-			actor = 107094,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107094,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The final of the seven mysteries, of course...",
 			painting = {
 				alpha = 0.3,
@@ -105,10 +105,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Whether Detective Essex is real or fake.",
 			painting = {
 				alpha = 0.3,
@@ -120,12 +120,12 @@ return {
 			}
 		},
 		{
-			actor = 107094,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107094,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Go on, Mysterious Assistant. Tell me your hypothesis.",
 			painting = {
 				alpha = 0.3,
@@ -195,12 +195,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Heheheh♪ Not bad! You didn't just arrive at the truth – you discerned everything at every step of the way.",
 			painting = {
 				alpha = 0.3,
@@ -211,17 +211,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -325,12 +325,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "And so you predicted that I would summon you tonight?",
 			painting = {
 				alpha = 0.3,
@@ -354,12 +354,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Heehee. I see, I see~ Why don't you call your friends for help, then?",
 			painting = {
 				alpha = 0.3,
@@ -383,12 +383,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Why do you think I wouldn't?",
 			painting = {
 				alpha = 0.3,
@@ -400,12 +400,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Heehee. I admit that I blundered when you invited me to the bar. I could've never imagined that was how you got me.",
 			painting = {
 				alpha = 0.3,
@@ -417,12 +417,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "I'll be more careful next time.",
 			painting = {
 				alpha = 0.3,
@@ -446,12 +446,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Don't you want me to?",
 			painting = {
 				alpha = 0.3,
@@ -463,12 +463,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Your Observer, come from afar, bids you farewell. I had so much fun... this round.",
 			painting = {
 				alpha = 0.3,

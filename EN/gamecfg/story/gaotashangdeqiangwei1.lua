@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -19,28 +19,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
+			bgm = "story-egypt-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The Nile Delta belt. A prosperous, wealthy, and peaceful region.",
-			bgm = "story-egypt-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "In this place, the new capital of Cairo and the old capital of Memphis echoed each other, much like two different pearls on the same crown.",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "In contrast to Cairo, which had undergone modernization, the rich cultural heritage of this land was still present everywhere in Memphis.",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "Take for example the giant galley with a thousand-year history, still silently moored in its waters.",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "At its bow, a golden winged lion sculpture was hoisted high, signifying the equally lofty standing of its owner.",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "On a balcony of the palace in the old capital, the Governor of the Nile looked out across her territory, accompanied by her pet and a Royal Maid.",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "The Royal Maid was so focused on answering the governor's question that she didn't notice that she was still pouring tea.",
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "After a brief but chaotic episode, the maid finally managed to get the expanding mess of spilled tea, broken plates, and stained carpets under control.",
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "The pet lion lying nearby took a passing glance at her before going back to sleep, as if accustomed to this sight.",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -278,8 +278,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -326,8 +326,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -362,8 +362,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -374,8 +374,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -386,8 +386,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -410,8 +410,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "For a moment, the Royal Maid assumes a capable and calm exterior, as though she's become someone else entirely.",
@@ -421,8 +421,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "Soon, though, she realizes that she has been pouring tea for a long time.",
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -449,8 +449,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -461,8 +461,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -473,8 +473,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -497,8 +497,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -509,8 +509,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -521,8 +521,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -533,8 +533,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -545,8 +545,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -557,8 +557,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -569,8 +569,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -581,8 +581,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -593,8 +593,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -605,8 +605,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Cleopatra",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -617,8 +617,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -629,8 +629,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -641,8 +641,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -653,8 +653,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lion",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -665,22 +665,22 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			bgm = "theme-lion",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -726,8 +726,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

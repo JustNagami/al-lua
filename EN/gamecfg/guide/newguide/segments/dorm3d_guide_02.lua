@@ -7,15 +7,15 @@ return {
 			style = {
 				text = "Tap the character's icon to proceed!",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = -137,
+				dir = 1,
 				posX = 160,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/SelectDorm3DUI(Clone)/Map/floor_1/Tianlangxing",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/SelectDorm3DUI(Clone)/Map/floor_1/Tianlangxing"
 			}
 		}
 	}

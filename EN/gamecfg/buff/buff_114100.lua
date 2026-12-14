@@ -21,14 +21,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "专属弹幕",
 	time = 0,
-	color = "red",
+	name = "专属弹幕",
+	init_effect = "",
+	id = 114100,
 	picture = "",
 	desc = "主炮每进行5次攻击，触发专属弹幕",
 	stack = 1,
-	id = 114100,
+	color = "red",
 	icon = 114100,
 	last_effect = ""
 }

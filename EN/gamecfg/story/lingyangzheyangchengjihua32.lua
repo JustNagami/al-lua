@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			bgm = "qe-ova-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After weighing her options, Navi decided to advance in grade.",
-			bgm = "qe-ova-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,28 +36,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg23",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I want to learn more things. A lot more things.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg23",
 			hidePaintObj = true,
 			say = "Sunlight shines through the massive windows, lighting up the bookcases of the library evenly.",
@@ -88,8 +88,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg23",
 			hidePaintObj = true,
 			say = "Navi kneels in front of one, flipping through the books on the bottom shelf with great interest.",
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg23",
 			hidePaintObj = true,
 			say = "Even though there is already a pile of books she picked out next to her, she's still searching for more to add to it.",
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg23",
 			hidePaintObj = true,
 			say = "I walk up to offer my assistance. She speaks before I get the first word in.",
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg23",
 			hidePaintObj = true,
 			say = "A look of slight annoyance rests on her face. Seems like she hasn't found a book that satisfies her yet.",
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -169,8 +169,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -194,27 +194,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_room3",
 			say = "And so, the preparations for Navi's exams began.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -222,8 +222,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room3",
 			hidePaintObj = true,
 			say = "This insatiable thirst for knowledge will no doubt be a guidepost on her path to the future.",

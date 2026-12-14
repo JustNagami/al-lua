@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "2025马塞纳活动 剧情战 触发器",
 	init_effect = "",
+	name = "2025马塞纳活动 剧情战 触发器",
+	time = 3,
 	stack = 1,
 	id = 201497,
 	picture = "",

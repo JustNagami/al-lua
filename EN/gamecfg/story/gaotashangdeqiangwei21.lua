@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "The world is vast, dark, without bounds.",
-			blackBg = true,
+			nameColor = "#A9F548FF",
 			bgm = "theme-ucnf-image",
+			blackBg = true,
+			say = "The world is vast, dark, without bounds.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "I feel as if I weigh nothing as Miss D and I are sucked into it.",
 			typewriter = {
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "I frantically search my surroundings and find her floating alongside Death's Shadow nearby.",
 			typewriter = {
@@ -88,8 +88,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "It feels as if we're soaring through the void alongside the whale.",
 			typewriter = {
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "I try calling out to Miss D, but she doesn't react, as if she's deep asleep.",
 			typewriter = {
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "After an unknown stretch of time, stars finally begin to dot the empty blackness.",
 			typewriter = {
@@ -142,8 +142,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "Buds bloom, and various fragments pass us by.",
 			typewriter = {
@@ -152,8 +152,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			say = "Among them, I see Fritz Rumey.",
 			typewriter = {
@@ -161,17 +161,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			say = "She's leading a Resistance fleet to take back lost homelands after the repair of the purification device and defeat of the Star Beast.",
 			typewriter = {
@@ -213,8 +213,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			say = "Next, I see Raffaello.",
 			typewriter = {
@@ -222,17 +222,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -240,8 +240,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			say = "After the restoration of the Sardegnia League, she holds a personal exhibition in Florence. Her paintings display scenes from her dreams.",
 			typewriter = {
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			say = "Most conspicuous among them is a portrait of a girl wearing a black crown.",
 			typewriter = {
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "Images weave into one another like an endlessly morphing dream.",
 			typewriter = {
@@ -293,17 +293,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -431,8 +431,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -518,8 +518,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -556,9 +556,9 @@ return {
 			expression = 8,
 			side = 0,
 			nameColor = "#C3ABFF",
-			actor = 900430,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			actorName = "???",
 			say = "\"This is all wrong.\"",
 			typewriter = {
@@ -569,8 +569,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -582,9 +582,9 @@ return {
 			expression = 8,
 			side = 0,
 			nameColor = "#C3ABFF",
-			actor = 900430,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			actorName = "???",
 			say = "\"I have to do something about it.\"",
 			typewriter = {
@@ -595,8 +595,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -633,12 +633,12 @@ return {
 		{
 			expression = 8,
 			side = 0,
-			bgName = "bg_port_chongdong",
-			actorName = "???",
 			dir = 1,
+			nameColor = "#C3ABFF",
 			bgm = "theme-thedeathxiii",
 			actor = 900430,
-			nameColor = "#C3ABFF",
+			actorName = "???",
+			bgName = "bg_port_chongdong",
 			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
@@ -648,8 +648,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -657,17 +657,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -696,8 +696,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -722,8 +722,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -753,8 +753,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -779,8 +779,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -810,8 +810,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -832,8 +832,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			say = "There is no response. Miss D and Death's Shadow continue their mechanical, mirrored soliloquy.",
 			typewriter = {
@@ -858,8 +858,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -889,8 +889,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -920,8 +920,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -952,11 +952,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			paintingNoise = true,
-			dir = 1,
-			actorName = "???",
-			actor = 900478,
 			nameColor = "#A9F548FF",
+			dir = 1,
+			paintingNoise = true,
+			actor = 900478,
+			actorName = "???",
 			say = "What's going on? Do you need me to come there?",
 			typewriter = {
 				speed = 0.05,
@@ -967,11 +967,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			paintingNoise = true,
-			dir = 1,
-			actorName = "???",
-			actor = 900478,
 			nameColor = "#A9F548FF",
+			dir = 1,
+			paintingNoise = true,
+			actor = 900478,
+			actorName = "???",
 			say = "...You're silent. Are you in a situation where you can't speak freely?",
 			typewriter = {
 				speed = 0.05,
@@ -982,11 +982,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			paintingNoise = true,
-			dir = 1,
-			actorName = "???",
-			actor = 900478,
 			nameColor = "#A9F548FF",
+			dir = 1,
+			paintingNoise = true,
+			actor = 900478,
+			actorName = "???",
 			say = "Don't worry. Remain calm. I'll be there right away.",
 			typewriter = {
 				speed = 0.05,
@@ -1010,8 +1010,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -1050,17 +1050,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

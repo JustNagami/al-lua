@@ -15,9 +15,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 800,
 					target = "TargetSelf",
-					number = 800
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -26,9 +26,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 800,
 					target = "TargetSelf",
-					number = 800
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -37,8 +37,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.2,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -54,9 +54,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 920,
 					target = "TargetSelf",
-					number = 920
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -65,9 +65,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 920,
 					target = "TargetSelf",
-					number = 920
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -76,8 +76,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.222,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -93,9 +93,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 1040,
 					target = "TargetSelf",
-					number = 1040
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -104,9 +104,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 1040,
 					target = "TargetSelf",
-					number = 1040
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -115,8 +115,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.244,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -132,9 +132,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 1200,
 					target = "TargetSelf",
-					number = 1200
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -143,9 +143,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 1200,
 					target = "TargetSelf",
-					number = 1200
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -154,8 +154,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.266,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -171,9 +171,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 1320,
 					target = "TargetSelf",
-					number = 1320
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -182,9 +182,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 1320,
 					target = "TargetSelf",
-					number = 1320
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -193,8 +193,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.288,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -210,9 +210,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 1440,
 					target = "TargetSelf",
-					number = 1440
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -221,9 +221,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 1440,
 					target = "TargetSelf",
-					number = 1440
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -232,8 +232,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.31,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -249,9 +249,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 1600,
 					target = "TargetSelf",
-					number = 1600
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -260,9 +260,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 1600,
 					target = "TargetSelf",
-					number = 1600
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -271,8 +271,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.332,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -288,9 +288,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 1720,
 					target = "TargetSelf",
-					number = 1720
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -299,9 +299,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 1720,
 					target = "TargetSelf",
-					number = 1720
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -310,8 +310,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.354,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -327,9 +327,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 1840,
 					target = "TargetSelf",
-					number = 1840
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -338,9 +338,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 1840,
 					target = "TargetSelf",
-					number = 1840
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -349,8 +349,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.376,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -366,9 +366,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 2000,
 					target = "TargetSelf",
-					number = 2000
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -377,9 +377,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 2000,
 					target = "TargetSelf",
-					number = 2000
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -388,8 +388,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.4,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -397,14 +397,14 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "长弓",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 12551,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 12551,
+	color = "red",
 	icon = 12550,
 	last_effect = ""
 }

@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024阿尔萨斯活动 辉光之城-绽放 触发弹幕",
 	time = 0,
-	color = "yellow",
+	name = "2024阿尔萨斯活动 辉光之城-绽放 触发弹幕",
+	init_effect = "",
+	id = 200932,
 	picture = "",
 	desc = "",
 	stack = 99,
-	id = 200932,
+	color = "yellow",
 	icon = 200932,
 	last_effect = "",
 	effect_list = {

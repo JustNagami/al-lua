@@ -17,8 +17,8 @@ return {
 				"onFoeAircraftDying"
 			},
 			arg_list = {
-				maxTargetNumber = 0,
 				inside = 1,
+				maxTargetNumber = 0,
 				skill_id = 151830,
 				check_target = {
 					"TargetSelf",
@@ -43,12 +43,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151830,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151830,
+	color = "blue",
 	icon = 151830,
 	last_effect = ""
 }

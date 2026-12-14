@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_177",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Layer One of Aberrinth - Frostheim",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "After leaving the Ancient Ruins, we used the secret passage marked on the map to infiltrate Frostheim.",
@@ -50,10 +50,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Today's a weekday. If those girls were right, then Bois Belleau shouldn't be here.",
 			typewriter = {
 				speed = 0.05,
@@ -77,10 +77,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 806010,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -91,10 +91,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wh-why is the Winter General still here?!",
 			typewriter = {
 				speed = 0.05,
@@ -105,10 +105,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh... This might be bad...",
 			typewriter = {
 				speed = 0.05,
@@ -119,10 +119,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why? Why are you here? Aren't you supposed to be off work today?",
 			typewriter = {
 				speed = 0.05,
@@ -133,10 +133,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 806010,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "I had unfinished sacred duties to attend to, so I returned.",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 806010,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "This may be unscheduled work, but I can't let you through.",
 			typewriter = {
 				speed = 0.05,
@@ -187,10 +187,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			side = 2,
-			actorName = "Codex Magicus",
-			hideRecordIco = true,
 			say = "Character: Bois Belleau, Winter General of Frostheim and master of all monsters on the first layer of Aberrinth.",
+			side = 2,
+			actorName = "Codex Magicus",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -200,11 +200,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_177",
+			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Codex Magicus",
 			hidePaintObj = true,
-			actorName = "Codex Magicus",
-			nameColor = "#A9F548FF",
 			say = "She was a top graduate of Uroboros Magic Academy's 1st class.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -214,10 +214,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			side = 2,
-			actorName = "Codex Magicus",
-			hideRecordIco = true,
 			say = "While she acts frigid and seemingly indifferent at most times, she has a caring disposition and prefers to support and care for others from behind the scenes.",
+			side = 2,
+			actorName = "Codex Magicus",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -227,10 +227,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			side = 2,
-			actorName = "Codex Magicus",
-			hideRecordIco = true,
 			say = "Belleau draws a clear line between work and her private life, but once engaged in work, she won't rest until all is complete.",
+			side = 2,
+			actorName = "Codex Magicus",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -240,10 +240,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			side = 2,
-			actorName = "Codex Magicus",
-			hideRecordIco = true,
 			say = "She has the uncanny ability to fall asleep or wake up on a dime at any time or place.",
+			side = 2,
+			actorName = "Codex Magicus",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -253,10 +253,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
+			say = "Once, she fell asleep while walking atop the water. She might have drowned if not for you saving her.",
 			side = 2,
 			actorName = "Codex Magicus",
 			hideRecordIco = true,
-			say = "Once, she fell asleep while walking atop the water. She might have drowned if not for you saving her.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -442,8 +442,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			say = "She shudders, and a frenzied aura emanates from her.",
 			typewriter = {
@@ -452,8 +452,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			say = "But it settles shortly after, and she calms down.",
 			typewriter = {

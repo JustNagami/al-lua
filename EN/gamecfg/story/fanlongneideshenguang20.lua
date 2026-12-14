@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "？？？·？？？",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "There, amidst the complete whiteness extending endlessly in all directions, I arrive before... it.",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "No response. Hierophant just stands there in the distance, silent like an incomplete statue.",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "Although the statue still does not say a word, for a moment, it looks like there's a glimmer in its gemstone-like eyes.",
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "The calm whiteness starts to shiver, like a rising tide is pressing in on all sides.",
@@ -213,8 +213,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "The very next moment, the soundless waves come flooding in.",
@@ -224,28 +224,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_cg_10",
+			bgm = "theme-thehierophantv",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Everything except the waves rapidly dissolves like ice, eventually leaving nothing but a void.",
-			bgm = "theme-thehierophantv",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_10",
 			hidePaintObj = true,
 			say = "Then, from the gaps between the snow-white waves, Marco Polo's figure comes into view.",
@@ -264,9 +264,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_10",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_10",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Chorus",
+			side = 2,
 			bgName = "bg_shenguang_cg_10",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -291,8 +291,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_10",
 			hidePaintObj = true,
 			say = "The voice of the chorus reverberates, and the white waves once more cover the void.",
@@ -302,9 +302,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_10",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_10",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Chorus",
+			side = 2,
 			bgName = "bg_shenguang_cg_10",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_10",
 			hidePaintObj = true,
 			say = "Again, the chorus rings out, and a figure becomes visible... it.",
@@ -340,9 +340,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_10",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_10",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -355,8 +355,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Chorus",
+			side = 2,
 			bgName = "bg_shenguang_cg_10",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -367,8 +367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_10",
 			hidePaintObj = true,
 			say = "With one more utterance from the chorus, a colossal weapon known as a Gazer reveals itself.",
@@ -378,8 +378,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_10",
 			hidePaintObj = true,
 			say = "Then, another white wave washes in, replacing everything with a blank nothingness.",
@@ -389,28 +389,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The endless expanse of white regains its calm, and the statue is still silent.",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -418,8 +418,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "Even so, in the jewels of its eyes, I can clearly make out Marco Polo's figure.",
@@ -429,8 +429,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "It seems that she and Hierophant have forged a deep bond.",
@@ -440,8 +440,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "Having seen all these things, I have a plethora of questions to ask, but I don't even know where to start.",
@@ -477,8 +477,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "The statue says nothing in response.",

@@ -34,12 +34,12 @@ pg.base.child2_minigame = {}
 		id = 2,
 		view_name = "NewEducateNailingGame",
 		config_data = {
+			red_nail_count = 1,
+			nail_score = 1,
 			count = 3,
 			hammer_spd = 350,
-			nail_score = 1,
-			nail_count = 3,
 			red_nail_score = -1,
-			red_nail_count = 1
+			nail_count = 3
 		},
 		result_data = {
 			{
@@ -75,12 +75,12 @@ pg.base.child2_minigame = {}
 		id = 3,
 		view_name = "NewEducateNailingGame",
 		config_data = {
+			red_nail_count = 1,
+			nail_score = 1,
 			count = 6,
 			hammer_spd = 350,
-			nail_score = 1,
-			nail_count = 3,
 			red_nail_score = -1,
-			red_nail_count = 1
+			nail_count = 3
 		},
 		result_data = {
 			{
@@ -116,12 +116,12 @@ pg.base.child2_minigame = {}
 		id = 4,
 		view_name = "NewEducateNailingGame",
 		config_data = {
+			red_nail_count = 3,
+			nail_score = 1,
 			count = 6,
 			hammer_spd = 400,
-			nail_score = 1,
-			nail_count = 3,
 			red_nail_score = -1,
-			red_nail_count = 3
+			nail_count = 3
 		},
 		result_data = {
 			{

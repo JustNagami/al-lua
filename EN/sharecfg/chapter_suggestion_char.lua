@@ -39,11 +39,11 @@ pg.base.chapter_suggestion_char = {}
 
 ;(function()
 	pg.base.chapter_suggestion_char[1301] = {
-		star = 6,
-		char_id = 707014,
-		id = 1301,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 707014,
+		id = 1301,
+		star = 6,
 		source = {
 			{
 				{
@@ -131,11 +131,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1302] = {
-		star = 6,
-		char_id = 107094,
-		id = 1302,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 107094,
+		id = 1302,
+		star = 6,
 		source = {
 			{
 				{
@@ -223,11 +223,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1303] = {
-		star = 6,
-		char_id = 206134,
-		id = 1303,
 		remoulded = 1,
 		char_lv = 125,
+		char_id = 206134,
+		id = 1303,
+		star = 6,
 		source = {
 			{
 				{
@@ -321,11 +321,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1304] = {
-		star = 6,
-		char_id = 399064,
-		id = 1304,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 399064,
+		id = 1304,
+		star = 6,
 		source = {
 			{
 				{
@@ -409,11 +409,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1305] = {
-		star = 6,
-		char_id = 301864,
-		id = 1305,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 301864,
+		id = 1305,
+		star = 6,
 		source = {
 			{
 				{
@@ -497,11 +497,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1306] = {
-		star = 6,
-		char_id = 899034,
-		id = 1306,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 899034,
+		id = 1306,
+		star = 6,
 		source = {
 			{
 				{
@@ -585,11 +585,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1311] = {
-		star = 6,
-		char_id = 107984,
-		id = 1311,
 		remoulded = 1,
 		char_lv = 125,
+		char_id = 107984,
+		id = 1311,
+		star = 6,
 		source = {
 			{
 				{
@@ -677,11 +677,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1312] = {
-		star = 6,
-		char_id = 305104,
-		id = 1312,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 305104,
+		id = 1312,
+		star = 6,
 		source = {
 			{
 				{
@@ -769,11 +769,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1313] = {
-		star = 6,
-		char_id = 607014,
-		id = 1313,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 607014,
+		id = 1313,
+		star = 6,
 		source = {
 			{
 				{
@@ -861,11 +861,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1314] = {
-		star = 6,
-		char_id = 199034,
-		id = 1314,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 199034,
+		id = 1314,
+		star = 6,
 		source = {
 			{
 				{
@@ -949,11 +949,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1315] = {
-		star = 6,
-		char_id = 102174,
-		id = 1315,
 		remoulded = 1,
 		char_lv = 125,
+		char_id = 102174,
+		id = 1315,
+		star = 6,
 		source = {
 			{
 				{
@@ -1037,11 +1037,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1316] = {
-		star = 6,
-		char_id = 499054,
-		id = 1316,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 499054,
+		id = 1316,
+		star = 6,
 		source = {
 			{
 				{
@@ -1125,11 +1125,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1331] = {
-		star = 6,
-		char_id = 408014,
-		id = 1331,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 408014,
+		id = 1331,
+		star = 6,
 		source = {
 			{
 				{
@@ -1213,11 +1213,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1332] = {
-		star = 6,
-		char_id = 408094,
-		id = 1332,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 408094,
+		id = 1332,
+		star = 6,
 		source = {
 			{
 				{
@@ -1301,11 +1301,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1333] = {
-		star = 6,
-		char_id = 408064,
-		id = 1333,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 408064,
+		id = 1333,
+		star = 6,
 		source = {
 			{
 				{
@@ -1389,11 +1389,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1401] = {
-		star = 6,
-		char_id = 707014,
-		id = 1401,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 707014,
+		id = 1401,
+		star = 6,
 		source = {
 			{
 				{
@@ -1481,11 +1481,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1402] = {
-		star = 6,
-		char_id = 405054,
-		id = 1402,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 405054,
+		id = 1402,
+		star = 6,
 		source = {
 			{
 				{
@@ -1573,11 +1573,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1403] = {
-		star = 6,
-		char_id = 206134,
-		id = 1403,
 		remoulded = 1,
 		char_lv = 125,
+		char_id = 206134,
+		id = 1403,
+		star = 6,
 		source = {
 			{
 				{
@@ -1671,11 +1671,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1404] = {
-		star = 6,
-		char_id = 399064,
-		id = 1404,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 399064,
+		id = 1404,
+		star = 6,
 		source = {
 			{
 				{
@@ -1759,11 +1759,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1405] = {
-		star = 6,
-		char_id = 301864,
-		id = 1405,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 301864,
+		id = 1405,
+		star = 6,
 		source = {
 			{
 				{
@@ -1847,11 +1847,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1406] = {
-		star = 6,
-		char_id = 899034,
-		id = 1406,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 899034,
+		id = 1406,
+		star = 6,
 		source = {
 			{
 				{
@@ -1939,11 +1939,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1411] = {
-		star = 6,
-		char_id = 499024,
-		id = 1411,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 499024,
+		id = 1411,
+		star = 6,
 		source = {
 			{
 				{
@@ -2031,11 +2031,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1412] = {
-		star = 6,
-		char_id = 305104,
-		id = 1412,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 305104,
+		id = 1412,
+		star = 6,
 		source = {
 			{
 				{
@@ -2123,11 +2123,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1413] = {
-		star = 6,
-		char_id = 607014,
-		id = 1413,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 607014,
+		id = 1413,
+		star = 6,
 		source = {
 			{
 				{
@@ -2215,11 +2215,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1414] = {
-		star = 6,
-		char_id = 199034,
-		id = 1414,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 199034,
+		id = 1414,
+		star = 6,
 		source = {
 			{
 				{
@@ -2303,11 +2303,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1415] = {
-		star = 6,
-		char_id = 299054,
-		id = 1415,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 299054,
+		id = 1415,
+		star = 6,
 		source = {
 			{
 				{
@@ -2391,11 +2391,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1416] = {
-		star = 6,
-		char_id = 499054,
-		id = 1416,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 499054,
+		id = 1416,
+		star = 6,
 		source = {
 			{
 				{
@@ -2483,11 +2483,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1431] = {
-		star = 6,
-		char_id = 408014,
-		id = 1431,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 408014,
+		id = 1431,
+		star = 6,
 		source = {
 			{
 				{
@@ -2571,11 +2571,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1432] = {
-		star = 6,
-		char_id = 408094,
-		id = 1432,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 408094,
+		id = 1432,
+		star = 6,
 		source = {
 			{
 				{
@@ -2659,11 +2659,11 @@ pg.base.chapter_suggestion_char = {}
 		}
 	}
 	pg.base.chapter_suggestion_char[1433] = {
-		star = 6,
-		char_id = 408064,
-		id = 1433,
 		remoulded = 0,
 		char_lv = 125,
+		char_id = 408064,
+		id = 1433,
+		star = 6,
 		source = {
 			{
 				{

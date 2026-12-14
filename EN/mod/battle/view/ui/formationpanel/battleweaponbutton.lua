@@ -380,8 +380,8 @@ function var_0_1.SetToCombatUIPreview(arg_30_0, arg_30_1)
 end
 
 var_0_1.PREVIEW_LOOP_CONFIG = {
-	useInterval = 1.5,
 	usableDuration = 2,
+	useInterval = 1.5,
 	restartDelay = 1.5,
 	chargeDurations = {
 		4,
@@ -391,9 +391,9 @@ var_0_1.PREVIEW_LOOP_CONFIG = {
 
 local var_0_2 = 0.033
 local var_0_3 = {
+	CHARGE = 1,
 	USE = 3,
-	USABLE = 2,
-	CHARGE = 1
+	USABLE = 2
 }
 
 function var_0_1.getPreviewGCD(arg_35_0)

@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_1",
+			bgm = "story-ironblood-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After Rumey's public address, I asked Duisberg and Z52 to accompany me to the Eternal Star in the best condition.",
-			bgm = "story-ironblood-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "Following a quick voyage on a mass-produced ship, we now stand directly below the underbelly of the giant structure.",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "It hovers soundlessly in the air, roughly ten meters above the surface.",
@@ -87,10 +87,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This is Eternal Star 1, the most-intact of the bunch.",
 			typewriter = {
 				speed = 0.05,
@@ -101,10 +101,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We investigated this thing once when we captured it, but we basically found nothing.",
 			typewriter = {
 				speed = 0.05,
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "Smiling at me, Duisburg opens the doors on the container resting on the deck.",
@@ -139,10 +139,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, you first.",
 			typewriter = {
 				speed = 0.05,
@@ -166,10 +166,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The thing is floating in the air, remember? Last I checked, none of us here can fly.",
 			typewriter = {
 				speed = 0.05,
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "With a snap of Duisburg's fingers, a flock of drones that resemble dragons swoop down and hook into the container's four corners.",
@@ -188,8 +188,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 2,
 					name = "duyisibao_wurenji",
+					time = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -206,9 +206,9 @@ return {
 					}
 				},
 				{
-					delay = 0.5,
 					name = "duyisibao_wurenji",
 					time = 2,
+					delay = 0.5,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -225,9 +225,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "duyisibao_wurenji",
 					time = 2,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -244,9 +244,9 @@ return {
 					}
 				},
 				{
-					delay = 1.8,
 					name = "duyisibao_wurenji",
 					time = 2,
+					delay = 1.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -281,10 +281,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ornithopter model IB-50, nicknamed \"Pterosaur\". They were developed from rigging technology.",
 			typewriter = {
 				speed = 0.05,
@@ -295,10 +295,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Just call them Pterosaurs.",
 			typewriter = {
 				speed = 0.05,
@@ -322,10 +322,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "C'mon, let's head up!",
 			typewriter = {
 				speed = 0.05,
@@ -333,9 +333,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sometime later...",
 			typewriter = {
@@ -343,17 +343,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -365,8 +365,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Once we entered the structure, we were faced with a long corridor measuring three meters wide and five meters tall.",
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "At the end of it was an elevator, this time leading up into the Star's central area.",
@@ -387,8 +387,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Here, there are no branching paths, no staircases, and not even any doors.",
@@ -427,10 +427,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's Siren structures for you – closed, compact, and automated through and through.",
 			typewriter = {
 				speed = 0.05,
@@ -441,10 +441,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If the Sirens hadn't accommodated for us, even this one hallway probably wouldn't exist.",
 			typewriter = {
 				speed = 0.05,
@@ -468,10 +468,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Those seven pedestals over there – those are the control panels. Only the first is functional.",
 			typewriter = {
 				speed = 0.05,
@@ -482,10 +482,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The only things it can do is open and close the passageway, grant and remove entry privileges, and alter the structure's alertness range. Oh, and toggle view mode on and off.",
 			typewriter = {
 				speed = 0.05,
@@ -506,8 +506,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Her delicate hands run across the control panel.",
@@ -517,27 +517,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_yuhui_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_yuhui_1",
 			say = "In a blink, the walls and the floor turn transparent. Sunlight flows in from all directions, and the sea below us glows golden.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -548,10 +548,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee. This is the view mode. Pretty cool, right?",
 			typewriter = {
 				speed = 0.05,
@@ -559,8 +559,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "It feels like I'm floating in the sky. This unbelievable view seems to span to the edge of the world.",
@@ -586,10 +586,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm. Could be.",
 			typewriter = {
 				speed = 0.05,
@@ -600,10 +600,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The thing is, there's no one capable of controlling the Eternal Star in battle, so in practice it's basically just a viewing platform.",
 			typewriter = {
 				speed = 0.05,
@@ -624,8 +624,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "Breathing a sigh internally, I casually place my hand on the station's control panel.",
@@ -635,8 +635,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Control Station 1",
+			side = 2,
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -647,8 +647,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "A bang echoes through the whole corridor. The lights on the second control panel light up, as though brought to life.",
@@ -674,10 +674,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Holy... I can't believe it! Amazing job!",
 			typewriter = {
 				speed = 0.05,
@@ -701,10 +701,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Quick, check if it has any new functions!",
 			typewriter = {
 				speed = 0.05,
@@ -712,27 +712,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_yuhui_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_yuhui_1",
 			say = "Pushed on by Z52, I walk over to the second station. I swiftly remember how to operate it.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -769,10 +769,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So, wait, you can control where to shoot?!",
 			typewriter = {
 				speed = 0.05,
@@ -783,10 +783,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Holy crap! That's the sickest thing I've ever seen!",
 			typewriter = {
 				speed = 0.05,
@@ -808,9 +808,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Looks like opening the passageway will also let us fix the surrounding Eternal Stars.",
 			typewriter = {
 				speed = 0.05,
@@ -853,10 +853,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You know, I'm really starting to admire you!",
 			typewriter = {
 				speed = 0.05,
@@ -979,10 +979,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes... That is unfortunate.",
 			typewriter = {
 				speed = 0.05,
@@ -1064,10 +1064,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -1075,8 +1075,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "Rumey bites her tongue, seemingly holding back some emotion.",

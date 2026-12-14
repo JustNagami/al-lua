@@ -174,8 +174,8 @@ function var_0_0.init(arg_14_0)
 		groupList = {
 			{
 				dropdown = false,
-				titleTxt = "indexsort_label",
 				titleENTxt = "indexsort_labeleng",
+				titleTxt = "indexsort_label",
 				tags = {
 					"labelIndex"
 				}

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			bgm = "theme-hospitalnight-mystic",
 			bgName = "star_level_bg_670",
 			say = "The entrance to the duct should be right below the radiology department, but the map doesn't specify exactly where it is.",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			say = "Left with no choice, we enter the radiology department and split up to look for the entrance.",
 			typewriter = {
@@ -97,11 +97,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "Strange Patient",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Oh, finally, a reliable doctor shows up.",
@@ -160,10 +160,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_670",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I'm looking for an entrance underground. I've heard it's somewhere around here.",
 			typewriter = {
@@ -172,11 +172,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "Strange Patient",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Oh, if that's true, I might know where the entrance is.",
@@ -205,10 +205,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_670",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "What do you want?",
 			typewriter = {
@@ -217,11 +217,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "Strange Patient",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Oh, no need to get nervous... See what I'm holding?",
@@ -231,14 +231,14 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Ganj-i-Sawai pats the screen of the device she's holding. This makes her collar come loose, showing off her pale collarbone.",
 			hideRecordIco = true,
+			actor = 9600072,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "Ganj-i-Sawai pats the screen of the device she's holding. This makes her collar come loose, showing off her pale collarbone.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -275,11 +275,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "Strange Patient",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I'll tell you where the entrance is!",
@@ -364,11 +364,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "Strange Patient",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "It changed the moment I ran into you... And I think I have a good idea what happened~",
@@ -378,28 +378,28 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "I feel her breath blowing against my ear, and its fragrance fills my nostrils. Oddly enough, it smells of spices.",
 			hideRecordIco = true,
+			actor = 9600072,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "I feel her breath blowing against my ear, and its fragrance fills my nostrils. Oddly enough, it smells of spices.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "I feel Ganj-i-Sawai's body heat against me, and look down to see her hand gripping mine.",
 			hideRecordIco = true,
+			actor = 9600072,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "I feel Ganj-i-Sawai's body heat against me, and look down to see her hand gripping mine.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -451,11 +451,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "Strange Patient",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "But if you're going to inspect me closely, the closer the better, right?",
@@ -465,11 +465,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "Strange Patient",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "And besides... You saw what goes on in my heart, so now it's my time to get a good look at you♪",
@@ -482,10 +482,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_670",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I never agreed to go that far...",
 			typewriter = {
@@ -509,11 +509,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "Strange Patient",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "If you really want to know where the entrance is... You'd do well to satisfy me.",
@@ -523,11 +523,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "Strange Patient",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "From how you look... To how your heart races... I so look forward to learning more about you.",

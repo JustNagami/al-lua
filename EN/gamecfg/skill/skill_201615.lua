@@ -1,8 +1,8 @@
 return {
-	id = 201615,
-	name = "2025约战联动 角色支援 四糸乃",
 	cd = 0,
+	name = "2025约战联动 角色支援 四糸乃",
 	painting = 0,
+	id = 201615,
 	effect_list = {
 		{
 			target_choise = "TargetHarmRandomByWeight",
@@ -11,8 +11,8 @@ return {
 				emitter = "BattleBulletEmitter",
 				weapon_id = 3335012,
 				attack_attribute_convert = {
-					attr_type = "fleetGS",
 					A = 80,
+					attr_type = "fleetGS",
 					B = 400
 				}
 			}

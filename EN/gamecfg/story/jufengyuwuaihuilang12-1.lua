@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "Upon receiving the alert, Royal Fortune diverts all available power to the vessel.",
 			bgm = "theme-fogsea",
+			say = "Upon receiving the alert, Royal Fortune diverts all available power to the vessel.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "Seawater splashes my ears, and the lights of the ghost ships blur into streaks.",
 			typewriter = {
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "As the Startrace Beacon disappears into the distance behind us, the fog thickens once again, making it difficult to chart a course.",
 			typewriter = {
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "Selimiye is putting all of her energy into tracking the beacon and navigating.",
 			typewriter = {

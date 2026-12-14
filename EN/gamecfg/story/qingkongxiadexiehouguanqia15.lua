@@ -7,11 +7,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			actor = 11400020,
 			dir = 1,
+			bgm = "danmachi-az-story",
+			actor = 11400020,
 			nameColor = "#A9F548FF",
 			say = "The exit is just ahead. By the look of things, there's a good chance that there is a Floor Boss.",
-			bgm = "danmachi-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -23,17 +23,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "star_level_bg_650",
 			nameColor = "#FF9B93",
 			dir = 1,
@@ -91,8 +91,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "zibao6",
+					time = 1000,
 					spine = {
 						action = "move",
 						scale = 3
@@ -148,27 +148,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
-			say = "KABOOOM!",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/battle/boom2",
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -215,8 +215,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			say = "Amidst violent explosions, the monster that appeared to be the Floor Boss was reduced to pieces.",
 			typewriter = {
@@ -277,14 +277,14 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Onto the next floor. What happened next? I need to know!",
 			bgm = "danmachi-az-story",
+			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Onto the next floor. What happened next? I need to know!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -296,17 +296,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -330,10 +330,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh? You made it out of the Virtual Tower just like that?",
 			typewriter = {
 				speed = 0.05,
@@ -344,10 +344,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yep. We made it out just like that.",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's everything that happened within the Tower.",
 			typewriter = {
 				speed = 0.05,
@@ -372,10 +372,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Looking back on it, it was quite a nice adventure.",
 			typewriter = {
 				speed = 0.05,
@@ -448,8 +448,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

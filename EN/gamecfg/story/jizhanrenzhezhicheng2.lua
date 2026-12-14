@@ -9,8 +9,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_142",
 			dir = 1,
+			bgName = "star_level_bg_142",
 			bgm = "story-ninjacity",
 			actor = 301820,
 			nameColor = "#A9F548FF",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -55,10 +55,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The food and water situation has eased up a lot, and everyone can finally get a good night's sleep.",
 			typewriter = {
 				speed = 0.05,
@@ -69,10 +69,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Harutsuki, meanwhile, discovered a way to reconstruct the barrier. I believe she'll soon make progress with it.",
 			typewriter = {
 				speed = 0.05,
@@ -96,10 +96,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Furthermore, the ronin who answered your summons, Warspite, has been of service...",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I think we're ready to refocus our manpower on the next stage of repairs.",
 			typewriter = {
 				speed = 0.05,
@@ -163,10 +163,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "All manner of official documents are stored in the premises, and it's very likely they've already caught the eye of enemy ninjas.",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Understood! I shall relay your orders!",
 			typewriter = {
 				speed = 0.05,

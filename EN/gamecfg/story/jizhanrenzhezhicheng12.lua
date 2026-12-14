@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_ninjacity_2",
-			say = "The castle's bridge has been repaired, restoring the connection between the inner citadel and the outside world, and bringing back some of the place's former life.",
 			bgm = "story-ninjacity",
+			say = "The castle's bridge has been repaired, restoring the connection between the inner citadel and the outside world, and bringing back some of the place's former life.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_ninjacity_2",
 			say = "As I stand atop the bridge and survey the water, I see the repairs being undertaken all across the castle.",
 			typewriter = {
@@ -69,30 +69,30 @@ return {
 			}
 		},
 		{
-			actor = 101472,
-			side = 2,
-			bgName = "star_level_bg_539",
 			spine = true,
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_539",
+			bgm = "sk-az-pv2",
+			actor = 101472,
 			nameColor = "#A9F548FF",
 			say = "Just need to break this pillar to make the bridge collapse again...",
-			bgm = "sk-az-pv2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -133,10 +133,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Not so fast!",
 			typewriter = {
 				speed = 0.05,
@@ -204,10 +204,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Checking for mistakes? Care to tell me who you are?",
 			typewriter = {
 				speed = 0.05,
@@ -234,10 +234,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Then who am I?",
 			typewriter = {
 				speed = 0.05,
@@ -276,10 +276,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Why are you running if you have no idea who I am?",
 			typewriter = {
 				speed = 0.05,
@@ -377,10 +377,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "If I were you, I'd surrender now.",
 			typewriter = {
 				speed = 0.05,
@@ -435,10 +435,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Let's... not get ahead of ourselves. I never said I'd take you in.",
 			typewriter = {
 				speed = 0.05,

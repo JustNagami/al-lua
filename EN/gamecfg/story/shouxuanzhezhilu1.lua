@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Path of the Chosen\n\n<size=45>1 A Small Matter</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_541",
+			bgm = "story-richang-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The brief adjournment period was over, and the Orthodoxy meeting venue burst back to life.",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "The Naraka incident had been safely resolved, and due to changes in attitude among factions, starting with the Sakura Empire, the topic of reforming the Azur Lane was moving in a good direction.",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "However, as expected, the question of how to treat Siren artifacts became a new point of contention.",
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "After several rounds of debate, a consensus was reached: Until all traces of Siren threat have been completely eradicated, the Azur Lane's function and organizational structure would remain as it is.",
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "For better or worse, because the elite Sirens went offline so suddenly, they left behind more operational facilities than we had imagined.",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "Having already been completely cut off from test site beta, Observer was only able to provide the locations of those facilities. Wiping them out would require mobilizing fleets and dealing with them directly.",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "It's clear now this is going to be a drawn-out war.",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "Even once it's over, no one can predict how the power balance of the world will change after the fact.",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "Just as I start to wonder how long this almost peaceful deadlock is going to last, I receive an encrypted message from Clemenceau.",
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "That alone is an ill omen of things to come.",
@@ -142,8 +142,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "鸢尾教国·某地",
@@ -165,8 +165,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_306",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			bgm = "theme-vichy-church",
 			actor = 901040,
 			nameColor = "#A9F548FF",
@@ -177,17 +177,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -198,10 +198,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This is all the information we've gathered on the case. Please read them when appropriate.",
 			typewriter = {
 				speed = 0.05,
@@ -212,10 +212,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Lady Clemenceau and Miss Shinano are still conducting their investigation, so before they return, I'll try to answer your questions.",
 			typewriter = {
 				speed = 0.05,
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "With a serious look, Kersaint hands me a stack of documents labeled \"top secret.\"",
@@ -276,10 +276,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes. This occurred at the same time as your disappearance – the Day the Stars Faded.",
 			typewriter = {
 				speed = 0.05,
@@ -290,10 +290,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What's more, the phenomena surrounding both are alarmingly similar.",
 			typewriter = {
 				speed = 0.05,
@@ -304,10 +304,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Marco Polo disappeared and reappeared several times in front of the guards' eyes, her longest disappearance lasting an entire night.",
 			typewriter = {
 				speed = 0.05,
@@ -318,10 +318,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It wasn't until after the Sakuran ritual to remove cognitive influence over the whole world was performed that this event came to light, when Lady Clemenceau double-checked the records.",
 			typewriter = {
 				speed = 0.05,
@@ -384,11 +384,11 @@ return {
 			portrait = "tongxunqi",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			actorName = "Communicator",
 			nameColor = "#A9F548FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			actorName = "Communicator",
+			hidePaintObj = true,
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -398,10 +398,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sorry for being late. Have you read the documents and figured something out yet?",
 			typewriter = {
 				speed = 0.05,

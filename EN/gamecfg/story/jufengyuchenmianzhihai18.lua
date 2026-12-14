@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_cg7",
+			bgm = "theme-ganjisawai",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After escaping from the temple, I'm invited to a feast aboard Ganj-i-Sawai's ship.",
-			bgm = "theme-ganjisawai",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "The dining hall is furnished appropriately for a ship named \"Exceeding Treasure,\" and the table is lined with lavish meals.",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "The gently flickering candlelight and the exotic aroma in the air lend the hall a definitively mysterious ambiance.",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "But, on the other hand...",
@@ -120,12 +120,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv2_cg7",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -171,8 +171,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "On the outside, the ship's cannons fiercely bombard the sea.",
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "I grab a small loaf of bread on a plate in front of me and take a bite.",
@@ -503,12 +503,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv2_cg7",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "Her cannons light up the night sky in a show of might.",
@@ -852,8 +852,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "She shrugs and forces a slightly awkward smile.",
@@ -897,8 +897,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "As soon as I hear the words, \"Relax a bit,\" an overwhelming sleepiness comes over me.",
@@ -956,8 +956,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "Sweetly and graciously, she smiles at me.",
@@ -967,9 +967,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg7",
-			mode = 8,
 			nextBgName = "bg_jufengv2_cg7",
+			mode = 8,
+			bgName = "bg_jufengv2_cg7",
 			blurTimeFactor = {
 				1,
 				1
@@ -990,8 +990,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "My eyelids grow heavy and my sight becomes cloudy.",
@@ -1018,8 +1018,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "As my consciousness recedes into the darkness, I feel a warm embrace around me.",
@@ -1028,17 +1028,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1061,12 +1061,12 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "Treasure Ship Captain",
 			dir = 1,
 			blackBg = true,
+			actor = 9600070,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "There is no need to say farewell.",
 			typewriter = {

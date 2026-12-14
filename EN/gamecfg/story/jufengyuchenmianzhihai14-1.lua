@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_525",
+			bgm = "story-temepest-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Fancy and I walk through a massive mechanical structure.",
-			bgm = "story-temepest-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "Our journey is smooth and unimpeded as the double doors slide open one after the next.",
@@ -47,28 +47,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_2",
+			bgm = "battle-nightmare-theme",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After passing through a corridor, we arrive at a vast, open place, as blue as the ocean.",
-			bgm = "battle-nightmare-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "A thin mist extends everywhere, and across it, I can see purple lights twinkling like little stars.",
@@ -87,11 +87,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "This is the Misty Pond.",
@@ -130,11 +130,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The lights. The silent souls.",
@@ -171,8 +171,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "fengfan_lingti_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -189,9 +189,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "fengfan_lingti_quzhu",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -208,9 +208,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "fengfan_lingti_zhongxun",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -227,9 +227,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "fengfan_lingti_zhongxun",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -246,9 +246,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "fengfan_lingti_boss01",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -296,11 +296,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "In fact, they are linked.",
@@ -383,11 +383,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "No. They taste neither good nor bad.",
@@ -412,8 +412,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "Her tentacles start to squirm.",
@@ -465,11 +465,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Without bodies to control, the souls fall silent.",
@@ -566,8 +566,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			factiontag = "Abyssal Being",
 			dir = 1,
@@ -579,27 +579,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_underwater",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_underwater",
 			say = "Dodging the tentacle, I grab her hand and suddenly find myself in a new place.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -619,8 +619,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "fengfan_haigu_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -637,9 +637,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "fengfan_haigu_quzhu",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -656,9 +656,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "fengfan_haigu_zhongxun",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -675,9 +675,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "fengfan_haigu_zhongxun",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -694,9 +694,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "fengfan_haigu_boss01",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -715,8 +715,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "All I can do is watch, like an observer without a physical body.",
@@ -726,27 +726,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_500",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_500",
 			say = "After a while, I'm brought to a different location.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -754,27 +754,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_504",
 			say = "Then yet another.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -810,27 +810,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv2_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv2_1",
 			say = "One scene transitions into the next, flickering by in just the blink of an eye.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -838,8 +838,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "Then I see a fleet of sailing ships at sea – and a girl in red wearing a pirate hat.",
@@ -865,8 +865,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "I can hear her voice clearly.",
@@ -905,9 +905,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "bg_jufengv2_1",
 			factiontag = "The Pactsworn Tempesta",
 			dir = 1,
+			bgName = "bg_jufengv2_1",
 			bgm = "story-tempest-light",
 			actor = 9600010,
 			nameColor = "#A9F548FF",
@@ -918,17 +918,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -936,8 +936,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "Standing on the deck of the Great Royal Fortune, the pirate girl asks a question.",
@@ -977,11 +977,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "The Golden Tempesta",
 			dir = 1,
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Luckily, the ghost fleet is in disarray thanks to the storm. We have an in.",
@@ -1124,27 +1124,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv2_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv2_1",
 			say = "Long story short, I told them I was fine and relayed my plan to them.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1182,11 +1182,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "Treasure Hunter",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Easy-breezy! I've been rarin' for a fight!",
@@ -1196,11 +1196,11 @@ return {
 			}
 		},
 		{
-			actor = 9600090,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "Treasure Hunter",
 			dir = 1,
+			actor = 9600090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Allow me to lead the charge, then.",

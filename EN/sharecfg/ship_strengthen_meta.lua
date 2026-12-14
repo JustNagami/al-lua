@@ -77,13 +77,13 @@ pg.base.ship_strengthen_meta = {}
 
 ;(function()
 	pg.base.ship_strengthen_meta[970701] = {
+		ship_id = 9707011,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 802,
-		itemid = 21901,
-		type = 1,
-		id = 970701,
 		repair_total_exp = 5000,
-		ship_id = 9707011,
+		itemid = 21901,
+		id = 970701,
 		target = {
 			100,
 			300,
@@ -529,13 +529,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970702] = {
+		ship_id = 9707021,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 920,
-		itemid = 21902,
-		type = 1,
-		id = 970702,
 		repair_total_exp = 5000,
-		ship_id = 9707021,
+		itemid = 21902,
+		id = 970702,
 		target = {
 			100,
 			300,
@@ -981,13 +981,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970201] = {
+		ship_id = 9702011,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 4008,
-		itemid = 21903,
-		type = 1,
-		id = 970201,
 		repair_total_exp = 5000,
-		ship_id = 9702011,
+		itemid = 21903,
+		id = 970201,
 		target = {
 			100,
 			300,
@@ -1433,13 +1433,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970501] = {
+		ship_id = 9705011,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7001,
-		itemid = 0,
-		type = 3,
-		id = 970501,
 		repair_total_exp = 5000,
-		ship_id = 9705011,
+		itemid = 0,
+		id = 970501,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -1540,13 +1540,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970703] = {
+		ship_id = 9707031,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 4100,
-		itemid = 21904,
-		type = 1,
-		id = 970703,
 		repair_total_exp = 5000,
-		ship_id = 9707031,
+		itemid = 21904,
+		id = 970703,
 		target = {
 			100,
 			300,
@@ -2048,13 +2048,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970601] = {
+		ship_id = 9706011,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7002,
-		itemid = 0,
-		type = 3,
-		id = 970601,
 		repair_total_exp = 5000,
-		ship_id = 9706011,
+		itemid = 0,
+		id = 970601,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -2155,13 +2155,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970401] = {
+		ship_id = 9704011,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 4180,
-		itemid = 21905,
-		type = 1,
-		id = 970401,
 		repair_total_exp = 6000,
-		ship_id = 9704011,
+		itemid = 21905,
+		id = 970401,
 		target = {
 			100,
 			300,
@@ -2674,13 +2674,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970602] = {
+		ship_id = 9706021,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7003,
-		itemid = 0,
-		type = 3,
-		id = 970602,
 		repair_total_exp = 5000,
-		ship_id = 9706021,
+		itemid = 0,
+		id = 970602,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -2781,13 +2781,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970402] = {
+		ship_id = 9704021,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 4282,
-		itemid = 21906,
-		type = 1,
-		id = 970402,
 		repair_total_exp = 6000,
-		ship_id = 9704021,
+		itemid = 21906,
+		id = 970402,
 		target = {
 			100,
 			300,
@@ -3300,13 +3300,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970502] = {
+		ship_id = 9705021,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7004,
-		itemid = 0,
-		type = 3,
-		id = 970502,
 		repair_total_exp = 5000,
-		ship_id = 9705021,
+		itemid = 0,
+		id = 970502,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -3407,13 +3407,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970202] = {
+		ship_id = 9702021,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7005,
-		itemid = 0,
-		type = 3,
-		id = 970202,
 		repair_total_exp = 5000,
-		ship_id = 9702021,
+		itemid = 0,
+		id = 970202,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -3515,13 +3515,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970403] = {
+		ship_id = 9704031,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21907,
-		type = 1,
-		id = 970403,
 		repair_total_exp = 5000,
-		ship_id = 9704031,
+		itemid = 21907,
+		id = 970403,
 		target = {
 			100,
 			300,
@@ -4023,13 +4023,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970301] = {
+		ship_id = 9703011,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7006,
-		itemid = 0,
-		type = 3,
-		id = 970301,
 		repair_total_exp = 5000,
-		ship_id = 9703011,
+		itemid = 0,
+		id = 970301,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -4131,13 +4131,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970404] = {
+		ship_id = 9704041,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21908,
-		type = 1,
-		id = 970404,
 		repair_total_exp = 5000,
-		ship_id = 9704041,
+		itemid = 21908,
+		id = 970404,
 		target = {
 			100,
 			300,
@@ -4639,13 +4639,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970101] = {
+		ship_id = 9701011,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7007,
-		itemid = 0,
-		type = 3,
-		id = 970101,
 		repair_total_exp = 5000,
-		ship_id = 9701011,
+		itemid = 0,
+		id = 970101,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -4745,13 +4745,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970102] = {
+		ship_id = 9701021,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7008,
-		itemid = 0,
-		type = 3,
-		id = 970102,
 		repair_total_exp = 5000,
-		ship_id = 9701021,
+		itemid = 0,
+		id = 970102,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -4851,13 +4851,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970503] = {
+		ship_id = 9705031,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21909,
-		type = 1,
-		id = 970503,
 		repair_total_exp = 5000,
-		ship_id = 9705031,
+		itemid = 21909,
+		id = 970503,
 		target = {
 			100,
 			300,
@@ -5359,13 +5359,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970203] = {
+		ship_id = 9702031,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7009,
-		itemid = 0,
-		type = 3,
-		id = 970203,
 		repair_total_exp = 5000,
-		ship_id = 9702031,
+		itemid = 0,
+		id = 970203,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -5466,13 +5466,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970504] = {
+		ship_id = 9705041,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21910,
-		type = 1,
-		id = 970504,
 		repair_total_exp = 5000,
-		ship_id = 9705041,
+		itemid = 21910,
+		id = 970504,
 		target = {
 			100,
 			300,
@@ -5974,13 +5974,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970204] = {
+		ship_id = 9702041,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7010,
-		itemid = 0,
-		type = 3,
-		id = 970204,
 		repair_total_exp = 5000,
-		ship_id = 9702041,
+		itemid = 0,
+		id = 970204,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -6081,13 +6081,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970801] = {
+		ship_id = 9708011,
+		type = 2,
 		synchronize = 0,
 		activity_id = 4856,
-		itemid = 0,
-		type = 2,
-		id = 970801,
 		repair_total_exp = 5000,
-		ship_id = 9708011,
+		itemid = 0,
+		id = 970801,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -6189,13 +6189,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[971201] = {
+		ship_id = 9712011,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7011,
-		itemid = 0,
-		type = 3,
-		id = 971201,
 		repair_total_exp = 5000,
-		ship_id = 9712011,
+		itemid = 0,
+		id = 971201,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -6295,13 +6295,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970302] = {
+		ship_id = 9703021,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21911,
-		type = 1,
-		id = 970302,
 		repair_total_exp = 5000,
-		ship_id = 9703021,
+		itemid = 21911,
+		id = 970302,
 		target = {
 			100,
 			300,
@@ -6804,13 +6804,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970103] = {
+		ship_id = 9701031,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7012,
-		itemid = 0,
-		type = 3,
-		id = 970103,
 		repair_total_exp = 5000,
-		ship_id = 9701031,
+		itemid = 0,
+		id = 970103,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -6910,13 +6910,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970205] = {
+		ship_id = 9702051,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21912,
-		type = 1,
-		id = 970205,
 		repair_total_exp = 5000,
-		ship_id = 9702051,
+		itemid = 21912,
+		id = 970205,
 		target = {
 			100,
 			300,
@@ -7419,13 +7419,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970603] = {
+		ship_id = 9706031,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7013,
-		itemid = 0,
-		type = 3,
-		id = 970603,
 		repair_total_exp = 5000,
-		ship_id = 9706031,
+		itemid = 0,
+		id = 970603,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -7525,13 +7525,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[971301] = {
+		ship_id = 9713011,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7014,
-		itemid = 0,
-		type = 3,
-		id = 971301,
 		repair_total_exp = 5000,
-		ship_id = 9713011,
+		itemid = 0,
+		id = 971301,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -7631,13 +7631,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970206] = {
+		ship_id = 9702061,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21913,
-		type = 1,
-		id = 970206,
 		repair_total_exp = 5000,
-		ship_id = 9702061,
+		itemid = 21913,
+		id = 970206,
 		target = {
 			100,
 			300,
@@ -8140,13 +8140,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970104] = {
+		ship_id = 9701041,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7015,
-		itemid = 0,
-		type = 3,
-		id = 970104,
 		repair_total_exp = 5000,
-		ship_id = 9701041,
+		itemid = 0,
+		id = 970104,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -8246,13 +8246,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970207] = {
+		ship_id = 9702071,
+		type = 2,
 		synchronize = 0,
 		activity_id = 5223,
-		itemid = 0,
-		type = 2,
-		id = 970207,
 		repair_total_exp = 5000,
-		ship_id = 9702071,
+		itemid = 0,
+		id = 970207,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -8354,13 +8354,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970505] = {
+		ship_id = 9705051,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21914,
-		type = 1,
-		id = 970505,
 		repair_total_exp = 5000,
-		ship_id = 9705051,
+		itemid = 21914,
+		id = 970505,
 		target = {
 			100,
 			300,
@@ -8862,13 +8862,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970105] = {
+		ship_id = 9701051,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7016,
-		itemid = 0,
-		type = 3,
-		id = 970105,
 		repair_total_exp = 5000,
-		ship_id = 9701051,
+		itemid = 0,
+		id = 970105,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -8968,13 +8968,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970704] = {
+		ship_id = 9707041,
+		type = 2,
 		synchronize = 0,
 		activity_id = 5352,
-		itemid = 0,
-		type = 2,
-		id = 970704,
 		repair_total_exp = 5000,
-		ship_id = 9707041,
+		itemid = 0,
+		id = 970704,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -9076,13 +9076,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970303] = {
+		ship_id = 9703031,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7017,
-		itemid = 0,
-		type = 3,
-		id = 970303,
 		repair_total_exp = 5000,
-		ship_id = 9703031,
+		itemid = 0,
+		id = 970303,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -9183,13 +9183,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970304] = {
+		ship_id = 9703041,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21915,
-		type = 1,
-		id = 970304,
 		repair_total_exp = 5000,
-		ship_id = 9703041,
+		itemid = 21915,
+		id = 970304,
 		target = {
 			100,
 			300,
@@ -9691,13 +9691,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970106] = {
+		ship_id = 9701061,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7018,
-		itemid = 0,
-		type = 3,
-		id = 970106,
 		repair_total_exp = 5000,
-		ship_id = 9701061,
+		itemid = 0,
+		id = 970106,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -9797,13 +9797,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970506] = {
+		ship_id = 9705061,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21916,
-		type = 1,
-		id = 970506,
 		repair_total_exp = 5000,
-		ship_id = 9705061,
+		itemid = 21916,
+		id = 970506,
 		target = {
 			100,
 			300,
@@ -10305,13 +10305,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970405] = {
+		ship_id = 9704051,
+		type = 2,
 		synchronize = 0,
 		activity_id = 5573,
-		itemid = 0,
-		type = 2,
-		id = 970405,
 		repair_total_exp = 5000,
-		ship_id = 9704051,
+		itemid = 0,
+		id = 970405,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -10412,13 +10412,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970604] = {
+		ship_id = 9706041,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7019,
-		itemid = 0,
-		type = 3,
-		id = 970604,
 		repair_total_exp = 5000,
-		ship_id = 9706041,
+		itemid = 0,
+		id = 970604,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -10518,13 +10518,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970507] = {
+		ship_id = 9705071,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7020,
-		itemid = 0,
-		type = 3,
-		id = 970507,
 		repair_total_exp = 5000,
-		ship_id = 9705071,
+		itemid = 0,
+		id = 970507,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -10624,13 +10624,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970705] = {
+		ship_id = 9707051,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21917,
-		type = 1,
-		id = 970705,
 		repair_total_exp = 5000,
-		ship_id = 9707051,
+		itemid = 21917,
+		id = 970705,
 		target = {
 			100,
 			300,
@@ -11132,13 +11132,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970305] = {
+		ship_id = 9703051,
+		type = 2,
 		synchronize = 0,
 		activity_id = 5724,
-		itemid = 0,
-		type = 2,
-		id = 970305,
 		repair_total_exp = 5000,
-		ship_id = 9703051,
+		itemid = 0,
+		id = 970305,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -11240,13 +11240,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970306] = {
+		ship_id = 9703061,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7021,
-		itemid = 0,
-		type = 3,
-		id = 970306,
 		repair_total_exp = 5000,
-		ship_id = 9703061,
+		itemid = 0,
+		id = 970306,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -11347,13 +11347,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970508] = {
+		ship_id = 9705081,
+		type = 2,
 		synchronize = 0,
 		activity_id = 5846,
-		itemid = 0,
-		type = 2,
-		id = 970508,
 		repair_total_exp = 5000,
-		ship_id = 9705081,
+		itemid = 0,
+		id = 970508,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -11454,13 +11454,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970706] = {
+		ship_id = 9707061,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21918,
-		type = 1,
-		id = 970706,
 		repair_total_exp = 5000,
-		ship_id = 9707061,
+		itemid = 21918,
+		id = 970706,
 		target = {
 			100,
 			300,
@@ -11962,13 +11962,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970509] = {
+		ship_id = 9705091,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7022,
-		itemid = 0,
-		type = 3,
-		id = 970509,
 		repair_total_exp = 5000,
-		ship_id = 9705091,
+		itemid = 0,
+		id = 970509,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -12068,13 +12068,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970107] = {
+		ship_id = 9701071,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7023,
-		itemid = 0,
-		type = 3,
-		id = 970107,
 		repair_total_exp = 5000,
-		ship_id = 9701071,
+		itemid = 0,
+		id = 970107,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -12174,13 +12174,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970108] = {
+		ship_id = 9701081,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21919,
-		type = 1,
-		id = 970108,
 		repair_total_exp = 5000,
-		ship_id = 9701081,
+		itemid = 21919,
+		id = 970108,
 		target = {
 			100,
 			300,
@@ -12682,13 +12682,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970707] = {
+		ship_id = 9707071,
+		type = 2,
 		synchronize = 0,
 		activity_id = 0,
-		itemid = 0,
-		type = 2,
-		id = 970707,
 		repair_total_exp = 5000,
-		ship_id = 9707071,
+		itemid = 0,
+		id = 970707,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -12789,13 +12789,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970406] = {
+		ship_id = 9704061,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7024,
-		itemid = 0,
-		type = 3,
-		id = 970406,
 		repair_total_exp = 5000,
-		ship_id = 9704061,
+		itemid = 0,
+		id = 970406,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -12895,13 +12895,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970109] = {
+		ship_id = 9701091,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21920,
-		type = 1,
-		id = 970109,
 		repair_total_exp = 5000,
-		ship_id = 9701091,
+		itemid = 21920,
+		id = 970109,
 		target = {
 			100,
 			300,
@@ -13403,13 +13403,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970110] = {
+		ship_id = 9701101,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7025,
-		itemid = 0,
-		type = 3,
-		id = 970110,
 		repair_total_exp = 5000,
-		ship_id = 9701101,
+		itemid = 0,
+		id = 970110,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -13509,13 +13509,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970208] = {
+		ship_id = 9702081,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7026,
-		itemid = 0,
-		type = 3,
-		id = 970208,
 		repair_total_exp = 5000,
-		ship_id = 9702081,
+		itemid = 0,
+		id = 970208,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -13615,13 +13615,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970708] = {
+		ship_id = 9707081,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21921,
-		type = 1,
-		id = 970708,
 		repair_total_exp = 5000,
-		ship_id = 9707081,
+		itemid = 21921,
+		id = 970708,
 		target = {
 			100,
 			300,
@@ -14123,13 +14123,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970209] = {
+		ship_id = 9702091,
+		type = 2,
 		synchronize = 0,
 		activity_id = 0,
-		itemid = 0,
-		type = 2,
-		id = 970209,
 		repair_total_exp = 5000,
-		ship_id = 9702091,
+		itemid = 0,
+		id = 970209,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -14230,13 +14230,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970111] = {
+		ship_id = 9701111,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7027,
-		itemid = 0,
-		type = 3,
-		id = 970111,
 		repair_total_exp = 5000,
-		ship_id = 9701111,
+		itemid = 0,
+		id = 970111,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -14336,13 +14336,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970211] = {
+		ship_id = 9702111,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21922,
-		type = 1,
-		id = 970211,
 		repair_total_exp = 5000,
-		ship_id = 9702111,
+		itemid = 21922,
+		id = 970211,
 		target = {
 			100,
 			300,
@@ -14845,13 +14845,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970510] = {
+		ship_id = 9705101,
+		type = 2,
 		synchronize = 0,
 		activity_id = 50409,
-		itemid = 0,
-		type = 2,
-		id = 970510,
 		repair_total_exp = 5000,
-		ship_id = 9705101,
+		itemid = 0,
+		id = 970510,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -14952,13 +14952,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970210] = {
+		ship_id = 9702101,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7028,
-		itemid = 0,
-		type = 3,
-		id = 970210,
 		repair_total_exp = 5000,
-		ship_id = 9702101,
+		itemid = 0,
+		id = 970210,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -15059,13 +15059,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970212] = {
+		ship_id = 9702121,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7029,
-		itemid = 0,
-		type = 3,
-		id = 970212,
 		repair_total_exp = 5000,
-		ship_id = 9702121,
+		itemid = 0,
+		id = 970212,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -15166,13 +15166,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970605] = {
+		ship_id = 9706051,
+		type = 2,
 		synchronize = 0,
 		activity_id = 50614,
-		itemid = 0,
-		type = 2,
-		id = 970605,
 		repair_total_exp = 5000,
-		ship_id = 9706051,
+		itemid = 0,
+		id = 970605,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -15272,13 +15272,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970112] = {
+		ship_id = 9701121,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21923,
-		type = 1,
-		id = 970112,
 		repair_total_exp = 5000,
-		ship_id = 9701121,
+		itemid = 21923,
+		id = 970112,
 		target = {
 			100,
 			300,
@@ -15780,13 +15780,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970213] = {
+		ship_id = 9702131,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7030,
-		itemid = 0,
-		type = 3,
-		id = 970213,
 		repair_total_exp = 5000,
-		ship_id = 9702131,
+		itemid = 0,
+		id = 970213,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -15887,13 +15887,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970709] = {
+		ship_id = 9707091,
+		type = 2,
 		synchronize = 0,
 		activity_id = 0,
-		itemid = 0,
-		type = 2,
-		id = 970709,
 		repair_total_exp = 5000,
-		ship_id = 9707091,
+		itemid = 0,
+		id = 970709,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -15993,13 +15993,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970710] = {
+		ship_id = 9707101,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21924,
-		type = 1,
-		id = 970710,
 		repair_total_exp = 5000,
-		ship_id = 9707101,
+		itemid = 21924,
+		id = 970710,
 		target = {
 			100,
 			300,
@@ -16501,13 +16501,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970113] = {
+		ship_id = 9701131,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7031,
-		itemid = 0,
-		type = 3,
-		id = 970113,
 		repair_total_exp = 5000,
-		ship_id = 9701131,
+		itemid = 0,
+		id = 970113,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -16607,13 +16607,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970114] = {
+		ship_id = 9701141,
+		type = 3,
 		synchronize = 0,
 		activity_id = 7032,
-		itemid = 0,
-		type = 3,
-		id = 970114,
 		repair_total_exp = 5000,
-		ship_id = 9701141,
+		itemid = 0,
+		id = 970114,
 		target = {},
 		award_display = {},
 		unlock_story = {},
@@ -16713,13 +16713,13 @@ pg.base.ship_strengthen_meta = {}
 		}
 	}
 	pg.base.ship_strengthen_meta[970115] = {
+		ship_id = 9701151,
+		type = 1,
 		synchronize = 5000,
 		activity_id = 0,
-		itemid = 21925,
-		type = 1,
-		id = 970115,
 		repair_total_exp = 5000,
-		ship_id = 9701151,
+		itemid = 21925,
+		id = 970115,
 		target = {
 			100,
 			300,

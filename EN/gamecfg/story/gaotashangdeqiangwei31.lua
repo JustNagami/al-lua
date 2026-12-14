@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_3",
+			bgm = "theme-brokenworld-sad",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I left the Rose Tower with Glorious and Miss D to find that the remaining shipgirls were all ready for departure.",
-			bgm = "theme-brokenworld-sad",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
 			hidePaintObj = true,
 			say = "Elizabeth META sat at the train's cabin, waiting to go. Compiler was aboard, positioning a force to cover our retreat. Finally, by some miracle, Lion had crammed the entire Mesektet inside the rearmost train car.",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
 			hidePaintObj = true,
 			say = "The very moment that the tower's barrier opened, the Queen's Light lifted up into the air and took off.",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
 			hidePaintObj = true,
 			say = "It was, at last, time to bid farewell to this world.",
@@ -69,27 +69,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_gaotaqiangwei_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_gaotaqiangwei_3",
 			say = "As we rise in altitude, we slowly start to see the full picture through the train's windows.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
 			hidePaintObj = true,
 			say = "Flames of war, burning everywhere. Vast swaths of land, ruthlessly destroyed. And the tragic cherry on top – the Rose Tower, dyed a bloody red.",
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
 			hidePaintObj = true,
 			say = "It musters its final morsel of strength from its soul to set everything on fire, going out in a literal blaze of glory.",
@@ -135,10 +135,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "All along, you designed the tower with this day in mind...",
 			typewriter = {
 				speed = 0.05,
@@ -149,10 +149,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "It's... truly beautiful, Your Majesty.",
 			typewriter = {
 				speed = 0.05,
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
 			hidePaintObj = true,
 			say = "First the tower crumbles, then the rest of the world meets its demise.",
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
 			hidePaintObj = true,
 			say = "After that, the same befalls the Buds of the New Moon.",
@@ -208,29 +208,29 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_4",
-			hidePaintObj = true,
-			shakeTime = 2,
-			say = "Suddenly, a buzzing sound.",
 			bgm = "theme-thechariotvii",
+			nameColor = "#A9F548FF",
+			shakeTime = 2,
+			hidePaintObj = true,
+			say = "Suddenly, a buzzing sound.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			hidePaintObj = true,
 			say = "A strange buzzing sound that echoed through the air and land. All vibrations – and even the Queen's Light's engine – stopped for a moment.",
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			hidePaintObj = true,
 			say = "An oddly familiar feeling came over me. I braced for the worst, anticipating that the Star Beast had finally come out of hiding.",
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			hidePaintObj = true,
 			say = "Instead, what happened next was so shocking that it blew away all my misgivings.",
@@ -271,26 +271,26 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "BEEP!",
 			soundeffect = "event:/ui/didi",
+			say = "BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 900478,
 			nameColor = "#A9F548FF",
-			bgName = "bg_gaotaqiangwei_4",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Communicator",
 			side = 2,
+			bgName = "bg_gaotaqiangwei_4",
+			dir = 1,
+			actor = 900478,
+			actorName = "Communicator",
+			hidePaintObj = true,
 			say = "This is Arbiter: The Chariot VII. I will now take over the post factum cleanup of this test site.",
 			typewriter = {
 				speed = 0.05,
@@ -307,10 +307,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_4",
-			actorName = "Communicator",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900478,
-			nameColor = "#A9F548FF",
+			actorName = "Communicator",
 			hidePaintObj = true,
 			say = "Death, where are you? I'm here to help.",
 			typewriter = {
@@ -319,10 +319,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			hidePaintObj = true,
+			side = 2,
 			say = "In the blink of an eye, countless flying platforms appeared out of thin air.",
 			typewriter = {
 				speed = 0.05,
@@ -336,8 +336,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			hidePaintObj = true,
 			say = "They ranged in size and shape, with the smallest clocking in at several meters and the largest stretching on for kilometers.",
@@ -347,8 +347,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			hidePaintObj = true,
 			say = "Swarms of combat mechs poured out of them like rain, amassing on the surface and advancing like a stream of steel.",
@@ -358,8 +358,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			hidePaintObj = true,
 			say = "War had begun again.",
@@ -369,8 +369,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			hidePaintObj = true,
 			say = "The platforms fired a pinpoint volley that instantly pulverized the mimic entities and beasts, sending them back to a vector zone.",
@@ -380,8 +380,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			hidePaintObj = true,
 			say = "The vector zones, in turn, were divided into tiny ribbons by the storm of steel rushing across the surface.",
@@ -391,8 +391,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			hidePaintObj = true,
 			say = "Then, Chariot's secret weapon descended upon the earth – the MECHArbiter.",
@@ -402,8 +402,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			hidePaintObj = true,
 			say = "It was equipped with specialized weapons specifically for dealing with vector zones.",
@@ -413,8 +413,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			hidePaintObj = true,
 			say = "A discharge from these weapons rendered the innumerable shredded vector zones into nothing but harmless dust.",
@@ -424,27 +424,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_gaotaqiangwei_6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_gaotaqiangwei_6",
 			say = "Chariot's army set their sights on their next target – the Buds of the Full Moon.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -452,8 +452,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_6",
 			hidePaintObj = true,
 			say = "One after another, the buds are cleaved in two. Booming explosions resound without pause.",
@@ -489,8 +489,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_6",
 			hidePaintObj = true,
 			say = "This battle that was so bleak for us turned around in an instant with Chariot's arrival.",
@@ -500,8 +500,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_6",
 			hidePaintObj = true,
 			say = "She crushed this amorphous enemy like they were bugs under her boots. It makes all our hard-fought battles before seem like a farce.",
@@ -615,27 +615,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_590",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_590",
 			say = "I was right about one more thing about Antiochus.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -643,8 +643,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_590",
 			hidePaintObj = true,
 			say = "As long as X exists, Chariot will divert all her resources toward dealing with them. The Rose Tower and the Queen's Light weren't even on her target list.",
@@ -654,8 +654,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_590",
 			hidePaintObj = true,
 			say = "Now, after the initial shock of this development, the air aboard the train is regaining its calm.",
@@ -665,14 +665,14 @@ return {
 			}
 		},
 		{
-			actor = 205160,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Unbelievable... That is Antiochus and their army?!",
 			bgm = "story-lion-up",
+			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Unbelievable... That is Antiochus and their army?!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -683,17 +683,17 @@ return {
 				number = 2
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -704,10 +704,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do you think we could land and try to ally with her?",
 			typewriter = {
 				speed = 0.05,
@@ -718,10 +718,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Please be sensible, Miss Governor! You haven't even persuaded Compiler to your side yet!",
 			typewriter = {
 				speed = 0.05,
@@ -732,10 +732,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It borders on a miracle that she's letting us go. Approaching her would be beyond foolhardy.",
 			typewriter = {
 				speed = 0.05,
@@ -746,10 +746,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Gotta agree.",
 			typewriter = {
 				speed = 0.05,
@@ -760,10 +760,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Same! She'll pump us full of lead if we come close, even if we don't act hostile!",
 			typewriter = {
 				speed = 0.05,
@@ -774,10 +774,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's not poke the bear, okay?!",
 			typewriter = {
 				speed = 0.05,
@@ -788,10 +788,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Alright, alright. I just thought it was worth considering.",
 			typewriter = {
 				speed = 0.05,
@@ -802,10 +802,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahem. On another subject... Glorious, the land I preside over just so happens to be in need of an aircraft carrier.",
 			typewriter = {
 				speed = 0.05,
@@ -816,10 +816,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'd like to formally invite you to join the fleet and oversee the Nile with me. What do you say?",
 			typewriter = {
 				speed = 0.05,
@@ -830,10 +830,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "That's a most gracious offer of you, but I'm afraid I must decline. I've already decided I will accompany the Commander to test site beta.",
 			typewriter = {
 				speed = 0.05,
@@ -844,10 +844,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm not joking or being polite with this offer. I'm serious. Would you at least take it seriously?",
 			typewriter = {
 				speed = 0.05,
@@ -858,10 +858,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Very well. I truly and seriously appreciate the kind gesture.",
 			typewriter = {
 				speed = 0.05,
@@ -872,10 +872,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahem...",
 			typewriter = {
 				speed = 0.05,
@@ -912,10 +912,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We're already there? Well, thank you for giving us a ride.",
 			typewriter = {
 				speed = 0.05,
@@ -939,10 +939,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I look forward to the day that we'll meet again, our trusted allies.",
 			typewriter = {
 				speed = 0.05,
@@ -966,10 +966,10 @@ return {
 			portrait = 205160,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
+			actorName = "Lion",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Lion",
+			hidePaintObj = true,
 			say = "I remember! Goodbye, all of you!",
 			typewriter = {
 				speed = 0.05,
@@ -980,10 +980,10 @@ return {
 			portrait = 202350,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
+			actorName = "Cleopatra",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Cleopatra",
+			hidePaintObj = true,
 			say = "I hope we shall meet again, Miss Belfast.",
 			typewriter = {
 				speed = 0.05,
@@ -1004,28 +1004,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_590",
+			bgm = "story-royalnavy-serious",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After seeing Lion's team off, the train starts heading straight toward the well-concealed Camelot.",
-			bgm = "story-royalnavy-serious",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1033,8 +1033,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_590",
 			hidePaintObj = true,
 			say = "These few days have been fraught with danger and confusion. We were even forced to fight for our lives.",
@@ -1044,8 +1044,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_590",
 			hidePaintObj = true,
 			say = "It has yielded good things, however. Elizabeth solidified an alliance, we rescued Glorious, and saved hundreds upon hundreds of worlds from sure destruction, all while bringing everyone home in one piece.",
@@ -1055,8 +1055,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_590",
 			hidePaintObj = true,
 			say = "I can now with certainty say that this mission has been a great success.",
@@ -1066,8 +1066,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{

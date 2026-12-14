@@ -1,7 +1,7 @@
 return {
-	time = 1,
-	name = "2026虎UR活动 EX困难 弹幕吸血",
 	init_effect = "",
+	name = "2026虎UR活动 EX困难 弹幕吸血",
+	time = 1,
 	stack = 1,
 	id = 201921,
 	picture = "",

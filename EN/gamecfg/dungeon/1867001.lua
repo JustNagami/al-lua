@@ -6,8 +6,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 300,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-80,
 				20,
@@ -71,36 +71,36 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 1.5,
+									switchType = 1,
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 1.5,
 									setAI = 20006
 								},
 								{
-									index = 1,
 									switchType = 1,
 									switchTo = 2,
+									index = 1,
 									switchParam = 1.5,
 									addWeapon = {
 										3217001
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 3.5,
 									switchTo = 3,
 									index = 2,
-									switchParam = 3.5,
+									switchType = 1,
 									setAI = 10001,
 									addWeapon = {
 										3217002
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 1,
 									switchTo = 4,
 									index = 3,
-									switchParam = 1,
+									switchType = 1,
 									setAI = 70188,
 									removeWeapon = {
 										3217001,
@@ -108,9 +108,9 @@ return {
 									}
 								},
 								{
-									index = 4,
 									switchType = 1,
 									switchTo = 5,
+									index = 4,
 									switchParam = 2,
 									addWeapon = {
 										3217003,
@@ -118,9 +118,9 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 6,
+									index = 5,
 									switchParam = 2,
 									addWeapon = {
 										3217005,
@@ -128,45 +128,45 @@ return {
 									}
 								},
 								{
-									index = 6,
 									switchType = 1,
 									switchTo = 7,
+									index = 6,
 									switchParam = 1,
 									removeWeapon = {
 										3217005
 									}
 								},
 								{
-									index = 7,
 									switchType = 1,
 									switchTo = 8,
+									index = 7,
 									switchParam = 2,
 									addWeapon = {
 										3217005
 									}
 								},
 								{
-									index = 8,
 									switchType = 1,
 									switchTo = 9,
+									index = 8,
 									switchParam = 1,
 									removeWeapon = {
 										3217005
 									}
 								},
 								{
-									index = 9,
 									switchType = 1,
 									switchTo = 10,
+									index = 9,
 									switchParam = 3.8,
 									addWeapon = {
 										3217005
 									}
 								},
 								{
-									index = 10,
 									switchType = 1,
 									switchTo = 11,
+									index = 10,
 									switchParam = 1,
 									removeWeapon = {
 										3217003,
@@ -176,9 +176,9 @@ return {
 									}
 								},
 								{
-									index = 11,
 									switchType = 1,
 									switchTo = 12,
+									index = 11,
 									switchParam = 4.5,
 									addWeapon = {
 										3217007,
@@ -186,18 +186,18 @@ return {
 									}
 								},
 								{
-									index = 12,
 									switchType = 1,
 									switchTo = 13,
+									index = 12,
 									switchParam = 11.5,
 									addWeapon = {
 										3217009
 									}
 								},
 								{
-									index = 13,
 									switchParam = 6,
 									switchTo = 14,
+									index = 13,
 									switchType = 1,
 									addWeapon = {
 										3217010,
@@ -210,27 +210,27 @@ return {
 									}
 								},
 								{
-									index = 14,
 									switchType = 1,
 									switchTo = 15,
+									index = 14,
 									switchParam = 6,
 									addWeapon = {
 										3217012
 									}
 								},
 								{
-									index = 15,
 									switchType = 1,
 									switchTo = 16,
+									index = 15,
 									switchParam = 6,
 									addWeapon = {
 										3217013
 									}
 								},
 								{
-									index = 16,
 									switchType = 1,
 									switchTo = 1,
+									index = 16,
 									switchParam = 2,
 									removeWeapon = {
 										3217010,
@@ -258,8 +258,8 @@ return {
 					conditionType = 1,
 					preWaves = {},
 					triggerParams = {
-						op = 0,
-						key = "warning"
+						key = "warning",
+						op = 0
 					}
 				}
 			}

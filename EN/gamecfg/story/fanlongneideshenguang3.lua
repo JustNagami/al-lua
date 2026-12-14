@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_530",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After a bumpy ride, Marco Polo and her aides arrived at their destination.",
-			bgm = "story-theme-sardinia",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "Exiting their car, they found that their escort – Maggiore Baracca – was already waiting for them in front of the church.",
@@ -63,12 +63,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_530",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "With a courteous bow, Maggiore Baracca introduced herself to Marco Polo.",
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "Faced with such a grand and splendid reception, Marco Polo was overcome with emotion.",
@@ -187,11 +187,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(But in this place, I'M the important one! Ohohoho!)",
@@ -216,11 +216,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Incidentally, what is this church? Is this Armory of God 9, the one I'm going to open?",
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "Although the building before her certainly was impressive, it didn't quite fit with her image of an Armory of God.",
@@ -256,11 +256,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hmm... I suppose that makes sense. If you want to hide a big structure, put it underwater or underground.",
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "Sensing the inquisitive eyes of onlookers, she cut herself short and looked around with a hint of awkwardness.",
@@ -296,8 +296,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "Turning her gaze upward, she caught sight of two figures who she recognized.",
@@ -309,9 +309,9 @@ return {
 		{
 			portrait = 601080,
 			side = 2,
-			bgName = "star_level_bg_530",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			bgName = "star_level_bg_530",
 			hidePainting = true,
 			actor = 601080,
 			nameColor = "#A9F548FF",
@@ -322,17 +322,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -340,12 +340,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_530",
+			side = 2,
+			soundeffect = "event:/ui/kuaimen",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "SNAP!",
-			soundeffect = "event:/ui/kuaimen",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -422,9 +422,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_530",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			bgName = "star_level_bg_530",
 			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -434,17 +434,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -452,11 +452,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(No, wait... Calm down! They could be natives to this test site for all I know!)",
@@ -507,8 +507,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "Carducci noticed that Marco Polo was staring at them, so she issued an explanation.",
@@ -518,11 +518,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Interesting... Has it been long since they were materialized?",
@@ -561,11 +561,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Magnificent. The more people to photograph my splendor, the better, I say!",
@@ -611,27 +611,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "Maggiore Baracca escorted the Apostle and her aides underground and went through a tunnel hidden behind a secret passage.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -639,8 +639,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "At the end of the tunnel, the walls around them turned metal. The lighting and general structure, too, were radically different from what they saw before.",
@@ -650,8 +650,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "At some point, Raffaello had also overtaken Baracca as the one walking at the front.",
@@ -676,11 +676,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Republic of Florence",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Whatever you do, don't go in front of me until the safety check is finished!",
@@ -690,8 +690,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Raffaello went straight forward, approaching a high-security gate.",
@@ -746,8 +746,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "While thoughts rushed through Marco Polo's head, Raffaello completed the first checkpoint's verification process.",
@@ -757,8 +757,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "The heavy gate slowly opened, and as soon as the path forward appeared, a realization dawned upon Marco Polo.",
@@ -768,11 +768,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Raffaello... Didn't you say I was the only one who could open this door?",
@@ -812,11 +812,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Republic of Florence",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I'm kidding. I can only get us through the outer checkpoints. Opening the gate to the Armory proper – only you can do that!",
@@ -826,11 +826,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "But it's still part of the same facility... Isn't that strange to you?",
@@ -937,11 +937,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ahh, so even the little things you doodle contain a safeguarding, sacred power, do they?",
@@ -986,11 +986,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Let's say I don't know what you mean by \"conceptualize something\" and \"how compatible with God's machines you are.\" How would you explain it?",
@@ -1119,8 +1119,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Raffaello remembered the importance of not slandering the Holy See right in front of the Apostle.",
@@ -1130,8 +1130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "She made an awkward expression, then looked anxiously in Marco Polo's direction.",
@@ -1141,8 +1141,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "The Apostle was not stirred in the least. Indeed, she looked indifferent, like her mind was somewhere else entirely.",
@@ -1152,11 +1152,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(So she can use her conceptual ability through art, but she must obey the Holy See's rules... Don't I make the rules, though? I'm the Apostle, for heaven's sake!)",
@@ -1181,11 +1181,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(Yes! That's what I'll do! After all, the Apostle should at least possess a fleet devoted to her!)",
@@ -1274,11 +1274,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Raffaello, when you paint for me next time, could you provide me with some more... creative designs?",
@@ -1348,11 +1348,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ah... You are an ingenious artist! You know just what I like!",
@@ -1427,13 +1427,13 @@ return {
 			}
 		},
 		{
-			actor = 601110,
 			nameColor = "#A9F548FF",
+			side = 0,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			actor = 601110,
 			hideOther = true,
 			actorName = "Giosuè Carducci & Maggiore Baracca",
-			side = 0,
+			hidePaintObj = true,
 			say = "……………………",
 			typewriter = {
 				speed = 0.05,

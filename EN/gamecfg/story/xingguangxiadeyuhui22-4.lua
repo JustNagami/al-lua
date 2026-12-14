@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "theme-starbeast",
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-starbeast",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -79,10 +79,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What was that noise? Did the energy tower just explode?!",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Curses... It overheated! The barrier held, but the tower didn't!",
 			typewriter = {
 				speed = 0.05,
@@ -159,27 +159,27 @@ return {
 			portrait = 9703050,
 			side = 2,
 			bgName = "bg_yuhui_cg_4",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "Your death will be the Admiral Hipper class' crowning achievement!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_4",
 			hidePaintObj = true,
 			say = "Hipper gazed up at the vast sky and declared her intent for all to hear.",
@@ -336,10 +336,10 @@ return {
 			portrait = 9703050,
 			side = 2,
 			bgName = "bg_yuhui_cg_4",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "Heheh...",
 			typewriter = {
 				speed = 0.05,
@@ -350,10 +350,10 @@ return {
 			portrait = 9703050,
 			side = 2,
 			bgName = "bg_yuhui_cg_4",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "Cut the crap and come at me!",
 			typewriter = {
 				speed = 0.05,

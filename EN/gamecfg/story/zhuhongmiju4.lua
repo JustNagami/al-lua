@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Crimson Prelusion\n\n<size=45>4 Dream - Vainglorious</size>",
@@ -14,12 +14,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
-			say = "Somewhere in the Sardegna Empire, two shipgirls were walking through a garden, admiring all the flowers.",
 			bgm = "story-italy",
+			say = "Somewhere in the Sardegna Empire, two shipgirls were walking through a garden, admiring all the flowers.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -257,12 +257,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmph! I, on the other hand, couldn't care less about you!",
 			typewriter = {
 				speed = 0.05,
@@ -275,16 +275,16 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-marcopolo",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The sky burst with a dazzling light, and a throne adorned with white wings revealed itself.",
-			bgm = "theme-marcopolo",
 			movableNode = {
 				{
-					time = 1000,
 					name = "makeboluo_wangzuo",
+					time = 1000,
 					spine = {
 						action = "attack",
 						scale = 0.9
@@ -302,17 +302,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -334,10 +334,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "All the land beneath the throne vanished in an instant, being replaced by a whiteness that spanned from horizon to horizon.",
 			effects = {
 				{
@@ -355,8 +355,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "The throne slowly descended from the sky, and its pilot came into view.",
@@ -382,10 +382,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As for YOU... Who are you?",
 			typewriter = {
 				speed = 0.05,
@@ -396,10 +396,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Vile creatures like you have no place in my glorious empire!",
 			typewriter = {
 				speed = 0.05,
@@ -436,10 +436,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Vanish from my sight!",
 			typewriter = {
 				speed = 0.05,
@@ -452,10 +452,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "Struck with holy light, the doppelganger of Amagi was reduced to black mist before vanishing altogether.",
 			effects = {
 				{
@@ -473,8 +473,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "The next moment, a set of torii gates appeared in the dreamscape, from out of which Shinano leaped forth.",
@@ -487,10 +487,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Marco Polo, you must think carefully before you act in this dream world!",
 			typewriter = {
 				speed = 0.05,
@@ -501,10 +501,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In these circumstances, haphazard movement is very dangerous...",
 			typewriter = {
 				speed = 0.05,
@@ -567,10 +567,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Use your eyes, woman! I've gained a new source of power and effortlessly crushed this illusion with it!",
 			typewriter = {
 				speed = 0.05,
@@ -583,12 +583,12 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Next, I will realize the next step of my plan! I only just came up with it, but no matter!",
 			typewriter = {
 				speed = 0.05,
@@ -604,10 +604,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You, Shinano – it was you who awoke me, no?",
 			typewriter = {
 				speed = 0.05,
@@ -615,12 +615,12 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then I have a trustworthy ally! Magnificent! I guarantee you will get your share of the pie later!",
 			typewriter = {
 				speed = 0.05,
@@ -636,10 +636,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It was this one who awoke you, yes – however, you are still dreaming, and the power you feel is but my own...",
 			typewriter = {
 				speed = 0.05,
@@ -650,10 +650,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Still dreaming\"? So what I see here is not reality, even though I'm awake?",
 			typewriter = {
 				speed = 0.05,
@@ -677,10 +677,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Your mind is still in the dreamscape... All this one did was pull you here...",
 			typewriter = {
 				speed = 0.05,
@@ -704,10 +704,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Thank goodness it's just a dream... No, wait, that's not good at all!",
 			typewriter = {
 				speed = 0.05,
@@ -749,10 +749,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So I'm trapped, then?!",
 			typewriter = {
 				speed = 0.05,
@@ -768,10 +768,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My power will not hold for long... I awoke you so I could ask you questions on behalf of Clemenceau...",
 			typewriter = {
 				speed = 0.05,
@@ -795,10 +795,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You must... This one shan't leave empty-handed...",
 			typewriter = {
 				speed = 0.05,
@@ -809,10 +809,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -823,10 +823,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -834,12 +834,12 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well? Are you going to stare all day or ask your questions? You're wasting your limited time!",
 			typewriter = {
 				speed = 0.05,
@@ -855,10 +855,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I said I won't tell HER a damn thing! That doesn't mean I won't answer your questions!",
 			typewriter = {
 				speed = 0.05,
@@ -882,10 +882,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Know you anything about a Sakuran envoy lending your country a fragment of the Watatsumi?",
 			typewriter = {
 				speed = 0.05,
@@ -909,10 +909,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Tsk! Right!",
 			typewriter = {
 				speed = 0.05,
@@ -923,10 +923,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes? Do you remember something?",
 			typewriter = {
 				speed = 0.05,
@@ -937,10 +937,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No, forget it! I know nothing about any blasted Watatsumi fragment!",
 			typewriter = {
 				speed = 0.05,
@@ -956,10 +956,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Very well... Then, know you about any other sort of gift from the Sakura Empire?",
 			typewriter = {
 				speed = 0.05,
@@ -983,10 +983,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I believe I put them in a warehouse in Venice.",
 			typewriter = {
 				speed = 0.05,
@@ -1014,10 +1014,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You did WHAT?! That was MY private warehouse!",
 			typewriter = {
 				speed = 0.05,
@@ -1045,10 +1045,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wh-whatever! I never said you COULDN'T search it!",
 			typewriter = {
 				speed = 0.05,
@@ -1059,10 +1059,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Just know that those artifacts are all invaluable! Search if you must, but be careful with them!",
 			typewriter = {
 				speed = 0.05,
@@ -1086,10 +1086,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If that'll... be all... I'll just... Zzzzz...",
 			typewriter = {
 				speed = 0.05,
@@ -1097,27 +1097,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_499",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_499",
 			say = "Marco Polo and her throne were there one moment, then gone the next.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1128,9 +1128,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Marco!",
 			typewriter = {
 				speed = 0.05,
@@ -1159,10 +1159,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The power given unto me by the dream ran out... Now she sleeps once more...",
 			typewriter = {
 				speed = 0.05,
@@ -1199,10 +1199,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm afraid 'tis complicated... This one shall explain it in the waking world...",
 			typewriter = {
 				speed = 0.05,

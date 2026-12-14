@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,8 +23,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_308",
 			hidePaintObj = true,
 			say = "After the walk, I take Bois Belleau to the relaxation room.",
@@ -33,9 +33,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_308",
 			hidePaintObj = true,
 			say = "The easygoing music she always has in her examination room fills the room as the gentle sunlight filters into the room.",
@@ -74,10 +74,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's definitely a nice place for relaxing. The lighting is just right, and so are the temperature and the music. When did you put all this together, though?",
 			typewriter = {
 				speed = 0.05,
@@ -101,10 +101,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander... You must have been up really early. And all of this, just for me?",
 			typewriter = {
 				speed = 0.05,
@@ -128,10 +128,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Seeing as you put in all this effort, I'll be good and rest for twenty minutes.",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes. I know you did all of this to help me relax, but my mind is so preoccupied with work... I can't seem to bring myself to relax.",
 			typewriter = {
 				speed = 0.05,
@@ -238,10 +238,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Your touch is strong, yet comforting. It looks like you're about to beat me at my own game.",
 			typewriter = {
 				speed = 0.05,
@@ -265,10 +265,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't get ahead of yourself now...",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, how about you close your eyes and rest a little too?",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We promised to rely on each other, remember?",
 			typewriter = {
 				speed = 0.05,
@@ -350,10 +350,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This position is not the most common for napping, is it?",
 			typewriter = {
 				speed = 0.05,
@@ -364,10 +364,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander...",
 			typewriter = {
 				speed = 0.05,
@@ -390,10 +390,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I feel so safe...",
 			typewriter = {
 				speed = 0.05,
@@ -401,14 +401,14 @@ return {
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Before I realize it, my eyes are closed as well. I'm enveloped by the soothing music and the sound of her breathing. In the end, we spend the afternoon sleeping together.",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Before I realize it, my eyes are closed as well. I'm enveloped by the soothing music and the sound of her breathing. In the end, we spend the afternoon sleeping together.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

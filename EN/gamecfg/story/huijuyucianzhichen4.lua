@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Whence the Dust Settles\n\n<size=45>4 Hope</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_508",
+			bgm = "theme-starsea-core",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Over in the Orthodoxy's capital, Shinano retired to her room for the night, having accomplished her mission.",
-			bgm = "theme-starsea-core",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
 			say = "In her hand was the Watatsumi fragment that awoke her from her illusion. She stared at it, and a strange feeling suddenly welled in her.",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
 			say = "A feeling so familiar, so old.",
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
 			say = "It was the feeling of slipping into a dream again.",
@@ -76,28 +76,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_bianzhihua_1",
+			bgm = "story-nailuo-theme",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A blood moon shone on a world wrapped in dark mist. Countless red spider lilies bloomed all around.",
-			bgm = "story-nailuo-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "She looked up at the sky and knew intuitively that power was flowing into that massive, dead tree at the center of the world.",
@@ -149,10 +149,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A withered sakura tree... Is it a Sacred Sakura?",
 			typewriter = {
 				speed = 0.05,
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "Sensing a strange energy coursing through the skies and lands, she tried to extract information from the dream.",
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "Then, a streak of purple crossed her mind in this deep red world.",
@@ -215,10 +215,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Musashi?",
 			typewriter = {
 				speed = 0.05,
@@ -226,27 +226,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_bianzhihua_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_bianzhihua_1",
 			say = "There, in the sea of spider lilies, a figure stood out – Shinano could sense that it was Musashi.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -257,10 +257,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Good... I drew the attention of all the enemies. None should stand in Zuikaku's way now.",
 			typewriter = {
 				speed = 0.05,
@@ -296,8 +296,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "Musashi did not answer. In fact, she seemed wholly unaware of Shinano's existence as she began to use the power of her secret weapon again.",
@@ -322,8 +322,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "Shinano tried to grab her shoulder, but her hand slipped right through Musashi's body, like she were a ghost.",
@@ -336,10 +336,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*cough cough*... Even just maintaining this state is draining all my energy... I need to move, fast...",
 			typewriter = {
 				speed = 0.05,
@@ -347,8 +347,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "Musashi looked behind her at the great tree at the world's center and began moving once more.",
@@ -358,27 +358,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_bianzhihua_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_bianzhihua_1",
 			say = "Pouring her very life essence into her \"trump card,\" Musashi walked forward through the ritual's barrier.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -386,8 +386,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "Though the black mist attacked her again and again, she struck it down each time, sending it flying in all directions.",
@@ -397,8 +397,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "This back and forth of attacking and defending continued for an eternity, until finally, Musashi's soul was on the brink of extinguishing.",
@@ -410,9 +410,9 @@ return {
 		{
 			expression = 6,
 			side = 2,
+			dir = 1,
 			bgName = "bg_bianzhihua_cg1",
 			hidePainting = true,
-			dir = 1,
 			bgm = "story-maystorm",
 			actor = 305100,
 			nameColor = "#A9F548FF",
@@ -423,17 +423,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -518,9 +518,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			bgName = "bg_bianzhihua_1",
 			paintingNoise = true,
-			dir = 1,
 			actor = 307080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -530,17 +530,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -581,10 +581,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If the Yamato class' strength truly is tied to the Watatsumi, then surely this one can help you...",
 			typewriter = {
 				speed = 0.05,
@@ -622,8 +622,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "That moment, Shinano saw a smile form on Musashi's face.",
@@ -633,8 +633,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "She knew Musashi wasn't smiling at her, and yet, it shook her core all the same.",
@@ -647,10 +647,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That this end would come was only natural. I have regrets, but I will not fear...",
 			typewriter = {
 				speed = 0.05,
@@ -661,10 +661,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "All that lives must die. In this world, ships and humans alike are but fleeting phantasms.",
 			typewriter = {
 				speed = 0.05,
@@ -675,10 +675,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee...",
 			typewriter = {
 				speed = 0.05,
@@ -717,10 +717,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait, Musashi... There must be another way...",
 			typewriter = {
 				speed = 0.05,
@@ -771,8 +771,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_bianzhihua_cg99",
-			hidePainting = true,
 			dir = 1,
+			hidePainting = true,
 			actor = 305100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -782,17 +782,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -806,9 +806,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_bianzhihua_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Abruptly, a swarm of golden butterflies glowing like the morning sun surrounded Shinano. They lit up the sea and the dark sky.",
 			typewriter = {
@@ -816,17 +816,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -840,28 +840,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_bianzhihua_3",
+			bgm = "battle-xinnong-image",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The light receded, and she found herself in a place she had seen so many times before.",
-			bgm = "battle-xinnong-image",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -885,10 +885,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bianzhihua_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Finally... I'm finally back here...",
 			typewriter = {
 				speed = 0.05,
@@ -896,8 +896,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_3",
 			hidePaintObj = true,
 			say = "The two waves endlessly lapping at each other. The boundless realm. The no man's land she sees only in her dreams.",
@@ -907,8 +907,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_3",
 			hidePaintObj = true,
 			say = "Looking up, she saw something she had never seen here before – golden butterflies, grouping together and flying into the distance.",
@@ -918,8 +918,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_3",
 			hidePaintObj = true,
 			say = "In that distance – red torii gates. The gates that connect fragmented dreams.",
@@ -929,8 +929,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_3",
 			hidePaintObj = true,
 			say = "The butterflies connected the gates through many glittering lines, seemingly guiding Shinano to the next dream.",

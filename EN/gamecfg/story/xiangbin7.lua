@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_189",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Vineyard",
+			bgName = "star_level_bg_189",
 			bgm = "story-richang-relax",
+			say = "Vineyard",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_189",
 			hidePaintObj = true,
 			say = "It's been a few months, and autumn has rolled around. The vines fully cover their wooden frames, and the scent of ripe fruit fills the air. Today, I return here with Champagne.",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_189",
 			hidePaintObj = true,
 			say = "With the intent of opening the bottle of champagne we made that day, of course.",
@@ -82,10 +82,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Since the moment we sealed it in its bottle, even the passage of time has become a part of the champagne.",
 			typewriter = {
 				speed = 0.05,
@@ -96,10 +96,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, let us witness its awakening.",
 			typewriter = {
 				speed = 0.05,
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_189",
 			hidePaintObj = true,
 			say = "And with a solemn pop, the bottle is opened. The sparkly champagne releases a delightful fruity scent as it's poured into the glass.",
@@ -146,10 +146,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Indeed I have. I dub it \"The Now.\"",
 			typewriter = {
 				speed = 0.05,
@@ -173,10 +173,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It has neither the grand presence of a century-old oak, nor the baggage of a long lineage, or any mentions in famous almanacs.",
 			typewriter = {
 				speed = 0.05,
@@ -187,10 +187,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There is no long story weighing it down... But it embodies a definite warmth and soul in this very moment.",
 			typewriter = {
 				speed = 0.05,
@@ -213,8 +213,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_189",
 			hidePaintObj = true,
 			say = "We clink our glasses together to toast, a satisfying ringing echoing around us.",
@@ -227,10 +227,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "To \"The Now.\"",
 			typewriter = {
 				speed = 0.05,
@@ -251,8 +251,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_189",
 			hidePaintObj = true,
 			say = "I take a small sip. The first thing that hits me is some acidic notes, followed by a fruity scent and a final sweet and smooth aftertaste.",
@@ -262,14 +262,14 @@ return {
 			}
 		},
 		{
-			actor = 899020,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Champagne seems to enjoy herself as well, her eyes overcome with a strong emotion I can't quite place.",
 			hideRecordIco = true,
+			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Champagne seems to enjoy herself as well, her eyes overcome with a strong emotion I can't quite place.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -279,10 +279,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's so sweet.",
 			typewriter = {
 				speed = 0.05,
@@ -293,10 +293,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's a flavor far more intense than anything I imagined.",
 			typewriter = {
 				speed = 0.05,
@@ -322,10 +322,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -351,10 +351,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Will you listen to my request?",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, I've always asked myself one question. Why do I exist?",
 			typewriter = {
 				speed = 0.05,
@@ -407,10 +407,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And I have finally found my answer.",
 			typewriter = {
 				speed = 0.05,
@@ -451,10 +451,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let us revel in the now... So it may tie us together as we rise towards tomorrow. That we may weave a yet unknown future.",
 			typewriter = {
 				speed = 0.05,
@@ -480,10 +480,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -507,10 +507,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do you think we may have more chances to create moments like this together?",
 			typewriter = {
 				speed = 0.05,
@@ -534,10 +534,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Each new brew will bear a name that only belongs to us.",
 			typewriter = {
 				speed = 0.05,
@@ -548,10 +548,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The blank pages of my diary shall await our new memories.",
 			typewriter = {
 				speed = 0.05,
@@ -562,10 +562,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let us keep this going...",
 			typewriter = {
 				speed = 0.05,
@@ -576,10 +576,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_189",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Writing, dancing... And reveling in the fruits of our labor.",
 			typewriter = {
 				speed = 0.05,
@@ -587,8 +587,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_189",
 			hidePaintObj = true,
 			say = "The twilight sun casts a shadow over us both. The long, parallel shadows stretch until they diffuse together.",
@@ -598,8 +598,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_189",
 			hidePaintObj = true,
 			say = "The now... Stretching unto eternity.",
@@ -609,8 +609,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_189",
 			hidePaintObj = true,
 			say = "And our eternity starts now.",

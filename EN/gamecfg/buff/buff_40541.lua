@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 40541,
 	picture = "",
 	desc = "5点额外氧气",
 	stack = 1,
-	id = 40541,
+	color = "yellow",
 	icon = 40540,
 	last_effect = "",
 	effect_list = {
@@ -16,8 +16,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "oxyMax",
-				number = 5
+				number = 5,
+				attr = "oxyMax"
 			}
 		}
 	}

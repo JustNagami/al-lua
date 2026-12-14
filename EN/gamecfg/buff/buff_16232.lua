@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				type = "airAssist",
-				number = -0.035
+				number = -0.035,
+				type = "airAssist"
 			}
 		},
 		{
@@ -37,8 +37,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.035
+					number = -0.035,
+					type = "airAssist"
 				}
 			},
 			{
@@ -61,8 +61,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.04
+					number = -0.04,
+					type = "airAssist"
 				}
 			},
 			{
@@ -85,8 +85,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.045
+					number = -0.045,
+					type = "airAssist"
 				}
 			},
 			{
@@ -109,8 +109,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.05
+					number = -0.05,
+					type = "airAssist"
 				}
 			},
 			{
@@ -133,8 +133,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.055
+					number = -0.055,
+					type = "airAssist"
 				}
 			},
 			{
@@ -157,8 +157,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.06
+					number = -0.06,
+					type = "airAssist"
 				}
 			},
 			{
@@ -181,8 +181,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.065
+					number = -0.065,
+					type = "airAssist"
 				}
 			},
 			{
@@ -205,8 +205,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.07
+					number = -0.07,
+					type = "airAssist"
 				}
 			},
 			{
@@ -229,8 +229,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.075
+					number = -0.075,
+					type = "airAssist"
 				}
 			},
 			{
@@ -253,8 +253,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.08
+					number = -0.08,
+					type = "airAssist"
 				}
 			},
 			{
@@ -268,9 +268,9 @@ return {
 			}
 		}
 	},
-	time = 60,
 	name = "",
 	init_effect = "jinengchufared",
+	time = 60,
 	picture = "",
 	desc = "航空时间减少埃塞克斯级",
 	stack = 1,

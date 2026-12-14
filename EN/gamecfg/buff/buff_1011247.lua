@@ -140,12 +140,12 @@ return {
 			}
 		}
 	},
-	time = 3,
-	name = "",
 	init_effect = "",
+	name = "",
+	time = 3,
+	desc = "HOT",
 	stack = 1,
 	id = 1011247,
 	icon = 11240,
-	last_effect = "Health",
-	desc = "HOT"
+	last_effect = "Health"
 }

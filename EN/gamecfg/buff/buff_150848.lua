@@ -8,9 +8,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				do_when_hit = "intercept",
 				effect = "shield02",
 				count = 10,
+				do_when_hit = "intercept",
 				bulletType = 1,
 				cld_list = {
 					{
@@ -44,9 +44,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				do_when_hit = "intercept",
 				effect = "shield02",
 				count = 10,
+				do_when_hit = "intercept",
 				bulletType = 1,
 				cld_list = {
 					{
@@ -83,9 +83,9 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "盾",
 	time = 15,
+	name = "盾",
+	init_effect = "",
 	picture = "",
 	desc = "盾",
 	stack = 1,

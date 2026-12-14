@@ -2,8 +2,8 @@ return {
 	hideRecord = true,
 	dialogbox = 2,
 	mode = 2,
-	alpha = 0,
 	id = "DORM3DLIMIT1101",
+	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
 	scripts = {

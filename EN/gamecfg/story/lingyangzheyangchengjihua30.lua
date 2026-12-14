@@ -8,28 +8,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			bgm = "qe-ova-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It amazes me how fast time flies. It was already time for Navi to graduate.",
-			bgm = "qe-ova-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room3",
 			hidePaintObj = true,
 			say = "I attended her prom... and that was it. Afterward, our lives went on like normal with seemingly little change.",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room3",
 			hidePaintObj = true,
 			say = "Granted, that's because she said she needed time to really consider her future career.",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room3",
 			hidePaintObj = true,
 			say = "I respected her choice and gave her both ample time and space to work things out.",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room3",
 			hidePaintObj = true,
 			say = "Fast forward to today, and she brought me to a café to have a serious talk.",
@@ -83,11 +83,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
-			actorName = "Navi",
 			tbActor = true,
 			actor = 2102,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "Uh, just so you know, there's no particular reason why I chose a café.",
 			typewriter = {
@@ -95,17 +95,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -116,10 +116,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_166",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2102,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "I just figured talking at home wouldn't lend enough gravity to the conversation, y'know?",
 			typewriter = {
@@ -131,10 +131,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_166",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2102,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "Anyway, I've been thinking a lot. About who I want to be.",
 			typewriter = {
@@ -146,10 +146,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_166",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2102,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "Should I be someone amazing? Someone rational? Or someone who I can't find the words to describe yet?",
 			typewriter = {
@@ -158,8 +158,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "She stirs her cup of coffee while speaking, like she's sorting through her thoughts at the same time.",
@@ -169,14 +169,14 @@ return {
 			}
 		},
 		{
-			actor = 2102,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_166",
-			hidePaintObj = true,
-			actorName = "Navi",
 			side = 2,
-			say = "After a lot of thinking, I realized that there's really no point in worrying about it...",
+			bgName = "star_level_bg_166",
 			tbActor = true,
+			actor = 2102,
+			actorName = "Navi",
+			hidePaintObj = true,
+			say = "After a lot of thinking, I realized that there's really no point in worrying about it...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -186,10 +186,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_166",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2102,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "I mean, no matter what I do, you'll always be there for me, ready to help, right?",
 			typewriter = {
@@ -201,10 +201,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_166",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2102,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "Basically, what I do or who I become is way less important than you simply being here to support me.",
 			typewriter = {
@@ -216,10 +216,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_166",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2102,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "Once that realization hit me, all my doubts went up in smoke.",
 			typewriter = {
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "While saying that, she slides her chair back a bit.",
@@ -239,27 +239,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg22",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg22",
 			say = "Jumping out of her seat, she suddenly produces a red paper bag.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -267,8 +267,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg22",
 			hidePaintObj = true,
 			say = "I can see her black dress fully now that she's standing up. It looks amazing on her.",
@@ -278,8 +278,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg22",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg22",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg22",
 			hidePaintObj = true,
 			say = "Cheeks flushed, she presents the gift to me.",
@@ -313,8 +313,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg22",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -325,8 +325,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg22",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg22",
 			hidePaintObj = true,
 			say = "The sun's grace shines upon us, preserving this warm moment forever.",

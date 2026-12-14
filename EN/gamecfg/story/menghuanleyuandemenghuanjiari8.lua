@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_181",
+			bgm = "story-fantasyland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When I leave the break area, I spy Yamashiro running toward me in a panic.",
-			bgm = "story-fantasyland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "I follow her to the starting point of the parade, and we manage to secure good seats.",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "The music starts as the floats drive over.",
@@ -106,12 +106,12 @@ return {
 			}
 		},
 		{
-			actor = 118021,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 118021,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whoa! Hey, Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -119,8 +119,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "Guam, star of the port, notices me. She and the other idols on the float wave at me.",
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "Noshiro brushes her hair behind her ear, revealing that it's flushed a tint of pink.",
@@ -204,10 +204,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205012,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmph! As the queen, my intention was to lead the parade myself.",
 			typewriter = {
 				speed = 0.05,
@@ -218,10 +218,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205012,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But Guam was so enthusiastic about organizing all of this... How could I refuse her?",
 			typewriter = {
 				speed = 0.05,
@@ -232,10 +232,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205012,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Servant! Stop sitting there and follow my float to the end. Your queen demands it!",
 			typewriter = {
 				speed = 0.05,
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "When I get up to follow, I'm interrupted by a roar from the float behind them.",
@@ -272,8 +272,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "I turn and see a giant, dragon-shaped contraption. Blücher hangs from it by one arm.",
@@ -286,10 +286,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403022,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh☆ Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -350,8 +350,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -360,8 +360,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -400,13 +400,13 @@ return {
 			}
 		},
 		{
-			actor = 403022,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 403022,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheheh☆ Y-you don't have to be mean! Aww...",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403022,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ooh, do you wanna touch it? It won't bite, I promise!",
 			typewriter = {
 				speed = 0.05,
@@ -428,8 +428,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "Immediately after, I hear another voice from atop the float.",
@@ -455,10 +455,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmph. Bow before me, mortal, and submit to my demands!",
 			typewriter = {
 				speed = 0.05,
@@ -466,8 +466,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -476,8 +476,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "Devonshire, dressed in her greater demon outfit, looks down at me chillingly.",
@@ -490,10 +490,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Grrr... Why do I have to dress like this?!",
 			typewriter = {
 				speed = 0.05,
@@ -501,8 +501,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -514,10 +514,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I didn't wanna be on this float in the first place! I don't even match you girls!",
 			typewriter = {
 				speed = 0.05,
@@ -525,8 +525,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "Heedless of Pamiat's complaints, the parade marches on.",
@@ -546,8 +546,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "I hop out of the stands and walk alongside the floats.",
@@ -557,8 +557,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "After Guam and Blücher's floats, the third one approaches...",
@@ -594,8 +594,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "A Wild West float, a demon-themed float, a fairy-tale float...",
@@ -605,8 +605,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "The parade carries on until it reaches the final float.",
@@ -616,8 +616,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "This one is like a moving garden, adorned with many cute ribbons, flowers, and the like.",
@@ -640,12 +640,12 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Amagi prepped this Grand Premium VIP Service just for you, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -689,8 +689,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "Akashi jumps off the float. Before I can answer, she impatiently pushes me toward it and makes me get on.",
@@ -713,8 +713,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "After a while, the girls from the other floats all gather on this one.",
@@ -736,12 +736,12 @@ return {
 			}
 		},
 		{
-			actor = 118021,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 118021,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahaha! Piece of cake for a star such as yours truly! Come on, everyone!",
 			typewriter = {
 				speed = 0.05,
@@ -754,12 +754,12 @@ return {
 			}
 		},
 		{
-			actor = 205012,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 205012,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Come and dance with me, servant!",
 			typewriter = {
 				speed = 0.05,
@@ -810,8 +810,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "Shipgirls flood onto the float one after another.",
@@ -863,10 +863,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, today's parade was a source of inspiration for me.",
 			typewriter = {
 				speed = 0.05,
@@ -887,8 +887,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "Cheery music mingles with my friends' voices as they echo through Dream Park.",

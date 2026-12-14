@@ -2,11 +2,11 @@ local var_0_0 = class("WSCarryItem", import(".WSMapTransform"))
 
 var_0_0.Fields = {
 	wsMapPath = "table",
-	active = "boolean",
+	carryItem = "table",
 	followList = "table",
 	theme = "table",
 	fleet = "table",
-	carryItem = "table"
+	active = "boolean"
 }
 var_0_0.Listeners = {
 	onUpdate = "Update",

@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 501090,
-			side = 2,
 			bgName = "star_level_bg_504",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
-			say = "Looks like we can't go any further...",
 			bgm = "yumia-az-story",
+			actor = 501090,
+			nameColor = "#A9F548FF",
+			say = "Looks like we can't go any further...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "Yumia put a hand on the barrier and sensed the current of pseudo-mana coursing within.",
 			typewriter = {
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "When she did, a new scene appeared to her.",
 			typewriter = {
@@ -165,28 +165,28 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
-			side = 2,
 			bgName = "star_level_bg_504",
+			side = 2,
+			oldPhoto = true,
+			bgm = "battle-dos-onstage",
 			nameColor = "#A9F548FF",
 			say = "Inside a storm, an army of steel fiercely attacked the barrier.",
-			bgm = "battle-dos-onstage",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -251,9 +251,9 @@ return {
 		{
 			expression = 7,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_504",
 			oldPhoto = true,
-			dir = 1,
 			actor = 11300010,
 			nameColor = "#A9F548FF",
 			say = "What is this? Did the memories in the pseudo-mana just manifest as an illusion?",
@@ -262,17 +262,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

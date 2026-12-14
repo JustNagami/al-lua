@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_3",
+			bgm = "battle-ironblood-defence",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The waters of the Mirror Sea begin to shift.",
-			bgm = "battle-ironblood-defence",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_3",
 			hidePaintObj = true,
 			say = "Its normally invisible boundary distorts, manifesting something like a barrier.",
@@ -50,10 +50,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I had no idea the Mirror Sea had such a hidden function... Another miracle wrought by the Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -64,10 +64,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Things are going surprisingly well so far!",
 			typewriter = {
 				speed = 0.05,
@@ -78,10 +78,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Commander's predictions of enemy numbers and positioning were spot-on.",
 			typewriter = {
 				speed = 0.05,
@@ -92,10 +92,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's almost like you can see the future! Frankly, it's kinda creepy...",
 			typewriter = {
 				speed = 0.05,
@@ -106,10 +106,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm just glad the Commander's on our side.",
 			typewriter = {
 				speed = 0.05,
@@ -120,10 +120,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Everything is going exactly the way you said... Then that must mean...",
 			typewriter = {
 				speed = 0.05,
@@ -144,27 +144,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_yuhui_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_yuhui_3",
 			say = "Our counteroffensive went smoothly. The enemy markers on the monitor vanished one after the next, and victory seemed but a shot away.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_3",
 			hidePaintObj = true,
 			say = "But right at that moment, a shocking development occurred.",
@@ -183,28 +183,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_cg_3",
+			bgm = "theme-starbeast",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A star overhead suddenly glows blindingly brightly, its magnified radiance lighting up half of the night sky in the blink of an eye.",
-			bgm = "theme-starbeast",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			hidePaintObj = true,
 			say = "The white heavens become diffused with innumerable blue lights that flicker in and out of existence. It's like someone has inverted the colors of the night.",
@@ -268,8 +268,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			hidePaintObj = true,
 			say = "Strange noises come in waves, seemingly shaking all the world through to our very souls.",
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			hidePaintObj = true,
 			say = "But the force is blocked by the Wall of Midgard, doing little more than causing some ripples on the barrier.",
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			hidePaintObj = true,
 			say = "Countless feelers appear, reaching into the sky as though trying to stitch it and the sea together.",
@@ -301,8 +301,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			hidePaintObj = true,
 			say = "The Eternal Star's barrage of shells blow them to smithereens. The pieces fall back down into the sea like hailstones.",
@@ -328,10 +328,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_yuhui_cg_3",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "Hipper, are you ready?",
 			typewriter = {
 				speed = 0.05,
@@ -342,10 +342,10 @@ return {
 			portrait = 9703050,
 			side = 2,
 			bgName = "bg_yuhui_cg_3",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "I've been waiting for this for a long time! Let me at it!",
 			typewriter = {
 				speed = 0.05,
@@ -356,10 +356,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_yuhui_cg_3",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "Everyone, focus your attacks on the Lord class!",
 			typewriter = {
 				speed = 0.05,
@@ -367,12 +367,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_yuhui_cg_3",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

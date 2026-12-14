@@ -1,13 +1,13 @@
 return {
-	id = "DORM3DVIDEO1402",
 	mode = 2,
 	shipGroup = 49905,
+	id = "DORM3DVIDEO1402",
 	label = "dorm3d_VIDEO_CHAT_LABEL",
 	scripts = {
 		{
-			say = "Wow, you answered fast this time.",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone25/dorm3d_aegir_telephone25",
+			wait = 1,
+			say = "Wow, you answered fast this time.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -38,9 +38,9 @@ return {
 			}
 		},
 		{
-			say = "Were you waiting all day with your finger hovering over the \"Answer\" button?",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone26/dorm3d_aegir_telephone26",
+			wait = 1,
+			say = "Were you waiting all day with your finger hovering over the \"Answer\" button?",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -71,9 +71,9 @@ return {
 			}
 		},
 		{
-			say = "Just admit it. You were practically begging for me to call you.",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone27/dorm3d_aegir_telephone27",
+			wait = 1,
+			say = "Just admit it. You were practically begging for me to call you.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -104,9 +104,9 @@ return {
 			}
 		},
 		{
-			say = "...Y-you admitted it that easily?!",
-			wait = 2,
 			voice = "event:/dorm/dorm3d_aegir_telephone28/dorm3d_aegir_telephone28",
+			wait = 2,
+			say = "...Y-you admitted it that easily?!",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -137,9 +137,9 @@ return {
 			}
 		},
 		{
-			say = "So much for all that teasing I wanted to do.",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone29/dorm3d_aegir_telephone29",
+			wait = 1,
+			say = "So much for all that teasing I wanted to do.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -170,9 +170,9 @@ return {
 			}
 		},
 		{
-			say = "Now all the jokes I prepared have gone to waste... What a shame.",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone30/dorm3d_aegir_telephone30",
+			wait = 1,
+			say = "Now all the jokes I prepared have gone to waste... What a shame.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -203,9 +203,9 @@ return {
 			}
 		},
 		{
-			say = "Oh, why did I call you? Hmm...",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone31/dorm3d_aegir_telephone31",
+			wait = 1,
+			say = "Oh, why did I call you? Hmm...",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -236,9 +236,9 @@ return {
 			}
 		},
 		{
-			say = "I wanted to hear your voice. A little more than usual, maybe. That's all.",
-			wait = 2,
 			voice = "event:/dorm/dorm3d_aegir_telephone32/dorm3d_aegir_telephone32",
+			wait = 2,
+			say = "I wanted to hear your voice. A little more than usual, maybe. That's all.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -269,9 +269,9 @@ return {
 			}
 		},
 		{
-			say = "What have you been doing?",
-			wait = 2,
 			voice = "event:/dorm/dorm3d_aegir_telephone33/dorm3d_aegir_telephone33",
+			wait = 2,
+			say = "What have you been doing?",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -302,9 +302,9 @@ return {
 			}
 		},
 		{
-			say = "Taking a moment away from work to look at all of our photos together?",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone34/dorm3d_aegir_telephone34",
+			wait = 1,
+			say = "Taking a moment away from work to look at all of our photos together?",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -335,19 +335,19 @@ return {
 			}
 		},
 		{
-			say = "Heehee... Good. You have my permission.",
+			voice = "event:/dorm/dorm3d_aegir_telephone35/dorm3d_aegir_telephone35",
 			wait = 1,
-			voice = "event:/dorm/dorm3d_aegir_telephone35/dorm3d_aegir_telephone35"
+			say = "Heehee... Good. You have my permission."
 		},
 		{
-			say = "But don't you think the real deal is a lot more enticing than any picture?",
+			voice = "event:/dorm/dorm3d_aegir_telephone36/dorm3d_aegir_telephone36",
 			wait = 1,
-			voice = "event:/dorm/dorm3d_aegir_telephone36/dorm3d_aegir_telephone36"
+			say = "But don't you think the real deal is a lot more enticing than any picture?"
 		},
 		{
-			say = "I feel the same way about you, after all.",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone37/dorm3d_aegir_telephone37",
+			wait = 1,
+			say = "I feel the same way about you, after all.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -378,9 +378,9 @@ return {
 			}
 		},
 		{
-			say = "We must meet. Right now.",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone38/dorm3d_aegir_telephone38",
+			wait = 1,
+			say = "We must meet. Right now.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -411,9 +411,9 @@ return {
 			}
 		},
 		{
-			say = "Either you can come over, or I'll come to you. The choice is yours.",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone39/dorm3d_aegir_telephone39",
+			wait = 1,
+			say = "Either you can come over, or I'll come to you. The choice is yours.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -444,14 +444,14 @@ return {
 			}
 		},
 		{
-			say = "You'd better think carefully about it, though.",
+			voice = "event:/dorm/dorm3d_aegir_telephone40/dorm3d_aegir_telephone40",
 			wait = 1,
-			voice = "event:/dorm/dorm3d_aegir_telephone40/dorm3d_aegir_telephone40"
+			say = "You'd better think carefully about it, though."
 		},
 		{
-			say = "One of them comes with a reward, and one comes with punishment...",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone41/dorm3d_aegir_telephone41",
+			wait = 1,
+			say = "One of them comes with a reward, and one comes with punishment...",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -482,9 +482,9 @@ return {
 			}
 		},
 		{
-			say = "Surely you understand?",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone42/dorm3d_aegir_telephone42",
+			wait = 1,
+			say = "Surely you understand?",
 			options = {
 				{
 					content = "I'm on my way.",
@@ -521,14 +521,14 @@ return {
 			}
 		},
 		{
-			say = "Heehee... You're confident in your decision.",
+			voice = "event:/dorm/dorm3d_aegir_telephone43/dorm3d_aegir_telephone43",
 			wait = 1,
-			voice = "event:/dorm/dorm3d_aegir_telephone43/dorm3d_aegir_telephone43"
+			say = "Heehee... You're confident in your decision."
 		},
 		{
-			say = "In that case, I'll tell you which you'll receive when you arrive.",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone44/dorm3d_aegir_telephone44",
+			wait = 1,
+			say = "In that case, I'll tell you which you'll receive when you arrive.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -559,9 +559,9 @@ return {
 			}
 		},
 		{
-			say = "Being made to wait... that's just where the thrill is, isn't it?",
-			wait = 0.5,
 			voice = "event:/dorm/dorm3d_aegir_telephone45/dorm3d_aegir_telephone45",
+			wait = 0.5,
+			say = "Being made to wait... that's just where the thrill is, isn't it?",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -592,9 +592,9 @@ return {
 			}
 		},
 		{
-			say = "Well, you'd better hurry over.",
-			wait = 0.5,
 			voice = "event:/dorm/dorm3d_aegir_telephone46/dorm3d_aegir_telephone46",
+			wait = 0.5,
+			say = "Well, you'd better hurry over.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -625,9 +625,9 @@ return {
 			}
 		},
 		{
-			say = "I can't wait to see how you react when you hear the answer...",
-			wait = 0.5,
 			voice = "event:/dorm/dorm3d_aegir_telephone47/dorm3d_aegir_telephone47",
+			wait = 0.5,
+			say = "I can't wait to see how you react when you hear the answer...",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -658,9 +658,9 @@ return {
 			}
 		},
 		{
-			say = "Heehee, just imagining it makes me tingle.",
-			wait = 0.5,
 			voice = "event:/dorm/dorm3d_aegir_telephone48/dorm3d_aegir_telephone48",
+			wait = 0.5,
+			say = "Heehee, just imagining it makes me tingle.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {

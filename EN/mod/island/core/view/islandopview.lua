@@ -1,14 +1,14 @@
 local var_0_0 = class("IslandOpView", import(".IslandBaseOpView"))
 
 var_0_0.OperationType = {
-	Harvest = 4,
+	Plant = 2,
 	MiningCollect = 3,
-	Interaction = 1,
-	None = 0,
-	Fishing = 7,
 	FellCollect = 6,
+	Fishing = 7,
+	Harvest = 4,
+	Interaction = 1,
 	WildGather = 5,
-	Plant = 2
+	None = 0
 }
 
 function var_0_0.GetUIName(arg_1_0)

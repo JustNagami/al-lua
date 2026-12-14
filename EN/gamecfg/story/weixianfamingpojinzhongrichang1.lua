@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_540",
+			bgm = "story-richang-refreshing",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Port - Lala's Improvised Laboratory",
-			bgm = "story-richang-refreshing",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,10 +49,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*yaaawn*... I need some sleep.",
 			typewriter = {
 				speed = 0.05,
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_540",
 			hidePaintObj = true,
 			say = "Nana yawned, her boredom plain on her face.",
@@ -84,12 +84,12 @@ return {
 			}
 		},
 		{
-			actor = 11100010,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yep! Just a little more! And I think I've already found a solution, too!",
 			typewriter = {
 				speed = 0.05,
@@ -97,8 +97,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -110,10 +110,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Momo, can you bring me the tools from over there?",
 			typewriter = {
 				speed = 0.05,
@@ -124,10 +124,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, and Nana, hold this here for me!",
 			typewriter = {
 				speed = 0.05,
@@ -135,13 +135,13 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			nameColor = "#A9F548FF",
+			side = 0,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
+			hideOther = true,
 			actor = 11100020,
 			actorName = "Nana Astar Deviluke",
-			side = 0,
+			hidePaintObj = true,
 			say = "Yeah, yeah.",
 			typewriter = {
 				speed = 0.05,
@@ -151,8 +151,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 11100030,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -161,13 +161,13 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			nameColor = "#A9F548FF",
+			side = 0,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
+			hideOther = true,
 			actor = 11100020,
 			actorName = "Momo Belia Deviluke",
-			side = 0,
+			hidePaintObj = true,
 			say = "Yes, Lala.",
 			typewriter = {
 				speed = 0.05,
@@ -177,8 +177,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 11100030,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -187,27 +187,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_540",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_540",
 			say = "Shortly after...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -218,10 +218,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh? That's weird... It still doesn't work.",
 			typewriter = {
 				speed = 0.05,
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_540",
 			hidePaintObj = true,
 			say = "Various oddly-shaped parts lay scattered on the floor around her.",
@@ -243,10 +243,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Lala, is there...",
 			typewriter = {
 				speed = 0.05,
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_540",
 			hidePaintObj = true,
 			say = "*knock* *knock*",
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_540",
 			hidePaintObj = true,
 			say = "A visitor at the door cut off Momo's words.",
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_540",
 			hidePaintObj = true,
 			say = "Outside the door, one perfectly elegant maid bowed politely. The dining cart behind her was lined with exquisite sweets.",
@@ -303,10 +303,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ooh~ Tea time already?",
 			typewriter = {
 				speed = 0.05,
@@ -314,12 +314,12 @@ return {
 			}
 		},
 		{
-			actor = 11100010,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I didn't even notice!",
 			typewriter = {
 				speed = 0.05,
@@ -327,8 +327,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -366,10 +366,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Thank you very much, Belfast.",
 			typewriter = {
 				speed = 0.05,
@@ -406,10 +406,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, do you know any girls who are good at inventions and repairing machines?",
 			typewriter = {
 				speed = 0.05,
@@ -420,10 +420,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If we had someone knowledgeable on hand, that might just fix Lala's problem right away.",
 			typewriter = {
 				speed = 0.05,
@@ -434,10 +434,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah! If I had an assistant, I could solve this a lot faster!",
 			typewriter = {
 				speed = 0.05,
@@ -458,8 +458,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_540",
 			hidePaintObj = true,
 			say = "The head maid sent a few messages and nodded to the Devilukes again.",
@@ -482,27 +482,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_148",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_148",
 			say = "After tea, Belfast showed the Deviluke sisters to da Vinci's place.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -510,8 +510,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "As for da Vinci herself, she was leaning into a strange machine such that only her lower body was exposed.",
@@ -551,8 +551,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "She finally wriggled out of the machine.",
@@ -565,10 +565,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Leonardo da Vinci, we need your help. Our sister Lala is struggling to repair a machine, and she could use an assistant.",
 			typewriter = {
 				speed = 0.05,
@@ -579,10 +579,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I know we have to talk about the whole reason we're here, but...",
 			typewriter = {
 				speed = 0.05,
@@ -593,10 +593,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm more curious about THAT! Da Vinci, what's that thing you're tinkering with?",
 			typewriter = {
 				speed = 0.05,
@@ -607,10 +607,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, this baby? She's my newest invention♪",
 			typewriter = {
 				speed = 0.05,
@@ -634,10 +634,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you feed it your tactics, it'll simulate them with various logical algorithms and automatically correct any mistakes~",
 			typewriter = {
 				speed = 0.05,
@@ -648,10 +648,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm still calibrating it, though, so it's a little buggy...",
 			typewriter = {
 				speed = 0.05,
@@ -659,8 +659,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "She rubbed the back of her neck bashfully.",
@@ -673,10 +673,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you don't mind, could I take a little look at it?",
 			typewriter = {
 				speed = 0.05,
@@ -713,10 +713,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, well...",
 			typewriter = {
 				speed = 0.05,
@@ -724,27 +724,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_148",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_148",
 			say = "Fully absorbed in their talk of inventions, the two geniuses totally forgot why Lala had come.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -755,10 +755,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Welp, we've lost her.",
 			typewriter = {
 				speed = 0.05,
@@ -795,10 +795,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Making new friends is nice. This might be good for her.",
 			typewriter = {
 				speed = 0.05,
@@ -809,10 +809,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But we're gonna be waiting forEVER...",
 			typewriter = {
 				speed = 0.05,
@@ -833,8 +833,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "Nana and Momo looked at each other. After a moment, they smiled.",
@@ -844,13 +844,13 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			nameColor = "#A9F548FF",
+			side = 0,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
+			hideOther = true,
 			actor = 11100020,
 			actorName = "Nana & Momo",
-			side = 0,
+			hidePaintObj = true,
 			say = "Yes, please!",
 			typewriter = {
 				speed = 0.05,
@@ -860,8 +860,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 11100030,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0

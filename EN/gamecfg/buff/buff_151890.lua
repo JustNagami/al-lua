@@ -16,8 +16,8 @@ return {
 				"onTakeDamage"
 			},
 			arg_list = {
-				maxHPRatio = 0.25,
-				countType = 151890
+				countType = 151890,
+				maxHPRatio = 0.25
 			}
 		},
 		{
@@ -45,12 +45,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151890,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151890,
+	color = "yellow",
 	icon = 151890,
 	last_effect = ""
 }

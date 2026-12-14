@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_116",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "With Kaga freed from her nightmare, our \"detective team\" has grown quite big now.",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "The Ferris wheel. Its paint is flaking off and its metal frame has rusted to a horrendous degree.",
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "The cabins, faded and discolored, sway dangerously, like they'll detach and fall down any minute now.",
@@ -94,10 +94,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's like eating strawberry cake and being unable to decide whether to eat the strawberry or the cake first.",
 			typewriter = {
 				speed = 0.05,
@@ -173,10 +173,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You JUST said it doesn't even look rideable.",
 			typewriter = {
 				speed = 0.05,
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "Just as Akagi is about to hit back with a retort, Yuubari appears out of nowhere.",
@@ -272,8 +272,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "She exhales a sigh and points to the cabin at the very top of the wheel.",
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "I look up and can just about make out the figure of a person inside it.",
@@ -309,10 +309,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No, not quite.",
 			typewriter = {
 				speed = 0.05,
@@ -323,10 +323,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She isn't sleeping, she's simply stuck up there.",
 			typewriter = {
 				speed = 0.05,
@@ -364,8 +364,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "Tosa's voice is only barely audible.",
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "As I ponder the question, a blue butterfly flies toward me.",
@@ -410,8 +410,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "It circles in the air for a while, then lands on my nose.",
@@ -451,8 +451,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "Shinano's voice echoes from somewhere, though she herself is nowhere to be seen.",
@@ -462,8 +462,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "After giving me her hint, the blue butterfly takes off from my nose and flies away.",
@@ -500,10 +500,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If I may ask, why have you been staring at me this whole time?",
 			typewriter = {
 				speed = 0.05,
@@ -526,10 +526,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Me?",
 			typewriter = {
 				speed = 0.05,
@@ -592,10 +592,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I don't know what I was expecting...",
 			typewriter = {
 				speed = 0.05,
@@ -615,8 +615,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "I clear my throat to stop the conversation from derailing any further.",
@@ -677,10 +677,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So that's how it is... I had no idea I was being influenced.",
 			typewriter = {
 				speed = 0.05,
@@ -691,10 +691,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Come to think of it, something has been unnerving me ever since twilight set in... I didn't expect it to influence the dream on this scale.",
 			typewriter = {
 				speed = 0.05,
@@ -705,10 +705,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "At least now we know what's causing the nightmares...",
 			typewriter = {
 				speed = 0.05,
@@ -716,8 +716,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "Amagi smiles and holds my and Akagi's hands.",
@@ -727,8 +727,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "She bows to everyone gathered, thanking and apologizing to them at the same time.",
@@ -741,10 +741,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, Akagi, Kaga, and all the rest of you...",
 			typewriter = {
 				speed = 0.05,
@@ -755,10 +755,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Thank you for being here for me. It puts me at ease.",
 			typewriter = {
 				speed = 0.05,
@@ -769,10 +769,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The time you share with me is the most precious thing I could ask for.",
 			typewriter = {
 				speed = 0.05,
@@ -783,10 +783,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let us rid ourselves of the nightmares and restore this beautiful place to what it once was.",
 			typewriter = {
 				speed = 0.05,
@@ -794,8 +794,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "As the final words leave her mouth, the rusted and busted Ferris wheel regains its luster and starts moving again.",
@@ -805,8 +805,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "The ominous smoke around the park vanishes, and everything becomes clear again.",
@@ -816,8 +816,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "A minute later, the Ferris wheel completes its cycle, and Tosa safely exits.",
@@ -843,10 +843,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee. Perhaps you'll ride it again, though.",
 			typewriter = {
 				speed = 0.05,
@@ -867,8 +867,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_116",
 			hidePaintObj = true,
 			say = "Just like that, a cabin massive enough to fit everyone standing here appears on the Ferris wheel.",
@@ -881,10 +881,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_116",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Seeing as we're all here, why don't we ride it together?",
 			typewriter = {
 				speed = 0.05,
@@ -918,28 +918,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_182",
+			bgm = "story-fantasyland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The huge cabin finally reaches the peak of the wheel.",
-			bgm = "story-fantasyland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -947,8 +947,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "The bell tolls, signaling the start of night. One by one, the lamps around the park light up.",
@@ -1051,10 +1051,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee. I should be the one thanking you. I'm so happy to have been here with you and everyone else.",
 			typewriter = {
 				speed = 0.05,
@@ -1062,8 +1062,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "With the nightmares all gone, the amusement park is filled with voices of jubilation.",
@@ -1073,8 +1073,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "The dreamy days in Dream Park are sure to continue for a long time.",

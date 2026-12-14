@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 世界切片：苍红",
 	time = 0,
+	name = "2024天城航母活动 世界切片：苍红",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 500
+				number = 500,
+				attr = "dodgeRate"
 			}
 		},
 		{
@@ -27,8 +27,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "igniteReduce",
-				number = 2000
+				number = 2000,
+				attr = "igniteReduce"
 			}
 		},
 		{

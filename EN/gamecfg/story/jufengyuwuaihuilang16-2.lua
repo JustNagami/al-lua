@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuaihuilang_1",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			bgm = "theme-fogsea",
 			say = "KABOOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "After much struggle, we manage to drag Riyala Bey and Járnbarðinn back aboard.",
 			typewriter = {
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "However, the water's suction only grows stronger, making it impossible for The Great Royal Fortune to break away.",
 			typewriter = {
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "It's a life or death situation.",
 			typewriter = {
@@ -176,11 +176,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
-			say = "KABOOOOM!",
 			soundeffect = "event:/battle/boom2",
+			say = "KABOOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -226,8 +226,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_wuaihuilang_1",
 			mode = 1,
+			bgName = "bg_wuaihuilang_1",
 			sequence = {
 				{
 					"",
@@ -236,8 +236,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_haigu_boss03",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			shakeTime = 2,
 			say = "ROOOOAR!",
@@ -267,8 +267,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_haigu_boss03",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -287,9 +287,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
+			side = 2,
 			say = "A massive beast lunges out of the depths.",
 			typewriter = {
 				speed = 0.05,

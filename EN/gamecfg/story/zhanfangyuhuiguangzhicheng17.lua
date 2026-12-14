@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_zhedie_7",
+			bgm = "theme-aostelab",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "We walk to the institute, my memory of the route guiding us.",
-			bgm = "theme-aostelab",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			say = "It's the same place I went in the Reality Lens and the same place Kronshtadt and her team described, yet stark differences remain.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			say = "There are no shops, no stalls, and no facilities catering to tourists. They've all been replaced by defensive installations and barricades.",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			say = "The mask of peace has come off, revealing the island's true nature as a military base.",
@@ -66,28 +66,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_zhedie_7",
+			bgm = "airRaidAlarm",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "All of a sudden, sirens start to blare.",
-			bgm = "airRaidAlarm",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -98,10 +98,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 803020,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "An alarm. Who carelessly tripped the security system?",
 			painting = {
 				alpha = 0.3,
@@ -116,10 +116,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "One's sensors are detecting nothing... They are working, before you ask.",
 			painting = {
 				alpha = 0.3,
@@ -131,8 +131,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -144,10 +144,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Wasn't me. I'm the one who's been switching off all the systems.",
 			painting = {
 				alpha = 0.3,
@@ -162,10 +162,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Since when? I had no idea you were doing that!",
 			painting = {
 				alpha = 0.3,
@@ -180,10 +180,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901060,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "You Tribunal people scare me...",
 			painting = {
 				alpha = 0.3,
@@ -195,8 +195,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -220,10 +220,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "But then who did? One does not understand.",
 			painting = {
 				alpha = 0.3,
@@ -338,10 +338,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "As you said, they cannot be meaningfully analysed even up-close.",
 			painting = {
 				alpha = 0.3,
@@ -517,29 +517,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
-			nameColor = "#5CE6FF",
-			say = "This is the Revolutionary Front's AO Sector Fleet. We hereby issue an ultimatum to Samos Island.",
 			bgm = "battle-hightech",
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
+			say = "This is the Revolutionary Front's AO Sector Fleet. We hereby issue an ultimatum to Samos Island.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -547,8 +547,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -559,8 +559,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -571,8 +571,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -583,8 +583,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -595,8 +595,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -607,8 +607,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -619,8 +619,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -631,8 +631,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -643,28 +643,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "(Are they serious? They'll capture the island by force if necessary?)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -735,10 +735,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "No, not a thing! But it's obviously bad! Bad and I don't like it!",
 			painting = {
 				alpha = 0.3,
@@ -750,8 +750,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -782,10 +782,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Sounds like both the Eagle Union and the Royal Navy are involved with this island.",
 			painting = {
 				alpha = 0.3,
@@ -800,10 +800,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Those demands were pretty crazy... They want the scientists to hand over those people, disarm their units, and destroy their lab all in three hours.",
 			painting = {
 				alpha = 0.3,
@@ -818,10 +818,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "You could do maybe two of those in that time, but all three? No way.",
 			painting = {
 				alpha = 0.3,
@@ -836,10 +836,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I think they were going to use force anyway all along.",
 			painting = {
 				alpha = 0.3,
@@ -851,13 +851,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/noice",
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -867,10 +867,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I see you on the security cams, Commander! What are you doing on Samos?",
 			painting = {
 				alpha = 0.3,
@@ -885,10 +885,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "What the–?!",
 			painting = {
 				alpha = 0.3,
@@ -912,28 +912,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Ahem. Dr. Anzeel?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -944,10 +944,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Yes, that's my name! Aoste already bailed, so why are you back here?",
 			painting = {
 				alpha = 0.3,
@@ -974,10 +974,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Yes, I know about the thing that's filled the world's headlines for days now!",
 			painting = {
 				alpha = 0.3,
@@ -992,10 +992,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Do you seriously believe that? That the Antiochus would defy protocol and attack a civilian freighter passing by?",
 			painting = {
 				alpha = 0.3,
@@ -1034,10 +1034,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "\"Revenge,\" my ass... That's just what they want you to think.",
 			painting = {
 				alpha = 0.3,
@@ -1052,10 +1052,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "The attack was a false flag by the Revolutionary Front. They wanted an excuse to send a fleet to Samos.",
 			painting = {
 				alpha = 0.3,
@@ -1070,10 +1070,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Laplace's Demon is nearly finished, and they want to steal it.",
 			painting = {
 				alpha = 0.3,
@@ -1097,12 +1097,12 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hideRecordIco = true,
+			side = 2,
 			dir = 1,
 			bgm = "battle-executor-type1",
+			oldPhoto = true,
+			hideRecordIco = true,
 			actor = 900307,
 			nameColor = "#FEF15E",
 			hidePaintObj = true,
@@ -1116,17 +1116,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1134,8 +1134,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1153,8 +1153,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1172,22 +1172,22 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			nameColor = "#FEF15E",
 			oldPhoto = true,
-			say = "We already know this, Dr. Aoste. We've taken it upon ourselves to build upon this framework.",
 			hideRecordIco = true,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
+			say = "We already know this, Dr. Aoste. We've taken it upon ourselves to build upon this framework.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1205,8 +1205,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1224,8 +1224,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1243,8 +1243,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1262,8 +1262,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1281,8 +1281,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1300,8 +1300,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1319,8 +1319,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1338,8 +1338,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1357,8 +1357,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1376,8 +1376,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1395,8 +1395,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1414,8 +1414,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1433,8 +1433,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1452,8 +1452,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1471,8 +1471,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1490,29 +1490,29 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
-			nameColor = "#5CE6FF",
-			say = "(That's what I heard when I was in the Arcana Sanctum. Is this what that conversation referred to?)",
+			side = 2,
 			bgm = "story-commander-up",
+			actor = 0,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
+			say = "(That's what I heard when I was in the Arcana Sanctum. Is this what that conversation referred to?)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1535,10 +1535,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Of course it does. They got this far in the first place because the RF had the Federation's tactic permission.",
 			painting = {
 				alpha = 0.3,
@@ -1553,10 +1553,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "The Federation wants the RF to make the first move and escalate tensions. That way, they don't have to take the blame for starting a war.",
 			painting = {
 				alpha = 0.3,
@@ -1583,10 +1583,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Yeah. A war that will erase them from time.",
 			painting = {
 				alpha = 0.3,
@@ -1601,10 +1601,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Seize the power to control time, and the world shall be yours.",
 			painting = {
 				alpha = 0.3,
@@ -1633,10 +1633,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Don't freak out. Aoste and I already have a plan.",
 			painting = {
 				alpha = 0.3,
@@ -1651,10 +1651,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Flare – as in, Enterprise and company – will swoop in unannounced and steal Laplace's Demon and make both sides take a chill pill.",
 			painting = {
 				alpha = 0.3,
@@ -1681,10 +1681,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Look, we've chatted enough and this island is about to become a warzone! You need to get out of here NOW!",
 			painting = {
 				alpha = 0.3,
@@ -1696,21 +1696,21 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
-			say = "......",
 			soundeffect = "event:/ui/noice",
+			say = "......",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			say = "The communicator falls silent.",
@@ -1759,10 +1759,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Commaaander. Who was that? Do you know her?",
 			painting = {
 				alpha = 0.3,
@@ -1789,10 +1789,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Because... she contacted you using the Tribunal's private frequency.",
 			painting = {
 				alpha = 0.3,
@@ -1807,10 +1807,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Everyone on this mission, including Elizabeth, is also using it.",
 			painting = {
 				alpha = 0.3,
@@ -1825,10 +1825,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "This frequency is from OUR timeline, so how did that woman know about it and call us on it like it was the most natural thing in the world?",
 			painting = {
 				alpha = 0.3,
@@ -1855,10 +1855,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "How she did it doesn't matter!",
 			painting = {
 				alpha = 0.3,
@@ -1873,10 +1873,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Didn't you hear her? We need to get out of here, and fast!",
 			painting = {
 				alpha = 0.3,
@@ -1888,8 +1888,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1913,10 +1913,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Huh? How do you know that?",
 			painting = {
 				alpha = 0.3,
@@ -1928,8 +1928,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

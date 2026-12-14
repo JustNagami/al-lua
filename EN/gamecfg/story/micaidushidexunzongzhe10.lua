@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_1",
-			asideType = 4,
 			bgm = "story-nonightcity",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -69,11 +69,11 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
+			actorName = "Film Narration",
 			bgName = "star_level_bg_169",
 			factiontag = "Narration",
-			nameColor = "#A9F548FF",
 			bgm = "story-spycity-fashion",
-			actorName = "Film Narration",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Seven pairs of eyes turn to look at you the moment you set foot inside.",
 			typewriter = {
@@ -81,17 +81,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -169,11 +169,11 @@ return {
 			}
 		},
 		{
-			actor = 408140,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Assistant Officer, S0",
 			dir = 1,
+			actor = 408140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Gathering us all in one room first thing in the morning. Again. Found the rat yet, advisor?",
@@ -213,11 +213,11 @@ return {
 			}
 		},
 		{
-			actor = 299010,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Officer, CID1",
 			dir = 1,
+			actor = 299010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That crook will pay for setting fire to our station. So, tell us, who is it?",
@@ -242,11 +242,11 @@ return {
 			}
 		},
 		{
-			actor = 399040,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Police Academy Instructor",
 			dir = 1,
+			actor = 399040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Advisor, remember what I told you last night. Put yourself first.",
@@ -271,11 +271,11 @@ return {
 			}
 		},
 		{
-			actor = 607020,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Police Chief, CI",
 			dir = 1,
+			actor = 607020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Well, what do you have for us? The brilliant Chief Impero waits with bated breath.",
@@ -371,12 +371,12 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "Narration",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
-			bgm = "story-nonightcity",
 			actorName = "Film Narration",
+			optionFlag = 1,
+			factiontag = "Narration",
+			bgm = "story-nonightcity",
+			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You announce the result of your investigation – that there are no infiltrators.",
 			typewriter = {
@@ -384,17 +384,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -624,9 +624,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Narration",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "Film Narration",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "And so, with the fear of the station being infiltrated dispelled, you decide to return to headquarters to give your report.",
 			typewriter = {
@@ -666,11 +666,11 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
-			blackBg = true,
 			optionFlag = 1,
+			blackBg = true,
 			bgm = "story-darkplan",
 			sequence = {
 				{
@@ -692,8 +692,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			optionFlag = 1,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -710,12 +710,12 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "Director",
 			dir = 1,
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Akashi",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Aaand cut, nya!",
 			typewriter = {
@@ -723,17 +723,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -754,12 +754,12 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "Narration",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
-			bgm = "story-nonightcity",
 			actorName = "Film Narration",
+			optionFlag = 2,
+			factiontag = "Narration",
+			bgm = "story-nonightcity",
+			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You announce the result of your investigation – that all of them are infiltrators.",
 			typewriter = {
@@ -767,17 +767,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1127,11 +1127,11 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
-			blackBg = true,
 			optionFlag = 2,
+			blackBg = true,
 			bgm = "story-battle-16bit-sfc",
 			sequence = {
 				{
@@ -1161,8 +1161,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			optionFlag = 2,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -1179,12 +1179,12 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "Director",
 			dir = 1,
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
 			actorName = "Akashi",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Aaand cut, nya!",
 			typewriter = {
@@ -1192,17 +1192,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1223,12 +1223,12 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "Narration",
-			nameColor = "#A9F548FF",
-			optionFlag = 3,
-			bgm = "story-nonightcity",
 			actorName = "Film Narration",
+			optionFlag = 3,
+			factiontag = "Narration",
+			bgm = "story-nonightcity",
+			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You announce the result of your investigation – that you, yourself, are the infiltrator.",
 			typewriter = {
@@ -1236,17 +1236,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1258,9 +1258,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Narration",
-			nameColor = "#A9F548FF",
-			optionFlag = 3,
 			actorName = "Film Narration",
+			optionFlag = 3,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Everyone in the room fell into a frigid silence.",
 			typewriter = {
@@ -1519,9 +1519,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Narration",
-			nameColor = "#A9F548FF",
-			optionFlag = 3,
 			actorName = "Film Narration",
+			optionFlag = 3,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "And so, having concluded your investigation in a truly astounding way, you got into a car and went back to headquarters.",
 			typewriter = {
@@ -1561,11 +1561,11 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
-			blackBg = true,
 			optionFlag = 3,
+			blackBg = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -1599,8 +1599,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			optionFlag = 3,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -1617,12 +1617,12 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "Director",
 			dir = 1,
 			optionFlag = 3,
-			nameColor = "#A9F548FF",
 			actorName = "Akashi",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Aaand cut, nya!",
 			typewriter = {
@@ -1630,17 +1630,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1661,12 +1661,12 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "Narration",
-			nameColor = "#A9F548FF",
-			optionFlag = 4,
-			bgm = "story-nonightcity",
 			actorName = "Film Narration",
+			optionFlag = 4,
+			factiontag = "Narration",
+			bgm = "story-nonightcity",
+			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You announce the result of your investigation – that the Police Commissioner is the infiltrator.",
 			typewriter = {
@@ -1674,17 +1674,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1818,9 +1818,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Narration",
-			nameColor = "#A9F548FF",
-			optionFlag = 4,
 			actorName = "Film Narration",
+			optionFlag = 4,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Aoba is the inspector general.",
 			typewriter = {
@@ -1936,11 +1936,11 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
-			blackBg = true,
 			optionFlag = 4,
+			blackBg = true,
 			bgm = "story-dazy-style",
 			sequence = {
 				{
@@ -1978,8 +1978,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			optionFlag = 4,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -1996,12 +1996,12 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "Director",
 			dir = 1,
 			optionFlag = 4,
-			nameColor = "#A9F548FF",
 			actorName = "Akashi",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "Aaand cut, nya!",
 			typewriter = {
@@ -2009,17 +2009,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -2040,12 +2040,12 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "Narration",
-			nameColor = "#A9F548FF",
-			optionFlag = 5,
-			bgm = "login-2022401us",
 			actorName = "Film Narration",
+			optionFlag = 5,
+			factiontag = "Narration",
+			bgm = "login-2022401us",
+			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You announce the result of your investigation – that the film's director is the infiltrator.",
 			typewriter = {
@@ -2053,17 +2053,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -2075,9 +2075,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Narration",
-			nameColor = "#A9F548FF",
-			optionFlag = 5,
 			actorName = "Film Narration",
+			optionFlag = 5,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "......",
 			typewriter = {
@@ -2090,9 +2090,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Narration",
-			nameColor = "#A9F548FF",
-			optionFlag = 5,
 			actorName = "Film Narration",
+			optionFlag = 5,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The director is the infiltrator? Are you serious?",
 			typewriter = {
@@ -2182,8 +2182,8 @@ return {
 			factiontag = "Director",
 			dir = 1,
 			optionFlag = 5,
-			nameColor = "#A9F548FF",
 			actorName = "Akashi",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Nyaaa!",
 			typewriter = {
@@ -2204,8 +2204,8 @@ return {
 			dir = 1,
 			optionFlag = 5,
 			portrait = 312013,
-			actorName = "Akashi",
 			nameColor = "#A9F548FF",
+			actorName = "Akashi",
 			hidePaintObj = true,
 			say = "Scene, cut, stop, nya! Stop the cameras, nya!",
 			typewriter = {
@@ -2256,8 +2256,8 @@ return {
 			dir = 1,
 			optionFlag = 5,
 			portrait = 312013,
-			actorName = "Akashi",
 			nameColor = "#A9F548FF",
+			actorName = "Akashi",
 			hidePaintObj = true,
 			say = "...Nya? What are you talking about, nya?",
 			typewriter = {
@@ -2267,10 +2267,10 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "star_level_bg_158",
 			factiontag = "May Be an Alien",
 			dir = 1,
 			optionFlag = 5,
+			bgName = "star_level_bg_158",
 			bgm = "qe-ova-12",
 			actor = 301113,
 			nameColor = "#A9F548FF",
@@ -2281,17 +2281,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -2577,28 +2577,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_526",
+			bgm = "story-richang-9",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Eventually, all the filming was done.",
-			bgm = "story-richang-9",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -2615,10 +2615,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nyahaha – that's a wrap, nya! Great work, team, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -2642,10 +2642,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I was nervous for the entire shoot... I should start making more backup plans.",
 			typewriter = {
 				speed = 0.05,
@@ -2679,12 +2679,12 @@ return {
 			}
 		},
 		{
-			actor = 102161,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102161,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh? What?",
 			typewriter = {
 				speed = 0.05,
@@ -2701,9 +2701,9 @@ return {
 			portrait = 102161,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "WHY MEEEEE?!",
 			typewriter = {
 				speed = 0.05,
@@ -2722,8 +2722,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			bgm = "story-spycity-fashion",
 			effects = {
 				{
@@ -2742,17 +2742,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

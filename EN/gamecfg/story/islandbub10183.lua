@@ -10,10 +10,10 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
-			characterId = 101800,
-			animation = "clap",
+			say = "Whoa! What a splash! That must be a big one!",
 			hideType = 2,
-			say = "Whoa! What a splash! That must be a big one!"
+			characterId = 101800,
+			animation = "clap"
 		}
 	}
 }

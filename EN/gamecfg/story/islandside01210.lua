@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01210",
 	mode = 10,
+	id = "ISLANDSIDE01210",
 	map = {
 		{
 			100200,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "Checking the orchard's number of orders? Uhh...",
 			animation = "think",
 			characterId = 100200,
 			subName = "Manager of Requests",
-			say = "Checking the orchard's number of orders? Uhh...",
 			face2Face = {
 				{
 					0,
@@ -35,37 +35,37 @@ return {
 			}
 		},
 		{
-			subName = "Manager of Requests",
-			characterId = 100200,
 			say = "Just give me a sec... It should be something like...",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
 			subName = "Manager of Requests",
 			characterId = 100200,
-			say = "Unless the records are wrong, there should be fewer orders than before.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Unless the records are wrong, there should be fewer orders than before.",
+			subName = "Manager of Requests",
+			characterId = 100200,
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			say = "Also, the insect repellent she ordered earlier has arrived.",
 			animation = "idea",
 			characterId = 100200,
 			subName = "Manager of Requests",
-			say = "Also, the insect repellent she ordered earlier has arrived.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Can you deliver it to her?",
 			subName = "Manager of Requests",
 			characterId = 100200,
-			say = "Can you deliver it to her?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

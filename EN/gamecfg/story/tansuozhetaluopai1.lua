@@ -4,22 +4,22 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 807020,
-			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Commander, do you remember the talk we had the other day about the new mechanic I've designed?",
 			bgm = "story-richang-1",
+			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Commander, do you remember the talk we had the other day about the new mechanic I've designed?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -34,10 +34,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I believe now is the perfect time to put it to the test.",
 			typewriter = {
 				speed = 0.05,
@@ -61,10 +61,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I will pray for a blessed, pleasant journey for you both.",
 			typewriter = {
 				speed = 0.05,
@@ -75,10 +75,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The opportunity to change the future... may lie in the cards that are chosen.",
 			typewriter = {
 				speed = 0.05,

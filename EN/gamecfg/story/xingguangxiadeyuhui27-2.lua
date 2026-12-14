@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "theme-starbeast",
 			side = 2,
 			bgName = "bg_yuhui_cg_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-starbeast",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_4",
 			hidePaintObj = true,
 			say = "The cannon fire vanished like fireflies in the black, starry sky.",
@@ -263,8 +263,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_4",
 			hidePaintObj = true,
 			shakeTime = 2,
@@ -275,8 +275,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_4",
 			hidePaintObj = true,
 			say = "When she leaves the safety of the barrier, the Star Beast launches an attack.",
@@ -286,28 +286,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_cg_7",
+			bgm = "story-ironblood-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "However, the crushing noise is erased by soft light.",
-			bgm = "story-ironblood-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -315,13 +315,13 @@ return {
 			}
 		},
 		{
-			actor = 403030,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#5CFFC0",
+			side = 2,
 			bgName = "bg_yuhui_cg_7",
+			dir = 1,
+			actor = 403030,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Bullying poor Hipper? Not on my watch.",
 			typewriter = {
 				speed = 0.05,
@@ -329,13 +329,13 @@ return {
 			}
 		},
 		{
-			actor = 403020,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#5CFFC0",
+			side = 2,
 			bgName = "bg_yuhui_cg_7",
+			dir = 1,
+			actor = 403020,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Heheh☆ Hipper! Let's punish this big lug together!",
 			typewriter = {
 				speed = 0.05,
@@ -343,8 +343,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_7",
 			hidePaintObj = true,
 			say = "Two people thought long lost appear on the scene.",
@@ -354,8 +354,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_7",
 			hidePaintObj = true,
 			say = "The girls on Hipper's flanks point their guns in the same direction.",
@@ -368,10 +368,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_yuhui_cg_7",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "Eugen, Blücher... Shouldn't the two of you be...",
 			typewriter = {
 				speed = 0.05,
@@ -382,10 +382,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yuhui_cg_7",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "No way. This isn't real...",
 			typewriter = {
 				speed = 0.05,
@@ -396,10 +396,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_cg_7",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "Are you ghosts? Hallucinations? Or...?",
 			typewriter = {
 				speed = 0.05,
@@ -407,13 +407,13 @@ return {
 			}
 		},
 		{
-			actor = 403020,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#5CFFC0",
+			side = 2,
 			bgName = "bg_yuhui_cg_7",
+			dir = 1,
+			actor = 403020,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Geez~ Settle down, Sis!",
 			typewriter = {
 				speed = 0.05,
@@ -421,13 +421,13 @@ return {
 			}
 		},
 		{
-			actor = 403020,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#5CFFC0",
+			side = 2,
 			bgName = "bg_yuhui_cg_7",
+			dir = 1,
+			actor = 403020,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "You're not wrong, but that doesn't mean you're right!",
 			typewriter = {
 				speed = 0.05,
@@ -435,13 +435,13 @@ return {
 			}
 		},
 		{
-			actor = 403020,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#5CFFC0",
+			side = 2,
 			bgName = "bg_yuhui_cg_7",
+			dir = 1,
+			actor = 403020,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Well, uh, maybe you are actually wrong...",
 			typewriter = {
 				speed = 0.05,
@@ -449,13 +449,13 @@ return {
 			}
 		},
 		{
-			actor = 403020,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#5CFFC0",
+			side = 2,
 			bgName = "bg_yuhui_cg_7",
+			dir = 1,
+			actor = 403020,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Aargh, I don't understand it well enough to explain!",
 			typewriter = {
 				speed = 0.05,
@@ -463,13 +463,13 @@ return {
 			}
 		},
 		{
-			actor = 403020,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#5CFFC0",
+			side = 2,
 			bgName = "bg_yuhui_cg_7",
+			dir = 1,
+			actor = 403020,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Eugen, help me out here!",
 			typewriter = {
 				speed = 0.05,
@@ -477,13 +477,13 @@ return {
 			}
 		},
 		{
-			actor = 403030,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#5CFFC0",
+			side = 2,
 			bgName = "bg_yuhui_cg_7",
+			dir = 1,
+			actor = 403030,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Basically, your wishes took form as us.",
 			typewriter = {
 				speed = 0.05,
@@ -491,13 +491,13 @@ return {
 			}
 		},
 		{
-			actor = 403030,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#5CFFC0",
+			side = 2,
 			bgName = "bg_yuhui_cg_7",
+			dir = 1,
+			actor = 403030,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "You wished to make a new future for the Admiral Hipper class. How could we let you do it alone?",
 			typewriter = {
 				speed = 0.05,
@@ -508,10 +508,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_yuhui_cg_7",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "Is it... really you?",
 			typewriter = {
 				speed = 0.05,
@@ -519,13 +519,13 @@ return {
 			}
 		},
 		{
-			actor = 403030,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#5CFFC0",
+			side = 2,
 			bgName = "bg_yuhui_cg_7",
+			dir = 1,
+			actor = 403030,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Yeah, we're back. Only for a while, though.",
 			typewriter = {
 				speed = 0.05,
@@ -533,13 +533,13 @@ return {
 			}
 		},
 		{
-			actor = 403020,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#5CFFC0",
+			side = 2,
 			bgName = "bg_yuhui_cg_7",
+			dir = 1,
+			actor = 403020,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Hipper... Thanks for all you've done in our stead.",
 			typewriter = {
 				speed = 0.05,
@@ -637,8 +637,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_5",
 			hidePaintObj = true,
 			say = "Blinding light condenses beneath the starry sky.",
@@ -647,17 +647,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -665,13 +665,13 @@ return {
 			}
 		},
 		{
-			actor = 403030,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#5CFFC0",
+			side = 2,
 			bgName = "bg_yuhui_cg_5",
+			dir = 1,
+			actor = 403030,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Tch... Interrupting our touching reunion? You're as dense as they come.",
 			typewriter = {
 				speed = 0.05,
@@ -679,13 +679,13 @@ return {
 			}
 		},
 		{
-			actor = 403020,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#5CFFC0",
+			side = 2,
 			bgName = "bg_yuhui_cg_5",
+			dir = 1,
+			actor = 403020,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Hey, you big lug! I'm gonna beat the tar outta you!",
 			typewriter = {
 				speed = 0.05,
@@ -696,10 +696,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_cg_5",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "Wait! Eugen, Blücher! Get back in the barrier!",
 			typewriter = {
 				speed = 0.05,
@@ -710,10 +710,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_yuhui_cg_5",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "You two can't take that thing on alone!",
 			typewriter = {
 				speed = 0.05,
@@ -721,13 +721,13 @@ return {
 			}
 		},
 		{
-			actor = 403030,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#5CFFC0",
+			side = 2,
 			bgName = "bg_yuhui_cg_5",
+			dir = 1,
+			actor = 403030,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Don't worry about us. We have each other.",
 			typewriter = {
 				speed = 0.05,
@@ -735,13 +735,13 @@ return {
 			}
 		},
 		{
-			actor = 403020,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#5CFFC0",
+			side = 2,
 			bgName = "bg_yuhui_cg_5",
+			dir = 1,
+			actor = 403020,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Yeah! Let's win this together!",
 			typewriter = {
 				speed = 0.05,
@@ -749,28 +749,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_1104",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "KABOOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

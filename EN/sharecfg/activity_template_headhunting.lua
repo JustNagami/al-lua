@@ -39,8 +39,8 @@ pg.base.activity_template_headhunting = {}
 ;(function()
 	pg.base.activity_template_headhunting[300] = {
 		man_num = 2,
-		pt = 124,
 		id = 300,
+		pt = 124,
 		level = 15,
 		target = {
 			25,
@@ -230,8 +230,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[369] = {
 		man_num = 2,
-		pt = 135,
 		id = 369,
+		pt = 135,
 		level = 1,
 		target = {
 			25,
@@ -436,8 +436,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[590] = {
 		man_num = 2,
-		pt = 156,
 		id = 590,
+		pt = 156,
 		level = 1,
 		target = {
 			25,
@@ -642,8 +642,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[687] = {
 		man_num = 2,
-		pt = 168,
 		id = 687,
+		pt = 168,
 		level = 1,
 		target = {
 			25,
@@ -848,8 +848,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[990] = {
 		man_num = 2,
-		pt = 204,
 		id = 990,
+		pt = 204,
 		level = 1,
 		target = {
 			25,
@@ -1054,8 +1054,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[4111] = {
 		man_num = 2,
-		pt = 220,
 		id = 4111,
+		pt = 220,
 		level = 1,
 		target = {
 			25,
@@ -1260,8 +1260,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[4416] = {
 		man_num = 2,
-		pt = 264,
 		id = 4416,
+		pt = 264,
 		level = 1,
 		target = {
 			25,
@@ -1466,8 +1466,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[4526] = {
 		man_num = 2,
-		pt = 279,
 		id = 4526,
+		pt = 279,
 		level = 1,
 		target = {
 			25,
@@ -1672,8 +1672,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[4876] = {
 		man_num = 2,
-		pt = 353,
 		id = 4876,
+		pt = 353,
 		level = 1,
 		target = {
 			25,
@@ -1878,8 +1878,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[5011] = {
 		man_num = 2,
-		pt = 371,
 		id = 5011,
+		pt = 371,
 		level = 1,
 		target = {
 			25,
@@ -2084,8 +2084,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[5349] = {
 		man_num = 2,
-		pt = 412,
 		id = 5349,
+		pt = 412,
 		level = 1,
 		target = {
 			25,
@@ -2290,8 +2290,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[30887] = {
 		man_num = 2,
-		pt = 412,
 		id = 30887,
+		pt = 412,
 		level = 1,
 		target = {
 			25,
@@ -2496,8 +2496,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[5570] = {
 		man_num = 2,
-		pt = 430,
 		id = 5570,
+		pt = 430,
 		level = 1,
 		target = {
 			25,
@@ -2702,8 +2702,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[5961] = {
 		man_num = 2,
-		pt = 500,
 		id = 5961,
+		pt = 500,
 		level = 1,
 		target = {
 			25,
@@ -2908,8 +2908,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[30893] = {
 		man_num = 2,
-		pt = 500,
 		id = 30893,
+		pt = 500,
 		level = 1,
 		target = {
 			25,
@@ -3114,8 +3114,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[40428] = {
 		man_num = 2,
-		pt = 220,
 		id = 40428,
+		pt = 220,
 		level = 1,
 		target = {
 			25,
@@ -3320,8 +3320,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[40674] = {
 		man_num = 2,
-		pt = 264,
 		id = 40674,
+		pt = 264,
 		level = 1,
 		target = {
 			25,
@@ -3526,8 +3526,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[40807] = {
 		man_num = 2,
-		pt = 40807,
 		id = 40807,
+		pt = 40807,
 		level = 1,
 		target = {
 			25,
@@ -3732,8 +3732,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[41327] = {
 		man_num = 2,
-		pt = 40935,
 		id = 41327,
+		pt = 40935,
 		level = 1,
 		target = {
 			25,
@@ -3938,8 +3938,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[50118] = {
 		man_num = 2,
-		pt = 544,
 		id = 50118,
+		pt = 544,
 		level = 1,
 		target = {
 			25,
@@ -4144,8 +4144,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[21011] = {
 		man_num = 2,
-		pt = 957,
 		id = 21011,
+		pt = 957,
 		level = 1,
 		target = {
 			25,
@@ -4350,8 +4350,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[50612] = {
 		man_num = 2,
-		pt = 711,
 		id = 50612,
+		pt = 711,
 		level = 1,
 		target = {
 			25,
@@ -4556,8 +4556,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[30908] = {
 		man_num = 2,
-		pt = 711,
 		id = 30908,
+		pt = 711,
 		level = 1,
 		target = {
 			25,
@@ -4762,8 +4762,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[51150] = {
 		man_num = 2,
-		pt = 757,
 		id = 51150,
+		pt = 757,
 		level = 1,
 		target = {
 			25,
@@ -4968,8 +4968,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[30210] = {
 		man_num = 2,
-		pt = 135,
 		id = 30210,
+		pt = 135,
 		level = 1,
 		target = {
 			25,
@@ -5174,8 +5174,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[30472] = {
 		man_num = 2,
-		pt = 156,
 		id = 30472,
+		pt = 156,
 		level = 1,
 		target = {
 			25,
@@ -5380,8 +5380,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[30827] = {
 		man_num = 2,
-		pt = 204,
 		id = 30827,
+		pt = 204,
 		level = 1,
 		target = {
 			25,
@@ -5586,8 +5586,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[30847] = {
 		man_num = 2,
-		pt = 264,
 		id = 30847,
+		pt = 264,
 		level = 1,
 		target = {
 			25,
@@ -5792,8 +5792,8 @@ pg.base.activity_template_headhunting = {}
 	}
 	pg.base.activity_template_headhunting[30875] = {
 		man_num = 2,
-		pt = 353,
 		id = 30875,
+		pt = 353,
 		level = 1,
 		target = {
 			25,

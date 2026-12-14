@@ -1,12 +1,12 @@
 return {
-	time = 0,
 	name = "航空演训-轰炸",
 	init_effect = "jinengchufared",
-	color = "yellow",
+	id = 902290,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 902290,
+	color = "yellow",
 	icon = 902290,
 	last_effect = "",
 	blink = {

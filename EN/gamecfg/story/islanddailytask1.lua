@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK1",
 	mode = 10,
+	id = "ISLANDDAILYTASK1",
 	map = {
 		{
 			100700,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "Thank you so much, Commander.",
 			animation = "nod",
 			characterId = 100700,
 			subName = "Manager of the Forest",
-			say = "Thank you so much, Commander.",
 			face2Face = {
 				{
 					0,
@@ -35,18 +35,18 @@ return {
 			}
 		},
 		{
+			say = "I will manage the logging site carefully from this point on!",
 			subName = "Manager of the Forest",
 			characterId = 100700,
-			say = "I will manage the logging site carefully from this point on!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Now nobody has to worry about lacking wood anymore.",
 			subName = "Manager of the Forest",
 			characterId = 100700,
-			say = "Now nobody has to worry about lacking wood anymore.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

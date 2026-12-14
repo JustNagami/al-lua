@@ -9,8 +9,8 @@ return {
 		{
 			alpha = 0.325,
 			style = {
-				dir = 1,
 				mode = 2,
+				dir = 1,
 				posY = -123,
 				posX = 87.7,
 				text = var_0_0[1]
@@ -37,8 +37,8 @@ return {
 			alpha = 0.375,
 			waitScene = "TaskScene",
 			ui = {
-				path = "/UICamera/Canvas/UIMain/TaskScene(Clone)/blur_panel/adapt/left_length/frame/tagRoot/scenario",
 				pathIndex = -1,
+				path = "/UICamera/Canvas/UIMain/TaskScene(Clone)/blur_panel/adapt/left_length/frame/tagRoot/scenario",
 				triggerType = {
 					2
 				},
@@ -52,16 +52,16 @@ return {
 			alpha = 0.375,
 			waitScene = "TaskScene",
 			style = {
-				dir = 1,
 				mode = 2,
+				dir = 1,
 				posY = 183,
 				posX = 474,
 				text = var_0_0[2]
 			},
 			ui = {
 				delay = 1,
-				path = "/UICamera/Canvas/UIMain/TaskScene(Clone)/pages/TaskListPage(Clone)/right_panel/content/0/frame/get_btn",
 				pathIndex = -1,
+				path = "/UICamera/Canvas/UIMain/TaskScene(Clone)/pages/TaskListPage(Clone)/right_panel/content/0/frame/get_btn",
 				triggerType = {
 					1
 				}

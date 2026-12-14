@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_504",
-			say = "Tempesta and the treasure hunters departed from the harbor and followed the bread crumb trail of drifting wreckage amid the storm.",
+			side = 2,
 			bgm = "battle-nightmare-theme",
+			nameColor = "#A9F548FF",
+			say = "Tempesta and the treasure hunters departed from the harbor and followed the bread crumb trail of drifting wreckage amid the storm.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "As soon as they left Islas de Libertád, however, they came under attack by a group of skelebeasts.",
 			typewriter = {

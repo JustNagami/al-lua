@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
+			bgm = "story-lightheven-up",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "The Ashes and we go our separate ways, and we resume our climb toward the whale.",
-			bgm = "story-lightheven-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_1",
 			hidePaintObj = true,
 			say = "However, we soon see that someone has gotten to the whale before both us and the Ashes.",
@@ -44,12 +44,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#5CE6FF",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -98,10 +98,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "The whale is being attacked by what appears to be drones!",
 			painting = {
 				alpha = 0.3,
@@ -113,12 +113,12 @@ return {
 			}
 		},
 		{
-			actor = 803020,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 803020,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "It's a sizable swarm as well, assuming the form of a net to catch it.",
 			painting = {
 				alpha = 0.3,
@@ -133,10 +133,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Those things look familiar... Oh, I remember! They're Devil's drones!",
 			painting = {
 				alpha = 0.3,
@@ -151,10 +151,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Nooooo! Devil, you big moron! Be gentle! You're gonna kill my whale!",
 			painting = {
 				alpha = 0.3,
@@ -166,8 +166,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -179,10 +179,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "No, wait, it's gonna run away before anything else!",
 			painting = {
 				alpha = 0.3,
@@ -197,10 +197,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "See?! It's already getting ready to leave!",
 			painting = {
 				alpha = 0.3,
@@ -215,10 +215,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "...Wait, what?! Great! The faker's gotten her hands on a new weapon!",
 			painting = {
 				alpha = 0.3,
@@ -230,8 +230,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -240,8 +240,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_1",
 			hidePaintObj = true,
 			say = "As the whale is surrounded by drones, its body suddenly begins to glow blue.",
@@ -251,8 +251,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_1",
 			hidePaintObj = true,
 			say = "Every drone touched by the light swiftly loses control and falls to the ground. The whale then turns its dorsal fin and starts swimming for the Martyrium's center at speed.",
@@ -262,8 +262,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_1",
 			hidePaintObj = true,
 			say = "It reaches the limit of the city's ring, touching the boundary. A spatial distortion occurs, and the whale once more slips off into space.",
@@ -288,10 +288,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Elizabeth! Pick up, Elizabeth!",
 			painting = {
 				alpha = 0.3,
@@ -306,10 +306,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Use your train to expand the Martyrium! Draw the whale toward us!",
 			painting = {
 				alpha = 0.3,
@@ -321,8 +321,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -375,12 +375,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_2",
 			hidePaintObj = true,
-			say = "A radiant light burst forth from the void once more.",
 			bgm = "theme-underheaven",
+			side = 2,
+			say = "A radiant light burst forth from the void once more.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -397,10 +397,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "The Mirror Sea's concept is reinforced, expanding the Martyrium with a second ring furnished with gold and marble and arches just like the first.",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "There, in the air above the second ring, the whale appears again.",
 			typewriter = {
 				speed = 0.05,
@@ -438,10 +438,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901060,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "The Martyrium grew even bigger and brighter than before!",
 			painting = {
 				alpha = 0.3,
@@ -456,10 +456,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Let's see that whale try to run away NOW!",
 			painting = {
 				alpha = 0.3,
@@ -512,10 +512,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Doesn't matter! All that matters is that it doesn't get away again!",
 			painting = {
 				alpha = 0.3,
@@ -527,8 +527,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -540,10 +540,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "You can't let it happen a third time!",
 			painting = {
 				alpha = 0.3,
@@ -577,10 +577,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Thank you! You're nice, Elizabeth!",
 			painting = {
 				alpha = 0.3,
@@ -592,8 +592,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -605,10 +605,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Come on, assistant! We've got to get back to catching the whale!",
 			painting = {
 				alpha = 0.3,
@@ -623,10 +623,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "How, though? There's no connecting path to the new ring.",
 			painting = {
 				alpha = 0.3,
@@ -641,10 +641,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "We weren't exactly built for jumping across clouds, so...",
 			painting = {
 				alpha = 0.3,
@@ -697,10 +697,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "In short, the method that worked on the first ring won't work on the second. We must find a new way inside.",
 			painting = {
 				alpha = 0.3,
@@ -715,10 +715,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "It's fine! The train cars are connected, so we can go in the same way as we did last time!",
 			painting = {
 				alpha = 0.3,
@@ -730,8 +730,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -743,10 +743,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Just come with me and we'll get there! Don't worry about the conceptual rule!",
 			painting = {
 				alpha = 0.3,
@@ -773,10 +773,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "What do you think? Death! Death is the whole shtick of this place, remember?",
 			painting = {
 				alpha = 0.3,
@@ -791,10 +791,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Like I said, don't worry about it! Just come along!",
 			painting = {
 				alpha = 0.3,
@@ -809,10 +809,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "The whale isn't gonna wait for us! Hurry!",
 			painting = {
 				alpha = 0.3,
@@ -824,8 +824,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

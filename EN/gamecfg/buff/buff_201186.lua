@@ -49,14 +49,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "2024鲁梅活动 潜艇功能",
 	time = 0.5,
-	color = "yellow",
+	name = "2024鲁梅活动 潜艇功能",
+	init_effect = "",
+	id = 201186,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201186,
+	color = "yellow",
 	icon = 201186,
 	last_effect = ""
 }

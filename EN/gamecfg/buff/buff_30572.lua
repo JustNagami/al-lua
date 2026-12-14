@@ -6,9 +6,9 @@ return {
 				"onFire"
 			},
 			arg_list = {
-				countType = 30570,
-				countTarget = 10,
 				gunnerBonus = true,
+				countTarget = 10,
+				countType = 30570,
 				index = {
 					1
 				}
@@ -20,21 +20,21 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30572,
+				target = "TargetSelf",
 				countType = 30570
 			}
 		}
 	},
 	{},
-	init_effect = "",
-	name = "专属弹幕",
 	time = 0,
-	color = "red",
+	name = "专属弹幕",
+	init_effect = "",
+	id = 30572,
 	picture = "",
 	desc = "主炮每进行10次攻击，触发专属弹幕",
 	stack = 1,
-	id = 30572,
+	color = "red",
 	icon = 30570,
 	last_effect = ""
 }

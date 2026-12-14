@@ -1,13 +1,13 @@
 local var_0_0 = class("ActivityMallOPCommand", pm.SimpleCommand)
 
 var_0_0.CMD = {
-	INPUT_GOLD = 4,
-	COMPLETE_ORDER = 2,
+	START_ORDER = 1,
+	GET_STAFF_DATA = 8,
 	TRIGGER_POINT = 6,
 	SET_FLOOR_STAFF = 7,
-	START_ORDER = 1,
+	INPUT_GOLD = 4,
 	SETTLE_ROUND = 3,
-	GET_STAFF_DATA = 8
+	COMPLETE_ORDER = 2
 }
 
 function var_0_0.execute(arg_1_0, arg_1_1)

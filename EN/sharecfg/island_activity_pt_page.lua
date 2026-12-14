@@ -10,9 +10,9 @@ pg.base.island_activity_pt_page = {}
 
 ;(function()
 	pg.base.island_activity_pt_page[1] = {
-		id = 1,
 		activity_id = 990013,
 		point_type = 2,
+		id = 1,
 		btn_param = {
 			{
 				"goButton",

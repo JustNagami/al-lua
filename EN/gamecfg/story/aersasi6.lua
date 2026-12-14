@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Emotional Overload\n\n<size=45>6 Desensitization Sensation</size>",
@@ -14,29 +14,29 @@ return {
 			}
 		},
 		{
-			fontsize = 39,
-			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "Once again, Alsace had an emotion overload. By the time I finally get her to calm down, rather than return to normal, she becomes depressed.",
+			side = 2,
 			bgm = "story-richang-8",
+			fontsize = 39,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Once again, Alsace had an emotion overload. By the time I finally get her to calm down, rather than return to normal, she becomes depressed.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -89,12 +89,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "Seeing her so full of dejection makes me stop and think about all the times her emotions went out of control.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -106,8 +106,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
+			fontsize = 39,
 			say = "(Come to think of it, it always happened after I made eye contact with her or laid a hand on her.)",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -119,8 +119,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
+			fontsize = 39,
 			say = "(Which means I'm part of the issue.)",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -132,8 +132,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "Hey, can we talk?",
 			fontsize = 39,
+			say = "Hey, can we talk?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -160,8 +160,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "I just have a question. I want you to answer it honestly.",
 			fontsize = 39,
+			say = "I just have a question. I want you to answer it honestly.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -188,12 +188,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "Caught off guard by this, she looks away from me and hangs her head in order to prevent yet another overload.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -205,8 +205,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
+			fontsize = 39,
 			say = "Take it easy. It's not a big question or anything like that.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -218,8 +218,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "All I'm wondering is this – your emotion module is suddenly so prone to overloads solely because of me, isn't it?",
 			fontsize = 39,
+			say = "All I'm wondering is this – your emotion module is suddenly so prone to overloads solely because of me, isn't it?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -241,12 +241,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "She fidgets and cuts herself off. It's clear she's both embarrassed and reluctant to answer my question.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -323,8 +323,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "That may be true, but this still calls for more efficient and precise training.",
 			fontsize = 39,
+			say = "That may be true, but this still calls for more efficient and precise training.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -336,8 +336,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "Since I'm the root cause of the problem, let's start by getting you used to basic physical touch.",
 			fontsize = 39,
+			say = "Since I'm the root cause of the problem, let's start by getting you used to basic physical touch.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -369,8 +369,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "That's the point. It's called desensitization therapy – repeat exposure to stimuli until you eventually become numb to it.",
 			fontsize = 39,
+			say = "That's the point. It's called desensitization therapy – repeat exposure to stimuli until you eventually become numb to it.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -397,20 +397,20 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "Bingo. Let's begin with a handshake.",
 			fontsize = 39,
+			say = "Bingo. Let's begin with a handshake.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "With a nod, she extends a trembling hand. First our fingers touch, then our palms, and finally, the handshake is complete.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -422,8 +422,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "Great job. Now let go.",
 			fontsize = 39,
+			say = "Great job. Now let go.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -445,12 +445,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "After a moment of confusion, she does as instructed and lets go.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -462,8 +462,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "How'd it feel?",
 			fontsize = 39,
+			say = "How'd it feel?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -485,36 +485,36 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "Although she's blushing from ear to ear, I can tell that she's doing her absolute best. That alone is commendable.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "We repeat the motion several times – hold hands, let go, hold hands, let go – until she becomes accustomed to it.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "Up next – gently feeling her shoulders.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -536,12 +536,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "Though she squirms at first, she builds up tolerance as expected after a few tries.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -553,8 +553,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
+			fontsize = 39,
 			say = "(Good. We can probably keep going like this.)",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -566,8 +566,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "Getting used to it yet? Alright, then I'm going to pet your head next.",
 			fontsize = 39,
+			say = "Getting used to it yet? Alright, then I'm going to pet your head next.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -589,24 +589,24 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "She closes her eyes tightly and fidgets some more. It's infectious and makes me feel nervous as well.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "I extend my hand, and just as I'm about to place it on her head...",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -628,26 +628,26 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "The only half-shut office door is opened fully. I turn around and see Brennus, frozen in place with a puzzled look.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 803020,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Ahem... Are you rehearsing some sort of play?",
 			fontsize = 39,
+			actor = 803020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Ahem... Are you rehearsing some sort of play?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -659,20 +659,20 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "Rehearsing? Uhh...",
 			fontsize = 39,
+			say = "Rehearsing? Uhh...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "My \"rehearsal\" partner, meanwhile, is as red as an apple, her eyes still closed and waiting for me to make a move.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -709,12 +709,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "Brennus shoots me an interesting look while she puts the stack of papers on the nearest desk, then leaves quietly and closes the door behind her.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

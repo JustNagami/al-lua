@@ -7,11 +7,11 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_102",
-			withoutActorName = true,
+			side = 2,
 			bgm = "story-china",
+			withoutActorName = true,
+			hideRecordIco = true,
 			actor = 502091,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -60,10 +60,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_102",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You look worried. If you're ready to talk, I'm ready to listen.",
 			typewriter = {
 				speed = 0.05,
@@ -74,10 +74,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_102",
-			hidePaintObj = true,
+			expression = 3,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			expression = 3,
+			hidePaintObj = true,
 			say = "I was just thinking that, while the environment around the pond is lovely, it isn't much to look at...",
 			typewriter = {
 				speed = 0.05,
@@ -98,29 +98,29 @@ return {
 			}
 		},
 		{
-			actor = 502091,
-			side = 2,
 			bgName = "star_level_bg_102",
-			nameColor = "#A9F548FF",
+			side = 2,
 			withoutActorName = true,
-			say = "A few nights later, I finish my work for the day and step out of the inn. I'm immediately greeted by a sea of dazzling lights atop the pond.",
 			hideRecordIco = true,
+			actor = 502091,
+			nameColor = "#A9F548FF",
+			say = "A few nights later, I finish my work for the day and step out of the inn. I'm immediately greeted by a sea of dazzling lights atop the pond.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -133,8 +133,8 @@ return {
 			bgName = "star_level_bg_102",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Lanterns shaped like animals shimmer beautifully, moving as if they have a life of their own.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -172,8 +172,8 @@ return {
 			bgName = "star_level_bg_102",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "As we stand together at the bow, she takes my hand. The small boat slowly drifts into the lantern-lit world.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -185,8 +185,8 @@ return {
 			bgName = "star_level_bg_102",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "The night is a little chilly, but Chi An's body heat warms me up like the lights before us.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -197,10 +197,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_102",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 502091,
 			nameColor = "#A9F548FF",
 			say = "It must've taken a lot of work to set all of this up.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -263,8 +263,8 @@ return {
 			bgName = "star_level_bg_102",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She brings me a pen and paper. Smiling, she settles into my arms and spreads her sheet of paper on her lap.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -289,8 +289,8 @@ return {
 			bgName = "star_level_bg_102",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "When I agree, she carefully considers what to write on hers.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -302,8 +302,8 @@ return {
 			bgName = "star_level_bg_102",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She seems so much more mature and gentle in full dress, relaxing so comfortably in my arms.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -364,11 +364,11 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_102",
-			actor = 502091,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 502091,
 			nameColor = "#A9F548FF",
 			say = "I gently take her hand and move my pen slowly across the sheet of paper on her lap.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -378,11 +378,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_102",
-			actor = 502091,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 502091,
 			nameColor = "#A9F548FF",
 			say = "As our heartbeats intertwine, she giggles to herself, perhaps tickled by the feeling of my writing.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -418,11 +418,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_102",
-			actor = 502091,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 502091,
 			nameColor = "#A9F548FF",
 			say = "We light the lantern and set it atop the water. Its candlelight flickers above the waves as it joins the river of light.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -471,11 +471,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_102",
-			actor = 502091,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 502091,
 			nameColor = "#A9F548FF",
 			say = "Amidst the flickering lights, our shadows nestle together on the window of the cabin.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

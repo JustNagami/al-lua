@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_104",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "After we take turns feeding each other cake, Raffaello and I both start blushing awkwardly, but we don't stop.",
+			bgName = "star_level_bg_104",
 			bgm = "story-richang-8",
+			say = "After we take turns feeding each other cake, Raffaello and I both start blushing awkwardly, but we don't stop.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,10 +47,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahhh... That was yummy.",
 			typewriter = {
 				speed = 0.05,
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "Raffaello swiftly takes out her sketchbook but her hands stop, and she stares at the empty plate fixedly.",
@@ -150,10 +150,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's strange...",
 			typewriter = {
 				speed = 0.05,
@@ -177,10 +177,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whenever I drew until now, I always focused on things like perfect composition or exact lighting and shading, or on being cautious of the perspective...",
 			typewriter = {
 				speed = 0.05,
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "Raffaello's pencil starts sliding over the page. It looks like it's sliding more smoothly than usual, like she's relishing the memories.",
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "After a while, she puts away the pencil and hands me the sketchbook.",
@@ -226,10 +226,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There!",
 			typewriter = {
 				speed = 0.05,
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "Drawn in the sketchbook is the empty plate, and a few cake crumbs scattered around it.",
@@ -248,8 +248,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "But looking at it conjures images of the sunlight we basked in, the cake we ate, the way we sat across from each other and fed each other.",
@@ -275,10 +275,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Really?",
 			typewriter = {
 				speed = 0.05,
@@ -302,10 +302,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Finally, I was able to put a bit of my feelings into the drawing. It's not technique, it's really... the feeling of my heart skipping a beat!",
 			typewriter = {
 				speed = 0.05,
@@ -329,10 +329,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... Well, halfway there?",
 			typewriter = {
 				speed = 0.05,
@@ -356,10 +356,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The reason you could tell my feelings in my drawing of the plate is because you experienced eating the cake with me.",
 			typewriter = {
 				speed = 0.05,
@@ -396,10 +396,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Go on more dates, that's what♪",
 			typewriter = {
 				speed = 0.05,
@@ -410,10 +410,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Experiences are meant to be mutual~ I won't be able to draw a perfect picture of you if we don't understand each other!",
 			typewriter = {
 				speed = 0.05,
@@ -437,10 +437,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ehehe, I'm working on a masterpiece, after all!",
 			typewriter = {
 				speed = 0.05,
@@ -451,10 +451,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now, let's go and find places that make my heart skip a beat☆",
 			typewriter = {
 				speed = 0.05,

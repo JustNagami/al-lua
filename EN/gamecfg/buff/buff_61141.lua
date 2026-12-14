@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "天风袋-回避提升",
 	time = 60,
-	color = "blue",
+	name = "天风袋-回避提升",
+	init_effect = "",
+	id = 61141,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 61141,
+	color = "blue",
 	icon = 61140,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRateExtra",
-				number = 0.02
+				number = 0.02,
+				attr = "dodgeRateExtra"
 			}
 		}
 	}

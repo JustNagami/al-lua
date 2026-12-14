@@ -139,8 +139,8 @@ local var_0_28 = {
 		}
 	},
 	{
-		trigger = true,
 		name = "backGround/2/jiujiuC",
+		trigger = true,
 		type = var_0_26,
 		params = {
 			15,
@@ -148,8 +148,8 @@ local var_0_28 = {
 		}
 	},
 	{
-		trigger = true,
 		name = "backGround/3/jiujiuD",
+		trigger = true,
 		type = var_0_26,
 		params = {
 			20,
@@ -157,8 +157,8 @@ local var_0_28 = {
 		}
 	},
 	{
-		trigger = true,
 		name = "backGround/3/train",
+		trigger = true,
 		type = var_0_26,
 		params = {
 			20,

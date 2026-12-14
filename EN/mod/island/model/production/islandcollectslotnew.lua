@@ -1,8 +1,8 @@
 local var_0_0 = class("IslandCollectSlotNew", import("model.vo.BaseVO"))
 
 var_0_0.slotType = {
-	Normal = 1,
-	Task = 2
+	Task = 2,
+	Normal = 1
 }
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2, arg_1_3)

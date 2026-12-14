@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Whence Flowers Bear No Fruit\n\n<size=45>9 Retreat</size>",
@@ -14,24 +14,24 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
-			say = "Meanwhile, on the Sakura Empire mainland, black mist-borne hostiles began appearing on the streets.",
 			bgm = "musashi-2",
+			say = "Meanwhile, on the Sakura Empire mainland, black mist-borne hostiles began appearing on the streets.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_521",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -80,10 +80,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Stay calm! Don't leave your post!",
 			typewriter = {
 				speed = 0.05,
@@ -107,10 +107,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "All they have are sheer numbers. They're neither rational nor organized!",
 			typewriter = {
 				speed = 0.05,
@@ -121,10 +121,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "They're just beasts, in the end. Fight calmly, and we can pick them off one by one!",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301790,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And even if we can hold out, the same won't be true of Yamashiro's mansion and the barrier.",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301790,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If the barrier is broken... we're in for a bad time.",
 			typewriter = {
 				speed = 0.05,
@@ -199,12 +199,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_521",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -263,10 +263,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh? Who's fighting over there?",
 			effects = {
 				{
@@ -297,28 +297,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_508",
+			bgm = "battle-unzen-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sometime later, at Yamashiro's mansion...",
-			bgm = "battle-unzen-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -329,10 +329,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Good day, everyone. I have come with Kitakaze and the Mutsuki-class shipgirls to support you.",
 			typewriter = {
 				speed = 0.05,
@@ -356,10 +356,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As you can see, the corrosive power is just getting stronger. Our barrier is on its last legs.",
 			typewriter = {
 				speed = 0.05,
@@ -396,10 +396,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The corrosion strengthens as the ritual progresses. Continuing to protect this place is no long-term plan.",
 			typewriter = {
 				speed = 0.05,
@@ -423,10 +423,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yakumoyama's barrier was set up by Yamato herself. With Izumo's shrine, it may even be stronger than Heaven's Gate.",
 			typewriter = {
 				speed = 0.05,
@@ -450,10 +450,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yakumoyama, huh... I told Izumo I'd go there someday. But now isn't the time, especially under these circumstances...",
 			typewriter = {
 				speed = 0.05,
@@ -464,10 +464,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Great Veteran, we must keep up with the situation at hand. Overcome this crisis, and then we can think about the rest.",
 			typewriter = {
 				speed = 0.05,
@@ -478,10 +478,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...You're right. Do we have a way to move outside the barrier without being corroded, though?",
 			typewriter = {
 				speed = 0.05,
@@ -505,10 +505,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mutsuki-class ships, form up!",
 			typewriter = {
 				speed = 0.05,
@@ -516,10 +516,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
+			side = 2,
 			say = "On Ibuki's signal, the Mutsuki-class shipgirls stood in formation with ritual items in hand, creating a circular area that would fend off the corrosion.",
 			typewriter = {
 				speed = 0.05,
@@ -537,10 +537,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "The inside of the area glowed brightly. Countless golden butterflies flew around inside.",
 			effects = {
 				{
@@ -574,10 +574,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Great Veteran, gather everyone in here! We're retreating to Yakumoyama!",
 			typewriter = {
 				speed = 0.05,

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			bgm = "battle-nightmare-theme",
 			sequence = {
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			mode = 8,
 			blackBg = true,
+			mode = 8,
 			nextBgName = "star_level_bg_525",
 			blurTimeFactor = {
 				1,
@@ -45,20 +45,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
-			say = "Drip, drop. I hear droplets hitting the ground.",
 			bgm = "story-temepest-2",
+			say = "Drip, drop. I hear droplets hitting the ground.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "Something cold yet soft and smooth strokes my cheek... or so I think.",
@@ -87,9 +87,9 @@ return {
 			bgName = "star_level_bg_525",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "Wait... what?",
-			actor = 9600080,
 			nameColor = "#A9F548FF",
+			actor = 9600080,
+			actorName = "Wait... what?",
 			hidePaintObj = true,
 			say = "Nnh... Ugh...",
 			typewriter = {
@@ -98,13 +98,13 @@ return {
 			}
 		},
 		{
-			actorName = "Wait... what?",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "？？？",
 			dir = 1,
 			actor = 9600080,
-			nameColor = "#A9F548FF",
+			actorName = "Wait... what?",
 			hidePaintObj = true,
 			say = "Hello, human.",
 			typewriter = {
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "A thing in the shape of a human looks at me with a forced smile.",
@@ -215,11 +215,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You're \"welcome.\"",
@@ -244,8 +244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "Without any warning, one of Fancy's tentacles perks up and coils around my body.",
@@ -328,11 +328,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Therefore, the Goddess has a mission for you, just like me.",
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "Hoping for a miracle, I take Terminal out of my backpack. It's still the same as before.",
@@ -423,8 +423,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "Just as I stow the tablet back into my backpack, Fancy takes a few soft steps toward me.",
@@ -448,11 +448,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Terminal? As in a computer terminal?",
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "She tilts her head to the side and thinks about it.",
@@ -560,11 +560,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Very well. Then let us move.",
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "Her tentacles start to slither all around.",
@@ -614,11 +614,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You are in the Goddess' central unit. You are inside of her.",
@@ -727,8 +727,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "She cocks her head, puzzled. It doesn't seem like she understands my question.",
@@ -752,11 +752,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Control the sea's climate and suppress the curse of the deep.",
@@ -780,11 +780,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Many system errors accumulated within the central unit over its endless purges, and one day, the curse infected her with a virus.",
@@ -852,11 +852,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I know of no way to remove the virus. My mission is only to take you to the central unit.",
@@ -894,8 +894,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "Once more, the tentacles slither around me.",
@@ -949,11 +949,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Abyssal Being",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Come along.",

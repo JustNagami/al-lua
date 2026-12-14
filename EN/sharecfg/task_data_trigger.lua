@@ -519,1021 +519,1021 @@ pg.base.task_data_trigger = {}
 
 ;(function()
 	pg.base.task_data_trigger[1] = {
-		group_id = 0,
+		task_id = 5001,
 		activity_id = 21,
 		count = 30,
 		type = 1,
 		id = 1,
-		task_id = 5001
+		group_id = 0
 	}
 	pg.base.task_data_trigger[2] = {
-		group_id = 10601,
+		task_id = 5031,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 2,
-		task_id = 5031
+		group_id = 10601
 	}
 	pg.base.task_data_trigger[3] = {
-		group_id = 30706,
+		task_id = 5051,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 3,
-		task_id = 5051
+		group_id = 30706
 	}
 	pg.base.task_data_trigger[4] = {
-		group_id = 30116,
+		task_id = 5061,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 4,
-		task_id = 5061
+		group_id = 30116
 	}
 	pg.base.task_data_trigger[5] = {
-		group_id = 20203,
+		task_id = 5071,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 5,
-		task_id = 5071
+		group_id = 20203
 	}
 	pg.base.task_data_trigger[6] = {
-		group_id = 10125,
+		task_id = 5081,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 6,
-		task_id = 5081
+		group_id = 10125
 	}
 	pg.base.task_data_trigger[7] = {
-		group_id = 30701,
+		task_id = 5091,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 7,
-		task_id = 5091
+		group_id = 30701
 	}
 	pg.base.task_data_trigger[8] = {
-		group_id = 10209,
+		task_id = 5101,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 8,
-		task_id = 5101
+		group_id = 10209
 	}
 	pg.base.task_data_trigger[9] = {
-		group_id = 30502,
+		task_id = 5111,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 9,
-		task_id = 5111
+		group_id = 30502
 	}
 	pg.base.task_data_trigger[10] = {
-		group_id = 20706,
+		task_id = 5121,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 10,
-		task_id = 5121
+		group_id = 20706
 	}
 	pg.base.task_data_trigger[11] = {
-		group_id = 10703,
+		task_id = 5131,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 11,
-		task_id = 5131
+		group_id = 10703
 	}
 	pg.base.task_data_trigger[12] = {
-		group_id = 30312,
+		task_id = 5141,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 12,
-		task_id = 5141
+		group_id = 30312
 	}
 	pg.base.task_data_trigger[13] = {
-		group_id = 40146,
+		task_id = 5151,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 13,
-		task_id = 5151
+		group_id = 40146
 	}
 	pg.base.task_data_trigger[15] = {
-		group_id = 80101,
+		task_id = 5171,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 15,
-		task_id = 5171
+		group_id = 80101
 	}
 	pg.base.task_data_trigger[16] = {
-		group_id = 80201,
+		task_id = 5181,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 16,
-		task_id = 5181
+		group_id = 80201
 	}
 	pg.base.task_data_trigger[17] = {
-		group_id = 80801,
+		task_id = 5191,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 17,
-		task_id = 5191
+		group_id = 80801
 	}
 	pg.base.task_data_trigger[18] = {
-		group_id = 40502,
+		task_id = 5201,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 18,
-		task_id = 5201
+		group_id = 40502
 	}
 	pg.base.task_data_trigger[19] = {
-		group_id = 20604,
+		task_id = 5211,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 19,
-		task_id = 5211
+		group_id = 20604
 	}
 	pg.base.task_data_trigger[20] = {
-		group_id = 30402,
+		task_id = 5221,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 20,
-		task_id = 5221
+		group_id = 30402
 	}
 	pg.base.task_data_trigger[21] = {
-		group_id = 40304,
+		task_id = 5231,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 21,
-		task_id = 5231
+		group_id = 40304
 	}
 	pg.base.task_data_trigger[22] = {
-		group_id = 10802,
+		task_id = 5241,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 22,
-		task_id = 5241
+		group_id = 10802
 	}
 	pg.base.task_data_trigger[23] = {
-		group_id = 30707,
+		task_id = 5251,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 23,
-		task_id = 5251
+		group_id = 30707
 	}
 	pg.base.task_data_trigger[24] = {
-		group_id = 10709,
+		task_id = 5261,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 24,
-		task_id = 5261
+		group_id = 10709
 	}
 	pg.base.task_data_trigger[25] = {
-		group_id = 30109,
+		task_id = 5271,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 25,
-		task_id = 5271
+		group_id = 30109
 	}
 	pg.base.task_data_trigger[26] = {
-		group_id = 20219,
+		task_id = 5281,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 26,
-		task_id = 5281
+		group_id = 20219
 	}
 	pg.base.task_data_trigger[27] = {
-		group_id = 10212,
+		task_id = 5291,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 27,
-		task_id = 5291
+		group_id = 10212
 	}
 	pg.base.task_data_trigger[28] = {
-		group_id = 10127,
+		task_id = 5301,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 28,
-		task_id = 5301
+		group_id = 10127
 	}
 	pg.base.task_data_trigger[29] = {
-		group_id = 30118,
+		task_id = 5311,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 29,
-		task_id = 5311
+		group_id = 30118
 	}
 	pg.base.task_data_trigger[30] = {
-		group_id = 10218,
+		task_id = 5321,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 30,
-		task_id = 5321
+		group_id = 10218
 	}
 	pg.base.task_data_trigger[31] = {
-		group_id = 30606,
+		task_id = 5331,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 31,
-		task_id = 5331
+		group_id = 30606
 	}
 	pg.base.task_data_trigger[32] = {
-		group_id = 30164,
+		task_id = 5341,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 32,
-		task_id = 5341
+		group_id = 30164
 	}
 	pg.base.task_data_trigger[33] = {
-		group_id = 30309,
+		task_id = 5351,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 33,
-		task_id = 5351
+		group_id = 30309
 	}
 	pg.base.task_data_trigger[34] = {
-		group_id = 30703,
+		task_id = 5361,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 34,
-		task_id = 5361
+		group_id = 30703
 	}
 	pg.base.task_data_trigger[35] = {
-		group_id = 30121,
+		task_id = 5371,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 35,
-		task_id = 5371
+		group_id = 30121
 	}
 	pg.base.task_data_trigger[36] = {
-		group_id = 10310,
+		task_id = 5381,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 36,
-		task_id = 5381
+		group_id = 10310
 	}
 	pg.base.task_data_trigger[37] = {
-		group_id = 20208,
+		task_id = 5391,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 37,
-		task_id = 5391
+		group_id = 20208
 	}
 	pg.base.task_data_trigger[38] = {
-		group_id = 20220,
+		task_id = 5401,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 38,
-		task_id = 5401
+		group_id = 20220
 	}
 	pg.base.task_data_trigger[39] = {
-		group_id = 20502,
+		task_id = 5411,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 39,
-		task_id = 5411
+		group_id = 20502
 	}
 	pg.base.task_data_trigger[40] = {
-		group_id = 10738,
+		task_id = 5421,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 40,
-		task_id = 5421
+		group_id = 10738
 	}
 	pg.base.task_data_trigger[42] = {
-		group_id = 40305,
+		task_id = 5441,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 42,
-		task_id = 5441
+		group_id = 40305
 	}
 	pg.base.task_data_trigger[43] = {
-		group_id = 20505,
+		task_id = 5451,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 43,
-		task_id = 5451
+		group_id = 20505
 	}
 	pg.base.task_data_trigger[44] = {
-		group_id = 40804,
+		task_id = 5461,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 44,
-		task_id = 5461
+		group_id = 40804
 	}
 	pg.base.task_data_trigger[45] = {
-		group_id = 10803,
+		task_id = 5471,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 45,
-		task_id = 5471
+		group_id = 10803
 	}
 	pg.base.task_data_trigger[46] = {
-		group_id = 60302,
+		task_id = 5481,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 46,
-		task_id = 5481
+		group_id = 60302
 	}
 	pg.base.task_data_trigger[47] = {
-		group_id = 70201,
+		task_id = 5491,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 47,
-		task_id = 5491
+		group_id = 70201
 	}
 	pg.base.task_data_trigger[48] = {
-		group_id = 30180,
+		task_id = 5501,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 48,
-		task_id = 5501
+		group_id = 30180
 	}
 	pg.base.task_data_trigger[49] = {
-		group_id = 10306,
+		task_id = 5511,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 49,
-		task_id = 5511
+		group_id = 10306
 	}
 	pg.base.task_data_trigger[50] = {
-		group_id = 20703,
+		task_id = 5521,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 50,
-		task_id = 5521
+		group_id = 20703
 	}
 	pg.base.task_data_trigger[51] = {
-		group_id = 20402,
+		task_id = 5531,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 51,
-		task_id = 5531
+		group_id = 20402
 	}
 	pg.base.task_data_trigger[52] = {
-		group_id = 40301,
+		task_id = 5541,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 52,
-		task_id = 5541
+		group_id = 40301
 	}
 	pg.base.task_data_trigger[53] = {
-		group_id = 20303,
+		task_id = 5551,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 53,
-		task_id = 5551
+		group_id = 20303
 	}
 	pg.base.task_data_trigger[54] = {
-		group_id = 20605,
+		task_id = 5561,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 54,
-		task_id = 5561
+		group_id = 20605
 	}
 	pg.base.task_data_trigger[55] = {
-		group_id = 20226,
+		task_id = 5571,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 55,
-		task_id = 5571
+		group_id = 20226
 	}
 	pg.base.task_data_trigger[56] = {
-		group_id = 70504,
+		task_id = 5581,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 56,
-		task_id = 5581
+		group_id = 70504
 	}
 	pg.base.task_data_trigger[57] = {
-		group_id = 10215,
+		task_id = 5591,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 57,
-		task_id = 5591
+		group_id = 10215
 	}
 	pg.base.task_data_trigger[58] = {
-		group_id = 10145,
+		task_id = 5601,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 58,
-		task_id = 5601
+		group_id = 10145
 	}
 	pg.base.task_data_trigger[59] = {
-		group_id = 30115,
+		task_id = 5611,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 59,
-		task_id = 5611
+		group_id = 30115
 	}
 	pg.base.task_data_trigger[60] = {
-		group_id = 60701,
+		task_id = 5621,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 60,
-		task_id = 5621
+		group_id = 60701
 	}
 	pg.base.task_data_trigger[61] = {
-		group_id = 40802,
+		task_id = 5631,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 61,
-		task_id = 5631
+		group_id = 40802
 	}
 	pg.base.task_data_trigger[62] = {
-		group_id = 20503,
+		task_id = 5641,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 62,
-		task_id = 5641
+		group_id = 20503
 	}
 	pg.base.task_data_trigger[63] = {
-		group_id = 10229,
+		task_id = 5651,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 63,
-		task_id = 5651
+		group_id = 10229
 	}
 	pg.base.task_data_trigger[64] = {
-		group_id = 30501,
+		task_id = 5661,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 64,
-		task_id = 5661
+		group_id = 30501
 	}
 	pg.base.task_data_trigger[65] = {
-		group_id = 30208,
+		task_id = 5671,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 65,
-		task_id = 5671
+		group_id = 30208
 	}
 	pg.base.task_data_trigger[66] = {
-		group_id = 10707,
+		task_id = 5681,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 66,
-		task_id = 5681
+		group_id = 10707
 	}
 	pg.base.task_data_trigger[67] = {
-		group_id = 10655,
+		task_id = 5691,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 67,
-		task_id = 5691
+		group_id = 10655
 	}
 	pg.base.task_data_trigger[68] = {
-		group_id = 10227,
+		task_id = 5701,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 68,
-		task_id = 5701
+		group_id = 10227
 	}
 	pg.base.task_data_trigger[69] = {
-		group_id = 30129,
+		task_id = 5711,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 69,
-		task_id = 5711
+		group_id = 30129
 	}
 	pg.base.task_data_trigger[70] = {
-		group_id = 30514,
+		task_id = 5721,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 70,
-		task_id = 5721
+		group_id = 30514
 	}
 	pg.base.task_data_trigger[71] = {
-		group_id = 40503,
+		task_id = 5731,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 71,
-		task_id = 5731
+		group_id = 40503
 	}
 	pg.base.task_data_trigger[72] = {
-		group_id = 20132,
+		task_id = 5741,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 72,
-		task_id = 5741
+		group_id = 20132
 	}
 	pg.base.task_data_trigger[73] = {
-		group_id = 20211,
+		task_id = 5751,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 73,
-		task_id = 5751
+		group_id = 20211
 	}
 	pg.base.task_data_trigger[74] = {
-		group_id = 10205,
+		task_id = 5761,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 74,
-		task_id = 5761
+		group_id = 10205
 	}
 	pg.base.task_data_trigger[75] = {
-		group_id = 60105,
+		task_id = 5771,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 75,
-		task_id = 5771
+		group_id = 60105
 	}
 	pg.base.task_data_trigger[76] = {
-		group_id = 20134,
+		task_id = 5781,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 76,
-		task_id = 5781
+		group_id = 20134
 	}
 	pg.base.task_data_trigger[77] = {
-		group_id = 70202,
+		task_id = 5791,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 77,
-		task_id = 5791
+		group_id = 70202
 	}
 	pg.base.task_data_trigger[78] = {
-		group_id = 10501,
+		task_id = 5801,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 78,
-		task_id = 5801
+		group_id = 10501
 	}
 	pg.base.task_data_trigger[79] = {
-		group_id = 30182,
+		task_id = 5811,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 79,
-		task_id = 5811
+		group_id = 30182
 	}
 	pg.base.task_data_trigger[80] = {
-		group_id = 40302,
+		task_id = 5821,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 80,
-		task_id = 5821
+		group_id = 40302
 	}
 	pg.base.task_data_trigger[81] = {
-		group_id = 60108,
+		task_id = 5831,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 81,
-		task_id = 5831
+		group_id = 60108
 	}
 	pg.base.task_data_trigger[82] = {
-		group_id = 10148,
+		task_id = 5841,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 82,
-		task_id = 5841
+		group_id = 10148
 	}
 	pg.base.task_data_trigger[83] = {
-		group_id = 19901,
+		task_id = 5851,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 83,
-		task_id = 5851
+		group_id = 19901
 	}
 	pg.base.task_data_trigger[84] = {
-		group_id = 60801,
+		task_id = 5861,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 84,
-		task_id = 5861
+		group_id = 60801
 	}
 	pg.base.task_data_trigger[85] = {
-		group_id = 10702,
+		task_id = 5871,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 85,
-		task_id = 5871
+		group_id = 10702
 	}
 	pg.base.task_data_trigger[86] = {
-		group_id = 40603,
+		task_id = 5881,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 86,
-		task_id = 5881
+		group_id = 40603
 	}
 	pg.base.task_data_trigger[87] = {
-		group_id = 40403,
+		task_id = 5888,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 87,
-		task_id = 5888
+		group_id = 40403
 	}
 	pg.base.task_data_trigger[88] = {
-		group_id = 60802,
+		task_id = 5901,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 88,
-		task_id = 5901
+		group_id = 60802
 	}
 	pg.base.task_data_trigger[89] = {
-		group_id = 60109,
+		task_id = 5911,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 89,
-		task_id = 5911
+		group_id = 60109
 	}
 	pg.base.task_data_trigger[90] = {
-		group_id = 90111,
+		task_id = 5921,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 90,
-		task_id = 5921
+		group_id = 90111
 	}
 	pg.base.task_data_trigger[91] = {
-		group_id = 90502,
+		task_id = 5931,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 91,
-		task_id = 5931
+		group_id = 90502
 	}
 	pg.base.task_data_trigger[92] = {
-		group_id = 60107,
+		task_id = 5941,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 92,
-		task_id = 5941
+		group_id = 60107
 	}
 	pg.base.task_data_trigger[93] = {
-		group_id = 11802,
+		task_id = 5951,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 93,
-		task_id = 5951
+		group_id = 11802
 	}
 	pg.base.task_data_trigger[94] = {
-		group_id = 50102,
+		task_id = 5961,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 94,
-		task_id = 5961
+		group_id = 50102
 	}
 	pg.base.task_data_trigger[95] = {
-		group_id = 50601,
+		task_id = 5971,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 95,
-		task_id = 5971
+		group_id = 50601
 	}
 	pg.base.task_data_trigger[96] = {
-		group_id = 10730,
+		task_id = 5981,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 96,
-		task_id = 5981
+		group_id = 10730
 	}
 	pg.base.task_data_trigger[97] = {
-		group_id = 90701,
+		task_id = 5991,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 97,
-		task_id = 5991
+		group_id = 90701
 	}
 	pg.base.task_data_trigger[98] = {
-		group_id = 50207,
+		task_id = 500001,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 98,
-		task_id = 500001
+		group_id = 50207
 	}
 	pg.base.task_data_trigger[99] = {
-		group_id = 49905,
+		task_id = 500011,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 99,
-		task_id = 500011
+		group_id = 49905
 	}
 	pg.base.task_data_trigger[100] = {
-		group_id = 80503,
+		task_id = 500021,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 100,
-		task_id = 500021
+		group_id = 80503
 	}
 	pg.base.task_data_trigger[101] = {
-		group_id = 10324,
+		task_id = 500031,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 101,
-		task_id = 500031
+		group_id = 10324
 	}
 	pg.base.task_data_trigger[102] = {
-		group_id = 30311,
+		task_id = 500041,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 102,
-		task_id = 500041
+		group_id = 30311
 	}
 end)()
 ;(function()
 	pg.base.task_data_trigger[103] = {
-		group_id = 960005,
+		task_id = 500051,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 103,
-		task_id = 500051
+		group_id = 960005
 	}
 	pg.base.task_data_trigger[104] = {
-		group_id = 20509,
+		task_id = 500061,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 104,
-		task_id = 500061
+		group_id = 20509
 	}
 	pg.base.task_data_trigger[105] = {
-		group_id = 40404,
+		task_id = 500071,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 105,
-		task_id = 500071
+		group_id = 40404
 	}
 	pg.base.task_data_trigger[106] = {
-		group_id = 50105,
+		task_id = 500081,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 106,
-		task_id = 500081
+		group_id = 50105
 	}
 	pg.base.task_data_trigger[107] = {
-		group_id = 50209,
+		task_id = 500091,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 107,
-		task_id = 500091
+		group_id = 50209
 	}
 	pg.base.task_data_trigger[108] = {
-		group_id = 90107,
+		task_id = 500101,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 108,
-		task_id = 500101
+		group_id = 90107
 	}
 	pg.base.task_data_trigger[109] = {
-		group_id = 70203,
+		task_id = 500111,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 109,
-		task_id = 500111
+		group_id = 70203
 	}
 	pg.base.task_data_trigger[110] = {
-		group_id = 20712,
+		task_id = 500121,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 110,
-		task_id = 500121
+		group_id = 20712
 	}
 	pg.base.task_data_trigger[111] = {
-		group_id = 49906,
+		task_id = 500131,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 111,
-		task_id = 500131
+		group_id = 49906
 	}
 	pg.base.task_data_trigger[112] = {
-		group_id = 90401,
+		task_id = 500141,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 112,
-		task_id = 500141
+		group_id = 90401
 	}
 	pg.base.task_data_trigger[113] = {
-		group_id = 90105,
+		task_id = 500151,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 113,
-		task_id = 500151
+		group_id = 90105
 	}
 	pg.base.task_data_trigger[114] = {
-		group_id = 30225,
+		task_id = 500161,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 114,
-		task_id = 500161
+		group_id = 30225
 	}
 	pg.base.task_data_trigger[115] = {
-		group_id = 960014,
+		task_id = 500171,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 115,
-		task_id = 500171
+		group_id = 960014
 	}
 	pg.base.task_data_trigger[116] = {
-		group_id = 110201,
+		task_id = 500181,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 116,
-		task_id = 500181
+		group_id = 110201
 	}
 	pg.base.task_data_trigger[117] = {
-		group_id = 10233,
+		task_id = 500191,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 117,
-		task_id = 500191
+		group_id = 10233
 	}
 	pg.base.task_data_trigger[118] = {
-		group_id = 60501,
+		task_id = 500201,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 118,
-		task_id = 500201
+		group_id = 60501
 	}
 	pg.base.task_data_trigger[119] = {
-		group_id = 51901,
+		task_id = 500211,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 119,
-		task_id = 500211
+		group_id = 51901
 	}
 	pg.base.task_data_trigger[120] = {
-		group_id = 20607,
+		task_id = 500221,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 120,
-		task_id = 500221
+		group_id = 20607
 	}
 	pg.base.task_data_trigger[121] = {
-		group_id = 20313,
+		task_id = 500231,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 121,
-		task_id = 500231
+		group_id = 20313
 	}
 	pg.base.task_data_trigger[122] = {
-		group_id = 49910,
+		task_id = 500241,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 122,
-		task_id = 500241
+		group_id = 49910
 	}
 	pg.base.task_data_trigger[123] = {
-		group_id = 60508,
+		task_id = 500251,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 123,
-		task_id = 500251
+		group_id = 60508
 	}
 	pg.base.task_data_trigger[125] = {
-		group_id = 10234,
+		task_id = 500271,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 125,
-		task_id = 500271
+		group_id = 10234
 	}
 	pg.base.task_data_trigger[124] = {
-		group_id = 29905,
+		task_id = 500261,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 124,
-		task_id = 500261
+		group_id = 29905
 	}
 	pg.base.task_data_trigger[126] = {
-		group_id = 30716,
+		task_id = 500281,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 126,
-		task_id = 500281
+		group_id = 30716
 	}
 	pg.base.task_data_trigger[127] = {
-		group_id = 70701,
+		task_id = 500291,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 127,
-		task_id = 500291
+		group_id = 70701
 	}
 	pg.base.task_data_trigger[128] = {
-		group_id = 89902,
+		task_id = 500301,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 128,
-		task_id = 500301
+		group_id = 89902
 	}
 	pg.base.task_data_trigger[129] = {
-		group_id = 80601,
+		task_id = 500311,
 		activity_id = 0,
 		count = 1,
 		type = 2,
 		id = 129,
-		task_id = 500311
+		group_id = 80601
 	}
 end)()

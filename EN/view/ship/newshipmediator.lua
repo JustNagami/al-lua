@@ -6,8 +6,8 @@ var_0_0.ON_SKILLINFO = "NewShipMediator:ON_SKILLINFO"
 var_0_0.ON_EVALIATION = "NewShipMediator:ON_EVALIATION"
 var_0_0.ON_SKIP_BATCH = "NewShipMediator:ON_SKIP_BATCH"
 var_0_0.SKIP_TYPE = {
-	BUILD = 1,
-	CHAPTER_AUTO_AWARD = 2
+	CHAPTER_AUTO_AWARD = 2,
+	BUILD = 1
 }
 
 function var_0_0.register(arg_1_0)

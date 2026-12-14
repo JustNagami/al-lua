@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatioByAir",
-				number = -0.01
+				number = -0.01,
+				attr = "injureRatioByAir"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByAir",
-					number = -0.4
+					number = -0.4,
+					attr = "injureRatioByAir"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByAir",
-					number = -0.6
+					number = -0.6,
+					attr = "injureRatioByAir"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByAir",
-					number = -0.8
+					number = -0.8,
+					attr = "injureRatioByAir"
 				}
 			}
 		}
@@ -67,12 +67,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 600048,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 600048,
+	color = "yellow",
 	icon = 600040,
 	last_effect = ""
 }

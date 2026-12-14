@@ -7,21 +7,21 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
+			say = "*knock knock*",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
-			bgm = "story-nonightcity",
+			side = 2,
 			withoutActorName = true,
+			bgm = "story-nonightcity",
 			hideRecordIco = true,
-			say = "*knock knock*",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			actorName = "Yorktown II",
+			side = 2,
 			bgName = "star_level_bg_145",
 			nameColor = "#A9F548FF",
 			say = "Commander? Come on in!",
@@ -31,30 +31,30 @@ return {
 			}
 		},
 		{
-			actor = 107103,
 			side = 2,
-			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_145",
+			hideRecordIco = true,
+			actor = 107103,
 			nameColor = "#A9F548FF",
 			say = "When I open the bar door, Yorktown is seated at the counter. She turns my way, as if she's been waiting for me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -62,14 +62,14 @@ return {
 			}
 		},
 		{
-			actor = 107103,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107103,
 			nameColor = "#A9F548FF",
 			say = "The warm, yellow lights illuminate her bunny-girl outfit, adding a touch of allure to her gentle demeanor.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -202,10 +202,10 @@ return {
 			bgName = "star_level_bg_145",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 107103,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "How should I repay such luxurious service?",
 			typewriter = {
 				speed = 0.05,
@@ -237,28 +237,28 @@ return {
 			}
 		},
 		{
-			actor = 107103,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107103,
 			nameColor = "#A9F548FF",
 			say = "We touch our glasses together, sending a satisfying clink echoing through the bar.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107103,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107103,
 			nameColor = "#A9F548FF",
 			say = "Her long legs casually press against mine – a silent invitation.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -278,14 +278,14 @@ return {
 			}
 		},
 		{
-			actor = 107103,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107103,
 			nameColor = "#A9F548FF",
 			say = "Her toes wander upward, inch by inch.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -374,44 +374,44 @@ return {
 			}
 		},
 		{
-			actor = 107103,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107103,
 			nameColor = "#A9F548FF",
 			say = "She doesn't return behind the counter, though – she gracefully leaps onto the counter and crawls on her knees.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107102,
-			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = "mission",
+			side = 2,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "The bunny-girl outfit accentuates her curves.",
 			hideRecordIco = true,
+			actor = 107102,
+			nameColor = "#A9F548FF",
+			live2d = "mission",
+			say = "The bunny-girl outfit accentuates her curves.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -419,14 +419,14 @@ return {
 			}
 		},
 		{
-			actor = 107102,
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Every little movement comes with the rustling of fabric, which sounds especially clear in the quiet bar.",
 			hideRecordIco = true,
+			actor = 107102,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "Every little movement comes with the rustling of fabric, which sounds especially clear in the quiet bar.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -436,10 +436,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_145",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 107102,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Yorktown? What are you doing?",
 			typewriter = {
@@ -460,14 +460,14 @@ return {
 			}
 		},
 		{
-			actor = 107102,
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Once in the middle of the counter, she doesn't reach for the shaker directly – rather, she uses her hands to support herself.",
 			hideRecordIco = true,
+			actor = 107102,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "Once in the middle of the counter, she doesn't reach for the shaker directly – rather, she uses her hands to support herself.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -513,14 +513,14 @@ return {
 			}
 		},
 		{
-			actor = 107102,
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = "main3",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "After a pause, she finally takes the shaker and gives it a few shakes.",
 			hideRecordIco = true,
+			actor = 107102,
+			nameColor = "#A9F548FF",
+			live2d = "main3",
+			say = "After a pause, she finally takes the shaker and gives it a few shakes.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -555,10 +555,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_145",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 107102,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Such as?",
 			typewriter = {
@@ -629,10 +629,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_145",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 107102,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Was this part of your plan?",
 			typewriter = {

@@ -1,7 +1,7 @@
 return {
-	time = 5,
-	name = "2025信标BOSS 夕立meta 自身CD标记",
 	init_effect = "",
+	name = "2025信标BOSS 夕立meta 自身CD标记",
+	time = 5,
 	stack = 1,
 	id = 201506,
 	picture = "",

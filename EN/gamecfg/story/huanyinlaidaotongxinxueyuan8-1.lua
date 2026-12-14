@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_childschool",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Eventually, the team managed to solve the problem in the admin building.",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, we've finished investigating all of the main facilities in the academy now. Next–",
 			painting = {
 				alpha = 0.3,
@@ -73,10 +73,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Academy Companion System terminal has been found inside the campus control room.",
 			painting = {
 				alpha = 0.3,
@@ -135,10 +135,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Roger~",
 			painting = {
 				alpha = 0.3,
@@ -150,28 +150,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
+			bgm = "votefes-up",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Little Academy - Control Room",
-			bgm = "votefes-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "In the control room, there's a giant screen flickering with colorful static while it displays the same slogan as the banner at the gate.",
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "\"A little paradise for the pure, innocent, and mischievous.\"",
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "In front of the control panel, a giant Meowfficer bust stands with an intimidating blue gleam in its eyes.",
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "And the one facing that Meowfficer...",
@@ -226,10 +226,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's Yuubari! Commander, we found her!",
 			painting = {
 				alpha = 0.3,
@@ -241,12 +241,12 @@ return {
 			}
 		},
 		{
-			actor = 302019,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 302019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Thank goodness... You're all here!",
 			painting = {
 				alpha = 0.3,
@@ -274,10 +274,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302019,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's still a stalemate... But with your help, we can get through this danger, no problem.",
 			painting = {
 				alpha = 0.3,
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "Wary of the giant Meowfficer bust, she briefly explains the situation.",
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "Today is routine maintenance of the Academy Companion System. When she shut it down to perform said maintenance, everything went haywire.",
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "When it should've shut down, the system began an abnormal startup and started producing endless Meowfficer busts.",
@@ -322,8 +322,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "When Yuubari was forced to focus on the production issue, something took advantage of the opening to steal her toolbox.",
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "Then, the anomaly appeared and covered the entire academy. That was when we at the port learned about it.",
@@ -357,12 +357,12 @@ return {
 			}
 		},
 		{
-			actor = 302019,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 302019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah. By the time I realized it, it was too late...",
 			painting = {
 				alpha = 0.3,
@@ -377,10 +377,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302019,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But the Companion System has one final safety feature.",
 			painting = {
 				alpha = 0.3,
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "She gestures at the lever she's holding tightly in one hand.",
@@ -403,12 +403,12 @@ return {
 			}
 		},
 		{
-			actor = 302019,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 302019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "When I pull this lever, unless the correct sequence of buttons is pressed in five seconds, the Companion System's power source will be forcibly cut off.",
 			painting = {
 				alpha = 0.3,
@@ -423,10 +423,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302019,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Alternatively, if it tries to overload the Companion System to expand this special space, I'll need to pull this lever in order to nullify the overload.",
 			painting = {
 				alpha = 0.3,
@@ -441,10 +441,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302019,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So... As you can see, whoever acts first loses in this state.",
 			painting = {
 				alpha = 0.3,
@@ -456,8 +456,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Meowfficer Bust of Innocence",
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -479,10 +479,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh, I see~",
 			painting = {
 				alpha = 0.3,
@@ -494,12 +494,12 @@ return {
 			}
 		},
 		{
-			actor = 408131,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 408131,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So basically, it's up to our interference to break the stalemate!",
 			painting = {
 				alpha = 0.3,
@@ -511,12 +511,12 @@ return {
 			}
 		},
 		{
-			actor = 405060,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 405060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mission objective: defeat the crazy Meowfficer bust.",
 			painting = {
 				alpha = 0.3,
@@ -531,10 +531,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If we take that thing down, we can all go home!",
 			painting = {
 				alpha = 0.3,
@@ -549,10 +549,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "At home... Soft, comfy bed, and the Commander...",
 			painting = {
 				alpha = 0.3,
@@ -567,10 +567,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's go for it, everyone!",
 			painting = {
 				alpha = 0.3,
@@ -582,8 +582,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

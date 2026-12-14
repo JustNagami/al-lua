@@ -14,8 +14,8 @@ return {
 			},
 			arg_list = {
 				rant = 1000,
-				skill_id = 152181,
 				target = "TargetSelf",
+				skill_id = 152181,
 				time = 0
 			}
 		}
@@ -29,8 +29,8 @@ return {
 				},
 				arg_list = {
 					rant = 1000,
-					skill_id = 152181,
 					target = "TargetSelf",
+					skill_id = 152181,
 					time = 0
 				}
 			}
@@ -45,8 +45,8 @@ return {
 				},
 				arg_list = {
 					rant = 1220,
-					skill_id = 152181,
 					target = "TargetSelf",
+					skill_id = 152181,
 					time = 0
 				}
 			}
@@ -61,8 +61,8 @@ return {
 				},
 				arg_list = {
 					rant = 1440,
-					skill_id = 152181,
 					target = "TargetSelf",
+					skill_id = 152181,
 					time = 0
 				}
 			}
@@ -77,8 +77,8 @@ return {
 				},
 				arg_list = {
 					rant = 1660,
-					skill_id = 152181,
 					target = "TargetSelf",
+					skill_id = 152181,
 					time = 0
 				}
 			}
@@ -93,8 +93,8 @@ return {
 				},
 				arg_list = {
 					rant = 1880,
-					skill_id = 152181,
 					target = "TargetSelf",
+					skill_id = 152181,
 					time = 0
 				}
 			}
@@ -109,8 +109,8 @@ return {
 				},
 				arg_list = {
 					rant = 2100,
-					skill_id = 152181,
 					target = "TargetSelf",
+					skill_id = 152181,
 					time = 0
 				}
 			}
@@ -125,8 +125,8 @@ return {
 				},
 				arg_list = {
 					rant = 2320,
-					skill_id = 152181,
 					target = "TargetSelf",
+					skill_id = 152181,
 					time = 0
 				}
 			}
@@ -141,8 +141,8 @@ return {
 				},
 				arg_list = {
 					rant = 2540,
-					skill_id = 152181,
 					target = "TargetSelf",
+					skill_id = 152181,
 					time = 0
 				}
 			}
@@ -157,8 +157,8 @@ return {
 				},
 				arg_list = {
 					rant = 2760,
-					skill_id = 152181,
 					target = "TargetSelf",
+					skill_id = 152181,
 					time = 0
 				}
 			}
@@ -173,8 +173,8 @@ return {
 				},
 				arg_list = {
 					rant = 3000,
-					skill_id = 152181,
 					target = "TargetSelf",
+					skill_id = 152181,
 					time = 0
 				}
 			}
@@ -183,12 +183,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152181,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152181,
+	color = "blue",
 	icon = 152180,
 	last_effect = ""
 }

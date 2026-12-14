@@ -17,11 +17,11 @@ pg.base.dorm3d_carwash_pos = {}
 
 ;(function()
 	pg.base.dorm3d_carwash_pos[1] = {
+		mood_value = 0,
 		phase2_camera = "",
 		hit_reaction_layer = "idle1",
 		pos = "nxmf_1",
 		phase2_glass_effect = 0,
-		mood_value = 0,
 		idle_anim = "XC1_idle",
 		id = 1,
 		car_touch_anim = "",
@@ -34,11 +34,11 @@ pg.base.dorm3d_carwash_pos = {}
 		}
 	}
 	pg.base.dorm3d_carwash_pos[2] = {
+		mood_value = 30,
 		phase2_camera = "",
 		hit_reaction_layer = "idle1",
 		pos = "nxmf_2",
 		phase2_glass_effect = 0,
-		mood_value = 30,
 		idle_anim = "XC2_idle",
 		id = 2,
 		car_touch_anim = "",
@@ -52,11 +52,11 @@ pg.base.dorm3d_carwash_pos = {}
 		}
 	}
 	pg.base.dorm3d_carwash_pos[3] = {
+		mood_value = 60,
 		phase2_camera = "",
 		hit_reaction_layer = "idle1",
 		pos = "nxmf_3",
 		phase2_glass_effect = 0,
-		mood_value = 60,
 		idle_anim = "XC3_idle-CW",
 		id = 3,
 		car_touch_anim = "",
@@ -68,11 +68,11 @@ pg.base.dorm3d_carwash_pos = {}
 		}
 	}
 	pg.base.dorm3d_carwash_pos[4] = {
+		mood_value = 100,
 		phase2_camera = "InsideCarCamera_nx",
 		hit_reaction_layer = "",
 		pos = "nxmf_3",
 		phase2_glass_effect = 0,
-		mood_value = 100,
 		idle_anim = "XC3_idle-CN",
 		id = 4,
 		car_touch_anim = "",
@@ -83,11 +83,11 @@ pg.base.dorm3d_carwash_pos = {}
 		}
 	}
 	pg.base.dorm3d_carwash_pos[5] = {
+		mood_value = 0,
 		phase2_camera = "",
 		hit_reaction_layer = "idle1",
 		pos = "yc_1",
 		phase2_glass_effect = 0,
-		mood_value = 0,
 		idle_anim = "XC1_idle",
 		id = 5,
 		car_touch_anim = "",
@@ -99,11 +99,11 @@ pg.base.dorm3d_carwash_pos = {}
 		}
 	}
 	pg.base.dorm3d_carwash_pos[6] = {
+		mood_value = 30,
 		phase2_camera = "",
 		hit_reaction_layer = "idle1",
 		pos = "yc_2",
 		phase2_glass_effect = 0,
-		mood_value = 30,
 		idle_anim = "XC2_idle",
 		id = 6,
 		car_touch_anim = "",
@@ -117,11 +117,11 @@ pg.base.dorm3d_carwash_pos = {}
 		}
 	}
 	pg.base.dorm3d_carwash_pos[7] = {
+		mood_value = 60,
 		phase2_camera = "",
 		hit_reaction_layer = "idle2",
 		pos = "yc_3",
 		phase2_glass_effect = 0,
-		mood_value = 60,
 		idle_anim = "XC3_idle",
 		id = 7,
 		car_touch_anim = "",
@@ -133,11 +133,11 @@ pg.base.dorm3d_carwash_pos = {}
 		}
 	}
 	pg.base.dorm3d_carwash_pos[8] = {
+		mood_value = 100,
 		phase2_camera = "InsideCarCamera_yc",
 		hit_reaction_layer = "",
 		pos = "yc_3",
 		phase2_glass_effect = 0,
-		mood_value = 100,
 		idle_anim = "XC4_idle",
 		id = 8,
 		car_touch_anim = "",

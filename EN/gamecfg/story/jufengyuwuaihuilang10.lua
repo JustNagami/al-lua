@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			bgm = "story-fogsea-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The Great Royal Fortune set sail anew, with a temporary alliance forged onboard.",
-			bgm = "story-fogsea-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "Thanks to the light of the Startrace Beacon, the fog over the water had mostly cleared, revealing a surface that reflected the chaotic stars in the sky.",
@@ -40,11 +40,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Look, Commander. The sea is beautiful! I wish the rest of the fleet could see this!",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "As I gaze at its shining surface, my eyes are drawn further into its depths.",
@@ -81,8 +81,8 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "bg_underwater",
 			factiontag = "Commander",
+			bgName = "bg_underwater",
 			bgm = "story-tempest-oldpast",
 			actor = 0,
 			nameColor = "#A9F548FF",
@@ -93,17 +93,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "The sky and ocean seem to invert once more as my consciousness plummets from the heavens, falling upon a steel sea.",
@@ -122,27 +122,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_zhuguang_4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_zhuguang_4",
 			say = "An endless fleet of steel ships are scattered across the surface.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -150,11 +150,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "???",
-			side = 2,
+			actor = 900011,
 			actorName = "Tester?",
 			hidePaintObj = true,
 			say = "Our calculations show an error, but there is still time.",
@@ -164,11 +164,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "???",
-			side = 2,
+			actor = 900011,
 			actorName = "Tester?",
 			hidePaintObj = true,
 			say = "Shall we continue preparations?",
@@ -178,11 +178,11 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "???",
-			side = 2,
+			actor = 900230,
 			actorName = "Compiler?",
 			hidePaintObj = true,
 			say = "Continue...?",
@@ -192,11 +192,11 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "???",
-			side = 2,
+			actor = 900230,
 			actorName = "Compiler?",
 			hidePaintObj = true,
 			say = "No. We've done all we can already.",
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_4",
 			hidePaintObj = true,
 			say = "As far as I can tell, the two of them seem to be heading a fleet awaiting battle.",
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_4",
 			hidePaintObj = true,
 			say = "Beyond the Executors and mass-produced ships, I can make out other giant seaborne machines and clusters of Floating Fortresses.",
@@ -270,11 +270,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "???",
-			side = 2,
+			actor = 900011,
 			actorName = "Tester?",
 			hidePaintObj = true,
 			say = "Our calculations indicate that it is far from enough.",
@@ -284,11 +284,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "???",
-			side = 2,
+			actor = 900011,
 			actorName = "Tester?",
 			hidePaintObj = true,
 			say = "We can't stand up to the starry sky at this rate.",
@@ -298,11 +298,11 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "???",
-			side = 2,
+			actor = 900230,
 			actorName = "Compiler?",
 			hidePaintObj = true,
 			say = "...Probably not.",
@@ -312,11 +312,11 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "???",
-			side = 2,
+			actor = 900230,
 			actorName = "Compiler?",
 			hidePaintObj = true,
 			say = "The ocean is anchored by the starry sky... and we only drift upon it.",
@@ -326,11 +326,11 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "???",
-			side = 2,
+			actor = 900230,
 			actorName = "Compiler?",
 			hidePaintObj = true,
 			say = "Our defeat is sealed.",
@@ -354,27 +354,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_589",
 			say = "When I look up, the sky above seems ever so close to the sea.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -382,8 +382,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "As if it's falling, ever so slowly.",
@@ -393,8 +393,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "Even standing amidst such an expansive army, I'm seized by intense anxiety.",
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "I can't even bring myself to look up at the sky anymore.",
@@ -417,8 +417,8 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "star_level_bg_589",
 			factiontag = "Commander",
+			bgName = "star_level_bg_589",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -428,17 +428,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -460,14 +460,14 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			nameColor = "#FEF15E",
-			bgName = "star_level_bg_589",
 			side = 2,
+			bgName = "star_level_bg_589",
 			dir = 1,
+			bgm = "theme-amahara-core",
+			actor = 9600170,
 			actorName = "???",
 			say = "The Sky Realm.",
-			bgm = "theme-amahara-core",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -494,8 +494,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "A mysterious figure once again wrenches her way into the recording.",
@@ -559,8 +559,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "A spark of life returns to the figure's eyes for a moment.",
@@ -610,27 +610,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_589",
 			say = "The recorded world dissolves into light.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "Even as the scenery returns to normal, I keep my eyes fixed on the sky's reflection in the sea.",
@@ -649,8 +649,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "But for some reason, whatever had captivated me before is gone now.",

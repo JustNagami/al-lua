@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 115042,
 	picture = "",
 	desc = "",
 	stack = 3,
-	id = 115042,
+	color = "blue",
 	icon = 115010,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.08
+				number = 0.08,
+				attr = "cri"
 			}
 		}
 	}

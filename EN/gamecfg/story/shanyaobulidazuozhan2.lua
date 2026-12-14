@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_187",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "The Golden Bulin, the Magic Bulin, and the Super Bulin...",
+			bgName = "star_level_bg_187",
 			bgm = "login-20250401us",
+			say = "The Golden Bulin, the Magic Bulin, and the Super Bulin...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_187",
 			hidePaintObj = true,
 			say = "The three sisters joined forces, gathered all the clues, and together figured out the Omni-Cube's location.",
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_187",
 			hidePaintObj = true,
 			say = "Not only that, they even befriended a little knight during their travels and became close acquaintances.",
@@ -47,11 +47,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_187",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I've been thinking a lot about what to name my legendary sword.",
@@ -61,11 +61,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_187",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The Sword of Oaths, the Sword of Victory, the Sword of Benevolence, the Sword of Justice... I haven't decided on which yet, though.",
@@ -75,11 +75,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_187",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That will have to come at the end of my journey.",
@@ -89,11 +89,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_187",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You know, what I want is to prove myself. Becoming a proper knight means becoming fit to wield this sword...",
@@ -103,11 +103,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_187",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That's why I don't need the Omni-Cube.",
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 100020,
 			side = 2,
 			bgName = "star_level_bg_187",
 			factiontag = "super★burin",
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Don't worry about that, bulin! We've already got a plan, bulin!",
@@ -151,11 +151,11 @@ return {
 			}
 		},
 		{
-			actor = 100011,
 			side = 2,
 			bgName = "star_level_bg_187",
 			factiontag = "golden★purin",
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Exactly, purin!",
@@ -165,11 +165,11 @@ return {
 			}
 		},
 		{
-			actor = 100011,
 			side = 2,
 			bgName = "star_level_bg_187",
 			factiontag = "golden★purin",
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Tomorrow is the final battle, purin! We all need to get some good rest, purin!",
@@ -184,11 +184,11 @@ return {
 			}
 		},
 		{
-			actor = 100002,
 			side = 2,
 			bgName = "star_level_bg_187",
 			factiontag = "magic★buli",
 			dir = 1,
+			actor = 100002,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Right you are, buli!",
@@ -353,13 +353,13 @@ return {
 			}
 		},
 		{
-			actor = 100011,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_187",
-			actorName = "Prototype Bulin MKII & Universal Bulin & Specialized Bulin Custom MKIII",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 100011,
+			actorName = "Prototype Bulin MKII & Universal Bulin & Specialized Bulin Custom MKIII",
 			hidePaintObj = true,
 			say = "- The Justice League will prevail, purin! - The Justice League will prevail, buli! - The Justice League will prevail, bulin!",
 			typewriter = {
@@ -370,8 +370,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 100002,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 555,
 						y = 0
@@ -380,8 +380,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 100020,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -395,9 +395,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			rectMargin = {

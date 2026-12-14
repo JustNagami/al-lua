@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_138",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "story-richang-relax",
+			hideRecordIco = true,
 			actor = 103122,
 			nameColor = "#A9F548FF",
 			say = "Late at night, I find myself in the infirmary, organizing charts as New Orleans's medical assistant.",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -86,10 +86,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Good work to you, too. It's late, so we'd best head back and get some sleep.",
 			typewriter = {
 				speed = 0.05,
@@ -116,10 +116,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Is there still more work left to do?",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "What exactly feels wrong?",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Should I call another doctor?",
 			typewriter = {
 				speed = 0.05,
@@ -321,10 +321,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Your temperature is a little high, but I think it's within normal range.",
 			typewriter = {
 				speed = 0.05,
@@ -359,14 +359,14 @@ return {
 			}
 		},
 		{
-			actor = 103122,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 103122,
 			nameColor = "#A9F548FF",
 			say = "New Orleans rolls up her sleeve a little and holds out her wrist.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -386,14 +386,14 @@ return {
 			}
 		},
 		{
-			actor = 103122,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 103122,
 			nameColor = "#A9F548FF",
 			say = "I obey and put my hand on her wrist.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -420,10 +420,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It's... fast, isn't it?",
 			typewriter = {
 				speed = 0.05,

@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_104",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "In the innermost booth of an unassuming corner café, our coffee gets cold as we wait.",
+			bgName = "star_level_bg_104",
 			bgm = "story-spycity-fashion",
+			say = "In the innermost booth of an unassuming corner café, our coffee gets cold as we wait.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,10 +44,10 @@ return {
 			portrait = 307171,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
+			actorName = "Unryuu",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Unryuu",
+			hidePaintObj = true,
 			say = "A silly little explosion isn't enough to hurt me. Rather than dwell on that, would you like me to go check our surroundings?",
 			typewriter = {
 				speed = 0.05,
@@ -58,10 +58,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_104",
-			portrait = 307171,
-			dir = 1,
-			actorName = "Unryuu",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 307171,
+			actorName = "Unryuu",
 			hidePaintObj = true,
 			say = "Our rendezvous time passed ages ago. I'm worried that something went wrong.",
 			typewriter = {
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "Thanks to Nayoro, we had plans to meet with the information broker L'Indomptable here, but she still hasn't shown herself.",
@@ -97,10 +97,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_104",
-			portrait = 307171,
-			dir = 1,
-			actorName = "Unryuu",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 307171,
+			actorName = "Unryuu",
 			hidePaintObj = true,
 			say = "Commander, it seems she's here... I'll keep watch outside. Please, be careful.",
 			typewriter = {
@@ -111,28 +111,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 901133,
-			nameColor = "#A9F548FF",
 			withoutActorName = true,
 			blackBg = true,
-			say = "The bell on the café door rings, and a girl enters. She heads straight toward my booth and sits down across from me.",
 			hideRecordIco = true,
+			actor = 901133,
+			nameColor = "#A9F548FF",
+			say = "The bell on the café door rings, and a girl enters. She heads straight toward my booth and sits down across from me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -156,11 +156,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_104",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 901133,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I know that, but I need information.",
 			typewriter = {
 				speed = 0.05,
@@ -184,11 +184,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_104",
-			actor = 901133,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901133,
 			nameColor = "#A9F548FF",
 			say = "L'Indomptable picks up her coffee and takes a sip. After shooting a cautious glance to the side, she speaks to me quietly.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -248,10 +248,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_104",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 901133,
 			nameColor = "#A9F548FF",
 			say = "Even your role was revoked? They must be trying to get rid of anyone who could pose a threat to them.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -274,11 +274,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_104",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 901133,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It was the system, sure, but it sounds like someone's controlling it behind the scenes.",
 			typewriter = {
 				speed = 0.05,
@@ -289,11 +289,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_104",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 901133,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "In the middle of last night's explosion, I heard someone's voice... That must be the person pulling the strings.",
 			typewriter = {
 				speed = 0.05,
@@ -329,10 +329,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_104",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 901133,
 			nameColor = "#A9F548FF",
 			say = "I need to find the other Vagabonds in this city. They're not enemies, but potential allies.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -343,10 +343,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_104",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 901133,
 			nameColor = "#A9F548FF",
 			say = "If we want to fight the mastermind, we need to work together.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -356,11 +356,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_104",
-			actor = 901133,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901133,
 			nameColor = "#A9F548FF",
 			say = "She falls silent for a moment. Then, she types something on her terminal and sends me an encrypted data package.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -409,11 +409,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_104",
-			actor = 901133,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901133,
 			nameColor = "#A9F548FF",
 			say = "As the Message Received notification pops onto my terminal, L'Indomptable stands up, holding her hat close to her brow.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

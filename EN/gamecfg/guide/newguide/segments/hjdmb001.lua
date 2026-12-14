@@ -8,19 +8,19 @@ return {
 		{
 			alpha = 0.3,
 			style = {
-				dir = 1,
 				mode = 2,
+				dir = 1,
 				posY = 180.11,
 				posX = 538.63,
 				text = var_0_0[1],
 				ui = {
-					path = "",
-					pathIndex = -1
+					pathIndex = -1,
+					path = ""
 				}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/ActivityMainUI(Clone)/adapt/pages/AprilFoolDiscoveryRePage(Clone)/AD/help_btn",
 				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/ActivityMainUI(Clone)/adapt/pages/AprilFoolDiscoveryRePage(Clone)/AD/help_btn",
 				triggerType = {
 					1
 				},

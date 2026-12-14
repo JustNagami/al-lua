@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_182",
+			bgm = "story-fantasyland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I arrive at the castle near the park's center. The fireworks display has reached its climax.",
-			bgm = "story-fantasyland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "One by one, they launch into the sky and burst into brilliant flowers of light against the backdrop of the dark sky.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "The streaks of red and golden light spread out and fall back down to earth like shooting stars.",
@@ -94,12 +94,12 @@ return {
 			}
 		},
 		{
-			actor = 305060,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 305060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah!",
 			typewriter = {
 				speed = 0.05,
@@ -112,12 +112,12 @@ return {
 			}
 		},
 		{
-			actor = 305060,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 305060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Look, sis! They're so pretty!",
 			typewriter = {
 				speed = 0.05,
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "Nagato gazes up at the colorful explosions in the sky. She may not know it herself, but she's cracking a smile.",
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "SNAP!",
@@ -178,12 +178,12 @@ return {
 			}
 		},
 		{
-			actor = 601080,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 601080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Aww! Your smile was so cute I just had to take a pic!",
 			typewriter = {
 				speed = 0.05,
@@ -191,8 +191,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -204,10 +204,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Man, for a polaroid, this sure looks good. Guess that comes with being a photojournalist!",
 			typewriter = {
 				speed = 0.05,
@@ -215,8 +215,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -228,10 +228,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Check it out, Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "Alfredo waves her polaroid camera around and hands me the developed photo of Nagato.",
@@ -260,12 +260,12 @@ return {
 			}
 		},
 		{
-			actor = 601080,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 601080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee! I knew you'd agree!",
 			typewriter = {
 				speed = 0.05,
@@ -273,8 +273,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "I turn and look at Amagi. She gives me a nod with a sorry look.",
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "Before I know it, the first fireworks round starts coming to a wrap.",
@@ -330,8 +330,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "One final dense column of fireworks shoots up, painting a wonderful picture in the sky.",
@@ -367,8 +367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "DING!",
@@ -378,8 +378,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "Right then, all the lights shining on the castle go out save for one corner of it, leaving it pitch black.",
@@ -389,8 +389,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "A moment later, lights and shadows start dancing on the castle's surface, reenacting some good old memories we've had.",
@@ -439,12 +439,12 @@ return {
 			}
 		},
 		{
-			actor = 108080,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 108080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sniffle*... All the fun things we've done... *sniffle*...",
 			typewriter = {
 				speed = 0.05,
@@ -452,8 +452,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -478,10 +478,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hahah! All that footage I took came in handy!",
 			typewriter = {
 				speed = 0.05,
@@ -492,10 +492,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "After all that fun we had earlier, now we can look back on the sweet memories of the past.",
 			typewriter = {
 				speed = 0.05,
@@ -506,10 +506,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes. These memories remind us that even ordinary days spent with the Commander are precious and worth remembering.",
 			typewriter = {
 				speed = 0.05,
@@ -517,8 +517,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "The lights and shadows continue changing, synching perfectly with the music. Together, they recite some wonderful stories.",
@@ -528,8 +528,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "Gradually, the light grows in intensity, illuminating not just the castle but also the smiles on the faces of everyone around me.",
@@ -539,8 +539,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "Finally, a special firework bursts in the sky, bringing the lights show to a perfect close.",
@@ -566,10 +566,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee. It was truly a one-of-a-kind experience.",
 			typewriter = {
 				speed = 0.05,
@@ -628,12 +628,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, really? Tell us!",
 			typewriter = {
 				speed = 0.05,
@@ -641,8 +641,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -651,27 +651,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_182",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_182",
 			say = "The girls discussed things they had to do before the park closes, then went their separate ways.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -679,8 +679,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "However, at least one of them remained in the central area.",
@@ -693,10 +693,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301324,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Comainder! I wanna go on more rides!",
 			typewriter = {
 				speed = 0.05,
@@ -704,8 +704,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -729,10 +729,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301324,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nuh-uh! This fun park is great!",
 			typewriter = {
 				speed = 0.05,
@@ -740,8 +740,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -789,10 +789,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Are you wondering if me and Akagi have enough stamina to continue?",
 			typewriter = {
 				speed = 0.05,
@@ -803,10 +803,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Rest assured, I still have the energy and the will for some more.",
 			typewriter = {
 				speed = 0.05,
@@ -827,12 +827,12 @@ return {
 			}
 		},
 		{
-			actor = 301324,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301324,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yippee! Let's have fun!",
 			typewriter = {
 				speed = 0.05,
@@ -840,8 +840,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -862,8 +862,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "I skim the list of attractions I've seen, and I find a suitable one.",

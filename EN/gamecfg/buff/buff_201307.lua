@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025拉斐尔活动 剧情战 神菠萝武器",
 	init_effect = "",
+	name = "2025拉斐尔活动 剧情战 神菠萝武器",
+	time = 0,
 	stack = 1,
 	id = 201307,
 	picture = "",
@@ -34,8 +34,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 5,
+				target = "TargetSelf",
 				skill_id = 201307
 			}
 		},
@@ -46,8 +46,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 17,
+				target = "TargetSelf",
 				skill_id = 201307
 			}
 		},
@@ -58,8 +58,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 28,
+				target = "TargetSelf",
 				skill_id = 201307
 			}
 		},
@@ -70,8 +70,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 38,
+				target = "TargetSelf",
 				skill_id = 201307
 			}
 		},
@@ -82,8 +82,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 48,
+				target = "TargetSelf",
 				skill_id = 201307
 			}
 		}

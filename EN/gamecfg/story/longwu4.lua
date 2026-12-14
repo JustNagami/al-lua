@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"From Farm to Fork!\n\n<size=45>4 Cherries and Hugs</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_520",
+			bgm = "story-richang-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After going through all our scheduled activities, the two of us start wandering aimlessly and eventually find ourselves at the entrance of a cherry orchard.",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "The cherries inside the orchard already appear to be ripe, but the gate is firmly locked with a sign reading \"Closed for Construction.\"",
@@ -57,10 +57,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ehh? Cherries, at this time of year? And they look ripe and ready-to-eat too...",
 			typewriter = {
 				speed = 0.05,
@@ -110,10 +110,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Really? I'd really appreciate that!",
 			typewriter = {
 				speed = 0.05,
@@ -121,27 +121,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_520",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_520",
 			say = "After getting their permission, we step into the orchard.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -178,10 +178,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll be fine! I often have to climb trees when I go looking for ingredients.",
 			typewriter = {
 				speed = 0.05,
@@ -198,10 +198,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course. A lot of food ingredients, like mangoes and lychees, grow high up off the ground.",
 			typewriter = {
 				speed = 0.05,
@@ -212,10 +212,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Though you can also buy them from the market, those freshly picked taste the best!",
 			typewriter = {
 				speed = 0.05,
@@ -226,10 +226,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now then. Time to head up!",
 			typewriter = {
 				speed = 0.05,
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "Lung Wu nods, rolls up her sleeves, then nimbly climbs up a cherry tree to start picking the fruit.",
@@ -263,28 +263,28 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_520",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Alright. With this much...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -295,10 +295,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, I'm coming down—",
 			typewriter = {
 				speed = 0.05,
@@ -306,8 +306,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "Before she can finish her words, a bird lands on a thin branch in front of Lung Wu.",
@@ -320,10 +320,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A wild dove? Err, not quite... It does look a bit like squab, so the meat should be pretty good...",
 			typewriter = {
 				speed = 0.05,
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "Lung Wu is still perched in a precarious place, and I can tell that she's starting to get lost in her thoughts about cooking again. I quickly try to grab her attention.",
@@ -355,8 +355,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "However, the moment I call out to her, the bird is also startled by my voice and flies straight into Lung Wu's face.",
@@ -369,10 +369,10 @@ return {
 			expression = 16,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Bwehh!",
 			typewriter = {
 				speed = 0.05,
@@ -380,8 +380,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "Completely caught off-guard, Lung Wu loses her grip on the branch she was holding for support.",
@@ -397,8 +397,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "I rush forward and catch Lung Wu, holding her firmly in place. She must've been quite spooked by what just happened, because she is trembling in my arms while inadvertently wrapping her tail around my waist.",
@@ -408,8 +408,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "All I can do is quietly pat her until she calms down.",
@@ -435,10 +435,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sniffle*... Th-thank you, Commander...",
 			typewriter = {
 				speed = 0.05,
@@ -446,27 +446,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_520",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_520",
 			say = "I wait a few more minutes for Lung Wu to gather herself before setting her back down again.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -490,10 +490,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes... Thank you again for looking out for me...",
 			typewriter = {
 				speed = 0.05,
@@ -504,10 +504,10 @@ return {
 			expression = 16,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh no! The cherries!",
 			typewriter = {
 				speed = 0.05,
@@ -515,8 +515,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "Lung Wu looks over at her basket in a panic to check the cherries she just collected. Seeing that they're safe and sound, she lets out a sigh of relief.",
@@ -529,10 +529,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Phew... Thank goodness the cherries didn't get crushed...",
 			typewriter = {
 				speed = 0.05,
@@ -569,10 +569,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Okay! I'll make lots of delicious food once we get back!",
 			typewriter = {
 				speed = 0.05,

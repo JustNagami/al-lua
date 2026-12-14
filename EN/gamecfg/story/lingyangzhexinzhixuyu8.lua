@@ -10,12 +10,12 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room1",
+			dynamicBgType = -2,
+			bgm = "qe-ova-3",
 			actor = -2,
 			actorName = "Navi",
-			bgm = "qe-ova-3",
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "There's a super tricky question in my homework today and I can't solve it at all...",
 			typewriter = {
@@ -23,17 +23,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -44,10 +44,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
 			actor = -2,
 			actorName = "Navi",
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			important = true,
 			hidePaintObj = true,
 			say = "{tb}, could you help me?",
@@ -72,11 +72,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 1,
 			actor = -2,
 			actorName = "Navi",
-			optionFlag = 1,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yay! Thanks a bunch!",
 			typewriter = {
@@ -88,11 +88,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 1,
 			actor = -2,
 			actorName = "Navi",
-			optionFlag = 1,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Once I know how to solve it, it won't be so daunting the next time a similar tricky question pops up!",
 			typewriter = {
@@ -104,11 +104,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 2,
 			actor = -2,
 			actorName = "Navi",
-			optionFlag = 2,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You mean to let my brain relax a little?",
 			typewriter = {
@@ -117,13 +117,13 @@ return {
 			}
 		},
 		{
-			actor = -2,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room1",
-			actorName = "Navi",
-			optionFlag = 2,
 			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
+			optionFlag = 2,
+			actor = -2,
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "Yeah, I guess that would be a nice change of pace.",
 			typewriter = {
@@ -135,11 +135,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 2,
 			actor = -2,
 			actorName = "Navi",
-			optionFlag = 2,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Okay, I'll do my homework later!",
 			typewriter = {

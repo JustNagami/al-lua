@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_539",
+			bgm = "yumia-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The little squad of adventurers had made it to land after enduring numerous hardships. Now, they realized something – two vessels were on the horizon.",
-			bgm = "yumia-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,14 +33,14 @@ return {
 			}
 		},
 		{
-			actor = 201390,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Fwee-fwee! Attention to the sea! There are ships coming toward us!",
 			soundeffect = "event:/ui/koushao",
+			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Fwee-fwee! Attention to the sea! There are ships coming toward us!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -89,10 +89,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... That would explain this strange landmass and our comms going down.",
 			typewriter = {
 				speed = 0.05,
@@ -139,14 +139,14 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Ahem! Excuse me, are you with Tempesta?",
 			fontsize = 60,
+			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Ahem! Excuse me, are you with Tempesta?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -164,9 +164,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_539",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Thus, the Aladiss Research Team, the treasure hunters, and the trio of adventurers all met at the entrance to the ruins.",
 			typewriter = {
@@ -180,17 +180,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -198,8 +198,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "However, their decision to exchange information at this turn led to further confusion.",
@@ -225,10 +225,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But at the same time, you've had many cross-world exchanges in the past.",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And in your world, visitors from afar like us have become a common sight. Did I get all that right?",
 			typewriter = {
 				speed = 0.05,
@@ -292,10 +292,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes. The term we use for it is \"atelier\"!",
 			typewriter = {
 				speed = 0.05,
@@ -345,10 +345,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A handful of conditions must be met for a place to serve as an atelier. Ideally, it'd be somewhere where I can focus on doing alchemy.",
 			typewriter = {
 				speed = 0.05,
@@ -359,10 +359,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900519,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Um, Yumia... How about... inside these ruins?",
 			typewriter = {
 				speed = 0.05,
@@ -373,10 +373,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's see... Yes, this looks like the optimal place for it!",
 			typewriter = {
 				speed = 0.05,
@@ -387,10 +387,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Pardon for butting in, but there's a sign over here.",
 			typewriter = {
 				speed = 0.05,
@@ -401,10 +401,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900517,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is there? Let me see!",
 			typewriter = {
 				speed = 0.05,
@@ -428,10 +428,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900517,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Another sign left by this Purity individual, eh...",
 			typewriter = {
 				speed = 0.05,
@@ -442,10 +442,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh? Pur– Purity?!",
 			typewriter = {
 				speed = 0.05,
@@ -456,10 +456,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900517,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, are they someone you know?",
 			typewriter = {
 				speed = 0.05,
@@ -483,10 +483,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mhm. Her name almost always pops up whenever there's something to do with visitors from another world.",
 			typewriter = {
 				speed = 0.05,
@@ -510,10 +510,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900518,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You keep using the word \"adventure.\" What do you mean by that?",
 			typewriter = {
 				speed = 0.05,
@@ -521,12 +521,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It means a thrilling, action-packed, and supremely stimulating journey into the unknown!",
 			typewriter = {
 				speed = 0.05,
@@ -542,10 +542,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A journey into the unknown...",
 			typewriter = {
 				speed = 0.05,
@@ -556,10 +556,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In that case, let us be part of your adventure!",
 			typewriter = {
 				speed = 0.05,
@@ -567,13 +567,13 @@ return {
 			}
 		},
 		{
-			actor = 501090,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_539",
-			actorName = "Fu Po & Gallant",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 501090,
+			actorName = "Fu Po & Gallant",
 			hidePaintObj = true,
 			say = "Adventure tiiime!",
 			typewriter = {
@@ -584,8 +584,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 201390,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -597,10 +597,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900517,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not you too, Yumia...",
 			typewriter = {
 				speed = 0.05,
@@ -611,10 +611,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Alright! Let's start exploring the entrance area!",
 			typewriter = {
 				speed = 0.05,

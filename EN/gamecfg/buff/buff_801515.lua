@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "点燃",
 	time = 8.1,
+	name = "点燃",
+	init_effect = "",
 	picture = "",
 	desc = "持续伤害",
 	stack = 1,
@@ -15,13 +15,13 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0,
 				attr = "airPower",
-				exposeGroup = 1,
 				time = 2,
 				cloakExpose = 36,
-				number = 130,
+				exposeGroup = 1,
 				dotType = 1,
-				k = 0
+				number = 130
 			}
 		},
 		{
@@ -31,8 +31,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = -500
+				number = -500,
+				attr = "cannonPower"
 			}
 		},
 		{

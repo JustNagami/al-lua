@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 0,
 			side = 2,
+			blackBg = true,
+			bgm = "story-startravel",
+			actor = 0,
 			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "Is this... that same space again?",
-			blackBg = true,
-			bgm = "story-startravel",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			blackBg = true,
 			say = "(I must've been brought here after I'd died – before the black tornado could corrode me.)",
 			typewriter = {
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			blackBg = true,
 			say = "The foam still covers my mind, protecting my \"self\".",
 			typewriter = {
@@ -74,9 +74,9 @@ return {
 			expression = 2,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "???",
 			say = "...Back again, \"I\" see.",
 			painting = {
@@ -115,12 +115,12 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			blackBg = true,
 			side = 2,
-			dir = 1,
 			optionFlag = 1,
+			dir = 1,
+			blackBg = true,
+			actor = 9705050,
 			actorName = "???",
 			say = "A meaningless question.",
 			painting = {
@@ -133,12 +133,12 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			blackBg = true,
 			side = 2,
-			dir = 1,
 			optionFlag = 2,
+			dir = 1,
+			blackBg = true,
+			actor = 9705050,
 			actorName = "???",
 			say = "Nowhere.",
 			painting = {
@@ -151,12 +151,12 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			blackBg = true,
 			side = 2,
-			dir = 1,
 			optionFlag = 3,
+			dir = 1,
+			blackBg = true,
+			actor = 9705050,
 			actorName = "???",
 			say = "Yes.",
 			painting = {
@@ -172,9 +172,9 @@ return {
 			expression = 2,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "???",
 			say = "It's \"my\" turn to ask the questions now.",
 			painting = {
@@ -190,9 +190,9 @@ return {
 			expression = 4,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "???",
 			say = "Do you know that what you've been witnessing are mere images?",
 			painting = {
@@ -208,9 +208,9 @@ return {
 			expression = 2,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "???",
 			say = "Foregone conclusions, all illusions, all destined to fade away.",
 			painting = {
@@ -237,9 +237,9 @@ return {
 			expression = 4,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "???",
 			say = "Why struggle? Why resist? Why suffer and face death?",
 			painting = {
@@ -252,12 +252,12 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
 			side = 2,
-			actorName = "???",
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
+			actorName = "???",
 			say = "What meaning is there to all of it?",
 			painting = {
 				alpha = 0.3,
@@ -324,12 +324,12 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
 			side = 2,
-			actorName = "???",
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
+			actorName = "???",
 			say = "...Answer received.",
 			painting = {
 				alpha = 0.3,
@@ -344,9 +344,9 @@ return {
 			expression = 4,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "???",
 			say = "You're still under the illusion that you can change established reality.",
 			painting = {
@@ -395,9 +395,9 @@ return {
 			expression = 3,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "???",
 			say = "What? That all vain effort will be rewarded?",
 			painting = {
@@ -498,27 +498,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "star_level_bg_103",
-			say = "When the light fades, I see the shadows of trees.",
 			bgm = "story-2",
+			nameColor = "#5CE6FF",
+			say = "When the light fades, I see the shadows of trees.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -532,8 +532,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_103",
 			hidePaintObj = true,
 			say = "The warm light shining through the leaves, the scent of flowers, the sounds of baby birds... An incredibly peaceful scene.",
@@ -543,8 +543,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_103",
 			hidePaintObj = true,
 			say = "Next to me on this bench is a girl dressed in the style of the Royal Navy. In the space between us sits a small box of sweets.",
@@ -557,10 +557,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actorName = "Rodney",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "Rodney",
 			hidePaintObj = true,
 			say = "Mmm... This is such a nice place.",
 			painting = {
@@ -588,10 +588,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actorName = "Rodney",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "Rodney",
 			hidePaintObj = true,
 			say = "You're asking \"me\"?",
 			painting = {
@@ -604,13 +604,13 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			bgName = "star_level_bg_103",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Rodney",
 			side = 2,
+			bgName = "star_level_bg_103",
+			dir = 1,
+			actor = 9705050,
+			actorName = "Rodney",
+			hidePaintObj = true,
 			say = "This is a place that you constructed, that you interpreted, that you wished for.",
 			painting = {
 				alpha = 0.3,
@@ -625,10 +625,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actorName = "Rodney",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "Rodney",
 			hidePaintObj = true,
 			say = "It is your \"end.\"",
 			painting = {
@@ -665,13 +665,13 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			bgName = "star_level_bg_103",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Rodney",
 			side = 2,
+			bgName = "star_level_bg_103",
+			dir = 1,
+			actor = 9705050,
+			actorName = "Rodney",
+			hidePaintObj = true,
 			say = "You don't, but \"I\" do.",
 			painting = {
 				alpha = 0.3,
@@ -686,10 +686,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actorName = "Rodney",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "Rodney",
 			hidePaintObj = true,
 			say = "You must go.",
 			painting = {
@@ -705,10 +705,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actorName = "Rodney",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "Rodney",
 			hidePaintObj = true,
 			say = "Go back to your battlefield. Continue your vain struggle.",
 			painting = {
@@ -723,9 +723,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_white",
-			nameColor = "#BDBDBD",
 			dir = 1,
+			nameColor = "#BDBDBD",
+			bgName = "bg_white",
 			actor = 9705050,
 			actorName = "Rodney",
 			say = "\"I'll\" be watching you, Commander.",
@@ -738,17 +738,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

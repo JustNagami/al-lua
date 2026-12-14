@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
-			say = "We carefully maneuvered the vessel, fighting off the pincer attack by the sea serpent and skelebeasts.",
 			bgm = "theme-tempest",
+			say = "We carefully maneuvered the vessel, fighting off the pincer attack by the sea serpent and skelebeasts.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			say = "Eventually...",
 			typewriter = {
@@ -34,8 +34,8 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_525",
 			mode = 1,
+			bgName = "star_level_bg_525",
 			sequence = {
 				{
 					"",
@@ -44,8 +44,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_haigu_boss03",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -64,9 +64,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
+			side = 2,
 			shakeTime = 2,
 			say = "ROOOOAR!",
 			typewriter = {
@@ -81,8 +81,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_haigu_boss03",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -121,11 +121,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
-			say = "KABOOOOM!",
 			soundeffect = "event:/battle/boom2",
+			say = "KABOOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -171,8 +171,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			say = "Selimiye's illusions take shape, and Anne's shroud of darkness proves effective. Just then, a whisper reaches us from high in the starry sky.",
 			typewriter = {
@@ -181,13 +181,13 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_594",
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -207,13 +207,13 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			nameColor = "#FEF15E",
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "???",
 			side = 2,
+			bgName = "star_level_bg_594",
+			dir = 1,
+			actor = 9600170,
+			actorName = "???",
+			hidePaintObj = true,
 			say = "Capture it alive...",
 			typewriter = {
 				speed = 0.05,
@@ -223,8 +223,8 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "star_level_bg_525",
 			factiontag = "Commander",
+			bgName = "star_level_bg_525",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			say = "......",
@@ -233,9 +233,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			say = "Selimiye and I exchange glances.",
 			typewriter = {
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			say = "Given that we were the only two to hear it, it didn't take long to come to an agreement.",
 			typewriter = {

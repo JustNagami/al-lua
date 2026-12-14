@@ -1,7 +1,7 @@
 return {
-	init_effect = "jinengchufared",
-	name = "指挥喵天赋",
 	time = 0,
+	name = "指挥喵天赋",
+	init_effect = "jinengchufared",
 	picture = "",
 	desc = "受到伤害降低1.5%",
 	stack = 2,
@@ -15,8 +15,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.015
+				number = -0.015,
+				attr = "injureRatio"
 			}
 		}
 	}

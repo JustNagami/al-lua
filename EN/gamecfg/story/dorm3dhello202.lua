@@ -1,22 +1,22 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DHELLO202",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO202",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
-			actorName = 30221,
-			nameColor = "#FFFFFF",
-			hidePaintObj = true,
-			say = "Do you have any plans today, {dorm3d}? How about we take a break first, then figure out what to do?",
 			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello2",
+			actorName = 30221,
+			hidePaintObj = true,
+			side = 2,
+			nameColor = "#FFFFFF",
+			say = "Do you have any plans today, {dorm3d}? How about we take a break first, then figure out what to do?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

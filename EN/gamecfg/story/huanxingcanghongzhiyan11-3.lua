@@ -6,8 +6,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			bgName = "bg_zhuiluo_2",
 			bgm = "battle-againstfate",
 			actor = 9704050,
 			nameColor = "#FFC960",
@@ -18,17 +18,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,12 +36,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhuiluo_2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "Hiei's attack struck the phoenix of black mist hiding amongst the clouds, dispersing it into nothingness.",
@@ -127,10 +127,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "Well, you could call this a dream of sorts, I suppose.",
 			typewriter = {
 				speed = 0.05,
@@ -141,10 +141,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "Dream or not, though, I will not turn my back on a comrade.",
 			typewriter = {
 				speed = 0.05,
@@ -168,10 +168,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "Whatever comes next, we'll just have to deal with it!",
 			typewriter = {
 				speed = 0.05,

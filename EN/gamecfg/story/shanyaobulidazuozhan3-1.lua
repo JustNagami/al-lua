@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -31,20 +31,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_596",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "An unwavering alliance had formed in opposition to the Justice League, consisting of the trio of the Iron Claw Demon, The Contingency, and the Lord of Evil.",
+			bgName = "star_level_bg_596",
 			bgm = "theme-vanguard",
+			say = "An unwavering alliance had formed in opposition to the Justice League, consisting of the trio of the Iron Claw Demon, The Contingency, and the Lord of Evil.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -82,11 +82,11 @@ return {
 			}
 		},
 		{
-			actor = 100011,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "golden★purin",
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We have strength in numbers, purin!",
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 100011,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "golden★purin",
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sisters, and our little knight friend – let's work together to beat up the baddie alliance, purin!",
@@ -135,11 +135,11 @@ return {
 			}
 		},
 		{
-			actor = 100020,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "super★burin",
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yeah! Let's, bulin! Time to crush the bad guys, bulin!",
@@ -154,11 +154,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Alright! All together – charge!",

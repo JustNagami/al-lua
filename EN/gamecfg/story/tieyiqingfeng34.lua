@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_renaya",
+			bgm = "story-italy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sardegna Empire - Taranto",
-			bgm = "story-italy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_renaya",
 			hidePaintObj = true,
 			say = "Blue skies, blue seas, and sparkling waves as far as the eye could see. It was another ordinary, peaceful day.",
@@ -47,10 +47,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_renaya",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mmmh. This weather is so wonderful.",
 			typewriter = {
 				speed = 0.05,
@@ -61,10 +61,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_renaya",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It makes me want to sail out and practice formations with my aircraft. Will any of you come to watch?",
 			typewriter = {
 				speed = 0.05,
@@ -88,10 +88,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_renaya",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah, I'll come along! I've been meaning to test out the new glider I invented.",
 			typewriter = {
 				speed = 0.05,
@@ -114,10 +114,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_renaya",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sure, we'll– Uh, what's that in the sky?",
 			typewriter = {
 				speed = 0.05,
@@ -125,8 +125,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -135,28 +135,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_firedust_5",
+			bgm = "theme-vichy-church",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A black sun, quietly burning in the dusky sky.",
-			bgm = "theme-vichy-church",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -205,10 +205,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Clearly, this is not who we think it is, then!",
 			typewriter = {
 				speed = 0.05,
@@ -219,10 +219,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You! You're merely an impostor claiming to be Veneto! Who are you really, and what do you want?",
 			typewriter = {
 				speed = 0.05,
@@ -245,10 +245,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I don't believe you. Marco Polo already tried this trick once! It didn't work then, and it definitely won't work now!",
 			typewriter = {
 				speed = 0.05,
@@ -259,10 +259,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nothing you say will make me trust you! Ladies, prepare for battle!",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Y'know, that DID sound a lot like what Veneto would say...",
 			typewriter = {
 				speed = 0.05,
@@ -311,10 +311,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You think so?",
 			typewriter = {
 				speed = 0.05,

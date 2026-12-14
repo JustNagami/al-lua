@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 300,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-80,
 				20,
@@ -80,9 +80,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16807302,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -95,9 +95,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16807303,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-5,
 								0,
@@ -110,9 +110,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16807302,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -137,9 +137,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16807301,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -152,9 +152,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16807304,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-5,
 								0,
@@ -167,9 +167,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16807301,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -194,9 +194,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16807302,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-5,
 								0,
@@ -209,9 +209,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16807303,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-12,
 								0,
@@ -224,9 +224,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16807305,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -239,9 +239,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16807303,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-12,
 								0,
@@ -254,9 +254,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16807302,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-5,
 								0,
@@ -281,9 +281,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16807303,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-12,
 								0,
@@ -296,9 +296,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16807303,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-12,
 								0,
@@ -311,9 +311,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16807303,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-12,
 								0,
@@ -326,9 +326,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16807304,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -341,10 +341,10 @@ return {
 						},
 						{
 							monsterTemplateID = 16807304,
-							reinforceDelay = 6,
-							deadFX = "bomb_unknownV",
 							sickness = 0.1,
 							delay = 0,
+							deadFX = "bomb_unknownV",
+							reinforceDelay = 6,
 							corrdinate = {
 								0,
 								0,
@@ -390,9 +390,9 @@ return {
 									switchParam = 1.5
 								},
 								{
-									index = 1,
 									switchType = 1,
 									switchTo = 2,
+									index = 1,
 									switchParam = 13,
 									addWeapon = {
 										3343101,
@@ -401,9 +401,9 @@ return {
 									}
 								},
 								{
-									index = 2,
 									switchParam = 17,
 									switchTo = 3,
+									index = 2,
 									switchType = 1,
 									addWeapon = {
 										3343104,
@@ -417,9 +417,9 @@ return {
 									}
 								},
 								{
-									index = 3,
 									switchParam = 15,
 									switchTo = 4,
+									index = 3,
 									switchType = 1,
 									addWeapon = {
 										3343107,
@@ -432,9 +432,9 @@ return {
 									}
 								},
 								{
-									index = 4,
 									switchType = 1,
 									switchTo = 1,
+									index = 4,
 									switchParam = 1.5,
 									removeWeapon = {
 										3343107,
@@ -459,11 +459,11 @@ return {
 	fleet_prefab = {
 		vanguard_unitList = {
 			{
-				tmpID = 9701014,
 				configId = 9701014,
+				level = 125,
 				skinId = 9701010,
 				id = 1,
-				level = 125,
+				tmpID = 9701014,
 				equipment = {
 					90173,
 					45173,
@@ -471,15 +471,15 @@ return {
 				},
 				properties = {
 					cannon = 1500,
-					air = 0,
-					antiaircraft = 200,
+					reload = 600,
+					luck = 99,
 					torpedo = 2000,
 					durability = 500000,
-					reload = 600,
-					armor = 0,
+					air = 0,
 					dodge = 30,
+					antiaircraft = 200,
 					speed = 30,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -498,11 +498,11 @@ return {
 				}
 			},
 			{
-				tmpID = 9702034,
 				configId = 9702034,
+				level = 125,
 				skinId = 9702030,
 				id = 2,
-				level = 125,
+				tmpID = 9702034,
 				equipment = {
 					90173,
 					45173,
@@ -510,15 +510,15 @@ return {
 				},
 				properties = {
 					cannon = 1500,
-					air = 0,
-					antiaircraft = 200,
+					reload = 600,
+					luck = 99,
 					torpedo = 2000,
 					durability = 500000,
-					reload = 600,
-					armor = 0,
+					air = 0,
 					dodge = 30,
+					antiaircraft = 200,
 					speed = 30,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -537,11 +537,11 @@ return {
 				}
 			},
 			{
-				tmpID = 9701074,
 				configId = 9701074,
+				level = 125,
 				skinId = 9701070,
 				id = 3,
-				level = 125,
+				tmpID = 9701074,
 				equipment = {
 					90173,
 					45173,
@@ -549,15 +549,15 @@ return {
 				},
 				properties = {
 					cannon = 2000,
-					air = 0,
-					antiaircraft = 200,
+					reload = 600,
+					luck = 99,
 					torpedo = 1500,
 					durability = 500000,
-					reload = 600,
-					armor = 0,
+					air = 0,
 					dodge = 30,
+					antiaircraft = 200,
 					speed = 30,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -578,11 +578,11 @@ return {
 		},
 		main_unitList = {
 			{
-				tmpID = 9705044,
 				configId = 9705044,
+				level = 125,
 				skinId = 9705040,
 				id = 1,
-				level = 125,
+				tmpID = 9705044,
 				equipment = {
 					14513,
 					90173,
@@ -590,15 +590,15 @@ return {
 				},
 				properties = {
 					cannon = 3000,
-					air = 0,
-					antiaircraft = 800,
+					reload = 600,
+					luck = 99,
 					torpedo = 0,
 					durability = 500000,
-					reload = 600,
-					armor = 0,
+					air = 0,
 					dodge = 50,
+					antiaircraft = 800,
 					speed = 20,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -629,11 +629,11 @@ return {
 				}
 			},
 			{
-				tmpID = 9707074,
 				configId = 9707074,
+				level = 125,
 				skinId = 9707070,
 				id = 2,
-				level = 125,
+				tmpID = 9707074,
 				equipment = {
 					27333,
 					28433,
@@ -641,15 +641,15 @@ return {
 				},
 				properties = {
 					cannon = 1000,
-					air = 2000,
-					antiaircraft = 800,
+					reload = 600,
+					luck = 99,
 					torpedo = 0,
 					durability = 500000,
-					reload = 600,
-					armor = 0,
+					air = 2000,
 					dodge = 50,
+					antiaircraft = 800,
 					speed = 20,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -676,11 +676,11 @@ return {
 				}
 			},
 			{
-				tmpID = 900537,
 				configId = 900537,
+				level = 125,
 				skinId = 9702060,
 				id = 3,
-				level = 125,
+				tmpID = 900537,
 				equipment = {
 					90173,
 					96033,
@@ -688,15 +688,15 @@ return {
 				},
 				properties = {
 					cannon = 3000,
-					air = 0,
-					antiaircraft = 800,
+					reload = 600,
+					luck = 99,
 					torpedo = 3000,
 					durability = 500000,
-					reload = 600,
-					armor = 0,
+					air = 0,
 					dodge = 50,
+					antiaircraft = 800,
 					speed = 20,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {

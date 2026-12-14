@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
-			say = "I wake up to the first rays of dawn, my body still weary from work.",
 			bgm = "theme-yixian-soft-loop",
+			say = "I wake up to the first rays of dawn, my body still weary from work.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
 			say = "The moment I open my eyes, I notice that my room has been tidied up. The documents I left strewn across my nightstand are now neatly sorted.",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
 			say = "And on a sticky note left on the fridge by the girl who accomplished this monumental task was a polite invitation:",
 			typewriter = {
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
 			say = "\"Commander, I would love for you to come visit my new teahouse. Let's spend a moment of peace and quiet together, and enjoy a cup of tea~\"",
 			typewriter = {
@@ -65,29 +65,29 @@ return {
 			}
 		},
 		{
-			actor = 501082,
-			side = 2,
 			bgName = "star_level_bg_175",
-			nameColor = "#A9F548FF",
+			side = 2,
 			withoutActorName = true,
-			say = "So, I take up the invitation and arrive at the teahouse.",
 			hideRecordIco = true,
+			actor = 501082,
+			nameColor = "#A9F548FF",
+			say = "So, I take up the invitation and arrive at the teahouse.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -100,8 +100,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "A warm fragrance of tea fills the air, sweeping away what remains of my sleepiness. I see Chang Feng sitting before a tea table, sipping freshly-brewed tea. She smiles gently at me.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -176,8 +176,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Chang Feng invitingly pats the seat next to her. I sit down and am immediately captivated by the elegant decor of the teahouse.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -188,10 +188,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "You look really good, and so fitting for such an elegant place.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -202,10 +202,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "Was this place decorated with a special occasion in mind as well?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -241,11 +241,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "As she speaks, Chang Feng carefully offers a teacup, holding it gently in her palms, and places it before me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -292,8 +292,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			recallOption = true,
 			say = "What do you think of it, Commander?",
@@ -316,9 +316,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 1,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "Just as we say that good wine fears not being hidden, the value of exceptional ware is self-evident.",
 			typewriter = {
@@ -330,9 +330,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 1,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "But, these pieces are not only beautiful. There's also a wonderful meaning behind them.",
 			typewriter = {
@@ -357,9 +357,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 1,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "Our ancestors described it as such: \"After the rain's passing comes blue skies, after the cloud's parting comes new hues.\" That has a rather romantic sound to it, don't you think?",
 			typewriter = {
@@ -371,9 +371,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 2,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "It resembles jade, yet isn't jade – and even surpasses it. They say a noble person is like jade; this Ru ware, too, feels warm to the touch, like such a person's presence...",
 			typewriter = {
@@ -385,9 +385,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 2,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "Oh my... I got a bit carried away and ended up holding your hand on accident...",
 			typewriter = {
@@ -399,9 +399,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 2,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "Ehehe... But, in any case, the process required to create this texture is quite sophisticated, from the mixing to the glazing to the firing.",
 			typewriter = {
@@ -413,9 +413,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 2,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "Look carefully. Do you see these delicate patterns? They are crackles that naturally form in the glaze.",
 			typewriter = {
@@ -427,9 +427,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 2,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "They can take the patterns of fish scales, crab claws, or fish eggs... Actually, just talking about it is making me hungry.",
 			typewriter = {
@@ -456,8 +456,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "With deft motions, Chang Feng pours hot water into the Ru teaware and starts to brew the tea.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -469,8 +469,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "The wait gives me a chance to notice the beautiful Ru vase nearby, holding a lovely bouquet of flowers.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -482,8 +482,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Suddenly, a beam of warm sunshine enters the room, illuminating the sky-blue vase with the glow of dawn.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -545,10 +545,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "Hmm... You're right. Today's tea is indeed mellower and smoother than before.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -611,8 +611,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "The clear sound of water flowing through the bamboo tube drifts in, bringing with it cool, fresh air.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -662,8 +662,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "The sky-blue cup feels warm and smooth in my palm; its gentle heat, combined with the fragrance of the tea, seems to soothe my very soul.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -675,8 +675,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "In this moment of leisure and elegance, all the stress that had been building up within me wafts away, leaving a deep sense of tranquility.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -687,10 +687,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "Yes please, if you don't mind.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

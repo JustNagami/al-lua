@@ -1,10 +1,10 @@
 return {
-	init_effect = "",
-	name = "2026信标BOSS 可怖meta 高速咏唱印记",
 	time = 0,
+	name = "2026信标BOSS 可怖meta 高速咏唱印记",
+	init_effect = "",
+	picture = "",
 	stack = 99,
 	id = 201963,
-	picture = "",
 	last_effect = "kebu_alter_sign",
 	last_effect_stack_text = {
 		node = "scale/stack/text"

@@ -26,8 +26,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				type = "airAssist",
-				number = -0.35
+				number = -0.35,
+				type = "airAssist"
 			}
 		},
 		{
@@ -61,8 +61,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.35
+					number = -0.35,
+					type = "airAssist"
 				}
 			},
 			{
@@ -97,8 +97,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.36
+					number = -0.36,
+					type = "airAssist"
 				}
 			},
 			{
@@ -133,8 +133,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.37
+					number = -0.37,
+					type = "airAssist"
 				}
 			},
 			{
@@ -169,8 +169,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.39
+					number = -0.39,
+					type = "airAssist"
 				}
 			},
 			{
@@ -205,8 +205,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.4
+					number = -0.4,
+					type = "airAssist"
 				}
 			},
 			{
@@ -241,8 +241,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.41
+					number = -0.41,
+					type = "airAssist"
 				}
 			},
 			{
@@ -277,8 +277,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.43
+					number = -0.43,
+					type = "airAssist"
 				}
 			},
 			{
@@ -313,8 +313,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.45
+					number = -0.45,
+					type = "airAssist"
 				}
 			},
 			{
@@ -349,8 +349,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.47
+					number = -0.47,
+					type = "airAssist"
 				}
 			},
 			{
@@ -385,8 +385,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = "airAssist",
-					number = -0.5
+					number = -0.5,
+					type = "airAssist"
 				}
 			},
 			{
@@ -400,9 +400,9 @@ return {
 			}
 		}
 	},
-	time = 60,
 	name = "",
 	init_effect = "jinengchufared",
+	time = 60,
 	picture = "",
 	desc = "初始装填上升",
 	stack = 1,

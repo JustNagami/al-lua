@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_186",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Little time remains until the qualifier race begins.",
+			bgName = "star_level_bg_186",
 			bgm = "story-dazy-style",
+			say = "Little time remains until the qualifier race begins.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "Thanks to the team's efforts, the car is finally in a stable state.",
@@ -118,10 +118,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900554,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's right... You'll only be able to hold up for two laps, at best. Any more, and your tires are done for.",
 			typewriter = {
 				speed = 0.05,
@@ -132,10 +132,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hi there, everybody! Great work today!",
 			typewriter = {
 				speed = 0.05,
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "Bennington comes in, greeting us as energetically as ever.",
@@ -163,10 +163,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Here I am – famously stylish, reliable, and popular car owner, WITH legal visitation rights – to check on my ride!",
 			typewriter = {
 				speed = 0.05,
@@ -177,10 +177,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101581,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Checking on it, huh? Yeah, right. You're obviously just here to shoot footage.",
 			typewriter = {
 				speed = 0.05,
@@ -197,10 +197,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Call it killing two birds with one stone. Behind-the-scenes footage, pre-race chit-chat, and technical updates are all primo material!",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's see here... What modifications have you all made to my baby?",
 			typewriter = {
 				speed = 0.05,
@@ -222,8 +222,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "She points her camera at the driver's seat. Just as she opens her mouth to speak her mind, however, she pauses.",
@@ -236,10 +236,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm...? Was this little thing there before?",
 			typewriter = {
 				speed = 0.05,
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "Everybody looks at where she's pointing. There, on the dashboard, we see a tiny virtual pet made of pixels.",
@@ -300,10 +300,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101571,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Uh...?",
 			typewriter = {
 				speed = 0.05,
@@ -314,10 +314,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101581,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait, what even is that?",
 			typewriter = {
 				speed = 0.05,
@@ -328,10 +328,10 @@ return {
 			expression = 14,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Awww! It's so cuuute!",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900554,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It assists in monitoring vehicle status, sets off alerts when certain preset values are reached, and also has simple voice reminders...",
 			typewriter = {
 				speed = 0.05,
@@ -369,10 +369,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101581,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Should you be installing things like that in a race car?!",
 			typewriter = {
 				speed = 0.05,
@@ -383,10 +383,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107097,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't worry. I've checked the rules, and as long as it doesn't override control of the vehicle, it violates no regulations.",
 			typewriter = {
 				speed = 0.05,
@@ -423,10 +423,10 @@ return {
 			expression = 14,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Too cool! I can't wait to film the team's victory declaration♪",
 			typewriter = {
 				speed = 0.05,
@@ -434,8 +434,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "Bennington excitedly raises her camera and records several videos of me and Error XIII together.",
@@ -448,10 +448,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Alright! From now on, you're the mascot of Team {car2026}, little buddy.",
 			typewriter = {
 				speed = 0.05,
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "An announcement echoes outside the garage. It seems it's time for the final check-in for the qualifier race.",
@@ -496,8 +496,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "Tension that had been eased by this unexpected event suddenly returns to us.",
@@ -523,10 +523,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101571,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Rodgers and I are standing by, ready to support at any time!",
 			typewriter = {
 				speed = 0.05,
@@ -573,8 +573,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "For a team so hastily slapped together, {car2026} has come further than any of us have ever imagined. Now, we stand before the qualifying race.",
@@ -584,8 +584,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "All of the heart that we've poured into this effort will be tested in the upcoming race.",

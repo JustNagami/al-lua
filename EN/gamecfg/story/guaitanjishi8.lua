@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -20,9 +20,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_138",
 			factiontag = "Hospital Director",
 			dir = 1,
+			bgName = "star_level_bg_138",
 			bgm = "theme-hospitalnight-mystic",
 			actor = 202371,
 			nameColor = "#A9F548FF",
@@ -33,9 +33,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			hidePaintObj = true,
 			say = "CLANG––!!",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			hidePaintObj = true,
 			say = "Superb's surgical instruments draw closer and closer to me, when suddenly the door swings open!",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			hidePaintObj = true,
 			say = "A familiar nurse rushes into the room, pushing a sickbed.",
@@ -100,8 +100,8 @@ return {
 			bgName = "star_level_bg_138",
 			factiontag = "Nurse?",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Z11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "H-hello, Director Superb...!",
 			typewriter = {
@@ -123,11 +123,11 @@ return {
 			}
 		},
 		{
-			actor = 401112,
 			side = 2,
 			bgName = "star_level_bg_138",
 			factiontag = "Nurse?",
 			dir = 1,
+			actor = 401112,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "U-uh... I, uhm, brought another patient...!",
@@ -137,11 +137,11 @@ return {
 			}
 		},
 		{
-			actor = 102341,
 			side = 2,
 			bgName = "star_level_bg_138",
 			factiontag = "Patient?",
 			dir = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I'm done foooor! I'm gonna get modified toooo! I'll never escaaaaape!",
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			hidePaintObj = true,
 			say = "After saying that, Superb turns around and walks out of the operating room. Her footsteps grow distant and eventually fade into the corridor..",
@@ -310,8 +310,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			hidePaintObj = true,
 			say = "Santa Fe, who was writhing on the bed until just now, hops up nimbly and removes the belts holding me in place.",
@@ -336,9 +336,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_309",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Leaning on the old saying that it's darkest under the lamp post, we run out of the operating room and take cover in the nearby examination room.",
 			typewriter = {
@@ -346,17 +346,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -368,8 +368,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			hidePaintObj = true,
 			say = "Plymouth joins in a short time later, and we all regroup safely.",
@@ -397,10 +397,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401112,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Finally, we can breathe easy...",
 			typewriter = {
 				speed = 0.05,
@@ -436,11 +436,11 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_309",
 			factiontag = "Head Nurse",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After we got separated, we found this strange underground bunker by the river. Santa Fe was sure there's some secret there.",
@@ -481,10 +481,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401112,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So we ducked into a small hidden room, and found lots of weird stuff in there...",
 			typewriter = {
 				speed = 0.05,
@@ -495,10 +495,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401112,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Among the stuff was this nurse uniform, so I put it on to fool the Director!",
 			typewriter = {
 				speed = 0.05,
@@ -509,10 +509,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "After that, we saw Superb carrying you away, so we tailed you~",
 			typewriter = {
 				speed = 0.05,
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			hidePaintObj = true,
 			say = "Plymouth places the large bag she's carrying on the table and opens it.",
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			hidePaintObj = true,
 			say = "Among the pile of weapons, I find a folded piece of paper.",
@@ -598,8 +598,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			hidePaintObj = true,
 			say = "I open the map and observe the place's structure carefully.",
@@ -637,9 +637,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "Stagehand",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			actor = 201150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -649,17 +649,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

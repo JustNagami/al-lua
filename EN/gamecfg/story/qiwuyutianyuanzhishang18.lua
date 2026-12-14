@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-worldα-brokenlight",
@@ -44,9 +44,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				700,
@@ -61,17 +61,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -81,10 +81,10 @@ return {
 		{
 			portrait = 102059,
 			side = 2,
-			actorName = "Helena",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
+			actorName = "Helena",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Commander, I finally found you!",
 			typewriter = {
 				speed = 0.05,
@@ -95,17 +95,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 2,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 2,
 				dur = 2,
 				black = true,
+				delay = 2,
 				alpha = {
 					1,
 					0
@@ -129,9 +129,9 @@ return {
 			portrait = 102059,
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			actorName = "Helena",
 			blackBg = true,
+			actorName = "Helena",
+			hidePaintObj = true,
 			say = "Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -144,17 +144,17 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_1100",
-			mode = 8,
 			nextBgName = "bg_xiangting_2",
+			mode = 8,
+			bgName = "star_level_bg_1100",
 			blurTimeFactor = {
 				0.7,
 				1
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "The branches of my consciousness return all at once. My mind gradually becomes clear again.",
@@ -196,8 +196,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "The tone in her voice suggests that she's almost on the verge of tears.",
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "The simulacrum of the end has frozen in time at an unknown moment.",
@@ -255,17 +255,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -273,8 +273,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "Now, Helena and I are trapped in a battlefield, a veritable sea of flames.",
@@ -297,8 +297,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "As explosions and tongues of flame tear through the dark night, I can see my surroundings more clearly.",

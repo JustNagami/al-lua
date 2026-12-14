@@ -14,8 +14,8 @@ function var_0_0.Init(arg_1_0, arg_1_1, arg_1_2, arg_1_3, arg_1_4)
 		arg_1_0.voice.voice_name = var_1_2
 	else
 		arg_1_0.voice = {
-			profile_index = 5,
 			spine_action = "normal",
+			profile_index = 5,
 			l2d_action = "main_3",
 			key = var_1_0,
 			voice_name = var_1_2,

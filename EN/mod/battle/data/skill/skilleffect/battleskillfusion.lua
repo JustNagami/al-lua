@@ -67,8 +67,8 @@ function var_0_3.doFusion(arg_4_0, arg_4_1)
 
 	local var_4_3 = var_0_0.Battle.BattleDataProxy.GetInstance()
 	local var_4_4 = {
-		name = "123",
 		shipGS = 1,
+		name = "123",
 		id = arg_4_1.id,
 		tmpID = arg_4_0._fusionUnitTempID,
 		skinId = arg_4_0._fusionUnitSkinID,

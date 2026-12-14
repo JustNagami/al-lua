@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "战术模拟",
 	time = 0,
+	name = "战术模拟",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

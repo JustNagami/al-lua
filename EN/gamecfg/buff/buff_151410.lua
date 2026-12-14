@@ -35,12 +35,12 @@ return {
 	desc_get = "",
 	name = "海与有力的风",
 	init_effect = "",
+	id = 151410,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151410,
+	color = "red",
 	icon = 151410,
 	last_effect = ""
 }

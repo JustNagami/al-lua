@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_171",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Days passed one after another.",
+			bgName = "star_level_bg_171",
 			bgm = "story-dailyfuture-soft",
+			say = "Days passed one after another.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "After constantly hitting different walls, Javelin finally saw a glimmer of hope in her job hunt.",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "Clutching a flyer, she paused and slowly read out the advertising print on it.",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "She looked up at the agency, covered in smiley-face images, and hesitated a moment before finally stepping inside.",
@@ -95,11 +95,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
-			bgName = "star_level_bg_150",
 			factiontag = "Receptionist",
 			dir = 1,
+			bgName = "star_level_bg_150",
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I thought that name was awfully familiar. So it was you.",
@@ -108,17 +108,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -143,11 +143,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_150",
 			factiontag = "Receptionist",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Experienced... Umm, I suppose in terms of work experience, I may have more than you. Not that I'm doing particularly well with it...",
@@ -157,11 +157,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_150",
 			factiontag = "Receptionist",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ahem. Never mind my life story. You're here to find a job? We have a test, so please start by filling this out.",
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "Javelin took a deep breath, solemnly accepted the sheet of paper, and began responding to it.",
@@ -273,11 +273,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
-			bgName = "star_level_bg_150",
 			factiontag = "Receptionist",
 			dir = 1,
+			bgName = "star_level_bg_150",
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Your results are in.",
@@ -286,17 +286,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -304,9 +304,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_150",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_150",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -360,11 +360,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_150",
 			factiontag = "Receptionist",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It looks like there's an on-site maintenance position at a children's playground. Would you like to try that?",
@@ -389,9 +389,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_181",
 			factiontag = "Playground Manager",
 			dir = 1,
+			bgName = "star_level_bg_181",
 			actor = 407041,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -401,17 +401,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

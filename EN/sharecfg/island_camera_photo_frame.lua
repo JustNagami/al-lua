@@ -18,8 +18,8 @@ pg.base.island_camera_photo_frame = {}
 
 ;(function()
 	pg.base.island_camera_photo_frame[1001] = {
-		rarity = 2,
 		name = "Default",
+		rarity = 2,
 		farme_path = "photo_frame_default",
 		frameTfName = "IslandDefaultFrame",
 		desc = "Unlocks the Default frame for the camera feature.",
@@ -34,8 +34,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1002] = {
-		rarity = 2,
 		name = "Video",
+		rarity = 2,
 		farme_path = "photo_frame_vcr",
 		frameTfName = "IslandVcrFrame",
 		desc = "Unlocks the Video frame for the camera feature.",
@@ -54,8 +54,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1003] = {
-		rarity = 2,
 		name = "Stamp",
+		rarity = 2,
 		farme_path = "photo_frame_counterfoil",
 		frameTfName = "IslandCounterfoilFrame",
 		desc = "Unlocks the Stamp frame for the camera feature.",
@@ -74,8 +74,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1004] = {
-		rarity = 3,
 		name = "Photograph",
+		rarity = 3,
 		farme_path = "photo_frame_polaroid",
 		frameTfName = "IslandInstantFrame",
 		desc = "Unlocks the Photograph frame for the camera feature.",
@@ -94,8 +94,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1005] = {
-		rarity = 3,
 		name = "Card",
+		rarity = 3,
 		farme_path = "photo_frame_card",
 		frameTfName = "IslandCardInstantFrame",
 		desc = "Unlocks the Card frame for the camera feature.",
@@ -114,8 +114,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1006] = {
-		rarity = 3,
 		name = "Trends",
+		rarity = 3,
 		farme_path = "photo_frame_ins",
 		frameTfName = "IslandInsFrame",
 		desc = "Unlock to obtain the Trends frame for the camera function.",
@@ -134,8 +134,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1007] = {
-		rarity = 3,
 		name = "Film",
+		rarity = 3,
 		farme_path = "photo_frame_film",
 		frameTfName = "IslandFilmFrame",
 		desc = "Unlock to obtain the Film frame for the camera function.",
@@ -154,8 +154,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1008] = {
-		rarity = 3,
 		name = "Walnut",
+		rarity = 3,
 		farme_path = "photo_frame_Wood",
 		frameTfName = "IslandWoodFrame",
 		desc = "Unlocks the Walnut frame for the camera feature.",
@@ -174,8 +174,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1009] = {
-		rarity = 3,
 		name = "Lens",
+		rarity = 3,
 		farme_path = "photo_frame_Focus",
 		frameTfName = "IslandFocusFrame",
 		desc = "Unlocks the Lens frame for the camera feature.",

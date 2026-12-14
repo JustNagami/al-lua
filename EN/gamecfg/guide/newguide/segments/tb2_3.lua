@@ -10,9 +10,9 @@ return {
 			style = {
 				text = "Day-to-day conversations with Navi are instrumental to her growth.",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = 0,
+				dir = -1,
 				posX = 0,
 				uiset = {}
 			}
@@ -26,9 +26,9 @@ return {
 			style = {
 				text = "When a speech bubble appears, it means that she wants to talk to you.",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = 0,
+				dir = -1,
 				posX = 0,
 				uiset = {}
 			}
@@ -42,21 +42,21 @@ return {
 			style = {
 				text = "Tap on it and see what she has to say.",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = 0,
+				dir = -1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 1,
-						path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/main/topic",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/main/topic"
 					}
 				}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/main/topic",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/main/topic"
 			}
 		},
 		{
@@ -68,9 +68,9 @@ return {
 			style = {
 				text = "Day-to-day conversations with Lora are instrumental to her growth.",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = 0,
+				dir = -1,
 				posX = 0,
 				uiset = {}
 			}
@@ -84,9 +84,9 @@ return {
 			style = {
 				text = "When a speech bubble appears, it means that she wants to talk to you.",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = 0,
+				dir = -1,
 				posX = 0,
 				uiset = {}
 			}
@@ -100,21 +100,21 @@ return {
 			style = {
 				text = "Tap on it and see what she has to say.",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = 0,
+				dir = -1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 1,
-						path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/main/topic",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/main/topic"
 					}
 				}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/main/topic",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/NewEducateMainUI(Clone)/root/main/topic"
 			}
 		}
 	}

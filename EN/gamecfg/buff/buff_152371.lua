@@ -7,8 +7,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = 100
+				number = 100,
+				attr = "torpedoPower"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 100
+				number = 100,
+				attr = "loadSpeed"
 			}
 		},
 		{
@@ -29,9 +29,9 @@ return {
 			},
 			arg_list = {
 				buff_id = 152379,
+				type = 3,
 				rant = 4000,
 				level = 3,
-				type = 3,
 				index = {
 					1,
 					2
@@ -44,8 +44,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_flood",
-				number = 0.01
+				number = 0.01,
+				attr = "DMG_TAG_EHC_flood"
 			}
 		}
 	},
@@ -58,8 +58,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 100
+					number = 100,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -69,8 +69,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 100
+					number = 100,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -80,9 +80,9 @@ return {
 				},
 				arg_list = {
 					buff_id = 152379,
+					type = 3,
 					rant = 4000,
 					level = 3,
-					type = 3,
 					index = {
 						1,
 						2
@@ -95,8 +95,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_flood",
-					number = 0.01
+					number = 0.01,
+					attr = "DMG_TAG_EHC_flood"
 				}
 			}
 		}
@@ -110,8 +110,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 200
+					number = 200,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -121,8 +121,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 200
+					number = 200,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -132,9 +132,9 @@ return {
 				},
 				arg_list = {
 					buff_id = 152379,
+					type = 3,
 					rant = 4330,
 					level = 3,
-					type = 3,
 					index = {
 						1,
 						2
@@ -147,8 +147,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_flood",
-					number = 0.02
+					number = 0.02,
+					attr = "DMG_TAG_EHC_flood"
 				}
 			}
 		}
@@ -162,8 +162,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 300
+					number = 300,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -173,8 +173,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 300
+					number = 300,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -184,9 +184,9 @@ return {
 				},
 				arg_list = {
 					buff_id = 152379,
+					type = 3,
 					rant = 4660,
 					level = 3,
-					type = 3,
 					index = {
 						1,
 						2
@@ -199,8 +199,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_flood",
-					number = 0.03
+					number = 0.03,
+					attr = "DMG_TAG_EHC_flood"
 				}
 			}
 		}
@@ -214,8 +214,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 400
+					number = 400,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -225,8 +225,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 400
+					number = 400,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -236,9 +236,9 @@ return {
 				},
 				arg_list = {
 					buff_id = 152379,
+					type = 3,
 					rant = 4990,
 					level = 3,
-					type = 3,
 					index = {
 						1,
 						2
@@ -251,8 +251,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_flood",
-					number = 0.04
+					number = 0.04,
+					attr = "DMG_TAG_EHC_flood"
 				}
 			}
 		}
@@ -266,8 +266,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 500
+					number = 500,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -277,8 +277,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 500
+					number = 500,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -288,9 +288,9 @@ return {
 				},
 				arg_list = {
 					buff_id = 152379,
+					type = 3,
 					rant = 5320,
 					level = 3,
-					type = 3,
 					index = {
 						1,
 						2
@@ -303,8 +303,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_flood",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_TAG_EHC_flood"
 				}
 			}
 		}
@@ -318,8 +318,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 600
+					number = 600,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -329,8 +329,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 600
+					number = 600,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -340,9 +340,9 @@ return {
 				},
 				arg_list = {
 					buff_id = 152379,
+					type = 3,
 					rant = 5650,
 					level = 3,
-					type = 3,
 					index = {
 						1,
 						2
@@ -355,8 +355,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_flood",
-					number = 0.06
+					number = 0.06,
+					attr = "DMG_TAG_EHC_flood"
 				}
 			}
 		}
@@ -370,8 +370,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 700
+					number = 700,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -381,8 +381,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 700
+					number = 700,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -392,9 +392,9 @@ return {
 				},
 				arg_list = {
 					buff_id = 152379,
+					type = 3,
 					rant = 5980,
 					level = 3,
-					type = 3,
 					index = {
 						1,
 						2
@@ -407,8 +407,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_flood",
-					number = 0.07
+					number = 0.07,
+					attr = "DMG_TAG_EHC_flood"
 				}
 			}
 		}
@@ -422,8 +422,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 800
+					number = 800,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -433,8 +433,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 800
+					number = 800,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -444,9 +444,9 @@ return {
 				},
 				arg_list = {
 					buff_id = 152379,
+					type = 3,
 					rant = 6310,
 					level = 3,
-					type = 3,
 					index = {
 						1,
 						2
@@ -459,8 +459,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_flood",
-					number = 0.08
+					number = 0.08,
+					attr = "DMG_TAG_EHC_flood"
 				}
 			}
 		}
@@ -474,8 +474,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 900
+					number = 900,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -485,8 +485,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 900
+					number = 900,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -496,9 +496,9 @@ return {
 				},
 				arg_list = {
 					buff_id = 152379,
+					type = 3,
 					rant = 6640,
 					level = 3,
-					type = 3,
 					index = {
 						1,
 						2
@@ -511,8 +511,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_flood",
-					number = 0.09
+					number = 0.09,
+					attr = "DMG_TAG_EHC_flood"
 				}
 			}
 		}
@@ -526,8 +526,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 1000
+					number = 1000,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -537,8 +537,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1000
+					number = 1000,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -548,9 +548,9 @@ return {
 				},
 				arg_list = {
 					buff_id = 152379,
+					type = 3,
 					rant = 7000,
 					level = 3,
-					type = 3,
 					index = {
 						1,
 						2
@@ -563,15 +563,15 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_flood",
-					number = 0.1
+					number = 0.1,
+					attr = "DMG_TAG_EHC_flood"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "属性提升",
 	stack = 1,

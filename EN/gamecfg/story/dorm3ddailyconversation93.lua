@@ -2,14 +2,14 @@ return {
 	hideRecord = true,
 	dialogbox = 2,
 	mode = 2,
-	alpha = 0,
 	id = "DORM3DDAILYCONVERSATION93",
+	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
 	scripts = {
 		{
-			actorName = 20220,
 			nameColor = "#FFFFFF",
+			actorName = 20220,
 			say = "欸？“如果Sirius有事在忙的话，也希望能听到Sirius的声音……？”",
 			typewriter = {
 				speed = 0.05,
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			actorName = 20220,
 			nameColor = "#FFFFFF",
+			actorName = 20220,
 			say = "也就是说，主人希望Sirius用这个录制一段语音回复？",
 			typewriter = {
 				speed = 0.05,
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			actorName = 20220,
 			nameColor = "#FFFFFF",
+			actorName = 20220,
 			say = "可是“主人想要寻找Sirius，而Sirius有事在忙……”的这种前提永远不存在哦。",
 			typewriter = {
 				speed = 0.05,
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			actorName = 20220,
 			nameColor = "#FFFFFF",
+			actorName = 20220,
 			say = "如果您允许的话，Sirius可以二十四小时侍奉在您身边，不会让您有片刻感到寂寞。",
 			typewriter = {
 				speed = 0.05,
@@ -100,8 +100,8 @@ return {
 			}
 		},
 		{
-			actorName = 20220,
 			nameColor = "#FFFFFF",
+			actorName = 20220,
 			say = "而且……Sirius自己想这样做也很久了。",
 			typewriter = {
 				speed = 0.05,
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			actorName = 20220,
 			nameColor = "#FFFFFF",
+			actorName = 20220,
 			say = "您的反应……欸？！难道Sirius太激进了？好吧……",
 			typewriter = {
 				speed = 0.05,

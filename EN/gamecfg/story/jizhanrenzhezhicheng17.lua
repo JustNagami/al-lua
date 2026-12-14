@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
-			say = "Shimakaze's call for aid did not fall on deaf ears.",
 			bgm = "sk-az-pv2",
+			say = "Shimakaze's call for aid did not fall on deaf ears.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			say = "Gascogne, heiress to a noble family renowned for their efficiency, led a massive supply convoy to our castle.",
 			typewriter = {
@@ -50,8 +50,8 @@ return {
 			bgName = "star_level_bg_142",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She invited me on a stroll to hand over and discuss the supply list, but I can't help but think she has something else in mind.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -100,11 +100,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 999012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I see the list here says 3,000 iron arrowheads, but we received 7,000?",
 			typewriter = {
 				speed = 0.05,
@@ -153,11 +153,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "After finishing the inventory, it's clear that things are looking up within the castle.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -167,11 +167,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "The courtyard looks even more beautiful with such a weight lifted off my shoulders.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -181,11 +181,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "A cool breeze blows, and maple leaves flutter down to the pond. Each one sends little ripples throughout the water.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -208,11 +208,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "As she pauses, her calm gaze seems to pierce through my eyes and into my soul.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -235,8 +235,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			dir = 1,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "...But also emotional support and companionship.",
 			typewriter = {
@@ -258,9 +258,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			dir = 1,
 			optionFlag = 1,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "Information about you exists in many places.",
 			typewriter = {
@@ -272,9 +272,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			dir = 1,
 			optionFlag = 1,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "I just have a special interest in your feelings and desires.",
 			typewriter = {
@@ -286,9 +286,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			dir = 1,
 			optionFlag = 2,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "I've been monitoring you closely for some time now.",
 			typewriter = {
@@ -300,9 +300,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			dir = 1,
 			optionFlag = 2,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "If you have any requests, don't hesitate to ask. I'll personally see them fulfilled.",
 			typewriter = {
@@ -389,11 +389,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "Gascogne's words are simple and blunt.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -403,11 +403,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "She slowly approaches and stops next to me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -456,10 +456,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_142",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "Thank you. Your support means the world to me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

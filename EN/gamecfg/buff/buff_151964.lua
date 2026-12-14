@@ -1,7 +1,7 @@
 return {
-	time = 5,
 	name = "5S无敌",
 	init_effect = "jinengchufablue",
+	time = 5,
 	picture = "",
 	desc = "无敌",
 	stack = 1,
@@ -24,8 +24,8 @@ return {
 			},
 			arg_list = {
 				group = 151960,
-				attr = "isInvincible",
-				number = 1
+				number = 1,
+				attr = "isInvincible"
 			}
 		},
 		{

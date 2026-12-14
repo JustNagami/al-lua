@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_2",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -67,32 +67,32 @@ return {
 			}
 		},
 		{
-			live2d = true,
 			side = 2,
-			bgName = "star_level_bg_116",
 			factiontag = "Officer, S0",
 			dir = 1,
+			bgName = "star_level_bg_116",
+			live2dIdleIndex = 2,
 			bgm = "story-nonightcity",
 			actor = 404071,
 			nameColor = "#A9F548FF",
-			live2dIdleIndex = 2,
+			live2d = true,
 			say = "H-heeelp! Somebody heeelp!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -120,10 +120,10 @@ return {
 			bgName = "star_level_bg_116",
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Is that you, Officer Zenker?",
 			typewriter = {
@@ -137,10 +137,10 @@ return {
 			bgName = "star_level_bg_116",
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Isn't this supposed to be Section Zero's secret base? How'd you end up as a captive?",
 			typewriter = {
@@ -184,10 +184,10 @@ return {
 			bgName = "star_level_bg_116",
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Sure sounds like a long story...",
 			typewriter = {
@@ -201,10 +201,10 @@ return {
 			bgName = "star_level_bg_116",
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "(I can stick to the script here, or deviate from it...)",
 			typewriter = {
@@ -261,10 +261,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "(Talk about a sudden development.)",
 			typewriter = {
@@ -279,10 +279,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Who?",
 			typewriter = {
@@ -345,10 +345,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Understood. I'll take it from here.",
 			typewriter = {
@@ -507,10 +507,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "While you were focused on them, you didn't realize there was a third person behind you.",
 			typewriter = {
@@ -525,10 +525,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "They drugged you, and when you woke up, you realized you'd shrunk down to the size of a kid. Correct?",
 			typewriter = {
@@ -702,10 +702,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "(This is really starting to drag on.)",
 			typewriter = {
@@ -720,10 +720,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "(Camera film costs money. Money that comes out of the port's budget.)",
 			typewriter = {
@@ -738,10 +738,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Hold it, Officer Zenker. Just give me the important parts, thanks.",
 			typewriter = {
@@ -756,10 +756,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Who attacked you? How did your assailant get inside the base?",
 			typewriter = {
@@ -838,10 +838,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Stop! Don't. You've told me more than what I needed.",
 			typewriter = {
@@ -856,10 +856,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Last question: When did she attack you? How long has it been since she left?",
 			typewriter = {
@@ -890,10 +890,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Okay, that's enough! I'll take it from here!",
 			typewriter = {
@@ -917,11 +917,11 @@ return {
 			}
 		},
 		{
-			actor = 404071,
 			side = 2,
 			bgName = "star_level_bg_116",
 			factiontag = "Officer, S0",
 			dir = 1,
+			actor = 404071,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Hey, wait! Before you go, let me loose!",
@@ -933,28 +933,28 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_116",
-			factiontag = "Director",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Akashi",
+			factiontag = "Director",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_116",
 			say = "Aaand cut, nya!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

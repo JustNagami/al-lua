@@ -241,16 +241,16 @@ function var_0_0.addListener(arg_11_0)
 			groupList = {
 				{
 					dropdown = false,
-					titleTxt = "indexsort_type",
 					titleENTxt = "indexsort_typeeng",
+					titleTxt = "indexsort_type",
 					tags = {
 						"typeIndex"
 					}
 				},
 				{
 					dropdown = true,
-					titleTxt = "indexsort_index",
 					titleENTxt = "indexsort_indexeng",
+					titleTxt = "indexsort_index",
 					tags = {
 						"equipPropertyIndex",
 						"equipPropertyIndex2",
@@ -260,24 +260,24 @@ function var_0_0.addListener(arg_11_0)
 				},
 				{
 					dropdown = false,
-					titleTxt = "indexsort_camp",
 					titleENTxt = "indexsort_campeng",
+					titleTxt = "indexsort_camp",
 					tags = {
 						"equipCampIndex"
 					}
 				},
 				{
 					dropdown = false,
-					titleTxt = "indexsort_rarity",
 					titleENTxt = "indexsort_rarityeng",
+					titleTxt = "indexsort_rarity",
 					tags = {
 						"rarityIndex"
 					}
 				},
 				{
 					dropdown = false,
-					titleTxt = "indexsort_extraindex",
 					titleENTxt = "indexsort_indexeng",
+					titleTxt = "indexsort_extraindex",
 					tags = {
 						"extraIndex"
 					}

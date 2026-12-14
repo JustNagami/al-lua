@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-starbeast",
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-starbeast",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			say = "The sea's surface shone like quicksilver as enormous beasts rampaged in it.",
@@ -83,10 +83,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			dir = 1,
 			actorName = "Hornet META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Enty, Yorktown, what is that weird thing? Is it another mimic beast?",
 			typewriter = {
 				speed = 0.05,
@@ -97,10 +97,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			dir = 1,
 			actorName = "Yorktown META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "That is an unformed Class VI. No, it might even be a Class VII.",
 			typewriter = {
 				speed = 0.05,
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Enterprise META",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Hornet META",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			dir = 1,
@@ -136,10 +136,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			dir = 1,
 			actorName = "Hornet META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You know... I never thought I'd one day get to fight side by side with you both.",
 			typewriter = {
 				speed = 0.05,
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Hornet META",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			dir = 1,
@@ -163,10 +163,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			dir = 1,
 			actorName = "Hornet META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "And I will fight with all I've got!",
 			typewriter = {
 				speed = 0.05,
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Enterprise META",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -191,8 +191,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Enterprise META",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Enterprise META",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -218,10 +218,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			dir = 1,
 			actorName = "Yorktown META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "You're mistaken. In this environment, the terms that maintain my existence are quite stable.",
 			typewriter = {
 				speed = 0.05,
@@ -232,10 +232,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			dir = 1,
 			actorName = "Yorktown META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "I can't just stand by and watch while the rest of you are fighting.",
 			typewriter = {
 				speed = 0.05,
@@ -246,10 +246,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			dir = 1,
 			actorName = "Yorktown META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Don't be worried. As long as I don't unleash my full power, it'll be fine.",
 			typewriter = {
 				speed = 0.05,
@@ -260,10 +260,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			dir = 1,
 			actorName = "Yorktown META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "If anything, you should be the one holding back. Try not to disrupt the space's stability and interfere with Moon's support work.",
 			typewriter = {
 				speed = 0.05,
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Enterprise META",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -286,10 +286,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			dir = 1,
 			actorName = "Hornet META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "...What?",
 			typewriter = {
 				speed = 0.05,

@@ -15,8 +15,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 350
+				number = 350,
+				attr = "loadSpeed"
 			}
 		},
 		{
@@ -27,8 +27,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.015
+				number = 0.015,
+				attr = "damageRatioBullet"
 			}
 		}
 	},
@@ -42,8 +42,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 350
+					number = 350,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -54,36 +54,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.015
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onStack",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 400
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onStack",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.018
+					number = 0.015,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -98,8 +70,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 450
+					number = 400,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -110,8 +82,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.021
+					number = 0.018,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -126,8 +98,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 500
+					number = 450,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -138,8 +110,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.025
+					number = 0.021,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -154,8 +126,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 550
+					number = 500,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -166,8 +138,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.028
+					number = 0.025,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -182,8 +154,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 600
+					number = 550,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -194,8 +166,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.031
+					number = 0.028,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -210,8 +182,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 650
+					number = 600,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -222,8 +194,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.035
+					number = 0.031,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -238,8 +210,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 700
+					number = 650,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -250,8 +222,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.039
+					number = 0.035,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -266,8 +238,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 750
+					number = 700,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -278,8 +250,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.043
+					number = 0.039,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -294,8 +266,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 800
+					number = 750,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -306,15 +278,43 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.05
+					number = 0.043,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onStack",
+					"onRemove"
+				},
+				arg_list = {
+					number = 800,
+					attr = "loadSpeed"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onStack",
+					"onRemove"
+				},
+				arg_list = {
+					number = 0.05,
+					attr = "damageRatioBullet"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "人数buff",
 	stack = 2,

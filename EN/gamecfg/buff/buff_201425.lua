@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "2025信标BOSS 江风meta 累计损血",
 	init_effect = "",
+	name = "2025信标BOSS 江风meta 累计损血",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201425,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffCount",
@@ -14,10 +14,10 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
-				maxHPRatio = 0.2,
+				countType = 201425,
 				keep = true,
 				countTarget = 1,
-				countType = 201425
+				maxHPRatio = 0.2
 			}
 		},
 		{

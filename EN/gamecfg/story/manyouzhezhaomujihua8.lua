@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_137",
-			say = "1:11 AM. I've come to a coast on the outskirts of Thorn City to meet up with Seydlitz.",
 			bgm = "story-nonightcity",
+			say = "1:11 AM. I've come to a coast on the outskirts of Thorn City to meet up with Seydlitz.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_137",
 			say = "She is the last Vagabond on the list, as well as an agent of the Counterintelligence Team.",
 			typewriter = {
@@ -61,29 +61,29 @@ return {
 			}
 		},
 		{
-			actor = 404034,
 			side = 2,
-			nameColor = "#A9F548FF",
-			say = "I emerge from the shadows and show myself to Seydlitz, who's standing next to her parked motorcycle at our meeting spot.",
 			withoutActorName = true,
 			blackBg = true,
 			hideRecordIco = true,
+			actor = 404034,
+			nameColor = "#A9F548FF",
+			say = "I emerge from the shadows and show myself to Seydlitz, who's standing next to her parked motorcycle at our meeting spot.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -96,8 +96,8 @@ return {
 			bgName = "star_level_bg_137",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She leans against her machine, a gun casually held in her right hand.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -120,11 +120,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "\"To be my Commandant's sharpest blade.\"",
 			typewriter = {
 				speed = 0.05,
@@ -147,11 +147,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_137",
-			actor = 404034,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 404034,
 			nameColor = "#A9F548FF",
 			say = "Her expression relaxes for but a moment before she assumes a sharp alertness. While her gun isn't pointed at me, her aura is still intimidating.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -174,11 +174,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Feeling strict, are we?",
 			typewriter = {
 				speed = 0.05,
@@ -215,11 +215,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "So you're here to capture me, then?",
 			typewriter = {
 				speed = 0.05,
@@ -230,11 +230,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_137",
-			actor = 404034,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 404034,
 			nameColor = "#A9F548FF",
 			say = "Dropping her hostile attitude, she returns her gun to its thigh holster and leans back against her motorcycle again.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -257,11 +257,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Not a bug, per se, more like someone took over the system and made it untrustworthy.",
 			typewriter = {
 				speed = 0.05,
@@ -300,18 +300,18 @@ return {
 					flag = 1,
 					content = "(Recruit her.)",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 4,
 						flagValue = 1,
-						flagIndex = 4
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "(Leave her.)",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 4,
 						flagValue = 0,
-						flagIndex = 4
+						flagID = 1
 					}
 				}
 			}
@@ -320,12 +320,12 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Hear me out – I need you on my side. Not as a subordinate the system gave me, but as a comrade I can trust.",
 			typewriter = {
 				speed = 0.05,
@@ -364,9 +364,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_137",
-			actor = 404034,
 			dir = 1,
 			optionFlag = 1,
+			actor = 404034,
 			nameColor = "#A9F548FF",
 			say = "That being said, can I inquire about your plan? For instance, how–",
 			typewriter = {
@@ -393,9 +393,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_137",
-			actor = 404034,
 			dir = 1,
 			optionFlag = 1,
+			actor = 404034,
 			nameColor = "#A9F548FF",
 			say = "Hop on, Commandant! Let's get out of here!",
 			typewriter = {
@@ -407,12 +407,12 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You don't need to make a choice at once. Staying silent and looking out for yourself is the best you can do right now.",
 			typewriter = {
 				speed = 0.05,

@@ -32,8 +32,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 150171,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHarm",
 					"TargetShipTag"
@@ -54,14 +54,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 150170,
 	picture = "",
 	desc = "d90r45-区域内护甲检查",
 	stack = 1,
-	id = 150170,
+	color = "red",
 	icon = 150170,
 	last_effect = ""
 }

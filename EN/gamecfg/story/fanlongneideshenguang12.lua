@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "？？？·？？？",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When I return from the recorded memory beyond the door, the distant silhouette seems a little closer.",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "\"The Magister Plan.\" The crux of Aoste's work. A project that involved me, and perhaps even Dr. Anzeel, along with old friends who I can no longer remember.",
@@ -126,8 +126,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "Observer called it a grand plan to create change for the future, and provided me with extensive records of experiments she had been involved in.",
@@ -137,8 +137,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "Queen Elizabeth META simply described it as, \"survival of the fittest.\"",
@@ -148,8 +148,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "And, as cryptically as ever, Helena META had only told me to trust in Dr. Anzeel's decision. Nothing else.",
@@ -172,27 +172,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "While I rack my brain over it, another door appears on the path forward.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "I reach out to touch it, and everything changes abruptly.",
@@ -211,25 +211,25 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
+			oldPhoto = true,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "The sea burns beneath dark clouds.",
 			bgm = "battle-executor-type1",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "The sea burns beneath dark clouds.",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -316,13 +316,13 @@ return {
 			}
 		},
 		{
-			actor = 9703040,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 9703040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I hate to outright abandon this base... Here I thought the Sirens would never think of checking a world that's been wiped clean.",
 			typewriter = {
 				speed = 0.05,
@@ -330,13 +330,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's enough resistance. Why not surrender now?",
 			typewriter = {
 				speed = 0.05,
@@ -359,13 +359,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hah! Well, I gave you the option to surrender. Now that you've refused–",
 			typewriter = {
 				speed = 0.05,
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			side = 2,
@@ -386,8 +386,8 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			side = 2,
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			side = 2,
@@ -456,13 +456,13 @@ return {
 			}
 		},
 		{
-			actor = 9703040,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 9703040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Are you a remnant of this test site, or did you wander in from another one somehow?!",
 			typewriter = {
 				speed = 0.05,
@@ -485,29 +485,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "In the distance, a great storm brewed.",
 			bgm = "theme-objectx-spread",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "In the distance, a great storm brewed.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -518,9 +518,9 @@ return {
 			eventDelay = 1,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Beneath the storm, a fluid emitting an uncanny blue light coated the sea.",
 			typewriter = {
 				speed = 0.05,
@@ -528,8 +528,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_qingxun",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -546,9 +546,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -565,9 +565,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -584,9 +584,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "unknownV_hangmu",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -603,9 +603,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_zhanlie",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -627,9 +627,9 @@ return {
 			eventDelay = 1,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Countless things seemed to stagger, squirm, and crowd upon it.",
 			typewriter = {
 				speed = 0.05,
@@ -637,8 +637,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_qingxun",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -655,9 +655,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -674,9 +674,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -693,9 +693,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "unknownV_hangmu",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -712,9 +712,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_zhanlie",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -731,9 +731,9 @@ return {
 					}
 				},
 				{
-					delay = 1.7,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 1.7,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -750,9 +750,9 @@ return {
 					}
 				},
 				{
-					delay = 1.9,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 1.9,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -791,13 +791,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Tch... Change of plans. I have to fight those mimic beasts.",
 			typewriter = {
 				speed = 0.05,
@@ -886,30 +886,30 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			dir = 1,
+			bgName = "star_level_bg_595",
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmph. You win some, you lose some.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -917,13 +917,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mimic beasts coming straight for us... I'd call that a loss.",
 			typewriter = {
 				speed = 0.05,
@@ -931,13 +931,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hierophant, same plan as usual. I'll amplify the Rod of Hierophant for you.",
 			typewriter = {
 				speed = 0.05,
@@ -945,13 +945,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Neutralize it as soon as possible and stop the corrosion!",
 			typewriter = {
 				speed = 0.05,
@@ -959,24 +959,24 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The light flows ceaselessly.",
-			bgm = "theme-underheaven",
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -988,8 +988,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "I'm still on the inside of the door, but I realize that the inside and outside are no different now.",
@@ -999,8 +999,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "Chanting echoes throughout the pure-white world and pierces my ears.",
@@ -1010,8 +1010,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "For some reason, the strange, grating chorus sounds oddly soft now.",
@@ -1021,8 +1021,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Chorus",
+			side = 2,
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -1046,8 +1046,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Chorus",
+			side = 2,
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -1071,8 +1071,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Chorus",
+			side = 2,
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",

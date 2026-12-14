@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -29,16 +29,16 @@ return {
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			side = 2,
-			say = "Sheesh... I really slept in.",
 			bgm = "story-richang-light",
+			say = "Sheesh... I really slept in.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "It must be noon already, judging by the intensity of the light coming through the window.",
@@ -51,10 +51,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You really did. It's lunchtime.",
 			typewriter = {
 				speed = 0.05,
@@ -65,10 +65,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's not every day you oversleep like this. I'm glad we went on this business trip.",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Strasbourg? No, she's not been here.",
 			typewriter = {
 				speed = 0.05,
@@ -129,10 +129,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Lunch is ready, by the way.",
 			typewriter = {
 				speed = 0.05,
@@ -143,10 +143,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Our train is departing in the afternoon. You can tour the place if you want to in the meantime.",
 			typewriter = {
 				speed = 0.05,
@@ -166,27 +166,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_shengmixieer_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_shengmixieer_1",
 			say = "I finish my lunch and head outside. On the way to the Basilica, I run into Strasbourg.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -197,10 +197,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh. Good morning.",
 			typewriter = {
 				speed = 0.05,
@@ -260,10 +260,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Pardon? Sounds like you're still half-asleep.",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you forgot, you and I danced the night away after I put my instrument down.",
 			typewriter = {
 				speed = 0.05,
@@ -297,8 +297,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "Come to think of it, I DO vividly remember sharing a dance with her.",
@@ -348,10 +348,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hang on – told me about what? I haven't heard anything from her.",
 			typewriter = {
 				speed = 0.05,
@@ -362,10 +362,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And what's this about a \"fragment\"? A fragment of what?",
 			typewriter = {
 				speed = 0.05,
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "Suddenly, I get an overwhelming feeling that something is wrong.",
@@ -384,8 +384,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "This feels just like back during the near-superimposition event, when my memories were overwritten by... something.",
@@ -395,8 +395,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "I bid farewell to Strasbourg, then run off to Shinano's room in a hurry.",
@@ -406,8 +406,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -431,8 +431,8 @@ return {
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
-			say = "Shinano!",
 			bgm = "story-richang-light",
+			say = "Shinano!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -442,10 +442,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ah... Why does your visage harbor such alarm?",
 			typewriter = {
 				speed = 0.05,
@@ -493,10 +493,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What? Why would a fragment of it... be on Orthodoxy land?",
 			typewriter = {
 				speed = 0.05,
@@ -507,10 +507,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As best as this one remembers, this one returned to this room after last night's banquet... We never spoke to each other...",
 			typewriter = {
 				speed = 0.05,
@@ -571,10 +571,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You seem to be quite confused today... Perhaps you had a dream so vivid that you mistook it for reality?",
 			typewriter = {
 				speed = 0.05,
@@ -606,27 +606,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "I bring out my device and send Clemenceau a message. I quickly get a reply.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -634,8 +634,8 @@ return {
 			}
 		},
 		{
-			actorName = "Device",
 			nameColor = "#A9F548FF",
+			actorName = "Device",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
@@ -646,8 +646,8 @@ return {
 			}
 		},
 		{
-			actorName = "Device",
 			nameColor = "#A9F548FF",
+			actorName = "Device",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
@@ -694,27 +694,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_shengmixieer_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_shengmixieer_1",
 			say = "Sometime later, at the train platform...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -722,8 +722,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "My doubts and questions remain unresolved, but it's time to leave Mont-Saint-Michel behind.",
@@ -733,8 +733,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "Just as I'm about to set foot on the train, someone calls out to me.",
@@ -746,8 +746,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_story_shengmixieer_1",
 			dir = 1,
+			bgName = "bg_story_shengmixieer_1",
 			bgm = "china-party",
 			actor = 506010,
 			nameColor = "#A9F548FF",
@@ -758,17 +758,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -791,10 +791,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I suppose so. And not just me – I'm afraid you'll need to make some changes to your plans.",
 			typewriter = {
 				speed = 0.05,
@@ -818,10 +818,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Dragon Empery requests your presence at the BP military base to assist in an upcoming operation.",
 			typewriter = {
 				speed = 0.05,
@@ -832,10 +832,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is that okay with you all?",
 			typewriter = {
 				speed = 0.05,
@@ -949,10 +949,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You needn't worry about that. We've already filed a transfer request with Naval HQ and should receive permission any minute now.",
 			typewriter = {
 				speed = 0.05,
@@ -1001,10 +1001,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you don't believe me, you should report in and hear it straight from the horse's mouth.",
 			typewriter = {
 				speed = 0.05,
@@ -1012,27 +1012,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_shengmixieer_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_shengmixieer_1",
 			say = "Unbelievably, Naval HQ tells us on the spot that they've received permission to redeploy my unit.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1043,10 +1043,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That should be it then, right?",
 			typewriter = {
 				speed = 0.05,
@@ -1093,10 +1093,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I suppose you could say we got lucky.",
 			typewriter = {
 				speed = 0.05,
@@ -1107,10 +1107,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Haven't you noticed it, Commander? There's a peculiar aura in the air today that wasn't here yesterday.",
 			typewriter = {
 				speed = 0.05,
@@ -1195,10 +1195,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That suits me just fine!",
 			typewriter = {
 				speed = 0.05,
@@ -1209,10 +1209,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She said we'll assist with an operation, remember?",
 			typewriter = {
 				speed = 0.05,
@@ -1223,10 +1223,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We're shipgirls. We'll get rusty if we don't do some hands-on combat now and then!",
 			typewriter = {
 				speed = 0.05,
@@ -1237,10 +1237,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm glad you're all on board, then. Let's take a car to the port and–",
 			typewriter = {
 				speed = 0.05,
@@ -1289,10 +1289,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's quite alright. We'll wait here for you.",
 			typewriter = {
 				speed = 0.05,
@@ -1300,28 +1300,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
+			bgm = "battle-xinnong-image",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Noshiro leads me out to a quiet, secluded place.",
-			bgm = "battle-xinnong-image",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1329,8 +1329,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "There, on a bench, sits Shinano, holding a green amulet in her hands.",
@@ -1343,10 +1343,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "After you told me of this amulet, the thought of it wouldn't leave my mind...",
 			typewriter = {
 				speed = 0.05,
@@ -1357,10 +1357,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I searched my person, and lo and behold... I rediscovered it after all this time...",
 			typewriter = {
 				speed = 0.05,
@@ -1384,10 +1384,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It was after that that the memories of your visit yesternight returned to this one...",
 			typewriter = {
 				speed = 0.05,
@@ -1398,10 +1398,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Strangely, recognizing this amulet promptly reminded me of all the events that transpired.",
 			typewriter = {
 				speed = 0.05,
@@ -1425,10 +1425,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And yet, I so clearly remember that which never happened – my brethren and I gazing at the moon together, whilst you never came to visit...",
 			typewriter = {
 				speed = 0.05,
@@ -1452,10 +1452,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "At first, she only remembered the \"original\" version of events as I did...",
 			typewriter = {
 				speed = 0.05,
@@ -1466,10 +1466,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As I told her more, she soon remembered the \"alternative\" version.",
 			typewriter = {
 				speed = 0.05,
@@ -1480,10 +1480,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Telling apart the truth from the falsehoods was difficult for us both...",
 			typewriter = {
 				speed = 0.05,
@@ -1519,10 +1519,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Aye. There is no doubt that some strange spell has been cast upon the Basilica, and even this one was not immune...",
 			typewriter = {
 				speed = 0.05,
@@ -1558,10 +1558,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Indeed. Its pattern comes from a dream this one had...",
 			typewriter = {
 				speed = 0.05,
@@ -1657,10 +1657,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That is true. What plans have you for now?",
 			typewriter = {
 				speed = 0.05,
@@ -1695,10 +1695,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In that case, you should take this amulet... It may perchance be the key to awakening from this dream...",
 			typewriter = {
 				speed = 0.05,
@@ -1789,10 +1789,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Very well...",
 			typewriter = {
 				speed = 0.05,
@@ -1815,10 +1815,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Likewise... Good luck.",
 			typewriter = {
 				speed = 0.05,
@@ -1826,23 +1826,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-darkplan",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1872,12 +1872,12 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
-			bgm = "story-darkplan",
-			blackBg = true,
 			soundeffect = "event:/ui/fengling",
+			blackBg = true,
+			bgm = "story-darkplan",
 			sequence = {
 				{
 					"To Be Continued",

@@ -1,8 +1,8 @@
 local var_0_0 = class("TownUnlockLayer", import("view.base.BaseUI"))
 
 var_0_0.TYPE = {
-	NEW = 1,
-	LEVEL = 2
+	LEVEL = 2,
+	NEW = 1
 }
 
 function var_0_0.getUIName(arg_1_0)

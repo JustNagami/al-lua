@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "2025信标BOSS 江风meta 过去之影",
 	init_effect = "",
+	name = "2025信标BOSS 江风meta 过去之影",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 99,
 	id = 201426,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffCastSkill",
@@ -27,8 +27,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 1000
+				number = 1000,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -39,8 +39,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = 1000
+				number = 1000,
+				attr = "torpedoPower"
 			}
 		},
 		{
@@ -51,8 +51,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 5000
+				number = 5000,
+				attr = "loadSpeed"
 			}
 		},
 		{

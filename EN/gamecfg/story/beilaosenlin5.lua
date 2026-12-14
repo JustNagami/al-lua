@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,11 +23,11 @@ return {
 			}
 		},
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_529",
-			withoutActorName = true,
+			side = 2,
 			bgm = "story-richang-sooth",
+			withoutActorName = true,
+			hideRecordIco = true,
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -37,9 +37,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -73,14 +73,14 @@ return {
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "She nods after watching me finish my water, clearly pleased with her observation.",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "She nods after watching me finish my water, clearly pleased with her observation.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -118,10 +118,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I didn't say anything about work. But the office is close to the garden, so we could maybe make some time for...",
 			typewriter = {
 				speed = 0.05,
@@ -145,10 +145,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But wouldn't it be less healthy to push all my work up to the afternoon? That sounds like a recipe for overwork.",
 			typewriter = {
 				speed = 0.05,
@@ -187,10 +187,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Haah... Remind me, Commander. You weren't exactly cooperative the last time I asked you to relax, isn't that right?",
 			typewriter = {
 				speed = 0.05,
@@ -229,10 +229,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "C-Commander! We don't need to hold hands for a walk in the garden!",
 			typewriter = {
 				speed = 0.05,
@@ -256,10 +256,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I-I'll keep my promise, okay? Do we really need to hold hands the whole time?",
 			typewriter = {
 				speed = 0.05,
@@ -298,10 +298,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's not a valid reason...",
 			typewriter = {
 				speed = 0.05,
@@ -312,10 +312,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But if it's just until we get to the garden... I'll allow it.",
 			typewriter = {
 				speed = 0.05,
@@ -323,27 +323,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_322",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_322",
 			say = "The lovely scent of greenery wafts from the freshly-watered plants in the garden.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -380,10 +380,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mm-hmm. Well, I'm still not quite used to having you looking after me so closely.",
 			typewriter = {
 				speed = 0.05,
@@ -422,10 +422,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But being here and doing as you say... I can't help but wonder if I'm just being a bother now.",
 			typewriter = {
 				speed = 0.05,
@@ -449,10 +449,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's a relief to hear. With you here... Maybe I don't need to take care of everything right away.",
 			typewriter = {
 				speed = 0.05,

@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "2024鲁梅活动 EX 希佩尔支援",
 	cd = 0,
-	painting = 0,
-	id = 201226,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = 0,
+	id = 201226,
 	effect_list = {
 		{
 			type = "BattleSkillEditCustomWarning",

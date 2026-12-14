@@ -1,7 +1,7 @@
 return {
-	time = 0.5,
-	name = "2025列克星敦II活动 EX困难 BOSS拟态",
 	init_effect = "",
+	name = "2025列克星敦II活动 EX困难 BOSS拟态",
+	time = 0.5,
 	stack = 1,
 	id = 201666,
 	picture = "",

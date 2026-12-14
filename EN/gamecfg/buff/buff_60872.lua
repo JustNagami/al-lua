@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 60871,
 	picture = "",
 	desc = "",
 	stack = 25,
-	id = 60871,
+	color = "red",
 	icon = 60870,
 	last_effect = "",
 	effect_list = {
@@ -40,8 +40,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 60871,
+				target = "TargetSelf",
 				countType = 60870
 			}
 		}

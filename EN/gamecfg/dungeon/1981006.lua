@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -144,8 +144,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16791104,
-							reinforceDelay = 6,
 							delay = 0,
+							reinforceDelay = 6,
 							corrdinate = {
 								-5,
 								0,
@@ -234,8 +234,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16791105,
-							reinforceDelay = 6,
 							delay = 0,
+							reinforceDelay = 6,
 							corrdinate = {
 								-5,
 								0,
@@ -325,8 +325,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16791306,
-							delay = 0.1,
 							sickness = 0.5,
+							delay = 0.1,
 							corrdinate = {
 								-5,
 								0,
@@ -345,18 +345,18 @@ return {
 									switchParam = 0.5
 								},
 								{
-									index = 1,
 									switchType = 1,
 									switchTo = 2,
+									index = 1,
 									switchParam = 3,
 									addWeapon = {
 										3331501
 									}
 								},
 								{
-									index = 2,
 									switchParam = 3,
 									switchTo = 3,
+									index = 2,
 									switchType = 1,
 									addWeapon = {
 										3331502,
@@ -369,20 +369,20 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 12,
 									switchTo = 4,
 									index = 3,
-									switchParam = 12,
+									switchType = 1,
 									setAI = 70252,
 									removeWeapon = {
 										3331501
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 3,
 									switchTo = 5,
 									index = 4,
-									switchParam = 3,
+									switchType = 1,
 									setAI = 75016,
 									addWeapon = {
 										3331501
@@ -394,9 +394,9 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 6,
+									index = 5,
 									switchParam = 5,
 									addWeapon = {
 										3331505,
@@ -404,9 +404,9 @@ return {
 									}
 								},
 								{
-									index = 6,
 									switchParam = 6,
 									switchTo = 1,
+									index = 6,
 									switchType = 1,
 									addWeapon = {
 										3331506

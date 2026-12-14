@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I followed a sweet smell hanging in the air and ended up at the door to the kitchen.",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "It's closed shut, but I can still smell that sweet aroma through the gaps. This has to be where it's coming from.",
@@ -58,11 +58,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_150",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So you see, you ought to pay close attention to the oven temperature. Even I struggled to bake a whole batch of macarons properly once upon a time.",
 			painting = {
 				alpha = 0.3,
@@ -73,17 +73,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -94,10 +94,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's how you do it... Thank you for showing me! I'll try to make some myself later.",
 			painting = {
 				alpha = 0.3,
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "Sounds like Dunkerque is teaching Lung Wu how to make macarons.",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "As soon as they notice I'm here, they both turn their heads to face me at the same time.",
@@ -134,10 +134,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ah, Commander. Are you feeling hungry?",
 			painting = {
 				alpha = 0.3,
@@ -152,10 +152,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hungry? Well, I just came up with a dessert that's Empery-Orthodoxy fusion cuisine! Would you like to try it?",
 			painting = {
 				alpha = 0.3,
@@ -180,10 +180,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Exactly! While I usually adhere to more conventional recipes, I've been hearing a lot of different food takes aboard the ship.",
 			painting = {
 				alpha = 0.3,
@@ -198,10 +198,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It made me want to challenge myself to fuse cuisines from different countries based on some of the suggestions I heard.",
 			painting = {
 				alpha = 0.3,
@@ -216,10 +216,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mhm. I think it's a fun idea.",
 			painting = {
 				alpha = 0.3,
@@ -246,10 +246,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not quite. It's... Well, you'll see soon when it's done baking!",
 			painting = {
 				alpha = 0.3,
@@ -261,27 +261,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_150",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_150",
 			say = "The oven rings with a ding, and Lung Wu takes out a green cake-looking thing from it.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "It smells similar to what led me here to begin with, but there's something... else mixed in there.",
@@ -303,10 +303,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The color is a bit odd... Then again, we have similar-looking desserts made with ground pistachio nuts.",
 			painting = {
 				alpha = 0.3,
@@ -333,10 +333,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nope. I put in two kinds of spices often used to add aroma to our cuisine. I think that's what turned it green.",
 			painting = {
 				alpha = 0.3,
@@ -351,10 +351,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's an experiment, because we were trying new things.",
 			painting = {
 				alpha = 0.3,
@@ -369,10 +369,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We weren't expecting you to come here, but now you'll be the first to taste it.",
 			painting = {
 				alpha = 0.3,
@@ -384,8 +384,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "Lung Wu looks at me expectantly. I cut a slice using a knife, then have a bite of the dessert.",
@@ -395,8 +395,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "An explosion fills my mouth with flavors I'm not sure how to describe...",
@@ -406,8 +406,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "The smell and bitterness overlap with each other, and there's a dash of sweetness among the spiciness. It's a shocking taste that sends you skyward.",
@@ -420,10 +420,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well? How is it?",
 			painting = {
 				alpha = 0.3,
@@ -483,8 +483,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -496,10 +496,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That doesn't seem right... Let me try it, too. I got so engrossed in making the batter earlier that I completely forgot to taste test it then.",
 			painting = {
 				alpha = 0.3,
@@ -511,8 +511,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "She acts quicker than I can stop her, cutting a slice and putting a spoonful in her mouth.",
@@ -525,10 +525,10 @@ return {
 			expression = 17,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			painting = {
 				alpha = 0.3,
@@ -540,8 +540,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -550,8 +550,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "Immediately, without a moment's hesitation, she throws the rest of the cake in the garbage.",
@@ -564,10 +564,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "On second thought... I'll stick to conventional recipes.",
 			painting = {
 				alpha = 0.3,
@@ -579,27 +579,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_150",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_150",
 			say = "To \"soothe the trauma I suffered,\" Lung Wu cooked up a feast of tasty dishes for me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -607,8 +607,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "After having my fill and giving her my thanks, I leave the kitchen with a box of Dunkerque's macarons.",

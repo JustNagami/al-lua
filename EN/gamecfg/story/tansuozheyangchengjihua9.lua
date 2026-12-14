@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_181",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Lora and I made plans to go to an amusement park today.",
+			bgName = "star_level_bg_181",
 			bgm = "qe-ova-3",
+			say = "Lora and I made plans to go to an amusement park today.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "Once she was tired out, she said that she wanted to eat some fluffy ice cream.",
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "However, when I returned with the ice cream, she was nowhere to be found.",
@@ -51,22 +51,22 @@ return {
 			}
 		},
 		{
-			actor = 3101,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_181",
-			hidePaintObj = true,
-			actorName = "Lora",
 			side = 2,
-			say = "{tb}, over here!",
+			bgName = "star_level_bg_181",
 			tbActor = true,
+			actor = 3101,
+			actorName = "Lora",
+			hidePaintObj = true,
+			say = "{tb}, over here!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "She runs over with a bunch of balloons and a big smile on her face. They make little rustling sounds as they bump into each other.",
@@ -92,10 +92,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3101,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Well, I just realized something...",
 			typewriter = {
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg9",
 			mode = 1,
+			bgName = "bg_project_explorer_cg9",
 			sequence = {
 				{
 					"",
@@ -113,17 +113,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg9",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg9",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg9",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -167,8 +167,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg9",
 			hidePaintObj = true,
 			say = "The wind blows, causing all of the balloons to jerk upwards. Lora stands on her tiptoes, hoping to fly, but all they do is make her wobble a little.",
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg9",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg9",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -215,8 +215,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg9",
 			hidePaintObj = true,
 			say = "I point behind her – at the Ferris wheel slowly rotating beneath the deep blue sky.",
@@ -239,27 +239,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_181",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_181",
 			say = "Despite the gondola being stuffed half-full of balloons, there's enough space for Lora to kneel on the seat and gaze out the window, watching the rides below us shrink as we rise.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -270,10 +270,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3101,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "We're so high up...",
 			typewriter = {
@@ -285,10 +285,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3101,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "It's even higher than the observation deck.",
 			typewriter = {
@@ -313,10 +313,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_181",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3101,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Wow... I guess my wish has come true.",
 			typewriter = {
@@ -328,10 +328,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3101,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "But the fact that it came true while you were here makes me even happier.",
 			typewriter = {
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "The gondola slowly rises to its apex. Everything below us, from the park attractions to the distant sea, shines in the sunlight.",
@@ -351,8 +351,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "But it's the sight of her smile, clutching those colorful balloons, that delights me more than the view outside.",

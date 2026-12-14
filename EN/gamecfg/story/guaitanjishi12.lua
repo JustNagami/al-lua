@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -20,9 +20,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_308",
 			factiontag = "Director & Screenwriter & Producer",
 			dir = 1,
+			bgName = "star_level_bg_308",
 			bgm = "story-hospital-light",
 			actor = 403170,
 			nameColor = "#A9F548FF",
@@ -33,9 +33,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -119,10 +119,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah! The part where the shark jumped out of the water left the deepest impression on me! I thought I was gonna get a heart attack!",
 			typewriter = {
 				speed = 0.05,
@@ -133,10 +133,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Y-yeah... And the zombies and aliens popping out at the end there did come out of the blue...",
 			typewriter = {
 				speed = 0.05,
@@ -234,11 +234,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "Director & Screenwriter & Producer",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I know...! I'll put everything into the sequel, White Night Cruise! Heeehehehe♪",
@@ -276,11 +276,11 @@ return {
 			}
 		},
 		{
-			actor = 102330,
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "Tech Leader",
 			dir = 1,
+			actor = 102330,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "With you in the lead role, \"Authentic Horror Story: Escape the White Night Manor!\" is getting rave reviews. And profits are through the roof!",
@@ -305,11 +305,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "Director & Screenwriter & Producer",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "And I have the script for it written too!",
@@ -349,12 +349,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

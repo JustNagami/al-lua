@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_666",
-			say = "When I approach the ticket booth, nobody is there.",
 			bgm = "theme-magicalnight-mystic",
+			say = "When I approach the ticket booth, nobody is there.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_666",
 			say = "I turn around to ask why, but I find that the girl who brought me here is gone.",
 			typewriter = {
@@ -76,9 +76,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_665",
 			factiontag = "???",
 			dir = 1,
+			bgName = "star_level_bg_665",
 			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = "login",
@@ -88,17 +88,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -141,10 +141,10 @@ return {
 			bgName = "star_level_bg_665",
 			factiontag = "Ordinary Office Worker",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 818011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Whoa!",
 			typewriter = {
@@ -213,11 +213,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "???",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Heehee! Isn't this a lot more exciting than any old greeting?",
@@ -292,10 +292,10 @@ return {
 			bgName = "star_level_bg_665",
 			factiontag = "Ordinary Office Worker",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 818011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "...Huh?",
 			typewriter = {
@@ -384,10 +384,10 @@ return {
 			bgName = "star_level_bg_665",
 			factiontag = "Ordinary Office Worker",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 818011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "But I still haven't bought a ticket.",
 			typewriter = {
@@ -401,10 +401,10 @@ return {
 			bgName = "star_level_bg_665",
 			factiontag = "Ordinary Office Worker",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 818011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Actually, how did the circus just appear in a place like this? Did anyone get a permit for this?",
 			typewriter = {
@@ -413,11 +413,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "???",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Oh my, look how earnest you are~ Heheheh!",
@@ -442,14 +442,14 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "She steps closer and lightly traces a circle on my chest with her finger.",
 			hideRecordIco = true,
+			actor = 818011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "She steps closer and lightly traces a circle on my chest with her finger.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -486,11 +486,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "???",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I happen to enjoy doing that for people.",
@@ -504,10 +504,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "Ordinary Office Worker",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 818011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "What is that supposed to mean?",
 			typewriter = {
@@ -546,11 +546,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "???",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Have fun, {playername}.",
@@ -560,11 +560,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "???",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I'll be here waiting for your answer.",

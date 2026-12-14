@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_131",
+			bgm = "login_us_0401",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After a late-night call from Bristol, I come to the so-called \"mystery room\" at the ship's stern.",
-			bgm = "login_us_0401",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,11 +35,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_131",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A holiday cruise, a vacation paradise.",
 			painting = {
 				alpha = 0.3,
@@ -50,17 +50,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -68,12 +68,12 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Luxury, comfort, leisure, highlights of our time together.",
 			painting = {
 				alpha = 0.3,
@@ -88,10 +88,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But light always casts a shadow!",
 			painting = {
 				alpha = 0.3,
@@ -103,12 +103,12 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Bang, bang! Clap, clap! Dadadadadum!",
 			painting = {
 				alpha = 0.3,
@@ -123,10 +123,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I received a revelation within a dream. When the stars align...",
 			painting = {
 				alpha = 0.3,
@@ -141,10 +141,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Seven mysteries will come to light on this ship!",
 			painting = {
 				alpha = 0.3,
@@ -159,10 +159,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Everyone is destined to be affected! Including YOU, dear listener!",
 			painting = {
 				alpha = 0.3,
@@ -174,12 +174,12 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You will! Unless you make the perfect decisions at every turn, that is!",
 			painting = {
 				alpha = 0.3,
@@ -194,10 +194,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Prove to all of us that you have the sagacity and bravery to pursue the truth!",
 			painting = {
 				alpha = 0.3,
@@ -212,10 +212,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now, join the Investigation Committee!",
 			painting = {
 				alpha = 0.3,
@@ -230,10 +230,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Come, be the detective you were born to be!",
 			painting = {
 				alpha = 0.3,
@@ -271,13 +271,13 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I knew you would, Commander!",
 			painting = {
 				alpha = 0.3,
@@ -308,8 +308,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -356,8 +356,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -404,8 +404,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -417,10 +417,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Naturally, I will be the captain and investigator numero uno! Codename: Lamplight Scholar!",
 			painting = {
 				alpha = 0.3,
@@ -432,12 +432,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Fu Shun, investigator number two, reporting in! Codename: Overlord of Adventure!",
 			painting = {
 				alpha = 0.3,
@@ -449,8 +449,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -462,9 +462,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wherever the news goes, I follow! Investigator three, Alfredo Oriani, the Turbo Journo!",
 			typewriter = {
 				speed = 0.05,
@@ -472,8 +472,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -536,10 +536,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh, we got ourselves a scribe for the Turbo Journo! Let's see, your codename can be...",
 			painting = {
 				alpha = 0.3,
@@ -567,10 +567,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Okay, Scribe it is. Alsace, your turn!",
 			painting = {
 				alpha = 0.3,
@@ -585,10 +585,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sacrament of the Unified Orthodoxy, an unreachable dream, guardian of the Holy See, sword of the Commander – Alsace, Cold-Blooded Killing Machine, joins the fray!",
 			painting = {
 				alpha = 0.3,
@@ -603,10 +603,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, let's pursue the mysteries of this ship and corner the truth!",
 			painting = {
 				alpha = 0.3,
@@ -631,10 +631,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh. I will have my fill of combat during this investigation, so Bristol gave me the nickname. One has no objections. It's a cool name!",
 			painting = {
 				alpha = 0.3,
@@ -661,10 +661,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I just told her you were coming. That wasn't a lie!",
 			painting = {
 				alpha = 0.3,
@@ -676,12 +676,12 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So, Commander, you're investigator four! Codename: Mysterious Assistant!",
 			painting = {
 				alpha = 0.3,
@@ -696,10 +696,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do you like it? Exciting, isn't it? Thrilling, even?!",
 			painting = {
 				alpha = 0.3,
@@ -711,8 +711,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -760,10 +760,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes, yes! They'll be wild!",
 			painting = {
 				alpha = 0.3,
@@ -775,12 +775,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Help us investigate, Commander! It'll be fun!",
 			painting = {
 				alpha = 0.3,
@@ -792,8 +792,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -852,12 +852,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hush! They're in the middle of an undercover investigation!",
 			painting = {
 				alpha = 0.3,
@@ -884,10 +884,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "They blend into crowds, listen in to conversations for any clues, and provide a compiled list of leads to us investigators.",
 			painting = {
 				alpha = 0.3,
@@ -911,12 +911,12 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now, I hereby declare the first Special Investigation Committee meeting a success!",
 			painting = {
 				alpha = 0.3,
@@ -931,10 +931,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, keep an eye out for anything weird on the cruise starting tomorrow!",
 			painting = {
 				alpha = 0.3,
@@ -946,12 +946,12 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We'll let you know if we hear anything. K.I.T. – keep in touch!",
 			painting = {
 				alpha = 0.3,
@@ -963,8 +963,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_131",
 			hidePaintObj = true,
 			say = "Thus, the investigation of the cruise's seven mysteries began.",
@@ -974,8 +974,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_131",
 			hidePaintObj = true,
 			say = "Forget seven, though – would there be any mysteries to investigate?",

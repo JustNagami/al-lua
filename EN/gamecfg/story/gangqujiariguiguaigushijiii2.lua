@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_311",
-			say = "The wine cellar's door is kicked open with a loud bang, blowing a cloud of dust into the air.",
 			bgm = "story-ghostnight-fascinsting",
+			nameColor = "#A9F548FF",
+			say = "The wine cellar's door is kicked open with a loud bang, blowing a cloud of dust into the air.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_311",
 			say = "I am a legendary investigator tracking down a wicked occult society. My pursuit has been an exceedingly long one, spanning several continents.",
 			typewriter = {
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_311",
 			say = "I found this hidden, underground wine cellar after receiving a tip from my informant. Rumors say that the occult society has been conducting experiments on a forbidden being down here.",
 			typewriter = {
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_311",
 			say = "I was prepared for a firefight to unfold in this place, but now that I'm here, I don't see even a single person with a gun drawn.",
 			typewriter = {
@@ -85,11 +85,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "Instead, what I find is a dainty girl covered in some sticky liquid.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -112,11 +112,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "The innocent girl looks at me and slurs out a greeting with her index finger in her mouth.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -126,11 +126,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_311",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 9600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Who are you?",
 			typewriter = {
 				speed = 0.05,
@@ -193,8 +193,8 @@ return {
 			bgName = "star_level_bg_311",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Her clueless barrage of questions interrupts my train of thought. All of a sudden, she crawls up right next to me.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -206,8 +206,8 @@ return {
 			bgName = "star_level_bg_311",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "There is a massive tentacle behind her that wags around like a tail. It catches my eye.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -218,10 +218,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_311",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "...I get it now. You must be the forbidden being I got a tip about.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -257,11 +257,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "Judging by her reaction of immense joy, she seems to really like this \"title.\"",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -309,8 +309,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			dir = 1,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "Please tell me everything you know!",
 			typewriter = {
@@ -336,12 +336,12 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 9600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I'm an investigator, and I'm looking into a wicked occult society. You are a forbidden being that they created.",
 			typewriter = {
 				speed = 0.05,
@@ -352,9 +352,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			dir = 1,
 			optionFlag = 1,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "I... I don't know what that means! But it sounds really interesting!",
 			typewriter = {
@@ -366,12 +366,12 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 9600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I'm an investigator, and I created an assistant through forbidden means to be my perfect partner in stopping a wicked occult society. That assistant is you.",
 			typewriter = {
 				speed = 0.05,
@@ -382,9 +382,9 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			dir = 1,
 			optionFlag = 2,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "I'm your... perfect... assistant? I love that! It sounds so fascinating!",
 			typewriter = {
@@ -396,12 +396,12 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 3,
 			hideRecordIco = true,
 			actor = 9600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Sorry to say, but I don't know jack squat either. Hell, what is this place? Who are you? Who am I, for that matter?",
 			typewriter = {
 				speed = 0.05,
@@ -425,11 +425,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "The tentacle behind her starts to move around happily.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -531,8 +531,8 @@ return {
 			bgName = "star_level_bg_311",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Taking advantage of her momentum, she leaps at me before I can even react. She places all her weight on my chest.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -544,8 +544,8 @@ return {
 			bgName = "star_level_bg_311",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Her arms wrap around me, and her soft hair touches my neck, sending a tickling sensation throughout my body.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -10,10 +10,10 @@ pg.base.mail_storeroom = {}
 
 ;(function()
 	pg.base.mail_storeroom[1] = {
+		upgrade_gold = 0,
 		oil_store = 600000,
-		level = 1,
 		upgrade_gem = 0,
 		gold_store = 1800000,
-		upgrade_gold = 0
+		level = 1
 	}
 end)()

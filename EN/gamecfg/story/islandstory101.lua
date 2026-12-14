@@ -9,9 +9,9 @@ return {
 	},
 	scripts = {
 		{
+			say = "正在重新准备，请稍后……",
 			subName = "岛屿向导",
 			characterId = 101000,
-			say = "正在重新准备，请稍后……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

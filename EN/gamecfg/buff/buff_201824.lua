@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "2026本宁顿活动 雨中花海",
 	init_effect = "",
+	name = "2026本宁顿活动 雨中花海",
+	time = 3,
 	stack = 1,
 	id = 201824,
 	picture = "",
@@ -15,8 +15,8 @@ return {
 			arg_list = {
 				buff_id = 201825,
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				buff_level = 2,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -34,8 +34,8 @@ return {
 			arg_list = {
 				buff_id = 201825,
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				buff_level = 4,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -53,8 +53,8 @@ return {
 			arg_list = {
 				buff_id = 201825,
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				buff_level = 5,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"

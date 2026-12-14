@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_niuyue",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "With the reformation of the Azur Lane, the world had stepped into a new era. Along with it, the heavy veil that had long been draped over the hearts of humanity was finally beginning to be lifted.",
+			bgName = "bg_port_niuyue",
 			bgm = "battle-eagleunion",
+			say = "With the reformation of the Azur Lane, the world had stepped into a new era. Along with it, the heavy veil that had long been draped over the hearts of humanity was finally beginning to be lifted.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_niuyue",
 			hidePaintObj = true,
 			say = "Originally, I was planning on returning to PH Harbor for another round of fleet training.",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_niuyue",
 			hidePaintObj = true,
 			say = "But, Lexington had something else in mind for me.",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_niuyue",
 			hidePaintObj = true,
 			say = "Due to pressures from a number of different sources, I had to revise my future plans.",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_niuyue",
 			hidePaintObj = true,
 			say = "What began as a quick trip to PH Harbor had turned into a bit of a sabbatical.",
@@ -80,13 +80,13 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -104,20 +104,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_533",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Clear skies, a deep blue sea, and a pristine white beach that seemed to stretch out forever in front of me.",
+			bgName = "star_level_bg_533",
 			bgm = "story-island-soft",
+			say = "Clear skies, a deep blue sea, and a pristine white beach that seemed to stretch out forever in front of me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -154,10 +154,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_533",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "With the situation around the globe calming down, I suppose it wouldn't make sense to remain under a wartime system indefinitely.",
 			typewriter = {
 				speed = 0.05,
@@ -194,10 +194,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_533",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Three to four days?",
 			typewriter = {
 				speed = 0.05,
@@ -221,10 +221,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_533",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee. Just what I was thinking.",
 			typewriter = {
 				speed = 0.05,
@@ -235,10 +235,10 @@ return {
 			portrait = 102160,
 			side = 2,
 			bgName = "star_level_bg_533",
-			hidePaintObj = true,
+			actorName = "Memphis",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Memphis",
+			hidePaintObj = true,
 			say = "Hey folks! Just finished inspecting the villa. You're good to move on in!",
 			typewriter = {
 				speed = 0.05,
@@ -262,10 +262,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_533",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Shall I hold onto them for you?",
 			typewriter = {
 				speed = 0.05,
@@ -276,9 +276,9 @@ return {
 			portrait = 102059,
 			side = 2,
 			bgName = "star_level_bg_533",
-			hidePaintObj = true,
-			actorName = "Helena (Retrofit)",
 			nameColor = "#A9F548FF",
+			actorName = "Helena (Retrofit)",
+			hidePaintObj = true,
 			say = "Thank you very much!",
 			typewriter = {
 				speed = 0.05,
@@ -307,10 +307,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_533",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Teehee~♪",
 			typewriter = {
 				speed = 0.05,
@@ -334,10 +334,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_533",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You bet. I've got everything handled.",
 			typewriter = {
 				speed = 0.05,
@@ -348,10 +348,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_533",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The cargo plane arrived before we did. It'll be bringing a steady stream of supplies to the island on a daily basis.",
 			typewriter = {
 				speed = 0.05,
@@ -362,10 +362,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_533",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Excellent, I knew I could count on you.",
 			typewriter = {
 				speed = 0.05,
@@ -399,28 +399,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
+			bgm = "main-seaandsun",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "And so, my long-awaited sabbatical – a real vacation, had finally begun.",
-			bgm = "main-seaandsun",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -428,8 +428,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_1",
 			hidePaintObj = true,
 			say = "Nothing to worry about. Just soaking in the good vibes, and basking in the beautiful scenery—",
@@ -439,9 +439,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_570",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_570",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -450,17 +450,17 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -483,17 +483,17 @@ return {
 			bgName = "star_level_bg_570",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "—\"Chill\".",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			bgName = "star_level_bg_539",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_539",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -502,17 +502,17 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -535,17 +535,17 @@ return {
 			bgName = "star_level_bg_539",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "—\"Seaspray\".",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			bgName = "star_level_bg_613",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_613",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -554,17 +554,17 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -587,17 +587,17 @@ return {
 			bgName = "star_level_bg_613",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "—\"Party\".",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			bgName = "bg_tieyiqingfeng_1",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_tieyiqingfeng_1",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -606,17 +606,17 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -630,28 +630,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_706",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When I opened my eyes amidst a dream, a bright, sunny academy unfolded before me.",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

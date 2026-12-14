@@ -7,13 +7,13 @@ return {
 				"onSink"
 			},
 			arg_list = {
+				k = 0.62,
 				attr = "cannonPower",
-				exposeGroup = 20516,
 				time = 3,
 				cloakExpose = 10,
-				number = 10,
+				exposeGroup = 20516,
 				dotType = 20516,
-				k = 0.62,
+				number = 10,
 				infective = {
 					target_choise = {
 						"TargetAllHelp",
@@ -39,8 +39,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.1
+				number = 0.1,
+				attr = "injureRatio"
 			}
 		},
 		{
@@ -71,13 +71,13 @@ return {
 					"onSink"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					exposeGroup = 20516,
-					time = 3,
-					cloakExpose = 10,
-					number = 10,
-					dotType = 20516,
 					k = 0.62,
+					attr = "cannonPower",
+					time = 3,
+					cloakExpose = 10,
+					exposeGroup = 20516,
+					dotType = 20516,
+					number = 10,
 					infective = {
 						target_choise = {
 							"TargetAllHelp",
@@ -103,8 +103,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.1
+					number = 0.1,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -136,13 +136,13 @@ return {
 					"onSink"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					exposeGroup = 20516,
-					time = 3,
-					cloakExpose = 10,
-					number = 20,
-					dotType = 20516,
 					k = 0.64,
+					attr = "cannonPower",
+					time = 3,
+					cloakExpose = 10,
+					exposeGroup = 20516,
+					dotType = 20516,
+					number = 20,
 					infective = {
 						target_choise = {
 							"TargetAllHelp",
@@ -168,8 +168,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.1
+					number = 0.1,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -201,13 +201,13 @@ return {
 					"onSink"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					exposeGroup = 20516,
-					time = 3,
-					cloakExpose = 10,
-					number = 30,
-					dotType = 20516,
 					k = 0.66,
+					attr = "cannonPower",
+					time = 3,
+					cloakExpose = 10,
+					exposeGroup = 20516,
+					dotType = 20516,
+					number = 30,
 					infective = {
 						target_choise = {
 							"TargetAllHelp",
@@ -233,8 +233,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.1
+					number = 0.1,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -266,13 +266,13 @@ return {
 					"onSink"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					exposeGroup = 20516,
-					time = 3,
-					cloakExpose = 10,
-					number = 40,
-					dotType = 20516,
 					k = 0.68,
+					attr = "cannonPower",
+					time = 3,
+					cloakExpose = 10,
+					exposeGroup = 20516,
+					dotType = 20516,
+					number = 40,
 					infective = {
 						target_choise = {
 							"TargetAllHelp",
@@ -298,8 +298,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.1
+					number = 0.1,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -331,13 +331,13 @@ return {
 					"onSink"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					exposeGroup = 20516,
-					time = 3,
-					cloakExpose = 10,
-					number = 50,
-					dotType = 20516,
 					k = 0.7,
+					attr = "cannonPower",
+					time = 3,
+					cloakExpose = 10,
+					exposeGroup = 20516,
+					dotType = 20516,
+					number = 50,
 					infective = {
 						target_choise = {
 							"TargetAllHelp",
@@ -363,8 +363,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.1
+					number = 0.1,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -396,13 +396,13 @@ return {
 					"onSink"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					exposeGroup = 20516,
-					time = 3,
-					cloakExpose = 10,
-					number = 60,
-					dotType = 20516,
 					k = 0.72,
+					attr = "cannonPower",
+					time = 3,
+					cloakExpose = 10,
+					exposeGroup = 20516,
+					dotType = 20516,
+					number = 60,
 					infective = {
 						target_choise = {
 							"TargetAllHelp",
@@ -428,8 +428,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.1
+					number = 0.1,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -461,13 +461,13 @@ return {
 					"onSink"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					exposeGroup = 20516,
-					time = 3,
-					cloakExpose = 10,
-					number = 70,
-					dotType = 20516,
 					k = 0.74,
+					attr = "cannonPower",
+					time = 3,
+					cloakExpose = 10,
+					exposeGroup = 20516,
+					dotType = 20516,
+					number = 70,
 					infective = {
 						target_choise = {
 							"TargetAllHelp",
@@ -493,8 +493,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.1
+					number = 0.1,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -526,13 +526,13 @@ return {
 					"onSink"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					exposeGroup = 20516,
-					time = 3,
-					cloakExpose = 10,
-					number = 80,
-					dotType = 20516,
 					k = 0.76,
+					attr = "cannonPower",
+					time = 3,
+					cloakExpose = 10,
+					exposeGroup = 20516,
+					dotType = 20516,
+					number = 80,
 					infective = {
 						target_choise = {
 							"TargetAllHelp",
@@ -558,8 +558,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.1
+					number = 0.1,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -591,13 +591,13 @@ return {
 					"onSink"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					exposeGroup = 20516,
-					time = 3,
-					cloakExpose = 10,
-					number = 90,
-					dotType = 20516,
 					k = 0.78,
+					attr = "cannonPower",
+					time = 3,
+					cloakExpose = 10,
+					exposeGroup = 20516,
+					dotType = 20516,
+					number = 90,
 					infective = {
 						target_choise = {
 							"TargetAllHelp",
@@ -623,8 +623,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.1
+					number = 0.1,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -656,13 +656,13 @@ return {
 					"onSink"
 				},
 				arg_list = {
+					k = 0.8,
 					attr = "cannonPower",
-					exposeGroup = 20516,
 					time = 3,
 					cloakExpose = 10,
-					number = 100,
+					exposeGroup = 20516,
 					dotType = 20516,
-					k = 0.8,
+					number = 100,
 					infective = {
 						target_choise = {
 							"TargetAllHelp",
@@ -688,8 +688,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.1
+					number = 0.1,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -721,9 +721,9 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

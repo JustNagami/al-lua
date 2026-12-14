@@ -14,8 +14,8 @@ return {
 		{
 			alpha = 0.4,
 			style = {
-				dir = -1,
 				mode = 2,
+				dir = -1,
 				posY = 172,
 				posX = -337,
 				text = var_0_0[1]
@@ -35,8 +35,8 @@ return {
 		{
 			alpha = 0.4,
 			style = {
-				dir = -1,
 				mode = 2,
+				dir = -1,
 				posY = -102.33,
 				posX = -29.1,
 				text = var_0_0[2]
@@ -49,24 +49,24 @@ return {
 			}
 		},
 		{
-			alpha = 0,
 			waitScene = "AwardInfoLayer",
+			alpha = 0,
 			style = {
-				dir = -1,
 				mode = 2,
+				dir = -1,
 				posY = -341,
 				posX = 431,
 				text = var_0_0[3]
 			},
 			spriteui = {
 				defaultName = "white_dot",
-				path = "/OverlayCamera/Overlay/UIMain/AwardInfoUI(Clone)/items/items_scroll/content",
+				pathIndex = "#",
 				childPath = "bg/icon_bg/icon",
-				pathIndex = "#"
+				path = "/OverlayCamera/Overlay/UIMain/AwardInfoUI(Clone)/items/items_scroll/content"
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/AwardInfoUI(Clone)",
 				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/AwardInfoUI(Clone)",
 				triggerType = {
 					1
 				},
@@ -79,8 +79,8 @@ return {
 		{
 			alpha = 0.4,
 			style = {
-				dir = -1,
 				mode = 2,
+				dir = -1,
 				posY = -102.33,
 				posX = -29.1,
 				text = var_0_0[4]
@@ -89,11 +89,11 @@ return {
 		{
 			alpha = 0.4,
 			style = {
-				dir = -1,
 				mode = 2,
-				posX = -29.1,
-				posY = -102.33,
 				lineMode = true,
+				posY = -102.33,
+				dir = -1,
+				posX = -29.1,
 				text = var_0_0[5],
 				uiset = {
 					{
@@ -106,11 +106,11 @@ return {
 		{
 			alpha = 0.4,
 			style = {
-				dir = -1,
 				mode = 2,
-				posX = -29.1,
-				posY = -102.33,
 				lineMode = true,
+				posY = -102.33,
+				dir = -1,
+				posX = -29.1,
 				text = var_0_0[6],
 				uiset = {
 					{
@@ -123,8 +123,8 @@ return {
 		{
 			alpha = 0.4,
 			style = {
-				dir = -1,
 				mode = 2,
+				dir = -1,
 				posY = -102.33,
 				posX = -29.1,
 				text = var_0_0[7]

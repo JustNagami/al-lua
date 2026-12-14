@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			bgm = "story-richang-westdaily",
 			sequence = {
@@ -36,28 +36,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_176",
+			bgm = "story-richang-5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A tumbleweed rolls by my feet, blown by the wind. The horse next to me leans close and snorts once before resuming its listless demeanor.",
-			bgm = "story-richang-5",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -78,8 +78,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "Of course, the horse doesn't answer. The only sound continues to be the howling of the wind.",
@@ -108,8 +108,8 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Hornet",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heh, is that so? I hope your will's up to date, Herring.",
 			typewriter = {
@@ -123,8 +123,8 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Hornet",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I'll show you the real quick-draw champion around these parts!",
 			typewriter = {
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "Two voices break the silence of the wilderness.",
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "I follow the voices. Two cowgirls are facing each other, clearly in the midst of a duel.",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "I steel myself and pull the reins of my tired steed–",
@@ -212,13 +212,13 @@ return {
 			}
 		},
 		{
-			hideOther = true,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_176",
-			actorName = "Hornet & Herring",
-			dir = 1,
 			actor = 107120,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			hideOther = true,
+			actorName = "Hornet & Herring",
 			hidePaintObj = true,
 			say = "Hold it right there!",
 			typewriter = {
@@ -237,11 +237,11 @@ return {
 			}
 		},
 		{
-			actor = 108091,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "Frontier Gunslinger",
 			dir = 1,
+			actor = 108091,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Don't make any sudden moves~ Unless you want a hole blown through your chest!",
@@ -256,9 +256,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Yeah, yeah, put those hands up~ Don't even think of reaching for your gun, either. I'm faster than you'll ever be.",
 			typewriter = {
@@ -280,8 +280,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "After seeing that I've put my hands up, the two of them nod to each other and approach me.",
@@ -291,8 +291,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "Herring reaches for my waist, takes my revolver, and hands it to Hornet.",
@@ -343,13 +343,13 @@ return {
 			}
 		},
 		{
-			actorName = "Hornet",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
 			actor = 107120,
-			nameColor = "#A9F548FF",
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Now settle down a moment, stranger. First, let's empty that cylinder...",
 			typewriter = {
@@ -363,9 +363,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Hm? That's... the mark of the Van der Light Gang!",
 			typewriter = {
@@ -394,9 +394,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "There's no doubt about it. The mark on the gun proves it.",
 			typewriter = {
@@ -410,9 +410,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "But the rumors say only the founder of the gang, the Commander, has a gun with that mark...",
 			typewriter = {
@@ -511,9 +511,9 @@ return {
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
 			optionFlag = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "That's right! This is definitely the real deal!",
 			typewriter = {
@@ -559,9 +559,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Hmm... What brings you around to these parts anyway, Commander?",
 			typewriter = {
@@ -613,13 +613,13 @@ return {
 			}
 		},
 		{
-			actorName = "Hornet",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
 			actor = 107120,
-			nameColor = "#A9F548FF",
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Heheh, yep! What's more important is... Commander, how's about you join us?",
 			typewriter = {
@@ -646,9 +646,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Ahaha! Don't worry about that! We're not inviting you to a gang!",
 			typewriter = {
@@ -672,8 +672,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "She points in a direction. The silhouettes of buildings are barely visible through the dust.",
@@ -683,11 +683,11 @@ return {
 			}
 		},
 		{
-			actor = 108091,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "Frontier Gunslinger",
 			dir = 1,
+			actor = 108091,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heheh. The stuff going on there is a hundred times more interesting than any gang war.",
@@ -710,8 +710,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "While we talk, the cloudless sky suddenly darkens.",
@@ -721,8 +721,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "The wind roars chillingly. Sand whips up in the distance and begins closing in on the town.",
@@ -737,9 +737,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Oh, no... Another sandstorm.",
 			typewriter = {
@@ -753,9 +753,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "They've been so common lately... Forget it. Commander, can that horse still run?",
 			typewriter = {
@@ -792,11 +792,11 @@ return {
 			}
 		},
 		{
-			actor = 108091,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "Frontier Gunslinger",
 			dir = 1,
+			actor = 108091,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We'll catch up with you later, Commander!",
@@ -806,8 +806,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "The girls wave, jump onto their own horses, and ride bravely into the rising sand.",
@@ -830,8 +830,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "I climb on, stroke my horse's mane, and plant my feet firmly on the stirrups.",
@@ -854,8 +854,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "Then, we rush toward the sand-mired town without a second thought.",

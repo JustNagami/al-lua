@@ -1,7 +1,7 @@
 return {
-	time = 6,
-	name = "2025医院活动 奇怪响声",
 	init_effect = "",
+	name = "2025医院活动 奇怪响声",
+	time = 6,
 	stack = 1,
 	id = 201321,
 	picture = "",
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = -1000
+				number = -1000,
+				attr = "attackRating"
 			}
 		}
 	}

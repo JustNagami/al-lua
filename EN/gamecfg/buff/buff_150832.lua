@@ -27,14 +27,14 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "blue",
+	id = 150832,
+	time = 0,
 	picture = "",
 	desc = "航速提高",
 	stack = 1,
-	id = 150832,
+	color = "blue",
 	icon = 150830,
 	last_effect = ""
 }

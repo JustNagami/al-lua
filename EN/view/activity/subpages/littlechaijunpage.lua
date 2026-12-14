@@ -311,8 +311,8 @@ function var_0_0.getTaskGroup(arg_18_0, arg_18_1, arg_18_2)
 	end
 
 	local var_18_1 = {
-		opening = false,
 		progress = 0,
+		opening = false,
 		type = arg_18_1,
 		subType = arg_18_2,
 		tasks = {}

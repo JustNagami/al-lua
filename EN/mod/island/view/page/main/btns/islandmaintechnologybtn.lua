@@ -1,8 +1,8 @@
 local var_0_0 = class("IslandMainTechnologyBtn", import(".IslandMainBaseBtn"))
 
 var_0_0.STATUS = {
-	STUDYING = 1,
 	NORMAL = 3,
+	STUDYING = 1,
 	UNLOCK = 2
 }
 var_0_0.STATUS2ICON = {

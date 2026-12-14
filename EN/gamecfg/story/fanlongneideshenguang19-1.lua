@@ -4,23 +4,23 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_1",
-			say = "A while later, Marco Polo and Raffaello returned after their secret talk at the ritual grounds and reorganized their forces.",
 			bgm = "story-shenguang-holy",
+			nameColor = "#A9F548FF",
+			say = "A while later, Marco Polo and Raffaello returned after their secret talk at the ritual grounds and reorganized their forces.",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			say = "They were going to withdraw their troops and allow Andrea's faction to capture every node of the Lattice of God's Light.",
 			typewriter = {
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			say = "At the same time, their whole army would converge upon Rome and make it appear as though they were conducting a massive ritual to buy themselves time out of desperation.",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			say = "Sure enough, Andrea Doria took notice and launched a naval attack with the brunt of her force, just as Marco Polo predicted.",
 			typewriter = {
@@ -203,14 +203,14 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "Republic of Florence",
 			dir = 1,
+			fontsize = 24,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			say = "Da Vinci, Alfredo, remember the plan!",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

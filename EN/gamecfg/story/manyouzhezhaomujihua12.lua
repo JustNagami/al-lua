@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_starsea_core_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "As the night wears on, the Vagabonds scattered across the city take their positions. On my command, they spring into action.",
+			bgName = "bg_starsea_core_1",
 			bgm = "story-wanderingcity-pv",
+			say = "As the night wears on, the Vagabonds scattered across the city take their positions. On my command, they spring into action.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "Alarms blare across the city all at once. Unryuu and I use the opportunity to infiltrate the laboratory.",
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "The device for inputting the Protocol Zero key is within sight.",
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "We successfully reset the system. With no fanfare or explosions, the whole city goes dark at once. Instantly after, it lights up again, as if given new life.",
@@ -61,9 +61,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_starsea_core_1",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_starsea_core_1",
 			spacing = 30,
 			soundeffect = "event:/ui/didi",
 			rectMargin = {
@@ -100,8 +100,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "The wanted notice disappears, and frozen privileges are gradually restored, bringing order back to Thorn City.",
@@ -114,10 +114,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_starsea_core_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It worked... We've done it, Commander! You're getting rewarded handsomely later!",
 			typewriter = {
 				speed = 0.05,
@@ -138,11 +138,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -176,20 +176,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "As expected, I'm hit by an intense feeling of detachment. When I open my eyes, I'm back in my office at the port.",
+			bgName = "bg_story_task_2",
 			bgm = "story-richang-1",
+			say = "As expected, I'm hit by an intense feeling of detachment. When I open my eyes, I'm back in my office at the port.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -200,10 +200,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander! Are you okay, nya?!",
 			typewriter = {
 				speed = 0.05,
@@ -253,10 +253,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But... All of my test data got totally scrubbed, nya! There goes a month of my hard work... This sucks, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -285,10 +285,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah... I GUESS, nya...",
 			typewriter = {
 				speed = 0.05,
@@ -312,10 +312,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Taking my game away from me, nya? I'm gonna find her and make her pay me back by being my new QA tester, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -323,11 +323,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

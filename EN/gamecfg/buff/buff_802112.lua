@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				quota = 5,
-				time = 5,
 				target = "TargetSelf",
+				time = 5,
 				skill_id = 802111
 			}
 		},
@@ -18,9 +18,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 802112,
 				target = "TargetSelf",
-				time = 15,
-				skill_id = 802112
+				time = 15
 			}
 		}
 	},
@@ -37,12 +37,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 802112,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802112,
+	color = "red",
 	icon = 802110,
 	last_effect = ""
 }

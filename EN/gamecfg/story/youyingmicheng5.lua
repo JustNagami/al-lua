@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "After the capture of Friedrich Carl, the Office of Paranormal Affairs and City Hall swiftly launched our joint investigation.",
 			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "After the capture of Friedrich Carl, the Office of Paranormal Affairs and City Hall swiftly launched our joint investigation.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -42,28 +42,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In the reception room of City Hall sits a warm cup of black tea, next to an invitation I'd received just earlier today.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -86,10 +86,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I've never heard of anybody by that name at City Hall...",
 			typewriter = {
 				speed = 0.05,
@@ -102,9 +102,9 @@ return {
 			bgName = "star_level_bg_300",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "And she claims that she'd like to thank you in person.",
 			typewriter = {
@@ -113,13 +113,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_300",
 			factiontag = "Poltergeist",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Heheh. Interesting.",
 			typewriter = {
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -152,13 +152,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			side = 2,
 			bgName = "star_level_bg_300",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600030,
-			actorName = "???",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Did I keep you waiting?",
 			typewriter = {
@@ -170,10 +170,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No, not long...",
 			typewriter = {
 				speed = 0.05,
@@ -181,13 +181,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_300",
 			factiontag = "lady",
 			dir = 1,
 			actor = 9600030,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "A pleasure. My name is Golden Hind, and I am the \"lady\" who requested your presence. You could consider me... this city's acting mayor.",
 			typewriter = {
@@ -199,10 +199,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(Acting mayor? Sounds like things are rough at City Hall lately.)",
 			typewriter = {
 				speed = 0.05,
@@ -213,10 +213,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "May I ask why you've requested my presence? Is it regarding the missing persons cases?",
 			typewriter = {
 				speed = 0.05,
@@ -229,9 +229,9 @@ return {
 			bgName = "star_level_bg_300",
 			factiontag = "lady",
 			dir = 1,
-			NextIcon = 1,
-			actor = 9600030,
 			nameColor = "#A9F548FF",
+			actor = 9600030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "That it is. This was the most difficult case since the establishment of the Office of Paranormal Affairs... I thought I should show my appreciation for you resolving it.",
 			typewriter = {
@@ -243,10 +243,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Resolving it? You act fast, but I worry that you jump to conclusions even faster.",
 			typewriter = {
 				speed = 0.05,
@@ -254,13 +254,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_300",
 			factiontag = "lady",
 			dir = 1,
 			actor = 9600030,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "The city must have order, and its citizens must have their answers. I've found that offering a digestible response quickly is the best way to ensure everybody lives on happily.",
 			typewriter = {
@@ -272,10 +272,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I take it that you don't really think this is over, either.",
 			typewriter = {
 				speed = 0.05,
@@ -283,13 +283,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_300",
 			factiontag = "lady",
 			dir = 1,
 			actor = 9600030,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Of course not. You wouldn't be so easily placated either, would you?",
 			typewriter = {
@@ -303,9 +303,9 @@ return {
 			bgName = "star_level_bg_300",
 			factiontag = "lady",
 			dir = 1,
-			NextIcon = 1,
-			actor = 9600030,
 			nameColor = "#A9F548FF",
+			actor = 9600030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "City Hall is willing to assist with the OPA's future operations.",
 			typewriter = {
@@ -319,9 +319,9 @@ return {
 			bgName = "star_level_bg_300",
 			factiontag = "lady",
 			dir = 1,
-			NextIcon = 1,
-			actor = 9600030,
 			nameColor = "#A9F548FF",
+			actor = 9600030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Whatever you may need, be it information, assets, authority, or expedited access... I will offer whatever I can.",
 			typewriter = {
@@ -330,13 +330,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_300",
 			factiontag = "lady",
 			dir = 1,
 			actor = 9600030,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "As long as it means finding the true culprit.",
 			typewriter = {
@@ -348,10 +348,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Agreed. It's a pleasure working with you.",
 			typewriter = {
 				speed = 0.05,
@@ -359,13 +359,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_300",
 			factiontag = "lady",
 			dir = 1,
 			actor = 9600030,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Then I look forward to the next time we meet.",
 			typewriter = {
@@ -374,8 +374,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -391,9 +391,9 @@ return {
 			bgName = "star_level_bg_300",
 			factiontag = "lady",
 			dir = 1,
-			NextIcon = 1,
-			actor = 9600030,
 			nameColor = "#A9F548FF",
+			actor = 9600030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Maybe you're what I've been looking for... The seeds that can change the world.",
 			typewriter = {

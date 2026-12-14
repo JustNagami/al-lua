@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_501",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After the investigation of the 9th Armory of God, Marco Polo stayed locked up in her office, putting all of her energy into devising a plan.",
-			bgm = "story-theme-sardinia",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "However, she did not neglect her work as Apostle.",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "A week passed by in what seemed like seconds.",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "While she had yet to complete her secret plans, the mountain of work she owed to the Holy See had been dealt with.",
@@ -70,12 +70,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
-			say = "KNOCK KNOCK!",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "KNOCK KNOCK!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ah... Carducci, I see. I've finished all of the work at hand. That is everything, yes?",
@@ -124,11 +124,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ugh... It's not enough. Nowhere near enough. I need more work, I need more data, I need more information!",
@@ -153,11 +153,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "At this rate, my brilliant plan could never come to fruition!",
@@ -183,14 +183,14 @@ return {
 			}
 		},
 		{
-			actor = 601110,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "Republic of Florence",
+			fontsize = 24,
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You'll hold your tongue if you know what's good for you.",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -213,14 +213,14 @@ return {
 			}
 		},
 		{
-			actor = 601110,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "Republic of Florence",
+			fontsize = 24,
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That's enough. I have nothing but respect for Her Grace and her impeccable work ethic–",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -318,11 +318,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(If it IS, then that's all the more reason that I need to see it!)",
@@ -361,23 +361,23 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_546",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Amidst the rhythmic shaking of the train, the party proceeded onward to Florence.",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -393,8 +393,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "Marco Polo checked on each of her subordinates one by one.",
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "Giosuè Carducci quietly composed a poem. Meanwhile, Raffaello gazed at the scenery outside, no doubt envisioning her next work.",
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "Their escort, Maggiore Baracca, was in the midst of a spirited debate with two uninvited guests, the journalist Alfredo Oriani and famous inventor Leonardo da Vinci.",
@@ -426,8 +426,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "These familiar voices finally eased Marco Polo's mental tension from the past week.",
@@ -437,8 +437,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "The excitement of being chosen, the loneliness of a new world, the fear of a Siren conspiracy, the exhaustion of many days' hard work...",
@@ -448,8 +448,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "So much had pressed her lately, but in this moment, she managed to fall into a deep sleep.",
@@ -459,28 +459,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_545",
+			bgm = "theme-marcopolo",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "In the morning light, a well-regulated army received their leader's inspection.",
-			bgm = "theme-marcopolo",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -504,10 +504,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The parade commemorating a hundred years of your rule has been in the works for a long time. We won't disappoint!",
 			typewriter = {
 				speed = 0.05,
@@ -518,10 +518,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "Marco Polo the Great",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Very good! Well done, Veneto and Littorio!",
 			typewriter = {
 				speed = 0.05,
@@ -558,10 +558,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "Marco Polo the Great",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Good! And my scepter?",
 			typewriter = {
 				speed = 0.05,
@@ -585,10 +585,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "Marco Polo the Great",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ohohohoho!",
 			typewriter = {
 				speed = 0.05,
@@ -601,12 +601,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_545",
+			side = 2,
+			soundeffect = "event:/ui/kuaimen",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "SNAP!",
-			soundeffect = "event:/ui/kuaimen",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -631,10 +631,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "Marco Polo the Great",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Delete that one, Alfredo! I wasn't posing. We'll need to take it again!",
 			typewriter = {
 				speed = 0.05,
@@ -642,12 +642,12 @@ return {
 			}
 		},
 		{
-			actor = 601080,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 601080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Haha! As you wish, Your Grace!",
 			typewriter = {
 				speed = 0.05,
@@ -655,8 +655,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -668,10 +668,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "Marco Polo the Great",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Raffaello and da Vinci, I trust you're carefully considering the composition of my portrait?",
 			typewriter = {
 				speed = 0.05,
@@ -692,12 +692,12 @@ return {
 			}
 		},
 		{
-			actor = 608020,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 608020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Rest assured, Your Grace!",
 			typewriter = {
 				speed = 0.05,
@@ -705,8 +705,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -756,10 +756,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "Marco Polo the Great",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh... Good. And who goes after her? Actually, read all of the formations out to me.",
 			typewriter = {
 				speed = 0.05,
@@ -846,10 +846,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "Marco Polo the Great",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait a second... Observer, Tester, Purifier, Omitter, and Compiler?!",
 			typewriter = {
 				speed = 0.05,
@@ -865,10 +865,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "Marco Polo the Great",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Even they obey me?",
 			typewriter = {
 				speed = 0.05,
@@ -892,10 +892,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "Marco Polo the Great",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh... God? Then what does that make me?",
 			typewriter = {
 				speed = 0.05,
@@ -924,10 +924,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "Marco Polo the Great",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "NO! I'm not their puppet!",
 			typewriter = {
 				speed = 0.05,
@@ -935,8 +935,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -948,10 +948,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "Marco Polo the Great",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whatever sham god those Sirens worship, it's not real! To call them angels is a damn lie!",
 			typewriter = {
 				speed = 0.05,
@@ -973,9 +973,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 601110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Your Grace, the Archangels are listening. You must calm yourself!",
 			typewriter = {
 				speed = 0.05,
@@ -992,10 +992,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "Marco Polo the Great",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'M God's messenger! I'M the chosen one!",
 			typewriter = {
 				speed = 0.05,
@@ -1035,10 +1035,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "Marco Polo the Great",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "God, give me the strength to smite my foes!",
 			typewriter = {
 				speed = 0.05,
@@ -1088,11 +1088,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_546",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "N-nightmare? It started off as a good dream...",
@@ -1117,11 +1117,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_546",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hey, why is the train stopped?",
@@ -1177,11 +1177,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_546",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Do they not need to wait?",
@@ -1262,11 +1262,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_546",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Who knows what the enemy might be scheming while we waste our time? We have to act fast.",
@@ -1276,11 +1276,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_546",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Plus, that dream of mine just now gave me a brilliant idea that might get us the upper hand...",

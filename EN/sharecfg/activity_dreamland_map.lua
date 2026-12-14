@@ -15,9 +15,9 @@ pg.base.activity_dreamland_map = {}
 
 ;(function()
 	pg.base.activity_dreamland_map[1] = {
-		unlock_condition = 1,
-		name = "Event Plaza",
 		id = 1,
+		name = "Event Plaza",
+		unlock_condition = 1,
 		character_num = 1,
 		desc = "The most popular area in the park.\nIf you're looking for a quick ride or good food, this is where you want to be.\nThere's a sign at the entrance with a warning on it: \"There are invisible walls around. Please do not launch aircraft or drones in the park.\"",
 		unlock_drop_display = {
@@ -40,9 +40,9 @@ pg.base.activity_dreamland_map = {}
 		}
 	}
 	pg.base.activity_dreamland_map[2] = {
-		unlock_condition = 3,
-		name = "Fountain of Wishes",
 		id = 2,
+		name = "Fountain of Wishes",
+		unlock_condition = 3,
 		character_num = 2,
 		desc = "This fountain is rumored to grant every wish you make to it.\nHeaps of golden coins line its bottom, each one a symbol of a wish made.\nAs you passed by, you heard someone wish for every day to be a holiday.\nUnfortunately for them, such sloth won't be tolerated.",
 		unlock_drop_display = {
@@ -65,9 +65,9 @@ pg.base.activity_dreamland_map = {}
 		}
 	}
 	pg.base.activity_dreamland_map[3] = {
-		unlock_condition = 3,
-		name = "Dream Castle",
 		id = 3,
+		name = "Dream Castle",
+		unlock_condition = 3,
 		character_num = 1,
 		desc = "A fantasy castle like something right out of a fairy tale, this building serves as the park's chief landmark.\nIt houses numerous dressing rooms as well as a large banquet hall.\nRumors say there are mysteries waiting inside. Take your invitation and go explore.",
 		unlock_drop_display = {
@@ -90,9 +90,9 @@ pg.base.activity_dreamland_map = {}
 		}
 	}
 	pg.base.activity_dreamland_map[4] = {
-		unlock_condition = 4,
-		name = "Water Area",
 		id = 4,
+		name = "Water Area",
+		unlock_condition = 4,
 		character_num = 2,
 		desc = "Need to cool off, or just want to go on one of the many slides? The water area has you covered.\nFor safety reasons, access to the attractions is determined not by ship type, but by height.\nA certain aircraft carrier filed a formal complaint about this.",
 		unlock_drop_display = {
@@ -115,9 +115,9 @@ pg.base.activity_dreamland_map = {}
 		}
 	}
 	pg.base.activity_dreamland_map[5] = {
-		unlock_condition = 5,
-		name = "Circus Stage",
 		id = 5,
+		name = "Circus Stage",
+		unlock_condition = 5,
 		character_num = 2,
 		desc = "A fantastical stage hosting a new performance at every strike of the hour hand.\nThe current featured performance is: The Great Adventures of Z35 the Magical Girl.\nStrange place to have an adventure in, but we digress...",
 		unlock_drop_display = {
@@ -140,9 +140,9 @@ pg.base.activity_dreamland_map = {}
 		}
 	}
 	pg.base.activity_dreamland_map[6] = {
-		unlock_condition = 7,
-		name = "Foggy Maze",
 		id = 6,
+		name = "Foggy Maze",
+		unlock_condition = 7,
 		character_num = 2,
 		desc = "A strange place brimming with mystery and shrouded in mist.\nOvercome its many obstacles and trials, and its secrets will be revealed to you.\nA sign at the entrance reads: \"If you get lost, please don't start breaching the walls; instead reach out to a member of staff.\"",
 		unlock_drop_display = {

@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "天恩浑仪",
 	time = 0,
-	color = "red",
+	name = "天恩浑仪",
+	init_effect = "",
+	id = 60919,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60919,
+	color = "red",
 	icon = 60910,
 	last_effect = "",
 	effect_list = {

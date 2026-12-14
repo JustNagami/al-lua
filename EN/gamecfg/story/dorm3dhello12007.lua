@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO12007",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO12007",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 30707,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_Taiho_hello7/drom3d_Taiho_hello7",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "{dorm3d}! I was worried I wouldn't get to see you today, so I was just thinking about sneaking into your bedroom at night♡",
-			voice = "event:/dorm/drom3d_Taiho_hello7/drom3d_Taiho_hello7",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

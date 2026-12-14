@@ -6,9 +6,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				minTargetNumber = 2,
-				target = "TargetSelf",
 				skill_id = 801851,
+				target = "TargetSelf",
+				minTargetNumber = 2,
 				check_target = {
 					"TargetAllHarm"
 				}
@@ -28,12 +28,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 801854,
 	time = 0.3,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801854,
+	color = "red",
 	icon = 801850,
 	last_effect = ""
 }

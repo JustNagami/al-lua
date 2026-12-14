@@ -10,8 +10,8 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_166",
 			dir = 1,
+			bgName = "star_level_bg_166",
 			bgm = "qe-ova-3",
 			actor = 202200,
 			nameColor = "#A9F548FF",
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,10 +43,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Please come closer. You as well, Lora.",
 			typewriter = {
 				speed = 0.05,
@@ -57,10 +57,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I've made some crepes. Would you like to have a taste?",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Very well. Please let me know if there's anything I can do for you.",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whatever you may need, I shall provide it for you.",
 			typewriter = {
 				speed = 0.05,
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "After getting Lora seated, Sirius faces the window again and starts smoothing out the wrinkles on her apron.",
@@ -136,10 +136,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "An impeccable demeanour is fundamental for a maid in my Master's service.",
 			typewriter = {
 				speed = 0.05,
@@ -169,10 +169,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes, my honourable Master.",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It must look perfect down to the tiniest of details.",
 			typewriter = {
 				speed = 0.05,
@@ -194,12 +194,12 @@ return {
 			}
 		},
 		{
-			actor = 202200,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202200,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This is something to pride oneself on as your maid. I wonder – do you believe there is worth in being so fastidious, Master?",
 			typewriter = {
 				speed = 0.05,
@@ -220,10 +220,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah. It's a wonderful thing.",
 			typewriter = {
 				speed = 0.05,
@@ -234,10 +234,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You're really meticulous when it comes to this stuff.",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Thank you. Your recognition is my greatest joy.",
 			typewriter = {
 				speed = 0.05,
@@ -262,10 +262,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "An affirmation from you brings me more joy than the brightest of eulogies.",
 			typewriter = {
 				speed = 0.05,
@@ -273,8 +273,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "There is a glimmer of loyalty in her eyes.",
@@ -287,10 +287,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "Lora",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So you can convey your feelings even without speaking... just by carrying out your duty...",
 			typewriter = {
 				speed = 0.05,
@@ -301,10 +301,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "Lora",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I suppose you can be affirmed through your actions without trying to become someone else...",
 			typewriter = {
 				speed = 0.05,
@@ -341,10 +341,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As long as you need me, Master, I will always be here, waiting for you.",
 			typewriter = {
 				speed = 0.05,
@@ -368,10 +368,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "May the light of glory shine upon you as always, my honourable Master.",
 			typewriter = {
 				speed = 0.05,
@@ -379,8 +379,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "With perfect manners, Sirius sees Lora and me off.",

@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "Mariya's jewel radiates holy light, revealing the true form of the Romantic Grail.",
+			NextIcon = 1,
 			bgm = "battle-inthememory",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Mariya's jewel radiates holy light, revealing the true form of the Romantic Grail.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -26,13 +26,13 @@ return {
 			}
 		},
 		{
-			actor = 705100,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_130",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_130",
+			dir = 1,
+			actor = 705100,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "The grail has awakened... Once my wish is granted, all will come to an end.",
 			typewriter = {
 				speed = 0.05,
@@ -51,13 +51,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_130",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "Sinop suddenly freezes in place.",
 			bgm = "story-worldα-grief",
+			say = "Sinop suddenly freezes in place.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -67,10 +67,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_130",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Of course I do. How could I not?",
 			typewriter = {
@@ -82,10 +82,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then did you enjoy everything you experienced this past week?",
 			typewriter = {
 				speed = 0.05,
@@ -95,28 +95,28 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_381",
-			hidePaintObj = true,
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sinop, will you be my dance partner?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -133,10 +133,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
 			dir = 1,
-			actor = 701130,
 			nameColor = "#A9F548FF",
+			actor = 701130,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "What about you, Sinop? What will you do after graduation?",
 			typewriter = {
@@ -144,17 +144,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -162,30 +162,30 @@ return {
 			}
 		},
 		{
-			actor = 705110,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 705110,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "No matter how many years pass, I consider all of you precious friends.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -195,28 +195,28 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Our memories aren't the only place to find beauty. Beauty is everywhere, even now.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -233,10 +233,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_130",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "But by tomorrow, it's all going to end. We'll go our separate ways again...",
 			typewriter = {
@@ -248,10 +248,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_130",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I can't stand the thought of losing you again.",
 			typewriter = {
@@ -263,10 +263,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's where you're wrong. I know that we can build a brighter future together.",
 			typewriter = {
 				speed = 0.05,
@@ -277,10 +277,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It all starts right now.",
 			typewriter = {
 				speed = 0.05,
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_130",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -303,10 +303,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Remember, the dance party isn't over yet.",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's dance, partner.",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_130",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "...",
 			typewriter = {
@@ -346,10 +346,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_130",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Okay.",
 			typewriter = {
@@ -358,22 +358,22 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			bgName = "star_level_bg_600",
+			mode = 1,
+			asideType = 4,
 			spacing = 30,
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -401,22 +401,22 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			bgName = "bg_zhenlixueyuan_1",
+			mode = 1,
+			asideType = 4,
 			spacing = 30,
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -448,22 +448,22 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			bgName = "star_level_bg_381",
+			mode = 1,
+			asideType = 4,
 			spacing = 30,
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -495,9 +495,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_381",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_381",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -513,28 +513,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_zhenlixueyuan_2",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Beneath the boundless stars, with the moon as our spotlight, we begin to dance.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -542,8 +542,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_zhenlixueyuan_2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -554,12 +554,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -575,12 +575,12 @@ return {
 		{
 			portrait = "zhenlixueyuannpc_hei",
 			side = 2,
-			bgName = "bg_highschool_future",
-			nameColor = "#A9F548FF",
 			dir = 1,
-			NextIcon = 1,
-			bgm = "story-magicschool-pv",
 			actorName = "???",
+			nameColor = "#A9F548FF",
+			bgm = "story-magicschool-pv",
+			bgName = "bg_highschool_future",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Congratulations, protagonist of mine! You've reached the romantic conclusion of this story.",
 			typewriter = {
@@ -588,17 +588,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -609,10 +609,10 @@ return {
 			portrait = "zhenlixueyuannpc_hei",
 			side = 2,
 			bgName = "bg_highschool_future",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			NextIcon = 1,
 			actorName = "???",
+			dir = 1,
+			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Thank you so much for playing! I paid close attention to all of the choices you made, and I got plenty of inspiration in the process.",
 			typewriter = {
@@ -624,10 +624,10 @@ return {
 			portrait = "zhenlixueyuannpc_hei",
 			side = 2,
 			bgName = "bg_highschool_future",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			NextIcon = 1,
 			actorName = "???",
+			dir = 1,
+			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "And one more thing... We will meet again soon, my protagonist.",
 			typewriter = {

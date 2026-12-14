@@ -2,10 +2,10 @@ return {
 	uiEffect = "",
 	name = "指挥喵触发特殊弹幕",
 	cd = 0,
-	painting = 1,
-	id = 40640,
 	picture = "0",
 	desc = "",
+	painting = 1,
+	id = 40640,
 	aniEffect = {
 		effect = "jineng",
 		offset = {
@@ -16,10 +16,10 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillFire",
-			casterAniEffect = "",
-			target_choise = "TargetHarmNearest",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillFire",
+			target_choise = "TargetHarmNearest",
 			arg_list = {
 				weapon_id = 180030
 			}

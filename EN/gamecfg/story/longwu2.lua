@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"From Farm to Fork!\n\n<size=45>2 Strawberries and Sweetness</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_702",
+			bgm = "story-richang-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "First thing Saturday morning, Lung Wu and I arrive at Farmlandia.",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -59,10 +59,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Welcome to Farmlandia, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -86,10 +86,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Good morning... Thank you so much for offering us this discount...",
 			typewriter = {
 				speed = 0.05,
@@ -126,10 +126,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sure thing! I'll write down my feedback about every ingredient!",
 			typewriter = {
 				speed = 0.05,
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "With Akashi and Owari's recommendation, we decide to start with a visit to the strawberry orchard, where the berries are just ripe and in season.",
@@ -174,29 +174,29 @@ return {
 			}
 		},
 		{
-			actor = 501050,
-			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 501050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, we've arrived at the strawberry farm!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -207,10 +207,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wow, these strawberries look so succulent!",
 			typewriter = {
 				speed = 0.05,
@@ -218,8 +218,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "Lush, green leaves overlap, with bright-red fruits peeking out through the gaps, filling the air with their sweet aroma.",
@@ -232,10 +232,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's pick some strawberries!",
 			typewriter = {
 				speed = 0.05,
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "Lung Wu is unable to contain her enthusiasm any longer. Taking a bucket in one hand, and my hand in the other, she bounds over to the strawberry plants and starts harvesting them skillfully.",
@@ -254,27 +254,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_702",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_702",
 			say = "In no time at all, both of our baskets are filled to the brim with strawberries.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "She doesn't seem to have noticed, though, and keeps picking strawberries even as beads of sweat roll down her forehead.",
@@ -309,10 +309,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh? But we only just got here...",
 			typewriter = {
 				speed = 0.05,
@@ -323,10 +323,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, wow... Have we picked this many already?",
 			typewriter = {
 				speed = 0.05,
@@ -337,10 +337,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Alright, let's take a little break, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -351,10 +351,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll go wash a few for us to eat. Just give me a moment!",
 			typewriter = {
 				speed = 0.05,
@@ -375,27 +375,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_702",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_702",
 			say = "After washing the fresh strawberries, Lung Wu and I find a bench to sit on.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -406,10 +406,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm, I guess I'm indeed a bit tired. Thank you for being so thoughtful, Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -420,10 +420,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And, umm, I'm sorry for getting a bit carried away. When I start thinking about ingredients and recipes, I tend to lose sight of everything else...",
 			typewriter = {
 				speed = 0.05,
@@ -434,10 +434,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I kept thinking to myself, if we could share these delicious strawberries with everyone, they'd surely have big smiles on their faces...",
 			typewriter = {
 				speed = 0.05,
@@ -448,10 +448,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The more I was thinking about that, the more my hands kept moving on their own...",
 			typewriter = {
 				speed = 0.05,
@@ -472,8 +472,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "As she says that, Lung Wu holds a strawberry up to my lips with sparkles in her eyes.",
@@ -489,8 +489,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "I eat the strawberry in a single bite. Its sweet, slightly tart taste and unique aroma spread throughout my mouth.",
@@ -516,10 +516,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "See, Commander? You're smiling happily right now!",
 			typewriter = {
 				speed = 0.05,
@@ -530,10 +530,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's all the motivation I need to get back to picking more!",
 			typewriter = {
 				speed = 0.05,
@@ -541,27 +541,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_702",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_702",
 			say = "We have the strawberries we picked sent back to our place, and then set off for our next stop – the lake in the middle of Farmlandia.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

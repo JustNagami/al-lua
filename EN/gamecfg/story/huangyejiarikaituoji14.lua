@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_176",
+			bgm = "story-richang-5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We manage to reach town before the sandstorm can consume us.",
-			bgm = "story-richang-5",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "However, every door is locked, and every window is shuttered. Beneath the dark sky, it's impossible to find a hotel.",
@@ -44,10 +44,10 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "Commander",
+			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I might be better off asking a resident to shelter me for now.",
@@ -67,8 +67,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -120,8 +120,8 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "Sandstorm Spirit",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "???",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You, stranger... Come in.",
 			typewriter = {
@@ -130,28 +130,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-richang-4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The house is dark, its only source of illumination being the lamp in its owner's hand.",
-			bgm = "story-richang-4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -159,11 +159,11 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sandstorm Spirit",
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ahem... Know me as Bristol. Stranger, have you too been drawn by the allure of bounty?",
@@ -229,28 +229,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_500",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Many decades ago, in the town mine...",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -288,11 +288,11 @@ return {
 			}
 		},
 		{
-			actor = 607020,
 			side = 2,
 			bgName = "star_level_bg_500",
 			factiontag = "Hard-Working Miner",
 			dir = 1,
+			actor = 607020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "All we have to do is fill it with explosives, right? There... Done. I'm going to sleep now.",
@@ -377,12 +377,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_500",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "*BOOOOOOOOOOOM!*",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -428,8 +428,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "The overly packaged explosives cause a cave-in, catching the miners in the wreckage.",
@@ -439,11 +439,11 @@ return {
 			}
 		},
 		{
-			actor = 607020,
 			side = 2,
 			bgName = "star_level_bg_500",
 			factiontag = "Hard-Working Miner",
 			dir = 1,
+			actor = 607020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Aah. I curse you. A curse upon gold mines and hard work.",
@@ -498,11 +498,11 @@ return {
 			}
 		},
 		{
-			actor = 901110,
 			side = 2,
 			bgName = "star_level_bg_500",
 			factiontag = "Serious Miner",
 			dir = 1,
+			actor = 901110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Okay, is our scene done now? Yaaay, break time.",
@@ -512,30 +512,30 @@ return {
 			}
 		},
 		{
-			actor = 0,
+			factiontag = "Commander",
 			side = 2,
 			bgName = "bg_story_task",
-			factiontag = "Commander",
+			bgm = "story-richang-4",
+			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That's a pretty... random curse.",
-			bgm = "story-richang-4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -558,8 +558,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Bristol shows me to another part of the building.",
@@ -584,8 +584,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "The feeble light of the lamp barely illuminates the inside of a closet.",
@@ -595,11 +595,11 @@ return {
 			}
 		},
 		{
-			actor = 101170,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Cursed Bunbun",
 			dir = 1,
+			actor = 101170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I like this role...",
@@ -609,11 +609,11 @@ return {
 			}
 		},
 		{
-			actor = 101170,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Cursed Bunbun",
 			dir = 1,
+			actor = 101170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Zzzzz....",
@@ -636,11 +636,11 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sandstorm Spirit",
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "This sleeping bunny was once Laffey, niece of Mayor San Diego.",
@@ -665,11 +665,11 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sandstorm Spirit",
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ever since, the mayor has promised a bounty to anyone who can put the spirits of that mine to rest.",
@@ -692,8 +692,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "I ponder it for a moment. Bristol seems to mistake this for interest in the bounty.",
@@ -703,8 +703,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "After shooting a quick glance out the window, she pushes me out of her home.",
@@ -742,8 +742,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Ignoring my calls, Bristol slams the door shut in my face.",
@@ -753,8 +753,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "A harsh gust of wind blows, making it hard to keep my eyes open. Afterward, the sandstorm passes.",
@@ -764,8 +764,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "I look around again and find that the buildings have changed.",
@@ -788,8 +788,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "My horse absentmindedly chews on some hay in the stable behind the tavern.",
@@ -799,8 +799,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "(When did I stable you? I don't remember doing that.)",
@@ -810,8 +810,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "The lamp-wielding Bristol and mysterious sleeping rabbit are gone, too.",
@@ -821,8 +821,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Was that all just an illusion?",

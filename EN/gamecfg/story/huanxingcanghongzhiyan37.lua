@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_port_liwupu",
+			bgm = "theme-themagiciani",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Royal Islands – Liverpool Port",
-			bgm = "theme-themagiciani",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -59,29 +59,29 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "...Huh?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -89,27 +89,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_buleisite",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_port_buleisite",
 			say = "Iris Orthodoxy – Brest Port",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -143,29 +143,29 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "...Say what?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -173,27 +173,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_talantuo",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_port_talantuo",
 			say = "Sardegna – Taranto Port",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -227,29 +227,29 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "...Spoke too soon.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -270,27 +270,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_jier",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_port_jier",
 			say = "Iron Blood – Kiel Port",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -298,12 +298,12 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "bg_port_jier",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "Alright, Iron Blood this time!",
 			typewriter = {
 				speed = 0.05,
@@ -311,8 +311,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -321,29 +321,29 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "...Oh yeah, real funny this time. VERY funny!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -351,27 +351,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_shenbidebao",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_port_shenbidebao",
 			say = "Northern Parliament – St. Petersburg Port",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -379,12 +379,12 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "bg_port_shenbidebao",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "Good ol' Northern Parliament!",
 			typewriter = {
 				speed = 0.05,
@@ -392,8 +392,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -402,29 +402,29 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "Look at that! You're the exact freakin' same!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -432,27 +432,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_niuyue",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_port_niuyue",
 			say = "Eagle Union – NY City Port",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -460,12 +460,12 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "bg_port_niuyue",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "Eagle Uniooooooon!",
 			typewriter = {
 				speed = 0.05,
@@ -473,8 +473,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -483,29 +483,29 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "Bahahahaha! I can see it, right there! But I can't touch it!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -539,12 +539,12 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "Heyo, where did MY test site beta go?",
 			typewriter = {
 				speed = 0.05,
@@ -552,8 +552,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -562,12 +562,12 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "WHO WAS IT?!",
 			typewriter = {
 				speed = 0.05,
@@ -581,8 +581,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -591,13 +591,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actorScale = 1.2,
+			actor = 900322,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "WHO WAS IT?!",
 			typewriter = {
 				speed = 0.05,
@@ -605,8 +605,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -615,13 +615,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actorScale = 1.4,
+			actor = 900322,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "SHOW YOURSELF!!",
 			typewriter = {
 				speed = 0.05,
@@ -629,8 +629,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -639,13 +639,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actorScale = 1.6,
+			actor = 900322,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "GET YOUR ASS OVER HERE RIGHT NOW!!",
 			typewriter = {
 				speed = 0.05,
@@ -653,8 +653,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

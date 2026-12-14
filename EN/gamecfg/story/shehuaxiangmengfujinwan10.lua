@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"The Opulent! The Glamorous! Luxury Bay!\n\n<size=45>10 The Genie's Game</size>",
@@ -19,11 +19,11 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_661",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
+			bgName = "star_level_bg_661",
 			bgm = "story-richang-wavelight",
+			hideRecordIco = true,
 			actor = 403171,
 			nameColor = "#A9F548FF",
 			say = "At Prinz Moritz's invitation, I arrive at the rooftop pool in search of the legendary genie lamp.",
@@ -32,9 +32,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -77,10 +77,10 @@ return {
 			bgName = "star_level_bg_661",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 403171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Did you find the Lamp already?",
 			typewriter = {
 				speed = 0.05,
@@ -350,10 +350,10 @@ return {
 			bgName = "star_level_bg_661",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 403171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Then... how about this?",
 			typewriter = {
 				speed = 0.05,

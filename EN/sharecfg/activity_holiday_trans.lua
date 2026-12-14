@@ -23,8 +23,8 @@ pg.base.activity_holiday_trans = {}
 
 ;(function()
 	pg.base.activity_holiday_trans[1] = {
-		name = "Small \nLogistics \nFleet",
 		cost_task_id = 23727,
+		name = "Small \nLogistics \nFleet",
 		type = 1,
 		id = 1,
 		icon = "HolidayIcon/trans_1",
@@ -44,8 +44,8 @@ pg.base.activity_holiday_trans = {}
 		}
 	}
 	pg.base.activity_holiday_trans[2] = {
-		name = "Medium \nLogistics \nFleet",
 		cost_task_id = 23728,
+		name = "Medium \nLogistics \nFleet",
 		type = 1,
 		id = 2,
 		icon = "HolidayIcon/trans_2",
@@ -60,8 +60,8 @@ pg.base.activity_holiday_trans = {}
 		}
 	}
 	pg.base.activity_holiday_trans[3] = {
-		name = "Large \nLogistics \nFleet",
 		cost_task_id = 23729,
+		name = "Large \nLogistics \nFleet",
 		type = 1,
 		id = 3,
 		icon = "HolidayIcon/trans_3",
@@ -76,8 +76,8 @@ pg.base.activity_holiday_trans = {}
 		}
 	}
 	pg.base.activity_holiday_trans[4] = {
-		name = "Cruise \nShip \nFleet",
 		cost_task_id = 23730,
+		name = "Cruise \nShip \nFleet",
 		type = 2,
 		id = 4,
 		icon = "HolidayIcon/trans_4",

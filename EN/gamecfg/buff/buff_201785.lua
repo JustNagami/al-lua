@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026信标BOSS 布里斯托尔meta 提灯效果",
 	init_effect = "",
+	name = "2026信标BOSS 布里斯托尔meta 提灯效果",
+	time = 0,
 	stack = 1,
 	id = 201785,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRateExtra",
-				number = -0.2
+				number = -0.2,
+				attr = "dodgeRateExtra"
 			}
 		}
 	}

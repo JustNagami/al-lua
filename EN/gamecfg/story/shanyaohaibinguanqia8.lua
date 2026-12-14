@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_doav3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Yukino comes to Vacation Island via ferry, basking in the ocean breeze.",
+			bgName = "bg_doav3_1",
 			bgm = "doa-az-story-1",
+			say = "Yukino comes to Vacation Island via ferry, basking in the ocean breeze.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_doav3_1",
 			hidePaintObj = true,
 			say = "Upon disembarking at the pier, she's immediately captivated by the resort's bustling shopping district.",
@@ -38,28 +38,28 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_171",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whoa! The vacation isn't even in full swing, but the place is packed already!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -74,10 +74,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hehehe! Let's see what kind of stuff they've got here...",
 			typewriter = {
 				speed = 0.05,
@@ -88,10 +88,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... Huang Ch'ang's fortune telling, Ting An's restaurant, Hai Tien's bookshop, Marco Polo's museum...",
 			typewriter = {
 				speed = 0.05,
@@ -102,10 +102,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Fargo's delivery service, Owari's specialty shop, Shiranui's supplies, Kashino's milk stand...",
 			typewriter = {
 				speed = 0.05,
@@ -116,10 +116,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Umm... Akashi's fashion boutique, Akashi's clothing sales, Akashi's arcade, Akashi's select goods...",
 			typewriter = {
 				speed = 0.05,
@@ -130,10 +130,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do all of these places belong to Akashi?!",
 			typewriter = {
 				speed = 0.05,
@@ -157,10 +157,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And there's a big stage being built over there... Is it for a promo event, or something?",
 			typewriter = {
 				speed = 0.05,
@@ -171,10 +171,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whoa?! The plushies in that showcase are cute... I'd better go take a closer look!",
 			typewriter = {
 				speed = 0.05,
@@ -184,12 +184,12 @@ return {
 		{
 			expression = 4,
 			side = 0,
-			bgName = "star_level_bg_607",
-			actor = 10600150,
 			dir = 1,
-			actorName = "Yukino & Astoria",
 			hideOther = true,
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_607",
+			actor = 10600150,
+			actorName = "Yukino & Astoria",
 			hidePaintObj = true,
 			say = "Whoooa... This is stupid cute! Everyone, look! They have holiday-exclusive manjuu plushies!",
 			typewriter = {
@@ -200,8 +200,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 103080,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -209,17 +209,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -234,10 +234,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, hey there! My name's Yukino. Are these little babies called manjuu?",
 			typewriter = {
 				speed = 0.05,
@@ -300,10 +300,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The ones in the window were so cute, I just can't! So this stuff is limited-edition, eh?",
 			typewriter = {
 				speed = 0.05,
@@ -340,10 +340,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Maybe I'll cop one, too. Hehehe!",
 			typewriter = {
 				speed = 0.05,
@@ -353,28 +353,28 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_607",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Speaking of, I think I saw a bunch of those manjuus running around on the way here...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -385,10 +385,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Are they real-life animals?",
 			typewriter = {
 				speed = 0.05,
@@ -412,10 +412,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh?! Those fluffy little babies are robots?! That's awesome!",
 			typewriter = {
 				speed = 0.05,
@@ -439,10 +439,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103240,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hi there, Yukino. I'm Bremerton, and this here is Baltimore.",
 			typewriter = {
 				speed = 0.05,
@@ -453,10 +453,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yo! All of us were just buying some limited holiday manjuu plushies together.",
 			typewriter = {
 				speed = 0.05,
@@ -477,8 +477,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_607",
 			hidePaintObj = true,
 			say = "Bremerton takes a green-haired doll out of her shopping bag and shows it off.",
@@ -491,10 +491,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A green-haired cat... Wait, is this Akashi?",
 			typewriter = {
 				speed = 0.05,
@@ -505,10 +505,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103240,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Correct!",
 			typewriter = {
 				speed = 0.05,
@@ -519,10 +519,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's sooo cute! Huh? Wait... Does that mean she's turning herself into marketable plushies?",
 			typewriter = {
 				speed = 0.05,
@@ -546,10 +546,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's not just people who like her that buy her. People who hate her and want to vent their frustrations buy them, too!",
 			typewriter = {
 				speed = 0.05,
@@ -560,10 +560,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She's a business genius!",
 			typewriter = {
 				speed = 0.05,
@@ -574,10 +574,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103240,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah... But this new design is so cute, I think I'm gonna buy one myself!",
 			typewriter = {
 				speed = 0.05,
@@ -588,10 +588,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then I will, too!",
 			typewriter = {
 				speed = 0.05,
@@ -602,10 +602,10 @@ return {
 			portrait = 103080,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
+			actorName = "Astoria",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Astoria",
+			hidePaintObj = true,
 			say = "Everyone, look! There are muscular Meowfficer plushies on this shelf over here!",
 			typewriter = {
 				speed = 0.05,
@@ -616,10 +616,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Muscular Meowfficers...? I wanna see!",
 			typewriter = {
 				speed = 0.05,
@@ -627,8 +627,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_607",
 			hidePaintObj = true,
 			say = "The gang continues looking at merch and chatting together, gradually growing closer in the process.",
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_607",
 			hidePaintObj = true,
 			say = "By the time they've finished shopping, they naturally agree that they're the perfect match for a team.",

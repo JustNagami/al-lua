@@ -151,9 +151,9 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "弹幕",
 	time = 2,
+	name = "弹幕",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

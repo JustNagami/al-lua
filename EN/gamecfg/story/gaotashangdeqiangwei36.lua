@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -15,29 +15,29 @@ return {
 			}
 		},
 		{
-			actor = 900490,
-			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "Are you satisfied now?",
+			side = 2,
 			bgm = "theme-themagiciani",
+			actor = 900490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Are you satisfied now?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -74,10 +74,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "82 points. Not bad.",
 			typewriter = {
 				speed = 0.05,
@@ -114,10 +114,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It does not. What should your experiments have to do with me?",
 			typewriter = {
 				speed = 0.05,
@@ -128,10 +128,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Especially not the transboundary experiment.",
 			typewriter = {
 				speed = 0.05,
@@ -142,10 +142,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You already know my feelings about that.",
 			typewriter = {
 				speed = 0.05,
@@ -169,10 +169,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, it's her \"interpretation,\" hmm? Pretty words, if meaningless.",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Strange how the Tower has no records of that.",
 			typewriter = {
 				speed = 0.05,
@@ -236,10 +236,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait... Something is off. Now isn't the time for chit-chat.",
 			typewriter = {
 				speed = 0.05,
@@ -249,8 +249,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_port_chongdong",
 			dir = 1,
+			bgName = "bg_port_chongdong",
 			bgm = "theme-thetowerxvi",
 			actor = 900356,
 			nameColor = "#A9F548FF",
@@ -261,17 +261,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -308,10 +308,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll leave space for you to place your special classroom. Rest assured that nobody will monitor it, save for myself.",
 			typewriter = {
 				speed = 0.05,
@@ -335,10 +335,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And whose fault is that? Not mine. Quarrel with whoever's troubling you, not me.",
 			typewriter = {
 				speed = 0.05,
@@ -374,10 +374,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I think not. I like my little pets more.",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mmm.",
 			typewriter = {
 				speed = 0.05,
@@ -441,10 +441,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But don't we agree that we both like a good show?",
 			typewriter = {
 				speed = 0.05,
@@ -480,10 +480,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Home security, pet-rearing, soap operas–",
 			typewriter = {
 				speed = 0.05,
@@ -507,10 +507,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She never could take a joke.",
 			typewriter = {
 				speed = 0.05,
@@ -527,10 +527,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I won't take part in the experiment, but I never said I wouldn't enjoy the show. Silly.",
 			typewriter = {
 				speed = 0.05,
@@ -541,10 +541,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now I have two to watch.",
 			typewriter = {
 				speed = 0.05,
@@ -555,10 +555,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's a wonder that nobody noticed this little birdie flying in...",
 			typewriter = {
 				speed = 0.05,
@@ -569,10 +569,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee. Don't worry, I'll never tell.",
 			typewriter = {
 				speed = 0.05,
@@ -583,10 +583,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Make sure you entertain me, now.",
 			typewriter = {
 				speed = 0.05,

@@ -1,9 +1,9 @@
 local var_0_0 = class("WSMapTransform", import(".WSMapObject"))
 
 var_0_0.Fields = {
-	transform = "userdata",
+	modelOrder = "number",
 	isMoving = "boolean",
-	modelOrder = "number"
+	transform = "userdata"
 }
 
 function var_0_0.Dispose(arg_1_0)

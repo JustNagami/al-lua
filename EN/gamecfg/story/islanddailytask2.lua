@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK2",
 	mode = 10,
+	id = "ISLANDDAILYTASK2",
 	map = {
 		{
 			100600,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "Oh, Commander! Perfect timing!",
 			animation = "nod",
 			characterId = 100600,
 			subName = "Manager of the Mine",
-			say = "Oh, Commander! Perfect timing!",
 			face2Face = {
 				{
 					0,
@@ -35,18 +35,18 @@ return {
 			}
 		},
 		{
+			say = "Let's see... Yep, that'll do! Appreciate it!",
 			subName = "Manager of the Mine",
 			characterId = 100600,
-			say = "Let's see... Yep, that'll do! Appreciate it!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "This'll let us take on mine-related commissions!",
 			subName = "Manager of the Mine",
 			characterId = 100600,
-			say = "This'll let us take on mine-related commissions!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

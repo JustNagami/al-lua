@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_157",
+			bgm = "story-dailyfuture-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The atmosphere inside Yunxiang Sanwei is graceful and refined, and its food is exceptional.",
-			bgm = "story-dailyfuture-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -19,8 +19,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "As the flavors unravel on my tongue, I feel that I've closed the distance to this world by another step.",
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "Lexington is also thoroughly relaxed. She looked more like how I remembered her.",
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "This city, with its foreign yet familiar vibe and its people... It feels fantastical like a dream, and a sense that none of this is real hangs over it.",
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "And yet, all the information my body has taken in – from the things my eyes have seen, to the stuff my ears have heard – they speak of veritable truth.",
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "This intense clash between reality and unreality has left me dumbfounded.",
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "It's a sensation akin to being inside an overexposed photograph...",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "It's like it's not the world that there's something wrong with – it's me, trying to interpret it.",
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "As I soak in these outlandish thoughts, time ticks away slowly.",
@@ -116,27 +116,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_157",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_157",
 			say = "Lexington and I finish our meal, and we get down to the next order of business.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "Since we've decided to stay here for a while to investigate, we need a place to call our base.",
@@ -171,10 +171,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Shall we go there first and check it out?",
 			typewriter = {
 				speed = 0.05,
@@ -182,27 +182,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_ny_future",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_port_ny_future",
 			say = "We get in a taxi. Through the windows, I continue carefully observing the scenery of this futuristic city.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "I keep my eyes peeled throughout the journey, looking for anything out of place.",
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "For instance, pedestrians moving unnaturally, buildings that look hazy, inconsistencies in regional changes, or invisible walls you cannot pass through.",
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "Whether it's the Sea of Stars or the Tower running this simulation, my prior experience shows that you'll find uncanny things hiding in the details if you look closely enough.",
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "This time, however, I couldn't find a single thing that looked wrong.",
@@ -293,27 +293,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_ny_future",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_port_ny_future",
 			say = "With several theories in my mind, Lexington and I arrive at the building where she should be living.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -337,10 +337,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sigh*... I suppose I should've known the finer details of this world wouldn't be like I remember.",
 			typewriter = {
 				speed = 0.05,
@@ -351,10 +351,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course the apartment I should own isn't the same...",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We don't need to. Just give me a minute.",
 			typewriter = {
 				speed = 0.05,
@@ -389,8 +389,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "She takes out the tablet she bought on our way here and starts tapping and swiping on it swiftly.",
@@ -403,10 +403,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It IS there! I still have all the money I used to buy the apartment.",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In fact... I have MORE than I did then!",
 			typewriter = {
 				speed = 0.05,
@@ -428,8 +428,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -441,10 +441,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Lucky us! I'll purchase it right now.",
 			typewriter = {
 				speed = 0.05,
@@ -455,10 +455,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There! Our little problem is solved.",
 			typewriter = {
 				speed = 0.05,
@@ -466,8 +466,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "With a cheerful electronic sound, the door to the luxurious apartment in front of us opens.",
@@ -493,10 +493,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I bought the apartment, silly! It's much more comfortable to stay in your own home than in a hotel room.",
 			typewriter = {
 				speed = 0.05,
@@ -504,8 +504,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "She just bought a luxury apartment in under a minute, a fact that both impresses me and gives me a new image of this futuristic city.",
@@ -518,10 +518,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well? Shall we go in?",
 			typewriter = {
 				speed = 0.05,
@@ -529,27 +529,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_134",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_134",
 			say = "The instant I touch the door, I seize yet another spark of light from within the rushing currents.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -557,28 +557,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_146",
+			bgm = "story-date-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Inside a room in a warm apartment, a lively party is taking place.",
-			bgm = "story-date-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -602,10 +602,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Congratulations, Lexington!",
 			typewriter = {
 				speed = 0.05,
@@ -616,10 +616,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Y'know, you buying this apartment represents a huge legal breakthrough for shipgirls owning real estate!",
 			typewriter = {
 				speed = 0.05,
@@ -643,10 +643,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course, I couldn't have done it without all of you supporting me!",
 			typewriter = {
 				speed = 0.05,
@@ -657,10 +657,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, believe me, we're just getting started here.",
 			typewriter = {
 				speed = 0.05,
@@ -671,10 +671,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We live in a period of rapid change, and our future is only gonna get better from here!",
 			typewriter = {
 				speed = 0.05,
@@ -685,26 +685,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(That must've been... from when Lexington first moved in.)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -741,10 +741,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hm? Something the matter, Commander?",
 			typewriter = {
 				speed = 0.05,
@@ -768,10 +768,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh! Really?! Then take it nice and slow. I can stay right here, if you want.",
 			typewriter = {
 				speed = 0.05,
@@ -782,10 +782,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Who knows – maybe another memory will come back to you?",
 			typewriter = {
 				speed = 0.05,
@@ -793,8 +793,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "She simply stands next to me, doing nothing but staring ahead.",
@@ -820,10 +820,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, alright.",
 			typewriter = {
 				speed = 0.05,

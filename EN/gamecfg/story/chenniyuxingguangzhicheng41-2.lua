@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "beverly_short_inst",
+			soundeffect = "event:/ui/dalei",
 			side = 2,
 			bgName = "star_level_bg_491",
+			bgm = "beverly_short_inst",
 			nameColor = "#A9F548FF",
 			shakeTime = 2,
 			say = "RUMBLE...",
-			soundeffect = "event:/ui/dalei",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -25,9 +25,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
+			side = 2,
 			say = "High in the sky, a blue storm appeared. Within it, one could faintly see a courtyard.",
 			typewriter = {
 				speed = 0.05,
@@ -44,8 +44,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_491",
-			actor = 9707080,
 			dir = 1,
+			actor = 9707080,
 			nameColor = "#C3ABFF",
 			say = "Do not... lay a finger on the Commander!",
 			typewriter = {
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			say = "A blue figure clad in thunder instantly shatters Richard's hovering figure.",
 			typewriter = {
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			say = "However, she appears again moments later in the fog.",
 			typewriter = {
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			say = "Yorktown turns to ash, but she materializes anew in a bolt of lightning.",
 			typewriter = {
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			say = "As if in response to Richard's attack, lightning strikes and shatters her again.",
 			typewriter = {

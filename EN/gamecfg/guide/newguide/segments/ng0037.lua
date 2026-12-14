@@ -22,8 +22,8 @@ return {
 			style = {
 				text = "Go to the Event",
 				mode = 1,
-				posY = 204.69,
 				dir = -1,
+				posY = 204.69,
 				posX = -329.7
 			}
 		},
@@ -32,8 +32,8 @@ return {
 			style = {
 				text = "Clear event missions and earn points to exchange for a variety of great rewards.",
 				mode = 1,
-				posY = -102.33,
 				dir = -1,
+				posY = -102.33,
 				posX = -29.1
 			}
 		}

@@ -102,19 +102,19 @@ pg.base.activity_ryza_item = {}
 
 ;(function()
 	pg.base.activity_ryza_item[1] = {
-		rarity = 4,
+		icon = "ryza_item_1",
 		display = "An improved Fishing Rod. Fish will no longer flee from it, and some will even be more attracted to it than usual.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 6,
 		version = 1,
-		is_show = 1,
-		prop_level = 1,
-		name = "Divine Fishing Rod",
 		base_circle = "",
 		got_voice = "",
 		id = 1,
-		icon = "ryza_item_1",
+		prop_level = 1,
+		name = "Divine Fishing Rod",
 		normal_circle = "",
 		prop = {
 			2,
@@ -126,19 +126,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[2] = {
-		rarity = 4,
+		icon = "ryza_item_2",
 		display = "A stronger version of the Bomb Rod. The jewel at the tip is blue now, and it can destroy rocks and crystals more easily.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 6,
 		version = 1,
-		is_show = 1,
-		prop_level = 1,
-		name = "Blue Bomb Rod",
 		base_circle = "",
 		got_voice = "",
 		id = 2,
-		icon = "ryza_item_2",
+		prop_level = 1,
+		name = "Blue Bomb Rod",
 		normal_circle = "",
 		prop = {
 			2
@@ -149,19 +149,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[3] = {
-		rarity = 4,
+		icon = "ryza_item_3",
 		display = "An improved tool for splitting firewood and cutting down trees for lumber. It's been modified for better balance and sharpness, making gathering easier than ever.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 6,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Golden Axe",
 		base_circle = "",
 		got_voice = "",
 		id = 3,
-		icon = "ryza_item_3",
+		prop_level = 2,
+		name = "Golden Axe",
 		normal_circle = "",
 		prop = {
 			3,
@@ -173,19 +173,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[4] = {
-		rarity = 4,
+		icon = "ryza_item_4",
 		display = "An improved tool for gathering grass and flowers. It's been modified to make gathering easier, and reaps everything as quietly and lightly as the wind.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 6,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Silent Sickle",
 		base_circle = "",
 		got_voice = "",
 		id = 4,
-		icon = "ryza_item_4",
+		prop_level = 2,
+		name = "Silent Sickle",
 		normal_circle = "",
 		prop = {
 			2,
@@ -197,19 +197,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[5] = {
-		rarity = 4,
+		icon = "ryza_item_5",
 		display = "A mechanical arm made by the Sirens. It has a crushing grip strength and an extremely powerful mining laser. It might be useful for gathering alchemy materials.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 6,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Laser Cutter",
 		base_circle = "",
 		got_voice = "",
 		id = 5,
-		icon = "ryza_item_5",
+		prop_level = 2,
+		name = "Laser Cutter",
 		normal_circle = "",
 		prop = {
 			1,
@@ -223,17 +223,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[6] = {
-		rarity = 2,
+		icon = "ryza_item_6",
 		display = "A shellfish commonly found near beaches. Roast it over an open flame and dig in for a delicious meal.",
 		prop_type = 0,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 6,
 		prop_level = 1,
 		name = "Pourpremoule",
-		id = 6,
-		icon = "ryza_item_6",
 		prop = {
 			2
 		},
@@ -269,17 +269,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[7] = {
-		rarity = 3,
+		icon = "ryza_item_7",
 		display = "A freshwater fish found in rivers and lakes. It is a common sight on the dinner table.",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 7,
 		prop_level = 2,
 		name = "Sardine",
-		id = 7,
-		icon = "ryza_item_7",
 		prop = {
 			2
 		},
@@ -315,17 +315,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[8] = {
-		rarity = 4,
+		icon = "ryza_item_8",
 		display = "The lord of all fish that live in lakes.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 8,
 		prop_level = 3,
 		name = "Lake Master",
-		id = 8,
-		icon = "ryza_item_8",
 		prop = {
 			2
 		},
@@ -366,18 +366,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[9] = {
-		rarity = 2,
+		icon = "ryza_item_9",
 		display = "A collection of transparent stone fragments. It includes a variety of materials, including rare and expensive jewels.",
 		prop_type = 0,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
-		prop_level = 1,
-		name = "Small Crystals",
 		base_circle = "",
 		id = 9,
-		icon = "ryza_item_9",
+		prop_level = 1,
+		name = "Small Crystals",
 		prop = {
 			1
 		},
@@ -411,17 +411,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[10] = {
-		rarity = 3,
+		icon = "ryza_item_10",
 		display = "Sand that can be collected by pulverizing rocks. It smells like a volatile gas and burns up when lit.",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 10,
 		prop_level = 2,
 		name = "Burning Sand",
-		id = 10,
-		icon = "ryza_item_10",
 		prop = {
 			1
 		},
@@ -457,17 +457,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[11] = {
-		rarity = 4,
+		icon = "ryza_item_11",
 		display = "Crushed lava ore in a powdered form. Even as a powder, it's still magma and may suddenly combust if left unattended. It will be a disaster if you let it get scattered by the wind.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 11,
 		prop_level = 3,
 		name = "Magma Powder",
-		id = 11,
-		icon = "ryza_item_11",
 		prop = {
 			1
 		},
@@ -503,18 +503,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[12] = {
-		rarity = 2,
+		icon = "ryza_item_12",
 		display = "A common weed that grows absolutely everywhere. It has no distinct features, which is why it doesn't have a proper name. At the same time, it's also a staple ingredient in a large number of alchemy recipes.",
 		prop_type = 0,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
-		prop_level = 1,
-		name = "Nameless Grass",
 		base_circle = "",
 		id = 12,
-		icon = "ryza_item_12",
+		prop_level = 1,
+		name = "Nameless Grass",
 		prop = {
 			4
 		},
@@ -543,17 +543,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[13] = {
-		rarity = 3,
+		icon = "ryza_item_13",
 		display = "A plant with leaves that resemble a bird's wings. They are very light and are easily carried around by the wind.",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 13,
 		prop_level = 2,
 		name = "Wing Plant",
-		id = 13,
-		icon = "ryza_item_13",
 		prop = {
 			4
 		},
@@ -589,17 +589,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[14] = {
-		rarity = 4,
+		icon = "ryza_item_14",
 		display = "This type of Taun is distinct from regular Tauns due to its reddish-black coloration, which comes from the fact that it only grows in soil rich in iron. It is very flammable, even when it hasn't been dried.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 14,
 		prop_level = 3,
 		name = "Blood Taun",
-		id = 14,
-		icon = "ryza_item_14",
 		prop = {
 			4
 		},
@@ -640,18 +640,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[15] = {
-		rarity = 2,
+		icon = "ryza_item_15",
 		display = "A seemingly normal ore that hides the power of lightning. It's most often found at high areas where thunderstorms are common. Some believe the ore was transformed after being struck by lightning.",
 		prop_type = 0,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
-		prop_level = 1,
-		name = "Lightning Ore",
 		base_circle = "",
 		id = 15,
-		icon = "ryza_item_15",
+		prop_level = 1,
+		name = "Lightning Ore",
 		prop = {
 			3
 		},
@@ -680,17 +680,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[16] = {
-		rarity = 3,
+		icon = "ryza_item_16",
 		display = "A fragment of a gigantic meteor. They always come in pairs, and are connected no matter how far they are from each other. Some say you can use them to teleport... maybe.",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 16,
 		prop_level = 2,
 		name = "Star Fragment",
-		id = 16,
-		icon = "ryza_item_16",
 		prop = {
 			3
 		},
@@ -731,17 +731,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[17] = {
-		rarity = 4,
+		icon = "ryza_item_17",
 		display = "A rainbow-colored ore that glows from within. Despite its appearance, it's actually one of the hardest known ores. In fact, it's nearly impossible to process using conventional means.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 17,
 		prop_level = 3,
 		name = "Septrin",
-		id = 17,
-		icon = "ryza_item_17",
 		prop = {
 			3
 		},
@@ -777,17 +777,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[18] = {
-		rarity = 2,
+		icon = "ryza_item_18",
 		display = "A strange crystal ore collected from the Central Foundation. It's durable, contains energy from all elements, and might serve as a good alchemy material.",
 		prop_type = 0,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 4,
 		version = 1,
-		is_show = 1,
+		id = 18,
 		prop_level = 1,
 		name = "Strange Crystal Ore",
-		id = 18,
-		icon = "ryza_item_18",
 		prop = {
 			1,
 			2,
@@ -841,17 +841,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[19] = {
-		rarity = 3,
+		icon = "ryza_item_19",
 		display = "An armor plate salvaged from a wreck in the Central Foundation. Its hard, splendid white surface appears to have been tempered using all elements. It may be useful as a potent alchemy material.",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 4,
 		version = 1,
-		is_show = 1,
+		id = 19,
 		prop_level = 2,
 		name = "Strange Armor Plate",
-		id = 19,
-		icon = "ryza_item_19",
 		prop = {
 			1,
 			2,
@@ -905,17 +905,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[20] = {
-		rarity = 4,
+		icon = "ryza_item_20",
 		display = "A core that powered the guardian of the ancient ruins. Even after being taken out of the guardian, it continues releasing energy, seemingly never running out.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 4,
 		version = 1,
-		is_show = 1,
+		id = 20,
 		prop_level = 3,
 		name = "Strange Energy Core",
-		id = 20,
-		icon = "ryza_item_20",
 		prop = {
 			1,
 			2,
@@ -969,19 +969,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[21] = {
-		rarity = 2,
+		icon = "ryza_item_21",
 		display = "A small bottle containing elemental power. It has an affinity with all elements, which is useful but also makes it difficult to work with.",
 		prop_type = 0,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 1,
-		is_show = 1,
-		prop_level = 1,
-		name = "Spirit Bottle",
 		base_circle = "",
 		got_voice = "",
 		id = 21,
-		icon = "ryza_item_21",
+		prop_level = 1,
+		name = "Spirit Bottle",
 		prop = {
 			1,
 			2,
@@ -1001,19 +1001,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[22] = {
-		rarity = 3,
+		icon = "ryza_item_22",
 		display = "A common alchemic compound. A red liquid with fire affinity.",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Red Neutralizer",
 		base_circle = "",
 		got_voice = "",
 		id = 22,
-		icon = "ryza_item_22",
+		prop_level = 2,
+		name = "Red Neutralizer",
 		prop = {
 			1
 		},
@@ -1030,19 +1030,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[23] = {
-		rarity = 3,
+		icon = "ryza_item_23",
 		display = "A common alchemic compound. A blue liquid with ice affinity.",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Blue Neutralizer",
 		base_circle = "",
 		got_voice = "",
 		id = 23,
-		icon = "ryza_item_23",
+		prop_level = 2,
+		name = "Blue Neutralizer",
 		prop = {
 			2
 		},
@@ -1059,19 +1059,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[24] = {
-		rarity = 3,
+		icon = "ryza_item_25",
 		display = "A common alchemic compound. A yellow liquid with lightning affinity.",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Yellow Neutralizer",
 		base_circle = "",
 		got_voice = "",
 		id = 24,
-		icon = "ryza_item_25",
+		prop_level = 2,
+		name = "Yellow Neutralizer",
 		prop = {
 			3
 		},
@@ -1088,19 +1088,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[25] = {
-		rarity = 3,
+		icon = "ryza_item_24",
 		display = "A common alchemic compound. A green liquid with wind affinity.",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Green Neutralizer",
 		base_circle = "",
 		got_voice = "",
 		id = 25,
-		icon = "ryza_item_24",
+		prop_level = 2,
+		name = "Green Neutralizer",
 		prop = {
 			4
 		},
@@ -1117,19 +1117,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[26] = {
-		rarity = 4,
+		icon = "ryza_item_26",
 		display = "An advanced material created from the four Elemental Cores. Since it has high affinity with all elements, it's extremely useful in alchemy.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "Crystal Element",
 		base_circle = "",
 		got_voice = "",
 		id = 26,
-		icon = "ryza_item_26",
+		prop_level = 3,
+		name = "Crystal Element",
 		prop = {
 			1,
 			2,
@@ -1149,19 +1149,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[27] = {
-		rarity = 4,
+		icon = "ryza_item_27",
 		display = "A key that's symbolic of the Underworld Grove. Its handle is embellished with a light-pink topaz, evoking the image of a once lush forest when holding it.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Underworld Grove Key",
 		base_circle = "",
 		got_voice = "",
 		id = 27,
-		icon = "ryza_item_27",
+		prop_level = 2,
+		name = "Underworld Grove Key",
 		normal_circle = "",
 		prop = {
 			3
@@ -1172,19 +1172,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[28] = {
-		rarity = 4,
+		icon = "ryza_item_28",
 		display = "A key that's symbolic of the Land of Beginnings. Its handle is embellished with a flawless diamond that's as etermally pure as the hearts of those who seek out adventure.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Land of Beginnings Key",
 		base_circle = "",
 		got_voice = "",
 		id = 28,
-		icon = "ryza_item_28",
+		prop_level = 2,
+		name = "Land of Beginnings Key",
 		normal_circle = "",
 		prop = {
 			4
@@ -1195,19 +1195,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[29] = {
-		rarity = 4,
+		icon = "ryza_item_29",
 		display = "A key that's symbolic of the Desolate Capital. Its handle is embellished with a turquoise emerald, reminding you that the true reward of an adventure is not gold and silver, but rather the journey itself.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Desolate Capital Key",
 		base_circle = "",
 		got_voice = "",
 		id = 29,
-		icon = "ryza_item_29",
+		prop_level = 2,
+		name = "Desolate Capital Key",
 		normal_circle = "",
 		prop = {
 			2
@@ -1218,19 +1218,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[30] = {
-		rarity = 4,
+		icon = "ryza_item_30",
 		display = "A key that's symbolic of the Castle of Strife. Its handle is embellished with a dazzling ruby, making you wonder if the long-buried brutal truth has forever been lost to the sands of time.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Castle of Strife Key",
 		base_circle = "",
 		got_voice = "",
 		id = 30,
-		icon = "ryza_item_30",
+		prop_level = 2,
+		name = "Castle of Strife Key",
 		normal_circle = "",
 		prop = {
 			1
@@ -1241,19 +1241,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[31] = {
-		rarity = 5,
+		icon = "ryza_item_31",
 		display = "An item resembling a keycard, made from combining the other four keys. It should slot into the device by the barrier's door at the Central Foundation.",
 		prop_type = 0,
+		rarity = 5,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "Central Foundation Key",
 		base_circle = "",
 		got_voice = "",
 		id = 31,
-		icon = "ryza_item_31",
+		prop_level = 3,
+		name = "Central Foundation Key",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1267,19 +1267,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[32] = {
-		rarity = 4,
+		icon = "ryza_item_32",
 		display = "Obtained by gathering 10,000 Crystal Clusters. This item is required to make the Ruins Explorer Sculpture.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "Crystal Cluster Badge",
 		base_circle = "",
 		got_voice = "",
 		id = 32,
-		icon = "ryza_item_32",
+		prop_level = 3,
+		name = "Crystal Cluster Badge",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1291,19 +1291,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[33] = {
-		rarity = 4,
+		icon = "ryza_item_33",
 		display = "Obtained by playing Operation Hot Spring for seven days. This item is required to make the Ruins Explorer Sculpture.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "Operation Hot Spring Badge",
 		base_circle = "",
 		got_voice = "",
 		id = 33,
-		icon = "ryza_item_33",
+		prop_level = 3,
+		name = "Operation Hot Spring Badge",
 		normal_circle = "",
 		prop = {
 			2,
@@ -1315,18 +1315,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[34] = {
-		rarity = 4,
+		icon = "300001",
 		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: increases the FP, AVI, and TRP of your ships.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "Offense Boost Core",
 		base_circle = "",
 		got_voice = "",
 		id = 34,
-		icon = "300001",
+		prop_level = 2,
+		name = "Offense Boost Core",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1345,18 +1345,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[35] = {
-		rarity = 4,
+		icon = "300011",
 		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: reduces the DMG taken by your ships.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "Defense Boost Core",
 		base_circle = "",
 		got_voice = "",
 		id = 35,
-		icon = "300011",
+		prop_level = 2,
+		name = "Defense Boost Core",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1375,18 +1375,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[36] = {
-		rarity = 4,
+		icon = "300021",
 		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: in combat, your ships slowly restore HP over time.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "Regeneration Core",
 		base_circle = "",
 		got_voice = "",
 		id = 36,
-		icon = "300021",
+		prop_level = 2,
+		name = "Regeneration Core",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1405,18 +1405,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[37] = {
-		rarity = 4,
+		icon = "300031",
 		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: once per battle, when one of your ship's HP falls beneath 20.0%, she will regain a portion of her HP.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "Damage Control Core",
 		base_circle = "",
 		got_voice = "",
 		id = 37,
-		icon = "300031",
+		prop_level = 2,
+		name = "Damage Control Core",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1435,18 +1435,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[38] = {
-		rarity = 4,
+		icon = "300041",
 		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: your fleets will receive supporting barrages during combat that Burn enemies hit.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "Covering Fire Core",
 		base_circle = "",
 		got_voice = "",
 		id = 38,
-		icon = "300041",
+		prop_level = 2,
+		name = "Covering Fire Core",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1465,18 +1465,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[39] = {
-		rarity = 4,
+		icon = "300051",
 		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: your fleets will receive supporting barrages during combat that will temporarily increase the DMG taken by enemies hit.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "Anti-Armor Volley Core",
 		base_circle = "",
 		got_voice = "",
 		id = 39,
-		icon = "300051",
+		prop_level = 2,
+		name = "Anti-Armor Volley Core",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1495,18 +1495,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[40] = {
-		rarity = 4,
+		icon = "300061",
 		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: your fleets will receive additional EXP from sorties.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "Experience Boost Core",
 		base_circle = "",
 		got_voice = "",
 		id = 40,
-		icon = "300061",
+		prop_level = 2,
+		name = "Experience Boost Core",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1525,18 +1525,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[41] = {
-		rarity = 4,
+		icon = "300071",
 		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: your fleets will gain additional Affinity from sorties.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "Affinity Boost Core",
 		base_circle = "",
 		got_voice = "",
 		id = 41,
-		icon = "300071",
+		prop_level = 2,
+		name = "Affinity Boost Core",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1553,18 +1553,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[42] = {
-		rarity = 4,
+		icon = "ryza_item_42",
 		display = "A core component of Augment Module - Sparkling Reverie. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "Sparkling Reverie Module",
 		got_voice = "",
 		id = 42,
-		icon = "ryza_item_42",
+		prop_level = 3,
+		name = "Sparkling Reverie Module",
 		normal_circle = "",
 		prop = {
 			2,
@@ -1583,18 +1583,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[43] = {
-		rarity = 4,
+		icon = "ryza_item_43",
 		display = "A core component of Augment Module - Astrumnox. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "Astrumnox Module",
 		got_voice = "",
 		id = 43,
-		icon = "ryza_item_43",
+		prop_level = 3,
+		name = "Astrumnox Module",
 		normal_circle = "",
 		prop = {
 			2,
@@ -1613,18 +1613,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[44] = {
-		rarity = 4,
+		icon = "ryza_item_44",
 		display = "A core component of Augment Module - Grand Floracion. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "Grand Floracion Module",
 		got_voice = "",
 		id = 44,
-		icon = "ryza_item_44",
+		prop_level = 3,
+		name = "Grand Floracion Module",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1643,18 +1643,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[45] = {
-		rarity = 4,
+		icon = "ryza_item_45",
 		display = "A core component of Augment Module - Edel Schwert. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "Edel Schwert Module",
 		got_voice = "",
 		id = 45,
-		icon = "ryza_item_45",
+		prop_level = 3,
+		name = "Edel Schwert Module",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1673,18 +1673,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[46] = {
-		rarity = 4,
+		icon = "ryza_item_46",
 		display = "A core component of Augment Module - Elder Lily. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Elder Lily Module",
 		got_voice = "",
 		id = 46,
-		icon = "ryza_item_46",
+		prop_level = 2,
+		name = "Elder Lily Module",
 		normal_circle = "",
 		prop = {
 			2,
@@ -1703,18 +1703,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[47] = {
-		rarity = 4,
+		icon = "ryza_item_47",
 		display = "A core component of Augment Module - Oren Herald. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "Oren Herald Module",
 		got_voice = "",
 		id = 47,
-		icon = "ryza_item_47",
+		prop_level = 3,
+		name = "Oren Herald Module",
 		normal_circle = "",
 		prop = {
 			2,
@@ -1733,18 +1733,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[48] = {
-		rarity = 4,
+		icon = "ryza_item_48",
 		display = "A core component of Auxiliary Gear - Grand Bomb. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "Grand Bomb Module",
 		got_voice = "",
 		id = 48,
-		icon = "ryza_item_48",
+		prop_level = 3,
+		name = "Grand Bomb Module",
 		normal_circle = "",
 		prop = {
 			1
@@ -1762,18 +1762,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[49] = {
-		rarity = 4,
+		icon = "ryza_item_49",
 		display = "A core component of Auxiliary Gear - Crystal Ice Bomb. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "Crystal Ice Bomb Module",
 		got_voice = "",
 		id = 49,
-		icon = "ryza_item_49",
+		prop_level = 3,
+		name = "Crystal Ice Bomb Module",
 		normal_circle = "",
 		prop = {
 			2
@@ -1791,18 +1791,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[50] = {
-		rarity = 4,
+		icon = "ryza_item_50",
 		display = "A core component of Auxiliary Gear - Laute Plajig. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "Laute Plajig Module",
 		got_voice = "",
 		id = 50,
-		icon = "ryza_item_50",
+		prop_level = 3,
+		name = "Laute Plajig Module",
 		normal_circle = "",
 		prop = {
 			3
@@ -1820,18 +1820,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[51] = {
-		rarity = 4,
+		icon = "ryza_item_51",
 		display = "A core component of Auxiliary Gear - Wirbel Luft. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "Wirbel Luft Module",
 		got_voice = "",
 		id = 51,
-		icon = "ryza_item_51",
+		prop_level = 3,
+		name = "Wirbel Luft Module",
 		normal_circle = "",
 		prop = {
 			4
@@ -1849,18 +1849,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[52] = {
-		rarity = 4,
+		icon = "ryza_item_52",
 		display = "A core component of Auxiliary Gear - Genesis Hammer. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Genesis Hammer Module",
 		got_voice = "",
 		id = 52,
-		icon = "ryza_item_52",
+		prop_level = 2,
+		name = "Genesis Hammer Module",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1879,18 +1879,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[53] = {
-		rarity = 4,
+		icon = "ryza_item_53",
 		display = "A core component of Auxiliary Gear - Bubble Bullet. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Bubble Bullet Module",
 		got_voice = "",
 		id = 53,
-		icon = "ryza_item_53",
+		prop_level = 2,
+		name = "Bubble Bullet Module",
 		normal_circle = "",
 		prop = {
 			2,
@@ -1909,18 +1909,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[54] = {
-		rarity = 4,
+		icon = "ryza_item_54",
 		display = "A core component of Auxiliary Gear - N/A. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "N/A Module",
 		got_voice = "",
 		id = 54,
-		icon = "ryza_item_54",
+		prop_level = 3,
+		name = "N/A Module",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1939,18 +1939,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[55] = {
-		rarity = 4,
+		icon = "ryza_item_55",
 		display = "A core component of Auxiliary Gear - Apocalypse. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "Apocalypse Module",
 		got_voice = "",
 		id = 55,
-		icon = "ryza_item_55",
+		prop_level = 3,
+		name = "Apocalypse Module",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1971,18 +1971,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[56] = {
-		rarity = 4,
+		icon = "ryza_item_56",
 		display = "A core component of Auxiliary Gear - Mystic Robe. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Mystic Robe Module",
 		got_voice = "",
 		id = 56,
-		icon = "ryza_item_56",
+		prop_level = 2,
+		name = "Mystic Robe Module",
 		normal_circle = "",
 		prop = {
 			2,
@@ -2001,18 +2001,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[57] = {
-		rarity = 4,
+		icon = "ryza_item_57",
 		display = "A core component of Auxiliary Gear - Elixir. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "Elixir Module",
 		got_voice = "",
 		id = 57,
-		icon = "ryza_item_57",
+		prop_level = 3,
+		name = "Elixir Module",
 		normal_circle = "",
 		prop = {
 			1,
@@ -2031,18 +2031,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[58] = {
-		rarity = 4,
+		icon = "ryza_item_58",
 		display = "A core component of Auxiliary Gear - Energianica. Can be used in synthesis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "Energianica Module",
 		got_voice = "",
 		id = 58,
-		icon = "ryza_item_58",
+		prop_level = 2,
+		name = "Energianica Module",
 		normal_circle = "",
 		prop = {
 			2,
@@ -2061,18 +2061,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[101] = {
-		rarity = 2,
+		icon = "yumia_item_1",
 		display = "A mushroom that contains crystallized spores in its cap. Inedible, of course. Its crystals are processed into jewelry.",
 		prop_type = 1,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
-		prop_level = 1,
-		name = "Jewel Mushroom",
 		base_circle = "",
 		id = 101,
-		icon = "yumia_item_1",
+		prop_level = 1,
+		name = "Jewel Mushroom",
 		normal_circle = "",
 		prop = {
 			4
@@ -2090,18 +2090,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[102] = {
-		rarity = 2,
+		icon = "yumia_item_2",
 		display = "A bug that looks like it's carrying a mushroom on its back. The mushroom is actually part of the bug, so forget eating it.",
 		prop_type = 1,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
-		prop_level = 1,
-		name = "Mock Mushroom",
 		base_circle = "",
 		id = 102,
-		icon = "yumia_item_2",
+		prop_level = 1,
+		name = "Mock Mushroom",
 		normal_circle = "",
 		prop = {
 			1
@@ -2119,17 +2119,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[103] = {
-		rarity = 2,
+		icon = "yumia_item_3",
 		display = "The spiky fruit of a plant. Often used as a throwing weapon. Its flesh is also quite tasty if you crack it open.",
 		prop_type = 2,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
+		id = 103,
 		prop_level = 1,
 		name = "Uni",
-		id = 103,
-		icon = "yumia_item_3",
 		prop = {
 			3
 		},
@@ -2160,17 +2160,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[104] = {
-		rarity = 2,
+		icon = "yumia_item_4",
 		display = "A type of Uni which has largely crystallized. The non-crystallized parts can be consumed, but they don't taste very good.",
 		prop_type = 2,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
+		id = 104,
 		prop_level = 1,
 		name = "Crystal Uni",
-		id = 104,
-		icon = "yumia_item_4",
 		prop = {
 			2
 		},
@@ -2201,17 +2201,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[105] = {
-		rarity = 2,
+		icon = "yumia_item_5",
 		display = "Noxious gas collected from the emissions of rotting wood. The fumes are very toxic and can immobilize a person for days if inhaled.",
 		prop_type = 3,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
+		id = 105,
 		prop_level = 1,
 		name = "Rotwood Miasma",
-		id = 105,
-		icon = "yumia_item_5",
 		prop = {
 			4
 		},
@@ -2242,18 +2242,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[106] = {
-		rarity = 2,
+		icon = "yumia_item_6",
 		display = "A fluffy, glittering bubble composed of incredibly tiny particles of metal. They're so small that it might be more accurate to call this a gas rather than a metal.",
 		prop_type = 3,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
-		prop_level = 1,
-		name = "Air Chime",
 		base_circle = "",
 		id = 106,
-		icon = "yumia_item_6",
+		prop_level = 1,
+		name = "Air Chime",
 		prop = {
 			3
 		},
@@ -2277,17 +2277,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[107] = {
-		rarity = 2,
+		icon = "yumia_item_7",
 		display = "Ore that converts ambient heat into cool air. It's great for keeping materials fresh.",
 		prop_type = 4,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
+		id = 107,
 		prop_level = 1,
 		name = "Glacial Stone",
-		id = 107,
-		icon = "yumia_item_7",
 		prop = {
 			2
 		},
@@ -2318,17 +2318,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[108] = {
-		rarity = 2,
+		icon = "yumia_item_8",
 		display = "A type of hibiscus that blooms around mining areas. As a material, it gets used as both a plant and as a metal.",
 		prop_type = 4,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
+		id = 108,
 		prop_level = 1,
 		name = "Hibismuth",
-		id = 108,
-		icon = "yumia_item_8",
 		prop = {
 			1
 		},
@@ -2359,18 +2359,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[109] = {
-		rarity = 2,
+		icon = "yumia_item_9",
 		display = "It possesses sharp spines able to easily penetrate anything that touches its exterior. Despite being named after mossy balls of algae, this seaweed is actually a relative of Uni.",
 		prop_type = 5,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
-		prop_level = 1,
-		name = "Marimo",
 		base_circle = "",
 		id = 109,
-		icon = "yumia_item_9",
+		prop_level = 1,
+		name = "Marimo",
 		prop = {
 			4
 		},
@@ -2394,17 +2394,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[110] = {
-		rarity = 2,
+		icon = "yumia_item_10",
 		display = "A fish with toxic spines. It extends them to protect itself when threatened.",
 		prop_type = 5,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
+		id = 110,
 		prop_level = 1,
 		name = "Poisoned Puffer",
-		id = 110,
-		icon = "yumia_item_10",
 		prop = {
 			4
 		},
@@ -2435,17 +2435,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[111] = {
-		rarity = 2,
+		icon = "yumia_item_11",
 		display = "A crystal ore that grows around the Skynexus Tower. It possesses physical energy.",
 		prop_type = 6,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 4,
 		version = 2,
-		is_show = 1,
+		id = 111,
 		prop_level = 1,
 		name = "Skynexus Tower Crystal Ore",
-		id = 111,
-		icon = "yumia_item_11",
 		prop = {
 			1,
 			2,
@@ -2479,18 +2479,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[112] = {
-		rarity = 2,
+		icon = "yumia_item_12",
 		display = "A core of condensed Skynexus Tower energy. It possesses immense energy.",
 		prop_type = 6,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 4,
 		version = 2,
-		is_show = 1,
-		prop_level = 1,
-		name = "Skynexus Tower Energy Core",
 		base_circle = "",
 		id = 112,
-		icon = "yumia_item_12",
+		prop_level = 1,
+		name = "Skynexus Tower Energy Core",
 		prop = {
 			1,
 			2,
@@ -2517,17 +2517,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[116] = {
-		rarity = 4,
+		icon = "yumia_item_13",
 		display = "A core component of the Augment Module Ephemeral Record. Can be used in the Atelier as a key material when synthesizing Ephemeral Record.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
+		id = 116,
 		prop_level = 2,
 		name = "Module - Ephemeral Record",
-		id = 116,
-		icon = "yumia_item_13",
 		prop = {
 			1
 		},
@@ -2578,17 +2578,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[117] = {
-		rarity = 4,
+		icon = "yumia_item_14",
 		display = "A core component of the Augment Module Secret Triaina. Can be used in the Atelier as a key material when synthesizing Secret Triaina.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
+		id = 117,
 		prop_level = 2,
 		name = "Module - Secret Triaina",
-		id = 117,
-		icon = "yumia_item_14",
 		prop = {
 			3
 		},
@@ -2639,17 +2639,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[118] = {
-		rarity = 4,
+		icon = "yumia_item_15",
 		display = "A core component of the Augment Module Huntress. Can be used in the Atelier as a key material when synthesizing Huntress.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
+		id = 118,
 		prop_level = 2,
 		name = "Module - Huntress",
-		id = 118,
-		icon = "yumia_item_15",
 		prop = {
 			4
 		},
@@ -2700,18 +2700,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[119] = {
-		rarity = 4,
+		icon = "yumia_item_16",
 		display = "A core component of the Augment Module Hellion Mantis. Can be used in the Atelier as a key material when synthesizing Hellion Mantis.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "Module - Hellion Mantis",
 		got_voice = "",
 		id = 119,
-		icon = "yumia_item_16",
+		prop_level = 2,
+		name = "Module - Hellion Mantis",
 		prop = {
 			1
 		},
@@ -2735,18 +2735,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[120] = {
-		rarity = 4,
+		icon = "yumia_item_17",
 		display = "A core component of the Auxiliary Gear Endemeteo. Can be used in the Atelier as a key material when synthesizing Endemeteo.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "Module - Endemeteo",
 		got_voice = "",
 		id = 120,
-		icon = "yumia_item_17",
+		prop_level = 2,
+		name = "Module - Endemeteo",
 		prop = {
 			1,
 			3
@@ -2771,18 +2771,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[121] = {
-		rarity = 4,
+		icon = "yumia_item_18",
 		display = "A core component of the Auxiliary Gear Superior Grimoire. Can be used in the Atelier as a key material when synthesizing Superior Grimoire.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "Module - Superior Grimoire",
 		got_voice = "",
 		id = 121,
-		icon = "yumia_item_18",
+		prop_level = 2,
+		name = "Module - Superior Grimoire",
 		prop = {
 			4
 		},
@@ -2806,18 +2806,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[122] = {
-		rarity = 4,
+		icon = "yumia_item_19",
 		display = "A core component of the Auxiliary Gear Granshine. Can be used in the Atelier as a key material when synthesizing Granshine.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "Module - Granshine",
 		got_voice = "",
 		id = 122,
-		icon = "yumia_item_19",
+		prop_level = 2,
+		name = "Module - Granshine",
 		prop = {
 			1,
 			2,
@@ -2844,18 +2844,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[126] = {
-		rarity = 4,
+		icon = "yumia_item_20",
 		display = "A core component of the Auxiliary Gear Panacea Sphere. Can be used in the Atelier as a key material when synthesizing Panacea Sphere.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "Module - Panacea Sphere",
 		got_voice = "",
 		id = 126,
-		icon = "yumia_item_20",
+		prop_level = 2,
+		name = "Module - Panacea Sphere",
 		prop = {
 			3
 		},
@@ -2879,18 +2879,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[127] = {
-		rarity = 4,
+		icon = "yumia_item_21",
 		display = "A core component of the Auxiliary Gear Heavenly Armillary. Can be used in the Atelier as a key material when synthesizing Heavenly Armillary.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "Module - Heavenly Armillary",
 		got_voice = "",
 		id = 127,
-		icon = "yumia_item_21",
+		prop_level = 2,
+		name = "Module - Heavenly Armillary",
 		prop = {
 			3
 		},
@@ -2914,18 +2914,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[128] = {
-		rarity = 4,
+		icon = "yumia_item_22",
 		display = "A core component of the Auxiliary Gear Enfer Cube. Can be used in the Atelier as a key material when synthesizing Enfer Cube.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "Module - Enfer Cube",
 		got_voice = "",
 		id = 128,
-		icon = "yumia_item_22",
+		prop_level = 2,
+		name = "Module - Enfer Cube",
 		prop = {
 			1
 		},
@@ -2949,18 +2949,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[129] = {
-		rarity = 2,
+		icon = "yumia_item_23",
 		display = "A basic alchemical solution. Red Neutralizer has an affinity to fire.",
 		prop_type = 7,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "Red Neutralizer",
 		got_voice = "",
 		id = 129,
-		icon = "yumia_item_23",
+		prop_level = 2,
+		name = "Red Neutralizer",
 		prop = {
 			1
 		},
@@ -2984,18 +2984,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[130] = {
-		rarity = 2,
+		icon = "yumia_item_24",
 		display = "A basic alchemical solution. Blue Neutralizer has an affinity to ice.",
 		prop_type = 7,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "Blue Neutralizer",
 		got_voice = "",
 		id = 130,
-		icon = "yumia_item_24",
+		prop_level = 2,
+		name = "Blue Neutralizer",
 		prop = {
 			2
 		},
@@ -3019,18 +3019,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[131] = {
-		rarity = 2,
+		icon = "yumia_item_25",
 		display = "A basic alchemical solution. Yellow Neutralizer has an affinity to bolt.",
 		prop_type = 7,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "Yellow Neutralizer",
 		got_voice = "",
 		id = 131,
-		icon = "yumia_item_25",
+		prop_level = 2,
+		name = "Yellow Neutralizer",
 		prop = {
 			3
 		},
@@ -3054,18 +3054,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[132] = {
-		rarity = 2,
+		icon = "yumia_item_26",
 		display = "A basic alchemical solution. Green Neutralizer has an affinity to air.",
 		prop_type = 7,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "Green Neutralizer",
 		got_voice = "",
 		id = 132,
-		icon = "yumia_item_26",
+		prop_level = 2,
+		name = "Green Neutralizer",
 		prop = {
 			4
 		},
@@ -3089,18 +3089,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[133] = {
-		rarity = 3,
+		icon = "yumia_item_27",
 		display = "Neutralizers are fundamental chemicals frequently used in alchemy. This is one was refined to be all-purpose and usable with any and all potential materials.",
 		prop_type = 7,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "Rainbow Neutralizer",
 		got_voice = "",
 		id = 133,
-		icon = "yumia_item_27",
+		prop_level = 2,
+		name = "Rainbow Neutralizer",
 		prop = {
 			1,
 			2,
@@ -3127,18 +3127,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[134] = {
-		rarity = 4,
+		icon = "yumia_item_28",
 		display = "Specialized equipment for tuning the Skynexus Tower's energy. Equipment level 1.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 0,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 0,
-		prop_level = 2,
-		name = "Skynexus Tower Energy Tuner 1",
 		got_voice = "",
 		id = 134,
-		icon = "yumia_item_28",
+		prop_level = 2,
+		name = "Skynexus Tower Energy Tuner 1",
 		prop = {},
 		get_access = {
 			"Obtained From: Synthesis in the Atelier",
@@ -3160,18 +3160,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[135] = {
-		rarity = 4,
+		icon = "yumia_item_29",
 		display = "Specialized equipment for tuning the Skynexus Tower's energy. Equipment level 2.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 0,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 0,
-		prop_level = 2,
-		name = "Skynexus Tower Energy Tuner 2",
 		got_voice = "",
 		id = 135,
-		icon = "yumia_item_29",
+		prop_level = 2,
+		name = "Skynexus Tower Energy Tuner 2",
 		prop = {},
 		get_access = {
 			"Obtained From: Synthesis in the Atelier",
@@ -3193,18 +3193,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[136] = {
-		rarity = 4,
+		icon = "yumia_item_30",
 		display = "Specialized equipment for tuning the Skynexus Tower's energy. Equipment level 3.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 0,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 0,
-		prop_level = 2,
-		name = "Skynexus Tower Energy Tuner 3",
 		got_voice = "",
 		id = 136,
-		icon = "yumia_item_30",
+		prop_level = 2,
+		name = "Skynexus Tower Energy Tuner 3",
 		prop = {},
 		get_access = {
 			"Obtained From: Synthesis in the Atelier",
@@ -3226,18 +3226,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[137] = {
-		rarity = 4,
+		icon = "yumia_item_31",
 		display = "Specialized equipment for tuning the Skynexus Tower's energy. Equipment level 4.",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 0,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 0,
-		prop_level = 2,
-		name = "Skynexus Tower Energy Tuner 4",
 		got_voice = "",
 		id = 137,
-		icon = "yumia_item_31",
+		prop_level = 2,
+		name = "Skynexus Tower Energy Tuner 4",
 		prop = {},
 		get_access = {
 			"Obtained From: Synthesis in the Atelier",
@@ -3259,74 +3259,74 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[138] = {
-		rarity = 3,
+		icon = "65653",
 		display = "A general material used for base-building. Can be used to install wooden objects.",
 		prop_type = 0,
-		benefit_buff = "",
-		type = 3,
+		rarity = 3,
 		get_access = "",
 		is_show = 0,
+		benefit_buff = "",
+		type = 3,
 		version = 2,
-		prop_level = 2,
-		name = "Wood Construction Materials",
 		base_circle = "",
 		got_voice = "",
 		id = 138,
-		icon = "65653",
+		prop_level = 2,
+		name = "Wood Construction Materials",
 		normal_circle = "",
 		prop = {}
 	}
 	pg.base.activity_ryza_item[139] = {
-		rarity = 3,
+		icon = "65654",
 		display = "A general material used for base-building. Can be used to install stone objects.",
 		prop_type = 0,
-		benefit_buff = "",
-		type = 3,
+		rarity = 3,
 		get_access = "",
 		is_show = 0,
+		benefit_buff = "",
+		type = 3,
 		version = 2,
-		prop_level = 2,
-		name = "Stone Construction Materials",
 		base_circle = "",
 		got_voice = "",
 		id = 139,
-		icon = "65654",
+		prop_level = 2,
+		name = "Stone Construction Materials",
 		normal_circle = "",
 		prop = {}
 	}
 	pg.base.activity_ryza_item[140] = {
-		rarity = 3,
+		icon = "65655",
 		display = "A general material used for base-building. Can be used to install metal objects.",
 		prop_type = 0,
-		benefit_buff = "",
-		type = 3,
+		rarity = 3,
 		get_access = "",
 		is_show = 0,
+		benefit_buff = "",
+		type = 3,
 		version = 2,
-		prop_level = 2,
-		name = "Metal Construction Materials",
 		base_circle = "",
 		got_voice = "",
 		id = 140,
-		icon = "65655",
+		prop_level = 2,
+		name = "Metal Construction Materials",
 		normal_circle = "",
 		prop = {}
 	}
 	pg.base.activity_ryza_item[141] = {
-		rarity = 3,
+		icon = "65656",
 		display = "A general material used for base-building. Can be used to install plant objects.",
 		prop_type = 0,
-		benefit_buff = "",
-		type = 3,
+		rarity = 3,
 		get_access = "",
 		is_show = 0,
+		benefit_buff = "",
+		type = 3,
 		version = 2,
-		prop_level = 2,
-		name = "Plants Construction Materials",
 		base_circle = "",
 		got_voice = "",
 		id = 141,
-		icon = "65656",
+		prop_level = 2,
+		name = "Plants Construction Materials",
 		normal_circle = "",
 		prop = {}
 	}

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			bgName = "bg_yumia_5",
 			asideType = 1,
 			bgm = "yumia-az-theme-pv",
@@ -25,29 +25,29 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
-			side = 2,
 			bgName = "star_level_bg_504",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
-			say = "Ahh... Sea breeze, crashin' waves. A treasure hunter's only truly free if she's ridin' on the open seas!",
 			bgm = "yumia-az-story",
+			actor = 9600100,
+			nameColor = "#A9F548FF",
+			say = "Ahh... Sea breeze, crashin' waves. A treasure hunter's only truly free if she's ridin' on the open seas!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

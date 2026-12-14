@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_526",
+			bgm = "story-richang-1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Port - Training Grounds",
-			bgm = "story-richang-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "On one sunny afternoon, in a plaza on the outer edge of the port, Akashi could be seen pestering a certain guest from another world.",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "Quite persistently, at that.",
@@ -83,10 +83,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "J-just for a little bit, nya! I just want a little peek is all, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Just a peek, nya! I'll make do with one very long, loving stare, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "D-d-don't be hasty, nya. Give it some thought, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -242,10 +242,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I know! In return, I'll show you my special collection, nya! How's that sound for a trade?",
 			typewriter = {
 				speed = 0.05,
@@ -256,10 +256,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "They're all super valuable, so you should be crying from joy, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nnngh... Then what about this computer released ten years ago, nya?! It cost a pretty penny, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -323,10 +323,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hnnnngh! Then what about THIS, nya?! An 88mm anti-aircraft gun – a classic, super popular in all sorts of films, nya! And it's still in perfect working order, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -352,8 +352,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "Even faced with the huge anti-aircraft gun, BLACK★ROCK SHOOTER was unmoved.",
@@ -379,10 +379,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If I get to study that weapon, I'll learn new tech from it, nya! And then I can make everyone in the port stronger, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It'd be the kindest thing you can do, the most helpful thing of all, nya... Don't you see, nya?",
 			typewriter = {
 				speed = 0.05,
@@ -445,10 +445,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Stay outta this, nyaaa!",
 			typewriter = {
 				speed = 0.05,
@@ -456,8 +456,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -466,8 +466,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "Akashi's pained screams echoed through the port as she ran away, utterly defeated.",
@@ -479,28 +479,28 @@ return {
 		{
 			portrait = 312010,
 			side = 2,
-			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_526",
 			actorName = "Akashi",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't think you'll get rid of me that easily, nya...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -511,10 +511,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
+			actorName = "Akashi",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Akashi",
+			hidePaintObj = true,
 			say = "I'm gonna get my paws on that weapon...",
 			typewriter = {
 				speed = 0.05,
@@ -525,10 +525,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "star_level_bg_526",
-			nameColor = "#A9F548FF",
+			actorName = "Akashi",
 			dir = 1,
 			soundeffect = "event:/battle/plane",
-			actorName = "Akashi",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Special drone unit, deploy, nyaaa!",
 			typewriter = {
@@ -540,26 +540,26 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 11200010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hm? I sense something... in the sky?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -570,10 +570,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yuubari, didn't I tell you to cut it out with the RC drones?",
 			typewriter = {
 				speed = 0.05,
@@ -594,8 +594,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "Even stealth drones are sure to be discovered by the keen senses of the many shipgirls within the port.",
@@ -605,8 +605,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "However, while everyone is distracted by the drones...",
@@ -619,10 +619,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheheheh... The drones are just bait, nya! My surprise aerial assault is the real danger, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -633,10 +633,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now show me that weapon, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -660,10 +660,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Bwuh...",
 			typewriter = {
 				speed = 0.05,
@@ -671,8 +671,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "After her assault is easily evaded, Akashi's momentum sends her crashing straight into the ground.",
@@ -695,8 +695,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "Some time later...",

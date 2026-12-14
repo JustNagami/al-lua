@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 307053,
 			NextIcon = 1,
 			side = 2,
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Snowflakes dance as they're whipped up by the strong winds. In the middle of it all stands Shoukaku, with nothing but an umbrella to shield herself as she seems to wait for someone.",
 			hideRecordIco = true,
+			actor = 307053,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Snowflakes dance as they're whipped up by the strong winds. In the middle of it all stands Shoukaku, with nothing but an umbrella to shield herself as she seems to wait for someone.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -31,12 +31,12 @@ return {
 			}
 		},
 		{
-			actor = 307053,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307053,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "I've lost my way... And I can't seem to find my way back.",
 			typewriter = {
 				speed = 0.05,
@@ -54,13 +54,13 @@ return {
 			}
 		},
 		{
-			actor = 307053,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307053,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "You're such a kind soul.",
 			typewriter = {
 				speed = 0.05,
@@ -68,13 +68,13 @@ return {
 			}
 		},
 		{
-			actor = 307053,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307053,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "I may spend my whole life trying to repay this kindness...",
 			typewriter = {
 				speed = 0.05,
@@ -82,13 +82,13 @@ return {
 			}
 		},
 		{
-			actor = 307053,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 307053,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "I see... Well, go right ahead.",
 			typewriter = {
 				speed = 0.05,
@@ -96,13 +96,13 @@ return {
 			}
 		},
 		{
-			actor = 307053,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 307053,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "But I want to leave as well, so would you mind if I follow you?",
 			typewriter = {
 				speed = 0.05,

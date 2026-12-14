@@ -16,9 +16,9 @@ local var_0_2 = {
 }
 
 var_0_0.CODES = {
+	GUIDER = 1,
 	CONDITION = 4,
-	MAINUI = 2,
-	GUIDER = 1
+	MAINUI = 2
 }
 
 function var_0_0.isRunning(arg_2_0)

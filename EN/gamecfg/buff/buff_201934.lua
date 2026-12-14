@@ -39,12 +39,12 @@ return {
 			}
 		}
 	},
-	time = 0.5,
-	name = "2026风帆四期 沉星之渊 旋涡",
 	init_effect = "",
+	name = "2026风帆四期 沉星之渊 旋涡",
+	time = 0.5,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201934,
-	picture = "",
-	last_effect = "",
-	desc = ""
+	last_effect = ""
 }

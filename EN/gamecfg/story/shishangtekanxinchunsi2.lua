@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
-			say = "When I arrive at the photo shoot, I'm stricken by the beautiful, Dragon Empery-style set.",
 			bgm = "china-party",
+			say = "When I arrive at the photo shoot, I'm stricken by the beautiful, Dragon Empery-style set.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,28 +35,28 @@ return {
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = "login",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Jean Bart leans against a tree with lanterns hanging from it, gazing thoughtfully into the distance while supporting her head with slender fingers.",
 			hideRecordIco = true,
+			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = "login",
+			say = "Jean Bart leans against a tree with lanterns hanging from it, gazing thoughtfully into the distance while supporting her head with slender fingers.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "She must have been waiting for a long time – when she sees me, she perks up a little.",
 			hideRecordIco = true,
+			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "She must have been waiting for a long time – when she sees me, she perks up a little.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -76,14 +76,14 @@ return {
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "She sits up and casually pulls on her clothes a bit to straighten them out.",
 			hideRecordIco = true,
+			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "She sits up and casually pulls on her clothes a bit to straighten them out.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -93,10 +93,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Well? Am I the apple of your eye?",
 			typewriter = {
 				speed = 0.05,
@@ -107,10 +107,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Just asking out of curiosity.",
 			typewriter = {
 				speed = 0.05,
@@ -118,14 +118,14 @@ return {
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "She adds that second part quickly, as if trying to prove that she doesn't care that much.",
 			hideRecordIco = true,
+			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "She adds that second part quickly, as if trying to prove that she doesn't care that much.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -145,11 +145,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_157",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 905014,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Yeah, it looks great on you. The tailoring emphasizes your grace.",
 			typewriter = {
@@ -161,11 +161,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_157",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 905014,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I like it. It suits the festive mood.",
 			typewriter = {
@@ -177,11 +177,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_157",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 905014,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "A little different from your usual style, maybe, but that's just another part of the charm.",
 			typewriter = {
@@ -190,14 +190,14 @@ return {
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "My sincere praise makes her loosen up a little, but as usual, she doesn't openly express a hint of joy.",
 			hideRecordIco = true,
+			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "My sincere praise makes her loosen up a little, but as usual, she doesn't openly express a hint of joy.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -207,10 +207,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = "headtouch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "While I do like this holiday spirit, don't expect me to dress up every single year.",
 			typewriter = {
 				speed = 0.05,
@@ -221,10 +221,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Okay, everything's ready. Let's get started.",
 			typewriter = {
 				speed = 0.05,
@@ -232,28 +232,28 @@ return {
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "The shoot begins. Her poses are elegant, but her facial expressions betray her lack of experience.",
 			hideRecordIco = true,
+			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "The shoot begins. Her poses are elegant, but her facial expressions betray her lack of experience.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Several photos later, we've yet to truly draw out her natural charms.",
 			hideRecordIco = true,
+			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "Several photos later, we've yet to truly draw out her natural charms.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -263,10 +263,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_157",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 905014,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "You're still a little tense. Maybe try to relax more.",
 			typewriter = {
@@ -278,10 +278,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_157",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 905014,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "How about we chat a little to loosen you up?",
 			typewriter = {
@@ -306,10 +306,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Hmm... Like new year traditions in the Empery?",
 			typewriter = {
 				speed = 0.05,
@@ -320,10 +320,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Gotta admit, I'm a little interested this year. You know anythin' about it?",
 			typewriter = {
 				speed = 0.05,
@@ -334,10 +334,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_157",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 905014,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "New year traditions, huh? I'd say the most memorable one has to be the \"red envelope.\"",
 			typewriter = {
@@ -349,10 +349,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_157",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 905014,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Basically, everyone gives each other red envelopes to bless each other in the new year.",
 			typewriter = {
@@ -364,10 +364,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Oh, is that how you give blessings to someone? Heheh. Alright, then why don't you show me how sincere you are?",
 			typewriter = {
 				speed = 0.05,
@@ -375,14 +375,14 @@ return {
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "The timing couldn't be more perfect. I reach into my pocket for the red envelope I'd been saving for after the shoot.",
 			hideRecordIco = true,
+			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "The timing couldn't be more perfect. I reach into my pocket for the red envelope I'd been saving for after the shoot.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -392,10 +392,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_157",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 905014,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I've got what you want right here. All of my sincerity, and more.",
 			typewriter = {
@@ -407,10 +407,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_157",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 905014,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I hope next year is safe, happy, and as fulfilling as can be for you. And I hope that we can become closer than ever.",
 			typewriter = {
@@ -422,10 +422,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = "main2",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = "main2",
 			say = "Heh... That's more like it.",
 			typewriter = {
 				speed = 0.05,
@@ -433,28 +433,28 @@ return {
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "She happily accepts the envelope and deposits it gingerly into her clothes.",
 			hideRecordIco = true,
+			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "She happily accepts the envelope and deposits it gingerly into her clothes.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "As we keep chatting, she softens up more and more. Her movements become much more natural.",
 			hideRecordIco = true,
+			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "As we keep chatting, she softens up more and more. Her movements become much more natural.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -464,10 +464,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "A new year and a new beginning... So they say, but every day's a new start to me.",
 			typewriter = {
 				speed = 0.05,
@@ -478,10 +478,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = "main3",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = "main3",
 			say = "What makes it different from the past ones is the fact that I have you now here.",
 			typewriter = {
 				speed = 0.05,
@@ -489,28 +489,28 @@ return {
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "She leans back against the tree and looks up at the hanging lanterns.",
 			hideRecordIco = true,
+			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "She leans back against the tree and looks up at the hanging lanterns.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Then, she gazes tenderly at me.",
 			hideRecordIco = true,
+			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "Then, she gazes tenderly at me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -520,10 +520,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Don't get me wrong. It's not like I'm relying on you...",
 			typewriter = {
 				speed = 0.05,
@@ -531,28 +531,28 @@ return {
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Her tone becomes even softer, and she starts to sound more like she's talking to herself than to me.",
 			hideRecordIco = true,
+			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "Her tone becomes even softer, and she starts to sound more like she's talking to herself than to me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Warm lantern light shines upon her delicate countenance...",
 			hideRecordIco = true,
+			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "Warm lantern light shines upon her delicate countenance...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -562,10 +562,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Either way... Happy New Year, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -573,56 +573,56 @@ return {
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 905014,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "I seize the moment and click the shutter.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 905014,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "This photo is sure to be the one that both of us love the most.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 905014,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Bathed in the light of lanterns and the starry sky, Jean Bart's smile is more enchanting than ever. Her beauty eclipses even the stars above.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 905014,
 			side = 2,
 			bgName = "star_level_bg_157",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Happy New Year to you, too, Jean Bart.",
 			hideRecordIco = true,
+			actor = 905014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "Happy New Year to you, too, Jean Bart.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

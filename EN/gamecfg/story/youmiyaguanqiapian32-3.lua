@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "yumia-az-battle",
 			side = 2,
 			bgName = "star_level_bg_650",
+			soundeffect = "event:/battle/boom2",
+			bgm = "yumia-az-battle",
 			nameColor = "#A9F548FF",
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			say = "Faced with the group's coordinated attacks, it wasn't long before the enemy succumbed.",
 			typewriter = {
@@ -134,28 +134,28 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
-			side = 2,
 			bgName = "bg_zhuiluo_2",
+			side = 2,
+			oldPhoto = true,
+			bgm = "battle-dos-onstage",
 			nameColor = "#A9F548FF",
 			say = "A field of burning wreckages littered the sea's surface.",
-			bgm = "battle-dos-onstage",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			oldPhoto = true,
 			say = "They were most concentrated in the center, where two figures stood facing one another.",
@@ -298,12 +298,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhuiluo_2",
 			oldPhoto = true,
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -379,28 +379,28 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 11300020,
-			nameColor = "#A9F548FF",
 			dir = 1,
 			blackBg = true,
-			say = "...Yumia!",
 			bgm = "yumia-az-story",
+			actor = 11300020,
+			nameColor = "#A9F548FF",
+			say = "...Yumia!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -410,9 +410,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			bgName = "bg_yumia_6",
 			actor = 11300020,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "...Yumia!",
 			typewriter = {
@@ -420,17 +420,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -521,8 +521,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yumia_6",
 			say = "The group rode on an ascending air current above the top of the tower, soaring through the sky.",
 			typewriter = {
@@ -531,8 +531,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yumia_6",
 			say = "All the previously scattered areas of the tower, too, rose up one by one, shaking violently while they recomposed.",
 			typewriter = {
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yumia_6",
 			say = "Under the green light, the figures of all the members of the group became blurrier and blurrier.",
 			typewriter = {

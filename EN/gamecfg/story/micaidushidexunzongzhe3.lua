@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_3",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -59,30 +59,30 @@ return {
 			}
 		},
 		{
-			actor = 299013,
-			side = 2,
-			bgName = "star_level_bg_523",
 			factiontag = "Officer, CID1",
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_523",
+			bgm = "story-spycity-fashion",
+			actor = 299013,
 			nameColor = "#A9F548FF",
 			say = "Step aside, officer comin' through!",
-			bgm = "story-spycity-fashion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -108,10 +108,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I just got here thirty seconds ago. I've hardly started searching yet.",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "But now that I've seen the damage, I'm not expecting much.",
 			typewriter = {
 				speed = 0.05,
@@ -152,11 +152,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "The building is still on fire, though. Do you think anything will be left once the fire department is done with it?",
 			typewriter = {
 				speed = 0.05,
@@ -168,10 +168,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Film Narration",
-			actorName = "Film Narration",
+			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 299013,
-			nameColor = "#A9F548FF",
+			actorName = "Film Narration",
 			say = "Suddenly, you hear thunder in the distance. Mere moments pass before a heavy rain begins to fall.",
 			typewriter = {
 				speed = 0.05,
@@ -197,11 +197,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "(Don't comment. You'll only make trouble for yourself.)",
 			typewriter = {
 				speed = 0.05,
@@ -209,11 +209,11 @@ return {
 			}
 		},
 		{
-			actor = 299013,
-			side = 2,
-			bgName = "star_level_bg_523",
 			factiontag = "Officer, CID1",
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_523",
+			actor = 299013,
 			nameColor = "#A9F548FF",
 			say = "Now, let's split up and search for clues. What do you say I take the left and you take the right?",
 			typewriter = {
@@ -221,17 +221,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -249,10 +249,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "(She wants to split up at a time like this?)",
 			typewriter = {
 				speed = 0.05,
@@ -264,10 +264,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "(If Neptune is the infiltrator, then that would be the ideal opportunity for her to destroy evidence and clear her name.)",
 			typewriter = {
 				speed = 0.05,
@@ -279,10 +279,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "(Still, acting alone might give me the opportunity to make a breakthrough...)",
 			typewriter = {
 				speed = 0.05,
@@ -348,12 +348,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Then what are you hiding behind your back?",
 			typewriter = {
 				speed = 0.05,
@@ -361,12 +361,12 @@ return {
 			}
 		},
 		{
-			actor = 299013,
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Officer, CID1",
 			dir = 1,
 			optionFlag = 1,
+			actor = 299013,
 			nameColor = "#A9F548FF",
 			say = "Behind my back...?",
 			typewriter = {
@@ -375,12 +375,12 @@ return {
 			}
 		},
 		{
-			actor = 299013,
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Officer, CID1",
 			dir = 1,
 			optionFlag = 1,
+			actor = 299013,
 			nameColor = "#A9F548FF",
 			say = "Forget that – check out these documents. I found Section Zero work records and a letter of grievance!",
 			typewriter = {
@@ -393,11 +393,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Aaah! Your back's on fire!",
 			typewriter = {
 				speed = 0.05,
@@ -424,12 +424,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Yoink!",
 			typewriter = {
 				speed = 0.05,
@@ -441,12 +441,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Let's see here... Twenty chicken kabobs, three servings of wagyu beef, and five bottles of beer?",
 			typewriter = {
 				speed = 0.05,
@@ -458,12 +458,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It's... just a dinner bill?",
 			typewriter = {
 				speed = 0.05,
@@ -520,12 +520,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Sorry. Let's get back to work.",
 			typewriter = {
 				speed = 0.05,
@@ -552,11 +552,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Nothing here. What do you have?",
 			typewriter = {
 				speed = 0.05,
@@ -583,11 +583,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Is this... Section Zero's work record?",
 			typewriter = {
 				speed = 0.05,
@@ -599,11 +599,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Well, the writers didn't do a very good job. One of them is practically blank, and the other one only left a table of contents.",
 			typewriter = {
 				speed = 0.05,
@@ -615,11 +615,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "As for the other one, it's a letter of grievance that's too burned up to see anything apart from the complaint itself: \"I was arrested for 'walking too fast.'\"",
 			typewriter = {
 				speed = 0.05,
@@ -631,11 +631,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Unfortunately, I doubt either of these will be of much use.",
 			typewriter = {
 				speed = 0.05,
@@ -647,11 +647,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Hmm? You've been hiding something behind your back for a while now. What is it?",
 			typewriter = {
 				speed = 0.05,
@@ -659,12 +659,12 @@ return {
 			}
 		},
 		{
-			actor = 299013,
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Officer, CID1",
 			dir = 1,
 			optionFlag = 2,
+			actor = 299013,
 			nameColor = "#A9F548FF",
 			say = "This is just, umm...",
 			typewriter = {
@@ -692,12 +692,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "What?! Give it here!",
 			typewriter = {
 				speed = 0.05,
@@ -739,12 +739,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "(Suspicious.)",
 			typewriter = {
 				speed = 0.05,
@@ -756,11 +756,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Well, what's done is done. Let's keep looking.",
 			typewriter = {
 				speed = 0.05,
@@ -785,28 +785,28 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_523",
-			factiontag = "Director",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Akashi",
+			factiontag = "Director",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_523",
 			say = "Aaand cut, nya!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

@@ -7,21 +7,21 @@ return {
 	},
 	scripts = {
 		{
-			actorName = "???",
 			side = 2,
 			bgName = "star_level_bg_197",
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			dir = 1,
-			say = "Manager, fetch me a cup of warm wine and a bunch of meat!",
 			bgm = "story-kezhan-china",
+			nameColor = "#A9F548FF",
+			say = "Manager, fetch me a cup of warm wine and a bunch of meat!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			bgName = "star_level_bg_197",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "A deliberately raised voice rings out from above. I look around for its source, and it turns out to be Ozornoy on the roof.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -49,9 +49,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_197",
 			actor = 701131,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "You sure took your sweet time, Manager!",
 			typewriter = {
@@ -59,17 +59,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -85,11 +85,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "A pleasant evening breeze blows through, rocking the lanterns suspended from the roof. Ozornoy, standing on the ridge beam with her arms crossed, grimaces at me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -99,8 +99,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			dir = 1,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "If I were a bad-mannered customer, I'd wreck the place over how slow you are!",
 			typewriter = {
@@ -130,11 +130,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "As the inn's guard, she's training me on how to respond to unexpected situations. Right now, she's playing the role of a miscreant who's dining and dashing.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -144,11 +144,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "Something-something, \"The teaching is more effective if you act it out,\" according to her.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -158,11 +158,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 701131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Even the worst-mannered of customers wouldn't think to climb up on a rooftop, much less bark out orders from up there.",
 			typewriter = {
 				speed = 0.05,
@@ -199,11 +199,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "Without even waiting for my response, she takes a step forward, grabs my arm, and trips me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -213,11 +213,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "Thrown off balance, I cry out in surprise and immediately hit the ground. I feel her entire body weight on top of me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -227,8 +227,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			dir = 1,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "Hey! Why... Why are you making that look?!",
 			typewriter = {
@@ -245,11 +245,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "Although she blushes for a moment, she quickly regains her composure.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -297,11 +297,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 701131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Now, hold on – you sure you're really a troublesome customer and not a plain old kidnapper?",
 			typewriter = {
 				speed = 0.05,
@@ -351,11 +351,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "Saying that, she takes my hand and uses it to launch me forward. We roll around twice on the roof, after which our positions are suddenly reversed.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -378,11 +378,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "She lies sprawled out on the roof, slightly out of breath, and her cheeks faintly flushed.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -405,11 +405,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "With those words, she folds her arms around my waist and applies some force.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -419,11 +419,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "Now brought closer, I can see myself clearly reflected in her eyes.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -446,11 +446,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "She mutters something under her breath and averts her gaze.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -512,11 +512,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "She instinctively tries to struggle, but ends up in a position even harder to break free from than in the demonstration she just gave me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -526,8 +526,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			dir = 1,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "W-wait... You can't... You can't do this!",
 			typewriter = {
@@ -544,8 +544,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			dir = 1,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "This isn't what I taught you!",
 			typewriter = {
@@ -562,11 +562,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "It seems Ozornoy and I still have a lot of one-on-one self-defense training to go...",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

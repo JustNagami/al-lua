@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "The shopping street is livelier than ever this evening.",
+			NextIcon = 1,
 			bgm = "story-richang-afterschool",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "The shopping street is livelier than ever this evening.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -26,8 +26,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -41,10 +41,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_178",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "You're here... And you're dressed quite well. Perfect for camouflage training...",
 			typewriter = {
@@ -56,10 +56,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "About that. Why did you choose this place, exactly?",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_178",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Well, we're supposed to pose as a couple of academy lovebirds today. A stroll through the shops is only normal.",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -97,10 +97,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_178",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Let's go~ First, we'll check out a sweets shop...",
 			typewriter = {
@@ -112,10 +112,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_178",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "When it comes to dates, sweets are a sure hit.",
 			typewriter = {
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -151,10 +151,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_178",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "At times like this, you have to choose a seat that brings you closer together. It makes things more intimate.",
 			typewriter = {
@@ -166,10 +166,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_178",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Stay still until our order gets here...",
 			typewriter = {
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -193,10 +193,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_178",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Here... Open up~",
 			typewriter = {
@@ -205,8 +205,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -220,10 +220,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_178",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "There you go. We can't look the part of a couple unless we feed each other.",
 			typewriter = {
@@ -232,13 +232,13 @@ return {
 			}
 		},
 		{
-			actor = 705100,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_178",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_178",
+			dir = 1,
+			actor = 705100,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "It's your turn now.",
 			typewriter = {
 				speed = 0.05,
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -258,13 +258,13 @@ return {
 			}
 		},
 		{
-			actor = 705100,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_178",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_178",
+			dir = 1,
+			actor = 705100,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "You know... I'd rather you smear this cake all over my body...",
 			typewriter = {
 				speed = 0.05,
@@ -275,10 +275,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_178",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Just kidding. I was just saying that as part of the roleplay... Heehee.",
 			typewriter = {
@@ -287,8 +287,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -299,8 +299,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -314,10 +314,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_178",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Thank you for playing along so earnestly... Do you understand how to pull off the couple act now?",
 			typewriter = {
@@ -326,13 +326,13 @@ return {
 			}
 		},
 		{
-			actor = 705100,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_178",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_178",
+			dir = 1,
+			actor = 705100,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "In that case... Once the movie's over, it's your turn to take the lead. Show me the fruits of today's training~",
 			typewriter = {
 				speed = 0.05,

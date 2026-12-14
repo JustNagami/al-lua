@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sometime later, in the waters near the Naraka Singularity...",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I understand your feelings, Akagi, but your safety comes first.",
 			typewriter = {
 				speed = 0.05,
@@ -159,29 +159,29 @@ return {
 			}
 		},
 		{
-			actor = 102160,
-			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm? Commander, what manner of magical pep talk did you just have with Akagi?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -217,10 +217,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And that was enough to make such a big difference? Should I be more impressed by your foresight, or her resilience?",
 			typewriter = {
 				speed = 0.05,
@@ -231,10 +231,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sigh*... Maybe that's exactly the kind of strength that's needed to occupy a prominent position in the Sakura Empire.",
 			typewriter = {
 				speed = 0.05,
@@ -266,29 +266,29 @@ return {
 			}
 		},
 		{
-			actor = 306070,
-			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Akagi, we're ready.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -325,10 +325,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I didn't expect this from someone of the Fifth Carrier Division. Forget about me – will there ever be a better opportunity to help the Commander?",
 			typewriter = {
 				speed = 0.05,
@@ -364,28 +364,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_504",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She's rushing us, Commander.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -396,10 +396,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I won't complain about her newfound energy, but I wonder if she isn't stealing the show a little...",
 			typewriter = {
 				speed = 0.05,
@@ -431,29 +431,29 @@ return {
 			}
 		},
 		{
-			actor = 301370,
-			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 301370,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"If I can secure the Sakuran souls lost in the ritual barrier and the Singularity is eliminated, then they can be brought back... but not all of them are with me.\"",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -545,24 +545,24 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(That's it. Only by saving everyone and bringing everything back to normal can I fulfill my promise...)",
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -580,13 +580,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -683,10 +683,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And, Commander... Be careful in there.",
 			typewriter = {
 				speed = 0.05,
@@ -694,28 +694,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "nagato-map",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Meanwhile, the Singularity strike force prepared for combat against the false amalgamations.",
-			bgm = "nagato-map",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -778,10 +778,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702050,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Rest assured, I will deliver her safely.",
 			typewriter = {
 				speed = 0.05,
@@ -805,10 +805,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702050,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Then, brazen as it is, I will use this opportunity to atone for past mistakes. After this is all over, I'll apologize to her in person.",
 			typewriter = {
 				speed = 0.05,
@@ -884,10 +884,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702050,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "With some adjustments to the hull's surface, we can entirely nullify the effects of META transformation for a short period.",
 			typewriter = {
 				speed = 0.05,
@@ -898,10 +898,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702050,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Though it falls to the individual whether she trusts us or not.",
 			typewriter = {
 				speed = 0.05,
@@ -912,10 +912,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9701060,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "I swear on Foo's name that Lady Nagato will come back safe and sound...",
 			typewriter = {
 				speed = 0.05,
@@ -936,27 +936,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_504",
 			say = "Because the Watatsumi had served as the basis of the Singularity's formation, we need to interface with the relic in order to locate the false amalgamations.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -964,8 +964,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "However, the corrosion inside the Singularity is so powerful that, without a countermeasure, shipgirls inside will lose their minds like Hiyou and Junyou had.",
@@ -975,8 +975,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Conversely, intentionally undergoing METAmorphosis ahead of time and carrying a means of purification would allow shipgirls to enter without fear.",
@@ -986,8 +986,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Such was the conclusion drawn through my and Helena's joint efforts.",
@@ -997,8 +997,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Thus, we decided that a minimal fleet of the META Jintsuu and Kasumi would join Nagato on her mission.",
@@ -1008,8 +1008,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Kasumi would then induce a controlled METAmorphosis state within Nagato.",
@@ -1019,29 +1019,29 @@ return {
 			}
 		},
 		{
-			actor = 305050,
-			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 305050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let us begin, Kasumi.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1061,10 +1061,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "Kasumi pressed a blue flame against Nagato's chest.",
 			effects = {
 				{
@@ -1082,10 +1082,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "The flames engulfed her, and her conscious mind sunk deeper and deeper...",
 			effects = {
 				{
@@ -1103,24 +1103,24 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			bgName = "bg_burningsea_1",
+			spacing = 30,
+			bgm = "theme-shallowoftheworld",
 			stopbgm = true,
 			asideType = 4,
-			bgm = "theme-shallowoftheworld",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1170,28 +1170,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "theme-nagato-meta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The fire erupts, and from it emerges Nagato bolstered by META power.",
-			bgm = "theme-nagato-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1234,10 +1234,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "A little dizzy. I think... I hallucinated some sights and sounds...",
 			typewriter = {
 				speed = 0.05,
@@ -1261,10 +1261,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9701060,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Huh...",
 			typewriter = {
 				speed = 0.05,
@@ -1288,10 +1288,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9701060,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "No, I don't think so. You're actually doing a lot better than I expected.",
 			typewriter = {
 				speed = 0.05,
@@ -1328,10 +1328,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Very well. We depart at once.",
 			typewriter = {
 				speed = 0.05,

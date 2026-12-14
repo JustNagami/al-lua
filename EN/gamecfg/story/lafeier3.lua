@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_104",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "We come to a small sweets store in the port's shopping district.",
+			bgName = "star_level_bg_104",
 			bgm = "story-richang-7",
+			say = "We come to a small sweets store in the port's shopping district.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "They have chocolates covered in gold leaves, cupcakes shaped like roses and unique sweets designed like paint on a color palette on sale.",
@@ -58,10 +58,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Tadah! This is one of my secret bases, the Dessert Gallery!",
 			typewriter = {
 				speed = 0.05,
@@ -85,10 +85,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No, no, it's edible art! Look at this...",
 			typewriter = {
 				speed = 0.05,
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "Raffaello points at a color palette cake in the display case.",
@@ -110,10 +110,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The white part is cream cheese, the red is strawberry jam, the purple is blueberry jam, the yellow is mango...",
 			typewriter = {
 				speed = 0.05,
@@ -124,10 +124,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Each \"paint\" tastes different! It's a palette that makes you choose the right color to taste!",
 			typewriter = {
 				speed = 0.05,
@@ -151,10 +151,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's right! To make sure my heart skips a beat like I want, I have to bring you to my favorite places!",
 			typewriter = {
 				speed = 0.05,
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "I watch Raffaello taste the cake, a sight that's all the more brilliant under the sunlight.",
@@ -176,10 +176,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...You know, I always eat these desserts, so why do they taste and look extra good today?",
 			typewriter = {
 				speed = 0.05,
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "Raffaello lifts a piece of the blue cake on her fork and holds it up to the sun.",
@@ -214,10 +214,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Doesn't this blue look a lot like today's sky? It's such a pretty azure, but it has this milky white glow when the light hits it...",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Blue's supposed to feel cool, but it looks so warm...",
 			typewriter = {
 				speed = 0.05,
@@ -255,10 +255,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No, that's not why! It feels warmer because I'm with you, dummy!",
 			typewriter = {
 				speed = 0.05,
@@ -269,10 +269,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But this isn't enough. My heart didn't throb the right way yet! Hmmm... how do I make it happen again...?",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Feed me please~☆",
 			typewriter = {
 				speed = 0.05,
@@ -307,8 +307,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "Faced with her direct demand, I have no option but to feed her the blue cake.",
@@ -318,8 +318,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "She takes a bite, puffing up her cheeks with a satisfied smile as she tastes the cake.",
@@ -332,10 +332,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mmm, delish! I've been drawing for so long I've gotten pretty hungry!",
 			typewriter = {
 				speed = 0.05,
@@ -356,8 +356,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "As soon as she's finished eating, I go to pick up another piece, only for Raffaello to snatch the fork out of my hand and point it at me.",
@@ -370,10 +370,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I can't be eating everything, you know. Here, have some too, Commander! Say \"ahhhn\"~",
 			typewriter = {
 				speed = 0.05,
@@ -394,8 +394,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "Beneath the sheer weight of her expectant gaze, I obediently open wide.",
@@ -408,10 +408,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "How is it?",
 			typewriter = {
 				speed = 0.05,
@@ -435,10 +435,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ehehehe♪",
 			typewriter = {
 				speed = 0.05,
@@ -446,8 +446,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "Raffaello grins contentedly and shifts her attention to the red cake this time.",
@@ -460,10 +460,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mmhhh, scrumptious! You give it a try too, Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's sooo delicious! Here, don't keep me waiting! Open wide~",
 			typewriter = {
 				speed = 0.05,
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "Her smile is so innocent and pure-hearted that the thought of refusing never once crosses my mind.",
@@ -512,10 +512,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "See? I told you~♪",
 			typewriter = {
 				speed = 0.05,
@@ -523,8 +523,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "Suddenly, Raffaello's satisfied smile turns into a bright red blush. She covers her face with her hands and peeks at me through her fingers.",
@@ -550,10 +550,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Uuuuu! My heart just skipped a beat! A real badump!",
 			typewriter = {
 				speed = 0.05,
@@ -577,10 +577,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... Let me keep feeding you for now... I want to savor this feeling a little longer!",
 			typewriter = {
 				speed = 0.05,
@@ -588,8 +588,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "Raffaello gently offers me more cake.",

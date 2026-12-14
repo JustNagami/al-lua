@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "春菜技能-伤害增加弹条",
 	cd = 0,
+	picture = "0",
+	desc = "",
 	painting = 1,
 	id = 111144,
-	picture = "0",
 	castCV = "skill",
-	desc = "",
 	aniEffect = {
 		effect = "jineng",
 		offset = {

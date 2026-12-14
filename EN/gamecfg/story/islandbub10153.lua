@@ -10,10 +10,10 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
-			characterId = 101500,
-			animation = "doubt",
+			say = "Hello? A customer? A real customer?",
 			hideType = 2,
-			say = "Hello? A customer? A real customer?"
+			characterId = 101500,
+			animation = "doubt"
 		}
 	}
 }

@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,12 +27,12 @@ return {
 			}
 		},
 		{
-			soundeffect = "event:/ui/knockdoor1",
-			side = 2,
 			bgName = "bg_guild_red_n",
+			side = 2,
+			bgm = "story-richang-lightsweet",
 			dir = 1,
 			actor_rotation = 350,
-			bgm = "story-richang-lightsweet",
+			soundeffect = "event:/ui/knockdoor1",
 			actor = 11800021,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -42,9 +42,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -55,10 +55,10 @@ return {
 			portrait = 403030,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "Prinz Eugen",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mikari, yes? Come in.",
 			typewriter = {
 				speed = 0.05,
@@ -68,8 +68,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_guild_red_n",
 			dir = 1,
+			bgName = "bg_guild_red_n",
 			actor_rotation = 350,
 			actor = 11800021,
 			nameColor = "#A9F548FF",
@@ -80,17 +80,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -163,13 +163,13 @@ return {
 			}
 		},
 		{
-			actor = 11800021,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 360,
+			actor = 11800021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait, what? You mean me?!",
 			typewriter = {
 				speed = 0.05,
@@ -216,13 +216,13 @@ return {
 			}
 		},
 		{
-			actor = 11800021,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 350,
+			actor = 11800021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Uhm... I'll try, but do you think I can deal with these documents?",
 			typewriter = {
 				speed = 0.05,
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "With Z2's instruction, Mikari started filling out the paperwork, and she actually did manage to pick up on it rather quickly.",
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "Meanwhile, the other Iron Blood members began to congregate into a crowd, drawn by the rare sight of \"Prinz Eugen\" actually working for once.",
@@ -358,8 +358,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "Thanks to Mikari and Z2, the workload rapidly decreased, and every document was ready for submission in no time.",
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "Everyone who had been watching from the sidelines nods along, only to shake their heads a moment later.",
@@ -410,13 +410,13 @@ return {
 			}
 		},
 		{
-			actor = 11800021,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 350,
+			actor = 11800021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Did I do something wrong? Did I mess up any of the paperwork?",
 			typewriter = {
 				speed = 0.05,
@@ -440,10 +440,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Eugen never actually does her paperwork, ever.",
 			typewriter = {
 				speed = 0.05,
@@ -454,10 +454,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She just scrawls on the pages with one hand, seemingly at random. And with the other hand, she just props up her chin or sucks on her finger.",
 			typewriter = {
 				speed = 0.05,
@@ -465,13 +465,13 @@ return {
 			}
 		},
 		{
-			actor = 11800021,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 350,
+			actor = 11800021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...What? Really?",
 			typewriter = {
 				speed = 0.05,
@@ -561,13 +561,13 @@ return {
 			}
 		},
 		{
-			actor = 11800021,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 350,
+			actor = 11800021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Does this count as making her do my bidding?",
 			typewriter = {
 				speed = 0.05,
@@ -668,8 +668,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "A crowd gathered around Mikari.",
@@ -679,8 +679,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "And very quickly, she started feeling a certain kind of pressure overwhelming her.",
@@ -721,10 +721,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She probably won't say it out loud, but I think I understand how she feels.",
 			typewriter = {
 				speed = 0.05,
@@ -748,12 +748,12 @@ return {
 			expression = 8,
 			side = 0,
 			bgName = "bg_guild_red_n",
-			actor = 11800021,
-			dir = 1,
-			actorName = "Miriella Angel Paratroopers/Mikari & Admiral Hipper",
-			actor_rotation = 350,
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor_rotation = 350,
+			actor = 11800021,
+			actorName = "Miriella Angel Paratroopers/Mikari & Admiral Hipper",
 			hidePaintObj = true,
 			say = "...You wouldn't understand at all! Don't even try!",
 			typewriter = {
@@ -764,8 +764,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 403010,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0

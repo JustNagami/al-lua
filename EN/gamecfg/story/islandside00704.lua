@@ -1,13 +1,13 @@
 return {
-	id = "ISLANDSIDE00704",
 	mode = 10,
+	id = "ISLANDSIDE00704",
 	cam_dir = 1,
 	map = {},
 	scripts = {
 		{
+			say = "No more noise now, right?",
 			animation = "talk",
 			characterId = 0,
-			say = "No more noise now, right?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

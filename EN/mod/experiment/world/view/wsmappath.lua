@@ -1,12 +1,12 @@
 local var_0_0 = class("WSMapPath", import("...BaseEntity"))
 
 var_0_0.Fields = {
-	wsObject = "table",
+	path = "table",
 	startPos = "table",
 	upOffset = "number",
 	theme = "table",
 	moveAction = "string",
-	path = "table",
+	wsObject = "table",
 	twId = "number",
 	paused = "boolean",
 	dirType = "number",

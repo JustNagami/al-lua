@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -24,20 +24,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_doav3_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Today, the Vacation Island broadcasting station has begun test streams, bringing cheerful sounds back to Patty's quiet radio.",
+			bgName = "bg_doav3_2",
 			bgm = "doa_guanqia",
+			say = "Today, the Vacation Island broadcasting station has begun test streams, bringing cheerful sounds back to Patty's quiet radio.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,9 +47,9 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
 			bgName = "bg_doav3_2",
 			hidePainting = true,
-			dir = 1,
 			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -59,17 +59,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -122,29 +122,29 @@ return {
 			}
 		},
 		{
-			actor = 10600140,
-			side = 2,
 			bgName = "bg_doav3_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 10600140,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My radio is finally playing sound again!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -155,10 +155,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_doav3_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It sounds like the broadcasting station is up and running. I should go and check on things. Would you like to join me?",
 			typewriter = {
 				speed = 0.05,
@@ -169,10 +169,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_doav3_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah, I'll go!",
 			typewriter = {
 				speed = 0.05,
@@ -180,9 +180,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_528",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When they enter the broadcasting center, a starry sky seems to hang down from the ceiling above.",
 			typewriter = {
@@ -190,17 +190,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -267,10 +267,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 104010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Elise, Patty. Welcome to the tournament broadcasting center.",
 			typewriter = {
 				speed = 0.05,
@@ -333,10 +333,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 104010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hehe, I'm glad you like it.",
 			typewriter = {
 				speed = 0.05,
@@ -373,10 +373,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Great idea. It works for me.",
 			typewriter = {
 				speed = 0.05,
@@ -387,10 +387,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hooray! Let's go, let's go!",
 			typewriter = {
 				speed = 0.05,
@@ -398,28 +398,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_528",
+			bgm = "story-richang",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A soft melody plays inside the studio.",
-			bgm = "story-richang",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -430,10 +430,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I can hear the sea and the waves in this song... It feels like I'm setting sail!",
 			typewriter = {
 				speed = 0.05,
@@ -457,10 +457,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 902020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Welcome to the studio, Patty.",
 			typewriter = {
 				speed = 0.05,
@@ -497,10 +497,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We're the ones in charge of broadcasting music during the tournament.",
 			typewriter = {
 				speed = 0.05,
@@ -511,10 +511,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hello hello! Thank you so much for bringing such wonderful music to Vacation Island!",
 			typewriter = {
 				speed = 0.05,
@@ -525,10 +525,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hehe, it's our job, after all. Do you like listening to music broadcasts?",
 			typewriter = {
 				speed = 0.05,
@@ -539,10 +539,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do I? I love it! Listening to the radio is my favorite thing, and I love every joyful song that comes through!",
 			typewriter = {
 				speed = 0.05,
@@ -566,10 +566,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Fine by me. Patty, you in?",
 			typewriter = {
 				speed = 0.05,
@@ -580,10 +580,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh? Can I really?! I can't wait!",
 			typewriter = {
 				speed = 0.05,
@@ -594,10 +594,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Alright... The song you're about to listen to is called Vacation Lane - Beachside Brilliance. I hope you enjoy.",
 			typewriter = {
 				speed = 0.05,
@@ -605,13 +605,13 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			bgm = "doa-az-pv-1",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

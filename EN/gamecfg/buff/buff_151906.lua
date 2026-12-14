@@ -39,9 +39,9 @@ return {
 	{
 		time = 4
 	},
-	init_effect = "",
-	name = "定身",
 	time = 2,
+	name = "定身",
+	init_effect = "",
 	picture = "",
 	desc = "敌方定身光环",
 	stack = 1,

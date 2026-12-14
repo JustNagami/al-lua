@@ -30,12 +30,12 @@ pg.base.game_room_template = {}
 
 ;(function()
 	pg.base.game_room_template[1] = {
+		id = 1,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1002,
-		add_type = 12,
-		type = 11,
-		id = 1,
-		add_base = 200,
 		icon = "diediele",
 		order = 1,
 		unlock_time = {
@@ -83,12 +83,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[2] = {
+		id = 2,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1003,
-		add_type = 12,
-		type = 11,
-		id = 2,
-		add_base = 200,
 		icon = "sanxiao",
 		order = 2,
 		unlock_time = {
@@ -128,26 +128,26 @@ pg.base.game_room_template = {}
 		game_help = {
 			{
 				icon = {
-					atlas = "helpbg/3match_1",
-					path = ""
+					path = "",
+					atlas = "helpbg/3match_1"
 				}
 			},
 			{
 				icon = {
-					atlas = "helpbg/3match_2",
-					path = ""
+					path = "",
+					atlas = "helpbg/3match_2"
 				}
 			},
 			{
 				icon = {
-					atlas = "helpbg/3match_3",
-					path = ""
+					path = "",
+					atlas = "helpbg/3match_3"
 				}
 			},
 			disableScroll = true,
 			pageMode = true,
-			ImageMode = true,
 			defaultpage = 1,
+			ImageMode = true,
 			windowSize = {
 				x = 1263,
 				y = 873
@@ -166,12 +166,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[3] = {
+		id = 3,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1004,
-		add_type = 12,
-		type = 11,
-		id = 3,
-		add_base = 200,
 		icon = "sheji",
 		order = 3,
 		unlock_time = {
@@ -219,12 +219,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[4] = {
+		id = 4,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1005,
-		add_type = 12,
-		type = 11,
-		id = 4,
-		add_base = 200,
 		icon = "xiaochi",
 		order = 4,
 		unlock_time = {
@@ -272,12 +272,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[5] = {
+		id = 5,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1006,
-		add_type = 12,
-		type = 11,
-		id = 5,
-		add_base = 200,
 		icon = "xiuxing",
 		order = 5,
 		unlock_time = {
@@ -317,20 +317,20 @@ pg.base.game_room_template = {}
 		game_help = {
 			{
 				icon = {
-					atlas = "helpbg/guinu_help1",
-					path = ""
+					path = "",
+					atlas = "helpbg/guinu_help1"
 				}
 			},
 			{
 				icon = {
-					atlas = "helpbg/guinu_help2",
-					path = ""
+					path = "",
+					atlas = "helpbg/guinu_help2"
 				}
 			},
 			disableScroll = true,
 			pageMode = true,
-			ImageMode = true,
 			defaultpage = 1,
+			ImageMode = true,
 			windowSize = {
 				x = 1263,
 				y = 873
@@ -349,12 +349,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[6] = {
+		id = 6,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1007,
-		add_type = 12,
-		type = 11,
-		id = 6,
-		add_base = 200,
 		icon = "dadishu",
 		order = 6,
 		unlock_time = {
@@ -402,12 +402,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[7] = {
+		id = 7,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1008,
-		add_type = 12,
-		type = 11,
-		id = 7,
-		add_base = 200,
 		icon = "jiujiupata",
 		order = 7,
 		unlock_time = {
@@ -455,12 +455,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[8] = {
+		id = 8,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1009,
-		add_type = 12,
-		type = 11,
-		id = 8,
-		add_base = 200,
 		icon = "fushun2",
 		order = 8,
 		unlock_time = {
@@ -508,12 +508,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[9] = {
+		id = 9,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1010,
-		add_type = 12,
-		type = 11,
-		id = 9,
-		add_base = 200,
 		icon = "zhuazhuale",
 		order = 9,
 		unlock_time = {
@@ -561,12 +561,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[10] = {
+		id = 10,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1011,
-		add_type = 12,
-		type = 11,
-		id = 10,
-		add_base = 200,
 		icon = "wanshengjie",
 		order = 10,
 		unlock_time = {
@@ -614,12 +614,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[11] = {
+		id = 11,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1012,
-		add_type = 12,
-		type = 11,
-		id = 11,
-		add_base = 200,
 		icon = "xueqiu",
 		order = 11,
 		unlock_time = {
@@ -667,12 +667,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[13] = {
+		id = 13,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1014,
-		add_type = 12,
-		type = 11,
-		id = 13,
-		add_base = 200,
 		icon = "songdangao",
 		order = 21,
 		unlock_time = {
@@ -720,12 +720,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[18] = {
+		id = 18,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1019,
-		add_type = 12,
-		type = 11,
-		id = 18,
-		add_base = 200,
 		icon = "niuzai",
 		order = 18,
 		unlock_time = {
@@ -773,12 +773,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[19] = {
+		id = 19,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1020,
-		add_type = 12,
-		type = 11,
-		id = 19,
-		add_base = 200,
 		icon = "binghu",
 		order = 19,
 		unlock_time = {
@@ -826,12 +826,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[20] = {
+		id = 20,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1021,
-		add_type = 12,
-		type = 11,
-		id = 20,
-		add_base = 200,
 		icon = "damaoxian3",
 		order = 20,
 		unlock_time = {
@@ -879,12 +879,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[21] = {
+		id = 21,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1022,
-		add_type = 12,
-		type = 11,
-		id = 21,
-		add_base = 200,
 		icon = "guanggao",
 		order = 22,
 		unlock_time = {
@@ -932,12 +932,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[22] = {
+		id = 22,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1023,
-		add_type = 12,
-		type = 11,
-		id = 22,
-		add_base = 200,
 		icon = "daxigua",
 		order = 23,
 		unlock_time = {
@@ -985,12 +985,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[23] = {
+		id = 23,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1024,
-		add_type = 12,
-		type = 11,
-		id = 23,
-		add_base = 200,
 		icon = "yinyue",
 		order = 24,
 		unlock_time = {
@@ -1038,12 +1038,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[24] = {
+		id = 24,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1025,
-		add_type = 12,
-		type = 11,
-		id = 24,
-		add_base = 200,
 		icon = "duomaomao",
 		order = 22,
 		unlock_time = {
@@ -1091,12 +1091,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[25] = {
+		id = 25,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1026,
-		add_type = 12,
-		type = 11,
-		id = 25,
-		add_base = 200,
 		icon = "bingjiling",
 		order = 23,
 		unlock_time = {
@@ -1144,12 +1144,12 @@ pg.base.game_room_template = {}
 		}
 	}
 	pg.base.game_room_template[26] = {
+		id = 26,
+		type = 11,
+		add_base = 200,
+		add_type = 12,
 		coin_max = 5,
 		game_id = 1027,
-		add_type = 12,
-		type = 11,
-		id = 26,
-		add_base = 200,
 		icon = "shuishang",
 		order = 27,
 		unlock_time = {

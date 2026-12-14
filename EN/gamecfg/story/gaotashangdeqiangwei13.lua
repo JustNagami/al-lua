@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "theme-lion",
 			sequence = {
@@ -24,27 +24,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_gaotaqiangwei_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_gaotaqiangwei_1",
 			say = "When Elizabeth META began her examination, the world underwent great change.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
 			hidePaintObj = true,
 			say = "The Buds of the Full Moon, which typically only flickered in or out of existence, began to glow one after another.",
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
 			hidePaintObj = true,
 			say = "Extradimensionals that lay dormant across the world suddenly turned violent. Glorious received countless alerts from more than twenty combat sectors, all at once.",
@@ -77,10 +77,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Everyone, the situation is rapidly deteriorating. Extradimensional hordes have awakened – the likelihood of a Beastly Tide has dramatically increased.",
 			typewriter = {
 				speed = 0.05,
@@ -91,10 +91,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "It's too dangerous to remain here. We must return to the Rose Tower and plan countermeasures.",
 			typewriter = {
 				speed = 0.05,
@@ -105,10 +105,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Rapidly deteriorating, you say? Is it related to the pupae suddenly glowing?",
 			typewriter = {
 				speed = 0.05,
@@ -132,10 +132,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "...Miss Elizabeth?",
 			typewriter = {
 				speed = 0.05,
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
 			hidePaintObj = true,
 			say = "Elizabeth META did not respond to her address.",
@@ -157,10 +157,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This is bad... Your Majesty, she can't hear us!",
 			typewriter = {
 				speed = 0.05,
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
 			hidePaintObj = true,
 			say = "It was then that everyone noticed something off about her.",
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
 			hidePaintObj = true,
 			say = "Her eyes were closed tight, and she didn't react to anyone's calls. It was as if she'd fallen into a deep sleep while still standing.",
@@ -284,10 +284,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You'll leave her alone here? Perhaps she could be transported to the Mesektet and brought back to the tower?",
 			typewriter = {
 				speed = 0.05,
@@ -311,10 +311,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Oh... Then I'll dispatch some Pawns to protect her.",
 			typewriter = {
 				speed = 0.05,
@@ -325,10 +325,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sounds like a plan. Chop-chop, Cleopatra. Land the Mesektet.",
 			typewriter = {
 				speed = 0.05,
@@ -351,28 +351,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_port_chongdong",
+			bgm = "theme-thetowerxvi",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Meanwhile, somewhere in the Tower...",
-			bgm = "theme-thetowerxvi",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -383,10 +383,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Position indication jammed again. It must be Magician.",
 			typewriter = {
 				speed = 0.05,
@@ -397,10 +397,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Tch... I should have kept watch here and had Memphis take Vestal with her instead.",
 			typewriter = {
 				speed = 0.05,
@@ -411,10 +411,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Stay calm, Helena.",
 			typewriter = {
 				speed = 0.05,
@@ -425,10 +425,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "If this is her doing, then the Commander's life shouldn't be endangered.",
 			typewriter = {
 				speed = 0.05,
@@ -439,10 +439,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Even still, that doesn't mean that there's no danger whatsoever.",
 			typewriter = {
 				speed = 0.05,
@@ -453,10 +453,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "That insane woman's directly picking a fight with me.",
 			typewriter = {
 				speed = 0.05,
@@ -467,10 +467,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "No... She activated that trap the instant I left. The timing is too convenient.",
 			typewriter = {
 				speed = 0.05,
@@ -481,10 +481,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Devil may not need the whale anymore thanks to her, but that doesn't mean she'll readily give it away to anyone who wants it.",
 			typewriter = {
 				speed = 0.05,
@@ -495,10 +495,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "But Magician's direct interference would change things. I see... That's why Devil kept the inside of the whale under such scrutiny once it was in Elizabeth's hands.",
 			typewriter = {
 				speed = 0.05,
@@ -509,10 +509,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Is she working with Devil, or is she simply using her? I don't know yet, but...",
 			typewriter = {
 				speed = 0.05,
@@ -523,10 +523,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Ugh... I've been blind. Even if Devil no longer needs it, she isn't the only one who would have a use for it.",
 			typewriter = {
 				speed = 0.05,
@@ -537,10 +537,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Magician isn't just after the whale. She's after the Commander, too...",
 			typewriter = {
 				speed = 0.05,
@@ -551,10 +551,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "But why?",
 			typewriter = {
 				speed = 0.05,
@@ -565,10 +565,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "This is awful. I can't sit idly by any longer.",
 			typewriter = {
 				speed = 0.05,
@@ -579,10 +579,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I just hope that this expedition can supplement the data missing from the Tower's database...",
 			typewriter = {
 				speed = 0.05,
@@ -593,10 +593,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "...I'll need to pass more information on to the Ashes.",
 			typewriter = {
 				speed = 0.05,

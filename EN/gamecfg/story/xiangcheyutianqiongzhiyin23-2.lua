@@ -7,17 +7,17 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_493",
+			bgm = "story-weimu-link",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			say = "...I'm sorry, Helena. I can't accept that offer.",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "She gazed at me, displaying neither joy nor sorrow, leaving me no option but to speak.",
 			typewriter = {
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "Helena bites her lip and sighs softly.",
 			typewriter = {
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "Lexington stands on the beach not far from us. Maybe she was there the whole time – I just never noticed her.",
 			typewriter = {
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "Lexington's voice quivers, but she does her best to stay calm.",
 			typewriter = {
@@ -540,8 +540,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "She gazes at me, eyes red from crying. I face her head-on.",
 			typewriter = {
@@ -562,8 +562,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "Finally, she gives me a gentle smile.",
 			typewriter = {
@@ -694,9 +694,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
+			side = 2,
 			say = "Amidst the azure torrent, the world is enveloped in light.",
 			typewriter = {
 				speed = 0.05,
@@ -710,14 +710,14 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_1104",
-			mode = 1,
 			asideType = 4,
-			spacing = 30,
+			mode = 1,
+			bgName = "star_level_bg_1104",
 			rectAlpha = 0,
+			spacing = 30,
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1

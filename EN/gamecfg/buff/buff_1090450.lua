@@ -26,9 +26,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				time = 10,
-				skill_id = 152171,
-				target = "TargetSelf"
+				skill_id = 152171
 			}
 		},
 		{
@@ -79,9 +79,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 10,
-					skill_id = 1090451,
-					target = "TargetSelf"
+					skill_id = 1090451
 				}
 			},
 			{
@@ -133,9 +133,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 10,
-					skill_id = 1090451,
-					target = "TargetSelf"
+					skill_id = 1090451
 				}
 			},
 			{
@@ -187,9 +187,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 10,
-					skill_id = 1090451,
-					target = "TargetSelf"
+					skill_id = 1090451
 				}
 			},
 			{
@@ -241,9 +241,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 10,
-					skill_id = 1090451,
-					target = "TargetSelf"
+					skill_id = 1090451
 				}
 			},
 			{
@@ -295,9 +295,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 10,
-					skill_id = 1090451,
-					target = "TargetSelf"
+					skill_id = 1090451
 				}
 			},
 			{
@@ -349,9 +349,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 10,
-					skill_id = 1090451,
-					target = "TargetSelf"
+					skill_id = 1090451
 				}
 			},
 			{
@@ -403,9 +403,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 10,
-					skill_id = 1090451,
-					target = "TargetSelf"
+					skill_id = 1090451
 				}
 			},
 			{
@@ -458,9 +458,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 10,
-					skill_id = 1090451,
-					target = "TargetSelf"
+					skill_id = 1090451
 				}
 			},
 			{
@@ -512,9 +512,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 10,
-					skill_id = 1090451,
-					target = "TargetSelf"
+					skill_id = 1090451
 				}
 			},
 			{
@@ -566,9 +566,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 10,
-					skill_id = 1090451,
-					target = "TargetSelf"
+					skill_id = 1090451
 				}
 			},
 			{
@@ -595,12 +595,12 @@ return {
 	desc_get = "当鱼雷命中敌人时，有4%概率触发集火信号，持续8秒，将导致该敌舰受到鱼雷的伤害提高20%（不可叠加）",
 	name = "集火信号-鱼雷",
 	init_effect = "",
+	id = 1090450,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "当鱼雷命中敌人时，有4%概率触发集火信号，持续8秒，将导致该敌舰受到鱼雷的伤害提高20%(40%)（不可叠加）",
 	stack = 1,
-	id = 1090450,
+	color = "red",
 	icon = 2120,
 	last_effect = ""
 }

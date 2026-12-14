@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-richang-refreshing",
 			side = 2,
 			bgName = "bg_tolove_1",
+			soundeffect = "event:/battle/boom2",
+			bgm = "story-richang-refreshing",
 			nameColor = "#A9F548FF",
 			say = "KABOOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "With that last blow, the enormous enemy slowly sank into the ocean.",
 			typewriter = {
@@ -85,8 +85,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tolove_1",
-			actor = 11100020,
 			dir = 1,
+			actor = 11100020,
 			nameColor = "#A9F548FF",
 			say = "Woohoo! Down for the count!",
 			typewriter = {
@@ -95,8 +95,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "However, with that sigh of relief came a change.",
 			typewriter = {
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "The enemy's wreckage shone with an eerie red light, and the waters around it began to whip up into a roil.",
 			typewriter = {
@@ -140,8 +140,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_tolove_1",
-			actor = 11100040,
 			dir = 1,
+			actor = 11100040,
 			nameColor = "#A9F548FF",
 			say = "Danger! Everyone, retreat!",
 			typewriter = {
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Questy MacGuffin",
+			side = 2,
 			bgName = "bg_tolove_1",
 			nameColor = "#A9F548FF",
 			say = "WARNING. RIGGING POWER INSUFFICIENT.",
@@ -166,8 +166,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Questy MacGuffin",
+			side = 2,
 			bgName = "bg_tolove_1",
 			nameColor = "#A9F548FF",
 			say = "WARNING! ENEMY HIGH-ENERGY REACTION!",
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Questy MacGuffin",
+			side = 2,
 			bgName = "bg_tolove_1",
 			nameColor = "#A9F548FF",
 			say = "RETREAT IMMEDIATELY!",
@@ -200,8 +200,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "They desperately tried to pilot their slowed rigging away from the explosion.",
 			typewriter = {
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "But it was too late. The explosion sent a wave of fire that quickly closed in–",
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "However, in that instant, they heard a woman's voice in the distance.",
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "A powerful force burst above them, blowing away the shockwave and flames alike with ease.",
@@ -268,8 +268,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "Shortly after, when the smoke had cleared, the woman they'd heard finally showed herself.",
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "She and her companions approached, each equipped with their own rigging.",
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "Standing at the front of them was a girl with striking blonde hair – the one who'd given the order before.",

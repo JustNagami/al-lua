@@ -7,30 +7,30 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			soundeffect = "event:/ui/didi",
-			say = "BEEP BEEP!",
 			bgm = "battle-tulipa",
+			soundeffect = "event:/ui/didi",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -41,10 +41,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, the Northern Parliament fleet has finished its elimination mission.",
 			typewriter = {
 				speed = 0.05,
@@ -55,10 +55,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We're now starting to surround the Mirror Sea's central control tower from the southwest. Expected to be in the designated position within an hour.",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We'll begin an all-out attack once we link up with the Northern Parliament's fleet!",
 			typewriter = {
 				speed = 0.05,
@@ -108,13 +108,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
+			soundeffect = "event:/ui/didi",
 			nameColor = "#A9F548FF",
 			say = "BEEP BEEP!",
-			soundeffect = "event:/ui/didi",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -176,10 +176,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh? But we haven't seen anything you could call a new weapon so far...",
 			typewriter = {
 				speed = 0.05,

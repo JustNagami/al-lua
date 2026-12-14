@@ -1,7 +1,7 @@
 return {
 	{
-		characterId = 19903,
-		say = "Teacher... The ocean... is super big! Let's... build a sandcastle together! ...Okay?"
+		say = "Teacher... The ocean... is super big! Let's... build a sandcastle together! ...Okay?",
+		characterId = 19903
 	},
 	{
 		emoji = 2,

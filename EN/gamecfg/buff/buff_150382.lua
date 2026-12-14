@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 150382,
 	picture = "",
 	desc = "鲱鱼2技能",
 	stack = 1,
-	id = 150382,
+	color = "red",
 	last_effect = "",
 	effect_list = {
 		{
@@ -15,8 +15,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "oxyAtkDuration",
-				number = -1
+				number = -1,
+				attr = "oxyAtkDuration"
 			}
 		},
 		{

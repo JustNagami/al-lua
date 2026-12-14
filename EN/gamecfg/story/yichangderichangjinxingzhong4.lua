@@ -7,24 +7,24 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
+			NextIcon = 1,
 			side = 2,
-			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_522",
 			bgm = "story-ghostnight-fascinsting",
+			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "As I open the door to the reference room, a faint scarlet light shrouded in a thin mist rushes out of the door, along with an eerie melody that rings in my ears.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -32,14 +32,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "The room, which should have been lined with bookshelves and documents, is suddenly turned into a stage bathed in red moody light.",
 			typewriter = {
 				speed = 0.05,
@@ -64,11 +64,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "You made this illusion?",
 			typewriter = {
 				speed = 0.05,
@@ -90,14 +90,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "Yorck stands on the red spotlight and spins in place. The silken sash attached to her hoop draws perfect arcs in the wake of her motion.",
 			typewriter = {
 				speed = 0.05,
@@ -136,11 +136,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "It feels like you're about to swallow me whole.",
 			typewriter = {
 				speed = 0.05,
@@ -176,14 +176,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "Her taunts have no effect on me, but I still choose to step onto the stage and extend a hand to her.",
 			typewriter = {
 				speed = 0.05,
@@ -191,14 +191,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "The moment our fingers touch, the sash suddenly billows.",
 			typewriter = {
 				speed = 0.05,
@@ -210,11 +210,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "So this is how you steal the lead from your partner.",
 			typewriter = {
 				speed = 0.05,
@@ -249,14 +249,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "With each step, our surroundings seem to fold up on themselves, before expanding endlessly once again.",
 			typewriter = {
 				speed = 0.05,
@@ -264,14 +264,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "An upside-down old castle, a burning rose... Countless incredible illusions shift in and out of existence as the music plays like reflections racing across the water's surface.",
 			typewriter = {
 				speed = 0.05,
@@ -311,11 +311,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "That's a tempting offer.",
 			typewriter = {
 				speed = 0.05,
@@ -341,11 +341,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "Not quite. I'm just looking for the right pace.",
 			typewriter = {
 				speed = 0.05,
@@ -353,14 +353,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "I use the momentum of the turn step and shift the timing by half a beat on purpose, then transition to a new rhythm in the next bar.",
 			typewriter = {
 				speed = 0.05,
@@ -368,14 +368,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "The scarlet light from the hoop falters, and the illusions begin to crumble around us.",
 			typewriter = {
 				speed = 0.05,
@@ -414,11 +414,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "If the music isn't over, I just need to keep dancing until it is.",
 			typewriter = {
 				speed = 0.05,
@@ -426,14 +426,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "Yorck falls backwards due to the momentum, but I catch her in my arms, feeling the full weight of her waist as her center of gravity shifts.",
 			typewriter = {
 				speed = 0.05,
@@ -441,14 +441,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "As the two of us stop, the illusions also freeze in place around us.",
 			typewriter = {
 				speed = 0.05,
@@ -470,14 +470,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "She takes my hand and slowly guides it up, letting it glide through the contours of her curves. I can even feel her rising heartbeat through the fabric.",
 			typewriter = {
 				speed = 0.05,
@@ -485,14 +485,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "The elegant melody enveloping us transitions into a sweet, romantic tune.",
 			typewriter = {
 				speed = 0.05,

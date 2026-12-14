@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024鲁梅活动 永恒之星",
 	time = 0,
-	color = "yellow",
+	name = "2024鲁梅活动 永恒之星",
+	init_effect = "",
+	id = 201199,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201199,
+	color = "yellow",
 	icon = 201199,
 	last_effect = "",
 	effect_list = {

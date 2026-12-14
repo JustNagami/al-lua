@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_509",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "It's a pleasantly sunny spring afternoon, and the park's flowers are in marvelous bloom, stretching out like a soft pink-and-white cloud.",
+			bgName = "star_level_bg_509",
 			bgm = "qe-ova-2",
+			say = "It's a pleasantly sunny spring afternoon, and the park's flowers are in marvelous bloom, stretching out like a soft pink-and-white cloud.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,22 +29,22 @@ return {
 			}
 		},
 		{
-			actor = 3200,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_509",
-			hidePaintObj = true,
-			actorName = "Lora",
 			side = 2,
-			say = "Wooow! This place is beautiful!",
+			bgName = "star_level_bg_509",
 			tbActor = true,
+			actor = 3200,
+			actorName = "Lora",
+			hidePaintObj = true,
+			say = "Wooow! This place is beautiful!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "Lora is wearing light spring clothing. Holding my hand, she walks with me among the flowers.",
@@ -57,10 +57,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_509",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "{tb}, look! That tree is blooming even prettier than the rest!",
 			typewriter = {
@@ -72,10 +72,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_509",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "We should be able to snap some incredible photos with that in the back!",
 			typewriter = {
@@ -87,10 +87,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_509",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Let's go!",
 			typewriter = {
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg25",
 			mode = 1,
+			bgName = "bg_project_explorer_cg25",
 			sequence = {
 				{
 					"",
@@ -108,17 +108,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -126,8 +126,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			say = "With a modest sprint, she leads me close to the tree. Gazing up, she strikes a pose to catch flower petals with her open hands.",
@@ -137,8 +137,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			say = "I lift the camera and take a picture of her amidst the fluttering petals.",
@@ -197,8 +197,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			say = "That moment, a breeze blows by and brushes a few petals against her hair. Not one to miss this chance, I press the shutter and capture the moment.",
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -244,8 +244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			say = "The shutter clicks as she laughs, one wonderful moment after the next captured by the camera.",
@@ -257,11 +257,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
-			actorName = "Lora",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "I'm so happy! All these pictures look so pretty. I'm not sure which to pick...",
 			typewriter = {
@@ -269,17 +269,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -287,8 +287,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "She looks through the pictures in the camera album fondly, then suddenly looks up at me, her eyes twinkling.",
@@ -298,22 +298,22 @@ return {
 			}
 		},
 		{
-			actor = 3200,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_509",
-			hidePaintObj = true,
-			actorName = "Lora",
 			side = 2,
-			say = "Oh yeah, we haven't taken a selfie together yet! Let's do that!",
+			bgName = "star_level_bg_509",
 			tbActor = true,
+			actor = 3200,
+			actorName = "Lora",
+			hidePaintObj = true,
+			say = "Oh yeah, we haven't taken a selfie together yet! Let's do that!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "Before I can even respond, she hooks her arm around mine and brings me under the tree.",
@@ -326,10 +326,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_509",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Alright, let's see a big smile for the camera!",
 			typewriter = {
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "As the final sound of the countdown timer chimes, she moves closer and tightens her grip on my arm.",
@@ -349,8 +349,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "CLICK!",
@@ -360,8 +360,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "The camera captures the petals fluttering in the air, and something more beautiful than the spring itself – her smile.",

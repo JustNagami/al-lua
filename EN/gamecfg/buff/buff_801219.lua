@@ -42,12 +42,12 @@ return {
 	desc_get = "暴风领域",
 	name = "",
 	init_effect = "",
+	id = 801219,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801219,
+	color = "red",
 	icon = 800647,
 	last_effect = ""
 }

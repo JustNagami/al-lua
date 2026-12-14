@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.8,
-				target = "TargetSelf",
 				skill_id = 111154,
+				target = "TargetSelf",
 				quota = 1
 			}
 		}

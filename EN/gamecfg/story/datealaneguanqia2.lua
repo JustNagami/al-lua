@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			soundeffect = "event:/battle/boom2",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOOM!",
 			bgm = "dal-az-battle",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Another Siren fleet is reduced to wreckage following an intense explosion.",
@@ -104,10 +104,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's making me think the situation might be far worse than our recon suggested at first.",
 			typewriter = {
 				speed = 0.05,
@@ -167,10 +167,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 107099,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "Judging by the footage... I think it's an airship.",
 			typewriter = {
 				speed = 0.05,
@@ -264,9 +264,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_211",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Meanwhile...",
 			typewriter = {
@@ -278,17 +278,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -296,12 +296,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_211",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -350,10 +350,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "???",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Tsk... There's no end to these dang things!",
 			typewriter = {
 				speed = 0.05,
@@ -364,10 +364,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "???",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I thought this Fraxinus dead ringer of a ship was all form over function, but these defenses and power systems are better than I expected.",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "???",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Its firepower is nothing to scoff at, either.",
 			typewriter = {
 				speed = 0.05,
@@ -392,10 +392,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "???",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But, having said that...",
 			typewriter = {
 				speed = 0.05,
@@ -403,12 +403,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_211",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -457,10 +457,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "???",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why do I still have to fight with my own weapons?",
 			typewriter = {
 				speed = 0.05,
@@ -471,10 +471,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "???",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sigh*... These enemies remind me of the AST quite a bit, but they don't seem human. They're more like some sort of intelligent life-form.",
 			typewriter = {
 				speed = 0.05,
@@ -485,10 +485,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "???",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Can only hope everyone else is okay...",
 			typewriter = {
 				speed = 0.05,
@@ -496,13 +496,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Onboard Communicator",
+			side = 2,
 			bgName = "star_level_bg_211",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

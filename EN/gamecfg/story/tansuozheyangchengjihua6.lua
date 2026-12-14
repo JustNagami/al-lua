@@ -10,12 +10,12 @@ return {
 		{
 			expression = 11,
 			side = 2,
-			bgName = "star_level_bg_702",
-			tbActor = true,
-			actorName = "Lora",
-			bgm = "qe-ova-13",
-			actor = 3002,
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_702",
+			bgm = "qe-ova-13",
+			tbActor = true,
+			actor = 3002,
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "{tb}, where are we going today?",
 			typewriter = {
@@ -23,9 +23,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -62,10 +62,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_702",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "I-it would?",
 			typewriter = {
@@ -90,10 +90,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "star_level_bg_702",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Oh! I-I just got so excited I couldn't help it. Heehee...",
 			typewriter = {
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg34",
 			mode = 1,
+			bgName = "bg_project_explorer_cg34",
 			sequence = {
 				{
 					"",
@@ -111,17 +111,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg34",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg34",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -166,8 +166,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg34",
 			hidePaintObj = true,
 			say = "She picks up a leaf and slowly extends it before a rabbit. She's so nervous that even her tail is stiff as a board.",
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg34",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg34",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg34",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -213,8 +213,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg34",
 			hidePaintObj = true,
 			say = "She drags me into the bunny enclosure and places a leaf in the palm of my hand.",
@@ -224,8 +224,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg34",
 			hidePaintObj = true,
 			say = "I present it to another rabbit, this one grey in color. It hesitates for a bit, but it sniffs the smell of the leaf and leaps forward with a hippity hop to eat the leaf that Lora's holding.",
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg34",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg34",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg34",
 			hidePaintObj = true,
 			say = "I pick up a new leaf and present it. This time, Lora suddenly comes up and takes a chomp out of it.",
@@ -270,8 +270,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg34",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -282,27 +282,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_702",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_702",
 			say = "I immediately bring Lora away to rinse the leaf bits out of her mouth.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -326,10 +326,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_702",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Because... Because even if the bunnies don't trust you...",
 			typewriter = {
@@ -341,10 +341,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "star_level_bg_702",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "I will always... always trust you, {tb}.",
 			typewriter = {

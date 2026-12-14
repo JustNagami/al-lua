@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 40561,
 	picture = "",
 	desc = "战术-命中II",
 	stack = 1,
-	id = 40561,
+	color = "yellow",
 	icon = 40560,
 	last_effect = "",
 	effect_list = {

@@ -63,8 +63,8 @@ end
 var_0_0.States = {
 	LearnAble = 1,
 	LearnFinished = 3,
-	None = 0,
-	Learning = 2
+	Learning = 2,
+	None = 0
 }
 
 function var_0_0.getTacticsStateForShow(arg_9_0)

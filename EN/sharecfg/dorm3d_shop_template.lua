@@ -61,8 +61,8 @@ pg.base.dorm3d_shop_template = {}
 
 ;(function()
 	pg.base.dorm3d_shop_template[1] = {
-		name = "Sweet Secret",
 		rarity = 4,
+		name = "Sweet Secret",
 		type = 1,
 		room_id = 20220,
 		unlock = "",
@@ -83,8 +83,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[2] = {
-		name = "Afternoon Dreamhome",
 		rarity = 4,
+		name = "Afternoon Dreamhome",
 		type = 1,
 		room_id = 20220,
 		unlock = "",
@@ -105,8 +105,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[3] = {
-		name = "Tanuki Cushion",
 		rarity = 4,
+		name = "Tanuki Cushion",
 		type = 1,
 		room_id = 30221,
 		unlock = "",
@@ -128,8 +128,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[4] = {
-		name = "Podcast Table",
 		rarity = 4,
+		name = "Podcast Table",
 		type = 1,
 		room_id = 30221,
 		unlock = "",
@@ -151,8 +151,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[5] = {
-		name = "Christmas Eve Sleigh Sofa",
 		rarity = 5,
+		name = "Christmas Eve Sleigh Sofa",
 		type = 1,
 		room_id = 20220,
 		unlock = "",
@@ -171,8 +171,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[6] = {
-		name = "Where Warmth Lingers",
 		rarity = 5,
+		name = "Where Warmth Lingers",
 		type = 1,
 		room_id = 30221,
 		unlock = "",
@@ -191,8 +191,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[7] = {
-		name = "Teatime Indulgence",
 		rarity = 4,
+		name = "Teatime Indulgence",
 		type = 1,
 		room_id = 19903,
 		unlock = "",
@@ -214,8 +214,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[8] = {
-		name = "Boat of the Starry Night",
 		rarity = 4,
+		name = "Boat of the Starry Night",
 		type = 1,
 		room_id = 19903,
 		unlock = "",
@@ -237,8 +237,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[9] = {
-		name = "Cleaning Supplies Toolbox",
 		rarity = 4,
+		name = "Cleaning Supplies Toolbox",
 		type = 2,
 		room_id = 20220,
 		unlock = "",
@@ -259,8 +259,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[10] = {
-		name = "Royal Tea Set",
 		rarity = 4,
+		name = "Royal Tea Set",
 		type = 2,
 		room_id = 20220,
 		unlock = "",
@@ -281,8 +281,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[11] = {
-		name = "Sincere Loafers",
 		rarity = 4,
+		name = "Sincere Loafers",
 		type = 2,
 		room_id = 30221,
 		unlock = "",
@@ -303,8 +303,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[12] = {
-		name = "Heart in Crayon",
 		rarity = 4,
+		name = "Heart in Crayon",
 		type = 2,
 		room_id = 19903,
 		unlock = "",
@@ -325,8 +325,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[13] = {
-		name = "Romantic's Bouquet",
 		rarity = 3,
+		name = "Romantic's Bouquet",
 		type = 2,
 		room_id = 0,
 		unlock = "",
@@ -349,8 +349,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[14] = {
-		name = "Cake Gift Box",
 		rarity = 3,
+		name = "Cake Gift Box",
 		type = 2,
 		room_id = 0,
 		unlock = "",
@@ -370,8 +370,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[15] = {
-		name = "Sirius - Beach Invitation",
 		rarity = 4,
+		name = "Sirius - Beach Invitation",
 		type = 3,
 		room_id = 20220,
 		unlock = "",
@@ -391,8 +391,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[16] = {
-		name = "Noshiro - Beach Invitation",
 		rarity = 4,
+		name = "Noshiro - Beach Invitation",
 		type = 3,
 		room_id = 30221,
 		unlock = "",
@@ -411,8 +411,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[17] = {
-		name = "Anchorage - Beach Invitation",
 		rarity = 4,
+		name = "Anchorage - Beach Invitation",
 		type = 3,
 		room_id = 19903,
 		unlock = "",
@@ -431,8 +431,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[18] = {
-		name = "Foot Massager",
 		rarity = 4,
+		name = "Foot Massager",
 		type = 2,
 		room_id = 30221,
 		unlock = "",
@@ -453,8 +453,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[19] = {
-		name = "Starry Corner",
 		rarity = 4,
+		name = "Starry Corner",
 		type = 1,
 		room_id = 10517,
 		unlock = "",
@@ -476,8 +476,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[20] = {
-		name = "Crystal Candy",
 		rarity = 4,
+		name = "Crystal Candy",
 		type = 2,
 		room_id = 10517,
 		unlock = "",
@@ -498,8 +498,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[21] = {
-		name = "New Jersey's Café Invitation",
 		rarity = 4,
+		name = "New Jersey's Café Invitation",
 		type = 3,
 		room_id = 10517,
 		unlock = "",
@@ -518,8 +518,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[22] = {
-		name = "Serene Moment",
 		rarity = 4,
+		name = "Serene Moment",
 		type = 1,
 		room_id = 30221,
 		unlock = "",
@@ -541,8 +541,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[23] = {
-		name = "Exercise Bike",
 		rarity = 4,
+		name = "Exercise Bike",
 		type = 1,
 		room_id = 10517,
 		unlock = "",
@@ -564,8 +564,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[24] = {
-		name = "Elegant Frame",
 		rarity = 4,
+		name = "Elegant Frame",
 		type = 2,
 		room_id = 19903,
 		unlock = "",
@@ -586,8 +586,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[25] = {
-		name = "Seaside Slide",
 		rarity = 5,
+		name = "Seaside Slide",
 		type = 1,
 		room_id = 0,
 		unlock = "",
@@ -606,8 +606,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[26] = {
-		name = "Dream in the Clouds",
 		rarity = 4,
+		name = "Dream in the Clouds",
 		type = 1,
 		room_id = 19903,
 		unlock = "",
@@ -629,8 +629,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[27] = {
-		name = "Love Nest",
 		rarity = 4,
+		name = "Love Nest",
 		type = 1,
 		room_id = 30707,
 		unlock = "",
@@ -652,8 +652,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[28] = {
-		name = "Love Enshackled",
 		rarity = 4,
+		name = "Love Enshackled",
 		type = 2,
 		room_id = 30707,
 		unlock = "",
@@ -674,8 +674,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[29] = {
-		name = "Taihou's Café Invitation",
 		rarity = 4,
+		name = "Taihou's Café Invitation",
 		type = 3,
 		room_id = 30707,
 		unlock = "",
@@ -694,8 +694,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[30] = {
-		name = "Sanctuary Beyond Heavens",
 		rarity = 4,
+		name = "Sanctuary Beyond Heavens",
 		type = 1,
 		room_id = 10517,
 		unlock = "",
@@ -717,8 +717,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[31] = {
-		name = "Floralized Rhythm",
 		rarity = 5,
+		name = "Floralized Rhythm",
 		type = 1,
 		room_id = 30707,
 		unlock = "",
@@ -740,8 +740,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[32] = {
-		name = "The Perfect Maid's Guidebook",
 		rarity = 4,
+		name = "The Perfect Maid's Guidebook",
 		type = 2,
 		room_id = 20220,
 		unlock = "",
@@ -762,8 +762,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[33] = {
-		name = "Crimson Tranquility",
 		rarity = 4,
+		name = "Crimson Tranquility",
 		type = 1,
 		room_id = 49905,
 		unlock = "",
@@ -785,8 +785,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[34] = {
-		name = "Tulip Glass",
 		rarity = 4,
+		name = "Tulip Glass",
 		type = 2,
 		room_id = 49905,
 		unlock = "",
@@ -807,8 +807,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[35] = {
-		name = "Ägir's Café Invitation",
 		rarity = 4,
+		name = "Ägir's Café Invitation",
 		type = 3,
 		room_id = 49905,
 		unlock = "",
@@ -827,8 +827,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[36] = {
-		name = "Sirius's Café Invitation",
 		rarity = 4,
+		name = "Sirius's Café Invitation",
 		type = 3,
 		room_id = 20220,
 		unlock = "",
@@ -847,8 +847,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[37] = {
-		name = "IB-7 Smart Refrigerator",
 		rarity = 4,
+		name = "IB-7 Smart Refrigerator",
 		type = 1,
 		room_id = 10517,
 		unlock = "",
@@ -870,8 +870,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[38] = {
-		name = "Elegant Cherry Blossom Seating",
 		rarity = 4,
+		name = "Elegant Cherry Blossom Seating",
 		type = 1,
 		room_id = 30707,
 		unlock = "",
@@ -893,8 +893,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[39] = {
-		name = "Haven of Innocence",
 		rarity = 4,
+		name = "Haven of Innocence",
 		type = 1,
 		room_id = 19903,
 		unlock = "",
@@ -916,8 +916,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[40] = {
-		name = "Quiet Contemplation",
 		rarity = 4,
+		name = "Quiet Contemplation",
 		type = 1,
 		room_id = 49905,
 		unlock = "",
@@ -939,8 +939,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[41] = {
-		name = "Gamepad",
 		rarity = 4,
+		name = "Gamepad",
 		type = 2,
 		room_id = 10517,
 		unlock = "",
@@ -961,8 +961,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[42] = {
-		name = "Scarlet Invite",
 		rarity = 4,
+		name = "Scarlet Invite",
 		type = 2,
 		room_id = 30707,
 		unlock = "",
@@ -983,8 +983,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[43] = {
-		name = "Revolving Data Inspector",
 		rarity = 4,
+		name = "Revolving Data Inspector",
 		type = 1,
 		room_id = 79902,
 		unlock = "",
@@ -1006,8 +1006,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[44] = {
-		name = "Instinct Instructor",
 		rarity = 4,
+		name = "Instinct Instructor",
 		type = 2,
 		room_id = 79902,
 		unlock = "",
@@ -1028,8 +1028,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[45] = {
-		name = "Garage Invitation: Admiral Nakhimov",
 		rarity = 4,
+		name = "Garage Invitation: Admiral Nakhimov",
 		type = 3,
 		room_id = 79902,
 		unlock = "",
@@ -1048,8 +1048,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[46] = {
-		name = "Burgundy Leisure",
 		rarity = 4,
+		name = "Burgundy Leisure",
 		type = 1,
 		room_id = 49905,
 		unlock = "",
@@ -1071,8 +1071,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[47] = {
-		name = "Melting Affections",
 		rarity = 5,
+		name = "Melting Affections",
 		type = 1,
 		room_id = 49905,
 		unlock = "",
@@ -1094,8 +1094,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[48] = {
-		name = "A Lifetime of Learning",
 		rarity = 4,
+		name = "A Lifetime of Learning",
 		type = 1,
 		room_id = 20707,
 		unlock = "",
@@ -1117,8 +1117,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[49] = {
-		name = "Heart-Pounding Note",
 		rarity = 4,
+		name = "Heart-Pounding Note",
 		type = 2,
 		room_id = 20707,
 		unlock = "",
@@ -1139,8 +1139,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[50] = {
-		name = "Garage Invitation: Implacable",
 		rarity = 4,
+		name = "Garage Invitation: Implacable",
 		type = 3,
 		room_id = 20707,
 		unlock = "",
@@ -1159,8 +1159,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[51] = {
-		name = "Nyakhimov's Dream Home",
 		rarity = 4,
+		name = "Nyakhimov's Dream Home",
 		type = 1,
 		room_id = 79902,
 		unlock = "",

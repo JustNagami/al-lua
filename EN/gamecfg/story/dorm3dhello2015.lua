@@ -1,22 +1,22 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DHELLO2015",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO2015",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
-			actorName = 30221,
-			nameColor = "#FFFFFF",
-			hidePaintObj = true,
-			say = "I-I don't say this often, but... when I look at you, I suddenly realize how much I rely on you. Could you, um, lean on me more often as well? I just want to be by your side as much as possible...",
 			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello15",
+			actorName = 30221,
+			hidePaintObj = true,
+			side = 2,
+			nameColor = "#FFFFFF",
+			say = "I-I don't say this often, but... when I look at you, I suddenly realize how much I rely on you. Could you, um, lean on me more often as well? I just want to be by your side as much as possible...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

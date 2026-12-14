@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 100
+				number = 100,
+				attr = "attackRating"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 100
+				number = 100,
+				attr = "loadSpeed"
 			}
 		},
 		{
@@ -29,8 +29,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatioByBulletTorpedo",
-				number = -0.1
+				number = -0.1,
+				attr = "injureRatioByBulletTorpedo"
 			}
 		}
 	},
@@ -43,8 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 100
+					number = 100,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -54,8 +54,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 100
+					number = 100,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -65,45 +65,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.1
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "attackRating",
-					number = 200
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 200
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.111
+					number = -0.1,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -117,8 +80,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 300
+					number = 200,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -128,8 +91,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 300
+					number = 200,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -139,8 +102,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.122
+					number = -0.111,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -154,8 +117,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 400
+					number = 300,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -165,8 +128,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 400
+					number = 300,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -176,8 +139,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.133
+					number = -0.122,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -191,8 +154,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 500
+					number = 400,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -202,8 +165,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 500
+					number = 400,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -213,8 +176,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.144
+					number = -0.133,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -228,8 +191,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 600
+					number = 500,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -239,8 +202,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 600
+					number = 500,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -250,8 +213,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.155
+					number = -0.144,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -265,8 +228,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 700
+					number = 600,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -276,8 +239,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 700
+					number = 600,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -287,8 +250,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.166
+					number = -0.155,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -302,8 +265,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 800
+					number = 700,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -313,8 +276,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 800
+					number = 700,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -324,8 +287,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.177
+					number = -0.166,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -339,8 +302,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 900
+					number = 800,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -350,8 +313,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 900
+					number = 800,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -361,8 +324,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.188
+					number = -0.177,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -376,8 +339,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1000
+					number = 900,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -387,8 +350,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1000
+					number = 900,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -398,19 +361,56 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.2
+					number = -0.188,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
 	},
-	color = "",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "attackRating"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "loadSpeed"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = -0.2,
+					attr = "injureRatioByBulletTorpedo"
+				}
+			}
+		}
+	},
+	id = 19991,
 	name = "",
 	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 19991,
+	color = "",
 	icon = 19990,
 	last_effect = ""
 }

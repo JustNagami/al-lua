@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 902400,
 	picture = "",
 	desc = "强化版901010",
 	stack = 1,
-	id = 902400,
+	color = "red",
 	icon = 902400,
 	last_effect = "",
 	shipInfoScene = {
@@ -69,8 +69,8 @@ return {
 			arg_list = {
 				minTargetNumber = 1,
 				buff_id = 901014,
-				target = "TargetSelf",
 				maxTargetNumber = 1,
+				target = "TargetSelf",
 				check_target = {
 					"TargetPlayerVanguardFleet",
 					"TargetShipTag"
@@ -88,8 +88,8 @@ return {
 			arg_list = {
 				minTargetNumber = 2,
 				buff_id = 901015,
-				target = "TargetSelf",
 				maxTargetNumber = 2,
+				target = "TargetSelf",
 				check_target = {
 					"TargetPlayerVanguardFleet",
 					"TargetShipTag"
@@ -107,8 +107,8 @@ return {
 			arg_list = {
 				minTargetNumber = 3,
 				buff_id = 901016,
-				target = "TargetSelf",
 				maxTargetNumber = 3,
+				target = "TargetSelf",
 				check_target = {
 					"TargetPlayerVanguardFleet",
 					"TargetShipTag"
@@ -126,8 +126,8 @@ return {
 			arg_list = {
 				minTargetNumber = 1,
 				buff_id = 901024,
-				target = "TargetSelf",
 				maxTargetNumber = 1,
+				target = "TargetSelf",
 				check_target = {
 					"TargetPlayerVanguardFleet",
 					"TargetShipTag"
@@ -145,8 +145,8 @@ return {
 			arg_list = {
 				minTargetNumber = 2,
 				buff_id = 901025,
-				target = "TargetSelf",
 				maxTargetNumber = 2,
+				target = "TargetSelf",
 				check_target = {
 					"TargetPlayerVanguardFleet",
 					"TargetShipTag"
@@ -164,8 +164,8 @@ return {
 			arg_list = {
 				minTargetNumber = 3,
 				buff_id = 901026,
-				target = "TargetSelf",
 				maxTargetNumber = 3,
+				target = "TargetSelf",
 				check_target = {
 					"TargetPlayerVanguardFleet",
 					"TargetShipTag"

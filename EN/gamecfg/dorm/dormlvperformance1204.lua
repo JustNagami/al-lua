@@ -1,23 +1,23 @@
 return {
 	{
-		type = 9,
 		name = "load",
+		type = 9,
 		params = {
 			wait_timeline = false,
 			name = "FFliwu_30707_01"
 		}
 	},
 	{
-		type = 8,
 		name = "other",
+		type = 8,
 		params = {
 			scene = "map_dafeng_01",
 			sceneRoot = "Dafeng_DB/Dafenghostel"
 		}
 	},
 	{
-		type = 7,
-		name = "Role Camera"
+		name = "Role Camera",
+		type = 7
 	},
 	{
 		type = 1,
@@ -32,12 +32,12 @@ return {
 		}
 	},
 	{
-		type = 8,
-		name = "base"
+		name = "base",
+		type = 8
 	},
 	{
-		type = 9,
 		name = "unload",
+		type = 9,
 		params = {
 			wait_timeline = false,
 			name = "FFliwu_30707_01"

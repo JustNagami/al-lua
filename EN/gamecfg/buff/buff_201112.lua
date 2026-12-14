@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 EX 结界",
 	time = 0,
-	color = "yellow",
+	name = "2024天城航母活动 EX 结界",
+	init_effect = "",
+	id = 201112,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201112,
+	color = "yellow",
 	icon = 201112,
 	last_effect = "",
 	effect_list = {

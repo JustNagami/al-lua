@@ -1,10 +1,10 @@
 return {
 	{
-		characterId = 29903,
-		say = "*gasp*! What ADORABLE earsies! Can Cheshire touch them?!"
+		say = "*gasp*! What ADORABLE earsies! Can Cheshire touch them?!",
+		characterId = 29903
 	},
 	{
-		characterId = 31201,
-		say = "Heck nyo! I mean, *ahem*... For a price, you can, nya!"
+		say = "Heck nyo! I mean, *ahem*... For a price, you can, nya!",
+		characterId = 31201
 	}
 }

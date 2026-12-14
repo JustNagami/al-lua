@@ -1,10 +1,10 @@
 return {
-	init_effect = "",
-	name = "2026本宁顿活动 EX困难 吹风阶段 污染堆叠 meta单位",
 	time = 0,
+	name = "2026本宁顿活动 EX困难 吹风阶段 污染堆叠 meta单位",
+	init_effect = "",
+	picture = "",
 	stack = 10,
 	id = 201853,
-	picture = "",
 	last_effect = "BHR_pollution_sign",
 	last_effect_stack_text = {
 		node = "scale/stack/text"
@@ -18,8 +18,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.1
+				number = 0.1,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -30,8 +30,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.1
+				number = 0.1,
+				attr = "injureRatio"
 			}
 		},
 		{

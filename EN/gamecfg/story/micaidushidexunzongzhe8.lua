@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_3",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -65,9 +65,9 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "bg_story_task",
 			factiontag = "Police Academy Instructor",
 			dir = 1,
+			bgName = "bg_story_task",
 			bgm = "story-nonightcity",
 			actor = 399042,
 			nameColor = "#A9F548FF",
@@ -78,17 +78,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 399042,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Police Academy Instructor",
 			dir = 1,
+			actor = 399042,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "What should I call you? \"Special advisor? Or maybe you prefer, \"my precious model student\"?",
@@ -114,10 +114,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "(I can stick to the script here, or deviate from it...)",
 			typewriter = {
@@ -140,11 +140,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I don't know – are we talking as colleagues, or as instructor and student?",
 			typewriter = {
@@ -191,10 +191,10 @@ return {
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "You mean Officer Zenker?",
 			typewriter = {
@@ -218,11 +218,11 @@ return {
 			}
 		},
 		{
-			actor = 399042,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Police Academy Instructor",
 			dir = 1,
+			actor = 399042,
 			nameColor = "#A9F548FF",
 			live2d = "main2",
 			say = "It doesn't matter. The reason you're here is because you've already drawn a conclusion, no?",
@@ -267,10 +267,10 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I'm not about to take either of your words without a pinch of salt. I can't reach a decision without proof.",
 			typewriter = {
@@ -284,10 +284,10 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Speaking of proof, Officer Zenker gave me circumstantial evidence that you orchestrated the archive bombing. What do you have to say to that?",
 			typewriter = {
@@ -356,11 +356,11 @@ return {
 			}
 		},
 		{
-			actor = 399042,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Police Academy Instructor",
 			dir = 1,
+			actor = 399042,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Thank goodness I left quickly, otherwise I doubt these records would've survived – or I, for that matter.",
@@ -374,10 +374,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Film Narration",
-			nameColor = "#A9F548FF",
+			actorName = "Film Narration",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "Film Narration",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Azuma gives you a file. It contains records that detail how the entirety of Section Zero has long since become a stronghold for the syndicate's several infiltrators.",
 			typewriter = {
@@ -390,10 +390,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Film Narration",
-			nameColor = "#A9F548FF",
+			actorName = "Film Narration",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "Film Narration",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Even more shockingly, it hints at an even deeper level of infiltration within the police.",
 			typewriter = {
@@ -406,10 +406,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "My god... This is why you attacked Officer Zenker?",
 			typewriter = {
@@ -453,10 +453,10 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Special Advisor",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "So that's how it went down... Why didn't you report it, though?",
 			typewriter = {
@@ -512,28 +512,28 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "bg_story_task",
-			factiontag = "Director",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Akashi",
+			factiontag = "Director",
+			nameColor = "#A9F548FF",
+			bgName = "bg_story_task",
 			say = "Aaand cut, nya!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

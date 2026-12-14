@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2025狮UR活动 EX 幻影冲锋 命中造成眩晕",
 	time = 3,
-	color = "red",
+	name = "2025狮UR活动 EX 幻影冲锋 命中造成眩晕",
+	init_effect = "",
+	id = 201359,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201359,
+	color = "red",
 	icon = 201359,
 	last_effect = "xuanyun",
 	effect_list = {

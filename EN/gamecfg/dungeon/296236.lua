@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 80,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -57,9 +57,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 296256,
+							sickness = 0.1,
 							delay = 0.1,
 							score = 0,
-							sickness = 0.1,
 							corrdinate = {
 								-43,
 								0,
@@ -71,9 +71,9 @@ return {
 						},
 						{
 							monsterTemplateID = 296241,
+							sickness = 0.1,
 							delay = 0.1,
 							score = 0,
-							sickness = 0.1,
 							corrdinate = {
 								-43,
 								0,
@@ -85,9 +85,9 @@ return {
 						},
 						{
 							monsterTemplateID = 296241,
+							sickness = 0.1,
 							delay = 0.1,
 							score = 0,
-							sickness = 0.1,
 							corrdinate = {
 								-43,
 								0,
@@ -99,9 +99,9 @@ return {
 						},
 						{
 							monsterTemplateID = 295236,
+							sickness = 0.1,
 							delay = 0,
 							score = 0,
-							sickness = 0.1,
 							corrdinate = {
 								-10,
 								0,
@@ -116,17 +116,17 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 1.5,
+									switchType = 1,
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 1.5,
 									setAI = 20006
 								},
 								{
-									switchType = 1,
+									switchParam = 4,
 									switchTo = 2,
 									index = 1,
-									switchParam = 4,
+									switchType = 1,
 									setAI = 70252,
 									addWeapon = {
 										2978013,
@@ -134,10 +134,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 4,
 									switchTo = 3,
 									index = 2,
-									switchParam = 4,
+									switchType = 1,
 									setAI = 20006,
 									addWeapon = {
 										2978003,
@@ -147,9 +147,9 @@ return {
 									removeWeapon = {}
 								},
 								{
-									index = 3,
 									switchType = 1,
 									switchTo = 4,
+									index = 3,
 									switchParam = 1,
 									removeWeapon = {
 										2978013,
@@ -157,10 +157,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 4,
 									switchTo = 5,
 									index = 4,
-									switchParam = 4,
+									switchType = 1,
 									setAI = 70252,
 									addWeapon = {
 										2978013,
@@ -173,10 +173,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 4,
 									switchTo = 6,
 									index = 5,
-									switchParam = 4,
+									switchType = 1,
 									setAI = 70125,
 									addWeapon = {
 										2978003,
@@ -186,9 +186,9 @@ return {
 									removeWeapon = {}
 								},
 								{
-									index = 6,
 									switchType = 1,
 									switchTo = 7,
+									index = 6,
 									switchParam = 1.5,
 									removeWeapon = {
 										2978013,
@@ -196,9 +196,9 @@ return {
 									}
 								},
 								{
-									index = 7,
 									switchParam = 18,
 									switchTo = 8,
+									index = 7,
 									switchType = 1,
 									addWeapon = {
 										2978033,
@@ -212,18 +212,18 @@ return {
 									}
 								},
 								{
-									index = 8,
 									switchType = 1,
 									switchTo = 9,
+									index = 8,
 									switchParam = 2,
 									addWeapon = {
 										2978028
 									}
 								},
 								{
-									index = 9,
 									switchType = 1,
 									switchTo = 10,
+									index = 9,
 									switchParam = 4,
 									addWeapon = {
 										2978003,
@@ -231,9 +231,9 @@ return {
 									}
 								},
 								{
-									index = 10,
 									switchType = 1,
 									switchTo = 11,
+									index = 10,
 									switchParam = 2.5,
 									removeWeapon = {
 										2978003,
@@ -245,9 +245,9 @@ return {
 									}
 								},
 								{
-									index = 11,
 									switchType = 1,
 									switchTo = 12,
+									index = 11,
 									switchParam = 2.5,
 									addWeapon = {
 										2978048,
@@ -255,19 +255,19 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 7,
 									switchTo = 13,
 									index = 12,
-									switchParam = 7,
+									switchType = 1,
 									setAI = 70252,
 									addWeapon = {
 										2978053
 									}
 								},
 								{
-									index = 13,
 									switchType = 1,
 									switchTo = 1,
+									index = 13,
 									switchParam = 300,
 									addWeapon = {
 										2978003,
@@ -286,8 +286,8 @@ return {
 						100
 					},
 					triggerParams = {
-						op = 0,
-						key = "warning"
+						key = "warning",
+						op = 0
 					}
 				},
 				{

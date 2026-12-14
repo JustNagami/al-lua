@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "After smashing through several waves of skelebeasts, the girls reached the heart of all the fighting.",
 			bgm = "battle-nightmare-theme",
+			say = "After smashing through several waves of skelebeasts, the girls reached the heart of all the fighting.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv3_cg2",
 			mode = 1,
+			bgName = "bg_jufengv3_cg2",
 			sequence = {
 				{
 					"",
@@ -41,17 +41,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lyme",
+			side = 2,
 			bgName = "bg_jufengv3_cg2",
 			factiontag = "Nebula Guardian",
 			dir = 1,
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lyme",
+			side = 2,
 			bgName = "bg_jufengv3_cg2",
 			factiontag = "Nebula Guardian",
 			dir = 1,
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lyme",
+			side = 2,
 			bgName = "bg_jufengv3_cg2",
 			factiontag = "Nebula Guardian",
 			dir = 1,
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lyme",
+			side = 2,
 			bgName = "bg_jufengv3_cg2",
 			factiontag = "Nebula Guardian",
 			dir = 1,
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lyme",
+			side = 2,
 			bgName = "bg_jufengv3_cg2",
 			factiontag = "Nebula Guardian",
 			dir = 1,
@@ -152,8 +152,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lyme",
+			side = 2,
 			bgName = "bg_jufengv3_cg2",
 			factiontag = "Nebula Guardian",
 			dir = 1,
@@ -165,11 +165,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
-			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "Tempesta Fleet",
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_504",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			say = "That's the Nebula Guardians, and the Church, and ships from Islas de Libertád... I knew it! They weren't responsible for the wreckages!",
 			typewriter = {
@@ -177,17 +177,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

@@ -35,8 +35,8 @@ return {
 			style = {
 				text = "These stages can be accessed through the stage select screen.",
 				mode = 1,
-				posY = 0,
 				dir = 1,
+				posY = 0,
 				posX = -289.7
 			}
 		},
@@ -59,14 +59,14 @@ return {
 			style = {
 				text = "Tap to check out",
 				mode = 1,
-				posY = -36.4,
 				dir = -1,
+				posY = -36.4,
 				posX = 258.8
 			}
 		},
 		{
-			alpha = 0.4,
 			waitScene = "LevelScene",
+			alpha = 0.4,
 			code = {
 				2
 			},
@@ -84,8 +84,8 @@ return {
 			style = {
 				text = "You've unlocked gathering site stages!",
 				mode = 1,
-				posY = -211.8,
 				dir = -1,
+				posY = -211.8,
 				posX = -651.63
 			}
 		},
@@ -98,8 +98,8 @@ return {
 			style = {
 				text = "Each stage offers a different set of materials of a particular elemental affinity.",
 				mode = 1,
-				posY = -74.3,
 				dir = -1,
+				posY = -74.3,
 				posX = -417.9,
 				uiset = {
 					{
@@ -139,8 +139,8 @@ return {
 			style = {
 				text = "Head back to the main screen.",
 				mode = 1,
-				posY = 368.1,
 				dir = 1,
+				posY = 368.1,
 				posX = 644.59
 			}
 		}

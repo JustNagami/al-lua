@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "story-battle-16bit-sfc",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The Bulin Brigade was down to one member – the Specialized Bulin Custom MKIII. She finally set foot in the server room of the super AI.",
-			bgm = "story-battle-16bit-sfc",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -62,10 +62,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900480,
 			actorName = "Super AI: TC",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Warning: Intruder detected in server room.",
 			typewriter = {
 				speed = 0.05,
@@ -76,10 +76,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900480,
 			actorName = "Super AI: TC",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Who are you? What are you doing in my server room?",
 			typewriter = {
 				speed = 0.05,
@@ -100,12 +100,12 @@ return {
 			}
 		},
 		{
-			actor = 100020,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ascension Box, hear my wish, bulin! Please restore the super AI TC back to her normal self, bulin!",
 			typewriter = {
 				speed = 0.05,
@@ -113,8 +113,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

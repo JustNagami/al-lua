@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"The Opulent! The Glamorous! Luxury Bay!\n\n<size=45>12 Dancing Diver</size>",
@@ -17,19 +17,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
-			say = "I recline on the artificial lake's beach, enjoying a peaceful afternoon...",
 			bgm = "story-richang-wavelight",
+			say = "I recline on the artificial lake's beach, enjoying a peaceful afternoon...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
 			say = "When suddenly, I see something swaying inside the water.",
 			typewriter = {
@@ -104,14 +104,14 @@ return {
 			}
 		},
 		{
-			actor = 401151,
 			side = 2,
 			bgName = "star_level_bg_106",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 401151,
 			nameColor = "#A9F548FF",
 			say = "Z15 opens the waterproof fastener, her grinning face popping out from inside the ball.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -224,10 +224,10 @@ return {
 			bgName = "star_level_bg_106",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Maybe it's because the sunlight is so intense today.",
 			typewriter = {
 				speed = 0.05,
@@ -240,10 +240,10 @@ return {
 			bgName = "star_level_bg_106",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "How about we head back for now and come out to play again when it's cooler?",
 			typewriter = {
 				speed = 0.05,

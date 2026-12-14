@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			bgName = "bg_shenguang_cg_7",
+			mode = 1,
 			bgm = "story-shenguang-holy",
 			sequence = {
 				{
@@ -14,17 +14,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,12 +32,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_shenguang_cg_7",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_7",
 			hidePaintObj = true,
 			say = "Using the power granted by the Lattice of God's Light, Raffaello cut the distance to Andrea in the blink of an eye.",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_7",
 			hidePaintObj = true,
 			say = "Andrea, meanwhile, began to brandish the power of the Domain of Eternal Night. Instantly, the world was split between light and dark.",
@@ -105,11 +105,11 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
 			side = 2,
-			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			bgName = "bg_shenguang_cg_8",
+			hidePainting = true,
 			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -119,17 +119,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -137,9 +137,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
 			actor = 9705080,
@@ -152,9 +152,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
 			actor = 9705080,
@@ -183,9 +183,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
 			actor = 9705080,
@@ -198,9 +198,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
 			actor = 9705080,
@@ -245,9 +245,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
 			actor = 9705080,
@@ -292,9 +292,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
 			actor = 9705080,
@@ -323,9 +323,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
 			actor = 9705080,
@@ -338,9 +338,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
 			actor = 9705080,
@@ -353,9 +353,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
 			actor = 9705080,
@@ -368,9 +368,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
 			actor = 9705080,
@@ -383,9 +383,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
 			actor = 9705080,
@@ -398,9 +398,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
 			actor = 9705080,
@@ -413,9 +413,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
 			actor = 9705080,
@@ -428,9 +428,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
 			actor = 9705080,
@@ -443,9 +443,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
 			actor = 9705080,
@@ -458,11 +458,11 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
 			side = 2,
-			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
+			bgName = "bg_shenguang_cg_9",
+			hidePainting = true,
 			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -472,17 +472,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -490,9 +490,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -505,9 +505,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -536,9 +536,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -551,9 +551,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -566,9 +566,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -581,9 +581,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -596,9 +596,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -611,9 +611,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -706,9 +706,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -737,9 +737,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -752,9 +752,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -783,9 +783,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -798,9 +798,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -813,9 +813,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -828,9 +828,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -843,24 +843,24 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "theme-marcopolo",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sometime earlier, at the Rite of the Final Judgment's ritual grounds...",
-			bgm = "theme-marcopolo",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -878,8 +878,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Marco Polo gathered her aides under the pretense of a problem with the Rite, then proceeded to tell them the same thing as she told Raffaello just earlier.",
@@ -889,8 +889,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "As Raffaello anticipated, they readily offered to cooperate with her.",
@@ -900,8 +900,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "It was then that Marco Polo began to detail her plan.",
@@ -926,11 +926,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Our forces have already been concentrated in Rome. Andrea is similarly amassing her own forces.",
@@ -955,11 +955,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "However, I will not be playing into His hand!",
@@ -984,11 +984,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Then, under God's watch, we will focus our forces in one place in a way He will never see coming.",
@@ -1073,11 +1073,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I will remain as the Apostle and the Ecclesia's army will follow the Holy See's commands. My commands, in other words.",
@@ -1102,11 +1102,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Oh, and don't worry, the army won't question my orders. They'll believe me if I say they came to me in a revelation in this place.",
@@ -1175,11 +1175,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_1",
-			say = "Raffaello explained Marco Polo's plan from start to finish, and Andrea was dumbfounded from sheer surprise.",
 			bgm = "story-shenguang-holy",
+			nameColor = "#A9F548FF",
+			say = "Raffaello explained Marco Polo's plan from start to finish, and Andrea was dumbfounded from sheer surprise.",
 			effects = {
 				{
 					active = false,
@@ -1191,17 +1191,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

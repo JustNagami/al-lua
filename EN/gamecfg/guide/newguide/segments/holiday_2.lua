@@ -7,15 +7,15 @@ return {
 			style = {
 				text = "Complete the reconstruction missions to improve your logistics.",
 				mode = 2,
-				dir = 1,
 				char = "char",
 				posY = -234.07,
+				dir = 1,
 				posX = 371.19,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/HolidayVillaMapUI(Clone)/ui/taskBtn",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/HolidayVillaMapUI(Clone)/ui/taskBtn"
 					}
 				}
 			}
@@ -26,15 +26,15 @@ return {
 			style = {
 				text = "Tap on the transport pier, spend your logistics, and procure materials!",
 				mode = 2,
-				dir = 1,
 				char = "char",
 				posY = -220.3,
+				dir = 1,
 				posX = 661.78,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/HolidayVillaMapUI(Clone)/ui/wharfBtn",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/HolidayVillaMapUI(Clone)/ui/wharfBtn"
 					}
 				}
 			}
@@ -45,15 +45,15 @@ return {
 			style = {
 				text = "You'll unlock all sorts of mechanics as the resort's reconstruction progresses.",
 				mode = 2,
-				dir = -1,
 				char = "char",
 				posY = -284.7,
+				dir = -1,
 				posX = -503.43,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/HolidayVillaMapUI(Clone)/ui/left",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/HolidayVillaMapUI(Clone)/ui/left"
 					}
 				}
 			}

@@ -4,10 +4,10 @@ return {
 	map = {},
 	scripts = {
 		{
+			say = "I take out a fistful of sheep feed from the little bag I brought with me and slowly approach the sheep.",
+			withoutIcon = true,
 			withoutName = true,
 			camera = "StoryCameraSideTask1",
-			withoutIcon = true,
-			say = "I take out a fistful of sheep feed from the little bag I brought with me and slowly approach the sheep.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -27,17 +27,17 @@ return {
 			}
 		},
 		{
+			say = "There. Good girl. Don't worry, I'll take you home.",
 			animation = "nod",
 			characterId = 0,
-			say = "There. Good girl. Don't worry, I'll take you home.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "Let's go see Amerigo.",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

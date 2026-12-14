@@ -4,15 +4,15 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
-			rectAlpha = 0,
 			blackBg = true,
 			bgm = "doa_guanqia",
+			mode = 1,
+			asideType = 4,
+			rectAlpha = 0,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,21 +32,21 @@ return {
 			}
 		},
 		{
-			actor = 10600021,
-			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 10600021,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's so sunny today – perfect for having lots of fun at the beach!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -104,14 +104,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -131,21 +131,21 @@ return {
 			}
 		},
 		{
-			actor = 10600071,
-			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 10600071,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Welcome, Commander. I hope you'll enjoy today's special venue! Here are some chips for you.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -192,22 +192,22 @@ return {
 			}
 		},
 		{
-			bgName = "bg_map_doa",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_map_doa",
 			spacing = 30,
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -231,28 +231,28 @@ return {
 			}
 		},
 		{
-			actor = 10600130,
-			side = 2,
 			bgName = "bg_map_doa",
-			hidePaintObj = true,
+			side = 2,
+			actor = 10600130,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Azure skies, white clouds, and a glittering sea... Heheh. What a wonderful view... Ah, sorry, I got distracted. My name is... Tsukushi.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -325,23 +325,23 @@ return {
 			}
 		},
 		{
-			spacing = 30,
-			mode = 1,
 			bgName = "bg_main_day",
-			asideType = 4,
+			spacing = 30,
 			bgm = "doa-song-day03",
+			mode = 1,
+			asideType = 4,
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -369,20 +369,20 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

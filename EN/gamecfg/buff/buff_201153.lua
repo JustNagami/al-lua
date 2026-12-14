@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024风帆二期活动 寂静之海",
 	time = 0,
+	name = "2024风帆二期活动 寂静之海",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -15,8 +15,8 @@ return {
 				"onTakeHealing"
 			},
 			arg_list = {
-				corruptRate = 0.1,
-				damageRate = 0
+				damageRate = 0,
+				corruptRate = 0.1
 			}
 		}
 	}

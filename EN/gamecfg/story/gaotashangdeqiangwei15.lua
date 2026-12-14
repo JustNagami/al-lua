@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
-			say = "Elizabeth META wandered through the empty void.",
 			bgm = "story-startravel",
+			nameColor = "#A9F548FF",
+			say = "Elizabeth META wandered through the empty void.",
 			location = {
 				"Unknown location",
 				3
@@ -18,17 +18,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "Narrowing her eyes, she squinted at the nothingness.",
 			typewriter = {
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "Then, she crashed into the earth like a meteorite.",
 			typewriter = {
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "After that, she and the extradimensionals went on a rampage.",
 			typewriter = {
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "They crushed the resistance of everyone in their path – the warships, the shipgirls, and the Sirens.",
 			typewriter = {
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "The world was enveloped in deathly silence, and the space reverted into a void.",
 			typewriter = {
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "One more time, she sharpened her focus and fixated on the nothingness.",
 			typewriter = {
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "In response, the nothingness began to assume a new appearance.",
 			typewriter = {
@@ -145,27 +145,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_306",
-			say = "It became the interior of a building with advanced technology. Lights shone brightly and the air was abuzz with voices.",
+			side = 2,
 			bgm = "theme-shallowoftheworld",
+			nameColor = "#A9F548FF",
+			say = "It became the interior of a building with advanced technology. Lights shone brightly and the air was abuzz with voices.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			say = "Elizabeth walked through the crowds and the walls, heading for the room where the synchronizer was stored.",
 			typewriter = {
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			say = "Then, she saw something – or somebody – standing in front of the device.",
 			typewriter = {
@@ -212,11 +212,11 @@ return {
 			}
 		},
 		{
-			actor = 900489,
 			nameColor = "#BDBDBD",
-			bgName = "star_level_bg_306",
 			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_306",
+			actor = 900489,
 			actorName = "???",
 			say = "......",
 			typewriter = {
@@ -224,17 +224,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -281,9 +281,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
+			side = 2,
 			say = "A ruined wasteland. The extradimensionals formed a horde, and the Buds of the Full Moon were squirming.",
 			typewriter = {
 				speed = 0.05,
@@ -296,17 +296,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
 			say = "The monsters were approaching frighteningly fast, while Elizabeth META was asleep at the device. A team of META shipgirls was the only thing holding the front line.",
 			typewriter = {
@@ -326,28 +326,28 @@ return {
 		{
 			portrait = 900468,
 			side = 2,
+			dir = 1,
 			bgName = "bg_yuhui_cg_3",
 			actorName = "Star Beast",
-			dir = 1,
+			bgm = "theme-starbeast",
 			nameColor = "#FF9B93",
 			say = "RUVD FVBY WSHJL (KNOW YOUR PLACE)",
-			bgm = "theme-starbeast",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -355,8 +355,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			say = "A voice from a higher dimension broke Elizabeth's concentration, making the world fall apart for an instant.",
 			typewriter = {
@@ -430,27 +430,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_2",
-			say = "The ruined wasteland again. The Buds of the Full Moon unfolded their sepals.",
 			bgm = "story-temepest-2",
+			say = "The ruined wasteland again. The Buds of the Full Moon unfolded their sepals.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -458,8 +458,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_2",
 			say = "Cities and the hinterlands, earth, mountains, and rivers – the surfaces of the sepals reflected many landscapes.",
 			typewriter = {
@@ -561,28 +561,28 @@ return {
 		{
 			portrait = 900468,
 			side = 2,
+			dir = 1,
 			bgName = "bg_yuhui_cg_3",
 			actorName = "Star Beast",
-			dir = 1,
+			bgm = "theme-starbeast",
 			nameColor = "#FF9B93",
 			say = "AOL SPNOA VM H MPYLMSF (THE LIGHT OF A FIREFLY)",
-			bgm = "theme-starbeast",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -616,8 +616,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			say = "The pressure from the higher dimension pushed on her again.",
 			typewriter = {
@@ -691,27 +691,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
-			say = "Desolation and ruination. Countless wrecks were piled up beneath the Buds of the Full Moon.",
 			bgm = "story-temepest-2",
+			say = "Desolation and ruination. Countless wrecks were piled up beneath the Buds of the Full Moon.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -719,8 +719,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
 			say = "The horde of extradimensionals rushed incessantly toward the pupae, only to be torn to ribbons by the entrances of the Singularities.",
 			typewriter = {
@@ -742,8 +742,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
 			say = "There was no end to the horde, and their corpses kept piling. This shell of a world was turning into a graveyard for beasts.",
 			typewriter = {
@@ -752,29 +752,29 @@ return {
 			}
 		},
 		{
-			actor = 900468,
-			side = 2,
 			bgName = "bg_yuhui_cg_3",
-			nameColor = "#FF9B93",
+			side = 2,
 			dir = 1,
-			say = "P HT AOL ZAHY ILHZA (I AM THE STAR BEAST)",
 			bgm = "theme-starbeast",
+			actor = 900468,
+			nameColor = "#FF9B93",
+			say = "P HT AOL ZAHY ILHZA (I AM THE STAR BEAST)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -808,27 +808,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
-			say = "At last, the wasteland had morphed into a world of corpses.",
 			bgm = "theme-objectx-spread",
+			say = "At last, the wasteland had morphed into a world of corpses.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -836,8 +836,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			say = "Even the sea was turned white with their remains.",
 			typewriter = {
@@ -846,8 +846,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			say = "Time passed, and eventually, something changed.",
 			typewriter = {
@@ -856,8 +856,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			say = "A new adversary was born amidst the wreckages.",
 			typewriter = {
@@ -877,8 +877,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "unknownV_siren_hangmu",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -895,8 +895,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "unknownV_siren_boss01",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -913,8 +913,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "unknownV_siren_qingxun",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -931,8 +931,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_siren_zhanlie",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -951,8 +951,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			say = "This time, it passed through in one piece.",
 			typewriter = {
@@ -961,8 +961,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			say = "One by one, the many scenes reflected in the buds were reduced to silent, dead barrens.",
 			typewriter = {
@@ -1049,27 +1049,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "The world vanished in an instant into the void.",
-			blackBg = true,
+			nameColor = "#A9F548FF",
 			bgm = "bgm-waterwave",
+			blackBg = true,
+			say = "The world vanished in an instant into the void.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1077,8 +1077,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "Elizabeth could neither think nor feel. Her very presence began to fade, each moment of time stretching on for an eternity.",
 			typewriter = {
@@ -1113,12 +1113,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
+			bgm = "theme-shallowoftheworld",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Elizabeth suddenly collapsed during her examination.",
-			bgm = "theme-shallowoftheworld",
 			location = {
 				"5th combat sector - Near the Queen's Light",
 				3
@@ -1128,17 +1128,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1162,10 +1162,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 9705040,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -1189,10 +1189,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 9705040,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "Get... Get us out of here...",
 			typewriter = {
 				speed = 0.05,
@@ -1203,10 +1203,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 9705040,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "Take the train... to the Rose Tower...",
 			typewriter = {
 				speed = 0.05,

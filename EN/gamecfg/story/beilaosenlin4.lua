@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_570",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "I prepare a simple breakfast for Bois Belleau by following a meal guide she herself gave me before.",
+			bgName = "star_level_bg_570",
 			bgm = "story-richang-quiet",
+			say = "I prepare a simple breakfast for Bois Belleau by following a meal guide she herself gave me before.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -62,10 +62,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sensible servings and a nutritious, balanced variety. Everything looks well-prepared, too.",
 			typewriter = {
 				speed = 0.05,
@@ -76,10 +76,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You can really make a breakfast, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -100,14 +100,14 @@ return {
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Bois Belleau sits down at the table, scoops a spoonful of oatmeal, and brings it to her mouth after letting it cool.",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Bois Belleau sits down at the table, scoops a spoonful of oatmeal, and brings it to her mouth after letting it cool.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -132,10 +132,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mhm, it tastes so... Ah, that's hot.",
 			typewriter = {
 				speed = 0.05,
@@ -159,10 +159,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I-I'm fine. I was just rushing a little too much.",
 			typewriter = {
 				speed = 0.05,
@@ -183,14 +183,14 @@ return {
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "I take the spoon from her, blow on the oatmeal to cool it off, then hold the spoon to her lips.",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "I take the spoon from her, blow on the oatmeal to cool it off, then hold the spoon to her lips.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -200,10 +200,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I-I can eat on my own. I'm not going to burn my tongue anymore.",
 			typewriter = {
 				speed = 0.05,
@@ -255,10 +255,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not hot anymore... It doesn't taste bad...",
 			typewriter = {
 				speed = 0.05,
@@ -299,10 +299,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The spoon... Please.",
 			typewriter = {
 				speed = 0.05,
@@ -411,10 +411,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's right. Go ahead, open wide.",
 			typewriter = {
 				speed = 0.05,
@@ -440,10 +440,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's right. We both need looking after, and you can't forget about yourself in this.",
 			typewriter = {
 				speed = 0.05,
@@ -467,10 +467,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If that gets you to eat your full meals...",
 			typewriter = {
 				speed = 0.05,
@@ -478,14 +478,14 @@ return {
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "I intended to make sure she eats breakfast in time, but we just end up taking turns to feed each other.",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "I intended to make sure she eats breakfast in time, but we just end up taking turns to feed each other.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

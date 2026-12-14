@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_701",
+			bgm = "story-villaisland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Outdoor Barbecue Area",
-			bgm = "story-villaisland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "Having set up the portable stove and pot, Javelin is attentively stirring the bubbling food. Attilio, holding a bowl, stands by her side, with eyes twinkling in anticipation.",
@@ -112,10 +112,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "With you here, all the baddies in the forest will be too scared to come close!",
 			typewriter = {
 				speed = 0.05,
@@ -191,10 +191,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's the thing – I didn't bring any!",
 			typewriter = {
 				speed = 0.05,
@@ -218,10 +218,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey, why are there two Duke Monochrome Bunnies? No wait, White Bunnies and Black Bunnies too...",
 			typewriter = {
 				speed = 0.05,
@@ -245,10 +245,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You two! What are you cooking?",
 			typewriter = {
 				speed = 0.05,
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "Franklin's sharp exclamation brings the two back to their senses.",
@@ -283,10 +283,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Duke Monochrome Bunny became one again...",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Those mushrooms don't have any distinct features, but they're definitely the kind that makes you see dancing fairies when you eat them!",
 			typewriter = {
 				speed = 0.05,
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "Franklin takes the bowl of soup from Javelin's hands, pours it back into the pot, then empties the whole thing.",
@@ -322,10 +322,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "H-how could it be... Did I pick some bad mushrooms?",
 			typewriter = {
 				speed = 0.05,
@@ -349,10 +349,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Attilio, wanna learn how to identify different shrooms? Heck, we could pick some new ones together.",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ooh, sure! When I get back, I'm gonna make the best soup ever for the Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -387,27 +387,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_701",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_701",
 			say = "While Franklin, Attilio, and Javelin went off to forage, I stayed at the campsite and set up the tent.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "When I was done, I happened to notice that Akashi was selling barbecue supplies nearby. Despite how expensive they were, she was confident she'd make big bucks – a statement that gave me a bad premonition.",
@@ -426,8 +426,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "By the time I returned to the tent, they had just come back.",
@@ -466,10 +466,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We can start making barbecue at any time! I brought along a grill, seasonings, and ingredients before we set off.",
 			typewriter = {
 				speed = 0.05,
@@ -490,8 +490,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "We got to work under Franklin's command, and soon we had prepared an appetizing feast of barbecue and mushroom soup.",
@@ -530,10 +530,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee! I have the chops of a real chef! Of course, I couldn't have done it without my bunny assistants.",
 			typewriter = {
 				speed = 0.05,
@@ -596,10 +596,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 104010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I was setting up my telescope not far from this campsite, and that's when I was drawn here by the smell of delicious food.",
 			typewriter = {
 				speed = 0.05,
@@ -636,10 +636,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 104010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Apparently, though, her food didn't taste quite as good as it smelled.",
 			typewriter = {
 				speed = 0.05,
@@ -660,27 +660,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_598",
 			say = "After having our fill of food, we went to the place where Constellation had set up her telescope. We sat on the grass and gazed at the night sky together.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -688,8 +688,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "With Constellation as our guide, we lost ourselves in the night sky. She'd point out a star, and then another, and soon we were all caught up, eagerly counting along. We didn't even think of heading back until we'd spotted nearly every star she named.",

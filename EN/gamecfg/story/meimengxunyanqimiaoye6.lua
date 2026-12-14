@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,12 +18,12 @@ return {
 			}
 		},
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_665",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "theme-magicalnight-mystic",
+			hideRecordIco = true,
 			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "Vibrant paintings adorn the tent, each telling a different story.",
@@ -32,9 +32,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -46,14 +46,14 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "Among these beautiful works, the most eye-catching is the lifelike portrait of a girl.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -75,12 +75,12 @@ return {
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "Painter",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "Hmm~ Do you like my paintings? Aren't they impressive?",
 			typewriter = {
@@ -94,10 +94,10 @@ return {
 			bgName = "star_level_bg_665",
 			spine = true,
 			factiontag = "???？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605082,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "They're beautiful, really.",
 			typewriter = {
 				speed = 0.05,
@@ -156,10 +156,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "???？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605082,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Huh?",
 			typewriter = {
 				speed = 0.05,
@@ -182,28 +182,28 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "Her fingers trace my cheeks, leaving vivid trails of color behind them.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "Still damp with paint, they slowly trail down my neck.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -306,10 +306,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "???？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605082,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I feel like I've seen those colors before...",
 			typewriter = {
 				speed = 0.05,
@@ -407,12 +407,12 @@ return {
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "Painter",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "It's because of the life you breathed into us that we've been reunited with you.",
 			typewriter = {
@@ -421,26 +421,26 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "She takes my hand and presses it to her heart.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "Painter",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "Can you feel it? My heartbeat is thanks to you, too.",
 			typewriter = {
@@ -494,12 +494,12 @@ return {
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "Painter",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "As for me... I'd rather you get to see the outside world. I want you to experience more interesting things.",
 			typewriter = {
@@ -508,12 +508,12 @@ return {
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "Painter",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "No matter how beautiful a painting may be, it's no match for what you can touch with your own hands☆",
 			typewriter = {
@@ -522,26 +522,26 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "She traces a heart on my chest.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "Painter",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "So go, already! The others are waiting for you!",
 			typewriter = {
@@ -550,12 +550,12 @@ return {
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "Painter",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "Whatever path you choose, we'll always be with you! Because you're our ringmaster forever☆",
 			typewriter = {

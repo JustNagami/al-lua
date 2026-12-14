@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025荷兰活动 堤坝防御带",
 	init_effect = "",
+	name = "2025荷兰活动 堤坝防御带",
+	time = 0,
 	stack = 1,
 	id = 201367,
 	picture = "",

@@ -2,8 +2,8 @@ return {
 	hideRecord = true,
 	dialogbox = 2,
 	mode = 2,
-	alpha = 0,
 	id = "DORM3DTEST03",
+	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
 	scripts = {
@@ -18,10 +18,10 @@ return {
 				data = {
 					op_list = {
 						{
-							skip = false,
 							name = "Tianlangxing02_Zoulangdengdai",
 							time = 0,
 							type = "timeline",
+							skip = false,
 							touchs = {
 								{
 									pos = {

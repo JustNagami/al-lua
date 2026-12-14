@@ -1021,12 +1021,12 @@ pg.base.island_world_objects = {}
 
 ;(function()
 	pg.base.island_world_objects[10060001] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "Player",
 		unitId = 0,
-		id = 10060001,
+		type = 2,
+		name = "Player",
 		gen_type = 0,
+		id = 10060001,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1050,12 +1050,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060002] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1008",
-		name = "npc-shangchang",
 		unitId = 100800,
-		id = 10060002,
+		type = 1,
+		name = "npc-shangchang",
 		gen_type = 0,
+		id = 10060002,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1079,12 +1079,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060003] = {
-		type = 0,
 		behaviourTree = "",
-		name = "DrinkPost1",
 		unitId = 1014,
-		id = 10060003,
+		type = 0,
+		name = "DrinkPost1",
 		gen_type = 1,
+		id = 10060003,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1108,12 +1108,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060004] = {
-		type = 0,
 		behaviourTree = "",
-		name = "DrinkPost2",
 		unitId = 1014,
-		id = 10060004,
+		type = 0,
+		name = "DrinkPost2",
 		gen_type = 1,
+		id = 10060004,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1137,12 +1137,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060005] = {
-		type = 0,
 		behaviourTree = "",
-		name = "RestaurantPost1",
 		unitId = 1014,
-		id = 10060005,
+		type = 0,
+		name = "RestaurantPost1",
 		gen_type = 1,
+		id = 10060005,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1166,12 +1166,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060006] = {
-		type = 0,
 		behaviourTree = "",
-		name = "RestaurantPost2",
 		unitId = 1014,
-		id = 10060006,
+		type = 0,
+		name = "RestaurantPost2",
 		gen_type = 1,
+		id = 10060006,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1195,12 +1195,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060007] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManagePerformancePickUpPoint1",
 		unitId = 1014,
-		id = 10060007,
+		type = 0,
+		name = "ManagePerformancePickUpPoint1",
 		gen_type = 0,
+		id = 10060007,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1224,12 +1224,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060008] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManagePerformancePickUpPoint2",
 		unitId = 1014,
-		id = 10060008,
+		type = 0,
+		name = "ManagePerformancePickUpPoint2",
 		gen_type = 0,
+		id = 10060008,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1253,12 +1253,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060009] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManagePerformanceServingPoint1-1",
 		unitId = 1014,
-		id = 10060009,
+		type = 0,
+		name = "ManagePerformanceServingPoint1-1",
 		gen_type = 0,
+		id = 10060009,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1282,12 +1282,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060010] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManagePerformanceServingPoint1-2",
 		unitId = 1014,
-		id = 10060010,
+		type = 0,
+		name = "ManagePerformanceServingPoint1-2",
 		gen_type = 0,
+		id = 10060010,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1311,12 +1311,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060011] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManagePerformanceServingPoint2-1",
 		unitId = 1014,
-		id = 10060011,
+		type = 0,
+		name = "ManagePerformanceServingPoint2-1",
 		gen_type = 0,
+		id = 10060011,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1340,12 +1340,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060012] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManagePerformanceServingPoint2-2",
 		unitId = 1014,
-		id = 10060012,
+		type = 0,
+		name = "ManagePerformanceServingPoint2-2",
 		gen_type = 0,
+		id = 10060012,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1369,12 +1369,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060013] = {
-		type = 0,
 		behaviourTree = "",
-		name = "WorkPerformancePoint1-1",
 		unitId = 1014,
-		id = 10060013,
+		type = 0,
+		name = "WorkPerformancePoint1-1",
 		gen_type = 0,
+		id = 10060013,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1398,12 +1398,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060014] = {
-		type = 0,
 		behaviourTree = "",
-		name = "WorkPerformancePoint1-2",
 		unitId = 1014,
-		id = 10060014,
+		type = 0,
+		name = "WorkPerformancePoint1-2",
 		gen_type = 0,
+		id = 10060014,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1427,12 +1427,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060015] = {
-		type = 0,
 		behaviourTree = "",
-		name = "WorkPerformancePoint2-1",
 		unitId = 1014,
-		id = 10060015,
+		type = 0,
+		name = "WorkPerformancePoint2-1",
 		gen_type = 0,
+		id = 10060015,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1456,12 +1456,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060016] = {
-		type = 0,
 		behaviourTree = "",
-		name = "WorkPerformancePoint2-2",
 		unitId = 1014,
-		id = 10060016,
+		type = 0,
+		name = "WorkPerformancePoint2-2",
 		gen_type = 0,
+		id = 10060016,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1485,12 +1485,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060017] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManageDrinkPost1",
 		unitId = 1014,
-		id = 10060017,
+		type = 0,
+		name = "ManageDrinkPost1",
 		gen_type = 0,
+		id = 10060017,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1514,12 +1514,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060018] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManageDrinkPost2",
 		unitId = 1014,
-		id = 10060018,
+		type = 0,
+		name = "ManageDrinkPost2",
 		gen_type = 0,
+		id = 10060018,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1543,12 +1543,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060019] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManageRestaurantPost1",
 		unitId = 1014,
-		id = 10060019,
+		type = 0,
+		name = "ManageRestaurantPost1",
 		gen_type = 0,
+		id = 10060019,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1572,12 +1572,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060020] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManageRestaurantPost2",
 		unitId = 1014,
-		id = 10060020,
+		type = 0,
+		name = "ManageRestaurantPost2",
 		gen_type = 0,
+		id = 10060020,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1601,12 +1601,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060021] = {
-		type = 0,
 		behaviourTree = "",
-		name = "DrinkCustomerPost1",
 		unitId = 1014,
-		id = 10060021,
+		type = 0,
+		name = "DrinkCustomerPost1",
 		gen_type = 0,
+		id = 10060021,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1630,12 +1630,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060022] = {
-		type = 0,
 		behaviourTree = "",
-		name = "DrinkCustomerPost2",
 		unitId = 1014,
-		id = 10060022,
+		type = 0,
+		name = "DrinkCustomerPost2",
 		gen_type = 0,
+		id = 10060022,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1659,12 +1659,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060023] = {
-		type = 0,
 		behaviourTree = "",
-		name = "RestaurantCustomerPost1",
 		unitId = 1014,
-		id = 10060023,
+		type = 0,
+		name = "RestaurantCustomerPost1",
 		gen_type = 0,
+		id = 10060023,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1688,12 +1688,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060024] = {
-		type = 0,
 		behaviourTree = "",
-		name = "RestaurantCustomerPost2",
 		unitId = 1014,
-		id = 10060024,
+		type = 0,
+		name = "RestaurantCustomerPost2",
 		gen_type = 0,
+		id = 10060024,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1717,12 +1717,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060025] = {
-		type = 0,
 		behaviourTree = "",
-		name = "DrinkCustomerFood1",
 		unitId = 10016,
-		id = 10060025,
+		type = 0,
+		name = "DrinkCustomerFood1",
 		gen_type = 1,
+		id = 10060025,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1746,12 +1746,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060026] = {
-		type = 0,
 		behaviourTree = "",
-		name = "DrinkCustomerFood2",
 		unitId = 10016,
-		id = 10060026,
+		type = 0,
+		name = "DrinkCustomerFood2",
 		gen_type = 1,
+		id = 10060026,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1775,12 +1775,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060027] = {
-		type = 0,
 		behaviourTree = "",
-		name = "RestaurantCustomerFood1",
 		unitId = 10016,
-		id = 10060027,
+		type = 0,
+		name = "RestaurantCustomerFood1",
 		gen_type = 1,
+		id = 10060027,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1804,12 +1804,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060028] = {
-		type = 0,
 		behaviourTree = "",
-		name = "RestaurantCustomerFood2",
 		unitId = 10016,
-		id = 10060028,
+		type = 0,
+		name = "RestaurantCustomerFood2",
 		gen_type = 1,
+		id = 10060028,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1833,12 +1833,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060029] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractChair",
 		unitId = 100203,
-		id = 10060029,
+		type = 3,
+		name = "InteractChair",
 		gen_type = 0,
+		id = 10060029,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1862,12 +1862,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060030] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_2000700N",
-		name = "Sidetask_20007005",
 		unitId = 1022,
-		id = 10060030,
+		type = 0,
+		name = "Sidetask_20007005",
 		gen_type = 2,
+		id = 10060030,
 		mapId = 1006,
 		show_param = {
 			{
@@ -1897,12 +1897,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060031] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_2000700N",
-		name = "Sidetask_20007008",
 		unitId = 1022,
-		id = 10060031,
+		type = 0,
+		name = "Sidetask_20007008",
 		gen_type = 2,
+		id = 10060031,
 		mapId = 1006,
 		show_param = {
 			{
@@ -1932,12 +1932,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060032] = {
-		type = 0,
 		behaviourTree = "",
-		name = "SnackbarPost1",
 		unitId = 1014,
-		id = 10060032,
+		type = 0,
+		name = "SnackbarPost1",
 		gen_type = 1,
+		id = 10060032,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1961,12 +1961,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060033] = {
-		type = 0,
 		behaviourTree = "",
-		name = "SnackbarPost2",
 		unitId = 1014,
-		id = 10060033,
+		type = 0,
+		name = "SnackbarPost2",
 		gen_type = 1,
+		id = 10060033,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -1990,12 +1990,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060034] = {
-		type = 0,
 		behaviourTree = "",
-		name = "BarbecuePost1",
 		unitId = 1014,
-		id = 10060034,
+		type = 0,
+		name = "BarbecuePost1",
 		gen_type = 1,
+		id = 10060034,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2019,12 +2019,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060035] = {
-		type = 0,
 		behaviourTree = "",
-		name = "BarbecuePost2",
 		unitId = 1014,
-		id = 10060035,
+		type = 0,
+		name = "BarbecuePost2",
 		gen_type = 1,
+		id = 10060035,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2048,12 +2048,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060036] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManagePerformancePickUpPoint3",
 		unitId = 1014,
-		id = 10060036,
+		type = 0,
+		name = "ManagePerformancePickUpPoint3",
 		gen_type = 0,
+		id = 10060036,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2077,12 +2077,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060037] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManagePerformancePickUpPoint4",
 		unitId = 1014,
-		id = 10060037,
+		type = 0,
+		name = "ManagePerformancePickUpPoint4",
 		gen_type = 0,
+		id = 10060037,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2106,12 +2106,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060038] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManagePerformanceServingPoint3-1",
 		unitId = 1014,
-		id = 10060038,
+		type = 0,
+		name = "ManagePerformanceServingPoint3-1",
 		gen_type = 0,
+		id = 10060038,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2135,12 +2135,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060039] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManagePerformanceServingPoint3-2",
 		unitId = 1014,
-		id = 10060039,
+		type = 0,
+		name = "ManagePerformanceServingPoint3-2",
 		gen_type = 0,
+		id = 10060039,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2164,12 +2164,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060040] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManagePerformanceServingPoint4-1",
 		unitId = 1014,
-		id = 10060040,
+		type = 0,
+		name = "ManagePerformanceServingPoint4-1",
 		gen_type = 0,
+		id = 10060040,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2193,12 +2193,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060041] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManagePerformanceServingPoint4-2",
 		unitId = 1014,
-		id = 10060041,
+		type = 0,
+		name = "ManagePerformanceServingPoint4-2",
 		gen_type = 0,
+		id = 10060041,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2222,12 +2222,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060042] = {
-		type = 0,
 		behaviourTree = "",
-		name = "WorkPerformancePoint3-1",
 		unitId = 1014,
-		id = 10060042,
+		type = 0,
+		name = "WorkPerformancePoint3-1",
 		gen_type = 0,
+		id = 10060042,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2251,12 +2251,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060043] = {
-		type = 0,
 		behaviourTree = "",
-		name = "WorkPerformancePoint3-2",
 		unitId = 1014,
-		id = 10060043,
+		type = 0,
+		name = "WorkPerformancePoint3-2",
 		gen_type = 0,
+		id = 10060043,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2280,12 +2280,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060044] = {
-		type = 0,
 		behaviourTree = "",
-		name = "WorkPerformancePoint4-1",
 		unitId = 1014,
-		id = 10060044,
+		type = 0,
+		name = "WorkPerformancePoint4-1",
 		gen_type = 0,
+		id = 10060044,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2309,12 +2309,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060045] = {
-		type = 0,
 		behaviourTree = "",
-		name = "WorkPerformancePoint4-2",
 		unitId = 1014,
-		id = 10060045,
+		type = 0,
+		name = "WorkPerformancePoint4-2",
 		gen_type = 0,
+		id = 10060045,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2338,12 +2338,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060046] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Restaurant1_Locked",
 		unitId = 20154,
-		id = 10060046,
+		type = 0,
+		name = "Restaurant1_Locked",
 		gen_type = 1,
+		id = 10060046,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2367,12 +2367,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060047] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Restaurant2_Locked",
 		unitId = 20154,
-		id = 10060047,
+		type = 0,
+		name = "Restaurant2_Locked",
 		gen_type = 1,
+		id = 10060047,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2396,12 +2396,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060048] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Restaurant3_Locked",
 		unitId = 20154,
-		id = 10060048,
+		type = 0,
+		name = "Restaurant3_Locked",
 		gen_type = 1,
+		id = 10060048,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2425,12 +2425,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060049] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Restaurant4_Locked",
 		unitId = 20154,
-		id = 10060049,
+		type = 0,
+		name = "Restaurant4_Locked",
 		gen_type = 1,
+		id = 10060049,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2454,12 +2454,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060050] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Restaurant1_Unlocked",
 		unitId = 1014,
-		id = 10060050,
+		type = 0,
+		name = "Restaurant1_Unlocked",
 		gen_type = 1,
+		id = 10060050,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2483,12 +2483,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060051] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Restaurant2_Unlocked",
 		unitId = 1014,
-		id = 10060051,
+		type = 0,
+		name = "Restaurant2_Unlocked",
 		gen_type = 1,
+		id = 10060051,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2512,12 +2512,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060052] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Restaurant3_Unlocked",
 		unitId = 1014,
-		id = 10060052,
+		type = 0,
+		name = "Restaurant3_Unlocked",
 		gen_type = 1,
+		id = 10060052,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2541,12 +2541,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060053] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Restaurant4_Unlocked",
 		unitId = 1014,
-		id = 10060053,
+		type = 0,
+		name = "Restaurant4_Unlocked",
 		gen_type = 1,
+		id = 10060053,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2570,12 +2570,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060054] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManageSnackbarPost1",
 		unitId = 1014,
-		id = 10060054,
+		type = 0,
+		name = "ManageSnackbarPost1",
 		gen_type = 0,
+		id = 10060054,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2599,12 +2599,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060055] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManageSnackbarPost2",
 		unitId = 1014,
-		id = 10060055,
+		type = 0,
+		name = "ManageSnackbarPost2",
 		gen_type = 0,
+		id = 10060055,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2628,12 +2628,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060056] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManageBarbecuePost1",
 		unitId = 1014,
-		id = 10060056,
+		type = 0,
+		name = "ManageBarbecuePost1",
 		gen_type = 0,
+		id = 10060056,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2657,12 +2657,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060057] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManageBarbecuePost2",
 		unitId = 1014,
-		id = 10060057,
+		type = 0,
+		name = "ManageBarbecuePost2",
 		gen_type = 0,
+		id = 10060057,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2686,12 +2686,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060058] = {
-		type = 0,
 		behaviourTree = "",
-		name = "SnackbarCustomerPost1",
 		unitId = 1014,
-		id = 10060058,
+		type = 0,
+		name = "SnackbarCustomerPost1",
 		gen_type = 1,
+		id = 10060058,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2715,12 +2715,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060059] = {
-		type = 0,
 		behaviourTree = "",
-		name = "SnackbarCustomerPost2",
 		unitId = 1014,
-		id = 10060059,
+		type = 0,
+		name = "SnackbarCustomerPost2",
 		gen_type = 1,
+		id = 10060059,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2744,12 +2744,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060060] = {
-		type = 0,
 		behaviourTree = "",
-		name = "BarbecueCustomerPost1",
 		unitId = 1014,
-		id = 10060060,
+		type = 0,
+		name = "BarbecueCustomerPost1",
 		gen_type = 1,
+		id = 10060060,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2773,12 +2773,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060061] = {
-		type = 0,
 		behaviourTree = "",
-		name = "BarbecueCustomerPost2",
 		unitId = 1014,
-		id = 10060061,
+		type = 0,
+		name = "BarbecueCustomerPost2",
 		gen_type = 1,
+		id = 10060061,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2802,12 +2802,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060062] = {
-		type = 0,
 		behaviourTree = "",
-		name = "SnackbarCustomerFood1",
 		unitId = 10016,
-		id = 10060062,
+		type = 0,
+		name = "SnackbarCustomerFood1",
 		gen_type = 1,
+		id = 10060062,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2831,12 +2831,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060063] = {
-		type = 0,
 		behaviourTree = "",
-		name = "SnackbarCustomerFood2",
 		unitId = 10016,
-		id = 10060063,
+		type = 0,
+		name = "SnackbarCustomerFood2",
 		gen_type = 1,
+		id = 10060063,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2860,12 +2860,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060064] = {
-		type = 0,
 		behaviourTree = "",
-		name = "BarbecueCustomerFood1",
 		unitId = 10016,
-		id = 10060064,
+		type = 0,
+		name = "BarbecueCustomerFood1",
 		gen_type = 1,
+		id = 10060064,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2889,12 +2889,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060065] = {
-		type = 0,
 		behaviourTree = "",
-		name = "BarbecueCustomerFood2",
 		unitId = 10016,
-		id = 10060065,
+		type = 0,
+		name = "BarbecueCustomerFood2",
 		gen_type = 1,
+		id = 10060065,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2918,12 +2918,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060066] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Commercial_Fishery_Entrance",
-		name = "Entrance",
 		unitId = 60044,
-		id = 10060066,
+		type = 0,
+		name = "Entrance",
 		gen_type = 0,
+		id = 10060066,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2947,12 +2947,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10060067] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractChair2",
 		unitId = 100203,
-		id = 10060067,
+		type = 3,
+		name = "InteractChair2",
 		gen_type = 0,
+		id = 10060067,
 		mapId = 1006,
 		show_param = {},
 		hide_param = {},
@@ -2976,12 +2976,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070001] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "Player",
 		unitId = 0,
-		id = 10070001,
+		type = 2,
+		name = "Player",
 		gen_type = 0,
+		id = 10070001,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3005,12 +3005,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070002] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Factory_CoffeeShop_Entrance",
-		name = "Factory_CoffeeShop_Entrance",
 		unitId = 60043,
-		id = 10070002,
+		type = 0,
+		name = "Factory_CoffeeShop_Entrance",
 		gen_type = 0,
+		id = 10070002,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3034,12 +3034,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070003] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Invitation_Entrance",
-		name = "Invitation_Entrance",
 		unitId = 100702,
-		id = 10070003,
+		type = 0,
+		name = "Invitation_Entrance",
 		gen_type = 0,
+		id = 10070003,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3063,12 +3063,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070004] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Research_Entrance",
-		name = "Research_Entrance",
 		unitId = 100701,
-		id = 10070004,
+		type = 0,
+		name = "Research_Entrance",
 		gen_type = 0,
+		id = 10070004,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3092,12 +3092,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070005] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Main_Quest_Factory_Mingshi",
-		name = "npc_mingshi",
 		unitId = 3120100,
-		id = 10070005,
+		type = 1,
+		name = "npc_mingshi",
 		gen_type = 2,
+		id = 10070005,
 		mapId = 1007,
 		show_param = {
 			{
@@ -3138,12 +3138,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070006] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "invitationSpawnPoint",
 		unitId = 0,
-		id = 10070006,
+		type = 2,
+		name = "invitationSpawnPoint",
 		gen_type = 0,
+		id = 10070006,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3167,12 +3167,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070007] = {
-		type = 0,
 		behaviourTree = "",
-		name = "TechPost1",
 		unitId = 1014,
-		id = 10070007,
+		type = 0,
+		name = "TechPost1",
 		gen_type = 1,
+		id = 10070007,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3196,12 +3196,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070008] = {
-		type = 0,
 		behaviourTree = "",
-		name = "TechPost2",
 		unitId = 1014,
-		id = 10070008,
+		type = 0,
+		name = "TechPost2",
 		gen_type = 1,
+		id = 10070008,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3225,12 +3225,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070009] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Techperform1",
 		unitId = 1014,
-		id = 10070009,
+		type = 0,
+		name = "Techperform1",
 		gen_type = 0,
+		id = 10070009,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3254,12 +3254,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070010] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Techperform2",
 		unitId = 1014,
-		id = 10070010,
+		type = 0,
+		name = "Techperform2",
 		gen_type = 0,
+		id = 10070010,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3283,12 +3283,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070011] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20003004",
-		name = "Sidetask_20003004",
 		unitId = 1022,
-		id = 10070011,
+		type = 0,
+		name = "Sidetask_20003004",
 		gen_type = 2,
+		id = 10070011,
 		mapId = 1007,
 		show_param = {
 			{
@@ -3318,12 +3318,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070012] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1009",
-		name = "npc_gongchang",
 		unitId = 100900,
-		id = 10070012,
+		type = 1,
+		name = "npc_gongchang",
 		gen_type = 0,
+		id = 10070012,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3347,12 +3347,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070013] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Machine1",
 		unitId = 20004,
-		id = 10070013,
+		type = 0,
+		name = "Factory_Machine1",
 		gen_type = 1,
+		id = 10070013,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3376,12 +3376,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070014] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Machine2",
 		unitId = 20003,
-		id = 10070014,
+		type = 0,
+		name = "Factory_Machine2",
 		gen_type = 1,
+		id = 10070014,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3405,12 +3405,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070015] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Machine3",
 		unitId = 20002,
-		id = 10070015,
+		type = 0,
+		name = "Factory_Machine3",
 		gen_type = 1,
+		id = 10070015,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3434,12 +3434,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070016] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Machine4",
 		unitId = 20001,
-		id = 10070016,
+		type = 0,
+		name = "Factory_Machine4",
 		gen_type = 1,
+		id = 10070016,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3463,12 +3463,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070017] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Post1",
 		unitId = 1014,
-		id = 10070017,
+		type = 0,
+		name = "Factory_Post1",
 		gen_type = 1,
+		id = 10070017,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3492,12 +3492,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070018] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Post2",
 		unitId = 1014,
-		id = 10070018,
+		type = 0,
+		name = "Factory_Post2",
 		gen_type = 1,
+		id = 10070018,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3521,12 +3521,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070019] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Post3",
 		unitId = 1014,
-		id = 10070019,
+		type = 0,
+		name = "Factory_Post3",
 		gen_type = 1,
+		id = 10070019,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3550,12 +3550,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070020] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Post4",
 		unitId = 1014,
-		id = 10070020,
+		type = 0,
+		name = "Factory_Post4",
 		gen_type = 1,
+		id = 10070020,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3579,12 +3579,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070021] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Post5",
 		unitId = 1014,
-		id = 10070021,
+		type = 0,
+		name = "Factory_Post5",
 		gen_type = 1,
+		id = 10070021,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3608,12 +3608,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070022] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Post6",
 		unitId = 1014,
-		id = 10070022,
+		type = 0,
+		name = "Factory_Post6",
 		gen_type = 1,
+		id = 10070022,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3637,12 +3637,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070023] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Post7",
 		unitId = 1014,
-		id = 10070023,
+		type = 0,
+		name = "Factory_Post7",
 		gen_type = 1,
+		id = 10070023,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3666,12 +3666,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070024] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Post8",
 		unitId = 1014,
-		id = 10070024,
+		type = 0,
+		name = "Factory_Post8",
 		gen_type = 1,
+		id = 10070024,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -3695,12 +3695,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070025] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Maintask_2003001",
 		unitId = 1022,
-		id = 10070025,
+		type = 0,
+		name = "Maintask_2003001",
 		gen_type = 2,
+		id = 10070025,
 		mapId = 1007,
 		show_param = {
 			{
@@ -3730,12 +3730,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070026] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20014003",
-		name = "Sidetask_20014003",
 		unitId = 1022,
-		id = 10070026,
+		type = 0,
+		name = "Sidetask_20014003",
 		gen_type = 2,
+		id = 10070026,
 		mapId = 1007,
 		show_param = {
 			{
@@ -3765,12 +3765,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070027] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Factory_AuthMachine",
-		name = "AuthMachine",
 		unitId = 1014,
-		id = 10070027,
+		type = 0,
+		name = "AuthMachine",
 		gen_type = 2,
+		id = 10070027,
 		mapId = 1007,
 		show_param = {
 			{
@@ -3806,12 +3806,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070028] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Main_Quest_Factory_Mingshi",
-		name = "npc_mingshi2",
 		unitId = 3120100,
-		id = 10070028,
+		type = 1,
+		name = "npc_mingshi2",
 		gen_type = 2,
+		id = 10070028,
 		mapId = 1007,
 		show_param = {
 			{
@@ -3847,12 +3847,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070029] = {
-		type = 1,
 		behaviourTree = "",
-		name = "npc_mingshi3",
 		unitId = 3120100,
-		id = 10070029,
+		type = 1,
+		name = "npc_mingshi3",
 		gen_type = 2,
+		id = 10070029,
 		mapId = 1007,
 		show_param = {
 			{
@@ -3893,12 +3893,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070030] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Main_Quest_Factory_Mingshi",
-		name = "npc_mingshi4",
 		unitId = 3120100,
-		id = 10070030,
+		type = 1,
+		name = "npc_mingshi4",
 		gen_type = 2,
+		id = 10070030,
 		mapId = 1007,
 		show_param = {
 			{
@@ -3934,12 +3934,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070031] = {
-		type = 1,
 		behaviourTree = "",
-		name = "npc_mingshi5",
 		unitId = 3120100,
-		id = 10070031,
+		type = 1,
+		name = "npc_mingshi5",
 		gen_type = 2,
+		id = 10070031,
 		mapId = 1007,
 		show_param = {
 			{
@@ -3975,12 +3975,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070032] = {
-		type = 0,
 		behaviourTree = "",
-		name = "MainQuest10004030",
 		unitId = 1014,
-		id = 10070032,
+		type = 0,
+		name = "MainQuest10004030",
 		gen_type = 0,
+		id = 10070032,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -4004,12 +4004,12 @@ pg.base.island_world_objects = {}
 		}
 	}
 	pg.base.island_world_objects[10070033] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Machine1_Locked",
 		unitId = 20060,
-		id = 10070033,
+		type = 0,
+		name = "Factory_Machine1_Locked",
 		gen_type = 1,
+		id = 10070033,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -4035,12 +4035,12 @@ pg.base.island_world_objects = {}
 end)()
 ;(function()
 	pg.base.island_world_objects[10070034] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Machine2_Locked",
 		unitId = 20060,
-		id = 10070034,
+		type = 0,
+		name = "Factory_Machine2_Locked",
 		gen_type = 1,
+		id = 10070034,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -4064,12 +4064,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10070035] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Machine3_Locked",
 		unitId = 20060,
-		id = 10070035,
+		type = 0,
+		name = "Factory_Machine3_Locked",
 		gen_type = 1,
+		id = 10070035,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -4093,12 +4093,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10070036] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_Machine4_Locked",
 		unitId = 20060,
-		id = 10070036,
+		type = 0,
+		name = "Factory_Machine4_Locked",
 		gen_type = 1,
+		id = 10070036,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {},
@@ -4122,12 +4122,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10070037] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Factory_WallDoor",
 		unitId = 100703,
-		id = 10070037,
+		type = 0,
+		name = "Factory_WallDoor",
 		gen_type = 2,
+		id = 10070037,
 		mapId = 1007,
 		show_param = {
 			{
@@ -4163,12 +4163,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10070038] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Main_Quest_Factory_Mingshi0",
-		name = "npc_mingshi_0",
 		unitId = 3120100,
-		id = 10070038,
+		type = 1,
+		name = "npc_mingshi_0",
 		gen_type = 0,
+		id = 10070038,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {
@@ -4203,12 +4203,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10070039] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Sidetask_20003001",
 		unitId = 60045,
-		id = 10070039,
+		type = 0,
+		name = "Sidetask_20003001",
 		gen_type = 2,
+		id = 10070039,
 		mapId = 1007,
 		show_param = {
 			{
@@ -4244,12 +4244,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10070040] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Elavator",
 		unitId = 20158,
-		id = 10070040,
+		type = 0,
+		name = "Elavator",
 		gen_type = 0,
+		id = 10070040,
 		mapId = 1007,
 		show_param = {},
 		hide_param = {
@@ -4279,12 +4279,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10080001] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "SpawnPoint",
 		unitId = 0,
-		id = 10080001,
+		type = 2,
+		name = "SpawnPoint",
 		gen_type = 0,
+		id = 10080001,
 		mapId = 1008,
 		show_param = {},
 		hide_param = {},
@@ -4308,12 +4308,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090001] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "Player1",
 		unitId = 0,
-		id = 10090001,
+		type = 2,
+		name = "Player1",
 		gen_type = 0,
+		id = 10090001,
 		mapId = 1009,
 		show_param = {},
 		hide_param = {},
@@ -4337,12 +4337,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090002] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "Player3",
 		unitId = 0,
-		id = 10090002,
+		type = 2,
+		name = "Player3",
 		gen_type = 1,
+		id = 10090002,
 		mapId = 1009,
 		show_param = {},
 		hide_param = {},
@@ -4366,12 +4366,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090003] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManagePost1",
 		unitId = 1014,
-		id = 10090003,
+		type = 0,
+		name = "ManagePost1",
 		gen_type = 0,
+		id = 10090003,
 		mapId = 1009,
 		show_param = {},
 		hide_param = {},
@@ -4395,12 +4395,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090004] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ManagePost2",
 		unitId = 1014,
-		id = 10090004,
+		type = 0,
+		name = "ManagePost2",
 		gen_type = 0,
+		id = 10090004,
 		mapId = 1009,
 		show_param = {},
 		hide_param = {},
@@ -4424,12 +4424,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090005] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Collider",
 		unitId = 100901,
-		id = 10090005,
+		type = 0,
+		name = "Collider",
 		gen_type = 0,
+		id = 10090005,
 		mapId = 1009,
 		show_param = {},
 		hide_param = {},
@@ -4453,12 +4453,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090006] = {
-		type = 0,
 		behaviourTree = "",
-		name = "PlaceCharacter1",
 		unitId = 1014,
-		id = 10090006,
+		type = 0,
+		name = "PlaceCharacter1",
 		gen_type = 1,
+		id = 10090006,
 		mapId = 1009,
 		show_param = {},
 		hide_param = {},
@@ -4482,12 +4482,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090007] = {
-		type = 0,
 		behaviourTree = "",
-		name = "PlaceCharacter2",
 		unitId = 1014,
-		id = 10090007,
+		type = 0,
+		name = "PlaceCharacter2",
 		gen_type = 1,
+		id = 10090007,
 		mapId = 1009,
 		show_param = {},
 		hide_param = {},
@@ -4511,12 +4511,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090008] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1012",
-		name = "PlaceNpc_CoffeeShop",
 		unitId = 101200,
-		id = 10090008,
+		type = 1,
+		name = "PlaceNpc_CoffeeShop",
 		gen_type = 2,
+		id = 10090008,
 		mapId = 1009,
 		show_param = {
 			{
@@ -4546,12 +4546,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090009] = {
-		type = 0,
 		behaviourTree = "",
-		name = "CustomerPost1",
 		unitId = 1014,
-		id = 10090009,
+		type = 0,
+		name = "CustomerPost1",
 		gen_type = 0,
+		id = 10090009,
 		mapId = 1009,
 		show_param = {},
 		hide_param = {},
@@ -4575,12 +4575,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090010] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/CoffeeShop_Fishery_Entrance",
-		name = "CoffeeShop_Fishery_Entrance",
 		unitId = 60043,
-		id = 10090010,
+		type = 0,
+		name = "CoffeeShop_Fishery_Entrance",
 		gen_type = 0,
+		id = 10090010,
 		mapId = 1009,
 		show_param = {},
 		hide_param = {},
@@ -4604,12 +4604,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090011] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/CoffeeShop_Factory_Entrance",
-		name = "CoffeeShop_Factory_Entrance",
 		unitId = 1014,
-		id = 10090011,
+		type = 0,
+		name = "CoffeeShop_Factory_Entrance",
 		gen_type = 0,
+		id = 10090011,
 		mapId = 1009,
 		show_param = {},
 		hide_param = {},
@@ -4633,12 +4633,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090012] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "Player2",
 		unitId = 0,
-		id = 10090012,
+		type = 2,
+		name = "Player2",
 		gen_type = 0,
+		id = 10090012,
 		mapId = 1009,
 		show_param = {},
 		hide_param = {},
@@ -4662,12 +4662,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090013] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_3120100_coffee_task",
-		name = "Storynpc__mingshi",
 		unitId = 3120100,
-		id = 10090013,
+		type = 1,
+		name = "Storynpc__mingshi",
 		gen_type = 2,
+		id = 10090013,
 		mapId = 1009,
 		show_param = {
 			{
@@ -4703,12 +4703,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090014] = {
-		type = 0,
 		behaviourTree = "",
-		name = "CustomerPost2",
 		unitId = 1014,
-		id = 10090014,
+		type = 0,
+		name = "CustomerPost2",
 		gen_type = 0,
+		id = 10090014,
 		mapId = 1009,
 		show_param = {},
 		hide_param = {},
@@ -4732,12 +4732,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090015] = {
-		type = 0,
 		behaviourTree = "",
-		name = "CustomerFood1",
 		unitId = 10016,
-		id = 10090015,
+		type = 0,
+		name = "CustomerFood1",
 		gen_type = 1,
+		id = 10090015,
 		mapId = 1009,
 		show_param = {},
 		hide_param = {},
@@ -4761,12 +4761,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090016] = {
-		type = 0,
 		behaviourTree = "",
-		name = "CustomerFood2",
 		unitId = 10016,
-		id = 10090016,
+		type = 0,
+		name = "CustomerFood2",
 		gen_type = 1,
+		id = 10090016,
 		mapId = 1009,
 		show_param = {},
 		hide_param = {},
@@ -4790,12 +4790,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090017] = {
-		type = 0,
 		behaviourTree = "",
-		name = "20039",
 		unitId = 1025,
-		id = 10090017,
+		type = 0,
+		name = "20039",
 		gen_type = 0,
+		id = 10090017,
 		mapId = 1009,
 		show_param = {},
 		hide_param = {},
@@ -4819,12 +4819,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090018] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_3120100_coffee_task",
-		name = "Sidetask_2016001",
 		unitId = 3120100,
-		id = 10090018,
+		type = 1,
+		name = "Sidetask_2016001",
 		gen_type = 2,
+		id = 10090018,
 		mapId = 1009,
 		show_param = {
 			{
@@ -4860,12 +4860,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090019] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_3120100_coffee_task",
-		name = "Storynpc_mingshi2",
 		unitId = 3120100,
-		id = 10090019,
+		type = 1,
+		name = "Storynpc_mingshi2",
 		gen_type = 2,
+		id = 10090019,
 		mapId = 1009,
 		show_param = {
 			{
@@ -4901,12 +4901,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090020] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_3120100_coffee_task",
-		name = "Storynpc_mingshi3",
 		unitId = 3120100,
-		id = 10090020,
+		type = 1,
+		name = "Storynpc_mingshi3",
 		gen_type = 2,
+		id = 10090020,
 		mapId = 1009,
 		show_param = {
 			{
@@ -4942,12 +4942,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090021] = {
-		type = 1,
 		behaviourTree = "",
-		name = "Storynpc_mingshi4",
 		unitId = 3120100,
-		id = 10090021,
+		type = 1,
+		name = "Storynpc_mingshi4",
 		gen_type = 2,
+		id = 10090021,
 		mapId = 1009,
 		show_param = {
 			{
@@ -4983,12 +4983,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10090022] = {
-		type = 0,
 		behaviourTree = "",
-		name = "CoffeeShop_Factory_Entrance_Effect",
 		unitId = 60043,
-		id = 10090022,
+		type = 0,
+		name = "CoffeeShop_Factory_Entrance_Effect",
 		gen_type = 2,
+		id = 10090022,
 		mapId = 1009,
 		show_param = {
 			{
@@ -5018,12 +5018,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10100001] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "Player1",
 		unitId = 0,
-		id = 10100001,
+		type = 2,
+		name = "Player1",
 		gen_type = 0,
+		id = 10100001,
 		mapId = 1010,
 		show_param = {},
 		hide_param = {},
@@ -5047,12 +5047,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10100002] = {
-		type = 0,
 		behaviourTree = "",
-		name = "20040",
 		unitId = 1024,
-		id = 10100002,
+		type = 0,
+		name = "20040",
 		gen_type = 0,
+		id = 10100002,
 		mapId = 1010,
 		show_param = {},
 		hide_param = {},
@@ -5076,12 +5076,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10100003] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/SeekGame/monitor",
-		name = "SearchlightTrap1",
 		unitId = 1015,
-		id = 10100003,
+		type = 0,
+		name = "SearchlightTrap1",
 		gen_type = 0,
+		id = 10100003,
 		mapId = 1010,
 		show_param = {},
 		hide_param = {},
@@ -5105,12 +5105,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10100004] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/SeekGame/monitor1",
-		name = "SearchlightTrap2",
 		unitId = 1015,
-		id = 10100004,
+		type = 0,
+		name = "SearchlightTrap2",
 		gen_type = 0,
+		id = 10100004,
 		mapId = 1010,
 		show_param = {},
 		hide_param = {},
@@ -5134,12 +5134,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10100005] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/SeekGame/alarm",
-		name = "AlarmTrap1",
 		unitId = 1026,
-		id = 10100005,
+		type = 0,
+		name = "AlarmTrap1",
 		gen_type = 0,
+		id = 10100005,
 		mapId = 1010,
 		show_param = {},
 		hide_param = {},
@@ -5163,12 +5163,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10100006] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/SeekGame/alarm1",
-		name = "AlarmTrap2",
 		unitId = 1017,
-		id = 10100006,
+		type = 0,
+		name = "AlarmTrap2",
 		gen_type = 0,
+		id = 10100006,
 		mapId = 1010,
 		show_param = {},
 		hide_param = {},
@@ -5192,12 +5192,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10100007] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/SeekGame/door",
-		name = "Door",
 		unitId = 1010,
-		id = 10100007,
+		type = 0,
+		name = "Door",
 		gen_type = 0,
+		id = 10100007,
 		mapId = 1010,
 		show_param = {},
 		hide_param = {},
@@ -5221,12 +5221,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10100008] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Monitor1",
 		unitId = 20006,
-		id = 10100008,
+		type = 0,
+		name = "Monitor1",
 		gen_type = 0,
+		id = 10100008,
 		mapId = 1010,
 		show_param = {},
 		hide_param = {},
@@ -5250,12 +5250,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10100009] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Monitor2",
 		unitId = 20006,
-		id = 10100009,
+		type = 0,
+		name = "Monitor2",
 		gen_type = 0,
+		id = 10100009,
 		mapId = 1010,
 		show_param = {},
 		hide_param = {},
@@ -5279,12 +5279,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10100010] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Collider",
 		unitId = 1020,
-		id = 10100010,
+		type = 0,
+		name = "Collider",
 		gen_type = 0,
+		id = 10100010,
 		mapId = 1010,
 		show_param = {},
 		hide_param = {},
@@ -5308,12 +5308,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10100011] = {
-		type = 0,
 		behaviourTree = "",
-		name = "20039",
 		unitId = 1025,
-		id = 10100011,
+		type = 0,
+		name = "20039",
 		gen_type = 0,
+		id = 10100011,
 		mapId = 1010,
 		show_param = {},
 		hide_param = {
@@ -5343,12 +5343,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10100012] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/SeekGame/alarm",
-		name = "AlarmTrap3",
 		unitId = 1028,
-		id = 10100012,
+		type = 0,
+		name = "AlarmTrap3",
 		gen_type = 0,
+		id = 10100012,
 		mapId = 1010,
 		show_param = {},
 		hide_param = {},
@@ -5372,12 +5372,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10100013] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/SeekGame/alarm",
-		name = "AlarmTrap5",
 		unitId = 1026,
-		id = 10100013,
+		type = 0,
+		name = "AlarmTrap5",
 		gen_type = 0,
+		id = 10100013,
 		mapId = 1010,
 		show_param = {},
 		hide_param = {},
@@ -5401,12 +5401,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10100014] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/SeekGame/alarm",
-		name = "AlarmTrap4",
 		unitId = 1027,
-		id = 10100014,
+		type = 0,
+		name = "AlarmTrap4",
 		gen_type = 0,
+		id = 10100014,
 		mapId = 1010,
 		show_param = {},
 		hide_param = {},
@@ -5430,12 +5430,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030001] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "Player",
 		unitId = 0,
-		id = 10030001,
+		type = 2,
+		name = "Player",
 		gen_type = 0,
+		id = 10030001,
 		mapId = 1003,
 		show_param = {},
 		hide_param = {},
@@ -5459,12 +5459,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030002] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/SceneAnimal_Cat",
-		name = "SceneAnimalCat",
 		unitId = 300903,
-		id = 10030002,
+		type = 1,
+		name = "SceneAnimalCat",
 		gen_type = 0,
+		id = 10030002,
 		mapId = 1003,
 		show_param = {},
 		hide_param = {},
@@ -5488,12 +5488,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030003] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1013_story",
-		name = "Storynpc_mali1",
 		unitId = 101300,
-		id = 10030003,
+		type = 1,
+		name = "Storynpc_mali1",
 		gen_type = 2,
+		id = 10030003,
 		mapId = 1003,
 		show_param = {
 			{
@@ -5529,12 +5529,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030004] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Drone",
 		unitId = 100204,
-		id = 10030004,
+		type = 0,
+		name = "Drone",
 		gen_type = 0,
+		id = 10030004,
 		mapId = 1003,
 		show_param = {},
 		hide_param = {},
@@ -5558,12 +5558,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030005] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_jhs_luosha",
-		name = "StoryNpc_luosha",
 		unitId = 100900,
-		id = 10030005,
+		type = 1,
+		name = "StoryNpc_luosha",
 		gen_type = 2,
+		id = 10030005,
 		mapId = 1003,
 		show_param = {
 			{
@@ -5599,12 +5599,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030006] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1013_story1",
-		name = "Storynpc_mali2",
 		unitId = 101300,
-		id = 10030006,
+		type = 1,
+		name = "Storynpc_mali2",
 		gen_type = 2,
+		id = 10030006,
 		mapId = 1003,
 		show_param = {
 			{
@@ -5640,12 +5640,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030007] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Fishery_Entrance",
-		name = "Fishery_Entrance",
 		unitId = 100202,
-		id = 10030007,
+		type = 0,
+		name = "Fishery_Entrance",
 		gen_type = 0,
+		id = 10030007,
 		mapId = 1003,
 		show_param = {},
 		hide_param = {},
@@ -5669,12 +5669,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030008] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1010",
-		name = "npc_jihuisuo",
 		unitId = 101000,
-		id = 10030008,
+		type = 1,
+		name = "npc_jihuisuo",
 		gen_type = 0,
+		id = 10030008,
 		mapId = 1003,
 		show_param = {},
 		hide_param = {},
@@ -5698,12 +5698,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030009] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Agora/SignIn_tree",
-		name = "signInTree",
 		unitId = 1014,
-		id = 10030009,
+		type = 0,
+		name = "signInTree",
 		gen_type = 0,
+		id = 10030009,
 		mapId = 1003,
 		show_param = {},
 		hide_param = {},
@@ -5727,12 +5727,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030010] = {
-		type = 0,
 		behaviourTree = "",
-		name = "giftSp",
 		unitId = 1023,
-		id = 10030010,
+		type = 0,
+		name = "giftSp",
 		gen_type = 3,
+		id = 10030010,
 		mapId = 1003,
 		show_param = {},
 		hide_param = {},
@@ -5756,12 +5756,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030011] = {
-		type = 0,
 		behaviourTree = "",
-		name = "giftSp_1",
 		unitId = 1023,
-		id = 10030011,
+		type = 0,
+		name = "giftSp_1",
 		gen_type = 3,
+		id = 10030011,
 		mapId = 1003,
 		show_param = {},
 		hide_param = {},
@@ -5785,12 +5785,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030012] = {
-		type = 0,
 		behaviourTree = "",
-		name = "giftSp_2",
 		unitId = 1023,
-		id = 10030012,
+		type = 0,
+		name = "giftSp_2",
 		gen_type = 3,
+		id = 10030012,
 		mapId = 1003,
 		show_param = {},
 		hide_param = {},
@@ -5814,12 +5814,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030013] = {
-		type = 0,
 		behaviourTree = "",
-		name = "giftSp_3",
 		unitId = 1023,
-		id = 10030013,
+		type = 0,
+		name = "giftSp_3",
 		gen_type = 3,
+		id = 10030013,
 		mapId = 1003,
 		show_param = {},
 		hide_param = {},
@@ -5843,12 +5843,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030014] = {
-		type = 0,
 		behaviourTree = "",
-		name = "giftSp_4",
 		unitId = 1023,
-		id = 10030014,
+		type = 0,
+		name = "giftSp_4",
 		gen_type = 3,
+		id = 10030014,
 		mapId = 1003,
 		show_param = {},
 		hide_param = {},
@@ -5872,12 +5872,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030015] = {
-		type = 0,
 		behaviourTree = "",
-		name = "giftSp_5",
 		unitId = 1023,
-		id = 10030015,
+		type = 0,
+		name = "giftSp_5",
 		gen_type = 3,
+		id = 10030015,
 		mapId = 1003,
 		show_param = {},
 		hide_param = {},
@@ -5901,12 +5901,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030016] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1013",
-		name = "npc_mali",
 		unitId = 101300,
-		id = 10030016,
+		type = 1,
+		name = "npc_mali",
 		gen_type = 2,
+		id = 10030016,
 		mapId = 1003,
 		show_param = {
 			{
@@ -5936,12 +5936,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030017] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "born_signIn",
 		unitId = 0,
-		id = 10030017,
+		type = 2,
+		name = "born_signIn",
 		gen_type = 1,
+		id = 10030017,
 		mapId = 1003,
 		show_param = {},
 		hide_param = {},
@@ -5965,12 +5965,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10030018] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1015",
-		name = "npc_datoucai3",
 		unitId = 101500,
-		id = 10030018,
+		type = 1,
+		name = "npc_datoucai3",
 		gen_type = 4,
+		id = 10030018,
 		mapId = 1003,
 		show_param = {},
 		hide_param = {},
@@ -5997,12 +5997,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10110001] = {
-		type = 0,
 		behaviourTree = "",
-		name = "seet1",
 		unitId = 101004,
-		id = 10110001,
+		type = 0,
+		name = "seet1",
 		gen_type = 1,
+		id = 10110001,
 		mapId = 1011,
 		show_param = {},
 		hide_param = {},
@@ -6026,12 +6026,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10110002] = {
-		type = 0,
 		behaviourTree = "",
-		name = "seet2",
 		unitId = 101004,
-		id = 10110002,
+		type = 0,
+		name = "seet2",
 		gen_type = 1,
+		id = 10110002,
 		mapId = 1011,
 		show_param = {},
 		hide_param = {},
@@ -6055,12 +6055,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10110003] = {
-		type = 0,
 		behaviourTree = "",
-		name = "seet3",
 		unitId = 101004,
-		id = 10110003,
+		type = 0,
+		name = "seet3",
 		gen_type = 1,
+		id = 10110003,
 		mapId = 1011,
 		show_param = {},
 		hide_param = {},
@@ -6084,12 +6084,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10110004] = {
-		type = 0,
 		behaviourTree = "",
-		name = "seet4",
 		unitId = 101004,
-		id = 10110004,
+		type = 0,
+		name = "seet4",
 		gen_type = 1,
+		id = 10110004,
 		mapId = 1011,
 		show_param = {},
 		hide_param = {},
@@ -6113,12 +6113,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10110005] = {
-		type = 0,
 		behaviourTree = "",
-		name = "desk1",
 		unitId = 101001,
-		id = 10110005,
+		type = 0,
+		name = "desk1",
 		gen_type = 1,
+		id = 10110005,
 		mapId = 1011,
 		show_param = {},
 		hide_param = {},
@@ -6142,12 +6142,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10110006] = {
-		type = 0,
 		behaviourTree = "",
-		name = "desk1_1",
 		unitId = 101002,
-		id = 10110006,
+		type = 0,
+		name = "desk1_1",
 		gen_type = 1,
+		id = 10110006,
 		mapId = 1011,
 		show_param = {},
 		hide_param = {},
@@ -6171,12 +6171,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10110007] = {
-		type = 0,
 		behaviourTree = "",
-		name = "desk1_2",
 		unitId = 101003,
-		id = 10110007,
+		type = 0,
+		name = "desk1_2",
 		gen_type = 1,
+		id = 10110007,
 		mapId = 1011,
 		show_param = {},
 		hide_param = {},
@@ -6200,12 +6200,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020001] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "BornStation",
 		unitId = 0,
-		id = 10020001,
+		type = 2,
+		name = "BornStation",
 		gen_type = 0,
+		id = 10020001,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -6229,12 +6229,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020002] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Drone",
 		unitId = 100204,
-		id = 10020002,
+		type = 0,
+		name = "Drone",
 		gen_type = 2,
+		id = 10020002,
 		mapId = 1002,
 		show_param = {
 			{
@@ -6269,12 +6269,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020003] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "born_task",
 		unitId = 0,
-		id = 10020003,
+		type = 2,
+		name = "born_task",
 		gen_type = 1,
+		id = 10020003,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -6298,12 +6298,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020004] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1003",
-		name = "npc_chuanbodingdan",
 		unitId = 100300,
-		id = 10020004,
+		type = 1,
+		name = "npc_chuanbodingdan",
 		gen_type = 2,
+		id = 10020004,
 		mapId = 1002,
 		show_param = {
 			{
@@ -6344,12 +6344,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020005] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Fishery_station",
-		name = "Fishery_station",
 		unitId = 1013,
-		id = 10020005,
+		type = 0,
+		name = "Fishery_station",
 		gen_type = 0,
+		id = 10020005,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -6373,12 +6373,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020006] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Sidetask_1",
 		unitId = 1022,
-		id = 10020006,
+		type = 0,
+		name = "Sidetask_1",
 		gen_type = 2,
+		id = 10020006,
 		mapId = 1002,
 		show_param = {
 			{
@@ -6408,12 +6408,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020007] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/CoffeeShop_Entrance",
-		name = "CoffeeShop_Entrance",
 		unitId = 60043,
-		id = 10020007,
+		type = 0,
+		name = "CoffeeShop_Entrance",
 		gen_type = 0,
+		id = 10020007,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -6437,12 +6437,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020008] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildCollectItem",
-		name = "feixingqi10",
 		unitId = 20038,
-		id = 10020008,
+		type = 0,
+		name = "feixingqi10",
 		gen_type = 1,
+		id = 10020008,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -6466,12 +6466,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020009] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1002",
-		name = "npc_dingdan",
 		unitId = 100200,
-		id = 10020009,
+		type = 1,
+		name = "npc_dingdan",
 		gen_type = 0,
+		id = 10020009,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -6495,12 +6495,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020010] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/jhs_Entrance",
-		name = "jhs_Entrance",
 		unitId = 100202,
-		id = 10020010,
+		type = 0,
+		name = "jhs_Entrance",
 		gen_type = 2,
+		id = 10020010,
 		mapId = 1002,
 		show_param = {
 			{
@@ -6530,12 +6530,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020011] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "Player2",
 		unitId = 0,
-		id = 10020011,
+		type = 2,
+		name = "Player2",
 		gen_type = 0,
+		id = 10020011,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -6559,12 +6559,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020012] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_fishery_salatuojia_task",
-		name = "npc_salatuojia_task",
 		unitId = 1070300,
-		id = 10020012,
+		type = 1,
+		name = "npc_salatuojia_task",
 		gen_type = 2,
+		id = 10020012,
 		mapId = 1002,
 		show_param = {
 			{
@@ -6605,12 +6605,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020013] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_3120100_fishery_task",
-		name = "npc_mingshi_task",
 		unitId = 3120100,
-		id = 10020013,
+		type = 1,
+		name = "npc_mingshi_task",
 		gen_type = 2,
+		id = 10020013,
 		mapId = 1002,
 		show_param = {
 			{
@@ -6656,12 +6656,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020014] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildCollectItem",
-		name = "feixingqi11",
 		unitId = 20041,
-		id = 10020014,
+		type = 0,
+		name = "feixingqi11",
 		gen_type = 1,
+		id = 10020014,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -6685,12 +6685,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020015] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildCollectItem",
-		name = "feixingqi12",
 		unitId = 20041,
-		id = 10020015,
+		type = 0,
+		name = "feixingqi12",
 		gen_type = 1,
+		id = 10020015,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -6714,12 +6714,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020016] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_3120100_fishery_task",
-		name = "npc_mingshi_task2",
 		unitId = 3120100,
-		id = 10020016,
+		type = 1,
+		name = "npc_mingshi_task2",
 		gen_type = 2,
+		id = 10020016,
 		mapId = 1002,
 		show_param = {
 			{
@@ -6765,12 +6765,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020017] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "born_task2",
 		unitId = 0,
-		id = 10020017,
+		type = 2,
+		name = "born_task2",
 		gen_type = 1,
+		id = 10020017,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -6794,12 +6794,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020018] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20002001",
-		name = "Sidetask_20002001",
 		unitId = 1022,
-		id = 10020018,
+		type = 0,
+		name = "Sidetask_20002001",
 		gen_type = 2,
+		id = 10020018,
 		mapId = 1002,
 		show_param = {
 			{
@@ -6829,12 +6829,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020019] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20003003",
-		name = "Sidetask_20003003",
 		unitId = 1022,
-		id = 10020019,
+		type = 0,
+		name = "Sidetask_20003003",
 		gen_type = 2,
+		id = 10020019,
 		mapId = 1002,
 		show_param = {
 			{
@@ -6864,12 +6864,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020020] = {
-		type = 1,
 		behaviourTree = "",
-		name = "Sidetask_20002001",
 		unitId = 100200,
-		id = 10020020,
+		type = 1,
+		name = "Sidetask_20002001",
 		gen_type = 2,
+		id = 10020020,
 		mapId = 1002,
 		show_param = {
 			{
@@ -6905,12 +6905,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020021] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "BornDrone",
 		unitId = 0,
-		id = 10020021,
+		type = 2,
+		name = "BornDrone",
 		gen_type = 1,
+		id = 10020021,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -6934,12 +6934,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020022] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/SceneAnimal_Cat",
-		name = "SceneAnimalCat",
 		unitId = 300903,
-		id = 10020022,
+		type = 1,
+		name = "SceneAnimalCat",
 		gen_type = 0,
+		id = 10020022,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -6963,12 +6963,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020023] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Collider",
 		unitId = 100201,
-		id = 10020023,
+		type = 0,
+		name = "Collider",
 		gen_type = 0,
+		id = 10020023,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -6992,12 +6992,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020024] = {
-		type = 1,
 		behaviourTree = "",
-		name = "StoryNpc_sidifenni2",
 		unitId = 100300,
-		id = 10020024,
+		type = 1,
+		name = "StoryNpc_sidifenni2",
 		gen_type = 2,
+		id = 10020024,
 		mapId = 1002,
 		show_param = {
 			{
@@ -7033,12 +7033,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020025] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1016",
-		name = "npc_saiji",
 		unitId = 101600,
-		id = 10020025,
+		type = 1,
+		name = "npc_saiji",
 		gen_type = 0,
+		id = 10020025,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7062,12 +7062,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020026] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_2000700N",
-		name = "Sidetask_20007002",
 		unitId = 20036,
-		id = 10020026,
+		type = 0,
+		name = "Sidetask_20007002",
 		gen_type = 2,
+		id = 10020026,
 		mapId = 1002,
 		show_param = {
 			{
@@ -7097,12 +7097,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020027] = {
-		type = 1,
 		behaviourTree = "",
-		name = "Sidetask_20011002_1",
 		unitId = 3120100,
-		id = 10020027,
+		type = 1,
+		name = "Sidetask_20011002_1",
 		gen_type = 2,
+		id = 10020027,
 		mapId = 1002,
 		show_param = {
 			{
@@ -7148,12 +7148,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020028] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Sidetask_20011002",
 		unitId = 1022,
-		id = 10020028,
+		type = 0,
+		name = "Sidetask_20011002",
 		gen_type = 2,
+		id = 10020028,
 		mapId = 1002,
 		show_param = {
 			{
@@ -7183,12 +7183,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020029] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20009003",
-		name = "Sidetask_20009003",
 		unitId = 3120100,
-		id = 10020029,
+		type = 1,
+		name = "Sidetask_20009003",
 		gen_type = 2,
+		id = 10020029,
 		mapId = 1002,
 		show_param = {
 			{
@@ -7224,12 +7224,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020030] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20013004",
-		name = "Sidetask_20013004",
 		unitId = 1022,
-		id = 10020030,
+		type = 0,
+		name = "Sidetask_20013004",
 		gen_type = 2,
+		id = 10020030,
 		mapId = 1002,
 		show_param = {
 			{
@@ -7259,12 +7259,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020031] = {
-		type = 0,
 		behaviourTree = "",
-		name = "task_jiaoyin_1",
 		unitId = 1022,
-		id = 10020031,
+		type = 0,
+		name = "task_jiaoyin_1",
 		gen_type = 2,
+		id = 10020031,
 		mapId = 1002,
 		show_param = {
 			{
@@ -7296,12 +7296,12 @@ end)()
 end)()
 ;(function()
 	pg.base.island_world_objects[10020032] = {
-		type = 0,
 		behaviourTree = "",
-		name = "task_jiaoyin_2",
 		unitId = 1022,
-		id = 10020032,
+		type = 0,
+		name = "task_jiaoyin_2",
 		gen_type = 2,
+		id = 10020032,
 		mapId = 1002,
 		show_param = {
 			{
@@ -7331,12 +7331,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020033] = {
-		type = 0,
 		behaviourTree = "",
-		name = "task_jiaoyin_3",
 		unitId = 1022,
-		id = 10020033,
+		type = 0,
+		name = "task_jiaoyin_3",
 		gen_type = 2,
+		id = 10020033,
 		mapId = 1002,
 		show_param = {
 			{
@@ -7366,12 +7366,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020034] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Main_Quest_Fishery_sidifenni1",
-		name = "Storynpc_sidifenni",
 		unitId = 100300,
-		id = 10020034,
+		type = 1,
+		name = "Storynpc_sidifenni",
 		gen_type = 2,
+		id = 10020034,
 		mapId = 1002,
 		show_param = {
 			{
@@ -7401,12 +7401,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020035] = {
-		type = 0,
 		behaviourTree = "",
-		name = "task_jiaoyin0",
 		unitId = 1014,
-		id = 10020035,
+		type = 0,
+		name = "task_jiaoyin0",
 		gen_type = 2,
+		id = 10020035,
 		mapId = 1002,
 		show_param = {
 			{
@@ -7436,12 +7436,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020036] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Scene_Stroll_jiujiu",
-		name = "scene_stroll_jiujiu1",
 		unitId = 300200,
-		id = 10020036,
+		type = 1,
+		name = "scene_stroll_jiujiu1",
 		gen_type = 0,
+		id = 10020036,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7465,12 +7465,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020037] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Scene_Stroll_jiujiu",
-		name = "scene_stroll_jiujiu2",
 		unitId = 300200,
-		id = 10020037,
+		type = 1,
+		name = "scene_stroll_jiujiu2",
 		gen_type = 0,
+		id = 10020037,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7494,12 +7494,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020038] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Scene_Stroll_jiujiu",
-		name = "scene_stroll_jiujiu3",
 		unitId = 300200,
-		id = 10020038,
+		type = 1,
+		name = "scene_stroll_jiujiu3",
 		gen_type = 0,
+		id = 10020038,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7523,12 +7523,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020039] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Scene_Stroll_jiujiu",
-		name = "scene_stroll_jiujiu4",
 		unitId = 300200,
-		id = 10020039,
+		type = 1,
+		name = "scene_stroll_jiujiu4",
 		gen_type = 0,
+		id = 10020039,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7552,12 +7552,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020040] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Scene_Stroll_jiujiu",
-		name = "scene_stroll_jiujiu5",
 		unitId = 300200,
-		id = 10020040,
+		type = 1,
+		name = "scene_stroll_jiujiu5",
 		gen_type = 0,
+		id = 10020040,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7581,12 +7581,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020041] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_2000700N",
-		name = "Side_wumingshi2",
 		unitId = 1014,
-		id = 10020041,
+		type = 0,
+		name = "Side_wumingshi2",
 		gen_type = 2,
+		id = 10020041,
 		mapId = 1002,
 		show_param = {
 			{
@@ -7632,12 +7632,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020042] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractChair",
 		unitId = 100203,
-		id = 10020042,
+		type = 3,
+		name = "InteractChair",
 		gen_type = 0,
+		id = 10020042,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7661,12 +7661,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020043] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractChair2",
 		unitId = 100203,
-		id = 10020043,
+		type = 3,
+		name = "InteractChair2",
 		gen_type = 0,
+		id = 10020043,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7690,12 +7690,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020044] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractChair3",
 		unitId = 100203,
-		id = 10020044,
+		type = 3,
+		name = "InteractChair3",
 		gen_type = 0,
+		id = 10020044,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7719,12 +7719,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020045] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractLayChair",
 		unitId = 100206,
-		id = 10020045,
+		type = 3,
+		name = "InteractLayChair",
 		gen_type = 0,
+		id = 10020045,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7748,12 +7748,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020046] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractLayChair2",
 		unitId = 100206,
-		id = 10020046,
+		type = 3,
+		name = "InteractLayChair2",
 		gen_type = 0,
+		id = 10020046,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7777,12 +7777,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020047] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractLayChair3",
 		unitId = 100206,
-		id = 10020047,
+		type = 3,
+		name = "InteractLayChair3",
 		gen_type = 0,
+		id = 10020047,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7806,12 +7806,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020048] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractLayChair4",
 		unitId = 100206,
-		id = 10020048,
+		type = 3,
+		name = "InteractLayChair4",
 		gen_type = 0,
+		id = 10020048,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7835,12 +7835,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020049] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractChair4",
 		unitId = 100203,
-		id = 10020049,
+		type = 3,
+		name = "InteractChair4",
 		gen_type = 0,
+		id = 10020049,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7864,12 +7864,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020050] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractChair5",
 		unitId = 100203,
-		id = 10020050,
+		type = 3,
+		name = "InteractChair5",
 		gen_type = 0,
+		id = 10020050,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7893,12 +7893,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020051] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractChair6",
 		unitId = 100203,
-		id = 10020051,
+		type = 3,
+		name = "InteractChair6",
 		gen_type = 0,
+		id = 10020051,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7922,12 +7922,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020052] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractLayChair5",
 		unitId = 100206,
-		id = 10020052,
+		type = 3,
+		name = "InteractLayChair5",
 		gen_type = 0,
+		id = 10020052,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7951,12 +7951,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020053] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractLayChair6",
 		unitId = 100206,
-		id = 10020053,
+		type = 3,
+		name = "InteractLayChair6",
 		gen_type = 0,
+		id = 10020053,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -7980,12 +7980,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020054] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractLayChair7",
 		unitId = 100206,
-		id = 10020054,
+		type = 3,
+		name = "InteractLayChair7",
 		gen_type = 0,
+		id = 10020054,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8009,12 +8009,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020055] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractLayChair8",
 		unitId = 100206,
-		id = 10020055,
+		type = 3,
+		name = "InteractLayChair8",
 		gen_type = 0,
+		id = 10020055,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8038,12 +8038,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020056] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractChair7",
 		unitId = 100203,
-		id = 10020056,
+		type = 3,
+		name = "InteractChair7",
 		gen_type = 0,
+		id = 10020056,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8067,12 +8067,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020057] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractChair8",
 		unitId = 100203,
-		id = 10020057,
+		type = 3,
+		name = "InteractChair8",
 		gen_type = 0,
+		id = 10020057,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8096,12 +8096,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020058] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractChair9",
 		unitId = 100203,
-		id = 10020058,
+		type = 3,
+		name = "InteractChair9",
 		gen_type = 0,
+		id = 10020058,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8125,12 +8125,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020059] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractChair10",
 		unitId = 100203,
-		id = 10020059,
+		type = 3,
+		name = "InteractChair10",
 		gen_type = 0,
+		id = 10020059,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8154,12 +8154,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020060] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractChair11",
 		unitId = 100203,
-		id = 10020060,
+		type = 3,
+		name = "InteractChair11",
 		gen_type = 0,
+		id = 10020060,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8183,12 +8183,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020061] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractChair12",
 		unitId = 100203,
-		id = 10020061,
+		type = 3,
+		name = "InteractChair12",
 		gen_type = 0,
+		id = 10020061,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8212,12 +8212,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020062] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fishpost1",
 		unitId = 0,
-		id = 10020062,
+		type = 0,
+		name = "Fishpost1",
 		gen_type = 1,
+		id = 10020062,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8241,12 +8241,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020063] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fishpost2",
 		unitId = 0,
-		id = 10020063,
+		type = 0,
+		name = "Fishpost2",
 		gen_type = 1,
+		id = 10020063,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8270,12 +8270,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020064] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fishpost3",
 		unitId = 0,
-		id = 10020064,
+		type = 0,
+		name = "Fishpost3",
 		gen_type = 1,
+		id = 10020064,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8299,12 +8299,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020065] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fish_guide1",
 		unitId = 1032,
-		id = 10020065,
+		type = 0,
+		name = "Fish_guide1",
 		gen_type = 0,
+		id = 10020065,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8328,12 +8328,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020066] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fish_guide2",
 		unitId = 1032,
-		id = 10020066,
+		type = 0,
+		name = "Fish_guide2",
 		gen_type = 0,
+		id = 10020066,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8357,12 +8357,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020067] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fish_guide3",
 		unitId = 1032,
-		id = 10020067,
+		type = 0,
+		name = "Fish_guide3",
 		gen_type = 0,
+		id = 10020067,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8386,12 +8386,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020068] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceItem_fishpondlock",
-		name = "Fishpond_lock1",
 		unitId = 20159,
-		id = 10020068,
+		type = 0,
+		name = "Fishpond_lock1",
 		gen_type = 1,
+		id = 10020068,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8415,12 +8415,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020069] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fishpond_lock2",
 		unitId = 20159,
-		id = 10020069,
+		type = 0,
+		name = "Fishpond_lock2",
 		gen_type = 1,
+		id = 10020069,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8444,12 +8444,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020070] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fishpond_lock3",
 		unitId = 20159,
-		id = 10020070,
+		type = 0,
+		name = "Fishpond_lock3",
 		gen_type = 1,
+		id = 10020070,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8473,12 +8473,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020071] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1018",
-		name = "npc_fish",
 		unitId = 101800,
-		id = 10020071,
+		type = 1,
+		name = "npc_fish",
 		gen_type = 0,
+		id = 10020071,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8502,12 +8502,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020072] = {
-		type = 0,
 		behaviourTree = "",
-		name = "FishPound1",
 		unitId = 1030,
-		id = 10020072,
+		type = 0,
+		name = "FishPound1",
 		gen_type = 0,
+		id = 10020072,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8531,12 +8531,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020073] = {
-		type = 0,
 		behaviourTree = "",
-		name = "FishPound2",
 		unitId = 1030,
-		id = 10020073,
+		type = 0,
+		name = "FishPound2",
 		gen_type = 0,
+		id = 10020073,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8560,12 +8560,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020074] = {
-		type = 0,
 		behaviourTree = "",
-		name = "FishPound3",
 		unitId = 1030,
-		id = 10020074,
+		type = 0,
+		name = "FishPound3",
 		gen_type = 0,
+		id = 10020074,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8589,12 +8589,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020075] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fish_point1",
 		unitId = 1031,
-		id = 10020075,
+		type = 0,
+		name = "Fish_point1",
 		gen_type = 1,
+		id = 10020075,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8618,12 +8618,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020076] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fish_point2",
 		unitId = 1031,
-		id = 10020076,
+		type = 0,
+		name = "Fish_point2",
 		gen_type = 1,
+		id = 10020076,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8647,12 +8647,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020077] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fish_point3",
 		unitId = 1031,
-		id = 10020077,
+		type = 0,
+		name = "Fish_point3",
 		gen_type = 1,
+		id = 10020077,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8676,12 +8676,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020078] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Sidetask_20016002",
 		unitId = 1014,
-		id = 10020078,
+		type = 0,
+		name = "Sidetask_20016002",
 		gen_type = 2,
+		id = 10020078,
 		mapId = 1002,
 		show_param = {
 			{
@@ -8711,12 +8711,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020079] = {
-		type = 0,
 		behaviourTree = "",
-		name = "FishPoundBubble1",
 		unitId = 1033,
-		id = 10020079,
+		type = 0,
+		name = "FishPoundBubble1",
 		gen_type = 1,
+		id = 10020079,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8740,12 +8740,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020080] = {
-		type = 0,
 		behaviourTree = "",
-		name = "FishPoundBubble2",
 		unitId = 1033,
-		id = 10020080,
+		type = 0,
+		name = "FishPoundBubble2",
 		gen_type = 1,
+		id = 10020080,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8769,12 +8769,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020081] = {
-		type = 0,
 		behaviourTree = "",
-		name = "FishPoundBubble3",
 		unitId = 1033,
-		id = 10020081,
+		type = 0,
+		name = "FishPoundBubble3",
 		gen_type = 1,
+		id = 10020081,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8798,12 +8798,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020082] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Npc_datoucai1",
 		unitId = 1014,
-		id = 10020082,
+		type = 0,
+		name = "Npc_datoucai1",
 		gen_type = 0,
+		id = 10020082,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8827,12 +8827,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020083] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Npc_datoucai2",
 		unitId = 1014,
-		id = 10020083,
+		type = 0,
+		name = "Npc_datoucai2",
 		gen_type = 0,
+		id = 10020083,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8856,12 +8856,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020084] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Npc_datoucai3",
 		unitId = 1014,
-		id = 10020084,
+		type = 0,
+		name = "Npc_datoucai3",
 		gen_type = 0,
+		id = 10020084,
 		mapId = 1002,
 		show_param = {},
 		hide_param = {},
@@ -8885,12 +8885,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10020085] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Sidetask_51003003",
 		unitId = 1014,
-		id = 10020085,
+		type = 0,
+		name = "Sidetask_51003003",
 		gen_type = 2,
+		id = 10020085,
 		mapId = 1002,
 		show_param = {
 			{
@@ -8920,12 +8920,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010001] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Collider",
 		unitId = 100101,
-		id = 10010001,
+		type = 0,
+		name = "Collider",
 		gen_type = 0,
+		id = 10010001,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -8949,12 +8949,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010002] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "Player1",
 		unitId = 0,
-		id = 10010002,
+		type = 2,
+		name = "Player1",
 		gen_type = 0,
+		id = 10010002,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -8978,12 +8978,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010003] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1005",
-		name = "npc_muchang",
 		unitId = 100500,
-		id = 10010003,
+		type = 1,
+		name = "npc_muchang",
 		gen_type = 2,
+		id = 10010003,
 		mapId = 1001,
 		show_param = {
 			{
@@ -9024,12 +9024,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010004] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland1",
 		unitId = 0,
-		id = 10010004,
+		type = 0,
+		name = "farmland1",
 		gen_type = 1,
+		id = 10010004,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9053,12 +9053,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010005] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland2",
 		unitId = 0,
-		id = 10010005,
+		type = 0,
+		name = "farmland2",
 		gen_type = 1,
+		id = 10010005,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9082,12 +9082,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010006] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland3",
 		unitId = 0,
-		id = 10010006,
+		type = 0,
+		name = "farmland3",
 		gen_type = 1,
+		id = 10010006,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9111,12 +9111,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010007] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland4",
 		unitId = 0,
-		id = 10010007,
+		type = 0,
+		name = "farmland4",
 		gen_type = 1,
+		id = 10010007,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9140,12 +9140,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010008] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland5",
 		unitId = 0,
-		id = 10010008,
+		type = 0,
+		name = "farmland5",
 		gen_type = 1,
+		id = 10010008,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9169,12 +9169,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010009] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland6",
 		unitId = 0,
-		id = 10010009,
+		type = 0,
+		name = "farmland6",
 		gen_type = 1,
+		id = 10010009,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9198,12 +9198,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010010] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland7",
 		unitId = 0,
-		id = 10010010,
+		type = 0,
+		name = "farmland7",
 		gen_type = 1,
+		id = 10010010,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9227,12 +9227,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010011] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland8",
 		unitId = 0,
-		id = 10010011,
+		type = 0,
+		name = "farmland8",
 		gen_type = 1,
+		id = 10010011,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9256,12 +9256,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010012] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland9",
 		unitId = 0,
-		id = 10010012,
+		type = 0,
+		name = "farmland9",
 		gen_type = 1,
+		id = 10010012,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9285,12 +9285,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010013] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland10",
 		unitId = 0,
-		id = 10010013,
+		type = 0,
+		name = "farmland10",
 		gen_type = 1,
+		id = 10010013,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9314,12 +9314,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010014] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland11",
 		unitId = 0,
-		id = 10010014,
+		type = 0,
+		name = "farmland11",
 		gen_type = 1,
+		id = 10010014,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9343,12 +9343,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010015] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland12",
 		unitId = 0,
-		id = 10010015,
+		type = 0,
+		name = "farmland12",
 		gen_type = 1,
+		id = 10010015,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9372,12 +9372,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010016] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland13",
 		unitId = 0,
-		id = 10010016,
+		type = 0,
+		name = "farmland13",
 		gen_type = 1,
+		id = 10010016,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9401,12 +9401,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010017] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland14",
 		unitId = 0,
-		id = 10010017,
+		type = 0,
+		name = "farmland14",
 		gen_type = 1,
+		id = 10010017,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9430,12 +9430,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010018] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland15",
 		unitId = 0,
-		id = 10010018,
+		type = 0,
+		name = "farmland15",
 		gen_type = 1,
+		id = 10010018,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9459,12 +9459,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010019] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland16",
 		unitId = 0,
-		id = 10010019,
+		type = 0,
+		name = "farmland16",
 		gen_type = 1,
+		id = 10010019,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9488,12 +9488,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010020] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland17",
 		unitId = 0,
-		id = 10010020,
+		type = 0,
+		name = "farmland17",
 		gen_type = 1,
+		id = 10010020,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9517,12 +9517,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010021] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland18",
 		unitId = 0,
-		id = 10010021,
+		type = 0,
+		name = "farmland18",
 		gen_type = 1,
+		id = 10010021,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9546,12 +9546,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010022] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland19",
 		unitId = 0,
-		id = 10010022,
+		type = 0,
+		name = "farmland19",
 		gen_type = 1,
+		id = 10010022,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9575,12 +9575,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010023] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland20",
 		unitId = 0,
-		id = 10010023,
+		type = 0,
+		name = "farmland20",
 		gen_type = 1,
+		id = 10010023,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9604,12 +9604,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010024] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland21",
 		unitId = 0,
-		id = 10010024,
+		type = 0,
+		name = "farmland21",
 		gen_type = 1,
+		id = 10010024,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9633,12 +9633,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010025] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland22",
 		unitId = 0,
-		id = 10010025,
+		type = 0,
+		name = "farmland22",
 		gen_type = 1,
+		id = 10010025,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9662,12 +9662,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010026] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland23",
 		unitId = 0,
-		id = 10010026,
+		type = 0,
+		name = "farmland23",
 		gen_type = 1,
+		id = 10010026,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9691,12 +9691,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010027] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland24",
 		unitId = 0,
-		id = 10010027,
+		type = 0,
+		name = "farmland24",
 		gen_type = 1,
+		id = 10010027,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9720,12 +9720,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010028] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland25",
 		unitId = 0,
-		id = 10010028,
+		type = 0,
+		name = "farmland25",
 		gen_type = 1,
+		id = 10010028,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9749,12 +9749,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010029] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland26",
 		unitId = 0,
-		id = 10010029,
+		type = 0,
+		name = "farmland26",
 		gen_type = 1,
+		id = 10010029,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9778,12 +9778,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010030] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland27",
 		unitId = 0,
-		id = 10010030,
+		type = 0,
+		name = "farmland27",
 		gen_type = 1,
+		id = 10010030,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9807,12 +9807,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010031] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland28",
 		unitId = 0,
-		id = 10010031,
+		type = 0,
+		name = "farmland28",
 		gen_type = 1,
+		id = 10010031,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9836,12 +9836,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010032] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland29",
 		unitId = 0,
-		id = 10010032,
+		type = 0,
+		name = "farmland29",
 		gen_type = 1,
+		id = 10010032,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9865,12 +9865,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010033] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland30",
 		unitId = 0,
-		id = 10010033,
+		type = 0,
+		name = "farmland30",
 		gen_type = 1,
+		id = 10010033,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9894,12 +9894,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010034] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland31",
 		unitId = 0,
-		id = 10010034,
+		type = 0,
+		name = "farmland31",
 		gen_type = 1,
+		id = 10010034,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9923,12 +9923,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010035] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland32",
 		unitId = 0,
-		id = 10010035,
+		type = 0,
+		name = "farmland32",
 		gen_type = 1,
+		id = 10010035,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9952,12 +9952,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010036] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland33",
 		unitId = 0,
-		id = 10010036,
+		type = 0,
+		name = "farmland33",
 		gen_type = 1,
+		id = 10010036,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -9981,12 +9981,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010037] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland34",
 		unitId = 0,
-		id = 10010037,
+		type = 0,
+		name = "farmland34",
 		gen_type = 1,
+		id = 10010037,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10010,12 +10010,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010038] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland35",
 		unitId = 0,
-		id = 10010038,
+		type = 0,
+		name = "farmland35",
 		gen_type = 1,
+		id = 10010038,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10039,12 +10039,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010039] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmland36",
 		unitId = 0,
-		id = 10010039,
+		type = 0,
+		name = "farmland36",
 		gen_type = 1,
+		id = 10010039,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10068,12 +10068,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010040] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1004",
-		name = "npc_nongtian",
 		unitId = 100400,
-		id = 10010040,
+		type = 1,
+		name = "npc_nongtian",
 		gen_type = 2,
+		id = 10010040,
 		mapId = 1001,
 		show_param = {
 			{
@@ -10109,12 +10109,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010041] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1001",
-		name = "npc_siliao",
 		unitId = 100100,
-		id = 10010041,
+		type = 1,
+		name = "npc_siliao",
 		gen_type = 0,
+		id = 10010041,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10138,12 +10138,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010042] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/SceneAnimal_Cat",
-		name = "SceneAnimalCat1",
 		unitId = 300900,
-		id = 10010042,
+		type = 1,
+		name = "SceneAnimalCat1",
 		gen_type = 0,
+		id = 10010042,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10167,12 +10167,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010043] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Ranch_station",
-		name = "station",
 		unitId = 1014,
-		id = 10010043,
+		type = 0,
+		name = "station",
 		gen_type = 0,
+		id = 10010043,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10196,12 +10196,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010044] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Orchard_Entrance",
-		name = "Orchard_Entrance",
 		unitId = 100102,
-		id = 10010044,
+		type = 0,
+		name = "Orchard_Entrance",
 		gen_type = 0,
+		id = 10010044,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {
@@ -10231,12 +10231,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010045] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "Player2",
 		unitId = 0,
-		id = 10010045,
+		type = 2,
+		name = "Player2",
 		gen_type = 0,
+		id = 10010045,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10260,12 +10260,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010046] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_lost_animal",
-		name = "npc_lost_animal",
 		unitId = 302000,
-		id = 10010046,
+		type = 1,
+		name = "npc_lost_animal",
 		gen_type = 2,
+		id = 10010046,
 		mapId = 1001,
 		show_param = {
 			{
@@ -10297,12 +10297,12 @@ end)()
 end)()
 ;(function()
 	pg.base.island_world_objects[10010047] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmpost1",
 		unitId = 1014,
-		id = 10010047,
+		type = 0,
+		name = "farmpost1",
 		gen_type = 1,
+		id = 10010047,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10326,12 +10326,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010048] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmpost2",
 		unitId = 1014,
-		id = 10010048,
+		type = 0,
+		name = "farmpost2",
 		gen_type = 1,
+		id = 10010048,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10355,12 +10355,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010049] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmpost3",
 		unitId = 1014,
-		id = 10010049,
+		type = 0,
+		name = "farmpost3",
 		gen_type = 1,
+		id = 10010049,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10384,12 +10384,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010050] = {
-		type = 0,
 		behaviourTree = "",
-		name = "farmpost4",
 		unitId = 1014,
-		id = 10010050,
+		type = 0,
+		name = "farmpost4",
 		gen_type = 1,
+		id = 10010050,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10413,12 +10413,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010051] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ranchpost1",
 		unitId = 1014,
-		id = 10010051,
+		type = 0,
+		name = "ranchpost1",
 		gen_type = 1,
+		id = 10010051,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10442,12 +10442,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010052] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ranchpost2",
 		unitId = 1014,
-		id = 10010052,
+		type = 0,
+		name = "ranchpost2",
 		gen_type = 1,
+		id = 10010052,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10471,12 +10471,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010053] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ranchpost3",
 		unitId = 1014,
-		id = 10010053,
+		type = 0,
+		name = "ranchpost3",
 		gen_type = 1,
+		id = 10010053,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10500,12 +10500,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010054] = {
-		type = 0,
 		behaviourTree = "",
-		name = "ranchpost4",
 		unitId = 1014,
-		id = 10010054,
+		type = 0,
+		name = "ranchpost4",
 		gen_type = 1,
+		id = 10010054,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10529,12 +10529,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010055] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "fengmi101",
 		unitId = 20036,
-		id = 10010055,
+		type = 0,
+		name = "fengmi101",
 		gen_type = 1,
+		id = 10010055,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10558,12 +10558,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010056] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "fengmi102",
 		unitId = 20036,
-		id = 10010056,
+		type = 0,
+		name = "fengmi102",
 		gen_type = 1,
+		id = 10010056,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10587,12 +10587,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010057] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "fengmi103",
 		unitId = 20036,
-		id = 10010057,
+		type = 0,
+		name = "fengmi103",
 		gen_type = 1,
+		id = 10010057,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10616,12 +10616,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010058] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildCollectItem",
-		name = "feixingqi01",
 		unitId = 20037,
-		id = 10010058,
+		type = 0,
+		name = "feixingqi01",
 		gen_type = 1,
+		id = 10010058,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10645,12 +10645,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010059] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildCollectItem",
-		name = "feixingqi02",
 		unitId = 20038,
-		id = 10010059,
+		type = 0,
+		name = "feixingqi02",
 		gen_type = 1,
+		id = 10010059,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10674,12 +10674,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010060] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildCollectItem",
-		name = "feixingqi03",
 		unitId = 20039,
-		id = 10010060,
+		type = 0,
+		name = "feixingqi03",
 		gen_type = 1,
+		id = 10010060,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10703,12 +10703,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010061] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildCollectItem",
-		name = "feixingqi04",
 		unitId = 20040,
-		id = 10010061,
+		type = 0,
+		name = "feixingqi04",
 		gen_type = 1,
+		id = 10010061,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10732,12 +10732,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010062] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildCollectItem",
-		name = "feixingqi05",
 		unitId = 20041,
-		id = 10010062,
+		type = 0,
+		name = "feixingqi05",
 		gen_type = 1,
+		id = 10010062,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10761,12 +10761,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010063] = {
-		type = 1,
 		behaviourTree = "",
-		name = "npc_1005_task",
 		unitId = 100500,
-		id = 10010063,
+		type = 1,
+		name = "npc_1005_task",
 		gen_type = 2,
+		id = 10010063,
 		mapId = 1001,
 		show_param = {
 			{
@@ -10802,12 +10802,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010064] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "BornStation",
 		unitId = 0,
-		id = 10010064,
+		type = 2,
+		name = "BornStation",
 		gen_type = 1,
+		id = 10010064,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10831,12 +10831,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010065] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "fengmi201",
 		unitId = 20036,
-		id = 10010065,
+		type = 0,
+		name = "fengmi201",
 		gen_type = 1,
+		id = 10010065,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10860,12 +10860,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010066] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "fengmi202",
 		unitId = 20036,
-		id = 10010066,
+		type = 0,
+		name = "fengmi202",
 		gen_type = 1,
+		id = 10010066,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10889,12 +10889,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010067] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "fengmi203",
 		unitId = 20036,
-		id = 10010067,
+		type = 0,
+		name = "fengmi203",
 		gen_type = 1,
+		id = 10010067,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -10918,12 +10918,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010068] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Main_Quest_Ranch_Hemo1",
-		name = "StoryNpc_nongchang",
 		unitId = 100400,
-		id = 10010068,
+		type = 1,
+		name = "StoryNpc_nongchang",
 		gen_type = 2,
+		id = 10010068,
 		mapId = 1001,
 		show_param = {
 			{
@@ -10959,12 +10959,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010069] = {
-		type = 1,
 		behaviourTree = "",
-		name = "Sidetask_20005002",
 		unitId = 301200,
-		id = 10010069,
+		type = 1,
+		name = "Sidetask_20005002",
 		gen_type = 2,
+		id = 10010069,
 		mapId = 1001,
 		show_param = {
 			{
@@ -10994,12 +10994,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010070] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20005005",
-		name = "Sidetask_20005005",
 		unitId = 1022,
-		id = 10010070,
+		type = 0,
+		name = "Sidetask_20005005",
 		gen_type = 2,
+		id = 10010070,
 		mapId = 1001,
 		show_param = {
 			{
@@ -11029,12 +11029,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010071] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Sidetask_20005007",
 		unitId = 60050,
-		id = 10010071,
+		type = 0,
+		name = "Sidetask_20005007",
 		gen_type = 2,
+		id = 10010071,
 		mapId = 1001,
 		show_param = {
 			{
@@ -11070,12 +11070,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010072] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Sidetask_20005008",
 		unitId = 60051,
-		id = 10010072,
+		type = 0,
+		name = "Sidetask_20005008",
 		gen_type = 2,
+		id = 10010072,
 		mapId = 1001,
 		show_param = {
 			{
@@ -11111,12 +11111,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010073] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20005009",
-		name = "Sidetask_20005009",
 		unitId = 3120100,
-		id = 10010073,
+		type = 1,
+		name = "Sidetask_20005009",
 		gen_type = 2,
+		id = 10010073,
 		mapId = 1001,
 		show_param = {
 			{
@@ -11152,12 +11152,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010074] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20006004",
-		name = "Sidetask_20006004",
 		unitId = 301300,
-		id = 10010074,
+		type = 1,
+		name = "Sidetask_20006004",
 		gen_type = 2,
+		id = 10010074,
 		mapId = 1001,
 		show_param = {
 			{
@@ -11193,12 +11193,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010075] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20006001&2",
-		name = "Sidetask_20006001",
 		unitId = 60049,
-		id = 10010075,
+		type = 0,
+		name = "Sidetask_20006001",
 		gen_type = 2,
+		id = 10010075,
 		mapId = 1001,
 		show_param = {
 			{
@@ -11228,12 +11228,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010076] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20006001&2",
-		name = "Sidetask_20006002",
 		unitId = 60048,
-		id = 10010076,
+		type = 0,
+		name = "Sidetask_20006002",
 		gen_type = 2,
+		id = 10010076,
 		mapId = 1001,
 		show_param = {
 			{
@@ -11263,12 +11263,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010077] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Sidetask_20006003",
 		unitId = 1022,
-		id = 10010077,
+		type = 0,
+		name = "Sidetask_20006003",
 		gen_type = 2,
+		id = 10010077,
 		mapId = 1001,
 		show_param = {
 			{
@@ -11298,12 +11298,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010078] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20006007_1",
-		name = "Sidetask_20006007_1",
 		unitId = 301300,
-		id = 10010078,
+		type = 1,
+		name = "Sidetask_20006007_1",
 		gen_type = 2,
+		id = 10010078,
 		mapId = 1001,
 		show_param = {
 			{
@@ -11339,12 +11339,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010079] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20006007_2",
-		name = "Sidetask_20006007_2",
 		unitId = 301300,
-		id = 10010079,
+		type = 1,
+		name = "Sidetask_20006007_2",
 		gen_type = 2,
+		id = 10010079,
 		mapId = 1001,
 		show_param = {
 			{
@@ -11380,12 +11380,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010080] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20006007_3",
-		name = "Sidetask_20006007_3",
 		unitId = 301300,
-		id = 10010080,
+		type = 1,
+		name = "Sidetask_20006007_3",
 		gen_type = 2,
+		id = 10010080,
 		mapId = 1001,
 		show_param = {
 			{
@@ -11421,12 +11421,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010081] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Sidetask_20006006",
 		unitId = 1022,
-		id = 10010081,
+		type = 0,
+		name = "Sidetask_20006006",
 		gen_type = 2,
+		id = 10010081,
 		mapId = 1001,
 		show_param = {
 			{
@@ -11456,12 +11456,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010082] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_2000700N",
-		name = "Sidetask_20007003",
 		unitId = 20036,
-		id = 10010082,
+		type = 0,
+		name = "Sidetask_20007003",
 		gen_type = 2,
+		id = 10010082,
 		mapId = 1001,
 		show_param = {
 			{
@@ -11491,12 +11491,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010083] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "huashengye01",
 		unitId = 20052,
-		id = 10010083,
+		type = 0,
+		name = "huashengye01",
 		gen_type = 1,
+		id = 10010083,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -11520,12 +11520,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010084] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "huashengye02",
 		unitId = 20052,
-		id = 10010084,
+		type = 0,
+		name = "huashengye02",
 		gen_type = 1,
+		id = 10010084,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -11549,12 +11549,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010085] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "songrongcong01",
 		unitId = 20054,
-		id = 10010085,
+		type = 0,
+		name = "songrongcong01",
 		gen_type = 1,
+		id = 10010085,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -11578,12 +11578,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010086] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "songrongcong02",
 		unitId = 20054,
-		id = 10010086,
+		type = 0,
+		name = "songrongcong02",
 		gen_type = 1,
+		id = 10010086,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -11607,12 +11607,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010087] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_2000700N",
-		name = "Sidetask_wumingshi3",
 		unitId = 1014,
-		id = 10010087,
+		type = 0,
+		name = "Sidetask_wumingshi3",
 		gen_type = 2,
+		id = 10010087,
 		mapId = 1001,
 		show_param = {
 			{
@@ -11658,12 +11658,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010088] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Sidetask_20005008_1",
 		unitId = 60051,
-		id = 10010088,
+		type = 0,
+		name = "Sidetask_20005008_1",
 		gen_type = 2,
+		id = 10010088,
 		mapId = 1001,
 		show_param = {
 			{
@@ -11699,12 +11699,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010089] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractChair",
 		unitId = 100203,
-		id = 10010089,
+		type = 3,
+		name = "InteractChair",
 		gen_type = 0,
+		id = 10010089,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -11728,12 +11728,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010090] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "xigua01",
 		unitId = 20068,
-		id = 10010090,
+		type = 0,
+		name = "xigua01",
 		gen_type = 1,
+		id = 10010090,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -11757,12 +11757,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010091] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "yingchunhua01",
 		unitId = 20064,
-		id = 10010091,
+		type = 0,
+		name = "yingchunhua01",
 		gen_type = 1,
+		id = 10010091,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -11786,12 +11786,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010092] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "yingchunhua02",
 		unitId = 20064,
-		id = 10010092,
+		type = 0,
+		name = "yingchunhua02",
 		gen_type = 1,
+		id = 10010092,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -11815,12 +11815,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010093] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "jicai01",
 		unitId = 20063,
-		id = 10010093,
+		type = 0,
+		name = "jicai01",
 		gen_type = 1,
+		id = 10010093,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -11844,12 +11844,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010094] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "jicai02",
 		unitId = 20063,
-		id = 10010094,
+		type = 0,
+		name = "jicai02",
 		gen_type = 1,
+		id = 10010094,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -11873,12 +11873,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010095] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "xigua02",
 		unitId = 20068,
-		id = 10010095,
+		type = 0,
+		name = "xigua02",
 		gen_type = 1,
+		id = 10010095,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -11902,12 +11902,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010096] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "hongmixian01",
 		unitId = 20069,
-		id = 10010096,
+		type = 0,
+		name = "hongmixian01",
 		gen_type = 1,
+		id = 10010096,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -11931,12 +11931,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10010097] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "hongmixian02",
 		unitId = 20069,
-		id = 10010097,
+		type = 0,
+		name = "hongmixian02",
 		gen_type = 1,
+		id = 10010097,
 		mapId = 1001,
 		show_param = {},
 		hide_param = {},
@@ -11960,12 +11960,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040001] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "Player",
 		unitId = 0,
-		id = 10040001,
+		type = 2,
+		name = "Player",
 		gen_type = 0,
+		id = 10040001,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -11989,12 +11989,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040002] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1007",
-		name = "npc-famu",
 		unitId = 100700,
-		id = 10040002,
+		type = 1,
+		name = "npc-famu",
 		gen_type = 2,
+		id = 10040002,
 		mapId = 1004,
 		show_param = {
 			{
@@ -12050,12 +12050,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040003] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceCollectionPoint",
-		name = "MinePoint1",
 		unitId = 0,
-		id = 10040003,
+		type = 0,
+		name = "MinePoint1",
 		gen_type = 1,
+		id = 10040003,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12079,12 +12079,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040004] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceCollectionPoint",
-		name = "MinePoint2",
 		unitId = 0,
-		id = 10040004,
+		type = 0,
+		name = "MinePoint2",
 		gen_type = 1,
+		id = 10040004,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12108,12 +12108,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040005] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceCollectionPoint",
-		name = "MinePoint3",
 		unitId = 0,
-		id = 10040005,
+		type = 0,
+		name = "MinePoint3",
 		gen_type = 1,
+		id = 10040005,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12137,12 +12137,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040006] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceCollectionPoint",
-		name = "MinePoint4",
 		unitId = 0,
-		id = 10040006,
+		type = 0,
+		name = "MinePoint4",
 		gen_type = 1,
+		id = 10040006,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12166,12 +12166,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040007] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceCollectionPoint",
-		name = "MinePoint5",
 		unitId = 0,
-		id = 10040007,
+		type = 0,
+		name = "MinePoint5",
 		gen_type = 1,
+		id = 10040007,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12195,12 +12195,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040008] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceCollectionPoint",
-		name = "MinePoint6",
 		unitId = 0,
-		id = 10040008,
+		type = 0,
+		name = "MinePoint6",
 		gen_type = 1,
+		id = 10040008,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12224,12 +12224,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040009] = {
-		type = 0,
 		behaviourTree = "",
-		name = "MinePost1",
 		unitId = 1014,
-		id = 10040009,
+		type = 0,
+		name = "MinePost1",
 		gen_type = 1,
+		id = 10040009,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12253,12 +12253,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040010] = {
-		type = 0,
 		behaviourTree = "",
-		name = "MinePost2",
 		unitId = 1014,
-		id = 10040010,
+		type = 0,
+		name = "MinePost2",
 		gen_type = 1,
+		id = 10040010,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12282,12 +12282,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040011] = {
-		type = 0,
 		behaviourTree = "",
-		name = "MinePost3",
 		unitId = 1014,
-		id = 10040011,
+		type = 0,
+		name = "MinePost3",
 		gen_type = 1,
+		id = 10040011,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12311,12 +12311,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040012] = {
-		type = 0,
 		behaviourTree = "",
-		name = "MinePost4",
 		unitId = 1014,
-		id = 10040012,
+		type = 0,
+		name = "MinePost4",
 		gen_type = 1,
+		id = 10040012,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12340,12 +12340,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040013] = {
-		type = 0,
 		behaviourTree = "",
-		name = "LoggingPost1",
 		unitId = 1014,
-		id = 10040013,
+		type = 0,
+		name = "LoggingPost1",
 		gen_type = 1,
+		id = 10040013,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12369,12 +12369,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040014] = {
-		type = 0,
 		behaviourTree = "",
-		name = "LoggingPost2",
 		unitId = 1014,
-		id = 10040014,
+		type = 0,
+		name = "LoggingPost2",
 		gen_type = 1,
+		id = 10040014,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12398,12 +12398,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040015] = {
-		type = 0,
 		behaviourTree = "",
-		name = "LoggingPost3",
 		unitId = 1014,
-		id = 10040015,
+		type = 0,
+		name = "LoggingPost3",
 		gen_type = 1,
+		id = 10040015,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12427,12 +12427,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040016] = {
-		type = 0,
 		behaviourTree = "",
-		name = "LoggingPost4",
 		unitId = 1014,
-		id = 10040016,
+		type = 0,
+		name = "LoggingPost4",
 		gen_type = 1,
+		id = 10040016,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12456,12 +12456,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040017] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceFellCollectionPoint",
-		name = "LoggingPoint1",
 		unitId = 0,
-		id = 10040017,
+		type = 0,
+		name = "LoggingPoint1",
 		gen_type = 1,
+		id = 10040017,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12485,12 +12485,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040018] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceFellCollectionPoint",
-		name = "LoggingPoint2",
 		unitId = 0,
-		id = 10040018,
+		type = 0,
+		name = "LoggingPoint2",
 		gen_type = 1,
+		id = 10040018,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12514,12 +12514,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040019] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceFellCollectionPoint",
-		name = "LoggingPoint3",
 		unitId = 0,
-		id = 10040019,
+		type = 0,
+		name = "LoggingPoint3",
 		gen_type = 1,
+		id = 10040019,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12543,12 +12543,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040020] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceFellCollectionPoint",
-		name = "LoggingPoint4",
 		unitId = 0,
-		id = 10040020,
+		type = 0,
+		name = "LoggingPoint4",
 		gen_type = 1,
+		id = 10040020,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12572,12 +12572,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040021] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Minecart",
 		unitId = 1008,
-		id = 10040021,
+		type = 0,
+		name = "Minecart",
 		gen_type = 0,
+		id = 10040021,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12601,12 +12601,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040022] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1006",
-		name = "npc-kuangchang",
 		unitId = 100600,
-		id = 10040022,
+		type = 1,
+		name = "npc-kuangchang",
 		gen_type = 0,
+		id = 10040022,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {
@@ -12641,12 +12641,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040023] = {
-		type = 0,
 		behaviourTree = "",
-		name = "MineGate",
 		unitId = 1009,
-		id = 10040023,
+		type = 0,
+		name = "MineGate",
 		gen_type = 0,
+		id = 10040023,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12670,12 +12670,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040024] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "BornStation",
 		unitId = 0,
-		id = 10040024,
+		type = 2,
+		name = "BornStation",
 		gen_type = 0,
+		id = 10040024,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12699,12 +12699,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040025] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/SceneAnimal_Cat",
-		name = "SceneAnimalCat",
 		unitId = 300902,
-		id = 10040025,
+		type = 1,
+		name = "SceneAnimalCat",
 		gen_type = 0,
+		id = 10040025,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12728,12 +12728,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040026] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "fengmi301",
 		unitId = 20036,
-		id = 10040026,
+		type = 0,
+		name = "fengmi301",
 		gen_type = 1,
+		id = 10040026,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12757,12 +12757,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040027] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "fengmi302",
 		unitId = 20036,
-		id = 10040027,
+		type = 0,
+		name = "fengmi302",
 		gen_type = 1,
+		id = 10040027,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12786,12 +12786,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040028] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Collider",
 		unitId = 100401,
-		id = 10040028,
+		type = 0,
+		name = "Collider",
 		gen_type = 0,
+		id = 10040028,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12815,12 +12815,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040029] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Station",
 		unitId = 100402,
-		id = 10040029,
+		type = 0,
+		name = "Station",
 		gen_type = 0,
+		id = 10040029,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12844,12 +12844,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040030] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceCollectionPoint",
-		name = "MissionMinePoint1",
 		unitId = 1014,
-		id = 10040030,
+		type = 0,
+		name = "MissionMinePoint1",
 		gen_type = 1,
+		id = 10040030,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -12873,12 +12873,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040031] = {
-		type = 1,
 		behaviourTree = "",
-		name = "npc-famu-task2",
 		unitId = 100700,
-		id = 10040031,
+		type = 1,
+		name = "npc-famu-task2",
 		gen_type = 2,
+		id = 10040031,
 		mapId = 1004,
 		show_param = {
 			{
@@ -12914,12 +12914,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040032] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_fell_mining_task",
-		name = "npc-kuangchang-task1",
 		unitId = 100600,
-		id = 10040032,
+		type = 1,
+		name = "npc-kuangchang-task1",
 		gen_type = 2,
+		id = 10040032,
 		mapId = 1004,
 		show_param = {
 			{
@@ -12955,12 +12955,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040033] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Fell_station",
-		name = "Station1",
 		unitId = 1012,
-		id = 10040033,
+		type = 0,
+		name = "Station1",
 		gen_type = 2,
+		id = 10040033,
 		mapId = 1004,
 		show_param = {
 			{
@@ -12990,12 +12990,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040034] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Station2",
 		unitId = 1011,
-		id = 10040034,
+		type = 0,
+		name = "Station2",
 		gen_type = 0,
+		id = 10040034,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {
@@ -13030,12 +13030,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040035] = {
-		type = 0,
 		behaviourTree = "",
-		name = "MissionMinePoint1_Track",
 		unitId = 1014,
-		id = 10040035,
+		type = 0,
+		name = "MissionMinePoint1_Track",
 		gen_type = 2,
+		id = 10040035,
 		mapId = 1004,
 		show_param = {
 			{
@@ -13065,12 +13065,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040036] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Loggingperform1",
 		unitId = 1014,
-		id = 10040036,
+		type = 0,
+		name = "Loggingperform1",
 		gen_type = 0,
+		id = 10040036,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -13094,12 +13094,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040037] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Loggingperform2",
 		unitId = 1014,
-		id = 10040037,
+		type = 0,
+		name = "Loggingperform2",
 		gen_type = 0,
+		id = 10040037,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -13123,12 +13123,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040038] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Loggingperform3",
 		unitId = 1014,
-		id = 10040038,
+		type = 0,
+		name = "Loggingperform3",
 		gen_type = 0,
+		id = 10040038,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -13152,12 +13152,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040039] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Loggingperform4",
 		unitId = 1014,
-		id = 10040039,
+		type = 0,
+		name = "Loggingperform4",
 		gen_type = 0,
+		id = 10040039,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -13181,12 +13181,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040040] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceFellCollectionPoint",
-		name = "MissionloggingPoint1",
 		unitId = 0,
-		id = 10040040,
+		type = 0,
+		name = "MissionloggingPoint1",
 		gen_type = 1,
+		id = 10040040,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -13210,12 +13210,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040041] = {
-		type = 0,
 		behaviourTree = "",
-		name = "MissionloggingPoint1_Track",
 		unitId = 1014,
-		id = 10040041,
+		type = 0,
+		name = "MissionloggingPoint1_Track",
 		gen_type = 2,
+		id = 10040041,
 		mapId = 1004,
 		show_param = {
 			{
@@ -13245,12 +13245,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040042] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "DefaultSpawnPoint",
 		unitId = 0,
-		id = 10040042,
+		type = 2,
+		name = "DefaultSpawnPoint",
 		gen_type = 1,
+		id = 10040042,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -13274,12 +13274,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040043] = {
-		type = 0,
 		behaviourTree = "",
-		name = "GuideCollider",
 		unitId = 1021,
-		id = 10040043,
+		type = 0,
+		name = "GuideCollider",
 		gen_type = 2,
+		id = 10040043,
 		mapId = 1004,
 		show_param = {
 			{
@@ -13309,12 +13309,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040044] = {
-		type = 0,
 		behaviourTree = "",
-		name = "GuideEffect1",
 		unitId = 1022,
-		id = 10040044,
+		type = 0,
+		name = "GuideEffect1",
 		gen_type = 2,
+		id = 10040044,
 		mapId = 1004,
 		show_param = {
 			{
@@ -13344,12 +13344,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040045] = {
-		type = 1,
 		behaviourTree = "",
-		name = "npc-famu-task1",
 		unitId = 100700,
-		id = 10040045,
+		type = 1,
+		name = "npc-famu-task1",
 		gen_type = 2,
+		id = 10040045,
 		mapId = 1004,
 		show_param = {
 			{
@@ -13385,12 +13385,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040046] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildCollectItem",
-		name = "feixingqi06",
 		unitId = 20037,
-		id = 10040046,
+		type = 0,
+		name = "feixingqi06",
 		gen_type = 1,
+		id = 10040046,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -13414,12 +13414,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040047] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildCollectItem",
-		name = "feixingqi07",
 		unitId = 20039,
-		id = 10040047,
+		type = 0,
+		name = "feixingqi07",
 		gen_type = 1,
+		id = 10040047,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -13443,12 +13443,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040048] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildCollectItem",
-		name = "feixingqi08",
 		unitId = 20040,
-		id = 10040048,
+		type = 0,
+		name = "feixingqi08",
 		gen_type = 1,
+		id = 10040048,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -13472,12 +13472,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040049] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildCollectItem",
-		name = "feixingqi09",
 		unitId = 20041,
-		id = 10040049,
+		type = 0,
+		name = "feixingqi09",
 		gen_type = 1,
+		id = 10040049,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -13503,12 +13503,12 @@ end)()
 end)()
 ;(function()
 	pg.base.island_world_objects[10040050] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20010001",
-		name = "Sidetask_20010001",
 		unitId = 1022,
-		id = 10040050,
+		type = 0,
+		name = "Sidetask_20010001",
 		gen_type = 2,
+		id = 10040050,
 		mapId = 1004,
 		show_param = {
 			{
@@ -13538,12 +13538,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040051] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_20014002&3",
-		name = "Sidetask_20014002&3",
 		unitId = 1014,
-		id = 10040051,
+		type = 0,
+		name = "Sidetask_20014002&3",
 		gen_type = 2,
+		id = 10040051,
 		mapId = 1004,
 		show_param = {
 			{
@@ -13578,12 +13578,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040052] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "fengmi303",
 		unitId = 20036,
-		id = 10040052,
+		type = 0,
+		name = "fengmi303",
 		gen_type = 1,
+		id = 10040052,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -13607,12 +13607,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040053] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "fengmi401",
 		unitId = 20036,
-		id = 10040053,
+		type = 0,
+		name = "fengmi401",
 		gen_type = 1,
+		id = 10040053,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -13636,12 +13636,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040054] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "fengmi402",
 		unitId = 20036,
-		id = 10040054,
+		type = 0,
+		name = "fengmi402",
 		gen_type = 1,
+		id = 10040054,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -13665,12 +13665,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040055] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "fengmi403",
 		unitId = 20036,
-		id = 10040055,
+		type = 0,
+		name = "fengmi403",
 		gen_type = 1,
+		id = 10040055,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -13694,12 +13694,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040056] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Sidetask_20001009",
 		unitId = 1022,
-		id = 10040056,
+		type = 0,
+		name = "Sidetask_20001009",
 		gen_type = 2,
+		id = 10040056,
 		mapId = 1004,
 		show_param = {
 			{
@@ -13729,12 +13729,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040057] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_2000700N",
-		name = "Sidetask_20007001",
 		unitId = 1014,
-		id = 10040057,
+		type = 0,
+		name = "Sidetask_20007001",
 		gen_type = 2,
+		id = 10040057,
 		mapId = 1004,
 		show_param = {
 			{
@@ -13795,12 +13795,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040058] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_2000700N",
-		name = "Sidetask_20007001_1",
 		unitId = 20036,
-		id = 10040058,
+		type = 0,
+		name = "Sidetask_20007001_1",
 		gen_type = 2,
+		id = 10040058,
 		mapId = 1004,
 		show_param = {
 			{
@@ -13830,12 +13830,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040059] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Sidetask_20009001",
 		unitId = 1022,
-		id = 10040059,
+		type = 0,
+		name = "Sidetask_20009001",
 		gen_type = 2,
+		id = 10040059,
 		mapId = 1004,
 		show_param = {
 			{
@@ -13865,12 +13865,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040060] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Main_Quest_Fell_Aobulaien1",
-		name = "Storynpc_famu1",
 		unitId = 100700,
-		id = 10040060,
+		type = 1,
+		name = "Storynpc_famu1",
 		gen_type = 2,
+		id = 10040060,
 		mapId = 1004,
 		show_param = {
 			{
@@ -13906,12 +13906,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040061] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/Sidetask_1007",
-		name = "npc-famu-Sidetask_20001009",
 		unitId = 100700,
-		id = 10040061,
+		type = 1,
+		name = "npc-famu-Sidetask_20001009",
 		gen_type = 2,
+		id = 10040061,
 		mapId = 1004,
 		show_param = {
 			{
@@ -13952,12 +13952,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040062] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "luweicong01",
 		unitId = 20050,
-		id = 10040062,
+		type = 0,
+		name = "luweicong01",
 		gen_type = 1,
+		id = 10040062,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -13981,12 +13981,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040063] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "luweicong02",
 		unitId = 20050,
-		id = 10040063,
+		type = 0,
+		name = "luweicong02",
 		gen_type = 1,
+		id = 10040063,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14010,12 +14010,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040064] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "jvhuacong01",
 		unitId = 20048,
-		id = 10040064,
+		type = 0,
+		name = "jvhuacong01",
 		gen_type = 1,
+		id = 10040064,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14039,12 +14039,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040065] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "jvhuacong02",
 		unitId = 20048,
-		id = 10040065,
+		type = 0,
+		name = "jvhuacong02",
 		gen_type = 1,
+		id = 10040065,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14068,12 +14068,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040066] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Station_task",
 		unitId = 1014,
-		id = 10040066,
+		type = 0,
+		name = "Station_task",
 		gen_type = 0,
+		id = 10040066,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {
@@ -14103,12 +14103,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040067] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Sidetask_qianglideren4",
 		unitId = 0,
-		id = 10040067,
+		type = 0,
+		name = "Sidetask_qianglideren4",
 		gen_type = 1,
+		id = 10040067,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14132,12 +14132,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040068] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Sidetask_qianglideren5",
 		unitId = 0,
-		id = 10040068,
+		type = 0,
+		name = "Sidetask_qianglideren5",
 		gen_type = 1,
+		id = 10040068,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14161,12 +14161,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040069] = {
-		type = 1,
 		behaviourTree = "",
-		name = "SidetaskNpc_qianglideren",
 		unitId = 101500,
-		id = 10040069,
+		type = 1,
+		name = "SidetaskNpc_qianglideren",
 		gen_type = 2,
+		id = 10040069,
 		mapId = 1004,
 		show_param = {
 			{
@@ -14202,12 +14202,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040070] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceCollectionPoint",
-		name = "MinePoint7",
 		unitId = 0,
-		id = 10040070,
+		type = 0,
+		name = "MinePoint7",
 		gen_type = 1,
+		id = 10040070,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14231,12 +14231,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040071] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceCollectionPoint",
-		name = "MinePoint8",
 		unitId = 0,
-		id = 10040071,
+		type = 0,
+		name = "MinePoint8",
 		gen_type = 1,
+		id = 10040071,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14260,12 +14260,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040072] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceCollectionPoint",
-		name = "MinePoint9",
 		unitId = 0,
-		id = 10040072,
+		type = 0,
+		name = "MinePoint9",
 		gen_type = 1,
+		id = 10040072,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14289,12 +14289,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040073] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceFellCollectionPoint",
-		name = "LoggingPoint5",
 		unitId = 0,
-		id = 10040073,
+		type = 0,
+		name = "LoggingPoint5",
 		gen_type = 1,
+		id = 10040073,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14318,12 +14318,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040074] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceFellCollectionPoint",
-		name = "LoggingPoint6",
 		unitId = 0,
-		id = 10040074,
+		type = 0,
+		name = "LoggingPoint6",
 		gen_type = 1,
+		id = 10040074,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14347,12 +14347,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040075] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceFellCollectionPoint",
-		name = "LoggingPoint7",
 		unitId = 0,
-		id = 10040075,
+		type = 0,
+		name = "LoggingPoint7",
 		gen_type = 1,
+		id = 10040075,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14376,12 +14376,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040076] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceFellCollectionPoint",
-		name = "LoggingPoint8",
 		unitId = 0,
-		id = 10040076,
+		type = 0,
+		name = "LoggingPoint8",
 		gen_type = 1,
+		id = 10040076,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14405,12 +14405,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040077] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/PlaceFellCollectionPoint",
-		name = "LoggingPoint9",
 		unitId = 0,
-		id = 10040077,
+		type = 0,
+		name = "LoggingPoint9",
 		gen_type = 1,
+		id = 10040077,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14434,12 +14434,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040078] = {
-		type = 3,
 		behaviourTree = "Island/NodeCanvas/Interactable/Interactable_chair",
-		name = "InteractBed",
 		unitId = 100205,
-		id = 10040078,
+		type = 3,
+		name = "InteractBed",
 		gen_type = 0,
+		id = 10040078,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14463,12 +14463,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040079] = {
-		type = 0,
 		behaviourTree = "",
-		name = "miningDirPoint",
 		unitId = 1014,
-		id = 10040079,
+		type = 0,
+		name = "miningDirPoint",
 		gen_type = 0,
+		id = 10040079,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14492,12 +14492,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040080] = {
-		type = 0,
 		behaviourTree = "",
-		name = "LoggingDirPoint",
 		unitId = 0,
-		id = 10040080,
+		type = 0,
+		name = "LoggingDirPoint",
 		gen_type = 1,
+		id = 10040080,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14521,12 +14521,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040081] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fish_point3",
 		unitId = 1031,
-		id = 10040081,
+		type = 0,
+		name = "Fish_point3",
 		gen_type = 1,
+		id = 10040081,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14550,12 +14550,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040082] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fish_guide1",
 		unitId = 1032,
-		id = 10040082,
+		type = 0,
+		name = "Fish_guide1",
 		gen_type = 0,
+		id = 10040082,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14579,12 +14579,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040083] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fish_guide2",
 		unitId = 1032,
-		id = 10040083,
+		type = 0,
+		name = "Fish_guide2",
 		gen_type = 0,
+		id = 10040083,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14608,12 +14608,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040084] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fish_guide3",
 		unitId = 1032,
-		id = 10040084,
+		type = 0,
+		name = "Fish_guide3",
 		gen_type = 0,
+		id = 10040084,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14637,12 +14637,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040085] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fish_point1",
 		unitId = 1031,
-		id = 10040085,
+		type = 0,
+		name = "Fish_point1",
 		gen_type = 1,
+		id = 10040085,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14666,12 +14666,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040086] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fish_point2",
 		unitId = 1031,
-		id = 10040086,
+		type = 0,
+		name = "Fish_point2",
 		gen_type = 1,
+		id = 10040086,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14695,12 +14695,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040087] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "molihua01",
 		unitId = 20066,
-		id = 10040087,
+		type = 0,
+		name = "molihua01",
 		gen_type = 1,
+		id = 10040087,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14724,12 +14724,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040088] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "chunsun01",
 		unitId = 20062,
-		id = 10040088,
+		type = 0,
+		name = "chunsun01",
 		gen_type = 1,
+		id = 10040088,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14753,12 +14753,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040089] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "chunsun02",
 		unitId = 20062,
-		id = 10040089,
+		type = 0,
+		name = "chunsun02",
 		gen_type = 1,
+		id = 10040089,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14782,12 +14782,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040090] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "fengxinzi01",
 		unitId = 20065,
-		id = 10040090,
+		type = 0,
+		name = "fengxinzi01",
 		gen_type = 1,
+		id = 10040090,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14811,12 +14811,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040091] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "fengxinzi02",
 		unitId = 20065,
-		id = 10040091,
+		type = 0,
+		name = "fengxinzi02",
 		gen_type = 1,
+		id = 10040091,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14840,12 +14840,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040092] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "molihua02",
 		unitId = 20066,
-		id = 10040092,
+		type = 0,
+		name = "molihua02",
 		gen_type = 1,
+		id = 10040092,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14869,12 +14869,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040093] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "xiangrikui01",
 		unitId = 20067,
-		id = 10040093,
+		type = 0,
+		name = "xiangrikui01",
 		gen_type = 1,
+		id = 10040093,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14898,12 +14898,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040094] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "xiangrikui02",
 		unitId = 20067,
-		id = 10040094,
+		type = 0,
+		name = "xiangrikui02",
 		gen_type = 1,
+		id = 10040094,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14927,12 +14927,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040095] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "donggu01",
 		unitId = 20171,
-		id = 10040095,
+		type = 0,
+		name = "donggu01",
 		gen_type = 1,
+		id = 10040095,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14956,12 +14956,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040096] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "donggu02",
 		unitId = 20171,
-		id = 10040096,
+		type = 0,
+		name = "donggu02",
 		gen_type = 1,
+		id = 10040096,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -14985,12 +14985,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040097] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "mati01",
 		unitId = 20172,
-		id = 10040097,
+		type = 0,
+		name = "mati01",
 		gen_type = 1,
+		id = 10040097,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -15014,12 +15014,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10040098] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "mati02",
 		unitId = 20172,
-		id = 10040098,
+		type = 0,
+		name = "mati02",
 		gen_type = 1,
+		id = 10040098,
 		mapId = 1004,
 		show_param = {},
 		hide_param = {},
@@ -15043,12 +15043,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050000] = {
-		type = 1,
 		behaviourTree = "",
-		name = "StoryNpc_luxi1",
 		unitId = 101100,
-		id = 10050000,
+		type = 1,
+		name = "StoryNpc_luxi1",
 		gen_type = 0,
+		id = 10050000,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {
@@ -15078,12 +15078,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050001] = {
-		type = 2,
 		behaviourTree = "Island/NodeCanvas/Player",
-		name = "SpawnPoint",
 		unitId = 0,
-		id = 10050001,
+		type = 2,
+		name = "SpawnPoint",
 		gen_type = 0,
+		id = 10050001,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15107,12 +15107,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050002] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1011",
-		name = "PlaceNpc_guoyuan",
 		unitId = 101100,
-		id = 10050002,
+		type = 1,
+		name = "PlaceNpc_guoyuan",
 		gen_type = 2,
+		id = 10050002,
 		mapId = 1005,
 		show_param = {
 			{
@@ -15148,12 +15148,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050003] = {
-		type = 1,
 		behaviourTree = "Island/NodeCanvas/PlaceNpc_1014",
-		name = "PlaceNpc_miaopu",
 		unitId = 101400,
-		id = 10050003,
+		type = 1,
+		name = "PlaceNpc_miaopu",
 		gen_type = 0,
+		id = 10050003,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15177,12 +15177,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050004] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPost1",
 		unitId = 1014,
-		id = 10050004,
+		type = 0,
+		name = "OrchardPost1",
 		gen_type = 1,
+		id = 10050004,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15206,12 +15206,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050005] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPost2",
 		unitId = 1014,
-		id = 10050005,
+		type = 0,
+		name = "OrchardPost2",
 		gen_type = 1,
+		id = 10050005,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15235,12 +15235,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050006] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPost3",
 		unitId = 1014,
-		id = 10050006,
+		type = 0,
+		name = "OrchardPost3",
 		gen_type = 1,
+		id = 10050006,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15264,12 +15264,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050007] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPost4",
 		unitId = 1014,
-		id = 10050007,
+		type = 0,
+		name = "OrchardPost4",
 		gen_type = 1,
+		id = 10050007,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15293,12 +15293,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050008] = {
-		type = 0,
 		behaviourTree = "",
-		name = "GardenPost1",
 		unitId = 1014,
-		id = 10050008,
+		type = 0,
+		name = "GardenPost1",
 		gen_type = 1,
+		id = 10050008,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15322,12 +15322,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050009] = {
-		type = 0,
 		behaviourTree = "",
-		name = "GardenPost2",
 		unitId = 1014,
-		id = 10050009,
+		type = 0,
+		name = "GardenPost2",
 		gen_type = 1,
+		id = 10050009,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15351,12 +15351,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050010] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite1",
 		unitId = 0,
-		id = 10050010,
+		type = 0,
+		name = "OrchardPlantingSite1",
 		gen_type = 1,
+		id = 10050010,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15380,12 +15380,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050011] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite2",
 		unitId = 0,
-		id = 10050011,
+		type = 0,
+		name = "OrchardPlantingSite2",
 		gen_type = 1,
+		id = 10050011,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15409,12 +15409,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050012] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite3",
 		unitId = 0,
-		id = 10050012,
+		type = 0,
+		name = "OrchardPlantingSite3",
 		gen_type = 1,
+		id = 10050012,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15438,12 +15438,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050013] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite4",
 		unitId = 0,
-		id = 10050013,
+		type = 0,
+		name = "OrchardPlantingSite4",
 		gen_type = 1,
+		id = 10050013,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15467,12 +15467,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050014] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite5",
 		unitId = 0,
-		id = 10050014,
+		type = 0,
+		name = "OrchardPlantingSite5",
 		gen_type = 1,
+		id = 10050014,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15496,12 +15496,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050015] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite6",
 		unitId = 0,
-		id = 10050015,
+		type = 0,
+		name = "OrchardPlantingSite6",
 		gen_type = 1,
+		id = 10050015,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15525,12 +15525,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050016] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite7",
 		unitId = 0,
-		id = 10050016,
+		type = 0,
+		name = "OrchardPlantingSite7",
 		gen_type = 1,
+		id = 10050016,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15554,12 +15554,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050017] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite8",
 		unitId = 0,
-		id = 10050017,
+		type = 0,
+		name = "OrchardPlantingSite8",
 		gen_type = 1,
+		id = 10050017,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15583,12 +15583,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050018] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite9",
 		unitId = 0,
-		id = 10050018,
+		type = 0,
+		name = "OrchardPlantingSite9",
 		gen_type = 1,
+		id = 10050018,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15612,12 +15612,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050019] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite10",
 		unitId = 0,
-		id = 10050019,
+		type = 0,
+		name = "OrchardPlantingSite10",
 		gen_type = 1,
+		id = 10050019,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15641,12 +15641,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050020] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite11",
 		unitId = 0,
-		id = 10050020,
+		type = 0,
+		name = "OrchardPlantingSite11",
 		gen_type = 1,
+		id = 10050020,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15670,12 +15670,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050021] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite12",
 		unitId = 0,
-		id = 10050021,
+		type = 0,
+		name = "OrchardPlantingSite12",
 		gen_type = 1,
+		id = 10050021,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15699,12 +15699,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050022] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite13",
 		unitId = 0,
-		id = 10050022,
+		type = 0,
+		name = "OrchardPlantingSite13",
 		gen_type = 1,
+		id = 10050022,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15728,12 +15728,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050023] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite14",
 		unitId = 0,
-		id = 10050023,
+		type = 0,
+		name = "OrchardPlantingSite14",
 		gen_type = 1,
+		id = 10050023,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15757,12 +15757,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050024] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite15",
 		unitId = 0,
-		id = 10050024,
+		type = 0,
+		name = "OrchardPlantingSite15",
 		gen_type = 1,
+		id = 10050024,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15786,12 +15786,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050025] = {
-		type = 0,
 		behaviourTree = "",
-		name = "OrchardPlantingSite16",
 		unitId = 0,
-		id = 10050025,
+		type = 0,
+		name = "OrchardPlantingSite16",
 		gen_type = 1,
+		id = 10050025,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15815,12 +15815,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050026] = {
-		type = 0,
 		behaviourTree = "",
-		name = "GardenPlantingSpot1",
 		unitId = 0,
-		id = 10050026,
+		type = 0,
+		name = "GardenPlantingSpot1",
 		gen_type = 1,
+		id = 10050026,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15844,12 +15844,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050027] = {
-		type = 0,
 		behaviourTree = "",
-		name = "GardenPlantingSpot2",
 		unitId = 0,
-		id = 10050027,
+		type = 0,
+		name = "GardenPlantingSpot2",
 		gen_type = 1,
+		id = 10050027,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15873,12 +15873,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050028] = {
-		type = 0,
 		behaviourTree = "",
-		name = "GardenPlantingSpot3",
 		unitId = 0,
-		id = 10050028,
+		type = 0,
+		name = "GardenPlantingSpot3",
 		gen_type = 1,
+		id = 10050028,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15902,12 +15902,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050029] = {
-		type = 0,
 		behaviourTree = "",
-		name = "GardenPlantingSpot4",
 		unitId = 0,
-		id = 10050029,
+		type = 0,
+		name = "GardenPlantingSpot4",
 		gen_type = 1,
+		id = 10050029,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15931,12 +15931,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050030] = {
-		type = 0,
 		behaviourTree = "",
-		name = "GardenPlantingSpot5",
 		unitId = 0,
-		id = 10050030,
+		type = 0,
+		name = "GardenPlantingSpot5",
 		gen_type = 1,
+		id = 10050030,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15960,12 +15960,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050031] = {
-		type = 0,
 		behaviourTree = "",
-		name = "GardenPlantingSpot6",
 		unitId = 0,
-		id = 10050031,
+		type = 0,
+		name = "GardenPlantingSpot6",
 		gen_type = 1,
+		id = 10050031,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -15989,12 +15989,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050032] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "fengmitong",
 		unitId = 20061,
-		id = 10050032,
+		type = 0,
+		name = "fengmitong",
 		gen_type = 1,
+		id = 10050032,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -16018,12 +16018,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050033] = {
-		type = 1,
 		behaviourTree = "",
-		name = "StoryNpc_luxi2",
 		unitId = 101100,
-		id = 10050033,
+		type = 1,
+		name = "StoryNpc_luxi2",
 		gen_type = 2,
+		id = 10050033,
 		mapId = 1005,
 		show_param = {
 			{
@@ -16064,12 +16064,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050034] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/StoryItem_fengchao",
-		name = "StoryItem_fengchao",
 		unitId = 20036,
-		id = 10050034,
+		type = 0,
+		name = "StoryItem_fengchao",
 		gen_type = 2,
+		id = 10050034,
 		mapId = 1005,
 		show_param = {
 			{
@@ -16099,12 +16099,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050035] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fish_point1",
 		unitId = 1031,
-		id = 10050035,
+		type = 0,
+		name = "Fish_point1",
 		gen_type = 1,
+		id = 10050035,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -16128,12 +16128,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050036] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_2001200N",
-		name = "Sidetask_20012004",
 		unitId = 1022,
-		id = 10050036,
+		type = 0,
+		name = "Sidetask_20012004",
 		gen_type = 2,
+		id = 10050036,
 		mapId = 1005,
 		show_param = {
 			{
@@ -16163,12 +16163,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050037] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Sidetask_2001200N",
-		name = "Sidetask_20012010",
 		unitId = 1022,
-		id = 10050037,
+		type = 0,
+		name = "Sidetask_20012010",
 		gen_type = 2,
+		id = 10050037,
 		mapId = 1005,
 		show_param = {
 			{
@@ -16198,12 +16198,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050038] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/Orchard_station",
-		name = "Station",
 		unitId = 1012,
-		id = 10050038,
+		type = 0,
+		name = "Station",
 		gen_type = 0,
+		id = 10050038,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -16227,12 +16227,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050039] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Fish_guide1",
 		unitId = 1032,
-		id = 10050039,
+		type = 0,
+		name = "Fish_guide1",
 		gen_type = 0,
+		id = 10050039,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -16256,12 +16256,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050040] = {
-		type = 0,
 		behaviourTree = "",
-		name = "Collider",
 		unitId = 100501,
-		id = 10050040,
+		type = 0,
+		name = "Collider",
 		gen_type = 0,
+		id = 10050040,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -16285,12 +16285,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050041] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "meihuashu01",
 		unitId = 20169,
-		id = 10050041,
+		type = 0,
+		name = "meihuashu01",
 		gen_type = 1,
+		id = 10050041,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -16314,12 +16314,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050042] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "meihuashu02",
 		unitId = 20169,
-		id = 10050042,
+		type = 0,
+		name = "meihuashu02",
 		gen_type = 1,
+		id = 10050042,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -16343,12 +16343,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050043] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "shuixianhua01",
 		unitId = 20170,
-		id = 10050043,
+		type = 0,
+		name = "shuixianhua01",
 		gen_type = 1,
+		id = 10050043,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},
@@ -16372,12 +16372,12 @@ end)()
 		}
 	}
 	pg.base.island_world_objects[10050044] = {
-		type = 0,
 		behaviourTree = "Island/NodeCanvas/WildGatherItem",
-		name = "shuixianhua02",
 		unitId = 20170,
-		id = 10050044,
+		type = 0,
+		name = "shuixianhua02",
 		gen_type = 1,
+		id = 10050044,
 		mapId = 1005,
 		show_param = {},
 		hide_param = {},

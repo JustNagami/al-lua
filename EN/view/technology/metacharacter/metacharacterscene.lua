@@ -3,8 +3,8 @@ local var_0_0 = class("MetaCharacterScene", import("...base.BaseUI"))
 var_0_0.PAGES = {
 	REPAIR = 3,
 	ENERGY = 1,
-	TACTICS = 2,
-	SYN = 4
+	SYN = 4,
+	TACTICS = 2
 }
 var_0_0.PAGES_EVENTS = {
 	MetaCharacterMediator.ON_ENERGY,
@@ -1065,24 +1065,24 @@ function var_0_0.openIndexLayer(arg_57_0)
 		groupList = {
 			{
 				dropdown = false,
-				titleTxt = "indexsort_type",
 				titleENTxt = "indexsort_typeeng",
+				titleTxt = "indexsort_type",
 				tags = {
 					"typeIndex"
 				}
 			},
 			{
 				dropdown = false,
-				titleTxt = "indexsort_rarity",
 				titleENTxt = "indexsort_rarityeng",
+				titleTxt = "indexsort_rarity",
 				tags = {
 					"rarityIndex"
 				}
 			},
 			{
 				dropdown = false,
-				titleTxt = "indexsort_extraindex",
 				titleENTxt = "indexsort_indexeng",
+				titleTxt = "indexsort_extraindex",
 				tags = {
 					"extraIndex"
 				}

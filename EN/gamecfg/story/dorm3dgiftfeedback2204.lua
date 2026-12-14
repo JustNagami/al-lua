@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK2204",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK2204",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 20707,
-			say = "Commander, I'm writing them in every last line... my eternal feelings for you.",
 			voice = "event:/dorm/drom3d_implacable_gift1_voice1/drom3d_implacable_gift1_voice1",
+			actorName = 20707,
+			nameColor = "#FFFFFF",
+			say = "Commander, I'm writing them in every last line... my eternal feelings for you.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -47,10 +47,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFFFFF",
-			actorName = 20707,
-			say = "I shall do all that is required for my confession... because of my love for you.",
 			voice = "event:/dorm/drom3d_implacable_gift1_voice2/drom3d_implacable_gift1_voice2",
+			actorName = 20707,
+			nameColor = "#FFFFFF",
+			say = "I shall do all that is required for my confession... because of my love for you.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

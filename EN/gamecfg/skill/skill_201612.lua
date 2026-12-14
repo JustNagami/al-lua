@@ -1,8 +1,8 @@
 return {
-	id = 201612,
-	name = "2025约战联动 角色支援 鸢一折纸",
 	cd = 0,
+	name = "2025约战联动 角色支援 鸢一折纸",
 	painting = 0,
+	id = 201612,
 	effect_list = {
 		{
 			target_choise = "TargetHarmRandomByWeight",
@@ -11,8 +11,8 @@ return {
 				emitter = "BattleBulletEmitter",
 				weapon_id = 3335010,
 				attack_attribute_convert = {
-					attr_type = "fleetGS",
 					A = 80,
+					attr_type = "fleetGS",
 					B = 400
 				}
 			}

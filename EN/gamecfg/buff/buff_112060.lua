@@ -6,9 +6,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 112062,
 				time = 10,
-				target = "TargetSelf",
-				skill_id = 112062
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.5,
-				target = "TargetSelf",
 				skill_id = 112063,
+				target = "TargetSelf",
 				quota = 1
 			}
 		},
@@ -47,12 +47,12 @@ return {
 	desc_get = "",
 	name = "DM弹幕演示用",
 	init_effect = "",
+	id = 112060,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 112060,
+	color = "red",
 	icon = 112060,
 	last_effect = ""
 }

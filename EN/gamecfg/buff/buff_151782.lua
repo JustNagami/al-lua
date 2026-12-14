@@ -272,14 +272,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 151781,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151781,
+	color = "yellow",
 	icon = 151780,
 	last_effect = ""
 }

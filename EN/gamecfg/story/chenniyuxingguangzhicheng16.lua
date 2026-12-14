@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-dailyfuture-soft",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_169",
 			say = "The next day, we followed the map to locate the office of our target.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -51,11 +51,11 @@ return {
 			portrait = "BLUE",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
-			actorName = "Administrator Blue",
 			nameColor = "#A9F548FF",
-			say = "*sigh*... This is depressing...",
 			hideRecordIco = true,
+			actorName = "Administrator Blue",
+			hidePaintObj = true,
+			say = "*sigh*... This is depressing...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -65,11 +65,11 @@ return {
 			portrait = "BLUE",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
-			actorName = "Administrator Blue",
 			nameColor = "#A9F548FF",
-			say = "You wanna skip the whole screening process? How depressing can you get...",
 			hideRecordIco = true,
+			actorName = "Administrator Blue",
+			hidePaintObj = true,
+			say = "You wanna skip the whole screening process? How depressing can you get...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -92,11 +92,11 @@ return {
 			portrait = "BLUE",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
-			actorName = "Administrator Blue",
 			nameColor = "#A9F548FF",
-			say = "Can I? Sure, but I'm just so depressed...",
 			hideRecordIco = true,
+			actorName = "Administrator Blue",
+			hidePaintObj = true,
+			say = "Can I? Sure, but I'm just so depressed...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -106,10 +106,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If that's the only problem, then why don't you tell us what's wrong? Maybe we can help!",
 			typewriter = {
 				speed = 0.05,
@@ -120,11 +120,11 @@ return {
 			portrait = "BLUE",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
-			actorName = "Administrator Blue",
 			nameColor = "#A9F548FF",
-			say = "People like you keep coming in and adding to my workload... You're not the only ones.",
 			hideRecordIco = true,
+			actorName = "Administrator Blue",
+			hidePaintObj = true,
+			say = "People like you keep coming in and adding to my workload... You're not the only ones.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -134,11 +134,11 @@ return {
 			portrait = "BLUE",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
-			actorName = "Administrator Blue",
 			nameColor = "#A9F548FF",
-			say = "There's too much work to do in this city. *sigh*... So depressing.",
 			hideRecordIco = true,
+			actorName = "Administrator Blue",
+			hidePaintObj = true,
+			say = "There's too much work to do in this city. *sigh*... So depressing.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -148,10 +148,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ugh! Quit whining and say what you want, already!",
 			typewriter = {
 				speed = 0.05,
@@ -167,10 +167,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Rodgers... We're the ones asking a favor, remember?",
 			typewriter = {
 				speed = 0.05,
@@ -194,10 +194,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahem... PLEASE quit whining and say what you want! There.",
 			typewriter = {
 				speed = 0.05,
@@ -208,11 +208,11 @@ return {
 			portrait = "BLUE",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
-			actorName = "Administrator Blue",
 			nameColor = "#A9F548FF",
-			say = "I wish I could work forever and never clock out...",
 			hideRecordIco = true,
+			actorName = "Administrator Blue",
+			hidePaintObj = true,
+			say = "I wish I could work forever and never clock out...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -222,11 +222,11 @@ return {
 			portrait = "BLUE",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
-			actorName = "Administrator Blue",
 			nameColor = "#A9F548FF",
-			say = "That's what I want. If you can solve this depressing problem, I'll give you a performance permit.",
 			hideRecordIco = true,
+			actorName = "Administrator Blue",
+			hidePaintObj = true,
+			say = "That's what I want. If you can solve this depressing problem, I'll give you a performance permit.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -236,10 +236,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "W-wait, you... WANT to work forever?!",
 			typewriter = {
 				speed = 0.05,
@@ -247,8 +247,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -260,11 +260,11 @@ return {
 			portrait = "BLUE",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
-			actorName = "Administrator Blue",
 			nameColor = "#A9F548FF",
-			say = "Exactly!",
 			hideRecordIco = true,
+			actorName = "Administrator Blue",
+			hidePaintObj = true,
+			say = "Exactly!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -287,10 +287,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Come again?!",
 			typewriter = {
 				speed = 0.05,
@@ -301,10 +301,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wow! You really do have endless passion for your work, Professor.",
 			typewriter = {
 				speed = 0.05,
@@ -315,10 +315,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... We won't be able to resolve a crazy wish like this one through normal means.",
 			typewriter = {
 				speed = 0.05,
@@ -329,10 +329,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Maybe our dear detective friend might have a lead?",
 			typewriter = {
 				speed = 0.05,
@@ -356,10 +356,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh, suits this city, doesn't it?",
 			typewriter = {
 				speed = 0.05,

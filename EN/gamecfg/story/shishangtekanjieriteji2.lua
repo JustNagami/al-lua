@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-nonightcity",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I head to the elevator corridor after getting a call from Z52. Just as I arrive, I see her leaping out.",
-			bgm = "story-nonightcity",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,11 +36,11 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "In one hand, she holds her smartphone – with the other, she pulls up a slipping leg of her tights.",
@@ -50,11 +50,11 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Okay, I just exited the eleva—",
@@ -79,11 +79,11 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "She hangs up the line and waves at me with a lively smile on her face.",
@@ -93,11 +93,11 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Without her hand holding it up, her tights start to slide again.",
@@ -122,8 +122,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -147,11 +147,11 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Wait, where'd I put it? I arrived late specifically 'cause I bought it, so where is it?",
@@ -165,10 +165,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Need a hand there?",
 			typewriter = {
@@ -192,11 +192,11 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "These tights are a lot looser than I expected... I should've tried them on before I went out!",
@@ -221,11 +221,11 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "She starts recounting everything that happened up to now and stops looking for her tape.",
@@ -249,11 +249,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Easy there, speedster. You can tell me all about it after you find that tape to hold up your tights.",
 			typewriter = {
@@ -297,11 +297,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I'll hold your bag for you.",
 			typewriter = {
@@ -314,11 +314,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Want me to hold your bag? Since you have your hands full.",
 			typewriter = {
@@ -331,11 +331,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We can talk after you've found the tape and secured your tights.",
 			typewriter = {
@@ -375,11 +375,11 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After handing her bag to me, she applies the tape and adjusts her clothes.",
@@ -389,11 +389,11 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "They were hanging loosely around her before, and now they fit perfectly.",
@@ -418,11 +418,11 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "With a skip and a hop, she makes sure that the tights won't affect her mobility, then she gives me a smile.",
@@ -466,10 +466,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Right. Oh, by the way, I ordered a cake and some drinks.",
 			typewriter = {
@@ -493,11 +493,11 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "She grabs my hand and breaks into a sprint.",
@@ -526,10 +526,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "No, it's over THAT way.",
 			typewriter = {
@@ -538,11 +538,11 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "What?! You're kidding!",

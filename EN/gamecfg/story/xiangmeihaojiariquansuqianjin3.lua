@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "In the afternoon, the mingled scents of coffee and ink fill my office.",
+			bgName = "bg_story_task_2",
 			bgm = "story-richang-10",
+			say = "In the afternoon, the mingled scents of coffee and ink fill my office.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "After finishing some urgent work, I check the survey responses and find one from Zara.",
@@ -50,18 +50,18 @@ return {
 			portrait = 603020,
 			side = 2,
 			actorName = "Zara",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sunshine, sandy beaches, the comforting breeze... All of this is great for a refreshing vacation, of course...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -72,10 +72,10 @@ return {
 			portrait = 603020,
 			side = 2,
 			actorName = "Zara",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't you feel that it's still lacking a certain something to make the holiday truly perfect?",
 			typewriter = {
 				speed = 0.05,
@@ -85,11 +85,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			nameColor = "#A9F548FF",
 			portrait = 603020,
-			actorName = "Zara",
 			dir = 1,
 			blackBg = true,
-			nameColor = "#A9F548FF",
+			actorName = "Zara",
 			hidePaintObj = true,
 			say = "I mean fine wine, of course. Fragrant wine is like the soulmate of a perfect vacation.",
 			typewriter = {
@@ -100,11 +100,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			nameColor = "#A9F548FF",
 			portrait = 603020,
-			actorName = "Zara",
 			dir = 1,
 			blackBg = true,
-			nameColor = "#A9F548FF",
+			actorName = "Zara",
 			hidePaintObj = true,
 			say = "Sharing a drink with you as we gaze upon seas lit by the setting sun, sinking into that tipsy comfort... I can't imagine a more romantic moment.",
 			typewriter = {
@@ -116,10 +116,10 @@ return {
 			portrait = 603020,
 			side = 2,
 			actorName = "Zara",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This isn't a personal request for you, now – only a suggestion to enhance the vacation atmosphere.",
 			typewriter = {
 				speed = 0.05,
@@ -130,18 +130,18 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As usual, she loves setting the right mood... I'll make a note about the wine.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -177,9 +177,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			bgName = "bg_story_task_2",
 			paintingNoise = true,
-			dir = 1,
 			actor = 601090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -189,17 +189,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -307,14 +307,14 @@ return {
 			}
 		},
 		{
-			actor = 401520,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Commander! I'm ba–",
 			fontsize = 60,
+			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Commander! I'm ba–",
 			dialogShake = {
 				speed = 0.08,
 				x = 15,
@@ -322,8 +322,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Without even finishing the sentence, she snatches the coffee off my desk and downs it all.",
@@ -336,10 +336,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Aaah, much better! But this isn't enough to fill my belly!",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, I'm hungry! I'm STARVING! Can we go eat? Like, right now?",
 			typewriter = {
 				speed = 0.05,
@@ -413,8 +413,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Without waiting for my rebuttal, she seizes me by the wrist and starts chanting to herself.",

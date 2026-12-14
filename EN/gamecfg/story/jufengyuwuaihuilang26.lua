@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "theme-DOS",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,19 +27,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tianqiong_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tianqiong_3",
 			say = "Beyond this world...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -63,10 +63,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900531,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "To think that this method of adaptation could have truly connected to the Inverted Tide...",
 			typewriter = {
 				speed = 0.05,
@@ -139,14 +139,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Lord of Raging Seas\n\n<size=45>4 Shrinking the Distance</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			bgm = "story-richang-5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "As usual, Ägir and I are hard at work in my office today.",
-			bgm = "story-richang-5",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "As I watch her immerse herself in work, Peter's advice from the other day flashes through my mind.",
@@ -69,10 +69,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander?",
 			painting = {
 				alpha = 0.3,
@@ -99,10 +99,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander? Bold of you to let your mind wander when you're faced with me.",
 			painting = {
 				alpha = 0.3,
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "While I'm thinking of the perfect gift, Ägir has sidled over to my side without my noticing.",
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "I don't come to my senses until her silver hair grazes my cheek.",
@@ -136,12 +136,12 @@ return {
 			}
 		},
 		{
-			actor = 499050,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 499050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What in the world could you be thinking about? It's rare for you to be so distracted from signing documents.",
 			painting = {
 				alpha = 0.3,
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "After shouting at me, she looks down to hide her rapidly blushing cheeks.",
@@ -251,10 +251,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahem... About that date we planned, I've changed my mind a little.",
 			painting = {
 				alpha = 0.3,
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "She looks back up and gazes into my eyes. Her tone is a little stilted.",
@@ -292,10 +292,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's not it! I just want to change the time and location a little.",
 			painting = {
 				alpha = 0.3,
@@ -315,10 +315,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "For example... today! I say we finish up work and then go for a walk on the beach together!",
 			painting = {
 				alpha = 0.3,
@@ -333,10 +333,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So if you don't finish your work right away, you'll answer to the wrath of raging seas!",
 			painting = {
 				alpha = 0.3,
@@ -360,27 +360,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task_2",
 			say = "Thanks to Ägir's perfect sorting work, we finish today's work nice and fast.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -388,12 +388,12 @@ return {
 			}
 		},
 		{
-			actor = 499050,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 499050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now, shall we go? It's the perfect time to feel the sea breeze, and the sun won't burn us this late in the day.",
 			painting = {
 				alpha = 0.3,
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "With my coat in hand, I follow her out of my office.",

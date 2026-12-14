@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025白凤UR活动 EX 烟雾玉烟雾 效果逐渐消失",
 	init_effect = "",
+	name = "2025白凤UR活动 EX 烟雾玉烟雾 效果逐渐消失",
+	time = 0,
 	stack = 1,
 	id = 201513,
 	picture = "",
@@ -13,9 +13,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201513,
 				time = 0.2,
-				target = "TargetSelf",
-				skill_id = 201513
+				target = "TargetSelf"
 			}
 		}
 	}

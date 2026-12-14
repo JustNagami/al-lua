@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026本宁顿活动 雨中花海",
 	init_effect = "",
+	name = "2026本宁顿活动 雨中花海",
+	time = 0,
 	stack = 1,
 	id = 201823,
 	picture = "",

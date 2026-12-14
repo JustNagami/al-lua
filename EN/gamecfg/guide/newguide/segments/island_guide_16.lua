@@ -7,9 +7,9 @@ return {
 			style = {
 				text = "Complete development plans to earn development rewards.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}

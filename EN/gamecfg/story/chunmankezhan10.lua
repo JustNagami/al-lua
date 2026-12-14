@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
-			say = "The sun had set, and the lanterns decorating the garden pavilion were lit.",
 			bgm = "story-china",
+			say = "The sun had set, and the lanterns decorating the garden pavilion were lit.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,43 +27,43 @@ return {
 			}
 		},
 		{
-			actor = 206062,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = "home",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "That lazy, urging voice still rang in my ears as I followed the path, until I found Perseus lying on her side. She seemed exhausted after a day of play, too tired to lift a finger.",
 			hideRecordIco = true,
+			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = "home",
+			say = "That lazy, urging voice still rang in my ears as I followed the path, until I found Perseus lying on her side. She seemed exhausted after a day of play, too tired to lift a finger.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 206062,
-			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
+			side = 2,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Didn't expect you so soon, Manager.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -74,10 +74,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "As you can probably tell, this bed is a mess, and I can't sleep.",
 			typewriter = {
 				speed = 0.05,
@@ -101,10 +101,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_521",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 206062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I was gonna ask how this happened to begin with, but alright.",
 			typewriter = {
@@ -113,14 +113,14 @@ return {
 			}
 		},
 		{
-			actor = 206062,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Deciding not to probe further, I pick up the pillows and smooth out the soft bedsheet while she watches me.",
 			hideRecordIco = true,
+			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "Deciding not to probe further, I pick up the pillows and smooth out the soft bedsheet while she watches me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -145,10 +145,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Left... Yeah, like that. It was lumped up and making me super uncomfortable.",
 			typewriter = {
 				speed = 0.05,
@@ -195,42 +195,42 @@ return {
 			}
 		},
 		{
-			actor = 206062,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 206062,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Slowly, she turns to lie on her stomach, letting her long hair sprawl across the bed. Her fair arms and the lines of her shoulders lie completely exposed.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 206062,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 206062,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Taking the comb out of the box, I sit down on the bed. I hold her hair and start gently running the comb through it.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 206062,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "As the rhythmic rustling of the comb running through her hair continues, she all of a sudden leans into my arms.",
 			hideRecordIco = true,
+			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "As the rhythmic rustling of the comb running through her hair continues, she all of a sudden leans into my arms.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -240,10 +240,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Your heart is beating awfully loudly, considering you're just combing my hair...",
 			typewriter = {
 				speed = 0.05,
@@ -254,10 +254,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Ba-dump, ba-dump... Like a bird hard at work.",
 			typewriter = {
 				speed = 0.05,
@@ -313,10 +313,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = "expedition",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = "expedition",
 			say = "Put... Put the comb down for a second.",
 			typewriter = {
 				speed = 0.05,
@@ -327,10 +327,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Do it again... Touch that part again...",
 			typewriter = {
 				speed = 0.05,
@@ -341,10 +341,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Yeah... Right there...",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Mgghh... Tickles...",
 			typewriter = {
 				speed = 0.05,
@@ -369,10 +369,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "My ear? No... My heart?",
 			typewriter = {
 				speed = 0.05,
@@ -383,10 +383,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = "mission_complete",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = "mission_complete",
 			say = "Could it be that... some hardworking bird has flown right into my heart?",
 			typewriter = {
 				speed = 0.05,
@@ -412,10 +412,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Well, uh... You made my bed and combed my hair...",
 			typewriter = {
 				speed = 0.05,
@@ -426,10 +426,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Think you're gonna... stay the night here?",
 			typewriter = {
 				speed = 0.05,
@@ -441,10 +441,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_521",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 206062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "If you want me to stay, then I'll stay.",
 			typewriter = {
@@ -486,10 +486,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "You won't get blinded by the bright moonlight in here... And the bed is really comfy...",
 			typewriter = {
 				speed = 0.05,
@@ -500,10 +500,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "So tonight... You're staying here. Don't go anywhere...",
 			typewriter = {
 				speed = 0.05,

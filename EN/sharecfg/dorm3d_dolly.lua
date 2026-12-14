@@ -17,17 +17,17 @@ pg.base.dorm3D_dolly = {}
 
 ;(function()
 	pg.base.dorm3D_dolly[1001] = {
-		name = "Dolly1_2",
 		char_id = 20220,
-		move_time = 0,
+		name = "Dolly1_2",
 		id = 1001,
+		move_time = 0,
 		wait_time = 0
 	}
 	pg.base.dorm3D_dolly[1002] = {
-		name = "Dolly2_3",
 		char_id = 20220,
-		move_time = 3,
+		name = "Dolly2_3",
 		id = 1002,
+		move_time = 3,
 		wait_time = -1
 	}
 end)()

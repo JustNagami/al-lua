@@ -18,9 +18,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			say = "Oars slice through the water, propelling our little boat into the heart of the tranquil lake.",
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			say = "A gentle, humid breeze blows through. Lora's eyes light up as a mischievous grin creeps onto her lips.",
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			say = "I suppress a chuckle and begin to row again.",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			say = "I offer her an oar, and she takes it solemnly with both hands, as if accepting a sacred mission.",
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -158,8 +158,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			say = "An island in the middle of the lake comes into view. Many water birds take flight from it.",
@@ -169,8 +169,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -218,27 +218,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_188",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_188",
 			say = "Our little boat glides across the lake, gradually approaching the opposite shore. Thus, our miniature voyage approaches its end.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_188",
 			hidePaintObj = true,
 			say = "When we dock, I use reed that I found near the bank to fashion a little badge for Lora.",
@@ -286,10 +286,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_188",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3201,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Wooow! This is for me? Thank you, {tb}!",
 			typewriter = {
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_188",
 			hidePaintObj = true,
 			say = "She gives the badge pride of place on her chest and adjusts it a few times to make sure it's perfectly upright.",
@@ -309,14 +309,14 @@ return {
 			}
 		},
 		{
-			actor = 3201,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_188",
-			hidePaintObj = true,
-			actorName = "Lora",
 			side = 2,
-			say = "Captain! When is our next voyage?",
+			bgName = "star_level_bg_188",
 			tbActor = true,
+			actor = 3201,
+			actorName = "Lora",
+			hidePaintObj = true,
+			say = "Captain! When is our next voyage?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -339,10 +339,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_188",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3201,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Hehe... First Mate Lora is always ready for adventure!",
 			typewriter = {
@@ -351,8 +351,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_188",
 			hidePaintObj = true,
 			say = "Thus, her new reed badge bears witness to all of our afternoon discoveries and adventures.",

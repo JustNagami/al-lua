@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "battle-thehierophantv",
+			soundeffect = "event:/ui/dalei",
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
+			bgm = "battle-thehierophantv",
 			nameColor = "#A9F548FF",
 			shakeTime = 2,
 			say = "KABOOOOM!",
-			soundeffect = "event:/ui/dalei",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "The armies of Hierophant and Bon Homme Richard collide.",
 			typewriter = {
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "Space itself seems to be torn in two by the impacts ranging from sea to sky.",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "Miss D, Bennington's fleet, and I hold our ground near shore, awaiting the outcome of the conflict.",
 			typewriter = {
@@ -108,8 +108,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
-			actor = 107200,
 			dir = 1,
+			actor = 107200,
 			nameColor = "#A9F548FF",
 			say = "Antiochus... Nope, never heard of 'em!",
 			typewriter = {

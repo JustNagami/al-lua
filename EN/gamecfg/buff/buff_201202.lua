@@ -56,9 +56,9 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "2024鲁梅活动 怪群 小怪死亡自身扣血",
 	time = 1,
+	name = "2024鲁梅活动 怪群 小怪死亡自身扣血",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

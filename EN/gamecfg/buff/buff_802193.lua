@@ -162,14 +162,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 8,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 802193,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802193,
+	color = "blue",
 	icon = 802190,
 	last_effect = "Shield"
 }

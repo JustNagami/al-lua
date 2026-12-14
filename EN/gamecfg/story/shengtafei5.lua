@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_528",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "After many twists and turns, we reach the top of the lighthouse.",
+			bgName = "star_level_bg_528",
 			bgm = "story-richang-9",
+			say = "After many twists and turns, we reach the top of the lighthouse.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,10 +47,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Pheeeew! We made it!",
 			typewriter = {
 				speed = 0.05,
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "We look all over the deserted control room, and Santa Fe discovers a storage space under an old panel.",
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "Santa Fe excitedly picks up the small, faded box. It's wrapped in a ribbon, but it's already quite loose.",
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "Scribbled in tiny letters at the side of the box are the words \"works like a charm!\"",
@@ -159,10 +159,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The rumored Tome of Eternal Love that guarantees an eternity with your loved one... Is now in my hands!",
 			typewriter = {
 				speed = 0.05,
@@ -196,8 +196,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "Santa Fe eagerly undoes the box's ribbon, and reveals a small, pink notebook inside.",
@@ -210,10 +210,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, are you willing to learn what true love really means?",
 			typewriter = {
 				speed = 0.05,
@@ -237,10 +237,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Step 1: Gather every bit of information on the Commander. Grasping all the rumors in the port is the key.\"",
 			typewriter = {
 				speed = 0.05,
@@ -251,10 +251,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yep, that makes perfect sense! Everything starts gathering intel.",
 			typewriter = {
 				speed = 0.05,
@@ -265,10 +265,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Step 2: To draw the Commander's affections, put a twist on how you put away documents.\"",
 			typewriter = {
 				speed = 0.05,
@@ -279,10 +279,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"For instance, sort the folders by color...\"",
 			typewriter = {
 				speed = 0.05,
@@ -306,10 +306,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh? This method... That's exactly what I came up with...",
 			typewriter = {
 				speed = 0.05,
@@ -320,10 +320,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wow, my predecessors really knew their stuff!",
 			typewriter = {
 				speed = 0.05,
@@ -334,10 +334,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Next up...",
 			typewriter = {
 				speed = 0.05,
@@ -348,10 +348,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Step 3: Even if you fail at a task, don't panic. If acting clumsy gets you on the Commander's good side, that's another way of getting what you want...\"",
 			typewriter = {
 				speed = 0.05,
@@ -362,10 +362,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Step 4: Try outfits like maid uniforms, swimsuits and bunny girl costumes to make yourself positively magnetic...\"",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"And for the final technique. Use late-night rumors as an excuse to get some alone time with the Commander... \"",
 			typewriter = {
 				speed = 0.05,
@@ -390,10 +390,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "W-wait one gosh darn minute...",
 			typewriter = {
 				speed = 0.05,
@@ -404,10 +404,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This is exactly what's happening right now...",
 			typewriter = {
 				speed = 0.05,
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "She mutters those last words, making them hardly audible.",
@@ -455,10 +455,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "W-well, that's just... Uh... Just coincidence...",
 			typewriter = {
 				speed = 0.05,
@@ -466,8 +466,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "I step up to Santa Fe and check the notebook.",
@@ -477,8 +477,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "The handwriting is a little crude and excitable, and highly reminiscent of a certain someone who recently helped me with my paperwork.",
@@ -504,10 +504,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Waaaaaah! N-no, it's not!",
 			typewriter = {
 				speed = 0.05,
@@ -518,10 +518,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, give me a chance to explain myself!",
 			typewriter = {
 				speed = 0.05,

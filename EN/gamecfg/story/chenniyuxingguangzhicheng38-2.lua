@@ -4,18 +4,18 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
-			say = "Having chosen to fight Richard now, each ship launches her own attack on the enemy.",
 			bgm = "theme-commander-ally",
+			say = "Having chosen to fight Richard now, each ship launches her own attack on the enemy.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,11 +23,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
-			say = "KABOOOOM!",
 			soundeffect = "event:/battle/boom2",
+			say = "KABOOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "The army of dark shadows is as frail as ever, each going down in one blow.",
 			typewriter = {
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Her inability to summon stronger enemies is further proof of her current weakness.",
 			typewriter = {
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Despite having taken constant attacks since the start of the battle, Richard is unwounded. Her clothes and hair remain unruffled.",
 			typewriter = {
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "She just watches the battle rage on with a smile, as if quietly waiting for something.",
 			typewriter = {
@@ -317,30 +317,30 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_xingguangcheng_2",
-			nameColor = "#BDBDBD",
+			side = 2,
 			dir = 1,
-			say = "Heeheeheeheehee!",
 			actorScale = 0.4,
 			bgm = "theme-richard",
+			actor = 900322,
+			nameColor = "#BDBDBD",
+			say = "Heeheeheeheehee!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -354,8 +354,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					number = 3
@@ -371,8 +371,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0.4,
 					dur = 0.1,
 					number = 3
@@ -388,8 +388,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0.8,
 					dur = 0.1,
 					number = 3
@@ -421,8 +421,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "The magic circle shatters, and all of us begin to fall.",
 			typewriter = {
@@ -434,8 +434,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xingguangcheng_2",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#A9F548FF",
 			say = "AAAAAAH!",
 			typewriter = {
@@ -449,8 +449,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -459,14 +459,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

@@ -2,11 +2,11 @@ local var_0_0 = class("WSMapTransport", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	map = "table",
+	column = "number",
 	wsMapPath = "table",
-	rtForbid = "userdata",
 	transform = "userdata",
 	dir = "number",
-	column = "number",
+	rtForbid = "userdata",
 	updateTimer = "table",
 	row = "number",
 	rtClick = "userdata",
@@ -14,8 +14,8 @@ var_0_0.Fields = {
 	rtDanger = "userdata"
 }
 var_0_0.Listeners = {
-	onStartTrip = "OnStartTrip",
-	onArrived = "OnArrived"
+	onArrived = "OnArrived",
+	onStartTrip = "OnStartTrip"
 }
 
 function var_0_0.GetResName()

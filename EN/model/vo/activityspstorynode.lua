@@ -5,10 +5,10 @@ function var_0_0.bindConfigTable(arg_1_0)
 end
 
 var_0_0.NODE_TYPE = {
-	BATTLE = 2,
+	OPTION_BRANCH = 3,
 	UNRELEASED = 99,
 	STORY = 1,
-	OPTION_BRANCH = 3
+	BATTLE = 2
 }
 
 function var_0_0.GetType(arg_2_0)
@@ -62,9 +62,9 @@ end
 var_0_0.CONDITION = {
 	TASK_FINISHED = 6,
 	PRE_PASSED = 4,
-	PT = 3,
-	PASSCHAPTER = 2,
 	PRE_OPTION = 5,
+	PASSCHAPTER = 2,
+	PT = 3,
 	TIME = 1
 }
 
@@ -117,9 +117,9 @@ function var_0_0.IsRecrew(arg_15_0)
 end
 
 var_0_0.STATUS = {
-	ACTIVE = 2,
+	READED = 3,
 	INACTIVE = 1,
-	READED = 3
+	ACTIVE = 2
 }
 
 function var_0_0.CalcNodesStatus(arg_16_0, arg_16_1)

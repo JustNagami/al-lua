@@ -25,8 +25,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.1
+				number = 0.1,
+				attr = "cri"
 			}
 		},
 		{
@@ -35,8 +35,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "damageToArmorRateEnhance_1",
-				number = 0.05
+				number = 0.05,
+				attr = "damageToArmorRateEnhance_1"
 			}
 		},
 		{
@@ -45,8 +45,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "damageToArmorRateEnhance_2",
-				number = 0.05
+				number = 0.05,
+				attr = "damageToArmorRateEnhance_2"
 			}
 		}
 	},
@@ -70,8 +70,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.1
+					number = 0.1,
+					attr = "cri"
 				}
 			},
 			{
@@ -80,8 +80,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_1",
-					number = 0.05
+					number = 0.05,
+					attr = "damageToArmorRateEnhance_1"
 				}
 			},
 			{
@@ -90,8 +90,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.05
+					number = 0.05,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -116,8 +116,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.111
+					number = 0.111,
+					attr = "cri"
 				}
 			},
 			{
@@ -126,8 +126,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_1",
-					number = 0.061
+					number = 0.061,
+					attr = "damageToArmorRateEnhance_1"
 				}
 			},
 			{
@@ -136,8 +136,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.061
+					number = 0.061,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -162,8 +162,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.122
+					number = 0.122,
+					attr = "cri"
 				}
 			},
 			{
@@ -172,8 +172,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_1",
-					number = 0.072
+					number = 0.072,
+					attr = "damageToArmorRateEnhance_1"
 				}
 			},
 			{
@@ -182,8 +182,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.072
+					number = 0.072,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -208,8 +208,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.133
+					number = 0.133,
+					attr = "cri"
 				}
 			},
 			{
@@ -218,8 +218,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_1",
-					number = 0.083
+					number = 0.083,
+					attr = "damageToArmorRateEnhance_1"
 				}
 			},
 			{
@@ -228,8 +228,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.083
+					number = 0.083,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -254,8 +254,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.144
+					number = 0.144,
+					attr = "cri"
 				}
 			},
 			{
@@ -264,8 +264,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_1",
-					number = 0.094
+					number = 0.094,
+					attr = "damageToArmorRateEnhance_1"
 				}
 			},
 			{
@@ -274,8 +274,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.094
+					number = 0.094,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -300,8 +300,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.155
+					number = 0.155,
+					attr = "cri"
 				}
 			},
 			{
@@ -310,8 +310,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_1",
-					number = 0.105
+					number = 0.105,
+					attr = "damageToArmorRateEnhance_1"
 				}
 			},
 			{
@@ -320,8 +320,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.105
+					number = 0.105,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -346,8 +346,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.166
+					number = 0.166,
+					attr = "cri"
 				}
 			},
 			{
@@ -356,8 +356,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_1",
-					number = 0.116
+					number = 0.116,
+					attr = "damageToArmorRateEnhance_1"
 				}
 			},
 			{
@@ -366,8 +366,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.116
+					number = 0.116,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -392,8 +392,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.177
+					number = 0.177,
+					attr = "cri"
 				}
 			},
 			{
@@ -402,8 +402,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_1",
-					number = 0.127
+					number = 0.127,
+					attr = "damageToArmorRateEnhance_1"
 				}
 			},
 			{
@@ -412,8 +412,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.127
+					number = 0.127,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -438,8 +438,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.188
+					number = 0.188,
+					attr = "cri"
 				}
 			},
 			{
@@ -448,8 +448,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_1",
-					number = 0.138
+					number = 0.138,
+					attr = "damageToArmorRateEnhance_1"
 				}
 			},
 			{
@@ -458,8 +458,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.138
+					number = 0.138,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -484,8 +484,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.2
+					number = 0.2,
+					attr = "cri"
 				}
 			},
 			{
@@ -494,8 +494,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_1",
-					number = 0.15
+					number = 0.15,
+					attr = "damageToArmorRateEnhance_1"
 				}
 			},
 			{
@@ -504,20 +504,20 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.15
+					number = 0.15,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 1019112,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1019112,
+	color = "red",
 	icon = 19110,
 	last_effect = ""
 }

@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			actor = 206040,
-			side = 2,
 			bgName = "star_level_bg_187",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
-			say = "Archers, nock!",
 			bgm = "battle-tulipa",
+			actor = 206040,
+			nameColor = "#A9F548FF",
+			say = "Archers, nock!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,13 +37,13 @@ return {
 			}
 		},
 		{
-			actor = 206040,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_187",
 			side = 2,
+			bgName = "star_level_bg_187",
 			dir = 1,
-			say = "Loose!",
 			soundeffect = "event:/battle/boom2",
+			actor = 206040,
+			say = "Loose!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_187",
 			say = "Arrows rain from the battlements, but they do nothing to stop the enemy's advance.",
 			typewriter = {
@@ -154,8 +154,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_187",
-			actor = 206040,
 			dir = 1,
+			actor = 206040,
 			nameColor = "#A9F548FF",
 			say = "Damn!",
 			typewriter = {
@@ -170,27 +170,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_187",
-			say = "A well-coordinated barrage of artillery rips through the night and annihilates the enemies trying to breach the city.",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/battle/boom2",
+			say = "A well-coordinated barrage of artillery rips through the night and annihilates the enemies trying to breach the city.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "A group of Infernal Deviljuus has appeared.",
+			side = 2,
 			bgName = "star_level_bg_187",
 			nameColor = "#FF9B93",
 			say = "TWEEVIL TWEEVIL!",
@@ -299,8 +299,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "jiulaimu_emo",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -317,8 +317,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "jiulaimu_emo",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -335,8 +335,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "jiulaimu_emo",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -353,8 +353,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "jiulaimu_emo",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1

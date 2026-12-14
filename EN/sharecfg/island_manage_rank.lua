@@ -14,10 +14,10 @@ pg.base.island_manage_rank = {}
 ;(function()
 	pg.base.island_manage_rank[1] = {
 		name = "Bronze",
+		assistant_num = 1,
+		bonus_coefficient = 90,
 		id = 1,
 		icon = "rank_tong",
-		bonus_coefficient = 90,
-		assistant_num = 1,
 		level_up_exp = {
 			{
 				601,
@@ -73,10 +73,10 @@ pg.base.island_manage_rank = {}
 	}
 	pg.base.island_manage_rank[2] = {
 		name = "Silver",
+		assistant_num = 1,
+		bonus_coefficient = 100,
 		id = 2,
 		icon = "rank_yin",
-		bonus_coefficient = 100,
-		assistant_num = 1,
 		level_up_exp = {
 			{
 				601,
@@ -133,10 +133,10 @@ pg.base.island_manage_rank = {}
 	}
 	pg.base.island_manage_rank[3] = {
 		name = "Gold",
+		assistant_num = 2,
+		bonus_coefficient = 110,
 		id = 3,
 		icon = "rank_jin",
-		bonus_coefficient = 110,
-		assistant_num = 2,
 		level_up_exp = {
 			{
 				601,
@@ -194,10 +194,10 @@ pg.base.island_manage_rank = {}
 	}
 	pg.base.island_manage_rank[4] = {
 		name = "Diamond",
+		assistant_num = 2,
+		bonus_coefficient = 115,
 		id = 4,
 		icon = "rank_zuanshi",
-		bonus_coefficient = 115,
-		assistant_num = 2,
 		level_up_exp = {
 			{
 				601,

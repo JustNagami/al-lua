@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_camelot_15",
+			bgm = "battle-boss-camelot",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "For the time being, we decide to observe for any more spatial fluctuations – distortions caused by enormous energy sources.",
-			bgm = "battle-boss-camelot",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "So, Commander... You think it decided to be careful because its ambush failed?",
 			painting = {
 				alpha = 0.3,
@@ -54,10 +54,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "And it'll show up again if we make ourselves look defenseless?",
 			painting = {
 				alpha = 0.3,
@@ -72,10 +72,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Huh?! That makes sense, but using yourself as bait just sounds too dangerous!",
 			painting = {
 				alpha = 0.3,
@@ -90,10 +90,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 803020,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Swordbearer, I agree that patience is key. We still don't know the extent of the whale's power. If we show weakness, it may just prove fatal.",
 			painting = {
 				alpha = 0.3,
@@ -108,10 +108,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Wanting to be taken advantage of is one thing, but by the enemy? No way!",
 			painting = {
 				alpha = 0.3,
@@ -126,10 +126,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "The whale's goal is to avoid capture, not kill us, right? What if it just hides until we leave?",
 			painting = {
 				alpha = 0.3,
@@ -144,10 +144,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901060,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Th-then what do we do?",
 			painting = {
 				alpha = 0.3,
@@ -159,8 +159,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -172,10 +172,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "What if the whale is so quick to flee because of the recent spatial impact event?",
 			painting = {
 				alpha = 0.3,
@@ -202,10 +202,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Right. This whole operation began with the idea that the whale is drawn to spatial impact events.",
 			painting = {
 				alpha = 0.3,
@@ -217,12 +217,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "If this place is subjected to the same influence... Hm, this spatial impact event must have been severe.",
 			painting = {
 				alpha = 0.3,
@@ -237,10 +237,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "These coordinates must have been an experimental field where Sirens fought, or something.",
 			painting = {
 				alpha = 0.3,
@@ -252,12 +252,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "But there's nothing here. The spatial impact event was so intense that it wiped the whole area out of existence.",
 			painting = {
 				alpha = 0.3,
@@ -272,10 +272,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Mmm... Basically, a concept erased from matter returned to another dimension, causing space to fold in on itself and create a special area in that dimension.",
 			painting = {
 				alpha = 0.3,
@@ -290,10 +290,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "For example, the sea where the whale swam. When the sea disappeared, the whale followed the concept of that sea and disappeared from reality.",
 			painting = {
 				alpha = 0.3,
@@ -305,12 +305,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "But once it leaves the world of that concept, that's it. This was our mistake.",
 			painting = {
 				alpha = 0.3,
@@ -325,10 +325,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "What? If there's no physical foundation for it, just make another!",
 			painting = {
 				alpha = 0.3,
@@ -340,8 +340,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -353,10 +353,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Take a new foundation and anchor the concept to that! Easy peasy!",
 			painting = {
 				alpha = 0.3,
@@ -371,10 +371,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "If that whale gets away now, there's no telling when I'll see it again!",
 			painting = {
 				alpha = 0.3,
@@ -386,8 +386,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -399,10 +399,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You're right about that. We're in trouble if it escapes into conceptual space again.",
 			painting = {
 				alpha = 0.3,
@@ -414,12 +414,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "At this rate, whoever is manipulating the whale now might just gain full control of it.",
 			painting = {
 				alpha = 0.3,
@@ -434,10 +434,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "In the worst case, this might be our final whale hunt.",
 			painting = {
 				alpha = 0.3,
@@ -449,12 +449,12 @@ return {
 			}
 		},
 		{
-			actor = 900430,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I TOLD you, nobody but me can control the whale! When I say you can't, I mean you can't!",
 			painting = {
 				alpha = 0.3,
@@ -466,8 +466,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -479,10 +479,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "But what if that person was you?",
 			painting = {
 				alpha = 0.3,
@@ -497,10 +497,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You Antiochus can still operate, even when you're incomplete. What if the one controlling the whale is another Miss D?",
 			painting = {
 				alpha = 0.3,
@@ -515,10 +515,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Ah...",
 			painting = {
 				alpha = 0.3,
@@ -530,8 +530,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -543,10 +543,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "AAAAAAAH!",
 			painting = {
 				alpha = 0.3,
@@ -558,8 +558,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -571,10 +571,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Damn, damn, damn! That's actually, really possible!",
 			painting = {
 				alpha = 0.3,
@@ -586,8 +586,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -599,10 +599,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I'm such a moron! I'm gonna get my whale stolen away... by ME!",
 			painting = {
 				alpha = 0.3,
@@ -614,8 +614,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -624,12 +624,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "*sigh*... Well, we're glad you understand the gravity of this situation.",
 			painting = {
 				alpha = 0.3,
@@ -643,11 +643,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
+			bgName = "bg_camelot_15",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Thank you, Commander. One is sorry you had to calm the two of them...",
 			painting = {
 				alpha = 0.3,
@@ -658,17 +658,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -679,10 +679,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "But one still doesn't understand how we're meant to drag that whale out of hiding.",
 			painting = {
 				alpha = 0.3,
@@ -709,10 +709,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I don't get ANY of it!",
 			painting = {
 				alpha = 0.3,
@@ -727,10 +727,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901060,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "M-me, either...",
 			painting = {
 				alpha = 0.3,
@@ -745,10 +745,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 803020,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Likewise, Swordbearer.",
 			painting = {
 				alpha = 0.3,
@@ -763,10 +763,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I feel like I kinda got it... Mmm, but I dunno...",
 			painting = {
 				alpha = 0.3,
@@ -778,12 +778,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "It's too complicated for us to explain right now, and you don't need to understand the principles.",
 			painting = {
 				alpha = 0.3,
@@ -798,10 +798,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "However, we have hit upon a way to drag the whale out of hiding. It is dangerous, though.",
 			painting = {
 				alpha = 0.3,
@@ -816,10 +816,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Our original plan was to snatch up the whale while the Antiochus were busy fighting their enemy...",
 			painting = {
 				alpha = 0.3,
@@ -831,12 +831,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "But the situation implies that their enemy is alive and well, and they aren't hostile toward the whale.",
 			painting = {
 				alpha = 0.3,
@@ -851,10 +851,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "In other words, if we try to drag out the whale, we may be forced to fight two factions at once.",
 			painting = {
 				alpha = 0.3,
@@ -869,10 +869,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "A head-on fight would be hopeless.",
 			painting = {
 				alpha = 0.3,
@@ -887,10 +887,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "So the plan is... for all of you to return to the beta timeline! Miss D and we will figure things out here!",
 			painting = {
 				alpha = 0.3,
@@ -905,10 +905,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "The assistant can't leave!",
 			painting = {
 				alpha = 0.3,
@@ -920,8 +920,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -933,10 +933,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "What?!",
 			painting = {
 				alpha = 0.3,
@@ -951,10 +951,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I don't know why! But I know that!",
 			painting = {
 				alpha = 0.3,
@@ -966,8 +966,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -979,10 +979,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "We've put up with you for long enough, but our patience is wearing thin.",
 			painting = {
 				alpha = 0.3,
@@ -997,10 +997,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "If you don't give us a proper reason, already, we're taking our servant back home!",
 			painting = {
 				alpha = 0.3,
@@ -1015,10 +1015,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Boooo! No means no!",
 			painting = {
 				alpha = 0.3,
@@ -1030,8 +1030,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1043,10 +1043,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Back me up, assistant! I'll protect you. Just don't leave me!",
 			painting = {
 				alpha = 0.3,
@@ -1058,8 +1058,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1071,10 +1071,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "That's enough! We promised the other Elizabeth that her servant would be returned safe from harm!",
 			painting = {
 				alpha = 0.3,
@@ -1089,10 +1089,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "NOOOOOO!",
 			painting = {
 				alpha = 0.3,
@@ -1104,8 +1104,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1127,10 +1127,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Servant, do you have something you'd like to add?",
 			painting = {
 				alpha = 0.3,
@@ -1145,10 +1145,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Assistaaant!",
 			painting = {
 				alpha = 0.3,
@@ -1160,8 +1160,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1257,10 +1257,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Yeah, there you go! I'll keep you safe, mysterious assistant!",
 			painting = {
 				alpha = 0.3,
@@ -1272,8 +1272,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1282,12 +1282,12 @@ return {
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805030,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "If you say so, Commander... then one is resolved to fight.",
 			painting = {
 				alpha = 0.3,
@@ -1302,10 +1302,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Heheh, I won't let anyone lay a finger on you, Commander♥",
 			painting = {
 				alpha = 0.3,
@@ -1380,10 +1380,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Your composure betrays a lack of understanding, Commander.",
 			painting = {
 				alpha = 0.3,
@@ -1398,10 +1398,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Even we don't want to fight an enemy that can cause such an enormous spatial impact event.",
 			painting = {
 				alpha = 0.3,
@@ -1416,10 +1416,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Is it military power that scares you, or the power of the concept?",
 			painting = {
 				alpha = 0.3,
@@ -1434,10 +1434,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Both. Do you not believe us?",
 			painting = {
 				alpha = 0.3,
@@ -1452,10 +1452,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "We trust the Commander. And the Commander trusts you, so...",
 			painting = {
 				alpha = 0.3,
@@ -1470,10 +1470,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Alright, then. It seems you're not withdrawing.",
 			painting = {
 				alpha = 0.3,
@@ -1485,12 +1485,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "As for how to make a foundation to ground the concept and drag out the whale...",
 			painting = {
 				alpha = 0.3,
@@ -1505,10 +1505,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "The beta timeline had \"concept anchors\" that they used, yes? In that case...",
 			painting = {
 				alpha = 0.3,
@@ -1523,10 +1523,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Elizabeth, the train! Use one of the train cars!",
 			painting = {
 				alpha = 0.3,
@@ -1538,8 +1538,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1551,10 +1551,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Ugh... Must we really?",
 			painting = {
 				alpha = 0.3,
@@ -1569,10 +1569,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Of course! The Queen's Light is strong and dense enough! It's perfect for turning individual space into a foundation!",
 			painting = {
 				alpha = 0.3,
@@ -1584,8 +1584,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1597,10 +1597,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Urk... But our precious carriage...",
 			painting = {
 				alpha = 0.3,
@@ -1612,8 +1612,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.3,
 					x = 30,
@@ -1637,10 +1637,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "When we catch the whale, you can just turn it back into a train car!",
 			painting = {
 				alpha = 0.3,
@@ -1652,8 +1652,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1665,10 +1665,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Ughhh...... Fine.",
 			painting = {
 				alpha = 0.3,
@@ -1680,8 +1680,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.3,
 					x = 30,
@@ -1693,10 +1693,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Now, what concept will we use to manifest the whale?",
 			painting = {
 				alpha = 0.3,
@@ -1711,10 +1711,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Perhaps a bridge?",
 			painting = {
 				alpha = 0.3,
@@ -1729,10 +1729,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "It will come with a river, giving the whale room to swim. If it escapes, we can cross it to give chase.",
 			painting = {
 				alpha = 0.3,
@@ -1831,10 +1831,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "(Wow... What a fruitful analysis.)",
 			painting = {
 				alpha = 0.3,
@@ -1846,12 +1846,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "That's more or less correct.",
 			painting = {
 				alpha = 0.3,
@@ -1866,10 +1866,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Now, Commander, what do you think of the concept? What's likely to connect us to the space the whale is in?",
 			painting = {
 				alpha = 0.3,
@@ -1920,10 +1920,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "(The Commander knows about the doors, too...?)",
 			painting = {
 				alpha = 0.3,
@@ -1938,10 +1938,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "No, no, nuh-uh! Door and bridge are both wrong!",
 			painting = {
 				alpha = 0.3,
@@ -1953,8 +1953,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1966,10 +1966,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "It's Death! Only Death can capture the whale!",
 			painting = {
 				alpha = 0.3,
@@ -1981,8 +1981,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -2015,12 +2015,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Are you willing to stake our lives on a word that came so easily?",
 			painting = {
 				alpha = 0.3,
@@ -2046,11 +2046,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
+			bgName = "bg_camelot_15",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "The Commander accepted the concept of death so quickly! It was even faster than this one's analysis module!",
 			painting = {
 				alpha = 0.3,
@@ -2061,17 +2061,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -2082,10 +2082,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 803020,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "The Swordbearer knows more than us. Now is the time to trust our leader's judgment.",
 			painting = {
 				alpha = 0.3,
@@ -2100,10 +2100,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I like letting the Commander toy with me. Yeah, I'm just gonna wait and see what happens.",
 			painting = {
 				alpha = 0.3,
@@ -2117,11 +2117,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "bg_camelot_15",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Anchoring the concept of death means, well... We'll have to imagine it.",
 			painting = {
 				alpha = 0.3,
@@ -2132,17 +2132,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -2153,10 +2153,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "We will operate the train, so it follows that we shall–",
 			painting = {
 				alpha = 0.3,
@@ -2171,10 +2171,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "No METAs!",
 			painting = {
 				alpha = 0.3,
@@ -2186,8 +2186,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -2211,10 +2211,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "No assistant, either! If you lack the concept, then stay away from it!",
 			painting = {
 				alpha = 0.3,
@@ -2226,8 +2226,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -2239,10 +2239,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I'll pick one of the Iris shipgirls! That's for the best!",
 			painting = {
 				alpha = 0.3,
@@ -2254,8 +2254,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -2267,10 +2267,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "...Alsace, you do it!",
 			painting = {
 				alpha = 0.3,
@@ -2285,10 +2285,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Hmm? This one should imagine a concept...?",
 			painting = {
 				alpha = 0.3,
@@ -2303,10 +2303,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Knowledge on how to do it does not exist in one's memory logs... What now?",
 			painting = {
 				alpha = 0.3,
@@ -2321,10 +2321,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Don't worry. It's easy, we'll teach you right now.",
 			painting = {
 				alpha = 0.3,
@@ -2336,12 +2336,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "First, relax...",
 			painting = {
 				alpha = 0.3,
@@ -2356,10 +2356,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Alsace, relax. Alsace, don't be nervous.",
 			painting = {
 				alpha = 0.3,
@@ -2374,10 +2374,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Emotion module still running, reducing speed of relaxation below expected value...",
 			painting = {
 				alpha = 0.3,
@@ -2392,10 +2392,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Alsace, standby mode!",
 			painting = {
 				alpha = 0.3,
@@ -2410,10 +2410,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Understood! Entering standby mode!",
 			painting = {
 				alpha = 0.3,
@@ -2428,10 +2428,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "...Whoa.",
 			painting = {
 				alpha = 0.3,
@@ -2446,10 +2446,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Ahem. That will do. Now, imagine the concept of death.",
 			painting = {
 				alpha = 0.3,
@@ -2464,10 +2464,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Not the moment of someone's death, but the manifestation of death, a place emblematic of it... Envision that.",
 			painting = {
 				alpha = 0.3,
@@ -2482,10 +2482,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "The concept of death. A manifested place, images, imagination...",
 			painting = {
 				alpha = 0.3,
@@ -2500,10 +2500,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Keep doing that. The more specific, the better.",
 			painting = {
 				alpha = 0.3,
@@ -2515,12 +2515,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Everyone, get on the train. It's almost time to ride.",
 			painting = {
 				alpha = 0.3,

@@ -6,9 +6,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			bgName = "star_level_bg_163",
 			bgm = "theme-seaandsun-image",
 			actor = 9600010,
 			nameColor = "#A9F548FF",
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,11 +37,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Come again? Islas de Libertád?",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_163",
 			hidePaintObj = true,
 			say = "It was evening, and the members of Tempesta were feasting on a lavish supper in their grand villa whilst sharing rumors.",
@@ -62,11 +62,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yeah. Heard the Vengeful Queen's discovered some unclaimed isles past Mar del Demonios.",
@@ -76,11 +76,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "They named 'em Islas de Libertád and made them their own. What do you think happened after?",
@@ -90,11 +90,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Did they start settling the isles, perchance?",
@@ -104,11 +104,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Did they find some ludicrous treasure that set them up for life?",
@@ -193,11 +193,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "This might just stir up a wave of sailing adventures around the world!",
@@ -207,12 +207,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_163",
 			hidePaintObj = true,
-			say = "*knock knock knock*",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "*knock knock knock*",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -224,8 +224,8 @@ return {
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Dolphin",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ooh! Smells yummy! Seems I came at a good time!",
 			typewriter = {
@@ -234,11 +234,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "If it isn't Tempesta's own adorable little messenger! Yes, this is a good time! Come and dig in!",
@@ -278,11 +278,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "She insisted on it, I'm afraid.",
@@ -292,11 +292,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It's not about the whale meat, it's about it being curry made with spices from Crownpolis! They were a right pain in the bum to procure, I'll have you know!",
@@ -336,11 +336,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Right, I nearly forgot – what brings you here? Whydah ask you to deliver a message?",
@@ -350,11 +350,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "No, nothing like that. I'm just here to deliver this invitation from the Vengeful Queen.",
@@ -379,11 +379,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Let me see!",
@@ -395,9 +395,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			bgName = "star_level_bg_163",
 			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -407,17 +407,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -440,11 +440,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Exactly what you told us a minute ago. The Vengeful Queen lot has invited us to a treasure hunt on Islas de Libertád!",
@@ -469,11 +469,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hell yeah. So, when do we set off?",
@@ -483,11 +483,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Before anything else, you need to call Whydah back to–",
@@ -497,11 +497,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Uh, I don't think we'll need to! She said it's too far away and it'd be such a pain, so she won't come!",
@@ -541,11 +541,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Tell them to meet us at Limestone Island, the last supply stop on the way to Mar del Demonios. Once you've given them the message, go there and wait.",

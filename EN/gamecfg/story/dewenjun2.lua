@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"The Facts and Fictions of Devonshire\n\n<size=45>2 The Call of Icing</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
-			say = "Port - Commercial District",
 			bgm = "story-richang-8",
+			say = "Port - Commercial District",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "An hour later, I go to the sweets shop per her plans. The sign out front has been replaced with one that advertises a one-day exclusive taste-testing event.",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "It's quiet inside. The only person I see is someone with a white chef's hat, whispering something to a plate of donuts.",
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			dir = 1,
@@ -73,10 +73,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "???",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This confection features a three-layer gradient of icing. The base is lemon white chocolate, topped by orange liqueur, and finally a misting of gold dust and honey...",
 			typewriter = {
 				speed = 0.05,
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "Noticing my presence, Devonshire turns to face me.",
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "She adopts a whole new persona. I have to stop myself from bursting out laughing.",
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "The chef places a donut with red icing onto a saucer and offers it to me.",
@@ -160,8 +160,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "I take a bite. The crisp icing breaks in my mouth, and the smooth sweetness of caramel spreads throughout.",
@@ -199,8 +199,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "She grins, apparently satisfied by my response.",
@@ -296,10 +296,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I happen to know someone who is an expert, so maybe.",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I have a friend who loves donuts, so I've done my research.",
 			typewriter = {
 				speed = 0.05,
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "With her wish fulfilled, she smiles happily.",
@@ -439,8 +439,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "Devonshire makes for the kitchen, leaving behind a card with a simple sketch of a stage on it.",

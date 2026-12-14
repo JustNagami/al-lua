@@ -65,9 +65,9 @@ return {
 	{
 		effect_list = {}
 	},
-	painting = 0,
-	name = "2024荷兰SP活动 剧情战我方额外单位",
 	cd = 0,
+	name = "2024荷兰SP活动 剧情战我方额外单位",
+	painting = 0,
 	action = true,
 	id = 201356
 }

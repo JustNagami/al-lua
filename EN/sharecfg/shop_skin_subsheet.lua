@@ -17,21 +17,21 @@ pg.base.shop_skin_subsheet = {}
 
 ;(function()
 	pg.base.shop_skin_subsheet[1] = {
-		site_tag_text = "Limited",
-		sort = 1,
 		time = "",
+		site_tag_text = "Limited",
 		type = 0,
 		id = 1,
 		enter_subsheet = 1,
+		sort = 1,
 		param = {}
 	}
 	pg.base.shop_skin_subsheet[2] = {
-		site_tag_text = "Popular",
-		sort = 2,
 		time = "",
+		site_tag_text = "Popular",
 		type = 0,
 		id = 2,
 		enter_subsheet = 2,
+		sort = 2,
 		param = {}
 	}
 end)()

@@ -185,8 +185,8 @@ function var_0_0.flushCollection(arg_24_0, arg_24_1)
 
 	if not var_24_0 then
 		var_24_0 = ShipGroup.New({
-			heart_count = 0,
 			heart_flag = 0,
+			heart_count = 0,
 			lv_max = 1,
 			id = arg_24_1.groupId,
 			star = arg_24_1:getStar(),

@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "欢乐小丑帽-更换BGM",
 	time = 0,
-	color = "red",
+	name = "欢乐小丑帽-更换BGM",
+	init_effect = "",
+	id = 61110,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 61110,
+	color = "red",
 	icon = 61110,
 	last_effect = "",
 	effect_list = {

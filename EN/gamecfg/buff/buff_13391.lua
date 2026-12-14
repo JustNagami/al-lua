@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				rant = 5000,
-				skill_id = 13390,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				skill_id = 13390
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 				},
 				arg_list = {
 					rant = 5000,
-					skill_id = 13390,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 13390
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 				},
 				arg_list = {
 					rant = 5500,
-					skill_id = 13390,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 13390
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 				},
 				arg_list = {
 					rant = 6000,
-					skill_id = 13390,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 13390
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 				},
 				arg_list = {
 					rant = 6500,
-					skill_id = 13390,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 13390
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 				},
 				arg_list = {
 					rant = 7000,
-					skill_id = 13390,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 13390
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 				},
 				arg_list = {
 					rant = 7500,
-					skill_id = 13390,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 13390
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 				},
 				arg_list = {
 					rant = 8000,
-					skill_id = 13390,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 13390
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 				},
 				arg_list = {
 					rant = 8500,
-					skill_id = 13390,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 13390
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 				},
 				arg_list = {
 					rant = 9000,
-					skill_id = 13390,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 13390
 				}
 			}
 		}
@@ -156,15 +156,15 @@ return {
 				},
 				arg_list = {
 					rant = 10000,
-					skill_id = 13390,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 13390
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "雷达扫描",
 	time = 15,
+	name = "雷达扫描",
+	init_effect = "",
 	picture = "",
 	desc = "概率发动",
 	stack = 1,

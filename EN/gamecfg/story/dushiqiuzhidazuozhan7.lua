@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -45,22 +45,22 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Wh-what was that?!",
 			bgm = "story-mirrorheart-mystic",
+			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Wh-what was that?!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "She sprinted desperately down the empty street.",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "The poltergeist chased her endlessly, leaving eerie black afterimages behind it.",
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "Despite her attempts to flee, it was gaining on her.",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "She quickly rounded a corner. When she looked around, she spotted an old phone booth by the roadside!",
@@ -138,29 +138,29 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*pant*... *pant*... I think I lost it.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "She had kicked an empty can as a distraction before jumping into the phone booth, leading the poltergeist in a different direction.",
@@ -196,8 +196,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "BEEP... BEEP... BZZT... Unable to connect to the number you have dialed. Please wait and try again.",
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "The poltergeist paced leisurely beneath dim streetlights, as if enjoying its prey's panic.",
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "Amidst the myriad flyers plastered across the booth's wall – locksmiths, relationship advice, psychic readings, and more – a simple black-and-white advertisement caught her eye.",
@@ -294,9 +294,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_495",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_495",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -354,8 +354,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "Javelin dialed the number one by one. Almost instantly, the call connected.",
@@ -365,27 +365,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_496",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_496",
 			say = "I pick up the phone. After putting it on speaker mode, I start throwing on my gear.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -409,10 +409,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_496",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Please, help me! I ran into a shadowy monster, and it's been chasing me ever since! I'm hiding in a phone booth right now, but it's still around!",
 			typewriter = {
 				speed = 0.05,
@@ -436,10 +436,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_496",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{playername}……",
 			typewriter = {
 				speed = 0.05,
@@ -460,30 +460,30 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "(Is that person really going to come?)",
 			bgm = "battle-nightmare-theme",
+			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "(Is that person really going to come?)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -491,8 +491,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "Clutching the receiver tightly, Javelin repeated the name over and over as her heart was pounding.",
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "Just then, the poltergeist suddenly lunged. The phone booth lurched, the lights flickered, and dark streaks appeared on the glass wall.",
@@ -539,8 +539,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "A beam of light pierced the darkness.",
@@ -550,8 +550,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "That pure, sharp ray of light sliced clean through the poltergeist's twisted form.",
@@ -561,11 +561,11 @@ return {
 			}
 		},
 		{
-			actor = 900556,
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "\"Poltergeist\"",
 			dir = 1,
+			actor = 900556,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "&... %￥#... ￥%!",
@@ -575,8 +575,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -585,8 +585,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "Over the next few minutes, Javelin watched through the booth's glass wall as an incomprehensible battle unfolded.",
@@ -609,8 +609,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "When the final blow was struck, the poltergeist burst into a single wisp of smoke, before being sucked into a special device.",
@@ -711,8 +711,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "She frantically shook her head in embarrassment, but as soon as she stepped out of the phone booth, she remembered something and turned around.",
@@ -761,8 +761,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "She realized that she was blushing as she stammered out her plea.",
@@ -863,8 +863,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "Javelin froze up for a moment, but before long, her face lit up.",

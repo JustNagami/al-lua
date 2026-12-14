@@ -71,8 +71,8 @@ function var_0_0.activeBotHelp(arg_4_0)
 
 	if getProxy(SettingsProxy):isTipAutoBattle() then
 		pg.MsgboxMgr.GetInstance():ShowMsgBox({
-			showStopRemind = true,
 			toggleStatus = true,
+			showStopRemind = true,
 			type = MSGBOX_TYPE_HELP,
 			helps = i18n("help_battle_auto"),
 			custom = {

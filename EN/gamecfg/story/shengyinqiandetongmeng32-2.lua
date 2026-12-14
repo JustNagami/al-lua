@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			bgName = "bg_hrr_cg8",
+			mode = 1,
 			bgm = "story-hrr-pv",
 			sequence = {
 				{
@@ -14,9 +14,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg8",
 			say = "KABOOOOM!",
 			typewriter = {
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Götz von Berlichingen",
+			side = 2,
 			bgName = "bg_hrr_cg8",
 			factiontag = "Holy Unitas Empire",
 			nameColor = "#A9F548FF",
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_4",
 			say = "The Hagiobull Alliance forces march inexorably forward, securing a safe passage from the Imperial barrier all the way to the tower.",
 			typewriter = {
@@ -153,17 +153,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -176,9 +176,9 @@ return {
 			bgName = "bg_hrr_4",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			say = "Very good! You've done well, warriors!",
 			typewriter = {
 				speed = 0.05,
@@ -191,9 +191,9 @@ return {
 			bgName = "bg_hrr_4",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			say = "Now, it is my time!",
 			typewriter = {
 				speed = 0.05,
@@ -206,9 +206,9 @@ return {
 			bgName = "bg_hrr_4",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			say = "In the name of the Apostle, I call upon God's gaze...",
 			typewriter = {
 				speed = 0.05,
@@ -221,9 +221,9 @@ return {
 			bgName = "bg_hrr_4",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			say = "God, purify this land of filth!",
 			typewriter = {
 				speed = 0.05,
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg9",
 			mode = 1,
+			bgName = "bg_hrr_cg9",
 			sequence = {
 				{
 					"",
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg9",
 			say = "A colossal eye replaces the sun above us.",
 			typewriter = {
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Götz von Berlichingen",
+			side = 2,
 			bgName = "bg_hrr_cg9",
 			factiontag = "Holy Unitas Empire",
 			nameColor = "#A9F548FF",
@@ -274,9 +274,9 @@ return {
 			bgName = "bg_hrr_cg9",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			say = "The very same! Fight proudly under the watchful eye of the divine!",
 			typewriter = {
 				speed = 0.05,
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg9",
 			say = "Under the gaze of that giant eye, the black tower crumbles.",
 			typewriter = {
@@ -294,8 +294,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg9",
 			say = "All of the netherworld around it turns into harmless grey.",
 			typewriter = {
@@ -309,9 +309,9 @@ return {
 			bgName = "bg_hrr_cg9",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			say = "Commander, my holy ritual is complete. Impressed, I presume?",
 			typewriter = {
 				speed = 0.05,
@@ -337,9 +337,9 @@ return {
 			bgName = "bg_hrr_cg9",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			say = "Ooohohoho!",
 			typewriter = {
 				speed = 0.05,
@@ -352,9 +352,9 @@ return {
 			bgName = "bg_hrr_cg9",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			say = "Hohoho... Oh? I suddenly feel weak...",
 			typewriter = {
 				speed = 0.05,
@@ -367,9 +367,9 @@ return {
 			bgName = "bg_hrr_cg9",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			say = "What's happening to me?",
 			typewriter = {
 				speed = 0.05,

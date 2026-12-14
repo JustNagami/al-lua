@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "battle-tulipa",
 			side = 2,
 			bgName = "star_level_bg_305",
+			soundeffect = "event:/battle/boom2",
+			bgm = "battle-tulipa",
 			nameColor = "#A9F548FF",
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -142,11 +142,11 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "star_level_bg_305",
-			actor = 801050,
-			dir = 1,
-			actorName = "Le Hardi &   Duquesne",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 801050,
+			actorName = "Le Hardi &   Duquesne",
 			say = "- Duquesne?! - YOU?!",
 			typewriter = {
 				speed = 0.05,
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			say = "There's a twinkle in her eye, as if she has some hidden motive.",
 			typewriter = {
@@ -264,10 +264,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
-			side = 2,
-			actorName = "Codex Magicus",
-			hideRecordIco = true,
 			say = "Location: The Enduring Fortress. A stronghold shrouded in mystery.",
+			side = 2,
+			actorName = "Codex Magicus",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -277,10 +277,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
-			side = 2,
-			actorName = "Codex Magicus",
-			hideRecordIco = true,
 			say = "Organization: Royal Knights, a group shrouded in mystery.",
+			side = 2,
+			actorName = "Codex Magicus",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -290,10 +290,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
-			side = 2,
-			actorName = "Codex Magicus",
-			hideRecordIco = true,
 			say = "Character: Royal Oak, a mysterious Royal Knight.",
+			side = 2,
+			actorName = "Codex Magicus",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -303,10 +303,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
-			side = 2,
-			actorName = "Codex Magicus",
-			hideRecordIco = true,
 			say = "Character: Revenge, a mysterious Royal Knight.",
+			side = 2,
+			actorName = "Codex Magicus",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -316,10 +316,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
+			say = "Character Supplement: Duquesne, a member of the 91st Exploration Team. For mysterious reasons, she's now a member of the Royal Knights.",
 			side = 2,
 			actorName = "Codex Magicus",
 			hideRecordIco = true,
-			say = "Character Supplement: Duquesne, a member of the 91st Exploration Team. For mysterious reasons, she's now a member of the Royal Knights.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Infernal Deviljuu",
+			side = 2,
 			bgName = "star_level_bg_305",
 			nameColor = "#FF9B93",
 			say = "TWEEVIL TWEEVIL!",
@@ -349,8 +349,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "jiulaimu_emo",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -367,8 +367,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "jiulaimu_emo",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -385,8 +385,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "jiulaimu_emo",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -403,8 +403,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "jiulaimu_emo",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1

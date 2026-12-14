@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_zhedie_2",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Everyone except for Helena has left the headquarters to head to their designated defensive area.",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "Meanwhile, I walk around the building's transparent observation deck, surveying the city.",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "The entire metropolis has become increasingly blurry ever since Anzeel went away.",
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "The citizens, the police, even the autonomous combat units – everything capable of independent movement has vanished without anyone noticing.",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "All that remains is this well-lit decoy. This shell of a city, empty yet ostensibly bustling.",
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "For some reason, my thoughts are all jumbled, and I can't calm myself down no matter how I try.",
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "Before I catch a glimpse of a dash of crimson, I suddenly hear a voice from behind me.",
@@ -225,8 +225,8 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_zhedie_2",
 			dir = 1,
+			bgName = "bg_zhedie_2",
 			bgm = "theme-akagi-inside",
 			actor = 307014,
 			nameColor = "#A9F548FF",
@@ -237,17 +237,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -271,10 +271,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You've lost your composure, and your perception and judgment are both dull.",
 			typewriter = {
 				speed = 0.05,
@@ -285,10 +285,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I can't imagine a better opportunity than this to take you down.",
 			typewriter = {
 				speed = 0.05,
@@ -312,10 +312,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee...",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What if I told you...",
 			typewriter = {
 				speed = 0.05,
@@ -337,30 +337,30 @@ return {
 			}
 		},
 		{
-			actor = 307014,
-			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorScale = 2,
+			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I do, because I'm not who you think I am?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -375,9 +375,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh?!",
 			typewriter = {
 				speed = 0.05,
@@ -393,9 +393,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Who are you?! Where's Helena?! What'd you do to her?!",
 			typewriter = {
 				speed = 0.05,
@@ -411,10 +411,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahahahahaha!",
 			typewriter = {
 				speed = 0.05,
@@ -425,10 +425,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I never imagined I'd see our celebrated Commander jump back in fear!",
 			typewriter = {
 				speed = 0.05,
@@ -439,10 +439,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Just kidding. It's only me.",
 			typewriter = {
 				speed = 0.05,
@@ -453,10 +453,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As for that guard of yours, I distracted her with a false alarm. It'll be a few more minutes before she comes back.",
 			typewriter = {
 				speed = 0.05,
@@ -480,10 +480,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I was feeling a bit playful, that's all.",
 			typewriter = {
 				speed = 0.05,
@@ -494,10 +494,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Say, you don't look so good. Did something bad happen before I got here?",
 			typewriter = {
 				speed = 0.05,
@@ -586,10 +586,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Have you forgotten already, Commander? I was let go from all my official positions.",
 			typewriter = {
 				speed = 0.05,
@@ -600,10 +600,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm a free woman, and if I wish to stay here, then stay I can.",
 			typewriter = {
 				speed = 0.05,
@@ -679,10 +679,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Actually, I never underwent METAmorphosis due to Wisdom Cube corrosion. It was just a false reflection of myself.",
 			typewriter = {
 				speed = 0.05,
@@ -693,10 +693,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Speaking of unusual occurrences, though... Yes, something does come to mind.",
 			typewriter = {
 				speed = 0.05,
@@ -707,10 +707,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Have you ever experienced something akin to speaking with your inner demons?",
 			typewriter = {
 				speed = 0.05,
@@ -721,10 +721,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That vixen was only a reflection of me, and yet, we got into a heated argument.",
 			typewriter = {
 				speed = 0.05,
@@ -748,10 +748,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In the end, I couldn't really tell what she truly was.",
 			typewriter = {
 				speed = 0.05,
@@ -762,10 +762,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm not sure if that fits your idea of \"something unusual,\" but regardless.",
 			typewriter = {
 				speed = 0.05,
@@ -776,10 +776,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why did you ask, anyway? That question came rather out of nowhere.",
 			typewriter = {
 				speed = 0.05,
@@ -803,10 +803,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A higher dimension?",
 			typewriter = {
 				speed = 0.05,
@@ -814,8 +814,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "She turns her gaze skyward, and all she sees are the dark clouds growing ever thicker.",
@@ -958,10 +958,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm not going there with you.",
 			typewriter = {
 				speed = 0.05,
@@ -972,10 +972,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Naturally, I'm not going to the front lines either.",
 			typewriter = {
 				speed = 0.05,
@@ -986,10 +986,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I think I'll stay right here. The view from the observation deck... is enough to make one's heart flutter.",
 			typewriter = {
 				speed = 0.05,
@@ -1013,10 +1013,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course. You too, Commander.",
 			typewriter = {
 				speed = 0.05,

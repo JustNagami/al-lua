@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
-			say = "With the help of Ning Hai and Ping Hai, the inn is running smoother than ever.",
 			bgm = "story-kezhan-china",
+			say = "With the help of Ning Hai and Ping Hai, the inn is running smoother than ever.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "However, the peaceful atmosphere is disrupted by the arrival of Clarence K. Bronson.",
@@ -46,10 +46,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... The paper and printing quality are solid, and there's no fading. I'm impressed by the binding, too. This passes.",
 			typewriter = {
 				speed = 0.05,
@@ -60,10 +60,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502027,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "E-excuse me... Are you ready to order? I can't help but notice you seem to be fascinated by the menu.",
 			typewriter = {
 				speed = 0.05,
@@ -87,10 +87,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502027,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Okay, one fried rice, coming right up! May I interest you in any sides or soups? The bao buns are to die for.",
 			typewriter = {
 				speed = 0.05,
@@ -101,10 +101,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No, thank you. Just the fried rice will do. My test... ahem, my meal, is best left simple.",
 			typewriter = {
 				speed = 0.05,
@@ -112,8 +112,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "Before long, Ping Hai brings a piping-hot bowl of fried rice.",
@@ -139,10 +139,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... It looks good. No issues with scent, not burned.",
 			typewriter = {
 				speed = 0.05,
@@ -153,10 +153,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not bad. May I order something else, please?",
 			typewriter = {
 				speed = 0.05,
@@ -167,10 +167,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502027,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm? Oh, you want another dish?",
 			typewriter = {
 				speed = 0.05,
@@ -181,10 +181,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not quite. I'd like \"negative one\" fried rice, please.",
 			typewriter = {
 				speed = 0.05,
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "Ning Hai recounts their previous conversation.",
@@ -245,10 +245,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502027,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I think she wants to return the order of rice...?",
 			typewriter = {
 				speed = 0.05,
@@ -259,10 +259,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No, no. My request is very literally negative one fried rice.",
 			typewriter = {
 				speed = 0.05,
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "After looking at her face to confirm that she's serious, I take away the bowl of rice.",
@@ -310,10 +310,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Correct. Okay... I'd like negative one cup of amazake.",
 			typewriter = {
 				speed = 0.05,
@@ -324,10 +324,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then, I'd like two to the thirty-second power bowls of fried rice.",
 			typewriter = {
 				speed = 0.05,
@@ -338,10 +338,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Three cups of chicken rice.",
 			typewriter = {
 				speed = 0.05,
@@ -352,10 +352,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Also, Q@HWN cups of fried rice.",
 			typewriter = {
 				speed = 0.05,
@@ -366,10 +366,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And then...",
 			typewriter = {
 				speed = 0.05,
@@ -377,27 +377,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_197",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_197",
 			say = "After a gauntlet of test orders, she finally smiles in satisfaction.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -408,10 +408,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You pass. Excellent, I must say.",
 			typewriter = {
 				speed = 0.05,
@@ -435,10 +435,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why, thank you.",
 			typewriter = {
 				speed = 0.05,
@@ -446,8 +446,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "The bell chimes, and another customer walks in.",
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "After that odd moment, the inn enjoyed another peaceful day.",

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "yumia-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Across the cliffs, the adventure team had endured many difficulties – fierce gales, raging waves, heavy fog, and communication cutoff.",
-			bgm = "yumia-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Worse yet, they were still in dire straits.",
@@ -44,14 +44,14 @@ return {
 			}
 		},
 		{
-			actor = 201390,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Fwee-fwee! Push on! Don't stop!",
 			soundeffect = "event:/ui/koushao",
+			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Fwee-fwee! Push on! Don't stop!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -61,10 +61,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But I can't... I feel like I'm going to drop dead from exhaustion...",
 			typewriter = {
 				speed = 0.05,
@@ -75,10 +75,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What did we do to deserve... this string of horrible luck?",
 			typewriter = {
 				speed = 0.05,
@@ -156,10 +156,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm just wondering... was there always an island in this area?",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm not too sure either...",
 			typewriter = {
 				speed = 0.05,
@@ -207,14 +207,14 @@ return {
 			}
 		},
 		{
-			actor = 201390,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Fwee-fwee! Let's go!",
 			soundeffect = "event:/ui/koushao",
+			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Fwee-fwee! Let's go!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

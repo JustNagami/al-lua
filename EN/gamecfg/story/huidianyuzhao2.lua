@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "(I'm on vacation while I'm awake, but it's back to work again in my sleep...)",
 			bgm = "story-darkplan",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "(I'm on vacation while I'm awake, but it's back to work again in my sleep...)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "I swallowed the conflicting feelings in my chest and started exploring the academy grounds.",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "This place seemed completely cut off from the passage of time. The school grounds were always bright, as if in an eternal spring.",
@@ -116,30 +116,30 @@ return {
 			}
 		},
 		{
-			actor = 900486,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_706",
-			hidePaintObj = true,
-			actorName = "Lady E",
 			side = 2,
-			say = "Oh my. Long time no see.",
+			bgName = "star_level_bg_706",
 			bgm = "theme-theempressiii",
+			actor = 900486,
+			actorName = "Lady E",
+			hidePaintObj = true,
+			say = "Oh my. Long time no see.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "Next to Lady E was a girl in white who looked just like Zero.",
@@ -164,8 +164,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "The two had materialized right next to me without my notice.",
@@ -191,10 +191,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900486,
 			actorName = "Lady E",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mm... Well, let's not worry about that right now.",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900486,
 			actorName = "Lady E",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I came to see the principal today. We were hoping to stop a dangerous chemistry experiment, but haven't been able to get in touch with the person in charge, Lady H.",
 			typewriter = {
 				speed = 0.05,
@@ -219,10 +219,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900486,
 			actorName = "Lady E",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I was hoping the principal could help me find her. But since you're here, would you like to accompany me to the principal's office?",
 			typewriter = {
 				speed = 0.05,
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "Until now, all the buildings except the entrance to the classrooms had been locked.",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "But, Lady E spoke of going to the principal's office. Has her level of access increased?",
@@ -278,8 +278,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "Just as I was about to accept the invitation, my attention was drawn to the girl in white.",
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "She only shook her head briefly before burying her face into her stuffed doll.",
@@ -342,10 +342,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900486,
 			actorName = "Lady E",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's fine, though. Do enjoy your vacation~",
 			typewriter = {
 				speed = 0.05,
@@ -353,27 +353,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_1104",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_1104",
 			say = "A white light flooded my vision. A vision that I was being whisked away from the academy, back to my own dreams.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -381,8 +381,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "Just before my consciousness faded, I realized something—",
@@ -405,13 +405,13 @@ return {
 			}
 		},
 		{
-			actor = 900467,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_1104",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "??",
 			side = 2,
+			bgName = "star_level_bg_1104",
+			dir = 1,
+			actor = 900467,
+			actorName = "??",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,

@@ -25,12 +25,12 @@ return {
 	desc_get = "数量+1",
 	name = "",
 	init_effect = "",
+	id = 115147,
 	time = 4,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 3,
-	id = 115147,
+	color = "red",
 	icon = 115140,
 	last_effect = ""
 }

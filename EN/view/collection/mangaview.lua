@@ -461,8 +461,8 @@ function var_0_0.tryShowTipMsgBox(arg_35_0)
 		end
 
 		pg.MsgboxMgr.GetInstance():ShowMsgBox({
-			hideClose = true,
 			hideNo = true,
+			hideClose = true,
 			content = i18n("res_cartoon_new_tip", MangaConst.NewCount),
 			onYes = var_35_0,
 			onCancel = var_35_0,

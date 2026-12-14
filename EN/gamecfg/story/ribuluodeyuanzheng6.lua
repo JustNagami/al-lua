@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"March of the Neversetting Sun\n\n<size=45>6 The Imperial Council</size>",
@@ -17,8 +17,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgmDelay = 2,
 			bgm = "theme-partydress",
@@ -43,27 +43,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_guild_blue",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_guild_blue",
 			say = "Inside a parliament hall, a heated discussion between the few attendees filled the air.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -71,11 +71,11 @@ return {
 			}
 		},
 		{
-			actor = 204030,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Minister of the House of Lords",
 			dir = 1,
+			actor = 204030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Order! Honourable members, maintain order, please.",
@@ -100,11 +100,11 @@ return {
 			}
 		},
 		{
-			actor = 205070,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of the Maple Monarchy",
 			dir = 1,
+			actor = 205070,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Solution? Why need we such a thing, pray tell? Prithee tell me ye take not that beguiling signal in earnest.",
@@ -114,11 +114,11 @@ return {
 			}
 		},
 		{
-			actor = 202190,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Head of the Royal Maids",
 			dir = 1,
+			actor = 202190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I can vouch for the authenticity of the signal's source. It is indeed from beyond our world.",
@@ -128,11 +128,11 @@ return {
 			}
 		},
 		{
-			actor = 205030,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of Bharat",
 			dir = 1,
+			actor = 205030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "And? What does the message say?",
@@ -142,11 +142,11 @@ return {
 			}
 		},
 		{
-			actor = 205030,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of Bharat",
 			dir = 1,
+			actor = 205030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "\"In the name of the Eternal Sun\"... It sounds almost like a scam targeting our nation.",
@@ -156,11 +156,11 @@ return {
 			}
 		},
 		{
-			actor = 207030,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of the Mediterranean Sea",
 			dir = 1,
+			actor = 207030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Be that as it may, it is still the first result we've received after launching our extraterritorial search plan.",
@@ -215,11 +215,11 @@ return {
 			}
 		},
 		{
-			actor = 205130,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Captain of the Palace Guards",
 			dir = 1,
+			actor = 205130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I agree with Lady Illustrious. As a Palace Guard, I'm in favour of responding to this distress signal.",
@@ -229,11 +229,11 @@ return {
 			}
 		},
 		{
-			actor = 205140,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Commander of the Royal Knights",
 			dir = 1,
+			actor = 205140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The Royal Knights request a reconsideration.",
@@ -243,11 +243,11 @@ return {
 			}
 		},
 		{
-			actor = 205030,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of Bharat",
 			dir = 1,
+			actor = 205030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I'm against it.",
@@ -272,11 +272,11 @@ return {
 			}
 		},
 		{
-			actor = 205070,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of the Maple Monarchy",
 			dir = 1,
+			actor = 205070,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Naturally, I oppose this course of action.",
@@ -286,11 +286,11 @@ return {
 			}
 		},
 		{
-			actor = 205070,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of the Maple Monarchy",
 			dir = 1,
+			actor = 205070,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Even supposing that the message is sincere, its senders art sinking into a sea of flames. Wales, art thou willing to shoulder the weight of the world yonder?",
@@ -300,11 +300,11 @@ return {
 			}
 		},
 		{
-			actor = 205060,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Prime Minister of the Realm",
 			dir = 1,
+			actor = 205060,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "...I think at least we should check on them.",
@@ -314,11 +314,11 @@ return {
 			}
 		},
 		{
-			actor = 205020,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of the Pacific Ocean",
 			dir = 1,
+			actor = 205020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hmm. If it's strictly about sending a survey fleet, I support this motion.",
@@ -328,11 +328,11 @@ return {
 			}
 		},
 		{
-			actor = 205060,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Prime Minister of the Realm",
 			dir = 1,
+			actor = 205060,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Your support is appreciated, Miss Warspite.",
@@ -357,11 +357,11 @@ return {
 			}
 		},
 		{
-			actor = 205060,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Prime Minister of the Realm",
 			dir = 1,
+			actor = 205060,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Still, I would like to say this: Never before have we received a distress signal like this and simply sat on our hands in response.",
@@ -386,11 +386,11 @@ return {
 			}
 		},
 		{
-			actor = 207070,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of the Pacific and Arctic Oceans",
 			dir = 1,
+			actor = 207070,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "If we do dispatch a survey fleet, I will support it with resources.",
@@ -400,11 +400,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of Oceania",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "As will I. Also, I have a person in mind for this task.",
@@ -414,11 +414,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of Oceania",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "She would no doubt be interested in this mission, and conveniently, she isn't in attendance today.",
@@ -428,11 +428,11 @@ return {
 			}
 		},
 		{
-			actor = 205070,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of the Maple Monarchy",
 			dir = 1,
+			actor = 205070,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Thou hath mine agreement. Forsooth, that ambitious woman also hath the equipment that an extraterritorial survey needeth.",
@@ -442,11 +442,11 @@ return {
 			}
 		},
 		{
-			actor = 205070,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of the Maple Monarchy",
 			dir = 1,
+			actor = 205070,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Verily, she hath professed her equipment's excellence as of late and hath even proclaimed a yearning for an adventure most true.",
@@ -456,11 +456,11 @@ return {
 			}
 		},
 		{
-			actor = 205070,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of the Maple Monarchy",
 			dir = 1,
+			actor = 205070,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A vote for her I cast.",
@@ -470,11 +470,11 @@ return {
 			}
 		},
 		{
-			actor = 205030,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of Bharat",
 			dir = 1,
+			actor = 205030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The Governor of the Nile? Yeah, she is suited for the job. She has my vote, too.",
@@ -499,11 +499,11 @@ return {
 			}
 		},
 		{
-			actor = 205020,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of the Pacific Ocean",
 			dir = 1,
+			actor = 205020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I'm not necessarily against it, but will a singular survey fleet led by her really suffice?",
@@ -513,11 +513,11 @@ return {
 			}
 		},
 		{
-			actor = 205070,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of the Maple Monarchy",
 			dir = 1,
+			actor = 205070,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Whatever the ultimate outcome be, those who wish to participate may simply provide aid to the survey fleet.",
@@ -527,11 +527,11 @@ return {
 			}
 		},
 		{
-			actor = 207030,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Governor-General of the Mediterranean Sea",
 			dir = 1,
+			actor = 207030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Should the need to compose an expeditionary force arise, the Mediterranean fleet will provide assistance.",
@@ -571,11 +571,11 @@ return {
 			}
 		},
 		{
-			actor = 204030,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Minister of the House of Lords",
 			dir = 1,
+			actor = 204030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "......",
@@ -600,11 +600,11 @@ return {
 			}
 		},
 		{
-			actor = 204030,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Minister of the House of Lords",
 			dir = 1,
+			actor = 204030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That will be all for today's assembly.",

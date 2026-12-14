@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DTOUCH14014",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH14014",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 49905,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_aegir_ik_furniture1_tone6/drom3d_aegir_ik_furniture1_tone6",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "You're the one who started this, so take some responsibility... Do you understand me?",
-			voice = "event:/dorm/drom3d_aegir_ik_furniture1_tone6/drom3d_aegir_ik_furniture1_tone6",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

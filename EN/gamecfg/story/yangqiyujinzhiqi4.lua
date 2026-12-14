@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgmDelay = 2,
 			bgm = "theme-tulipa",
@@ -33,27 +33,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_yujin_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_yujin_1",
 			say = "After the party, Memphis and I were curious about the Tulipans' dam defense system, so went to the nearest one to have a look.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yujin_1",
 			hidePaintObj = true,
 			say = "Thanks to my status and position, we made it there without much hassle.",
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yujin_1",
 			hidePaintObj = true,
 			say = "After a short while, we were strolling on the embankment, made of concrete and rebar and covered with steel armor.",
@@ -85,28 +85,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_yujin_1",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In terms of structural strength, it looks on par with our Panama Canal fortifications.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -166,13 +166,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_yujin_1",
 			hidePaintObj = true,
+			soundeffect = "event:/ui/didi",
 			nameColor = "#A9F548FF",
 			say = "BEEP BEEP!",
-			soundeffect = "event:/ui/didi",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -192,28 +192,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_port_chongdong",
+			bgm = "story-startravel",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The light fades, and the familiar sight of the night sky unfolds before me.",
-			bgm = "story-startravel",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -263,10 +263,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Don't worry. I made it so the time flows at a ratio of 360:1 this time, so this won't take more than a few seconds.",
 			typewriter = {
 				speed = 0.05,
@@ -290,10 +290,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "No, there's just something I wanted you to know about your next move.",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Yes. How much did they tell you in your briefing?",
 			typewriter = {
 				speed = 0.05,
@@ -396,10 +396,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "That's not an FOB. It's a weapons test site previously overseen by Omitter. It was used to develop and test all kinds of new weaponry.",
 			typewriter = {
 				speed = 0.05,
@@ -410,10 +410,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "The defense system works like normal, and the test programs inside are still running, despite the detonation of her mainframe.",
 			typewriter = {
 				speed = 0.05,
@@ -463,10 +463,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I got the data on their new weapons from Observer. I'll send it to you later.",
 			typewriter = {
 				speed = 0.05,
@@ -477,10 +477,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You'll need much more than two Tulipan shipgirls to deal with that place. It's really lucky that the Northern Parliament sent those reinforcements.",
 			typewriter = {
 				speed = 0.05,
@@ -517,10 +517,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "No need to thank me.",
 			typewriter = {
 				speed = 0.05,
@@ -543,12 +543,12 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_yujin_1",
 			dir = 1,
 			actorScale = 1.5,
 			bgm = "theme-tulipa",
 			actor = 102160,
 			nameColor = "#A9F548FF",
+			bgName = "bg_yujin_1",
 			hidePaintObj = true,
 			say = "Hmh...",
 			actorPosition = {
@@ -560,17 +560,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -597,8 +597,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yujin_1",
 			hidePaintObj = true,
 			say = "When I can see again, my vision is filled with Memphis' face.",
@@ -611,10 +611,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You blanked out for no reason for a minute there, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -651,10 +651,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It was her again, wasn't it? Helena META.",
 			typewriter = {
 				speed = 0.05,
@@ -662,8 +662,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -675,10 +675,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Gosh, does she even know how dangerous it is for her to do this?!",
 			typewriter = {
 				speed = 0.05,
@@ -689,10 +689,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What if she did it while you were driving, huh? Or in the middle of crossing a road?!",
 			typewriter = {
 				speed = 0.05,
@@ -716,10 +716,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's hope she never misjudges her timing, then.",
 			typewriter = {
 				speed = 0.05,
@@ -756,10 +756,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Shh. Wait. Someone's coming.",
 			typewriter = {
 				speed = 0.05,
@@ -767,29 +767,29 @@ return {
 			}
 		},
 		{
-			actor = 1102010,
-			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 1102010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Commander? Memphis?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -800,10 +800,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I wasn't expecting to come across you here. Are you out on a walk as well?",
 			typewriter = {
 				speed = 0.05,
@@ -827,10 +827,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Uhh, well... My communicator did receive a message, but as soon as I picked it up, it stopped working...",
 			typewriter = {
 				speed = 0.05,
@@ -841,10 +841,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And then... smoke started coming out of it...",
 			typewriter = {
 				speed = 0.05,
@@ -855,10 +855,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So Evertsen brought in the technical team to assist...",
 			typewriter = {
 				speed = 0.05,
@@ -908,10 +908,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...You see right through me, Commander. Yes, you're correct.",
 			typewriter = {
 				speed = 0.05,
@@ -922,10 +922,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I have done lots of training and I have the essentials of combat carved into my memory, but even so...",
 			typewriter = {
 				speed = 0.05,
@@ -936,10 +936,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This will be my first real battle as a representative of my country, and I feel so nervous about being the flagship...",
 			typewriter = {
 				speed = 0.05,
@@ -989,10 +989,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, one more thing! My favorite park lies just at the end of this embankment. Would you like to come see it with me?",
 			typewriter = {
 				speed = 0.05,
@@ -1029,10 +1029,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In two days, then! Why don't we walk back to the base together?",
 			typewriter = {
 				speed = 0.05,
@@ -1043,10 +1043,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Right. Let's head back.",
 			typewriter = {
 				speed = 0.05,

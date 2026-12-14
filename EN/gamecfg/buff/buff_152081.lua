@@ -7,8 +7,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.01
+				number = 0.01,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -92,14 +92,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 152081,
 	picture = "",
 	desc = "",
 	stack = 10,
-	id = 152081,
+	color = "red",
 	icon = 152081,
 	last_effect = ""
 }

@@ -6,8 +6,8 @@ RaycastBits = {
 	Collider = 1,
 	Point = 4,
 	Transform = 16,
-	Normal = 2,
-	Rigidbody = 8
+	Rigidbody = 8,
+	Normal = 2
 }
 
 local var_0_2 = RaycastBits

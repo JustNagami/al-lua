@@ -1,10 +1,10 @@
 local var_0_0 = class("WSMapArtifact", import("...BaseEntity"))
 
 var_0_0.Fields = {
-	request = "table",
-	prefab = "string",
-	transform = "userdata",
 	theme = "table",
+	prefab = "string",
+	request = "table",
+	transform = "userdata",
 	attachment = "table",
 	moduleTF = "userdata",
 	item_info = "table"

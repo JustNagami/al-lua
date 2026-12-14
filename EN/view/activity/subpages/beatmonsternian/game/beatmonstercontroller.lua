@@ -187,8 +187,8 @@ function var_0_0.ReStartGame(arg_22_0)
 	arg_22_0.isFake = true
 
 	arg_22_0:NetData({
-		hp = 10,
 		leftCount = 10,
+		hp = 10,
 		maxHp = 10,
 		storys = {}
 	})

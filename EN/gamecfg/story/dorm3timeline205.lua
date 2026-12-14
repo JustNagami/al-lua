@@ -1,18 +1,18 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3TIMELINE205",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3TIMELINE205",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			bgm = "story-room-sirius",
 			stopbgm = true,
+			bgm = "story-room-sirius",
 			dispatcher = {
 				nextOne = true,
 				name = STORY_EVENT.TEST,
@@ -23,8 +23,8 @@ return {
 							name = "FFliwu_anmo",
 							time = 0,
 							type = "timeline",
-							skip = false,
 							scene = "map_bathroom_01",
+							skip = false,
 							options = {
 								{
 									{

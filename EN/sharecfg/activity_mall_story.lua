@@ -48,12 +48,12 @@ pg.base.activity_mall_story = {}
 
 ;(function()
 	pg.base.activity_mall_story[101] = {
-		lua = "",
+		desc = "A natural beach resort with long beaches filled with abundant sunshine. The perfect place to enjoy the summer waves.",
 		name = "Golden Coast",
 		type = 1,
 		id = 101,
 		icon = "huangjinhaian",
-		desc = "A natural beach resort with long beaches filled with abundant sunshine. The perfect place to enjoy the summer waves.",
+		lua = "",
 		posion = {
 			653,
 			-269,
@@ -61,12 +61,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[102] = {
-		lua = "",
+		desc = "A vital hub for maritime traffic, where various ships come and go, and luxury goods gather",
 		name = "Docks",
 		type = 1,
 		id = 102,
 		icon = "gangkou",
-		desc = "A vital hub for maritime traffic, where various ships come and go, and luxury goods gather",
+		lua = "",
 		posion = {
 			1019,
 			168,
@@ -74,12 +74,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[103] = {
-		lua = "",
+		desc = "A seaside promenade designed to resemble a ship's anchor. It invokes the feeling of walking through the ebb and flow of the tide.",
 		name = "Artificial Islands",
 		type = 1,
 		id = 103,
 		icon = "rengongqundao",
-		desc = "A seaside promenade designed to resemble a ship's anchor. It invokes the feeling of walking through the ebb and flow of the tide.",
+		lua = "",
 		posion = {
 			1005,
 			-78,
@@ -87,12 +87,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[104] = {
-		lua = "",
+		desc = "This luxurious hotel boasts a distinctive, eye-catching exterior. Its rooftop hotel is extremely popular with tourists.",
 		name = "Dome Hotel",
 		type = 1,
 		id = 104,
 		icon = "qiongdingjiudian",
-		desc = "This luxurious hotel boasts a distinctive, eye-catching exterior. Its rooftop hotel is extremely popular with tourists.",
+		lua = "",
 		posion = {
 			-341,
 			-20,
@@ -100,12 +100,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[105] = {
-		lua = "",
+		desc = "A landmark crafted in a most tasteful manner. A top-class commercial complex located in the heart of Luxury Bay.",
 		name = "Tower of Luxury",
 		type = 1,
 		id = 105,
 		icon = "fujindasha",
-		desc = "A landmark crafted in a most tasteful manner. A top-class commercial complex located in the heart of Luxury Bay.",
+		lua = "",
 		posion = {
 			-40,
 			62,
@@ -113,12 +113,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[106] = {
-		lua = "",
+		desc = "A glamorous space perfect for large-scale events. It exudes an opulent, fantastical manner.",
 		name = "Banquet Hall",
 		type = 1,
 		id = 106,
 		icon = "tianfangyanhuiting",
-		desc = "A glamorous space perfect for large-scale events. It exudes an opulent, fantastical manner.",
+		lua = "",
 		posion = {
 			155,
 			35,
@@ -126,12 +126,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[107] = {
-		lua = "",
+		desc = "A hotel overlooking the seafront. The perfect starting point for your relaxation and adventures.",
 		name = "Sea Breeze Hotel",
 		type = 1,
 		id = 107,
 		icon = "haifengjiudian",
-		desc = "A hotel overlooking the seafront. The perfect starting point for your relaxation and adventures.",
+		lua = "",
 		posion = {
 			172,
 			-331,
@@ -139,12 +139,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[108] = {
-		lua = "",
+		desc = "A science and technology expo hall that blurs the boundary between fantasy and reality. It offers wondrous experiences that transcend definitions of real versus virtual.",
 		name = "Expo Hall",
 		type = 1,
 		id = 108,
 		icon = "kejiguan",
-		desc = "A science and technology expo hall that blurs the boundary between fantasy and reality. It offers wondrous experiences that transcend definitions of real versus virtual.",
+		lua = "",
 		posion = {
 			-252,
 			-242,
@@ -152,12 +152,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[109] = {
-		lua = "",
+		desc = "A dreamland-themed amusement park filled with cheers and excitement. A place where you can immerse yourself in pure fun.",
 		name = "Amusement Park",
 		type = 1,
 		id = 109,
 		icon = "youleyuan",
-		desc = "A dreamland-themed amusement park filled with cheers and excitement. A place where you can immerse yourself in pure fun.",
+		lua = "",
 		posion = {
 			-546,
 			-224,
@@ -165,12 +165,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[110] = {
-		lua = "",
+		desc = "A spice market filled with rich aromas. A vibrant market offering spices from every corner of the world.",
 		name = "Spice Market",
 		type = 1,
 		id = 110,
 		icon = "xiangliaoshichang",
-		desc = "A spice market filled with rich aromas. A vibrant market offering spices from every corner of the world.",
+		lua = "",
 		posion = {
 			-700,
 			476,
@@ -178,12 +178,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[111] = {
-		lua = "",
+		desc = "A bustling tourist district filled with stores. You can find everything from exquisite handicrafts to local delicacies.",
 		name = "Tourist District",
 		type = 1,
 		id = 111,
 		icon = "fengqingjie",
-		desc = "A bustling tourist district filled with stores. You can find everything from exquisite handicrafts to local delicacies.",
+		lua = "",
 		posion = {
 			-478,
 			408,
@@ -191,12 +191,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[112] = {
-		lua = "",
+		desc = "A huge aquarium where you can observe a wide variety of sea life up-close.",
 		name = "Aquarium",
 		type = 1,
 		id = 112,
 		icon = "shuizuguan",
-		desc = "A huge aquarium where you can observe a wide variety of sea life up-close.",
+		lua = "",
 		posion = {
 			-680,
 			254,
@@ -204,12 +204,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[113] = {
-		lua = "",
+		desc = "A vast desert area, well-suited for desert tours and experiential camping trips.",
 		name = "Shallow Sand Area",
 		type = 1,
 		id = 113,
 		icon = "qiansha",
-		desc = "A vast desert area, well-suited for desert tours and experiential camping trips.",
+		lua = "",
 		posion = {
 			140,
 			531,
@@ -217,12 +217,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[114] = {
-		lua = "",
+		desc = "Symmetrical flowerbeds surrounding a central gazebo, creating a vibrant scenery filled the aroma of flowers.",
 		name = "Garden of Miracles",
 		type = 1,
 		id = 114,
 		icon = "qijihuayuan",
-		desc = "Symmetrical flowerbeds surrounding a central gazebo, creating a vibrant scenery filled the aroma of flowers.",
+		lua = "",
 		posion = {
 			-164,
 			401,
@@ -230,12 +230,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[115] = {
-		lua = "",
+		desc = "A secluded waterway nestled between the city and the desert. Its tranquil waters are a symbol of wealth, each inch of greenery representing the prosperity of Luxury Bay.",
 		name = "Artificial Lake",
 		type = 1,
 		id = 115,
 		icon = "rengonghu",
-		desc = "A secluded waterway nestled between the city and the desert. Its tranquil waters are a symbol of wealth, each inch of greenery representing the prosperity of Luxury Bay.",
+		lua = "",
 		posion = {
 			472,
 			517,
@@ -243,12 +243,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[201] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN1",
+		desc = "Time to Wake Up, Commander ",
 		name = "Time to Wake Up, Commander",
 		type = 2,
 		id = 201,
 		icon = "icon_1",
-		desc = "Time to Wake Up, Commander ",
+		lua = "SHEHUAXIANGMENGFUJINWAN1",
 		posion = {
 			327,
 			198,
@@ -256,12 +256,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[202] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN19",
+		desc = "The Missing Jewel That Shows Itself ",
 		name = "The Missing Jewel That Shows Itself",
 		type = 2,
 		id = 202,
 		icon = "icon_1",
-		desc = "The Missing Jewel That Shows Itself ",
+		lua = "SHEHUAXIANGMENGFUJINWAN19",
 		posion = {
 			-341,
 			-20,
@@ -269,12 +269,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[203] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN20",
+		desc = "Where the Seagulls Go ",
 		name = "Where the Seagulls Go",
 		type = 2,
 		id = 203,
 		icon = "icon_1",
-		desc = "Where the Seagulls Go ",
+		lua = "SHEHUAXIANGMENGFUJINWAN20",
 		posion = {
 			1019,
 			168,
@@ -282,12 +282,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[204] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN21",
+		desc = "Rooftop \"Pirates\" ",
 		name = "Rooftop \"Pirates\"",
 		type = 2,
 		id = 204,
 		icon = "icon_1",
-		desc = "Rooftop \"Pirates\" ",
+		lua = "SHEHUAXIANGMENGFUJINWAN21",
 		posion = {
 			172,
 			-331,
@@ -295,12 +295,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[205] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN22",
+		desc = "Wish Upon the Lamp ",
 		name = "Wish Upon the Lamp",
 		type = 2,
 		id = 205,
 		icon = "icon_1",
-		desc = "Wish Upon the Lamp ",
+		lua = "SHEHUAXIANGMENGFUJINWAN22",
 		posion = {
 			-478,
 			408,
@@ -308,12 +308,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[206] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN23",
+		desc = "Magical(?) Garden Banquet ",
 		name = "Magical(?) Garden Banquet",
 		type = 2,
 		id = 206,
 		icon = "icon_1",
-		desc = "Magical(?) Garden Banquet ",
+		lua = "SHEHUAXIANGMENGFUJINWAN23",
 		posion = {
 			140,
 			531,
@@ -321,12 +321,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[207] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN24",
+		desc = "The Light of a Miracle ",
 		name = "The Light of a Miracle",
 		type = 2,
 		id = 207,
 		icon = "icon_1",
-		desc = "The Light of a Miracle ",
+		lua = "SHEHUAXIANGMENGFUJINWAN24",
 		posion = {
 			-164,
 			401,
@@ -334,12 +334,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[208] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN2",
+		desc = "A Gift Dedicated to You ",
 		name = "A Gift Dedicated to You",
 		type = 2,
 		id = 208,
 		icon = "icon_1",
-		desc = "A Gift Dedicated to You ",
+		lua = "SHEHUAXIANGMENGFUJINWAN2",
 		posion = {
 			653,
 			-269,
@@ -347,12 +347,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[301] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN13",
+		desc = "",
 		name = "An Eventful Game of Tag",
 		type = 3,
 		id = 301,
 		icon = "gangkou",
-		desc = "",
+		lua = "SHEHUAXIANGMENGFUJINWAN13",
 		posion = {
 			1019,
 			168,
@@ -360,12 +360,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[302] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN14",
+		desc = "",
 		name = "The Sand Sculpting Tournament Begins!",
 		type = 3,
 		id = 302,
 		icon = "rengongqundao",
-		desc = "",
+		lua = "SHEHUAXIANGMENGFUJINWAN14",
 		posion = {
 			1005,
 			-78,
@@ -373,12 +373,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[303] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN15",
+		desc = "",
 		name = "Who Will You Pick?",
 		type = 3,
 		id = 303,
 		icon = "youleyuan",
-		desc = "",
+		lua = "SHEHUAXIANGMENGFUJINWAN15",
 		posion = {
 			-546,
 			-224,
@@ -386,12 +386,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[304] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN16",
+		desc = "",
 		name = "Special Filming Plan",
 		type = 3,
 		id = 304,
 		icon = "xiangliaoshichang",
-		desc = "",
+		lua = "SHEHUAXIANGMENGFUJINWAN16",
 		posion = {
 			-700,
 			476,
@@ -399,12 +399,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[305] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN17",
+		desc = "",
 		name = "Shrouded in Steam",
 		type = 3,
 		id = 305,
 		icon = "fengqingjie",
-		desc = "",
+		lua = "SHEHUAXIANGMENGFUJINWAN17",
 		posion = {
 			-478,
 			408,
@@ -412,12 +412,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[306] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN18",
+		desc = "",
 		name = "Cross Country Race",
 		type = 3,
 		id = 306,
 		icon = "qiansha",
-		desc = "",
+		lua = "SHEHUAXIANGMENGFUJINWAN18",
 		posion = {
 			140,
 			531,
@@ -425,12 +425,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[401] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN3",
+		desc = "1",
 		name = "Shimmering Splashes Above the Clouds",
 		type = 4,
 		id = 401,
 		icon = "yanusi",
-		desc = "1",
+		lua = "SHEHUAXIANGMENGFUJINWAN3",
 		posion = {
 			960,
 			540,
@@ -438,12 +438,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[402] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN4",
+		desc = "2",
 		name = "Mingling Heartbeats",
 		type = 4,
 		id = 402,
 		icon = "mojiaduoer",
-		desc = "2",
+		lua = "SHEHUAXIANGMENGFUJINWAN4",
 		posion = {
 			960,
 			540,
@@ -451,12 +451,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[403] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN5",
+		desc = "3",
 		name = "Honeyed Afterglow",
 		type = 4,
 		id = 403,
 		icon = "luyijiushi",
-		desc = "3",
+		lua = "SHEHUAXIANGMENGFUJINWAN5",
 		posion = {
 			960,
 			540,
@@ -464,12 +464,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[404] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN6",
+		desc = "4",
 		name = "Hearts Behind the Water Curtain",
 		type = 4,
 		id = 404,
 		icon = "u2501",
-		desc = "4",
+		lua = "SHEHUAXIANGMENGFUJINWAN6",
 		posion = {
 			960,
 			540,
@@ -477,12 +477,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[405] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN7",
+		desc = "5",
 		name = "Waterside Canzone",
 		type = 4,
 		id = 405,
 		icon = "aimudeng",
-		desc = "5",
+		lua = "SHEHUAXIANGMENGFUJINWAN7",
 		posion = {
 			960,
 			540,
@@ -490,12 +490,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[406] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN8",
+		desc = "6",
 		name = "Rapture Beneath the Blood Moon",
 		type = 4,
 		id = 406,
 		icon = "gezi",
-		desc = "6",
+		lua = "SHEHUAXIANGMENGFUJINWAN8",
 		posion = {
 			960,
 			540,
@@ -503,12 +503,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[407] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN9",
+		desc = "7",
 		name = "The Mermaid of the Emerald Sea",
 		type = 4,
 		id = 407,
 		icon = "tianchengcv",
-		desc = "7",
+		lua = "SHEHUAXIANGMENGFUJINWAN9",
 		posion = {
 			960,
 			540,
@@ -516,12 +516,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[408] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN10",
+		desc = "8",
 		name = "The Genie's Game",
 		type = 4,
 		id = 408,
 		icon = "moliciqinwang",
-		desc = "8",
+		lua = "SHEHUAXIANGMENGFUJINWAN10",
 		posion = {
 			960,
 			540,
@@ -529,12 +529,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[409] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN11",
+		desc = "9",
 		name = "Night Rendezvous With the Unhulde",
 		type = 4,
 		id = 409,
 		icon = "aogusite",
-		desc = "9",
+		lua = "SHEHUAXIANGMENGFUJINWAN11",
 		posion = {
 			960,
 			540,
@@ -542,12 +542,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[410] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN12",
+		desc = "10",
 		name = "Dancing Diver",
 		type = 4,
 		id = 410,
 		icon = "z15",
-		desc = "10",
+		lua = "SHEHUAXIANGMENGFUJINWAN12",
 		posion = {
 			960,
 			540,

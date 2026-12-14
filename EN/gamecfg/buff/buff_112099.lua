@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0.9,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "标记",
 	stack = 1,
@@ -28,8 +28,8 @@ return {
 				minTargetNumber = 1,
 				armor_type = 1,
 				quota = 1,
-				skill_id = 112099,
 				target = "TargetSelf",
+				skill_id = 112099,
 				check_target = {
 					"TargetSelf",
 					"TargetShipArmor"
@@ -45,8 +45,8 @@ return {
 				minTargetNumber = 1,
 				armor_type = 2,
 				quota = 1,
-				skill_id = 112098,
 				target = "TargetSelf",
+				skill_id = 112098,
 				check_target = {
 					"TargetSelf",
 					"TargetShipArmor"
@@ -62,8 +62,8 @@ return {
 				minTargetNumber = 1,
 				armor_type = 3,
 				quota = 1,
-				skill_id = 112098,
 				target = "TargetSelf",
+				skill_id = 112098,
 				check_target = {
 					"TargetSelf",
 					"TargetShipArmor"

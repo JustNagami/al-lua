@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_571",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "The night wore on, and the girl pushed open the door to the holiday house.",
+			bgName = "star_level_bg_571",
 			bgm = "main-christmas",
+			say = "The night wore on, and the girl pushed open the door to the holiday house.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -79,10 +79,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_571",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Me and Lex are the hosts tonight, so you two just be good guests and wait for the feast to be ready!",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_571",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, if you insist!",
 			typewriter = {
 				speed = 0.05,
@@ -117,29 +117,29 @@ return {
 			}
 		},
 		{
-			actor = 103160,
-			side = 2,
 			bgName = "star_level_bg_571",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 103160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ah, St. Louis and Helena. Good of you to show.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -150,10 +150,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_571",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So, now that you've experienced regional teleporter tech for yourselves, what do you think?",
 			typewriter = {
 				speed = 0.05,
@@ -177,10 +177,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_571",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Once the technology spreads around the world, we'll be able to send materials and reinforcements to the battlefield in an instant. Our efficiency will shoot right up.",
 			typewriter = {
 				speed = 0.05,
@@ -204,10 +204,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_571",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Personally, though, I think Project Undercurrent also has a lot of merit.",
 			typewriter = {
 				speed = 0.05,
@@ -218,10 +218,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_571",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Making underground rivers that connect major cities with suburban facilities will drastically cut the cost of regular logistics while also serving as an alternate route in the event that the regional transmitters break down.",
 			typewriter = {
 				speed = 0.05,
@@ -232,10 +232,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_571",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(...Why'd she bring up Project Undercurrent all of a sudden?)",
 			typewriter = {
 				speed = 0.05,
@@ -246,10 +246,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_571",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(I'm getting that feeling again... Something is wrong here!)",
 			typewriter = {
 				speed = 0.05,
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_571",
 			hidePaintObj = true,
 			say = "The girl adeptly focused her attention, and gazed toward the kitchen.",
@@ -268,8 +268,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_571",
 			hidePaintObj = true,
 			say = "There, three figures appeared in front of the counter.",
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_571",
 			hidePaintObj = true,
 			say = "Lexington had stopped what she was doing at some point, and stood there, waiting for an answer with a smile.",
@@ -397,10 +397,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_571",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I would love to try one of them. It's just that there are so many of us here tonight, and, well...",
 			typewriter = {
 				speed = 0.05,
@@ -424,10 +424,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_571",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yippee!",
 			typewriter = {
 				speed = 0.05,
@@ -451,10 +451,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_571",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why not the people seated closest? Me and Sara still have things to do in the kitchen, so you can save us for last.",
 			typewriter = {
 				speed = 0.05,
@@ -501,9 +501,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_571",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After a while, a sparkling, blue cocktail appeared on the counter.",
 			typewriter = {
@@ -519,17 +519,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_571",
 			hidePaintObj = true,
 			say = "Lexington smiled, and gestured at the girl to taste it.",
@@ -548,8 +548,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_571",
 			hidePaintObj = true,
 			say = "At the same time, the person beside her who had made the cocktail had vanished again.",
@@ -562,10 +562,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_571",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Blue Sea Mystery...",
 			typewriter = {
 				speed = 0.05,
@@ -589,10 +589,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_571",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The... Com...mander?",
 			typewriter = {
 				speed = 0.05,

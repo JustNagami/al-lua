@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			bgm = "doa_story3",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -34,8 +34,8 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_502",
 			dir = 1,
+			bgName = "star_level_bg_502",
 			bgm = "doa_story1",
 			actor = 10600150,
 			nameColor = "#A9F548FF",
@@ -46,9 +46,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -76,10 +76,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Which means making even more wonderful memories, of course.",
 			typewriter = {
 				speed = 0.05,
@@ -90,10 +90,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Dressing up for matches is sure to lift our spirits, too!",
 			typewriter = {
 				speed = 0.05,
@@ -104,10 +104,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Trendy clothes, huh? Dunkerque and Howe, what do you two think?",
 			typewriter = {
 				speed = 0.05,
@@ -144,10 +144,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... We'd best get the Venuses acquainted with how fashion works here at port first.",
 			typewriter = {
 				speed = 0.05,
@@ -171,10 +171,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh?! Here I thought we were just gonna dress up to match the trends. Now we're having a whole fashion show?",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hehe, what an intriguing development.",
 			typewriter = {
 				speed = 0.05,
@@ -212,10 +212,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then I say we go big or go home. Isn't that right, everyone?",
 			typewriter = {
 				speed = 0.05,
@@ -223,28 +223,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_115",
+			bgm = "doa_minigame",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "At night, I'm invited to the holiday mansion.",
-			bgm = "doa_minigame",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -255,10 +255,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, over here! The fashion show's about to begin!",
 			typewriter = {
 				speed = 0.05,
@@ -266,29 +266,29 @@ return {
 			}
 		},
 		{
-			actor = 102161,
-			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 102161,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "When it comes to beaches and holidays, what comes to mind? That's right – swimsuits!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -335,29 +335,29 @@ return {
 			}
 		},
 		{
-			actor = 102161,
-			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 102161,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Next, the spirit of a bygone time...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -417,29 +417,29 @@ return {
 			}
 		},
 		{
-			actor = 102161,
-			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 102161,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now, feel the festive mood!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -525,29 +525,29 @@ return {
 			}
 		},
 		{
-			actor = 102161,
-			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 102161,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And a dash of campus life!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -607,29 +607,29 @@ return {
 			}
 		},
 		{
-			actor = 102161,
-			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 102161,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Speaking of sleep...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -676,29 +676,29 @@ return {
 			}
 		},
 		{
-			actor = 102161,
-			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 102161,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahem... How about we kick it up a notch with some speed and excitement?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -745,29 +745,29 @@ return {
 			}
 		},
 		{
-			actor = 102161,
-			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 102161,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And next up...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -775,27 +775,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_115",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_115",
 			say = "The moonlit mansion is filled with a dazzling array of beautiful costumes.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -806,10 +806,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wooow! Everyone looks so pretty!",
 			typewriter = {
 				speed = 0.05,
@@ -820,10 +820,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There's a certain spice that comes with nighttime events like these.",
 			typewriter = {
 				speed = 0.05,

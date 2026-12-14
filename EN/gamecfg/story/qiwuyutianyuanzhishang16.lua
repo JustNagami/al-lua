@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_amahara_4",
+			bgm = "story-amahara-stage1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Bathed in golden light, Amahara Castle appeared unscathed.",
-			bgm = "story-amahara-stage1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			hidePaintObj = true,
 			say = "However, two people who ought to be there were missing.",
@@ -54,10 +54,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Asama, Unzen... Where are Helena and the Commander?",
 			typewriter = {
 				speed = 0.05,
@@ -68,10 +68,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I blinked for but a moment, and now they've vanished.",
 			typewriter = {
 				speed = 0.05,
@@ -105,13 +105,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
-			bgm = "battle-boss-ucnf",
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "battle-boss-ucnf",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			hidePaintObj = true,
 			say = "A blue torrent tore the golden sky apart, immediately followed by protective magic circles manifesting one after the next.",
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			hidePaintObj = true,
 			say = "One moment later, all sorts of floating battleships appeared in the sky above Amahara Castle.",
@@ -198,8 +198,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			hidePaintObj = true,
 			say = "Another blue torrent appeared and reduced several floating islands to rubble before barely being blocked by several swords made of purple light.",
@@ -379,8 +379,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			say = "Helena META points to the golden cloud hovering in the sky.",
 			typewriter = {
@@ -414,8 +414,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			say = "An array of gorgeous picture scrolls hung in the sky.",
 			typewriter = {
@@ -681,8 +681,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			say = "Blue rain began to pour over Amahara.",
 			typewriter = {
@@ -691,8 +691,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_2",
 			say = "And the darkness reappeared.",
 			typewriter = {
@@ -700,17 +700,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_villaisland_cg1",
+			bgm = "story-villaisland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I walk over to the newly built outdoor tennis court and find that there's a fierce match going on.",
-			bgm = "story-villaisland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Marco Polo",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Baltimore",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			say = "Baltimore says nothing as she smacks the ball with all her might, scoring another point in the blink of an eye.",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Marco Polo",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Clemenceau",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Marco Polo",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Clemenceau",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Marco Polo",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Marco Polo",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			say = "With Clemenceau now on the court, Bremerton, playing alongside Baltimore, starts actively jostling for position. She and Clemenceau then exchange the ball back and forth.",
@@ -167,27 +167,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_518",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_518",
 			say = "The set ends, and all four players take a seat beside me to catch their breaths.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -211,10 +211,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee. Indeed it isn't. How perceptive of you.",
 			typewriter = {
 				speed = 0.05,
@@ -225,10 +225,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There can be only one winner in this match – whoever scores the most points.",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You need to be vigilant of your opponent's offense as well as keep track of your partner's score. Despite there being teams, there are no allies in this game. Fascinating, wouldn't you agree?",
 			typewriter = {
 				speed = 0.05,
@@ -279,10 +279,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, Commander, now that you're here to spectate...",
 			typewriter = {
 				speed = 0.05,
@@ -293,10 +293,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Could I perhaps ask you to give a small reward to whoever wins this?",
 			typewriter = {
 				speed = 0.05,
@@ -320,10 +320,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee. I'd argue you're the most important factor in all of this, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -344,27 +344,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_518",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_518",
 			say = "As the second set went on, Marco Polo gradually got into a rhythm, taking advantage of the other three's waning energy to score several points.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -372,8 +372,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "In spite of this, Baltimore maintained her score lead from the first set. The match ended with no one surpassing her in points.",
@@ -412,10 +412,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Our opponents were far more skilled than I'd anticipated... Heh, a small error in judgment can indeed lead to the collapse of all your plans.",
 			typewriter = {
 				speed = 0.05,
@@ -435,8 +435,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "In contrast to the frustrated gazes of the defeated, Baltimore's victorious eyes are all but glued to me.",
@@ -449,10 +449,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Seems I won.",
 			typewriter = {
 				speed = 0.05,
@@ -463,10 +463,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Reckon I could ask for that \"small reward\" now?",
 			typewriter = {
 				speed = 0.05,
@@ -487,10 +487,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whew. This match went by so fast, I was just hitting my stride.",
 			typewriter = {
 				speed = 0.05,
@@ -501,10 +501,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Come play another game with me, Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -525,8 +525,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "And so, a relentless match spanning hundreds of rallies unfolded between us.",
@@ -536,8 +536,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "Okay, obviously not hundreds, but enough to satisfy her... I think.",

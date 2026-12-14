@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-shallowoftheworld",
+			soundeffect = "event:/ui/dalei",
 			side = 2,
 			bgName = "star_level_bg_589",
+			bgm = "theme-shallowoftheworld",
 			nameColor = "#A9F548FF",
 			shakeTime = 2,
 			say = "RUMBLE...",
-			soundeffect = "event:/ui/dalei",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -34,8 +34,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 900352,
 			dir = 1,
+			actor = 900352,
 			nameColor = "#FFC960",
 			say = "Dieu et mon droit.",
 			typewriter = {
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "The Queen's Light rode high in the sky, leaving a golden trail like a shooting star. It carved a thin, yet clear boundary between the battling white and black.",
 			typewriter = {
@@ -100,8 +100,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 900352,
 			dir = 1,
+			actor = 900352,
 			nameColor = "#FFC960",
 			say = "Honi soit qui mal y pense.",
 			typewriter = {
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "Golden light radiated from the train, dispelling the darkness and transforming it into crimson-armored giants.",
 			typewriter = {
@@ -126,8 +126,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 2.8,
 					name = "youlin_ylsb",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -144,8 +144,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "youlin_ylsb",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -162,8 +162,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "youlin_ylsb",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -180,8 +180,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "youlin_ylsb",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -198,8 +198,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "youlin_ylsb",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1

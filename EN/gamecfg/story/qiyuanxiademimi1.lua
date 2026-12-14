@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_190",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The resort villa, surrounded by trees. Fresh air and the smell of flowers fill the room. It feels quite different to staying by the beach.",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "As soon as that thought pops into my mind, there's a knock on the door.",
@@ -76,10 +76,10 @@ return {
 			portrait = 301290,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
+			actorName = "Shimakaze",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Shimakaze",
+			hidePaintObj = true,
 			say = "Commander! A letter addressed to you has arrived! I implore you to read it!",
 			typewriter = {
 				speed = 0.05,
@@ -90,10 +90,10 @@ return {
 			portrait = 301290,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
+			actorName = "Shimakaze",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Shimakaze",
+			hidePaintObj = true,
 			say = "I'll be off now! I have other parcels that simply must be delivered!",
 			typewriter = {
 				speed = 0.05,
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "Like an island breeze, Shimakaze blows off.",
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "The moment I say that, a strange light begins to envelop the room.",
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "Something dawns on me in that very moment.",
@@ -303,8 +303,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "The fact that the guidebook doesn't list a starting time for this event.",
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,
@@ -329,17 +329,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

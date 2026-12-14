@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuaihuilang_2",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			bgm = "story-fogsea-light",
 			say = "KABOOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -78,11 +78,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_2",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "Hah! It seems even an echo of the deep poses little threat.",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_2",
 			say = "Ganj-i-Sawai led the fleet toward the observatory like an unstoppable force.",
 			typewriter = {
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_2",
 			say = "The two Lord-class serpents were annihilated in one salvo. Neither the spatial camouflage along the way nor the ambushes hidden within could slow her.",
 			typewriter = {
@@ -112,8 +112,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_3",
 			say = "KABOOOOM!",
 			typewriter = {
@@ -121,17 +121,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_3",
 			say = "The last camouflage shatters like glass, giving us a full view of the observatory.",
 			typewriter = {
@@ -149,11 +149,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_3",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "Finally, we've made it... to Stellapolis's observatory at the end of the fogbound sea.",
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_3",
 			say = "Faced with inevitable defeat, Ormrinn Langi dives into the water without hesitation, rams through the barrier sealing the trenches below, and disappears into the abyss.",
 			typewriter = {
@@ -297,11 +297,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_3",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "That's right. The observatory and the inversion of the stars remain issues.",
@@ -311,11 +311,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_3",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "The personnel stationed here have yet to come out... I hope we aren't too late.",
@@ -325,11 +325,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_3",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "Let us disembark now.",

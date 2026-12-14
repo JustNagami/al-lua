@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_178",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It's the next morning. I received a message from Hornet to come meet her at the plaza.",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,10 +49,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm guessing you must've overslept because your bed was too comfy.",
 			typewriter = {
 				speed = 0.05,
@@ -76,10 +76,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Anyway, let's move on!",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Equipment\"... You mean pans and shovels? I asked Essex about this just yesterday.",
 			typewriter = {
 				speed = 0.05,
@@ -117,10 +117,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Those are the go-to, but that's not all we have. Indiana wanted to make it a little more fun.",
 			typewriter = {
 				speed = 0.05,
@@ -141,13 +141,13 @@ return {
 			}
 		},
 		{
-			actor = 504010,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_178",
-			actorName = "Huan Ch'ang & Kawakaze",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 504010,
+			actorName = "Huan Ch'ang & Kawakaze",
 			hidePaintObj = true,
 			say = "Magnets?!",
 			typewriter = {
@@ -169,10 +169,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah, it's called magnet fishing. Instead of a hook and fishing line, you use a nylon rope and a powerful magnet to pull up metallic stuff from the riverbed.",
 			typewriter = {
 				speed = 0.05,
@@ -247,10 +247,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 504010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It is. At least I won't be going home empty-handed this way.",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Once everyone's geared up, Bell and I will take you to the river.",
 			typewriter = {
 				speed = 0.05,
@@ -307,8 +307,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "I take the equipment and follow the guides to a river not far from the resort town.",
@@ -344,28 +344,28 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_500",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Y'know, it kind of dawned on me that scrounging for crumbs of metal isn't the most exciting thing...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -401,10 +401,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In that case, why don't we make the act of looking for gold more interesting?",
 			typewriter = {
 				speed = 0.05,
@@ -415,10 +415,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "For instance, by letting everyone use whatever they have at hand to modify their tools. Within the spirit of gold-hunting, of course.",
 			typewriter = {
 				speed = 0.05,
@@ -466,10 +466,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "On it!",
 			typewriter = {
 				speed = 0.05,
@@ -477,29 +477,29 @@ return {
 			}
 		},
 		{
-			actor = 303030,
-			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 303030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Testing, testing... Alright, our first-ever Wild West Gold-Hunting Competition is well underway!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -664,10 +664,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Uh, I just threw it in a random spot...",
 			typewriter = {
 				speed = 0.05,
@@ -678,10 +678,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103240,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey, over-the-top enthusiasm and exaggerations are the best part about live commentaries. Better get used to it!",
 			typewriter = {
 				speed = 0.05,
@@ -702,8 +702,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "Aoba and Alfredo run back and forth along the river, delivering commentary as they go.",
@@ -725,8 +725,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "I think idly to myself as I continue searching for valuables in the river.",
@@ -739,10 +739,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Cut it out already! I'm only here to watch, not take part!",
 			typewriter = {
 				speed = 0.05,
@@ -753,10 +753,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Really? You seemed so excited about it earlier.",
 			typewriter = {
 				speed = 0.05,
@@ -767,10 +767,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And look, you've even got the equipment. I think you actually DO want to join in on the fund.",
 			typewriter = {
 				speed = 0.05,
@@ -781,10 +781,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "La la la, I can't hear you! I just happened to grab this stuff without any thought!",
 			typewriter = {
 				speed = 0.05,
@@ -795,10 +795,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I can't afford to work up a sweat. Not with the Commander right over there.",
 			typewriter = {
 				speed = 0.05,
@@ -809,10 +809,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee... Worried about sweating, huh? I know just the thing that would help...",
 			typewriter = {
 				speed = 0.05,
@@ -823,10 +823,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh yeah? What?",
 			typewriter = {
 				speed = 0.05,
@@ -837,10 +837,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Take off all your clothes, then it won't be that hot!",
 			typewriter = {
 				speed = 0.05,
@@ -851,10 +851,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 907010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Please stop being nudism's strongest soldier.",
 			typewriter = {
 				speed = 0.05,
@@ -865,10 +865,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 907010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, and also please stop taking off your cloak when I'm not around.",
 			typewriter = {
 				speed = 0.05,
@@ -892,10 +892,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 907010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That does not change the fact that it's public indecency.",
 			typewriter = {
 				speed = 0.05,
@@ -903,27 +903,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_500",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_500",
 			say = "A while later, Hornet announces that time is up. It's time to check our total haul for the day.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -934,10 +934,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You know, I went into this knowing that anything could end up in a river...",
 			typewriter = {
 				speed = 0.05,
@@ -948,10 +948,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But a torpedo? How?",
 			typewriter = {
 				speed = 0.05,
@@ -962,10 +962,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't ask me. I've got no clue.",
 			typewriter = {
 				speed = 0.05,
@@ -976,10 +976,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "All I know is that this is a pretty good haul. Our efforts... panned out. Get it?",
 			typewriter = {
 				speed = 0.05,
@@ -990,10 +990,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's see, if we ignore the torpedo... A wrench... A safe... Some pebbles... A tire?",
 			typewriter = {
 				speed = 0.05,
@@ -1004,10 +1004,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait, did NOBODY find any gold?",
 			typewriter = {
 				speed = 0.05,
@@ -1058,10 +1058,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Uh, yeah! Exactly!",
 			typewriter = {
 				speed = 0.05,
@@ -1072,10 +1072,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, that's it for this event! Good work, y'all!",
 			typewriter = {
 				speed = 0.05,

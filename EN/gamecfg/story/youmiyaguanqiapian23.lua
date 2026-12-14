@@ -6,8 +6,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_187",
 			dir = 1,
+			bgName = "star_level_bg_187",
 			bgm = "yumia-az-story",
 			actor = 11300040,
 			nameColor = "#A9F548FF",
@@ -18,17 +18,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,10 +52,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's reassuring to have you here, Lenja! Thanks for always helping!",
 			typewriter = {
 				speed = 0.05,
@@ -66,10 +66,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "O-of course! Thank you! B-by the way... There's another sign over there...",
 			typewriter = {
 				speed = 0.05,
@@ -80,10 +80,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She really left one in a place as dangerous as this?",
 			typewriter = {
 				speed = 0.05,
@@ -94,10 +94,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's have a look.",
 			typewriter = {
 				speed = 0.05,
@@ -121,10 +121,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, her naming sense leaves little guesswork.",
 			typewriter = {
 				speed = 0.05,
@@ -132,29 +132,29 @@ return {
 			}
 		},
 		{
-			actor = 11300040,
-			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 11300040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...I found them! All three of them... over there!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -165,10 +165,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh no! They're all on the ground! Don't tell me they've passed out!",
 			typewriter = {
 				speed = 0.05,
@@ -179,10 +179,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Fwee... Zzz...",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This is... the perfect plan... Zzz...",
 			typewriter = {
 				speed = 0.05,
@@ -220,10 +220,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Their breathing is stable... They're talking in their sleep. I think they might just be sleeping.",
 			typewriter = {
 				speed = 0.05,
@@ -234,10 +234,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wow, uh... They really fell asleep in the middle of a concentrated manabound area, huh?",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I suppose shipgirls must really be quite different from regular people.",
 			typewriter = {
 				speed = 0.05,

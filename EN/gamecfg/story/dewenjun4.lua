@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"The Facts and Fictions of Devonshire\n\n<size=45>4 Mystery of the Tarot</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
-			say = "Port - Park",
 			bgm = "story-richang-7",
+			say = "Port - Park",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Following the map, I arrive at a fortune-teller's booth next to a large tree.",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Warm, golden light spills out from behind the curtain. I hear a hushed voice.",
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "The fortune teller parts the curtains and beckons me inside.",
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "She takes a deck of tarot cards out of her sleeve and places it atop the black velvet cloth.",
@@ -164,8 +164,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "She guides my hand, placing it alongside hers atop the deck.",
@@ -217,10 +217,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Your first card reveals the past.",
 			typewriter = {
 				speed = 0.05,
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "She looks down slightly. Together, we draw the first card and flip it over.",
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Her tone sounds less like an analysis and more like her personal feelings.",
@@ -295,8 +295,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "She puts her hand on mine, and we flip over the second card together.",
@@ -321,8 +321,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "I feel Devonshire's gaze from beneath her hood.",
@@ -375,8 +375,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "The fortune teller giggles to herself. I can't help but feel like it ruins the mystery of the situation a little.",
@@ -414,8 +414,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "When she reaches for it, I grab her wrist to stop her.",
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Heedless of her warning, I flip over the card with my free hand.",
@@ -479,8 +479,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Stars shimmer on its face.",
@@ -518,11 +518,11 @@ return {
 			}
 		},
 		{
-			actor = 203130,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "Fortune Teller",
 			dir = 1,
+			actor = 203130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "No... But if this is true, then...",
@@ -532,11 +532,11 @@ return {
 			}
 		},
 		{
-			actor = 203130,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "Fortune Teller",
 			dir = 1,
+			actor = 203130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "There's still a very long road ahead of you and that somebody...",
@@ -574,11 +574,11 @@ return {
 			}
 		},
 		{
-			actor = 203130,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "Fortune Teller",
 			dir = 1,
+			actor = 203130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Comm... I mean, lost soul... What are you saying? This wasn't part of my plan–",
@@ -588,8 +588,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Realizing she's misspoken, Devonshire becomes unusually flustered.",
@@ -599,11 +599,11 @@ return {
 			}
 		},
 		{
-			actor = 203130,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "Fortune Teller",
 			dir = 1,
+			actor = 203130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "No... This isn't something I should say in fortune teller mode.",
@@ -641,8 +641,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "She pulls her hood over her face and disappears into the darkness of the night.",

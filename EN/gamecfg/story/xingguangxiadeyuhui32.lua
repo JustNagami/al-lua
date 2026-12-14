@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
+			bgm = "theme-richard",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "An upbeat singing voice echoed through the boundless, starry night sky.",
-			bgm = "theme-richard",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -140,29 +140,29 @@ return {
 			}
 		},
 		{
-			actor = 900469,
-			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900469,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = ".........",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -170,8 +170,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1.2,
 					dur = 1,
 					x = -2500
@@ -231,12 +231,12 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "Get back heeere!",
 			typewriter = {
 				speed = 0.05,
@@ -244,8 +244,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1.2,
 					dur = 1,
 					x = -2500

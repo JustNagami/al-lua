@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "The table lamp casts a warm glow, lighting up the comfy room.",
+			bgName = "bg_project_explorer_room3",
 			bgm = "qe-ova-3",
+			say = "The table lamp casts a warm glow, lighting up the comfy room.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "Lora is in her \"writing mode\" again – for a popular web novelist like her, nights like this aren't at all uncommon.",
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg23",
 			mode = 1,
+			bgName = "bg_project_explorer_cg23",
 			sequence = {
 				{
 					"",
@@ -48,17 +48,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			say = "She wears spacious pajamas and lies stomach-down on the carpet, her fingers darting across the keyboard. Her eyes are glued to the screen.",
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			say = "Since her focus is solely on typing, she doesn't notice that I'm here until I call out to her.",
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -137,8 +137,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -188,8 +188,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

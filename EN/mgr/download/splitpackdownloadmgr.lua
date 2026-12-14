@@ -7,9 +7,9 @@ var_0_0.SplitPackDownloadMgr = singletonClass("SplitPackDownloadMgr")
 local var_0_1 = var_0_0.SplitPackDownloadMgr
 
 var_0_1.State = {
-	None = 1,
+	Success = 2,
 	Fail = 3,
-	Success = 2
+	None = 1
 }
 
 function var_0_1.Init(arg_1_0)

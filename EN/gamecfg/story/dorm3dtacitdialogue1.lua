@@ -2,14 +2,14 @@ return {
 	hideRecord = true,
 	dialogbox = 2,
 	mode = 2,
-	alpha = 0,
 	id = "DORM3DDAILYCONVERSATION3",
+	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"走廊\n\n正打算敲门的时候……",

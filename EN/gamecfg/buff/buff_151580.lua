@@ -34,8 +34,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 151581
+				skill_id = 151581,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -62,12 +62,12 @@ return {
 	desc_get = "",
 	name = "I404-1",
 	init_effect = "jinengchufared",
+	id = 151580,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151580,
+	color = "yellow",
 	icon = 151580,
 	last_effect = ""
 }

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,8 +15,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			bgm = "main-arbitrationsystem-theme",
@@ -32,19 +32,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_chongdong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_port_chongdong",
 			say = "The deepest parts of the communication space – an area where Arbiters exchange important information.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "Here, endless torrents of data converge, manifesting as a vast, starry sky.",
@@ -67,8 +67,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "Here, countless stars settle into their designated positions, their glimmering births and spectacular deaths having no effect on this space.",
@@ -78,8 +78,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "But at this very moment, the starry skies are flickering with an unsettling frequency.",
@@ -118,10 +118,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900286,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Was that project not frozen because the estimated costs were too great?",
 			typewriter = {
 				speed = 0.05,
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "The sky itself flickered and distorted, as if reflecting the abnormality of the information presented and the speaker's unease.",
@@ -260,10 +260,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It'll probably be another order of magnitude.",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Naturally, these costs will not be borne by test sites within the Observer program.",
 			typewriter = {
 				speed = 0.05,
@@ -327,10 +327,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As such, I think it's worth a try.",
 			typewriter = {
 				speed = 0.05,
@@ -653,10 +653,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There is, actually. Could you also keep an eye on the Commander?",
 			typewriter = {
 				speed = 0.05,
@@ -667,10 +667,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I don't have any concrete proof, but it's possible that The World has already made contact with the Commander through the \"Mundus\" device. She may attempt to do so again.",
 			typewriter = {
 				speed = 0.05,

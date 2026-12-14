@@ -1,8 +1,8 @@
 return {
-	id = 201634,
-	name = "2025信标BOSS 约克城meta 浮游炮",
 	cd = 0,
+	name = "2025信标BOSS 约克城meta 浮游炮",
 	painting = 0,
+	id = 201634,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -18,23 +18,23 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 1.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 1.5,
 							setAI = 20006
 						},
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							switchTo = 2,
 							index = 1,
-							switchType = 1,
+							switchParam = 0.5,
 							setAI = 70305
 						},
 						{
-							index = 2,
 							switchParam = 4,
 							switchTo = 3,
+							index = 2,
 							switchType = 1,
 							addWeapon = {
 								2983080
@@ -44,9 +44,9 @@ return {
 							}
 						},
 						{
-							index = 3,
 							switchParam = 4,
 							switchTo = 2,
+							index = 3,
 							switchType = 1,
 							addWeapon = {
 								2983085
@@ -73,23 +73,23 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 1.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 1.5,
 							setAI = 20006
 						},
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							switchTo = 2,
 							index = 1,
-							switchType = 1,
+							switchParam = 0.5,
 							setAI = 70305
 						},
 						{
-							index = 2,
 							switchParam = 4,
 							switchTo = 3,
+							index = 2,
 							switchType = 1,
 							addWeapon = {
 								2983080
@@ -99,9 +99,9 @@ return {
 							}
 						},
 						{
-							index = 3,
 							switchParam = 4,
 							switchTo = 2,
+							index = 3,
 							switchType = 1,
 							addWeapon = {
 								2983085
@@ -128,23 +128,23 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 1.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 1.5,
 							setAI = 20006
 						},
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							switchTo = 2,
 							index = 1,
-							switchType = 1,
+							switchParam = 0.5,
 							setAI = 70305
 						},
 						{
-							index = 2,
 							switchParam = 4,
 							switchTo = 3,
+							index = 2,
 							switchType = 1,
 							addWeapon = {
 								2983080
@@ -154,9 +154,9 @@ return {
 							}
 						},
 						{
-							index = 3,
 							switchParam = 4,
 							switchTo = 2,
+							index = 3,
 							switchType = 1,
 							addWeapon = {
 								2983085
@@ -183,23 +183,23 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 1.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 1.5,
 							setAI = 20006
 						},
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							switchTo = 2,
 							index = 1,
-							switchType = 1,
+							switchParam = 0.5,
 							setAI = 70305
 						},
 						{
-							index = 2,
 							switchParam = 4,
 							switchTo = 3,
+							index = 2,
 							switchType = 1,
 							addWeapon = {
 								2983080
@@ -209,9 +209,9 @@ return {
 							}
 						},
 						{
-							index = 3,
 							switchParam = 4,
 							switchTo = 2,
+							index = 3,
 							switchType = 1,
 							addWeapon = {
 								2983085
@@ -238,23 +238,23 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 1.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 1.5,
 							setAI = 20006
 						},
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							switchTo = 2,
 							index = 1,
-							switchType = 1,
+							switchParam = 0.5,
 							setAI = 70305
 						},
 						{
-							index = 2,
 							switchParam = 4,
 							switchTo = 3,
+							index = 2,
 							switchType = 1,
 							addWeapon = {
 								2983080
@@ -264,9 +264,9 @@ return {
 							}
 						},
 						{
-							index = 3,
 							switchParam = 4,
 							switchTo = 2,
+							index = 3,
 							switchType = 1,
 							addWeapon = {
 								2983085

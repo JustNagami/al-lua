@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_108",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "Tiger lunges at her fleeting afterimage, tearing open a path through the labyrinth.",
 			bgm = "story-visioncity-1",
+			say = "Tiger lunges at her fleeting afterimage, tearing open a path through the labyrinth.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_108",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -34,9 +34,9 @@ return {
 			bgName = "star_level_bg_108",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 299035,
 			nameColor = "#A9F548FF",
+			actor = 299035,
+			NextIcon = 1,
 			say = "Aww, guess I lose~",
 			typewriter = {
 				speed = 0.05,
@@ -44,12 +44,12 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_108",
 			factiontag = "Poltergeist",
 			dir = 1,
-			side = 2,
+			actor = 299035,
 			NextIcon = 1,
 			say = "But I'm glad you decided to play with me, my new owner!",
 			typewriter = {
@@ -58,30 +58,30 @@ return {
 			}
 		},
 		{
-			actor = 317030,
 			NextIcon = 1,
-			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "Ordinary Rear Service Personnel",
+			bgName = "star_level_bg_148",
 			nameColor = "#A9F548FF",
+			actor = 317030,
+			actorName = "Ordinary Rear Service Personnel",
+			hidePaintObj = true,
 			say = "\"Today, I arrived at New Era City No. 6.\"",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -96,10 +96,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_148",
-			actorName = "Ordinary Rear Service Personnel",
-			NextIcon = 1,
-			actor = 317030,
 			nameColor = "#A9F548FF",
+			actorName = "Ordinary Rear Service Personnel",
+			actor = 317030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "\"Machines run ceaselessly, filling the air with the stench of oil at all times.\"",
 			typewriter = {
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -120,13 +120,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			side = 2,
 			bgName = "star_level_bg_148",
 			factiontag = "Poltergeist",
 			dir = 1,
 			actor = 205162,
-			nameColor = "#FF9B93",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Heheheh. You've done well to come this far.",
 			typewriter = {
@@ -140,9 +140,9 @@ return {
 			bgName = "star_level_bg_148",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 205162,
 			nameColor = "#FF9B93",
+			actor = 205162,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Here I thought the others would at least slow you down.",
 			typewriter = {
@@ -156,9 +156,9 @@ return {
 			bgName = "star_level_bg_148",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Ah! She's the one who kidnapped me back at City No. 7!",
 			typewriter = {
@@ -172,9 +172,9 @@ return {
 			bgName = "star_level_bg_148",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 205162,
 			nameColor = "#FF9B93",
+			actor = 205162,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Hmm? Ooh, I do seem to recall something like that.",
 			typewriter = {
@@ -188,9 +188,9 @@ return {
 			bgName = "star_level_bg_148",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 205162,
 			nameColor = "#FF9B93",
+			actor = 205162,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "You managed to escape my grasp. I think that deserves a reward.",
 			typewriter = {
@@ -204,9 +204,9 @@ return {
 			bgName = "star_level_bg_148",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Oh? You must be tough, then.",
 			typewriter = {
@@ -215,13 +215,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			side = 2,
 			bgName = "star_level_bg_148",
 			factiontag = "Poltergeist",
 			dir = 1,
 			actor = 205162,
-			nameColor = "#FF9B93",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I wonder. You wanna test how sharp my fangs are?",
 			typewriter = {
@@ -235,9 +235,9 @@ return {
 			bgName = "star_level_bg_148",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "And mine are long and sharp like yours.",
 			typewriter = {
@@ -251,9 +251,9 @@ return {
 			bgName = "star_level_bg_148",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 205162,
 			nameColor = "#FF9B93",
+			actor = 205162,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Heh... Let's see if your skills are worthy of the big game you spout!",
 			typewriter = {
@@ -262,8 +262,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

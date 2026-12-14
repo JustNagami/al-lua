@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 40,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 60841,
 	picture = "",
 	desc = "受到伤害降低",
 	stack = 1,
-	id = 60841,
+	color = "red",
 	icon = 60840,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.05
+				number = -0.05,
+				attr = "injureRatio"
 			}
 		}
 	}

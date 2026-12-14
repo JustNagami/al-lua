@@ -656,481 +656,481 @@ pg.base.chapter_auto_statistics = {}
 
 ;(function()
 	pg.base.chapter_auto_statistics[101] = {
-		time_correction = 0,
 		enemy_times = 1,
+		time_correction = 0,
 		base_class_exp = 5,
+		drop_expbook = 0,
 		id = 101,
 		oil_limit = 16,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			101000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[102] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 10,
+		drop_expbook = 0,
 		id = 102,
 		oil_limit = 19,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			102000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[103] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 15,
+		drop_expbook = 0,
 		id = 103,
 		oil_limit = 19,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			103000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[104] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 25,
+		drop_expbook = 0,
 		id = 104,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			104000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[201] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 30,
+		drop_expbook = 0,
 		id = 201,
 		oil_limit = 19,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			201000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[202] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 37,
+		drop_expbook = 0,
 		id = 202,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			202000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[203] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 45,
+		drop_expbook = 0,
 		id = 203,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			203000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[204] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 52,
+		drop_expbook = 0,
 		id = 204,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			204000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[301] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 60,
+		drop_expbook = 0,
 		id = 301,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			301000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[302] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 67,
+		drop_expbook = 0,
 		id = 302,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			302000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[303] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 303,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			303000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[304] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 82,
+		drop_expbook = 0,
 		id = 304,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			304000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[401] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 126,
+		drop_expbook = 0,
 		id = 401,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			401000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[402] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 136,
+		drop_expbook = 0,
 		id = 402,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			402000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[403] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 147,
+		drop_expbook = 0,
 		id = 403,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			403000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[404] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 404,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			404000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[501] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 168,
+		drop_expbook = 0,
 		id = 501,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			501000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[502] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 178,
+		drop_expbook = 0,
 		id = 502,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			502000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[503] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 189,
+		drop_expbook = 0,
 		id = 503,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			503000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[504] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 199,
+		drop_expbook = 0,
 		id = 504,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			504000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[601] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 601,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			601000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[602] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 220,
+		drop_expbook = 0,
 		id = 602,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			602000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[603] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 231,
+		drop_expbook = 0,
 		id = 603,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			603000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[604] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 241,
+		drop_expbook = 0,
 		id = 604,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			604000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[701] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 252,
+		drop_expbook = 0,
 		id = 701,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			701000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[702] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 259,
+		drop_expbook = 0,
 		id = 702,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			702000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[703] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 266,
+		drop_expbook = 0,
 		id = 703,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			703000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[704] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 273,
+		drop_expbook = 0,
 		id = 704,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			704000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[801] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 801,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			801000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[802] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 369,
+		drop_expbook = 0,
 		id = 802,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			802000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[803] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 378,
+		drop_expbook = 0,
 		id = 803,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			803000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[804] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 387,
+		drop_expbook = 0,
 		id = 804,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			804000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[901] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 400,
+		drop_expbook = 0,
 		id = 901,
 		oil_limit = 182,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			901000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[902] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 409,
+		drop_expbook = 0,
 		id = 902,
 		oil_limit = 188,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			902000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[903] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 418,
+		drop_expbook = 0,
 		id = 903,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			903000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[904] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 904,
 		oil_limit = 200,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			904000
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1001] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 432,
+		drop_expbook = 0,
 		id = 1001,
 		oil_limit = 238,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1001000,
 			1001050,
@@ -1139,13 +1139,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1002] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 441,
+		drop_expbook = 0,
 		id = 1002,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1002000,
 			1002050,
@@ -1154,13 +1154,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1003] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 1003,
 		oil_limit = 252,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1003000,
 			1003050,
@@ -1170,13 +1170,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1004] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 459,
+		drop_expbook = 0,
 		id = 1004,
 		oil_limit = 259,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1004000,
 			1004050,
@@ -1187,13 +1187,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1101] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 572,
+		drop_expbook = 0,
 		id = 1101,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1101000,
 			1101050,
@@ -1202,13 +1202,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1102] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 1102,
 		oil_limit = 274,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1102000,
 			1102050,
@@ -1217,13 +1217,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1103] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 583,
+		drop_expbook = 0,
 		id = 1103,
 		oil_limit = 281,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1103000,
 			1103050,
@@ -1233,13 +1233,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1104] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 588,
+		drop_expbook = 0,
 		id = 1104,
 		oil_limit = 288,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1104000,
 			1104050,
@@ -1250,13 +1250,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1201] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 594,
+		drop_expbook = 0,
 		id = 1201,
 		oil_limit = 296,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1201000,
 			1201050,
@@ -1265,13 +1265,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1202] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 605,
+		drop_expbook = 0,
 		id = 1202,
 		oil_limit = 303,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1202000,
 			1202050,
@@ -1280,13 +1280,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1203] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 616,
+		drop_expbook = 0,
 		id = 1203,
 		oil_limit = 310,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1203000,
 			1203050,
@@ -1296,13 +1296,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1204] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 627,
+		drop_expbook = 0,
 		id = 1204,
 		oil_limit = 317,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1204000,
 			1204050,
@@ -1313,13 +1313,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1301] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 754,
+		drop_expbook = 0,
 		id = 1301,
 		oil_limit = 325,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1301000,
 			1301050,
@@ -1328,13 +1328,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1302] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 767,
+		drop_expbook = 0,
 		id = 1302,
 		oil_limit = 332,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1302000,
 			1302050,
@@ -1343,13 +1343,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1303] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 780,
+		drop_expbook = 0,
 		id = 1303,
 		oil_limit = 339,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1303000,
 			1303050,
@@ -1359,13 +1359,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1304] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 793,
+		drop_expbook = 0,
 		id = 1304,
 		oil_limit = 392,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1304000,
 			1304050,
@@ -1376,13 +1376,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1401] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 1037,
+		drop_expbook = 0,
 		id = 1401,
 		oil_limit = 333,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1401000,
 			1401030,
@@ -1391,13 +1391,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1402] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 1054,
+		drop_expbook = 0,
 		id = 1402,
 		oil_limit = 340,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1402000,
 			1402030,
@@ -1406,13 +1406,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1403] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 1071,
+		drop_expbook = 0,
 		id = 1403,
 		oil_limit = 347,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1403000,
 			1403030,
@@ -1421,13 +1421,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1404] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 1088,
+		drop_expbook = 0,
 		id = 1404,
 		oil_limit = 401,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1404000,
 			1404020,
@@ -1437,13 +1437,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1501] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 1206,
+		drop_expbook = 0,
 		id = 1501,
 		oil_limit = 341,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			151013,
 			151020,
@@ -1453,13 +1453,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1502] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 1216,
+		drop_expbook = 0,
 		id = 1502,
 		oil_limit = 348,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			152013,
 			152020,
@@ -1469,13 +1469,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1503] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 1225,
+		drop_expbook = 0,
 		id = 1503,
 		oil_limit = 355,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			153013,
 			153014,
@@ -1486,13 +1486,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1504] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 1235,
+		drop_expbook = 0,
 		id = 1504,
 		oil_limit = 410,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			154013,
 			154014,
@@ -1504,13 +1504,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1601] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 1354,
+		drop_expbook = 0,
 		id = 1601,
 		oil_limit = 355,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			160021,
 			160002,
@@ -1520,13 +1520,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1602] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 1365,
+		drop_expbook = 0,
 		id = 1602,
 		oil_limit = 362,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			161021,
 			161002,
@@ -1536,13 +1536,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1603] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 1375,
+		drop_expbook = 0,
 		id = 1603,
 		oil_limit = 320,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			162021,
 			162002,
@@ -1552,13 +1552,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1604] = {
-		time_correction = 0,
 		enemy_times = 1,
+		time_correction = 0,
 		base_class_exp = 1386,
+		drop_expbook = 0,
 		id = 1604,
 		oil_limit = 276,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			163021,
 			163002,
@@ -1568,13 +1568,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1830001] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 1830001,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1830013,
 			1830301
@@ -1582,13 +1582,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1830002] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 1830002,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1830113,
 			1830302
@@ -1596,13 +1596,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1830003] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 1830003,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1830213,
 			1830303
@@ -1610,13 +1610,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1830004] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 1830004,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1831013,
 			1831301
@@ -1624,13 +1624,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1830005] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 1830005,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1831113,
 			1831302
@@ -1638,13 +1638,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1830006] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 1830006,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1831213,
 			1831304,
@@ -1653,13 +1653,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1830021] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 1830021,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1832013,
 			1832301,
@@ -1668,13 +1668,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1830022] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 1830022,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1832113,
 			1832303,
@@ -1683,13 +1683,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1830023] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 1830023,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1832213,
 			1832305,
@@ -1698,13 +1698,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1830024] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 1830024,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1833013,
 			1833301,
@@ -1713,13 +1713,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1830025] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 1830025,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1833113,
 			1833302,
@@ -1729,13 +1729,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1830026] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 1830026,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1833213,
 			1833304,
@@ -1745,13 +1745,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1850001] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 1850001,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1850013,
 			1850301
@@ -1759,13 +1759,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1850002] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 1850002,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1850113,
 			1850303
@@ -1773,13 +1773,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1850003] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 1850003,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1850213,
 			1850305
@@ -1787,13 +1787,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1850004] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 1850004,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1851013,
 			1851301
@@ -1801,13 +1801,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1850005] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 1850005,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1851113,
 			1851302
@@ -1815,13 +1815,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1850006] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 1850006,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1851213,
 			1851303,
@@ -1830,13 +1830,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1850021] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 1850021,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1852013,
 			1852301,
@@ -1845,13 +1845,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1850022] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 1850022,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1852113,
 			1852303,
@@ -1860,13 +1860,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1850023] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 1850023,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1852213,
 			1852305,
@@ -1875,13 +1875,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1850024] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 1850024,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1853013,
 			1853301,
@@ -1890,13 +1890,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1850025] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 1850025,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1853113,
 			1853302,
@@ -1906,13 +1906,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1850026] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 1850026,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1853213,
 			1853303,
@@ -1922,13 +1922,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1880001] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 1880001,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1880013,
 			1880301
@@ -1936,13 +1936,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1880002] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 1880002,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1880113,
 			1880302
@@ -1950,13 +1950,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1880003] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 1880003,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1880213,
 			1880303
@@ -1964,13 +1964,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1880004] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 1880004,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1881013,
 			1881301
@@ -1978,13 +1978,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1880005] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 1880005,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1881113,
 			1881303
@@ -1992,13 +1992,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1880006] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 1880006,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1881213,
 			1881305,
@@ -2007,13 +2007,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1880021] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 1880021,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1882013,
 			1882301,
@@ -2022,13 +2022,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1880022] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 1880022,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1882113,
 			1882303,
@@ -2037,13 +2037,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1880023] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 1880023,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1882213,
 			1882305,
@@ -2052,13 +2052,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1880024] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 1880024,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1883013,
 			1883301,
@@ -2067,13 +2067,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1880025] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 1880025,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1883113,
 			1883303,
@@ -2083,13 +2083,13 @@ pg.base.chapter_auto_statistics = {}
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1880026] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 1880026,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1883213,
 			1883305,
@@ -2101,13 +2101,13 @@ pg.base.chapter_auto_statistics = {}
 end)()
 ;(function()
 	pg.base.chapter_auto_statistics[1890001] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 1890001,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1890013,
 			1890301
@@ -2115,13 +2115,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1890002] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 1890002,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1890113,
 			1890303
@@ -2129,13 +2129,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1890003] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 1890003,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1890213,
 			1890305
@@ -2143,13 +2143,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1890004] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 1890004,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1891013,
 			1891301
@@ -2157,13 +2157,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1890005] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 1890005,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1891113,
 			1891304
@@ -2171,13 +2171,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1890006] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 1890006,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1891213,
 			1891305,
@@ -2186,13 +2186,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1890021] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 1890021,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1892013,
 			1892301,
@@ -2201,13 +2201,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1890022] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 1890022,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1892113,
 			1892303,
@@ -2216,13 +2216,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1890023] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 1890023,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1892213,
 			1892305,
@@ -2231,13 +2231,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1890024] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 1890024,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1893013,
 			1893301,
@@ -2246,13 +2246,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1890025] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 1890025,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1893113,
 			1893304,
@@ -2262,13 +2262,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1890026] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 1890026,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1893213,
 			1893305,
@@ -2278,13 +2278,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1920001] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 1920001,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1920013,
 			1920301
@@ -2292,13 +2292,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1920002] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 1920002,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1920113,
 			1920302
@@ -2306,13 +2306,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1920003] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 1920003,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1920213,
 			1920303
@@ -2320,13 +2320,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1920004] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 1920004,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1921013,
 			1921301
@@ -2334,13 +2334,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1920005] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 1920005,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1921113,
 			1921303
@@ -2348,13 +2348,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1920006] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 1920006,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1921213,
 			1921305,
@@ -2363,13 +2363,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1920021] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 1920021,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1922013,
 			1922301,
@@ -2378,13 +2378,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1920022] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 1920022,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1922113,
 			1922303,
@@ -2393,13 +2393,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1920023] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 1920023,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1922213,
 			1922305,
@@ -2408,13 +2408,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1920024] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 1920024,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1923013,
 			1923301,
@@ -2423,13 +2423,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1920025] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 1920025,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1923113,
 			1923303,
@@ -2439,13 +2439,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1920026] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 1920026,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1923213,
 			1923305,
@@ -2455,13 +2455,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1950001] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 1950001,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1950013,
 			1950301
@@ -2469,13 +2469,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1950002] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 1950002,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1950113,
 			1950304
@@ -2483,13 +2483,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1950003] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 1950003,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1950213,
 			1950307
@@ -2497,13 +2497,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1950004] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 1950004,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1951013,
 			1951301
@@ -2511,13 +2511,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1950005] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 1950005,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1951113,
 			1951304
@@ -2525,13 +2525,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1950006] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 1950006,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1951213,
 			1951305,
@@ -2540,13 +2540,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1950021] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 1950021,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1952013,
 			1952301,
@@ -2555,13 +2555,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1950022] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 1950022,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1952113,
 			1952304,
@@ -2570,13 +2570,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1950023] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 1950023,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1952213,
 			1952307,
@@ -2585,13 +2585,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1950024] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 1950024,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1953013,
 			1953301,
@@ -2600,13 +2600,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1950025] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 1950025,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1953113,
 			1953304,
@@ -2616,13 +2616,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1950026] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 1950026,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1953213,
 			1953305,
@@ -2632,13 +2632,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1960001] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 1960001,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1960013,
 			1960301
@@ -2646,13 +2646,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1960002] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 1960002,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1960113,
 			1960302
@@ -2660,13 +2660,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1960003] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 1960003,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1960213,
 			1960303
@@ -2674,13 +2674,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1960004] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 1960004,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1961013,
 			1961301
@@ -2688,13 +2688,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1960005] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 1960005,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1961113,
 			1961302
@@ -2702,13 +2702,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1960006] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 1960006,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1961213,
 			1961303,
@@ -2717,13 +2717,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1960021] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 1960021,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1962013,
 			1962301,
@@ -2732,13 +2732,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1960022] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 1960022,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1962113,
 			1962303,
@@ -2747,13 +2747,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1960023] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 1960023,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1962213,
 			1962305,
@@ -2762,13 +2762,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1960024] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 1960024,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1963013,
 			1963301,
@@ -2777,13 +2777,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1960025] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 1960025,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1963113,
 			1963302,
@@ -2793,13 +2793,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1960026] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 1960026,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1963213,
 			1963303,
@@ -2809,13 +2809,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1990001] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 1990001,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1990013,
 			1990301
@@ -2823,13 +2823,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1990002] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 1990002,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1990113,
 			1990302
@@ -2837,13 +2837,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1990003] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 1990003,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1990213,
 			1990303
@@ -2851,13 +2851,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1990004] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 1990004,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1991013,
 			1991301
@@ -2865,13 +2865,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1990005] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 1990005,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1991113,
 			1991303
@@ -2879,13 +2879,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1990006] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 1990006,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1991213,
 			1991305,
@@ -2894,13 +2894,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1990021] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 1990021,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1992013,
 			1992301,
@@ -2909,13 +2909,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1990022] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 1990022,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1992113,
 			1992302,
@@ -2924,13 +2924,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1990023] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 1990023,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1992213,
 			1992303,
@@ -2939,13 +2939,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1990024] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 1990024,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1993013,
 			1993301,
@@ -2954,13 +2954,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1990025] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 1990025,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1993113,
 			1993303,
@@ -2970,13 +2970,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[1990026] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 1990026,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1993213,
 			1993305,
@@ -2986,13 +2986,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2060001] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2060001,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2060013,
 			2060301
@@ -3000,13 +3000,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2060002] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2060002,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2060113,
 			2060302
@@ -3014,13 +3014,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2060003] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2060003,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2060213,
 			2060303
@@ -3028,13 +3028,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2060004] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2060004,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2061013,
 			2061301
@@ -3042,13 +3042,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2060005] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2060005,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2061113,
 			2061303
@@ -3056,13 +3056,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2060006] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2060006,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2061213,
 			2061305,
@@ -3071,13 +3071,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2060021] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2060021,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2062013,
 			2062301,
@@ -3086,13 +3086,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2060022] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2060022,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2062113,
 			2062302,
@@ -3101,13 +3101,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2060023] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2060023,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2062213,
 			2062303,
@@ -3116,13 +3116,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2060024] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2060024,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2063013,
 			2063301,
@@ -3131,13 +3131,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2060025] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2060025,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2063113,
 			2063303,
@@ -3147,13 +3147,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2060026] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2060026,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2063213,
 			2063305,
@@ -3163,13 +3163,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2070001] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 50,
+		drop_expbook = 0,
 		id = 2070001,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2070013,
 			2070301
@@ -3177,13 +3177,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2070002] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2070002,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2071013,
 			2071301
@@ -3191,13 +3191,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2070003] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 140,
+		drop_expbook = 0,
 		id = 2070003,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2072013,
 			2072301,
@@ -3206,13 +3206,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2070004] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2070004,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2073013,
 			2073301,
@@ -3221,13 +3221,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2070005] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2070005,
 		oil_limit = 160,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2074013,
 			2074301,
@@ -3237,13 +3237,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2070006] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2070006,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			2075013,
 			2075301,
@@ -3253,169 +3253,169 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100001] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 182,
+		drop_expbook = 0,
 		id = 2100001,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1030016
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100002] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 196,
+		drop_expbook = 0,
 		id = 2100002,
 		oil_limit = 18,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1030032
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100003] = {
-		time_correction = 0,
 		enemy_times = 6,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100003,
 		oil_limit = 31,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1030048
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100004] = {
-		time_correction = 0,
 		enemy_times = 6,
+		time_correction = 0,
 		base_class_exp = 217,
+		drop_expbook = 0,
 		id = 2100004,
 		oil_limit = 31,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1030064
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100005] = {
-		time_correction = 0,
 		enemy_times = 6,
+		time_correction = 0,
 		base_class_exp = 231,
+		drop_expbook = 0,
 		id = 2100005,
 		oil_limit = 31,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1030080
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100006] = {
-		time_correction = 0,
 		enemy_times = 7,
+		time_correction = 0,
 		base_class_exp = 245,
+		drop_expbook = 0,
 		id = 2100006,
 		oil_limit = 34,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1030096
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100011] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 369,
+		drop_expbook = 0,
 		id = 2100011,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1030215
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100012] = {
-		time_correction = 0,
 		enemy_times = 6,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100012,
 		oil_limit = 31,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1030231
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100013] = {
-		time_correction = 0,
 		enemy_times = 6,
+		time_correction = 0,
 		base_class_exp = 391,
+		drop_expbook = 0,
 		id = 2100013,
 		oil_limit = 31,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1030247
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100014] = {
-		time_correction = 0,
 		enemy_times = 6,
+		time_correction = 0,
 		base_class_exp = 400,
+		drop_expbook = 0,
 		id = 2100014,
 		oil_limit = 223,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1030263
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100015] = {
-		time_correction = 0,
 		enemy_times = 7,
+		time_correction = 0,
 		base_class_exp = 414,
+		drop_expbook = 0,
 		id = 2100015,
 		oil_limit = 277,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1030279
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100016] = {
-		time_correction = 0,
 		enemy_times = 7,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100016,
 		oil_limit = 302,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1030295
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100021] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 133,
+		drop_expbook = 0,
 		id = 2100021,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1090016,
 			1090600
@@ -3423,13 +3423,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100022] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 147,
+		drop_expbook = 0,
 		id = 2100022,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1090032,
 			1090601,
@@ -3438,13 +3438,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100023] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 161,
+		drop_expbook = 0,
 		id = 2100023,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1090048,
 			1090603,
@@ -3453,13 +3453,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100024] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 175,
+		drop_expbook = 0,
 		id = 2100024,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1090064,
 			1090605,
@@ -3468,13 +3468,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100025] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100025,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1090080,
 			1090607,
@@ -3484,13 +3484,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100026] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100026,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1090096,
 			1090611,
@@ -3500,13 +3500,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100031] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 238,
+		drop_expbook = 0,
 		id = 2100031,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1090215,
 			1090700
@@ -3514,13 +3514,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100032] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 252,
+		drop_expbook = 0,
 		id = 2100032,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1090231,
 			1090701,
@@ -3529,13 +3529,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100033] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 266,
+		drop_expbook = 0,
 		id = 2100033,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1090247,
 			1090703,
@@ -3544,13 +3544,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100034] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100034,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1090263,
 			1090705,
@@ -3561,13 +3561,13 @@ end)()
 end)()
 ;(function()
 	pg.base.chapter_auto_statistics[2100035] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100035,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1090279,
 			1090707,
@@ -3577,13 +3577,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100036] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 405,
+		drop_expbook = 0,
 		id = 2100036,
 		oil_limit = 257,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1090295,
 			1090711,
@@ -3593,234 +3593,234 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100041] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 82,
+		drop_expbook = 0,
 		id = 2100041,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000016
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100042] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 129,
+		drop_expbook = 0,
 		id = 2100042,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000032
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100043] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 143,
+		drop_expbook = 0,
 		id = 2100043,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000048
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100044] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100044,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000064
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100045] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 171,
+		drop_expbook = 0,
 		id = 2100045,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000080
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100046] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 185,
+		drop_expbook = 0,
 		id = 2100046,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000096
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100047] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 199,
+		drop_expbook = 0,
 		id = 2100047,
 		oil_limit = 18,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000112
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100048] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 213,
+		drop_expbook = 0,
 		id = 2100048,
 		oil_limit = 18,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000128
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100051] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 241,
+		drop_expbook = 0,
 		id = 2100051,
 		oil_limit = 12,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000215
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100052] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 259,
+		drop_expbook = 0,
 		id = 2100052,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000231
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100053] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 355,
+		drop_expbook = 0,
 		id = 2100053,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000247
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100054] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 378,
+		drop_expbook = 0,
 		id = 2100054,
 		oil_limit = 18,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000263
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100055] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 400,
+		drop_expbook = 0,
 		id = 2100055,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000279
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100056] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 423,
+		drop_expbook = 0,
 		id = 2100056,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000295
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100057] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 445,
+		drop_expbook = 0,
 		id = 2100057,
 		oil_limit = 213,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000311
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100058] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 572,
+		drop_expbook = 0,
 		id = 2100058,
 		oil_limit = 232,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1000327
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100061] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 82,
+		drop_expbook = 0,
 		id = 2100061,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1060016
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100062] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 126,
+		drop_expbook = 0,
 		id = 2100062,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1060032,
 			1060420,
@@ -3829,13 +3829,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100063] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 136,
+		drop_expbook = 0,
 		id = 2100063,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1060048,
 			1060421,
@@ -3844,13 +3844,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100064] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 168,
+		drop_expbook = 0,
 		id = 2100064,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1060064,
 			1060423,
@@ -3859,13 +3859,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100065] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100065,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1060080,
 			1060425,
@@ -3874,13 +3874,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100066] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100066,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1060096,
 			1060427,
@@ -3890,26 +3890,26 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100071] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100071,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1060215
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100072] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100072,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1060231,
 			1060430,
@@ -3918,13 +3918,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100073] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100073,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1060247,
 			1060431,
@@ -3933,13 +3933,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100074] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 396,
+		drop_expbook = 0,
 		id = 2100074,
 		oil_limit = 184,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1060263,
 			1060433,
@@ -3948,13 +3948,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100075] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 414,
+		drop_expbook = 0,
 		id = 2100075,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1060279,
 			1060435,
@@ -3963,13 +3963,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100076] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100076,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1060295,
 			1060437,
@@ -3979,13 +3979,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100081] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 82,
+		drop_expbook = 0,
 		id = 2100081,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			4000013,
 			4000222
@@ -3993,13 +3993,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100082] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 129,
+		drop_expbook = 0,
 		id = 2100082,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			4000113,
 			4000234
@@ -4007,13 +4007,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100083] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 143,
+		drop_expbook = 0,
 		id = 2100083,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			4000213,
 			4000246
@@ -4021,13 +4021,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100084] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100084,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			4000313,
 			4000524
@@ -4035,13 +4035,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100085] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 171,
+		drop_expbook = 0,
 		id = 2100085,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			4000413,
 			4000535,
@@ -4050,13 +4050,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100086] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 185,
+		drop_expbook = 0,
 		id = 2100086,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			4000513,
 			4000547,
@@ -4065,13 +4065,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100091] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 224,
+		drop_expbook = 0,
 		id = 2100091,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			4000613,
 			4000822,
@@ -4080,13 +4080,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100092] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 248,
+		drop_expbook = 0,
 		id = 2100092,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			4000713,
 			4000833,
@@ -4095,13 +4095,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100093] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 269,
+		drop_expbook = 0,
 		id = 2100093,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			4000813,
 			4000845,
@@ -4110,13 +4110,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100094] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 373,
+		drop_expbook = 0,
 		id = 2100094,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			4000913,
 			4001123,
@@ -4126,13 +4126,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100095] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 400,
+		drop_expbook = 0,
 		id = 2100095,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			4001013,
 			4001134,
@@ -4142,13 +4142,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100096] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100096,
 		oil_limit = 257,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			4001113,
 			4001146,
@@ -4158,13 +4158,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100101] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 82,
+		drop_expbook = 0,
 		id = 2100101,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			3000013,
 			3000251
@@ -4172,13 +4172,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100102] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 129,
+		drop_expbook = 0,
 		id = 2100102,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			3000113,
 			3000262
@@ -4186,13 +4186,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100103] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 143,
+		drop_expbook = 0,
 		id = 2100103,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			3000213,
 			3000273
@@ -4200,13 +4200,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100104] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100104,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			3000313,
 			3000551
@@ -4214,13 +4214,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100105] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 171,
+		drop_expbook = 0,
 		id = 2100105,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			3000413,
 			3000562
@@ -4228,13 +4228,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100106] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 185,
+		drop_expbook = 0,
 		id = 2100106,
 		oil_limit = 18,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			3000513,
 			3000572,
@@ -4243,13 +4243,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100111] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 224,
+		drop_expbook = 0,
 		id = 2100111,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			3000613,
 			3000851,
@@ -4258,13 +4258,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100112] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 248,
+		drop_expbook = 0,
 		id = 2100112,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			3000713,
 			3000862,
@@ -4273,13 +4273,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100113] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 269,
+		drop_expbook = 0,
 		id = 2100113,
 		oil_limit = 18,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			3000813,
 			3000873,
@@ -4288,13 +4288,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100114] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 373,
+		drop_expbook = 0,
 		id = 2100114,
 		oil_limit = 18,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			3000913,
 			3001151,
@@ -4303,13 +4303,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100115] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 400,
+		drop_expbook = 0,
 		id = 2100115,
 		oil_limit = 235,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			3001013,
 			3001161,
@@ -4319,13 +4319,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100116] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100116,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			3001113,
 			3001172,
@@ -4335,13 +4335,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100121] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100121,
 		oil_limit = 12,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1370013,
 			1370251
@@ -4349,13 +4349,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100122] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 140,
+		drop_expbook = 0,
 		id = 2100122,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1370113,
 			1370262
@@ -4363,13 +4363,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100123] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100123,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1370213,
 			1370273
@@ -4377,13 +4377,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100124] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100124,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1370313,
 			1370551
@@ -4391,13 +4391,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100125] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100125,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1370413,
 			1370562
@@ -4405,13 +4405,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100126] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 227,
+		drop_expbook = 0,
 		id = 2100126,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1370513,
 			1370572,
@@ -4420,13 +4420,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100131] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100131,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1370613,
 			1370851,
@@ -4435,13 +4435,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100132] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100132,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1370713,
 			1370862,
@@ -4450,13 +4450,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100133] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 405,
+		drop_expbook = 0,
 		id = 2100133,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1370813,
 			1370873,
@@ -4465,13 +4465,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100134] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100134,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1370913,
 			1371151,
@@ -4480,13 +4480,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100135] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100135,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1371013,
 			1371161,
@@ -4496,13 +4496,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100136] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100136,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1371113,
 			1371172,
@@ -4512,13 +4512,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100141] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100141,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1230013,
 			1230222
@@ -4526,13 +4526,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100142] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 140,
+		drop_expbook = 0,
 		id = 2100142,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1230113,
 			1230234
@@ -4540,13 +4540,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100143] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100143,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1230213,
 			1230246
@@ -4554,13 +4554,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100144] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100144,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1230313,
 			1230522
@@ -4568,13 +4568,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100145] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100145,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1230413,
 			1230534
@@ -4582,13 +4582,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100146] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 227,
+		drop_expbook = 0,
 		id = 2100146,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1230513,
 			1230545,
@@ -4597,13 +4597,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100151] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100151,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1230613,
 			1230823,
@@ -4612,13 +4612,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100152] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100152,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1230713,
 			1230835,
@@ -4627,13 +4627,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100153] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 405,
+		drop_expbook = 0,
 		id = 2100153,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1230813,
 			1230847,
@@ -4642,13 +4642,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100154] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100154,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1230913,
 			1231223,
@@ -4657,13 +4657,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100155] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100155,
 		oil_limit = 235,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1231013,
 			1231234,
@@ -4673,13 +4673,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100156] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100156,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1231113,
 			1231246,
@@ -4689,13 +4689,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100161] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100161,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1250013,
 			1250222
@@ -4703,13 +4703,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100162] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 140,
+		drop_expbook = 0,
 		id = 2100162,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1250113,
 			1250232,
@@ -4718,13 +4718,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100163] = {
-		time_correction = 0,
 		enemy_times = 0,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100163,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1250213,
 			1250242,
@@ -4735,13 +4735,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100166] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100166,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1250313,
 			1250524
@@ -4749,13 +4749,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100167] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100167,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1250413,
 			1250534
@@ -4763,13 +4763,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100168] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 227,
+		drop_expbook = 0,
 		id = 2100168,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1250513,
 			1250545,
@@ -4778,13 +4778,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100171] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100171,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1250613,
 			1250823,
@@ -4793,13 +4793,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100172] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100172,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1250713,
 			1250832,
@@ -4808,13 +4808,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100173] = {
-		time_correction = 0,
 		enemy_times = 1,
+		time_correction = 0,
 		base_class_exp = 405,
+		drop_expbook = 0,
 		id = 2100173,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1250813,
 			1250842,
@@ -4825,13 +4825,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100176] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100176,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1250913,
 			1251223,
@@ -4840,13 +4840,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100177] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100177,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1251013,
 			1251234,
@@ -4856,13 +4856,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100178] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100178,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1251113,
 			1251244,
@@ -4872,13 +4872,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100181] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100181,
 		oil_limit = 12,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1240013,
 			1240222
@@ -4886,13 +4886,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100182] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 140,
+		drop_expbook = 0,
 		id = 2100182,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1240113,
 			1240233
@@ -4900,13 +4900,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100183] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100183,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1240213,
 			1240244
@@ -4914,13 +4914,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100184] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100184,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1240313,
 			1240522
@@ -4928,13 +4928,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100185] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100185,
 		oil_limit = 18,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1240413,
 			1240533
@@ -4942,13 +4942,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100186] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 227,
+		drop_expbook = 0,
 		id = 2100186,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1240513,
 			1240544,
@@ -4957,13 +4957,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100191] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100191,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1240613,
 			1240823,
@@ -4972,13 +4972,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100192] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100192,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1240713,
 			1240834,
@@ -4987,13 +4987,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100193] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 405,
+		drop_expbook = 0,
 		id = 2100193,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1240813,
 			1240845,
@@ -5002,13 +5002,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100194] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100194,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1240913,
 			1241223,
@@ -5019,13 +5019,13 @@ end)()
 end)()
 ;(function()
 	pg.base.chapter_auto_statistics[2100195] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100195,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1241013,
 			1241234,
@@ -5035,13 +5035,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100196] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100196,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1241113,
 			1241245,
@@ -5051,13 +5051,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100201] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100201,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1310013,
 			1310240
@@ -5065,13 +5065,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100202] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 140,
+		drop_expbook = 0,
 		id = 2100202,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1310113,
 			1310250
@@ -5079,13 +5079,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100203] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100203,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1310213,
 			1310260
@@ -5093,13 +5093,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100204] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100204,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1310313,
 			1310540
@@ -5107,13 +5107,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100205] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100205,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1310413,
 			1310550
@@ -5121,13 +5121,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100206] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 227,
+		drop_expbook = 0,
 		id = 2100206,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1310513,
 			1310560,
@@ -5136,13 +5136,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100211] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100211,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1310613,
 			1310840,
@@ -5151,13 +5151,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100212] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100212,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1310713,
 			1310850,
@@ -5166,13 +5166,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100213] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 405,
+		drop_expbook = 0,
 		id = 2100213,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1310813,
 			1310860,
@@ -5181,13 +5181,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100214] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100214,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1310913,
 			1311140,
@@ -5196,13 +5196,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100215] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100215,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1311013,
 			1311150,
@@ -5212,13 +5212,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100216] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100216,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1311113,
 			1311160,
@@ -5228,13 +5228,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100221] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100221,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1350013,
 			1350302
@@ -5242,13 +5242,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100222] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100222,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1350113,
 			1350304
@@ -5256,13 +5256,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100223] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100223,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1350213,
 			1350306
@@ -5270,13 +5270,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100224] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100224,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1351013,
 			1351302
@@ -5284,13 +5284,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100225] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100225,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1351113,
 			1351306
@@ -5298,13 +5298,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100226] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100226,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1351213,
 			1351310,
@@ -5313,13 +5313,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100231] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100231,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1352013,
 			1352302,
@@ -5328,13 +5328,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100232] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100232,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1352113,
 			1352306,
@@ -5343,13 +5343,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100233] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100233,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1352213,
 			1352310,
@@ -5358,13 +5358,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100234] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100234,
 		oil_limit = 184,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1353013,
 			1353302,
@@ -5373,13 +5373,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100235] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100235,
 		oil_limit = 235,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1353113,
 			1353308,
@@ -5389,13 +5389,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100236] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100236,
 		oil_limit = 257,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1353213,
 			1353314,
@@ -5405,13 +5405,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100241] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100241,
 		oil_limit = 12,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1390013,
 			1390302
@@ -5419,13 +5419,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100242] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100242,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1390113,
 			1390304
@@ -5433,13 +5433,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100243] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100243,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1390213,
 			1390306
@@ -5447,13 +5447,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100244] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100244,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1391013,
 			1391302
@@ -5461,13 +5461,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100245] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100245,
 		oil_limit = 18,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1391113,
 			1391306
@@ -5475,13 +5475,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100246] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100246,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1391213,
 			1391310,
@@ -5490,13 +5490,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100251] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100251,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1392013,
 			1392302,
@@ -5505,13 +5505,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100252] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100252,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1392113,
 			1392306,
@@ -5520,13 +5520,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100253] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100253,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1392213,
 			1392310,
@@ -5535,13 +5535,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100254] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100254,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1393013,
 			1393302,
@@ -5550,13 +5550,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100255] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100255,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1393113,
 			1393306,
@@ -5566,13 +5566,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100256] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100256,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1393213,
 			1393310,
@@ -5582,13 +5582,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100261] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100261,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1330013,
 			1330302
@@ -5596,13 +5596,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100262] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100262,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1330113,
 			1330304
@@ -5610,13 +5610,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100263] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100263,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1330213,
 			1330306
@@ -5624,13 +5624,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100264] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100264,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1331013,
 			1331302
@@ -5638,13 +5638,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100265] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100265,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1331113,
 			1331306
@@ -5652,13 +5652,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100266] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100266,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1331213,
 			1331310,
@@ -5667,13 +5667,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100271] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100271,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1332013,
 			1332302,
@@ -5682,13 +5682,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100272] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100272,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1332113,
 			1332308,
@@ -5697,13 +5697,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100273] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100273,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1332213,
 			1332314,
@@ -5712,13 +5712,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100274] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100274,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1333013,
 			1333302,
@@ -5727,13 +5727,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100275] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100275,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1333113,
 			1333308,
@@ -5743,13 +5743,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100276] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100276,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1333213,
 			1333314,
@@ -5759,13 +5759,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100281] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100281,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1420013,
 			1420302
@@ -5773,13 +5773,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100282] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100282,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1420113,
 			1420308
@@ -5787,13 +5787,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100283] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100283,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1420213,
 			1420318
@@ -5801,13 +5801,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100284] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100284,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1421013,
 			1421302
@@ -5815,13 +5815,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100285] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100285,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1421113,
 			1421308
@@ -5829,13 +5829,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100286] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100286,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1421213,
 			1421318,
@@ -5844,13 +5844,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100291] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100291,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1422013,
 			1422302,
@@ -5859,13 +5859,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100292] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100292,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1422113,
 			1422308,
@@ -5874,13 +5874,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100293] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100293,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1422213,
 			1422318,
@@ -5889,13 +5889,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100294] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100294,
 		oil_limit = 184,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1423013,
 			1423302,
@@ -5904,13 +5904,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100295] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100295,
 		oil_limit = 235,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1423113,
 			1423308,
@@ -5920,13 +5920,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100296] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100296,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1423213,
 			1423318,
@@ -5936,13 +5936,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100301] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100301,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1490013,
 			1490301
@@ -5950,13 +5950,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100302] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100302,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1490113,
 			1490303
@@ -5964,13 +5964,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100303] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100303,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1490213,
 			1490306
@@ -5978,13 +5978,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100304] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100304,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1491013,
 			1491301
@@ -5992,13 +5992,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100305] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100305,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1491113,
 			1491304
@@ -6006,13 +6006,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100306] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100306,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1491213,
 			1491308,
@@ -6021,13 +6021,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100311] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100311,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1492013,
 			1492301,
@@ -6036,13 +6036,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100312] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100312,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1492113,
 			1492303,
@@ -6051,13 +6051,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100313] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100313,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1492213,
 			1492306,
@@ -6066,13 +6066,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100314] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100314,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1493013,
 			1493301,
@@ -6081,13 +6081,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100315] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100315,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1493113,
 			1493304,
@@ -6097,13 +6097,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100316] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100316,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1493213,
 			1493308,
@@ -6113,13 +6113,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100321] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100321,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1440013,
 			1440302
@@ -6127,13 +6127,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100322] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100322,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1440113,
 			1440306
@@ -6141,13 +6141,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100323] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100323,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1440213,
 			1440308
@@ -6155,13 +6155,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100324] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100324,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1441013,
 			1441302
@@ -6169,13 +6169,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100325] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100325,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1441113,
 			1441306
@@ -6183,13 +6183,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100326] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100326,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1441213,
 			1441310,
@@ -6198,13 +6198,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100331] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100331,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1442013,
 			1442302,
@@ -6213,13 +6213,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100332] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100332,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1442113,
 			1442306,
@@ -6228,13 +6228,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100333] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100333,
 		oil_limit = 18,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1442213,
 			1442310,
@@ -6243,13 +6243,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100334] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100334,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1443013,
 			1443302,
@@ -6258,13 +6258,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100335] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100335,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1443113,
 			1443306,
@@ -6274,13 +6274,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100336] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100336,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1443213,
 			1443310,
@@ -6290,13 +6290,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100341] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100341,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1520013,
 			1520301
@@ -6304,13 +6304,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100342] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100342,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1520113,
 			1520302
@@ -6318,13 +6318,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100343] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100343,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1520213,
 			1520303
@@ -6332,13 +6332,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100344] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100344,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1521013,
 			1521301
@@ -6346,13 +6346,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100345] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100345,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1521113,
 			1521303
@@ -6360,13 +6360,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100346] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100346,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1521213,
 			1521305,
@@ -6375,13 +6375,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100351] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100351,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1522013,
 			1522301,
@@ -6390,13 +6390,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100352] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100352,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1522113,
 			1522303,
@@ -6405,13 +6405,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100353] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100353,
 		oil_limit = 18,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1522213,
 			1522305,
@@ -6420,13 +6420,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100354] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100354,
 		oil_limit = 184,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1523013,
 			1523301,
@@ -6435,13 +6435,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100355] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100355,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1523113,
 			1523304,
@@ -6451,13 +6451,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100356] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100356,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1523213,
 			1523307,
@@ -6467,13 +6467,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100361] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100361,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1500013,
 			1500301
@@ -6481,13 +6481,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100362] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100362,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1500113,
 			1500302
@@ -6497,13 +6497,13 @@ end)()
 end)()
 ;(function()
 	pg.base.chapter_auto_statistics[2100363] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100363,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1500213,
 			1500303
@@ -6511,13 +6511,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100364] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100364,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1501013,
 			1501301
@@ -6525,13 +6525,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100365] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100365,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1501113,
 			1501303
@@ -6539,13 +6539,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100366] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100366,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1501213,
 			1501305,
@@ -6554,13 +6554,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100371] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100371,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1502013,
 			1502301,
@@ -6569,13 +6569,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100372] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100372,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1502113,
 			1502303,
@@ -6584,13 +6584,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100373] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100373,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1502213,
 			1502305,
@@ -6599,13 +6599,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100374] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100374,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1503013,
 			1503301,
@@ -6614,13 +6614,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100375] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100375,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1503113,
 			1503303,
@@ -6630,13 +6630,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100376] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100376,
 		oil_limit = 257,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1503213,
 			1503305,
@@ -6646,13 +6646,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100381] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100381,
 		oil_limit = 12,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1560013,
 			1560301
@@ -6660,13 +6660,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100382] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100382,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1560113,
 			1560302
@@ -6674,13 +6674,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100383] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100383,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1560213,
 			1560303
@@ -6688,13 +6688,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100384] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100384,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1561013,
 			1561301
@@ -6702,13 +6702,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100385] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100385,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1561113,
 			1561303
@@ -6716,13 +6716,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100386] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100386,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1561213,
 			1561305,
@@ -6731,13 +6731,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100391] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100391,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1562013,
 			1562301,
@@ -6746,13 +6746,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100392] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100392,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1562113,
 			1562303,
@@ -6761,13 +6761,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100393] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100393,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1562213,
 			1562305,
@@ -6776,13 +6776,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100394] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100394,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1563013,
 			1563301,
@@ -6791,13 +6791,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100395] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100395,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1563113,
 			1563304,
@@ -6807,13 +6807,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100396] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100396,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1563213,
 			1563307,
@@ -6823,13 +6823,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100401] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100401,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1510013,
 			1510301
@@ -6837,13 +6837,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100402] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100402,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1510113,
 			1510302
@@ -6851,13 +6851,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100403] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100403,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1510213,
 			1510303
@@ -6865,13 +6865,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100404] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100404,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1511013,
 			1511301
@@ -6879,13 +6879,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100405] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100405,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1511113,
 			1511303
@@ -6893,13 +6893,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100406] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100406,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1511213,
 			1511305,
@@ -6908,13 +6908,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100411] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100411,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1512013,
 			1512301,
@@ -6923,13 +6923,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100412] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100412,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1512113,
 			1512303,
@@ -6938,13 +6938,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100413] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100413,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1512213,
 			1512305,
@@ -6953,13 +6953,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100414] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100414,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1513013,
 			1513301,
@@ -6968,13 +6968,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100415] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100415,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1513113,
 			1513304,
@@ -6984,13 +6984,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100416] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100416,
 		oil_limit = 257,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1513213,
 			1513307,
@@ -7000,13 +7000,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100421] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100421,
 		oil_limit = 12,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1600013,
 			1600301
@@ -7014,13 +7014,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100422] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100422,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1600113,
 			1600302
@@ -7028,13 +7028,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100423] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100423,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1600213,
 			1600303
@@ -7042,13 +7042,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100424] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100424,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1601013,
 			1601301
@@ -7056,13 +7056,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100425] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100425,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1601113,
 			1601303
@@ -7070,13 +7070,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100427] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100427,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1601213,
 			1601305,
@@ -7085,13 +7085,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100431] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100431,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1602013,
 			1602301,
@@ -7100,13 +7100,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100432] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100432,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1602113,
 			1602303,
@@ -7115,13 +7115,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100433] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100433,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1602213,
 			1602305,
@@ -7130,13 +7130,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100434] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100434,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1603013,
 			1603301,
@@ -7145,13 +7145,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100435] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100435,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1603113,
 			1603304,
@@ -7161,13 +7161,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100437] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100437,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1603213,
 			1603307,
@@ -7177,13 +7177,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100441] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100441,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1620013,
 			1620301
@@ -7191,13 +7191,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100442] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100442,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1620113,
 			1620302
@@ -7205,13 +7205,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100443] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100443,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1620213,
 			1620303
@@ -7219,13 +7219,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100444] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100444,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1621013,
 			1621301
@@ -7233,13 +7233,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100445] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100445,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1621113,
 			1621114,
@@ -7248,13 +7248,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100446] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100446,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1621213,
 			1621214,
@@ -7264,13 +7264,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100451] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100451,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1622013,
 			1622301,
@@ -7279,13 +7279,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100452] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100452,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1622113,
 			1622303,
@@ -7294,13 +7294,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100453] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100453,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1622213,
 			1622305,
@@ -7309,13 +7309,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100454] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100454,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1623013,
 			1623301,
@@ -7324,13 +7324,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100455] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100455,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1623113,
 			1623114,
@@ -7341,13 +7341,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100456] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100456,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1623213,
 			1623214,
@@ -7358,13 +7358,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100461] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100461,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1650013,
 			1650301
@@ -7372,13 +7372,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100462] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100462,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1650113,
 			1650302
@@ -7386,13 +7386,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100463] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100463,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1650213,
 			1650303
@@ -7400,13 +7400,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100464] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100464,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1651013,
 			1651301
@@ -7414,13 +7414,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100465] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100465,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1651113,
 			1651303
@@ -7428,13 +7428,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100466] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100466,
 		oil_limit = 18,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1651213,
 			1651214,
@@ -7444,13 +7444,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100471] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100471,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1652013,
 			1652301,
@@ -7459,13 +7459,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100472] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100472,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1652113,
 			1652303,
@@ -7474,13 +7474,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100473] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100473,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1652213,
 			1652305,
@@ -7489,13 +7489,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100474] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100474,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1653013,
 			1653301,
@@ -7504,13 +7504,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100475] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100475,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1653113,
 			1653304,
@@ -7520,13 +7520,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100476] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100476,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1653213,
 			1653214,
@@ -7537,13 +7537,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100481] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100481,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1660013,
 			1660301
@@ -7551,13 +7551,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100482] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100482,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1660113,
 			1660302
@@ -7565,13 +7565,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100483] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100483,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1660213,
 			1660303
@@ -7579,13 +7579,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100484] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100484,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1661013,
 			1661301
@@ -7593,13 +7593,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100485] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100485,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1661113,
 			1661303
@@ -7607,13 +7607,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100486] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100486,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1661213,
 			1661305,
@@ -7622,13 +7622,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100491] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100491,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1662013,
 			1662301,
@@ -7637,13 +7637,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100492] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100492,
 		oil_limit = 15,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1662113,
 			1662303,
@@ -7652,13 +7652,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100493] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100493,
 		oil_limit = 18,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1662213,
 			1662305,
@@ -7667,13 +7667,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100494] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100494,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1663013,
 			1663301,
@@ -7682,13 +7682,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100495] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100495,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1663113,
 			1663303,
@@ -7698,13 +7698,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100496] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100496,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1663213,
 			1663305,
@@ -7714,13 +7714,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100501] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100501,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1640013,
 			1640301
@@ -7728,13 +7728,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100502] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100502,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1640113,
 			1640302
@@ -7742,13 +7742,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100503] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100503,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1640213,
 			1640303
@@ -7756,13 +7756,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100504] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100504,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1641013,
 			1641301
@@ -7770,13 +7770,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100505] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100505,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1641113,
 			1641303
@@ -7784,13 +7784,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100506] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100506,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1641213,
 			1641305,
@@ -7799,13 +7799,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100511] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100511,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1642013,
 			1642301,
@@ -7814,13 +7814,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100512] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100512,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1642113,
 			1642303,
@@ -7829,13 +7829,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100513] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100513,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1642213,
 			1642305,
@@ -7844,13 +7844,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100514] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100514,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1643013,
 			1643301,
@@ -7859,13 +7859,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100515] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100515,
 		oil_limit = 235,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1643113,
 			1643304,
@@ -7875,13 +7875,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100516] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100516,
 		oil_limit = 257,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1643213,
 			1643307,
@@ -7891,13 +7891,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100521] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100521,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1680013,
 			1680301
@@ -7905,13 +7905,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100522] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100522,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1680113,
 			1680303
@@ -7919,13 +7919,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100523] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100523,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1680213,
 			1680305
@@ -7933,13 +7933,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100524] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100524,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1681013,
 			1681301
@@ -7947,13 +7947,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100525] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100525,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1681113,
 			1681304
@@ -7961,13 +7961,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100526] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100526,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1681213,
 			1681308,
@@ -7978,13 +7978,13 @@ end)()
 end)()
 ;(function()
 	pg.base.chapter_auto_statistics[2100531] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100531,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1682013,
 			1682301,
@@ -7993,13 +7993,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100532] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100532,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1682113,
 			1682304,
@@ -8008,13 +8008,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100533] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100533,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1682213,
 			1682307,
@@ -8023,13 +8023,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100534] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100534,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1683013,
 			1683301,
@@ -8038,13 +8038,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100535] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100535,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1683113,
 			1683304,
@@ -8054,13 +8054,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100536] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100536,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1683213,
 			1683308,
@@ -8070,13 +8070,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100541] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100541,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1700013,
 			1700301
@@ -8084,13 +8084,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100542] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100542,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1700113,
 			1700304
@@ -8098,13 +8098,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100543] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100543,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1700213,
 			1700307
@@ -8112,13 +8112,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100544] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100544,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1701013,
 			1701301
@@ -8126,13 +8126,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100545] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100545,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1701113,
 			1701304
@@ -8140,13 +8140,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100546] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100546,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1701213,
 			1701307,
@@ -8155,13 +8155,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100551] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100551,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1702013,
 			1702301,
@@ -8170,13 +8170,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100552] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100552,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1702113,
 			1702304,
@@ -8185,13 +8185,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100553] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100553,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1702213,
 			1702307,
@@ -8200,13 +8200,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100554] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100554,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1703013,
 			1703301,
@@ -8215,13 +8215,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100555] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100555,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1703113,
 			1703304,
@@ -8231,13 +8231,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100556] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100556,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1703213,
 			1703307,
@@ -8247,13 +8247,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100561] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100561,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1710013,
 			1710301
@@ -8261,13 +8261,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100562] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100562,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1710113,
 			1710303
@@ -8275,13 +8275,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100563] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100563,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1710213,
 			1710305
@@ -8289,13 +8289,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100564] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100564,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1711013,
 			1711301
@@ -8303,13 +8303,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100565] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100565,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1711113,
 			1711303
@@ -8317,13 +8317,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100566] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100566,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1711213,
 			1711305,
@@ -8332,13 +8332,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100571] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100571,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1712013,
 			1712301,
@@ -8347,13 +8347,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100572] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100572,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1712113,
 			1712303,
@@ -8362,13 +8362,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100573] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100573,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1712213,
 			1712305,
@@ -8377,13 +8377,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100574] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100574,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1713013,
 			1713301,
@@ -8392,13 +8392,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100575] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100575,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1713113,
 			1713303,
@@ -8408,13 +8408,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100576] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100576,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1713213,
 			1713306,
@@ -8424,13 +8424,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100581] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100581,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1720013,
 			1720301
@@ -8438,13 +8438,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100582] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100582,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1720113,
 			1720302
@@ -8452,13 +8452,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100583] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100583,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1720213,
 			1720304
@@ -8466,13 +8466,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100584] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100584,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1721013,
 			1721301
@@ -8480,13 +8480,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100585] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100585,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1721113,
 			1721303
@@ -8494,13 +8494,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100586] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100586,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1721213,
 			1721305,
@@ -8509,13 +8509,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100591] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100591,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1722013,
 			1722301,
@@ -8524,13 +8524,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100592] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100592,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1722113,
 			1722303,
@@ -8539,13 +8539,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100593] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100593,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1722213,
 			1722306,
@@ -8554,13 +8554,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100594] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100594,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1723013,
 			1723301,
@@ -8569,13 +8569,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100595] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100595,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1723113,
 			1723303,
@@ -8585,13 +8585,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100596] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100596,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1723213,
 			1723305,
@@ -8601,13 +8601,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100621] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100621,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1750013,
 			1750301
@@ -8615,13 +8615,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100622] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100622,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1750113,
 			1750302
@@ -8629,13 +8629,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100623] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100623,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1750213,
 			1750304
@@ -8643,13 +8643,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100624] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100624,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1751013,
 			1751301
@@ -8657,13 +8657,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100625] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100625,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1751113,
 			1751302
@@ -8671,13 +8671,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100626] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100626,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1751213,
 			1751304,
@@ -8686,13 +8686,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100631] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100631,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1752013,
 			1752301,
@@ -8701,13 +8701,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100632] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100632,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1752113,
 			1752302,
@@ -8716,13 +8716,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100633] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100633,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1752213,
 			1752304,
@@ -8731,13 +8731,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100634] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100634,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1753013,
 			1753301,
@@ -8746,13 +8746,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100635] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100635,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1753113,
 			1753303,
@@ -8762,13 +8762,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100636] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100636,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1753213,
 			1753305,
@@ -8778,13 +8778,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100601] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 62,
+		drop_expbook = 0,
 		id = 2100601,
 		oil_limit = 22,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1740013,
 			1740301
@@ -8792,13 +8792,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100602] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2100602,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1740113,
 			1740303
@@ -8806,13 +8806,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100603] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2100603,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1740213,
 			1740304
@@ -8820,13 +8820,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100604] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2100604,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1741013,
 			1741301
@@ -8834,13 +8834,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100605] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2100605,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1741113,
 			1741302
@@ -8848,13 +8848,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100606] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2100606,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1741213,
 			1741303,
@@ -8863,13 +8863,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100611] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 262,
+		drop_expbook = 0,
 		id = 2100611,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1742013,
 			1742301,
@@ -8878,13 +8878,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100612] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2100612,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1742113,
 			1742303,
@@ -8893,13 +8893,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100613] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2100613,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1742213,
 			1742304,
@@ -8908,13 +8908,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100614] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2100614,
 		oil_limit = 194,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1743013,
 			1743301,
@@ -8923,13 +8923,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100615] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2100615,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1743113,
 			1743302,
@@ -8939,13 +8939,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2100616] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2100616,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1743213,
 			1743303,
@@ -8955,52 +8955,52 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200001] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2200001,
 		oil_limit = 19,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			10500
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200002] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2200002,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			10501
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200003] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 140,
+		drop_expbook = 0,
 		id = 2200003,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			10502
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200011] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 140,
+		drop_expbook = 0,
 		id = 2200011,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1071500,
 			1071050,
@@ -9009,117 +9009,117 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200012] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 175,
+		drop_expbook = 0,
 		id = 2200012,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1072500
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200013] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2200013,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1073500
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200021] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 189,
+		drop_expbook = 0,
 		id = 2200021,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1050500
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200022] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 217,
+		drop_expbook = 0,
 		id = 2200022,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1051500
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200023] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 245,
+		drop_expbook = 0,
 		id = 2200023,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1052500
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200031] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 119,
+		drop_expbook = 0,
 		id = 2200031,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1130500
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200032] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 154,
+		drop_expbook = 0,
 		id = 2200032,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1131500
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200033] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 189,
+		drop_expbook = 0,
 		id = 2200033,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1132500
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200041] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 50,
+		drop_expbook = 0,
 		id = 2200041,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1280013,
 			1280021
@@ -9127,13 +9127,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200042] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2200042,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1280043,
 			1280051
@@ -9141,13 +9141,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200043] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 175,
+		drop_expbook = 0,
 		id = 2200043,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1280073,
 			1280081,
@@ -9156,13 +9156,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200044] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 227,
+		drop_expbook = 0,
 		id = 2200044,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1280103,
 			1280111,
@@ -9171,13 +9171,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200045] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2200045,
 		oil_limit = 174,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1280133,
 			1280141,
@@ -9187,52 +9187,52 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200051] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2200051,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1170101
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200052] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 175,
+		drop_expbook = 0,
 		id = 2200052,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1170102
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200053] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2200053,
 		oil_limit = 152,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1170103
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200061] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2200061,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1270013,
 			1270062
@@ -9240,13 +9240,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200062] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2200062,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1270033,
 			1270073,
@@ -9255,13 +9255,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200063] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2200063,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1270053,
 			1270082,
@@ -9271,13 +9271,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200071] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 50,
+		drop_expbook = 0,
 		id = 2200071,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1470013,
 			1470301
@@ -9285,13 +9285,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200072] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2200072,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1471013,
 			1471301
@@ -9299,13 +9299,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200073] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 175,
+		drop_expbook = 0,
 		id = 2200073,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1472013,
 			1472301,
@@ -9314,13 +9314,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200074] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 227,
+		drop_expbook = 0,
 		id = 2200074,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1473013,
 			1473301,
@@ -9329,13 +9329,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200075] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2200075,
 		oil_limit = 174,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1474013,
 			1474301,
@@ -9345,13 +9345,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200082] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2200082,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1210113,
 			1210111
@@ -9359,13 +9359,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200083] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 175,
+		drop_expbook = 0,
 		id = 2200083,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1210213,
 			1210211,
@@ -9374,13 +9374,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200084] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 227,
+		drop_expbook = 0,
 		id = 2200084,
 		oil_limit = 152,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1210313,
 			1210311,
@@ -9389,13 +9389,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200091] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2200091,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1380013,
 			1380004
@@ -9403,13 +9403,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200092] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2200092,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1380113,
 			1380005
@@ -9417,13 +9417,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200093] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2200093,
 		oil_limit = 152,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1380213,
 			1380006
@@ -9433,13 +9433,13 @@ end)()
 end)()
 ;(function()
 	pg.base.chapter_auto_statistics[2200101] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2200101,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1400013,
 			1400302
@@ -9447,13 +9447,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200102] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2200102,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1400113,
 			1400304,
@@ -9462,13 +9462,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200103] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2200103,
 		oil_limit = 152,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1400213,
 			1400306,
@@ -9478,52 +9478,52 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200111] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2200111,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1460013
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200112] = {
-		time_correction = 0,
 		enemy_times = 4,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2200112,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1461013
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200113] = {
-		time_correction = 0,
 		enemy_times = 5,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2200113,
 		oil_limit = 152,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1462013
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200121] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2200121,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1580013,
 			1580021
@@ -9531,13 +9531,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200122] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2200122,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1580113,
 			1580121,
@@ -9546,13 +9546,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200123] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2200123,
 		oil_limit = 152,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1580213,
 			1580221,
@@ -9562,13 +9562,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200131] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 50,
+		drop_expbook = 0,
 		id = 2200131,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1630013,
 			1630301
@@ -9576,13 +9576,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200132] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 140,
+		drop_expbook = 0,
 		id = 2200132,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1631013,
 			1631301
@@ -9590,13 +9590,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200133] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2200133,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1632013,
 			1632301,
@@ -9605,13 +9605,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200134] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2200134,
 		oil_limit = 140,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1633013,
 			1633301,
@@ -9621,13 +9621,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200141] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 50,
+		drop_expbook = 0,
 		id = 2200141,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1760013,
 			1760301
@@ -9635,13 +9635,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200142] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2200142,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1761013,
 			1761301
@@ -9649,13 +9649,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200143] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 140,
+		drop_expbook = 0,
 		id = 2200143,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1762013,
 			1762301,
@@ -9664,13 +9664,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200144] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2200144,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1763013,
 			1763301,
@@ -9679,13 +9679,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200145] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2200145,
 		oil_limit = 160,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1764013,
 			1764301,
@@ -9695,13 +9695,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200146] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2200146,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1765013,
 			1765301,
@@ -9711,13 +9711,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200151] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 50,
+		drop_expbook = 0,
 		id = 2200151,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1670013,
 			1670301
@@ -9725,13 +9725,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200152] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 140,
+		drop_expbook = 0,
 		id = 2200152,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1671013,
 			1671301
@@ -9739,13 +9739,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200153] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2200153,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1672013,
 			1672301,
@@ -9754,13 +9754,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200154] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2200154,
 		oil_limit = 140,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1673013,
 			1673301,
@@ -9770,13 +9770,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200161] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2200161,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1730013,
 			1730301
@@ -9784,13 +9784,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200162] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2200162,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1731013,
 			1731301,
@@ -9799,13 +9799,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200163] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2200163,
 		oil_limit = 152,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1732013,
 			1732301,
@@ -9815,91 +9815,91 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200171] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2200171,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1820013
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200172] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 157,
+		drop_expbook = 0,
 		id = 2200172,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1821013
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200173] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2200173,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1822013
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200174] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2200174,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1827013
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200175] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 427,
+		drop_expbook = 0,
 		id = 2200175,
 		oil_limit = 223,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1828013
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200176] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 577,
+		drop_expbook = 0,
 		id = 2200176,
 		oil_limit = 267,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1829013
 		},
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200181] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 50,
+		drop_expbook = 0,
 		id = 2200181,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1860013,
 			1860301
@@ -9907,13 +9907,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200182] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2200182,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1861013,
 			1861301
@@ -9921,13 +9921,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200183] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 140,
+		drop_expbook = 0,
 		id = 2200183,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1862013,
 			1862301,
@@ -9936,13 +9936,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200184] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2200184,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1863013,
 			1863301,
@@ -9951,13 +9951,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200185] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2200185,
 		oil_limit = 160,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1864013,
 			1864301,
@@ -9967,13 +9967,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200186] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2200186,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1865013,
 			1865301,
@@ -9983,13 +9983,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200191] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 50,
+		drop_expbook = 0,
 		id = 2200191,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1970013,
 			1970301
@@ -9997,13 +9997,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200192] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 75,
+		drop_expbook = 0,
 		id = 2200192,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1971013,
 			1971301
@@ -10011,13 +10011,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200193] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 140,
+		drop_expbook = 0,
 		id = 2200193,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1972013,
 			1972301,
@@ -10026,13 +10026,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200194] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 210,
+		drop_expbook = 0,
 		id = 2200194,
 		oil_limit = 28,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1973013,
 			1973301,
@@ -10041,13 +10041,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200195] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 360,
+		drop_expbook = 0,
 		id = 2200195,
 		oil_limit = 160,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1974013,
 			1974301,
@@ -10057,13 +10057,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200196] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 450,
+		drop_expbook = 0,
 		id = 2200196,
 		oil_limit = 245,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1975013,
 			1975301,
@@ -10073,13 +10073,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200201] = {
-		time_correction = 0,
 		enemy_times = 3,
+		time_correction = 0,
 		base_class_exp = 122,
+		drop_expbook = 0,
 		id = 2200201,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1840013,
 			1840301
@@ -10087,13 +10087,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200202] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 192,
+		drop_expbook = 0,
 		id = 2200202,
 		oil_limit = 25,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1841013,
 			1841301,
@@ -10102,13 +10102,13 @@ end)()
 		drop_display_extra = {}
 	}
 	pg.base.chapter_auto_statistics[2200203] = {
-		time_correction = 0,
 		enemy_times = 2,
+		time_correction = 0,
 		base_class_exp = 382,
+		drop_expbook = 0,
 		id = 2200203,
 		oil_limit = 152,
 		time_rate = 1,
-		drop_expbook = 0,
 		boss_expedition_id = {
 			1842013,
 			1842301,

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_162",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Royal Fortune somehow fired herself up, and went to the great lighthouse on Isla Tercera.",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			hidePaintObj = true,
 			say = "En route there, she overheard people talking about the Nebula Guardians proactively wiping out the enemy in nearby waters.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			hidePaintObj = true,
 			say = "These heroics sparked a fighting spirit in many of the fleets. Morale on the islands was high, despite them now being three days into a siege.",
@@ -55,9 +55,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_jufengv3_1",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Royal Fortune and company passed through the defensive barrier, and arrived at the foot of the lighthouse.",
 			typewriter = {
@@ -65,17 +65,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -102,11 +102,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "This is where I sensed it was most likely we'd find a mindblowing treasure!",
@@ -176,11 +176,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Terminal, open the door!",
@@ -190,27 +190,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "Her trusty companion did not let them down.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -218,8 +218,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "After just a quick scan, Terminal activated a set of hidden doors, allowing the group to search the lighthouse's interior.",
@@ -229,27 +229,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "To their surprise, however, there was absolutely nothing inside it except for a spiral staircase leading upward.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -272,11 +272,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Dolphin, is your treasure sense tingling?",
@@ -331,27 +331,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "And so, the group arrived at the summit of the lighthouse.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "They found no lamp there in the center, only a pillar made of a black, metallic material.",
@@ -370,8 +370,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "The first to begin inspecting it were none other than the two envoys from the Church of the Goddess.",
@@ -396,28 +396,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv3_cg3",
+			bgm = "theme-ganjisawai",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ganj-i-Sawai scooped out a handful of liquid flame from a lantern she had brought, smearing it on Pearl's forehead and palms.",
-			bgm = "theme-ganjisawai",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -425,8 +425,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg3",
 			hidePaintObj = true,
 			say = "Pearl then set her sights on a particular spot of the pillar and gently touched it with her left hand.",
@@ -436,27 +436,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_cg4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_cg4",
 			say = "The pillar let out a buzzing sound.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -464,8 +464,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg4",
 			hidePaintObj = true,
 			say = "Countless metallic plates began to shift up and down and split apart, beginning from the spot that she touched.",
@@ -475,8 +475,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg4",
 			hidePaintObj = true,
 			say = "They were like the throbbing scales of some enormous beast made of steel. Through the cracks, a red light slipped in and out of view.",
@@ -491,8 +491,8 @@ return {
 			bgName = "bg_jufengv3_cg4",
 			factiontag = "Church of the Goddess",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Ganj-i-Sawai",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "\"O Goddess, may your light illuminate the path...\"",
 			typewriter = {
@@ -501,8 +501,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg4",
 			hidePaintObj = true,
 			say = "Ganj-i-Sawai took out another handful of flame from the lantern, this time applying it to Pearl's staff.",
@@ -512,8 +512,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg4",
 			hidePaintObj = true,
 			say = "Then, Pearl held the staff up, and firmly struck the spot she had touched with her hand.",
@@ -523,27 +523,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_cg5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_cg5",
 			say = "The strike from the staff made the metallic plates vanish instantly in a burst of flame, revealing an object hidden within the pillar.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -556,8 +556,8 @@ return {
 			bgName = "bg_jufengv3_cg5",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Royal Fortune",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "What the...",
 			typewriter = {
@@ -571,8 +571,8 @@ return {
 			bgName = "bg_jufengv3_cg5",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Queen Anne's Revenge",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A metallic ball?",
 			typewriter = {
@@ -586,8 +586,8 @@ return {
 			bgName = "bg_jufengv3_cg5",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Dolphin",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Oh! This is it! The mindblowing treasure!",
 			typewriter = {
@@ -601,8 +601,8 @@ return {
 			bgName = "bg_jufengv3_cg5",
 			factiontag = "Church of the Goddess",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Ganj-i-Sawai",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Compiler's Eyes...",
 			typewriter = {
@@ -616,8 +616,8 @@ return {
 			bgName = "bg_jufengv3_cg5",
 			factiontag = "Church of the Goddess",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Ganj-i-Sawai",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Oh no! Ladies, look out!",
 			typewriter = {
@@ -626,27 +626,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_cg6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_cg6",
 			say = "With the wall of metal gone, the metallic sphere so-named \"Compiler's Eyes\" lay itself bare.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -654,8 +654,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg6",
 			hidePaintObj = true,
 			say = "Without any warning, it shot out a dazzling beam of light toward the sky.",
@@ -665,8 +665,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg6",
 			hidePaintObj = true,
 			say = "The beam dispelled the abnormal night sky hanging above Islas de Libertád. This also ignited a ferociousness within the blocked-out skelebeasts.",
@@ -681,8 +681,8 @@ return {
 			bgName = "bg_jufengv3_cg6",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Queen Anne's Revenge",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ah! The night-sky barrier's gone!",
 			typewriter = {
@@ -696,8 +696,8 @@ return {
 			bgName = "bg_jufengv3_cg6",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Royal James",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Oh no! Look! The skelebeasts have all gone mental and are coming for us!",
 			typewriter = {
@@ -707,9 +707,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "bg_jufengv3_2",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			bgName = "bg_jufengv3_2",
 			actor = 9600070,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -720,17 +720,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

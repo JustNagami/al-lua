@@ -1,8 +1,8 @@
 return {
 	hideRecord = true,
 	mode = 2,
-	id = "DORM3DDAILYCONVERSATION4",
 	alpha = 0,
+	id = "DORM3DDAILYCONVERSATION4",
 	hideSkip = true,
 	hideAuto = true,
 	scripts = {

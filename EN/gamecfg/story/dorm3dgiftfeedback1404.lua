@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK1404",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK1404",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 49905,
-			say = "Ooh, you know exactly what I like.",
 			voice = "event:/dorm/drom3d_aegir_gift1_voice1/drom3d_aegir_gift1_voice1",
+			actorName = 49905,
+			nameColor = "#FFFFFF",
+			say = "Ooh, you know exactly what I like.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -47,10 +47,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFFFFF",
-			actorName = 49905,
-			say = "Best put it to good use right now. Let's drink the day away, Commander.",
 			voice = "event:/dorm/drom3d_aegir_gift1_voice2/drom3d_aegir_gift1_voice2",
+			actorName = 49905,
+			nameColor = "#FFFFFF",
+			say = "Best put it to good use right now. Let's drink the day away, Commander.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

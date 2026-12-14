@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
-			say = "After being dry for days, our reservoir was filled with clear water again, alleviating our concerns about the castle's water supply for the time being.",
 			bgm = "sk-az-pv2",
+			say = "After being dry for days, our reservoir was filled with clear water again, alleviating our concerns about the castle's water supply for the time being.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "However, I've heard rumors that the reservoir's supply is extremely irregular at certain times of day, so I've come to investigate.",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "Just as I arrive, I hear a faint cry for help coming from the lakeside.",
 			typewriter = {
@@ -70,11 +70,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 305161,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305161,
 			nameColor = "#A9F548FF",
 			say = "There is a girl stuck in a strange face-down pose with her hands tied. She seems to be on the brink of collapsing and falling into the water.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -214,11 +214,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 305161,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305161,
 			nameColor = "#A9F548FF",
 			say = "She slightly lifts her head. Wet tufts of long hair stick to her soft lips, making her look extra fragile and endearing.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -240,11 +240,11 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_539",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 305161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Honestly, your acting's pretty good.",
 			typewriter = {
 				speed = 0.05,
@@ -255,11 +255,11 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_539",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 305161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "The knot gives it away, though. You tied it yourself, didn't you?",
 			typewriter = {
 				speed = 0.05,
@@ -282,11 +282,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_539",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 305161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I'm the lord of the castle. I know how a knot was tied from looking at it.",
 			typewriter = {
 				speed = 0.05,
@@ -297,11 +297,11 @@ return {
 			expression = 13,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 305161,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305161,
 			nameColor = "#A9F548FF",
 			say = "Realizing that I've seen through her lie, the girl's arms slowly stop squirming, and she cracks a poorly-concealed, cunning smile.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -347,11 +347,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 305161,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305161,
 			nameColor = "#A9F548FF",
 			say = "Crawling on her stomach, she approaches me, and then suddenly undoes the knot around her wrists.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -361,11 +361,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 305161,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305161,
 			nameColor = "#A9F548FF",
 			say = "Although she leaps at me without a moment's hesitation, she halts right the next moment, as though stopped by some invisible force.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -387,11 +387,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_539",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 305161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Would you believe me if I said \"nothing\"?",
 			typewriter = {
 				speed = 0.05,
@@ -438,11 +438,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_539",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 305161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You're the one who's responsible for the reservoir's irregularity, aren't you?",
 			typewriter = {
 				speed = 0.05,

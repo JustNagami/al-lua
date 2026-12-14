@@ -2,16 +2,16 @@ local var_0_0 = class("ResolveEquipmentLayer", import("..base.BaseUI"))
 local var_0_1 = "resolve_equipment_option_all"
 local var_0_2 = {
 	SR = "SR",
+	SSR = "SSR",
 	ALL = "ALL",
 	R = "R",
-	SSR = "SSR",
 	N = "N"
 }
 local var_0_3 = {
 	N = "N",
 	SR = "SR",
-	R = "R",
-	SSR = "SSR"
+	SSR = "SSR",
+	R = "R"
 }
 local var_0_4 = {
 	[var_0_2.N] = {
@@ -38,8 +38,8 @@ local var_0_4 = {
 local var_0_5 = {
 	ALL = 3,
 	PART = 2,
-	GREY = 0,
-	NONE = 1
+	NONE = 1,
+	GREY = 0
 }
 
 function var_0_0.getUIName(arg_1_0)

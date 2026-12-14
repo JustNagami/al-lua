@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_670",
+			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "With Plymouth's help, I make it out of the hospital room.",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "The sky is dark, and the dim corridor is illuminated only by what faint light leaks from the sickrooms.",
@@ -67,11 +67,11 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "Head Nurse",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yes, they're all on Director Superb's surgery list.",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "Plymouth unlocks the sickrooms, and I hear hurried footsteps from inside.",
@@ -120,8 +120,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					number = 3
@@ -137,8 +137,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 1.5,
 					dur = 0.1,
 					number = 3
@@ -154,8 +154,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 3,
 					dur = 0.1,
 					number = 3
@@ -163,12 +163,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_670",
+			soundeffect = "event:/ui/tiji",
 			hidePaintObj = true,
 			say = "Ah...!",
-			soundeffect = "event:/ui/tiji",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "The moment the door swings open, Santa Fe bursts out of the sickroom and bumps into my chest.",
@@ -241,10 +241,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hold on one darn minute... What's the scary head nurse doing with you?! Don't tell me... They already modified you, and now you're one of them?!",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			portrait = 401110,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
+			actorName = "Z11",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Z11",
+			hidePaintObj = true,
 			say = "Wh-what happened...?",
 			typewriter = {
 				speed = 0.05,
@@ -312,8 +312,8 @@ return {
 			bgName = "star_level_bg_670",
 			factiontag = "Ordinary Patient",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Surrey",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Do you require assistance?",
 			typewriter = {
@@ -322,8 +322,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "Patients in the other sickrooms notice the commotion and apprehensively peek out their heads.",
@@ -333,27 +333,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_309",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_309",
 			say = "I gather everyone and sum up what we know about the situation.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -364,10 +364,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nyahaha~ I signed up for the trial run because Moritz said this place has crazy good gossip...",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She didn't tell me it'd be so freakin' scary though!",
 			typewriter = {
 				speed = 0.05,
@@ -392,10 +392,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I-I'm only here because I bumped into Moritz and she asked for my help with something...",
 			typewriter = {
 				speed = 0.05,
@@ -406,10 +406,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A-and I can't say no when people ask me like that... So she had me put on a blindfold and brought me here...",
 			typewriter = {
 				speed = 0.05,
@@ -460,27 +460,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_309",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_309",
 			say = "A few hours later...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -506,10 +506,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yaaaawn... Huh? Wait, what time is it?",
 			typewriter = {
 				speed = 0.05,
@@ -520,10 +520,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Zzz...",
 			typewriter = {
 				speed = 0.05,
@@ -574,10 +574,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "H-Huh?! N-no, we're good...!",
 			typewriter = {
 				speed = 0.05,
@@ -611,10 +611,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_309",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actorName = "Everyone",
 			say = "Set sail!",
 			typewriter = {
@@ -631,28 +631,28 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_670",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander... Is it just me, or did the atmosphere change all of a sudden?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -673,10 +673,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This corridor just goes on and on and on... We've been walking forever and it doesn't end.",
 			typewriter = {
 				speed = 0.05,
@@ -684,8 +684,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "I walk sandwiched between Santa Fe and Z11, who each cling to one of my arms, with Plymouth hugging my shoulders from behind...",
@@ -695,8 +695,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "We walk down the hall in this strange formation.",
@@ -709,10 +709,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That room ahead of us... Is that a bathroom?",
 			typewriter = {
 				speed = 0.05,
@@ -738,10 +738,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, no... Are we trapped in here?!",
 			typewriter = {
 				speed = 0.05,
@@ -824,8 +824,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "Around the same time Surrey finishes her story, a bell tolls, its heavy ringing reverberating through the hospital.",
@@ -866,10 +866,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "R-right...! We'll be fine so long as we keep our hands off the faucets! When you put it like that, it's not that scary...",
 			typewriter = {
 				speed = 0.05,
@@ -877,8 +877,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "(Whoosh––!)",
@@ -888,8 +888,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "Just then, we hear the rumble of running water coming from the bathroom. For some reason, Surrey was meticulously scrubbing her face at the sink.",
@@ -902,10 +902,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "AAAAAAAAAAAAAAH! Why did you do that?! You're the one who said we shouldn't turn on the faucet!",
 			typewriter = {
 				speed = 0.05,
@@ -929,8 +929,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 2500,
+					type = "move",
 					delay = 1,
 					dur = 1,
 					x = 0
@@ -938,8 +938,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "Monster",
 			dir = 1,
@@ -952,8 +952,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "No sooner than she says that, a massive shadow emerges from the bathroom window and swipes its massive claws, grabbing Surrey and dragging her out.",
@@ -966,10 +966,10 @@ return {
 			portrait = 102341,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
+			actorName = "Santa Fe",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Santa Fe",
+			hidePaintObj = true,
 			say = "Waaah! Surrey!",
 			typewriter = {
 				speed = 0.05,
@@ -980,10 +980,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "M-m-m-m-m-monster! Outside the window! Run!",
 			typewriter = {
 				speed = 0.05,
@@ -991,8 +991,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 1,
 					x = 2500
@@ -1000,8 +1000,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "Before we can make sense of the situation, I get pulled along by everyone else and we plunge into the darkness.",
@@ -1013,28 +1013,28 @@ return {
 		{
 			expression = 10,
 			side = 2,
-			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_670",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "C-Commander... I can't run anymore...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1060,10 +1060,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Waaah... It got Surrey, and now we're all next on the chopping block...",
 			typewriter = {
 				speed = 0.05,
@@ -1097,8 +1097,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "We all stop in our tracks and look at the \"monster\" behind us.",
@@ -1108,8 +1108,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "The monster pursues us with little, unsteady steps.",
@@ -1134,8 +1134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "The monster's steps sway even harder, and it looks like it's about to fall over...",
@@ -1145,12 +1145,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_670",
+			soundeffect = "event:/ui/baozha1",
 			hidePaintObj = true,
 			say = "Ah...!",
-			soundeffect = "event:/ui/baozha1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1196,14 +1196,14 @@ return {
 			}
 		},
 		{
-			actor = 501020,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_670",
 			factiontag = "Monster?",
 			dir = 1,
-			actorName = "Fu Shun & Fu Po & Fei Yuen",
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			actor = 501020,
+			actorName = "Fu Shun & Fu Po & Fei Yuen",
 			hidePaintObj = true,
 			say = "Wawawa...!",
 			typewriter = {
@@ -1240,8 +1240,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "With a heavy thud, the \"monster\" falls over, and a trio of petite figures crawl out of it.",
@@ -1309,8 +1309,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1.2,
 					dur = 1,
 					x = -2500
@@ -1318,8 +1318,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "The trio disappears down the dark corridor, dragging their monster costume along.",

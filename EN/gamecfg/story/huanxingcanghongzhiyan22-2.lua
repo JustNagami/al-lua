@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
-			actorName = "False Amagi",
 			side = 2,
-			say = "Well, well. Here you are, like a moth to the flames.",
+			bgName = "bg_canghongzhiyan_1",
 			bgm = "theme-akagi-inside",
+			actor = 900445,
+			actorName = "False Amagi",
+			hidePaintObj = true,
+			say = "Well, well. Here you are, like a moth to the flames.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -38,10 +38,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I know what you are. Your bluffs work no longer.",
 			typewriter = {
 				speed = 0.05,
@@ -65,10 +65,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You are a being born of obsession. You carry that obsession with you.",
 			typewriter = {
 				speed = 0.05,
@@ -79,10 +79,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You denied Amagi's existence and went so far as to try to replace her concept by \"reviving her.\"",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You will reappropriate Amagi's concept no longer, vile monster!",
 			typewriter = {
 				speed = 0.05,
@@ -172,10 +172,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You're hopeless.",
 			typewriter = {
 				speed = 0.05,
@@ -191,10 +191,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I regret ever speaking to you.",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You are a manifestation of obsession and should disappear like one!",
 			typewriter = {
 				speed = 0.05,
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Many Amagis",
+			side = 2,
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -241,8 +241,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 2.4,
 					name = "tiancheng_m_quzhu",
+					time = 2.4,
 					spine = {
 						action = "move",
 						scale = 0.9
@@ -259,9 +259,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "tiancheng_m_zhanlie",
 					time = 3.2,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 0.9
@@ -278,9 +278,9 @@ return {
 					}
 				},
 				{
-					delay = 0.6,
 					name = "tiancheng_m_qingxun",
 					time = 2.8,
+					delay = 0.6,
 					spine = {
 						action = "move",
 						scale = 0.9
@@ -297,9 +297,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "tiancheng_m_qianting",
 					time = 3,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 0.9
@@ -316,9 +316,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "tiancheng_m_zhongxun",
 					time = 2.9,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 0.9
@@ -335,9 +335,9 @@ return {
 					}
 				},
 				{
-					delay = 1.5,
 					name = "tiancheng_m_hangmu",
 					time = 3.3,
+					delay = 1.5,
 					spine = {
 						action = "move",
 						scale = 0.9

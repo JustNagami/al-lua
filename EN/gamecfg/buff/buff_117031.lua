@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -17,8 +17,8 @@ return {
 				"onFinishGame"
 			},
 			arg_list = {
-				casterCurretnHPRatio = 1,
-				recoilRate = 0.8
+				recoilRate = 0.8,
+				casterCurretnHPRatio = 1
 			}
 		},
 		{

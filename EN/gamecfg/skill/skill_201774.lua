@@ -17,10 +17,10 @@ return {
 						},
 						phase = {
 							{
-								switchType = 1,
+								switchParam = 60,
 								switchTo = 1,
 								index = 0,
-								switchParam = 60,
+								switchType = 1,
 								setAI = 70263,
 								addWeapon = {
 									45453,
@@ -28,11 +28,11 @@ return {
 								}
 							},
 							{
-								switchParam = -120,
+								switchType = 4,
 								dive = "STATE_RETREAT",
 								switchTo = 2,
 								index = 1,
-								switchType = 4
+								switchParam = -120
 							},
 							{
 								index = 2,
@@ -112,8 +112,8 @@ return {
 			}
 		}
 	},
-	id = 201300,
-	name = "2026伯利欣根活动 剧情战触发",
 	cd = 0,
-	painting = 0
+	name = "2026伯利欣根活动 剧情战触发",
+	painting = 0,
+	id = 201300
 }

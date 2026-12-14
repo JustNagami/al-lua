@@ -1,22 +1,22 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DHELLO206",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO206",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
-			actorName = 30221,
-			nameColor = "#FFFFFF",
-			hidePaintObj = true,
-			say = "Hmm... I noticed you've been getting more organized lately. I hope that's because I've been of help in some way. If you also need assistance with anything work-related, please don't hesitate to let me know.",
 			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello6",
+			actorName = 30221,
+			hidePaintObj = true,
+			side = 2,
+			nameColor = "#FFFFFF",
+			say = "Hmm... I noticed you've been getting more organized lately. I hope that's because I've been of help in some way. If you also need assistance with anything work-related, please don't hesitate to let me know.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

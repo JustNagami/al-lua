@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201830,
-				target = "TargetSelf",
-				time = 2
+				time = 2,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -27,9 +27,9 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
-	name = "2026本宁顿活动 侵蚀性络合物",
 	init_effect = "",
+	name = "2026本宁顿活动 侵蚀性络合物",
+	time = 0,
 	stack = 1,
 	id = 201829,
 	picture = "",

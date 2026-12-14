@@ -10,27 +10,27 @@ return {
 			portrait = 402071,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actorName = "\"Codex Magicus\"",
-			say = "...I'll hold you to that promise, Commander.",
 			bgm = "story-mirrorheart-mystic",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "...I'll hold you to that promise, Commander.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -51,27 +51,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_589",
 			say = "......",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "......",
@@ -93,10 +93,10 @@ return {
 			portrait = 403041,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			actorName = "Deutschland",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Deutschland",
+			hidePaintObj = true,
 			say = "The spires on every floor of Aberrinth have been destroyed...",
 			typewriter = {
 				speed = 0.05,
@@ -120,10 +120,10 @@ return {
 			portrait = 206072,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			actorName = "Albion",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Albion",
+			hidePaintObj = true,
 			say = "Then Benedictus will fall once again.",
 			typewriter = {
 				speed = 0.05,
@@ -131,30 +131,30 @@ return {
 			}
 		},
 		{
-			actor = 807020,
-			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Let's not fret too much for now. The Commander is still sleeping, so we'll have plenty of time to analyze...",
 			bgm = "battle-tulipa",
+			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Let's not fret too much for now. The Commander is still sleeping, so we'll have plenty of time to analyze...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -165,10 +165,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Huh? C-Commander, you're awake!",
 			typewriter = {
 				speed = 0.05,
@@ -192,10 +192,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "For like an entire day!",
 			typewriter = {
 				speed = 0.05,
@@ -271,10 +271,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Even if we could leave Aberrinth, we have no hope of reaching Benedictus.",
 			typewriter = {
 				speed = 0.05,
@@ -285,10 +285,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Based on her claims, Principal Clemenceau is a pawn of the Calamitous One.",
 			typewriter = {
 				speed = 0.05,
@@ -299,10 +299,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah. I feel it, too... Benedictus is in grave danger.",
 			typewriter = {
 				speed = 0.05,
@@ -397,13 +397,13 @@ return {
 			}
 		},
 		{
-			actor = 804010,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 804010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What about warp magic?",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_584",
-			actorName = "Codex Magicus",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
-			nameColor = "#A9F548FF",
+			actorName = "Codex Magicus",
 			hidePaintObj = true,
 			say = "Character Supplement: Ikazuchi and Inazuma. Twin elven goddesses. They have the power to create warp tunnels across dimensions.",
 			typewriter = {
@@ -442,10 +442,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The summoning spell...",
 			typewriter = {
 				speed = 0.05,
@@ -456,10 +456,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I think we're all thinking the same thing.",
 			typewriter = {
 				speed = 0.05,
@@ -470,10 +470,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Could it be?!",
 			typewriter = {
 				speed = 0.05,
@@ -484,10 +484,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1199010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, I think I represent all elves when I say, thank you so much for all of you and your teams' efforts.",
 			typewriter = {
 				speed = 0.05,
@@ -498,10 +498,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1199010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's work together, activate the twin goddess summoning circle, and begin our counteroffensive!",
 			typewriter = {
 				speed = 0.05,
@@ -509,29 +509,29 @@ return {
 			}
 		},
 		{
-			actor = 206072,
-			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 206072,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Behold thunder and lightning, most radiant twins among the gods.\"",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -578,30 +578,30 @@ return {
 			}
 		},
 		{
-			actor = 301113,
 			side = 2,
 			bgName = "bg_qiyuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "I see... Look who called for our help.",
 			bgm = "theme-ganjisawai",
+			actor = 301113,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "I see... Look who called for our help.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -644,10 +644,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiyuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301113,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This is the final request that we twin goddesses can fulfill for you.",
 			typewriter = {
 				speed = 0.05,
@@ -658,10 +658,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_qiyuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301113,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's your war, mortals. Throw yourselves into it all you want!",
 			typewriter = {
 				speed = 0.05,
@@ -669,8 +669,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_1",
 			hidePaintObj = true,
 			say = "As the rain, thunder, and lightning fade, a rainbow bridge to Benedictus appears.",

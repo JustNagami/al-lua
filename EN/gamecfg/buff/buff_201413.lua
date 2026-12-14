@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025狮UR活动 剧情战触发 召唤塞壬单位",
 	init_effect = "",
+	name = "2025狮UR活动 剧情战触发 召唤塞壬单位",
+	time = 0,
 	stack = 1,
 	id = 201413,
 	picture = "",
@@ -34,8 +34,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201414,
-				target = "TargetSelf",
-				time = 1
+				time = 1,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -45,8 +45,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201416,
-				target = "TargetSelf",
-				time = 2
+				time = 2,
+				target = "TargetSelf"
 			}
 		}
 	}

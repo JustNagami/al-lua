@@ -19,21 +19,21 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 28261,
+				target = "TargetSelf",
 				countType = 28260
 			}
 		}
 	},
 	{},
-	init_effect = "",
-	name = "全弹发射",
 	time = 0,
-	color = "red",
+	name = "全弹发射",
+	init_effect = "",
+	id = 28261,
 	picture = "",
 	desc = "主炮每进行15次攻击，触发全弹发射-伏波I",
 	stack = 1,
-	id = 28261,
+	color = "red",
 	icon = 20000,
 	last_effect = ""
 }

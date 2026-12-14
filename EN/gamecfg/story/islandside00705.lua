@@ -1,13 +1,13 @@
 return {
-	id = "ISLANDSIDE00705",
 	mode = 10,
+	id = "ISLANDSIDE00705",
 	cam_dir = 1,
 	map = {},
 	scripts = {
 		{
+			say = "What's making noise this time?",
 			animation = "hi",
 			characterId = 0,
-			say = "What's making noise this time?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -41,9 +41,9 @@ return {
 			}
 		},
 		{
+			say = "Want me to help you again?",
 			animation = "talk",
 			characterId = 0,
-			say = "Want me to help you again?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_amahara_4",
+			bgm = "story-amahara-stage1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Once the light has faded, I see a complex of luxurious buildings rising above a sea of clouds.",
-			bgm = "story-amahara-stage1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			hidePaintObj = true,
 			say = "Hakuhou, Akagi, Unzen, Helena, and Memphis META... Everyone from the dream is here.",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			hidePaintObj = true,
 			say = "They all seem like they just got back, too. Everyone looks at me with a smile on their face.",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			hidePaintObj = true,
 			say = "Everything in that dream had happened in mere moments in reality. Nobody even notices that I've fallen a little bit behind.",
@@ -111,10 +111,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9712010,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "We just woke up from a profound nightmare. If anything feels amiss, you need to speak up right away.",
 			typewriter = {
 				speed = 0.05,
@@ -125,10 +125,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... Nothing wrong here.",
 			typewriter = {
 				speed = 0.05,
@@ -139,10 +139,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But for some reason, I can't remember what I was doing just now.",
 			typewriter = {
 				speed = 0.05,
@@ -153,10 +153,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Same here... It's like I just woke up from a drunken dream.",
 			typewriter = {
 				speed = 0.05,
@@ -167,10 +167,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Does anyone else feel like we were in the middle of a big fight?",
 			typewriter = {
 				speed = 0.05,
@@ -194,10 +194,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301920,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh? It wasn't by a lake?",
 			typewriter = {
 				speed = 0.05,
@@ -221,10 +221,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 317020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... Was it?",
 			typewriter = {
 				speed = 0.05,
@@ -235,10 +235,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Maybe. It eludes me, too.",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wow. Even Unzen can't remember it.",
 			typewriter = {
 				speed = 0.05,
@@ -263,10 +263,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Akagi, do you remember anything?",
 			typewriter = {
 				speed = 0.05,
@@ -277,10 +277,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...I'm afraid I'm just as clueless as the rest of you.",
 			typewriter = {
 				speed = 0.05,
@@ -291,10 +291,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702050,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "It was a very different dimension, so it's normal for our memories to come out fuzzy.",
 			typewriter = {
 				speed = 0.05,
@@ -305,10 +305,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702050,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Still, it was a nightmare. Better for everyone to forget it.",
 			typewriter = {
 				speed = 0.05,
@@ -332,10 +332,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heh...",
 			typewriter = {
 				speed = 0.05,
@@ -346,10 +346,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Looks like everyone is safe, so we're gonna head out soon.",
 			typewriter = {
 				speed = 0.05,
@@ -399,10 +399,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_amahara_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's totally understandable.",
 			typewriter = {
 				speed = 0.05,
@@ -423,21 +423,21 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

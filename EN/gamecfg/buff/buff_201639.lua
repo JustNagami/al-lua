@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "2025信标BOSS 约克城meta 层数叠伤",
 	init_effect = "",
+	name = "2025信标BOSS 约克城meta 层数叠伤",
+	time = 0,
+	picture = "",
+	stack_cap = 12,
 	stack = 99,
 	id = 201639,
-	picture = "",
 	last_effect = "",
-	stack_cap = 12,
 	effect_list = {
 		{
 			type = "BattleBuffAddAttr",
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.15
+				number = 0.15,
+				attr = "injureRatio"
 			}
 		}
 	}

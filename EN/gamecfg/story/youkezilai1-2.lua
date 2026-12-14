@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_581",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			bgm = "bgm-cccp",
 			say = "KABOOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "Kirov's mechanized companions, Vspyshka and Kometa, formed a coordinated dance of claw and talon to create a massive kill-zone of arcing electricity.",
 			typewriter = {
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "They quickly dispatched the encroaching shadows, and dispersed the swirling black mist.",
 			typewriter = {
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "It seemed that the enemy's surprise attack had been dealt with for now––",
 			typewriter = {
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "But, their crushed black particles continued to cling to the ice in layers, caking it in an ink-like darkness.",
 			typewriter = {
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "The ice then sublimated, releasing the particles back into the air, where they would quickly coalesce into new enemies.",
 			typewriter = {
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "As Kirov began considering her next course of action, she suddenly detected a signal rapidly approaching from high altitude.",
 			typewriter = {
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "It was a signal her past self knew all too well – one that should not have been possible.",
 			typewriter = {
@@ -185,28 +185,28 @@ return {
 			}
 		},
 		{
-			actorName = "Communicator",
 			side = 2,
 			bgName = "star_level_bg_581",
+			actorName = "Communicator",
+			soundeffect = "event:/ui/didi",
 			nameColor = "#A9F548FF",
 			say = "BZZT––",
-			soundeffect = "event:/ui/didi",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -311,9 +311,9 @@ return {
 		{
 			expression = 9,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_581",
 			actor = 9702060,
-			dir = 1,
 			nameColor = "#FFC960",
 			say = "...Gangut?",
 			typewriter = {
@@ -321,17 +321,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

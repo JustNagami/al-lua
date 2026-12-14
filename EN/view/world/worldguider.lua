@@ -1,8 +1,8 @@
 local var_0_0 = singletonClass("WorldGuider", import("....Mod.Experiment.BaseEntity"))
 
 var_0_0.Fields = {
-	tempGridPos = "table",
-	tStamina = "number"
+	tStamina = "number",
+	tempGridPos = "table"
 }
 
 function var_0_0.Init(arg_1_0)

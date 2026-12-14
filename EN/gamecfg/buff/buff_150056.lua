@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageToArmorRateEnhance_3",
-				number = 0.15
+				number = 0.15,
+				attr = "damageToArmorRateEnhance_3"
 			}
 		}
 	},
@@ -28,8 +28,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.15
+					number = 0.15,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			}
 		}
@@ -43,8 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.166
+					number = 0.166,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			}
 		}
@@ -58,8 +58,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.182
+					number = 0.182,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			}
 		}
@@ -73,8 +73,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.198
+					number = 0.198,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			}
 		}
@@ -88,8 +88,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.214
+					number = 0.214,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.23
+					number = 0.23,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			}
 		}
@@ -118,8 +118,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.246
+					number = 0.246,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			}
 		}
@@ -133,8 +133,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.264
+					number = 0.264,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			}
 		}
@@ -148,8 +148,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.282
+					number = 0.282,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			}
 		}
@@ -163,20 +163,20 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.3
+					number = 0.3,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			}
 		}
 	},
-	time = 10,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "yellow",
+	id = 150056,
+	time = 10,
 	picture = "",
 	desc = "重甲增伤",
 	stack = 1,
-	id = 150056,
+	color = "yellow",
 	icon = 150050,
 	last_effect = ""
 }

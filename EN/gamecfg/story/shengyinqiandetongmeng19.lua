@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-mirrorheart-mystic",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_548",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_548",
 			say = "After receiving the urgent report, U-2501 stayed alone amidst the darkness, never surfacing.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_548",
 			hidePaintObj = true,
 			say = "Eventually, she felt a warm light.",
@@ -62,10 +62,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_548",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Light? Down here?",
 			typewriter = {
 				speed = 0.05,
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg1",
 			mode = 1,
+			bgName = "bg_hrr_cg1",
 			sequence = {
 				{
 					"",
@@ -82,17 +82,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -105,9 +105,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			hidePaintObj = true,
 			say = "Heeey! Can you hear me?",
 			typewriter = {
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg1",
 			hidePaintObj = true,
 			say = "Along with the light appeared a faint figure.",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
@@ -160,9 +160,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			hidePaintObj = true,
 			say = "Because I've become light to complete the ritual with you, of course!",
 			typewriter = {
@@ -171,8 +171,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
@@ -190,9 +190,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			hidePaintObj = true,
 			say = "That's right – I need an assistant for this ritual. Somebody has to drive down the conceptual anchor, after all!",
 			typewriter = {
@@ -206,9 +206,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			hidePaintObj = true,
 			say = "You're already underwater, see? Good luck!",
 			typewriter = {
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
@@ -236,9 +236,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			hidePaintObj = true,
 			say = "It's this very light. Now open those eyes and ears, alright?",
 			typewriter = {
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg1",
 			hidePaintObj = true,
 			say = "In an instant, an anchor and chain seemed to appear amidst the light, followed by the resounding of heavy metal.",
@@ -263,9 +263,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			hidePaintObj = true,
 			say = "This light is the anchor. Follow it down and guide it to the deepest depths!",
 			typewriter = {
@@ -279,9 +279,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "The Apostle",
 			dir = 1,
+			actorName = "Marco Polo",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "Marco Polo",
 			hidePaintObj = true,
 			say = "The fate of the world hangs in the balance. Can you do this?",
 			typewriter = {
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
@@ -304,8 +304,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
@@ -318,27 +318,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_hrr_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_hrr_cg2",
 			say = "Alone, U-2501 descended deeper and deeper. Her current depth far exceeded any record she'd set before.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -346,8 +346,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg2",
 			hidePaintObj = true,
 			say = "The light continued to cast away the darkness, but formless terror gradually tightened its grip on her heart.",
@@ -357,12 +357,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -396,11 +396,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
-			bgName = "bg_hrr_cg2",
+			side = 2,
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			bgName = "bg_hrr_cg2",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Bad thoughts...",
@@ -409,9 +409,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -419,8 +419,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg2",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
@@ -433,8 +433,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg2",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
@@ -447,27 +447,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_hrr_cg1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_hrr_cg1",
 			say = "Had it been an hour? A day? A week?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -475,8 +475,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg1",
 			hidePaintObj = true,
 			say = "Perhaps a month, a year, or even hundreds of years?",
@@ -486,8 +486,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg1",
 			hidePaintObj = true,
 			say = "Time itself seemed to blur. Beyond that thin veil of light, the abyss exerted ever-growing pressure.",
@@ -497,8 +497,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg1",
 			hidePaintObj = true,
 			say = "The veil seemed so fragile, as if it could collapse at any moment and usher in death.",
@@ -508,12 +508,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -531,11 +531,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
-			bgName = "bg_hrr_cg3",
+			side = 2,
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			bgName = "bg_hrr_cg3",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The bad thoughts... are getting desperate...",
@@ -544,9 +544,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
@@ -568,8 +568,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
@@ -582,8 +582,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
@@ -596,8 +596,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
@@ -610,8 +610,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
@@ -624,8 +624,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg4",
 			mode = 1,
+			bgName = "bg_hrr_cg4",
 			sequence = {
 				{
 					"",
@@ -647,17 +647,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -671,8 +671,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "A second ray of light shot forth.",
@@ -682,8 +682,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "This time, it came from deep in the depths.",
@@ -693,8 +693,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "It gradually spread, creating one dividing line between the surface and the depths.",
@@ -704,8 +704,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "Atop this new surface stood a world brimming with light.",
@@ -715,8 +715,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "A new world...",
@@ -726,8 +726,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "A world belonging to the Sardegnia League.",

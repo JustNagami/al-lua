@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-80,
 				20,
@@ -224,9 +224,9 @@ return {
 									switchParam = 1.5
 								},
 								{
-									index = 1,
 									switchParam = 11,
 									switchTo = 2,
+									index = 1,
 									switchType = 1,
 									addWeapon = {
 										3083201,
@@ -235,9 +235,9 @@ return {
 									removeWeapon = {}
 								},
 								{
-									index = 2,
 									switchParam = 1,
 									switchTo = 3,
+									index = 2,
 									switchType = 1,
 									addWeapon = {
 										3083203
@@ -248,9 +248,9 @@ return {
 									}
 								},
 								{
-									index = 3,
 									switchParam = 2.5,
 									switchTo = 4,
+									index = 3,
 									switchType = 1,
 									addWeapon = {
 										3083204,
@@ -259,9 +259,9 @@ return {
 									removeWeapon = {}
 								},
 								{
-									index = 4,
 									switchParam = 1,
 									switchTo = 5,
+									index = 4,
 									switchType = 1,
 									addWeapon = {},
 									removeWeapon = {
@@ -270,9 +270,9 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchParam = 3,
 									switchTo = 6,
+									index = 5,
 									switchType = 1,
 									addWeapon = {
 										3083204,
@@ -281,9 +281,9 @@ return {
 									removeWeapon = {}
 								},
 								{
-									index = 6,
 									switchParam = 4,
 									switchTo = 7,
+									index = 6,
 									switchType = 1,
 									addWeapon = {
 										3083206
@@ -295,9 +295,9 @@ return {
 									}
 								},
 								{
-									index = 7,
 									switchParam = 5.5,
 									switchTo = 8,
+									index = 7,
 									switchType = 1,
 									addWeapon = {
 										3083207,
@@ -309,9 +309,9 @@ return {
 									}
 								},
 								{
-									index = 8,
 									switchParam = 0.5,
 									switchTo = 9,
+									index = 8,
 									switchType = 1,
 									addWeapon = {},
 									removeWeapon = {
@@ -320,9 +320,9 @@ return {
 									}
 								},
 								{
-									index = 9,
 									switchParam = 5.5,
 									switchTo = 10,
+									index = 9,
 									switchType = 1,
 									addWeapon = {
 										3083208,
@@ -331,9 +331,9 @@ return {
 									removeWeapon = {}
 								},
 								{
-									index = 10,
 									switchParam = 1.5,
 									switchTo = 1,
+									index = 10,
 									switchType = 1,
 									addWeapon = {},
 									removeWeapon = {

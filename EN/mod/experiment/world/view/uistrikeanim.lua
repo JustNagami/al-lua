@@ -1,17 +1,17 @@
 local var_0_0 = class("UIStrikeAnim", import(".UIAnim"))
 
 var_0_0.Fields = {
-	playing = "boolean",
-	aniEvent = "userdata",
-	transform = "userdata",
 	char = "table",
+	aniEvent = "userdata",
+	painting = "userdata",
+	playing = "boolean",
+	transform = "userdata",
 	prefab = "string",
-	onEnd = "function",
 	onTrigger = "function",
 	onStart = "function",
-	skelegraph = "userdata",
+	onEnd = "function",
 	requestPainting = "table",
-	painting = "userdata",
+	skelegraph = "userdata",
 	requestLoad = "table",
 	shipVO = "table"
 }

@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_wuaihuilang_2",
+			soundeffect = "event:/battle/boom2",
 			bgm = "theme-ganjisawai",
 			say = "KABOOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -61,11 +61,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_2",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "Horror of the deep, exit that observatory at once!",
@@ -111,8 +111,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "fengfan_haigu_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 2
@@ -129,9 +129,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "fengfan_haigu_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 2
@@ -148,9 +148,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "fengfan_haigu_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 2
@@ -167,9 +167,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "fengfan_haigu_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 2
@@ -186,8 +186,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "fengfan_haigu_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 2
@@ -204,9 +204,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "fengfan_haigu_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 2
@@ -223,9 +223,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "fengfan_haigu_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 2
@@ -242,9 +242,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "fengfan_haigu_zhanlie",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 2
@@ -261,9 +261,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "fengfan_haigu_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 2
@@ -280,9 +280,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "fengfan_haigu_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 2
@@ -299,9 +299,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "fengfan_haigu_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 2
@@ -338,8 +338,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "fengfan_haigu_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 2
@@ -356,9 +356,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "fengfan_haigu_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 2
@@ -375,9 +375,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "fengfan_haigu_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 2
@@ -394,9 +394,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "fengfan_haigu_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 2
@@ -413,8 +413,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "fengfan_haigu_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 2
@@ -431,9 +431,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "fengfan_haigu_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 2
@@ -450,9 +450,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "fengfan_haigu_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 2
@@ -469,9 +469,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "fengfan_haigu_zhanlie",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 2
@@ -488,9 +488,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "fengfan_haigu_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 2
@@ -507,9 +507,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "fengfan_haigu_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 2
@@ -526,9 +526,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "fengfan_haigu_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 2
@@ -547,9 +547,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_2",
+			side = 2,
 			say = "Skelebeast hordes encircling the island immediately turn and surge in like waves. Water churns in their midst, making the sea look as if it's boiling.",
 			typewriter = {
 				speed = 0.05,
@@ -576,11 +576,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_2",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "Worry not. I anticipated the possibility that we would have to face skelebeast hordes.",
@@ -590,11 +590,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_2",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "Heheheh... Yes, the Church of the Goddess knows all about how to control such hordes by now.",
@@ -604,11 +604,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_2",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "O storm, cleanse this place of the impure, and subjugate all who dare defy us!",
@@ -618,11 +618,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
-			say = "Clouds gather overhead, obscuring the mess of stars above and their reflection in the water.",
 			bgm = "story-tempest-freedom",
+			side = 2,
+			say = "Clouds gather overhead, obscuring the mess of stars above and their reflection in the water.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -639,8 +639,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			say = "A torrential downpour lashes the battlefield as fierce winds howl, changing the skelebeasts touched by rain.",
 			typewriter = {
@@ -663,11 +663,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_524",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "A pity. I'd hoped to bring them all under my control at once.",
@@ -690,11 +690,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_524",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "Heehee. As you can see, I've taken the reins.",
@@ -723,11 +723,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
-			say = "KABOOOOM!",
 			soundeffect = "event:/battle/boom2",
+			say = "KABOOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -773,11 +773,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_524",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "Your cannon fodder tactics have failed! Let us settle this face to face!",

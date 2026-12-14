@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
 				number = -0.1,
+				attr = "damageRatioBullet",
 				index = {
 					1
 				}
@@ -21,8 +21,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				type = 23,
-				number = -0.2
+				number = -0.2,
+				type = 23
 			}
 		}
 	},
@@ -36,12 +36,12 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
-	name = "春菜加射速和减伤害",
 	init_effect = "",
+	name = "春菜加射速和减伤害",
+	time = 0,
+	picture = "",
+	desc = "加射速和减伤害",
 	stack = 1,
 	id = 111155,
-	picture = "",
-	last_effect = "",
-	desc = "加射速和减伤害"
+	last_effect = ""
 }

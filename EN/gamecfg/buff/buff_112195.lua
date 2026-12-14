@@ -17,9 +17,9 @@ return {
 			},
 			arg_list = {
 				buff_id = 112196,
-				hpLowerBound = 0.1,
+				hpSigned = 1,
 				target = "TargetSelf",
-				hpSigned = 1
+				hpLowerBound = 0.1
 			}
 		}
 	},

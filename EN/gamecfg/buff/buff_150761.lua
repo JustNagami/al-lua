@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				bulletRange = 80,
 				weaponRange = 80,
+				bulletRange = 80,
 				index = {
 					3
 				}
@@ -37,8 +37,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 80,
 					weaponRange = 80,
+					bulletRange = 80,
 					index = {
 						3
 					}
@@ -69,8 +69,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 82,
 					weaponRange = 82,
+					bulletRange = 82,
 					index = {
 						3
 					}
@@ -101,8 +101,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 85,
 					weaponRange = 85,
+					bulletRange = 85,
 					index = {
 						3
 					}
@@ -133,8 +133,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 87,
 					weaponRange = 87,
+					bulletRange = 87,
 					index = {
 						3
 					}
@@ -165,8 +165,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 90,
 					weaponRange = 90,
+					bulletRange = 90,
 					index = {
 						3
 					}
@@ -197,8 +197,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 92,
 					weaponRange = 92,
+					bulletRange = 92,
 					index = {
 						3
 					}
@@ -229,8 +229,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 95,
 					weaponRange = 95,
+					bulletRange = 95,
 					index = {
 						3
 					}
@@ -261,8 +261,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 97,
 					weaponRange = 97,
+					bulletRange = 97,
 					index = {
 						3
 					}
@@ -293,8 +293,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 100,
 					weaponRange = 100,
+					bulletRange = 100,
 					index = {
 						3
 					}
@@ -325,8 +325,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 105,
 					weaponRange = 105,
+					bulletRange = 105,
 					index = {
 						3
 					}
@@ -349,9 +349,9 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "副炮射程",
 	stack = 1,

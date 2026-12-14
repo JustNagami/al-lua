@@ -6,9 +6,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				time = 40,
-				initialCD = true,
 				skill_id = 600061,
+				initialCD = true,
+				time = 40,
 				target = "TargetSelf"
 			}
 		}
@@ -21,9 +21,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					time = 40,
-					initialCD = true,
 					skill_id = 600073,
+					initialCD = true,
+					time = 40,
 					target = "TargetSelf"
 				}
 			}
@@ -37,9 +37,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					time = 40,
-					initialCD = true,
 					skill_id = 600071,
+					initialCD = true,
+					time = 40,
 					target = "TargetSelf"
 				}
 			}
@@ -53,9 +53,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					time = 40,
-					initialCD = true,
 					skill_id = 600061,
+					initialCD = true,
+					time = 40,
 					target = "TargetSelf"
 				}
 			}
@@ -68,14 +68,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 600065,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 600065,
+	color = "yellow",
 	icon = 600065,
 	last_effect = ""
 }

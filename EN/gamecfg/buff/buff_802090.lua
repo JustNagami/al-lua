@@ -8,8 +8,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 1,
-				target = "TargetSelf",
 				skill_id = 802090,
+				target = "TargetSelf",
 				hpLowerBound = 0.3
 			}
 		},
@@ -21,8 +21,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.3,
-				target = "TargetSelf",
-				skill_id = 802091
+				skill_id = 802091,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -49,12 +49,12 @@ return {
 	desc_get = "",
 	name = "DM弹幕演示用",
 	init_effect = "",
+	id = 802090,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802090,
+	color = "red",
 	icon = 802090,
 	last_effect = ""
 }

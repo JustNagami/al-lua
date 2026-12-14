@@ -2,14 +2,14 @@ return {
 	hideRecord = true,
 	dialogbox = 2,
 	mode = 2,
-	alpha = 0,
 	id = "DORM3TIMELINE05",
+	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
 	scripts = {
 		{
-			bgm = "theme-room-rosy",
 			stopbgm = true,
+			bgm = "theme-room-rosy",
 			dispatcher = {
 				nextOne = true,
 				name = STORY_EVENT.TEST,

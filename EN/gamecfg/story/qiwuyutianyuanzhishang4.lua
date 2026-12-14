@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_320",
+			bgm = "story-amahara-stage2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I-404 leads the way and escorts us inside a pagoda.",
-			bgm = "story-amahara-stage2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "As she does so, Helena and I part ways. She goes to another banquet, and I head to the top floor of the building.",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "Although the room across the paper door is dead silent, I can make out a few figures on the other side.",
@@ -68,27 +68,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_amahara_cg1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_amahara_cg1",
 			say = "A wooden table in a deep color stands in the not-especially-large room.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "It soon becomes filled with plates lined with appetizers served cold in acknowledgement of my arrival.",
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "The view through the windows is sunny, with rolling clouds.",
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "A gentle breeze grazes a cherry tree branch, sending several petals scattering in its wake.",
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "Clean air blows in, and the cherry blossoms outside the window and the flower arrangements indoors dance with each other. It's as though a gust of flower petals rolls up into this small space.",
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "Amidst this gust, I take another look at the four people who are at the table with me.",
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "Two of them I'm already acquainted with.",
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "The Great Sage, Unzen, is one. We met just once several years ago. She helped from the background in the Naraka incident as well as the Day the Stars Faded.",
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "She sits opposite me and gives me a small nod.",
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "The other person is someone I met outside the Naraka Singularity and fought with both as an ally and as an enemy. The former string-puller of the Sakura Empire whom I vowed to travel with someday. Akagi.",
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "Having been removed from all her official positions to reflect on her mistakes in Ama no Tobira, it's both surprising yet perfectly expected to see her at the table.",
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "When I slid aside the door, her ears twitched ever so faintly. Although she didn't turn around to greet me, she instantly exuded an intense aura that compelled me to sit next to her.",
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "Besides those two, there's also a woman in black clothing with an elegant smile, and a girl dressed in white with a gaze oozing with curiosity directed at me.",
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "I wonder who they are.",
@@ -239,29 +239,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unzen",
-			bgName = "bg_amahara_cg1",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			bgName = "bg_amahara_cg1",
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "How quickly the days and months pass. I did not think we would meet again under these circumstances.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -269,12 +269,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unzen",
+			side = 2,
 			bgName = "bg_amahara_cg1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm delighted to see you again, Commander {playername}.",
 			typewriter = {
 				speed = 0.05,
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unzen",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -301,8 +301,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unzen",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unzen",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unzen",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -379,8 +379,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unzen",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Akagi",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -405,8 +405,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unzen",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -418,8 +418,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unzen",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -431,8 +431,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Asama",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -444,8 +444,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "The woman in black gives me an elegant bow of the head.",
@@ -455,8 +455,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Hakuhou",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "The girl in white then gives me an introduction.",
@@ -479,8 +479,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "Curiously, though, her gaze keeps flipping between Unzen and Akagi, suggesting that something's on her mind.",
@@ -490,8 +490,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unzen",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -503,28 +503,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_320",
+			bgm = "story-amahara-stage3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "My amazement with Ama no Tobira grows as our meal begins.",
-			bgm = "story-amahara-stage3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -532,8 +532,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "I hear an elegant performance, even though there's no player or instrument nearby.",
@@ -543,8 +543,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "Food appears when I'm not looking, empty plates vanish tracelessly, and sake pours continuously from my cup no matter how much I drink.",
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "It's like it's all part of a beautiful dream.",
@@ -565,27 +565,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_320",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_320",
 			say = "Later, during the meal...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -596,10 +596,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_320",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It was going to be Lady Musashi and Lady Shinano who would've joined you at the table on this occasion, given that Lady Yamato invited you...",
 			typewriter = {
 				speed = 0.05,
@@ -610,10 +610,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_320",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Unfortunately, as they are busy with the ritual, I was given a seat instead.",
 			typewriter = {
 				speed = 0.05,
@@ -637,10 +637,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_320",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes, indeed it does.",
 			typewriter = {
 				speed = 0.05,
@@ -755,10 +755,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_320",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A place that is like a dream, but isn't.",
 			typewriter = {
 				speed = 0.05,
@@ -795,10 +795,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_320",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes. What we call Ama no Tobira is no more than another doorway that Lady Yamato constructed.",
 			typewriter = {
 				speed = 0.05,
@@ -835,10 +835,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_320",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Lady Yamato has poured years of blood and sweat into Amahara, and she hopes that you will participate in the expansion ceremony and experience this thing that she has put so much work into.",
 			typewriter = {
 				speed = 0.05,
@@ -874,11 +874,11 @@ return {
 		{
 			actor = 900520,
 			side = 2,
+			blackBg = true,
+			bgm = "story-darkplan",
 			nameColor = "#FEF15E",
 			hidePaintObj = true,
 			say = "You were drawn to Amahara, weren't you?",
-			blackBg = true,
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -890,17 +890,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -946,11 +946,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_320",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_320",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Commander? Are you alright?",
 			typewriter = {
 				speed = 0.05,
@@ -963,17 +963,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -994,28 +994,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_320",
+			side = 2,
+			bgm = "story-amahara-stage3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I shook my head and shook off the inexplicable chill I suddenly felt.",
-			bgm = "story-amahara-stage3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1023,8 +1023,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "Following that, Unzen and I spoke of various things. From the Sakura Empire, to her own story.",
@@ -1034,8 +1034,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "Akagi behaved politely the whole way through, but a faint chill emanated from her constantly.",
@@ -1045,8 +1045,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "Hakuhou and Asama, meanwhile, hardly added anything to the conversation, preferring to simply observe – observe me, especially.",
@@ -1056,8 +1056,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "Whenever I asked Akagi something, her response was simply a silent refusal. It was like she was signaling that now was not the time.",
@@ -1067,8 +1067,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "Finally, our meal came to an end.",
@@ -1078,8 +1078,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "I reunited with Helena, and we got on a cloud with our hosts, and then set off to the boundary line of Ama no Tobira.",

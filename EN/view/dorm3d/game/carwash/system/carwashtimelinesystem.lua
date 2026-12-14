@@ -14,14 +14,14 @@ var_0_0.TRANSITION = {
 	BLACK = "black"
 }
 var_0_0.SIGNAL = {
-	TRANSITION_HOLD = "TransitionHold",
 	EXIT_TRANSITION = "ExitTransition",
+	TRANSITION_HOLD = "TransitionHold",
 	TIMELINE_END = "TimelineEnd"
 }
 var_0_0.DEFAULT_SEQUENCE_PATH = "[sequence]"
 var_0_0.DEFAULT_TRANSITION_ASSETS = {
-	white = "dorm3d/scenesres/scenes/carwash/gameplayasset/pla_fade-in-out_whitetimeline",
-	black = "dorm3d/scenesres/scenes/carwash/gameplayasset/pla_fade-in-out_blacktimeline"
+	black = "dorm3d/scenesres/scenes/carwash/gameplayasset/pla_fade-in-out_blacktimeline",
+	white = "dorm3d/scenesres/scenes/carwash/gameplayasset/pla_fade-in-out_whitetimeline"
 }
 
 function var_0_0.OnInit(arg_1_0)

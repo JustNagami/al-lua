@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "2026莫斯科活动 日进斗金",
 	init_effect = "",
+	name = "2026莫斯科活动 日进斗金",
+	time = 3,
 	stack = 1,
 	id = 201701,
 	picture = "",

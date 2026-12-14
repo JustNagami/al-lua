@@ -11,9 +11,9 @@ function var_0_0.execute(arg_1_0, arg_1_1)
 	end
 
 	pg.ConnectionMgr.GetInstance():Send(11202, {
+		cmd = 2,
 		arg1 = 0,
 		arg2 = 0,
-		cmd = 2,
 		activity_id = var_1_0,
 		arg_list = {}
 	}, 11203, function(arg_2_0)

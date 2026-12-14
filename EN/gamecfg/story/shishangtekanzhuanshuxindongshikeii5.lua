@@ -7,54 +7,54 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = "Guichen",
+			side = 2,
 			bgName = "star_level_bg_136",
 			nameColor = "#A9F548FF",
-			say = "You're finally here, Commander... I've been waiting~",
 			bgm = "story-richang-light",
+			say = "You're finally here, Commander... I've been waiting~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			say = "I sleepily open the lounge door, hoping to take a nap.",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
-			hideRecordIco = true,
+			side = 2,
 			withoutActorName = true,
-			say = "I sleepily open the lounge door, hoping to take a nap.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 802032,
 			side = 2,
-			bgName = "star_level_bg_136",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_136",
+			hideRecordIco = true,
+			actor = 802032,
 			nameColor = "#A9F548FF",
 			say = "There, I see Guichen smiling at me from the sofa.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -70,10 +70,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 802032,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "This is the lounge, right? I'm not crazy?",
 			typewriter = {
 				speed = 0.05,
@@ -114,10 +114,10 @@ return {
 			bgName = "star_level_bg_136",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 802032,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Come again? Magical maid?",
 			typewriter = {
 				speed = 0.05,

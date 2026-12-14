@@ -1,7 +1,7 @@
 return {
-	init_effect = "Darkness",
-	name = "",
 	time = 3,
+	name = "",
+	init_effect = "Darkness",
 	picture = "",
 	desc = "缩小射线",
 	stack = 1,

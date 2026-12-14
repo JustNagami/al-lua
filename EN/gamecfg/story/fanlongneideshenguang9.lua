@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_506",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A strange sense of unease gripping her, Marco Polo headed straight to the destination with her aides.",
-			bgm = "story-theme-sardinia",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "At first, that is. Then the free and lively mood of Florence lured her into taking a pleasant stroll through the streets.",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "They enjoyed a relaxing field trip detour before eventually arriving at the church.",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "There, Marco Polo laid eyes on the murals Raffaello had painted, taking away the last dregs of unease in her mind.",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "Now, she lay sideways on a lounge chair in a garden, thinking about another important matter.",
@@ -81,11 +81,11 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
 			side = 2,
-			bgName = "bg_shenguang_cg_1",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			bgName = "bg_shenguang_cg_1",
+			hidePainting = true,
 			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -95,17 +95,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_1",
 			hidePaintObj = true,
 			say = "A ceremonial sword in hand, Marco Polo struck a graceful pose while Raffaello painstakingly committed her majesty to canvas paper.",
@@ -124,9 +124,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -139,9 +139,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -154,9 +154,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -169,9 +169,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -184,9 +184,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -199,9 +199,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -214,9 +214,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -229,9 +229,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -244,9 +244,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			fontsize = 24,
@@ -260,9 +260,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -275,9 +275,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -290,9 +290,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -305,27 +305,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_cg_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_cg_2",
 			say = "A while later, Marco Polo held her staff high and proud.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -333,9 +333,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -348,9 +348,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -363,9 +363,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -378,9 +378,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -393,9 +393,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -408,9 +408,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -423,9 +423,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -438,9 +438,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -453,9 +453,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -468,27 +468,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_cg_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_cg_3",
 			say = "Sometime later, Marco Polo raised an orb with a cross haughtily toward the heavens.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -496,9 +496,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -511,9 +511,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -526,9 +526,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -541,9 +541,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -556,9 +556,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -571,9 +571,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -586,9 +586,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -601,9 +601,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -616,9 +616,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -631,9 +631,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -646,9 +646,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -661,9 +661,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 608030,
@@ -676,9 +676,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -691,9 +691,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -706,9 +706,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 699010,
@@ -721,9 +721,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -736,9 +736,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
 			actor = 608030,
@@ -751,27 +751,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_506",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_506",
 			say = "Marco Polo had Raffaello paint her in all kinds of ways, and yet none of them gave her any sort of power.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -779,8 +779,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "While that pursuit yielded no fruit, it was an entertaining and relaxing afternoon for her.",
@@ -790,8 +790,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "Come the evening, she received news from Giosuè Carducci, who had gone off to do something else.",
@@ -801,8 +801,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "She told her that the church's facilities were ready for inspection.",

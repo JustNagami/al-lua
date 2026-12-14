@@ -28,8 +28,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 2,
-				time = 15,
 				skill_id = 801770,
+				time = 15,
 				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
@@ -51,12 +51,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 801770,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801770,
+	color = "red",
 	icon = 801770,
 	last_effect = ""
 }

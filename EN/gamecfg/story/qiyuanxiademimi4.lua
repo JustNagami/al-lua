@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_507",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I push open the heavy, wooden door. The packed auditorium bursts with cheering from all around.",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -104,10 +104,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{playername}. There you are. Looks like I found you first again.",
 			typewriter = {
 				speed = 0.05,
@@ -118,11 +118,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Character: Masséna. Your classmate. One of the top graduates of the class of 92 at the Academy.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Character: Masséna. Your classmate. One of the top graduates of the class of 92 at the Academy.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -158,10 +158,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Come on. The ceremony's–",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh? How'd you know exactly what I was going to say?",
 			typewriter = {
 				speed = 0.05,
@@ -198,28 +198,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_507",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Never mind. We should hurry. They're waiting for us.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "I follow Masséna, slipping between rows of excited freshmen.",
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "The decorations all around us haven't changed much since the graduation of the class of 91 just a while ago.",
@@ -252,10 +252,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Over here! Aww, {playername}, what's wrong? You look down.",
 			typewriter = {
 				speed = 0.05,
@@ -266,10 +266,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Did you not sleep well last night, by any chance? Shall I cast a spell of calming on you?",
 			typewriter = {
 				speed = 0.05,
@@ -280,11 +280,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Character: Theseus. Your classmate. One of the top graduates of the class of 92 at the Academy.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Character: Theseus. Your classmate. One of the top graduates of the class of 92 at the Academy.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -294,11 +294,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Character: Painlevé. Your classmate. One of the top graduates of the class of 92 at the Academy.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Character: Painlevé. Your classmate. One of the top graduates of the class of 92 at the Academy.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -318,12 +318,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
-			say = "BANG!",
 			soundeffect = "event:/battle/firework",
+			side = 2,
+			say = "BANG!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -336,8 +336,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "Just as expected, fireworks go off and a figure wearing black robes gets up on stage.",
@@ -347,12 +347,12 @@ return {
 			}
 		},
 		{
-			actor = 905020,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 905020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Greetings, our outstanding graduates. Greetings, our unknown but young and aspirational students.",
 			typewriter = {
 				speed = 0.05,
@@ -381,27 +381,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_507",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_507",
 			say = "Then, amid vigorous applause, the curtain quietly falls on the ceremony.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -422,11 +422,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Pardon me.",
@@ -436,11 +436,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "\"Hello, top graduates of the class of 92. And you, {playername}.\"",
@@ -450,11 +450,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "There's something I'd like to tell you. Please come along.",
@@ -480,11 +480,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Character: Emden. Adopted daughter of the Academy's principal. Also serves as the dean of Spiritalker Academy.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Character: Emden. Adopted daughter of the Academy's principal. Also serves as the dean of Spiritalker Academy.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -494,11 +494,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Attention: She must not be allowed to know about this codex's existence.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Attention: She must not be allowed to know about this codex's existence.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -518,11 +518,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "\"Emden and the principal are well-aware of your exemplary performance at the Academy.\"",
@@ -532,11 +532,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Today, you shall set out on a mission together as the 92nd Aberrinth Exploration Team. {playername} will serve as your commander.",
@@ -546,11 +546,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "\"Your task is to head to the third layer and map out as much as possible of the area.\"",
@@ -560,11 +560,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Although this year's mission will be especially difficult, I believe that you all grasp its significance.",
@@ -600,11 +600,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "\"A noble attitude. You must not, however, attempt the impossible. You are to return alive and well.\"",
@@ -614,11 +614,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "In addition, I want you to have this.",
@@ -631,10 +631,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's... a protective charm?",
 			typewriter = {
 				speed = 0.05,
@@ -642,11 +642,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "\"There is one for each of you. The environs on the third layer are ruthless.\"",
@@ -669,11 +669,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "There is no need for thanks. This is sadly all that Emden can do for you.",
@@ -683,11 +683,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "\"You shall set off tomorrow. Until then, return to your quarters and ready yourselves.\"",

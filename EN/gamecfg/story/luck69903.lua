@@ -1,15 +1,15 @@
 return {
-	id = "LUCK69903",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK69903",
+	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 699030,
 			dir = 1,
+			actor = 699030,
 			say = "Aaand, verified! I just devised a new formula for evolution.",
 			painting = {
 				alpha = 0.3,
@@ -39,8 +39,8 @@ return {
 			expression = 6,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 699030,
 			dir = 1,
+			actor = 699030,
 			say = "Ahem! Whether it be combat or academics, I'll find the optimal solution to make you happy.",
 			painting = {
 				alpha = 0.3,
@@ -55,8 +55,8 @@ return {
 			expression = 6,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 699030,
 			dir = 1,
+			actor = 699030,
 			say = "I just... hope this helps solve the puzzle of love...",
 			painting = {
 				alpha = 0.3,

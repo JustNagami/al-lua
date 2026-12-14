@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK19",
 	mode = 10,
+	id = "ISLANDDAILYTASK19",
 	map = {
 		{
 			100500,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "Oh! Commander! You got here at just the right time!",
 			animation = "amaze",
 			characterId = 100500,
 			subName = "Manager of the Ranch",
-			say = "Oh! Commander! You got here at just the right time!",
 			face2Face = {
 				{
 					0,
@@ -35,73 +35,73 @@ return {
 			}
 		},
 		{
-			characterId = 0,
 			say = "What's up? Did an animal escape again?",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "No, no, not this time!",
 			animation = "shakehead",
 			characterId = 100500,
 			subName = "Manager of the Ranch",
-			say = "No, no, not this time!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "The animals have been on super good behavior lately, so I wanna let 'em play out in the meadows next to the farm!",
 			subName = "Manager of the Ranch",
 			characterId = 100500,
-			say = "The animals have been on super good behavior lately, so I wanna let 'em play out in the meadows next to the farm!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "You're bringing them all there? Will you be able to keep watch on them?",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Not a snowball's chance in heck! That's why I want you to give me a hand with that! I'll handle the rest!",
 			animation = "clap",
 			characterId = 100500,
 			subName = "Manager of the Ranch",
-			say = "Not a snowball's chance in heck! That's why I want you to give me a hand with that! I'll handle the rest!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Alright. Just don't go overboard.",
 			animation = "nod",
 			characterId = 0,
-			say = "Alright. Just don't go overboard.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Swell! Much appreciated, Commander!",
 			animation = "nod",
 			characterId = 100500,
 			subName = "Manager of the Ranch",
-			say = "Swell! Much appreciated, Commander!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Now, don't worry, these little guys know how to behave! Just give 'em a pat and they'll follow you anywhere!",
 			subName = "Manager of the Ranch",
 			characterId = 100500,
-			say = "Now, don't worry, these little guys know how to behave! Just give 'em a pat and they'll follow you anywhere!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

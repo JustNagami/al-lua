@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "star_level_bg_592",
+			bgm = "story-startravel",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "We camouflaged the door and Camelot before boarding the Queen's Light.",
-			bgm = "story-startravel",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "Boundless stars shine outside the window.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "But our destination isn't the distant sea of stars. It's absolute nothingness.",
@@ -58,10 +58,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "We're almost there. Alsace, are you ready?",
 			painting = {
 				alpha = 0.3,
@@ -76,10 +76,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "M-maybe! Let this one prepare a little longer...",
 			painting = {
 				alpha = 0.3,
@@ -91,12 +91,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Don't worry. Relax and leave it all to us.",
 			painting = {
 				alpha = 0.3,
@@ -108,28 +108,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "star_level_bg_592",
+			bgm = "theme-shallowoftheworld",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "Time stops.",
-			bgm = "theme-shallowoftheworld",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "Everything in the carriage halts. Even sound is snuffed out.",
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "Elizabeth alone begins to slowly move.",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "One step at a time, leaving faint afterimages behind her.",
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "She stops for a moment in front of Alsace. Then, she walks right through her.",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "Instantly after, time flows anew.",
@@ -198,8 +198,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "The afterimages left behind by Elizabeth flow through Alsace and melt into their owner.",
@@ -211,8 +211,8 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_592",
 			dir = 1,
+			bgName = "star_level_bg_592",
 			bgm = "story-lightheven-up",
 			actor = 9705040,
 			nameColor = "#FFC960",
@@ -227,17 +227,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -254,10 +254,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Well done. You can stop imagining it now.",
 			painting = {
 				alpha = 0.3,
@@ -272,10 +272,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "It's over already...? Nothing is in this one's memory region...",
 			painting = {
 				alpha = 0.3,
@@ -290,10 +290,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You did great.",
 			painting = {
 				alpha = 0.3,
@@ -308,10 +308,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "It's a shock that someone can construct the concept of death so well.",
 			painting = {
 				alpha = 0.3,
@@ -326,10 +326,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Eek, that was like a horror movie brought to life.",
 			painting = {
 				alpha = 0.3,
@@ -341,8 +341,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -354,10 +354,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Elizabeth just teleported behind Alsace... Like some kind of ghost!",
 			painting = {
 				alpha = 0.3,
@@ -372,10 +372,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901060,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I-I didn't see anything... Nothing at all...",
 			painting = {
 				alpha = 0.3,
@@ -390,10 +390,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 803020,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "What awesome speed. Even I couldn't keep sight of her.",
 			painting = {
 				alpha = 0.3,
@@ -408,10 +408,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Hmmm...",
 			painting = {
 				alpha = 0.3,
@@ -426,10 +426,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Hahaha! Cool, right?",
 			painting = {
 				alpha = 0.3,
@@ -441,8 +441,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -454,10 +454,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "After we catch that whale, I'll be even cooler!",
 			painting = {
 				alpha = 0.3,
@@ -508,10 +508,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "So? Did it work, or what?",
 			painting = {
 				alpha = 0.3,
@@ -526,10 +526,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Nothing looks any different outside.",
 			painting = {
 				alpha = 0.3,
@@ -544,10 +544,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901060,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Yeah... It's all dark and empty...",
 			painting = {
 				alpha = 0.3,
@@ -562,10 +562,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "The train hasn't begun its transformation yet.",
 			painting = {
 				alpha = 0.3,
@@ -580,10 +580,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Honestly... Maybe we ought to use another car as the foundation for the concept of this lovely view.",
 			painting = {
 				alpha = 0.3,
@@ -601,12 +601,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Concept conversion, car 7. Become the foundation of death, anchor the unseeable, and manifest its form!",
 			painting = {
 				alpha = 0.3,

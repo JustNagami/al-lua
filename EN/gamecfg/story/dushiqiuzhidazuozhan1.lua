@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -46,21 +46,21 @@ return {
 			}
 		},
 		{
-			actor = 201240,
-			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 201240,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We're all so proud of you, Javelin...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			hidePaintObj = true,
 			say = "On the train station platform, wind stirred the tips of Javelin's hair, carrying her boundless dreams for the future.",
@@ -274,8 +274,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			hidePaintObj = true,
 			say = "The train entered the platform, its silver body shining in the morning sunlight. It was as an arrow poised to be loosed toward the future.",
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			hidePaintObj = true,
 			say = "Javelin took a deep breath, hauled her luggage onto the train, and waved vigorously at her family – and her past – as they disappeared behind her.",
@@ -309,28 +309,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_170",
+			bgm = "story-nonightcity",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The train car was a little crowded for her taste, but the aroma of coffee lifted Javelin's spirits.",
-			bgm = "story-nonightcity",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "When she took her seat, the lights dimmed slightly. A three-dimensional map of their destination, New Era City No. 7, appeared before the passengers.",
@@ -362,11 +362,11 @@ return {
 			}
 		},
 		{
-			actor = 401231,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "Passenger",
 			dir = 1,
+			actor = 401231,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It had better be. They put countless man-hours and infinite money into building it.",
@@ -376,11 +376,11 @@ return {
 			}
 		},
 		{
-			actor = 401231,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "Passenger",
 			dir = 1,
+			actor = 401231,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It's amazing to think that there are six more cities just as big as that one.",
@@ -403,11 +403,11 @@ return {
 			}
 		},
 		{
-			actor = 401231,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "Passenger",
 			dir = 1,
+			actor = 401231,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I had a feeling. Call me Z23 – like you, I'm fresh out of school.",
@@ -417,11 +417,11 @@ return {
 			}
 		},
 		{
-			actor = 401231,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "Passenger",
 			dir = 1,
+			actor = 401231,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "On that note, I've put together a list of companies I'm aiming for, a commuting map, my priority list of possible neighborhoods for renting in, and a three-month job-hunting plan.",
@@ -444,11 +444,11 @@ return {
 			}
 		},
 		{
-			actor = 401231,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "Passenger",
 			dir = 1,
+			actor = 401231,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "If you want to work in the field of your dreams, then that's the kind of prep you need.",
@@ -471,13 +471,13 @@ return {
 			}
 		},
 		{
-			actorName = "???",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "Passenger",
 			dir = 1,
 			actor = 899050,
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Elite? *sigh*... Give up your crazy dreams of rising to the top overnight. You're gonna be a workhorse, and you'll have to learn to like it.",
 			typewriter = {
@@ -486,8 +486,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "A girl in the seat opposite them stopped furiously typing on her laptop.",
@@ -512,11 +512,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "Passenger",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Haha... Well, I think it's nice to have passion for your dreams.",
@@ -526,11 +526,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "Passenger",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "As long as you don't end up like me... taking on loans to go to school, thinking you'd land a good job... only to miss out on a million other opportunities while your taxes, medical bills, and credit score become a mess.",
@@ -540,8 +540,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "After a long recounting of her own experiences, the black-haired girl practically exuded a gloomy aura.",
@@ -551,11 +551,11 @@ return {
 			}
 		},
 		{
-			actor = 401140,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "Passenger",
 			dir = 1,
+			actor = 401140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A-anyway... I'm more scared of those poltergeists, you know?",
@@ -565,8 +565,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "One girl sitting in another seat timidly held up her Urban Survival Guide book.",
@@ -589,11 +589,11 @@ return {
 			}
 		},
 		{
-			actor = 401231,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "Passenger",
 			dir = 1,
+			actor = 401231,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You don't know?",
@@ -603,8 +603,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "Z23 looked surprised. But before she could explain, the train's PA system cut her off.",
@@ -614,8 +614,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Announcement",
+			side = 2,
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -626,8 +626,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Announcement",
+			side = 2,
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -638,11 +638,11 @@ return {
 			}
 		},
 		{
-			actor = 899050,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "Passenger",
 			dir = 1,
+			actor = 899050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "They play those every time you reach a station. You get used to it.",
@@ -667,8 +667,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "After the train exited a short tunnel, a tall cityscape came into view, a tapestry of mirrored glass and stainless steel.",
@@ -678,8 +678,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "Thus, the train slowed down to its last smooth stop.",

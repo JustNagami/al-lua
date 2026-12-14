@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "潜艇-指挥-雷击II具体效果",
 	time = 0,
-	color = "yellow",
+	name = "潜艇-指挥-雷击II具体效果",
+	init_effect = "",
+	id = 40521,
 	picture = "",
 	desc = "潜艇-指挥-雷击II具体效果",
 	stack = 1,
-	id = 40521,
+	color = "yellow",
 	icon = 40520,
 	last_effect = "",
 	effect_list = {

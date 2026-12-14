@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "story-commander-up",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -35,8 +35,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -46,9 +46,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -136,27 +136,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tianqiong_cg7",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tianqiong_cg7",
 			say = "Everyone who's participating in this defensive battle has arrived.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -164,8 +164,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "First, there's the Council's local 7th Task Force, consisting of Hornet, Dewey, Cleveland, and William D. Porter, among others.",
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "Then, there's the Council's 5th Task Force, comprised of Silver Fox, Princeton, and War Protocol Fortress.",
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "Enterprise META, Takao META, and Friedrich der Große are leading the Ashes' fleet.",
@@ -197,8 +197,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "Meanwhile, Yorktown META and Memphis META are leading the Framework of Logic's fleet.",
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "Also, Queen Elizabeth META has her personal fleet of META Royal Navy shipgirls.",
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "Lastly, there's us – the fleet from test site beta, as well as Marco Polo, who's come to help for some reason.",
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "Owing to how hastily organized the cooperation between all our fleets was, as well as the significant differences in strength and tactics between the various META shipgirls, I chose not to reorganize the fleets.",
@@ -241,8 +241,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "Instead, the whole Gulf of Alaska has been divided into dozens of combat sectors, allowing each team to patrol and eliminate the enemy using the methods they're familiar with.",
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "Silver Fox and I have taken our reserve forces to Cook Inlet, where we'll stay to coordinate the operation.",
@@ -263,8 +263,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Clarence K. Bronson",
+			side = 2,
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			dir = 1,
@@ -276,8 +276,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "War Protocol Fortress",
+			side = 2,
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			dir = 1,
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "War Protocol Fortress",
+			side = 2,
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			dir = 1,
@@ -305,11 +305,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_cg7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Commander, we may have the upper hand in some sectors, but don't let your guard down. Pay extra attention to what's under the surface.",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Commander, we may have the upper hand in some sectors, but don't let your guard down. Pay extra attention to what's under the surface.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -319,11 +319,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_cg7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "We must eliminate each and every last one of them.",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "We must eliminate each and every last one of them.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -346,9 +346,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_tianqiong_cg7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "All units! Prepare for battle at once!",
 			typewriter = {
 				speed = 0.05,

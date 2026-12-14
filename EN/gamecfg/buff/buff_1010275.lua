@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				rant = 4000,
-				target = "TargetSelf",
 				skill_id = 1010271,
+				target = "TargetSelf",
 				time = 10
 			}
 		}
@@ -22,8 +22,8 @@ return {
 				},
 				arg_list = {
 					rant = 4000,
-					target = "TargetSelf",
 					skill_id = 1010271,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -38,8 +38,8 @@ return {
 				},
 				arg_list = {
 					rant = 4330,
-					target = "TargetSelf",
 					skill_id = 1010271,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -54,8 +54,8 @@ return {
 				},
 				arg_list = {
 					rant = 4660,
-					target = "TargetSelf",
 					skill_id = 1010271,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -70,8 +70,8 @@ return {
 				},
 				arg_list = {
 					rant = 4990,
-					target = "TargetSelf",
 					skill_id = 1010271,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -86,8 +86,8 @@ return {
 				},
 				arg_list = {
 					rant = 5320,
-					target = "TargetSelf",
 					skill_id = 1010271,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -102,8 +102,8 @@ return {
 				},
 				arg_list = {
 					rant = 5650,
-					target = "TargetSelf",
 					skill_id = 1010271,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -118,8 +118,8 @@ return {
 				},
 				arg_list = {
 					rant = 5980,
-					target = "TargetSelf",
 					skill_id = 1010271,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -134,8 +134,8 @@ return {
 				},
 				arg_list = {
 					rant = 6310,
-					target = "TargetSelf",
 					skill_id = 1010271,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -150,8 +150,8 @@ return {
 				},
 				arg_list = {
 					rant = 6640,
-					target = "TargetSelf",
 					skill_id = 1010271,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -166,8 +166,8 @@ return {
 				},
 				arg_list = {
 					rant = 7000,
-					target = "TargetSelf",
 					skill_id = 1010271,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -176,12 +176,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1010275,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1010275,
+	color = "red",
 	icon = 10270,
 	last_effect = ""
 }

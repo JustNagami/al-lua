@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_584",
+			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I manage to swim to the other bank of the river, after somehow managing to brave U-110's shark attack.",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_153",
 			hidePaintObj = true,
 			say = "I walk along the riverbank, and spot something unexpected by the trees.",
@@ -79,17 +79,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_153",
 			hidePaintObj = true,
 			say = "Between the trees and the rocks, I find a concrete tunnel.",
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_153",
 			hidePaintObj = true,
 			say = "At the end of the tunnel is a heavy metal door, open just wide enough for one to slip through.",
@@ -158,9 +158,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_543",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Past the metallic door is a long, narrow corridor.",
 			typewriter = {
@@ -168,17 +168,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			hidePaintObj = true,
 			say = "There's assorted items stacked on the sides of the corridor, like used set piece panels, tangled cables and machine parts of unknown purpose.",
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			hidePaintObj = true,
 			say = "With question marks over my head, I walk deeper in, looking for traces of my friends.",
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			hidePaintObj = true,
 			say = "Eventually, I reach another half-open door at the end of the hall.",
@@ -239,26 +239,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Plymouth, Santa Fe, Z11! Are you here?!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -270,8 +270,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "My call echoes through the spacious room, but no one answers me.",
@@ -281,8 +281,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "There are surveillance monitors all over the room, showing footage from all over the Manor's interior.",
@@ -318,8 +318,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "As I look around, I spot something on the table.",
@@ -355,8 +355,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "The door closes again, and the monitoring room fills with silence.",
@@ -371,9 +371,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "Stage Supervisor",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			bgm = "story-richang-13",
 			actorName = "Z13",
+			bgm = "story-richang-13",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "......",
 			typewriter = {
@@ -387,8 +387,8 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "Stagehand",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Griffin",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "What's the Commander doing backstage?!",
 			typewriter = {
@@ -402,8 +402,8 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "Stage Supervisor",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Z13",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I don't know! This place is supposed to be a secret! No one should be able to find this place...",
 			typewriter = {
@@ -417,8 +417,8 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "Stagehand",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Fu Shun",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "L-let's get out of here! It's too cramped in here...!",
 			typewriter = {
@@ -427,23 +427,23 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
-			say = "A locker in the room's corner opens with a loud clatter, and a few girls stuffed inside fall out.",
 			soundeffect = "event:/ui/baozha1",
+			say = "A locker in the room's corner opens with a loud clatter, and a few girls stuffed inside fall out.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 501090,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Stagehand",
 			dir = 1,
+			actor = 501090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Either way, we can't let the Commander get any deeper inside!",
@@ -485,11 +485,11 @@ return {
 		{
 			portrait = 201151,
 			side = 2,
-			bgName = "star_level_bg_136",
 			factiontag = "Nurse",
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_136",
 			actorName = "Griffin",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "First I need to put my head in here... Then my arms... Then button up...",
 			typewriter = {
@@ -497,17 +497,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -524,8 +524,8 @@ return {
 			bgName = "star_level_bg_136",
 			factiontag = "Nurse",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Griffin",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "All right, so far so good! I have to go faster, though... Whoa?!",
 			typewriter = {
@@ -539,8 +539,8 @@ return {
 			bgName = "star_level_bg_136",
 			factiontag = "Nurse",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Griffin",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The button popped off! And look at the hems!",
 			typewriter = {
@@ -549,8 +549,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "As I walk down the hall, I find a door with the words \"Staff Only\" on it, and hear a girl squealing from inside.",
@@ -565,8 +565,8 @@ return {
 			bgName = "star_level_bg_136",
 			factiontag = "Nurse",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Griffin",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Z13, this costume isn't my size!",
 			typewriter = {
@@ -580,8 +580,8 @@ return {
 			bgName = "star_level_bg_136",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Opening the door, I spot a very flustered Griffin.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -612,12 +612,12 @@ return {
 			}
 		},
 		{
-			actor = 201151,
 			side = 2,
 			bgName = "star_level_bg_136",
 			factiontag = "Nurse",
 			dir = 1,
 			optionFlag = 1,
+			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "Wow, Commander, you're so nice... Wait, no, don't go!",
 			typewriter = {
@@ -626,12 +626,12 @@ return {
 			}
 		},
 		{
-			actor = 201151,
 			side = 2,
 			bgName = "star_level_bg_136",
 			factiontag = "Nurse",
 			dir = 1,
 			optionFlag = 2,
+			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "A hand? Uh... Ah! Y-yes!",
 			typewriter = {
@@ -671,11 +671,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_136",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "...Sure, I don't mind.",
 			typewriter = {
 				speed = 0.05,
@@ -688,8 +688,8 @@ return {
 			bgName = "star_level_bg_136",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Griffin heaves a sigh of relief and turns her back to me, and starts fixing her stockings.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -700,10 +700,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "This outfit, though...",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -715,8 +715,8 @@ return {
 			bgName = "star_level_bg_136",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "I approach Griffin, and upon seeing her fixing... Or rather, pretending to fix her stockings, I gently grab her.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -727,10 +727,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "Griffin, you're one of Superb's nurses, aren't you?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -756,8 +756,8 @@ return {
 			bgName = "star_level_bg_136",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Griffin stiffens for a moment, but upon realizing my intentions, flushes over and shakes her head.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -781,10 +781,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "Really?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -794,11 +794,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_136",
-			actor = 201151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "I pull on her squishy flanks, eliciting a nervous gasp from her.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -836,11 +836,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_136",
-			actor = 201151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "Her story does sound terribly forced, but given how flustered she is, I doubt she means any ill.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -858,17 +858,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -876,14 +876,14 @@ return {
 			}
 		},
 		{
-			actor = 201151,
 			side = 2,
 			bgName = "star_level_bg_136",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "I reach for a few clearly suspicious outfits hanging on a nearby clothes rack.",
 			hideRecordIco = true,
+			actor = 201151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "I reach for a few clearly suspicious outfits hanging on a nearby clothes rack.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -946,14 +946,14 @@ return {
 			}
 		},
 		{
-			actor = 201151,
 			side = 2,
 			bgName = "star_level_bg_136",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "As I try to press her for details, an arm reaches out from behind and grabs me. The tables instantly turn.",
 			hideRecordIco = true,
+			actor = 201151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "As I try to press her for details, an arm reaches out from behind and grabs me. The tables instantly turn.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

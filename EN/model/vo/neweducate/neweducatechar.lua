@@ -2,8 +2,8 @@ local var_0_0 = class("NewEducateChar", import("model.vo.BaseVO"))
 
 var_0_0.RES_TYPE = {
 	REFRESH_SHOP = 5,
-	MONEY = 1,
 	ACTION = 3,
+	MONEY = 1,
 	MOOD = 2,
 	FAVOR = 4,
 	REFRESH_CHOICE = 6

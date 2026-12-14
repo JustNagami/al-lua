@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-underheaven",
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -85,8 +85,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "makeboluo_wangzuo",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1
@@ -108,10 +108,10 @@ return {
 			eventDelay = 1,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "The MECHArbiter's barrier was completely destroyed after a coordinated volley, so the shipgirls mercilessly bombarded its exposed armor with their cannons.",
 			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "The MECHArbiter's barrier was completely destroyed after a coordinated volley, so the shipgirls mercilessly bombarded its exposed armor with their cannons.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -157,8 +157,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "makeboluo_wangzuo",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1
@@ -219,28 +219,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "In the endless expanse of white, I watch as the barrier disintegrates through the statue's eyes.",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "A strange light flashes in the statue's eyes.",
@@ -272,8 +272,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "Then, the next moment, it and I are both sucked into a vortex that appeared out of nowhere.",

@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-nailuo-theme",
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-nailuo-theme",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -102,10 +102,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "Is this the power of METAmorphosis? Or has my mindset simply changed?",
 			typewriter = {
 				speed = 0.05,
@@ -116,10 +116,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "What is it that makes me feel so safe and dependable, yet light-headed?",
 			typewriter = {
 				speed = 0.05,
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			say = "KABOOOM!",
@@ -138,8 +138,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			say = "Then, she heard the rumbling of machine engines not far from her.",
@@ -178,10 +178,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "I must help them at once!",
 			typewriter = {
 				speed = 0.05,

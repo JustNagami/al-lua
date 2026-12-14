@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "玩家角色标志",
 	init_effect = "",
+	name = "玩家角色标志",
+	time = 0,
 	stack = 1,
 	id = 295025,
 	picture = "",

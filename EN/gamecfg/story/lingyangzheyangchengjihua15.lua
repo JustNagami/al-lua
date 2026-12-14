@@ -8,28 +8,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room2",
+			bgm = "qe-ova-3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Some time has passed since I bumped into Navi at the arcade.",
-			bgm = "qe-ova-3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room2",
 			hidePaintObj = true,
 			say = "Although we promised to spend more time together, today it looks like she just wants to stay in her room.",
@@ -103,10 +103,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "Really? Sounds fun!",
 			typewriter = {
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room2",
 			hidePaintObj = true,
 			say = "The glitter of excitement fills her eyes instantly.",
@@ -126,41 +126,41 @@ return {
 			}
 		},
 		{
-			actor = 2101,
 			nameColor = "#A9F548FF",
-			bgName = "bg_project_oceana_room2",
-			hidePaintObj = true,
-			actorName = "Navi",
 			side = 2,
-			say = "Come on, let's go!",
+			bgName = "bg_project_oceana_room2",
 			tbActor = true,
+			actor = 2101,
+			actorName = "Navi",
+			hidePaintObj = true,
+			say = "Come on, let's go!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_702",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_702",
 			say = "Gentle sunlight shines into the farm's workshop, illuminating the workbench.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "Navi carves a block of wood clumsily but to the best of her ability.",
@@ -182,10 +182,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_702",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "Umm... {tb}...",
 			typewriter = {
@@ -210,10 +210,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_702",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "I want some ice cream.",
 			typewriter = {
@@ -225,10 +225,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_702",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "A store we walked by on the way here had a special offer. Can you buy it from there?",
 			typewriter = {
@@ -266,10 +266,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_702",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "But I don't wanna... I wanna be spoiled today!",
 			typewriter = {
@@ -278,8 +278,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "She blinks at me with eager eyes, smiling an irresistible, innocent smile.",
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "I can't bring myself to say no to her. I leave the workshop to go and buy some ice cream.",
@@ -300,27 +300,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg9",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg9",
 			say = "When I return to the workshop, ice creams in hand, I see something beautiful.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg9",
 			hidePaintObj = true,
 			say = "Navi is standing at the entrance to greet me, holding a gorgeously-crafted wreath.",
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg9",
 			hidePaintObj = true,
 			say = "Dust particles hang in the air, turned golden by the sunlight, floating around her almost like fireflies.",
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg9",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -362,8 +362,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg9",
 			hidePaintObj = true,
 			say = "With some embarrassment, she presents the wreath.",
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg9",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -385,8 +385,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg9",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -397,27 +397,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_702",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_702",
 			say = "We eat the partially melted ice creams together, then finished carving the wood.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -425,8 +425,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "Later, I took the wreath she made and put it inside a transparent case for safe-keeping.",

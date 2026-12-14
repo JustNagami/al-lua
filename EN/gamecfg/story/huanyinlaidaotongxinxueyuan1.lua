@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			bgm = "story-richang-7",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Port - Office",
-			bgm = "story-richang-7",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "I switch on my phone and check my recent messages.",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "\"Mandy pls help! I'm trapped in the academy.\"",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "\"Nice I've got signal, says my message got delivered.\"",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "The messages are from Z47, short and to the point, unlike her usual walls of texts and stickers.",
@@ -95,10 +95,10 @@ return {
 			portrait = 107990,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "Little Enterprise",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander! We need help!",
 			painting = {
 				alpha = 0.3,
@@ -113,10 +113,10 @@ return {
 			portrait = 304070,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "Amagi-chan",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*cough cough*... Commander...",
 			painting = {
 				alpha = 0.3,
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Just as I'm about to reply, two little shipgirls barge into my office.",
@@ -139,12 +139,12 @@ return {
 			}
 		},
 		{
-			actor = 107990,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107990,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Are you okay, Amagi? I didn't mean to exhaust you by dragging you along...",
 			painting = {
 				alpha = 0.3,
@@ -159,10 +159,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107990,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I know you're supposed to stay calm in these situations, but I just couldn't. Sorry.",
 			painting = {
 				alpha = 0.3,
@@ -177,10 +177,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whew... It's fine, I simply have poor cardio. Never mind that – we need to report to the Commander!",
 			painting = {
 				alpha = 0.3,
@@ -202,13 +202,13 @@ return {
 			}
 		},
 		{
-			actor = 304070,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 304070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Too\"? Are you saying that you received the SOS as well?",
 			painting = {
 				alpha = 0.3,
@@ -236,10 +236,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107990,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Something's happened at the academy! We can't reach anyone there or get inside to check.",
 			painting = {
 				alpha = 0.3,
@@ -251,8 +251,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -285,12 +285,12 @@ return {
 			}
 		},
 		{
-			actor = 304070,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 304070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes, she is.",
 			painting = {
 				alpha = 0.3,
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "I whip out my phone and send Z47 a message, but it doesn't go through – I get an error saying that my message could not be delivered.",
@@ -328,10 +328,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107990,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I think we should all go and investigate.",
 			painting = {
 				alpha = 0.3,
@@ -343,12 +343,12 @@ return {
 			}
 		},
 		{
-			actor = 304070,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 304070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Just us three? That won't be enough. Commander, would you mind calling for some backup?",
 			painting = {
 				alpha = 0.3,
@@ -375,11 +375,11 @@ return {
 			expression = 6,
 			side = 0,
 			bgName = "bg_story_task_2",
-			hideOther = true,
-			dir = -1,
-			actorName = "Little Enterprise & Amagi-chan",
 			actor = 107990,
+			dir = -1,
 			nameColor = "#A9F548FF",
+			hideOther = true,
+			actorName = "Little Enterprise & Amagi-chan",
 			say = "Okay!",
 			subActors = {
 				{
@@ -401,28 +401,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_childschool",
+			bgm = "level",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Port - Academy Entry Gate",
-			bgm = "level",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -430,8 +430,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "A while later, I and a group of shipgirls have gathered outside the academy's entrance.",
@@ -441,12 +441,12 @@ return {
 			}
 		},
 		{
-			actor = 405020,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 405020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I came running as soon as I got Bismarck's message. I tried to open the gate, but couldn't.",
 			painting = {
 				alpha = 0.3,
@@ -461,10 +461,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We tried the regular way, then the hard way... Even brute force couldn't get it open.",
 			painting = {
 				alpha = 0.3,
@@ -479,10 +479,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I believe the academy has been pulled into a bizarre dimension and can only be entered by fulfilling certain requirements, much like a Mirror Sea.",
 			painting = {
 				alpha = 0.3,
@@ -506,8 +506,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "With that knowledge, I walk up to the gate's facial recognition system.",
@@ -517,8 +517,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Security System",
+			side = 2,
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -544,10 +544,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It wouldn't let me or Tirpitz in either. I can't believe it won't let YOU in, though...",
 			painting = {
 				alpha = 0.3,
@@ -559,12 +559,12 @@ return {
 			}
 		},
 		{
-			actor = 405010,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 405010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I've already messaged Ingraham and Soobrazitelny. They should be here soon.",
 			painting = {
 				alpha = 0.3,
@@ -576,8 +576,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "A while later, our little engineers show up. After a quick briefing, they get to work and try to break through the security.",
@@ -587,27 +587,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_childschool",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_childschool",
 			say = "Sometime later...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -618,10 +618,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No dice. It won't open.",
 			painting = {
 				alpha = 0.3,
@@ -633,8 +633,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -646,10 +646,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Urgh... At least I can say this is not the fault of a system malfunction.",
 			painting = {
 				alpha = 0.3,
@@ -661,12 +661,12 @@ return {
 			}
 		},
 		{
-			actor = 701090,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 701090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There are two options if you want to get access to the encrypted data. Either you call in a specialist...",
 			painting = {
 				alpha = 0.3,
@@ -681,10 +681,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Or you get the system developer to have a look. Did you get in touch with Yuubari yet?",
 			painting = {
 				alpha = 0.3,
@@ -711,10 +711,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Speaking of Yuubari, I think she went to the academy to do some equipment maintenance... Oh no. She's also trapped in there, isn't she?",
 			painting = {
 				alpha = 0.3,
@@ -729,10 +729,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Trapped by the very system she created... How ironic, but also problematic for us.",
 			painting = {
 				alpha = 0.3,
@@ -756,8 +756,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "Then, while I'm weighing my options, the security system speaks again.",
@@ -767,8 +767,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Security System",
+			side = 2,
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -779,8 +779,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "With an unceremonious voice clip, the gate slowly slides open.",
@@ -793,10 +793,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's it? I didn't even have to do anything!",
 			painting = {
 				alpha = 0.3,
@@ -808,8 +808,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "U-31 has appeared beside us, donning a school uniform – of some kind, anyway.",
@@ -822,10 +822,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hiya, Commander. I'm here to protect you.",
 			painting = {
 				alpha = 0.3,
@@ -837,8 +837,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -847,12 +847,12 @@ return {
 			}
 		},
 		{
-			actor = 408131,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 408131,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't know how I did it, but I got the gate open.",
 			painting = {
 				alpha = 0.3,
@@ -867,10 +867,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Just like that?",
 			painting = {
 				alpha = 0.3,
@@ -885,10 +885,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It was working as normal this whole time? I thought the dang system had locked up!",
 			painting = {
 				alpha = 0.3,
@@ -900,12 +900,12 @@ return {
 			}
 		},
 		{
-			actor = 405010,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 405010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then if it's still working, it must've been tampered with. Interesting...",
 			painting = {
 				alpha = 0.3,
@@ -917,12 +917,12 @@ return {
 			}
 		},
 		{
-			actor = 405020,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 405020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Um... You should all probably look at the academy.",
 			painting = {
 				alpha = 0.3,
@@ -934,8 +934,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "As instructed, I turn my gaze toward it and immediately catch sight of a colorful banner with some sort of slogan written across it.",
@@ -945,8 +945,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "\"A little paradise for the pure, innocent, and mischievous.\"",
@@ -956,12 +956,12 @@ return {
 			}
 		},
 		{
-			actor = 405020,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 405020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That banner wasn't there before, was it?",
 			painting = {
 				alpha = 0.3,
@@ -976,10 +976,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107990,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No, definitely not!",
 			painting = {
 				alpha = 0.3,
@@ -1015,8 +1015,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Security System",
+			side = 2,
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1027,8 +1027,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Security System",
+			side = 2,
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1039,12 +1039,12 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Aha! The conditions to enter must be being pure, innocent, and little! Let me give it a shot!",
 			painting = {
 				alpha = 0.3,
@@ -1056,8 +1056,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Security System",
+			side = 2,
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1071,10 +1071,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey! What the heck?!",
 			painting = {
 				alpha = 0.3,
@@ -1086,8 +1086,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1096,12 +1096,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Aww, you poor thing. You must've lost your innocence after digging into too many dark secrets.",
 			painting = {
 				alpha = 0.3,
@@ -1113,12 +1113,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "When an investigator fails, it's time for an adventurer to step up to the plate!",
 			painting = {
 				alpha = 0.3,
@@ -1130,8 +1130,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Security System",
+			side = 2,
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1142,12 +1142,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Are you kidding?! I'm the port's foremost adventurer! Let me iiin!",
 			painting = {
 				alpha = 0.3,
@@ -1159,8 +1159,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1169,12 +1169,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You leave me with no choice... Commander, permission to open fire!",
 			painting = {
 				alpha = 0.3,
@@ -1186,8 +1186,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1199,10 +1199,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hold your violent horses! Lady Yuen will get this gate open right away.",
 			painting = {
 				alpha = 0.3,
@@ -1214,8 +1214,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Security System",
+			side = 2,
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1229,10 +1229,10 @@ return {
 			expression = 13,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Waaah! This is slander!",
 			painting = {
 				alpha = 0.3,
@@ -1247,10 +1247,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Teacher, let me try!",
 			painting = {
 				alpha = 0.3,
@@ -1262,8 +1262,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Security System",
+			side = 2,
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1277,10 +1277,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not even Anchorage, huh? So what ARE the conditions to get in, then?",
 			painting = {
 				alpha = 0.3,
@@ -1295,10 +1295,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's strange. Enterprise, U-31, and I were all authorized...",
 			painting = {
 				alpha = 0.3,
@@ -1313,10 +1313,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101266,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let me... try.",
 			painting = {
 				alpha = 0.3,
@@ -1328,8 +1328,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Security System",
+			side = 2,
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1343,10 +1343,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I think I understand now. They must either be \"little,\" or wear the correct kind of uniform.",
 			painting = {
 				alpha = 0.3,
@@ -1394,27 +1394,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_childschool",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_childschool",
 			say = "A team capable of meeting the security system's criteria has been swiftly assembled.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1425,10 +1425,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My demon eye has revealed the truth – it is all a Dark Requiem conspiracy. Fear not, for I shall rescue our comrades caught beyond the periphery!",
 			painting = {
 				alpha = 0.3,
@@ -1443,10 +1443,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee... I promise this won't take long, my Commander. I'll accomplish this mission before you know it.",
 			painting = {
 				alpha = 0.3,
@@ -1458,8 +1458,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1471,10 +1471,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's the spirit! Meanwhile, I'll keep an eye o– I mean, keep Taihou safe!",
 			painting = {
 				alpha = 0.3,
@@ -1486,12 +1486,12 @@ return {
 			}
 		},
 		{
-			actor = 101266,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101266,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Rescue team... has no name.",
 			painting = {
 				alpha = 0.3,
@@ -1506,10 +1506,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do we need one? In that case, I propose \"Banishers of all Evil\"!",
 			painting = {
 				alpha = 0.3,
@@ -1521,12 +1521,12 @@ return {
 			}
 		},
 		{
-			actor = 101266,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101266,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I don't get it...",
 			painting = {
 				alpha = 0.3,
@@ -1541,10 +1541,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then how about \"Twinkling Little Stars\"?",
 			painting = {
 				alpha = 0.3,
@@ -1556,12 +1556,12 @@ return {
 			}
 		},
 		{
-			actor = 101266,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101266,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Cute...",
 			painting = {
 				alpha = 0.3,
@@ -1576,10 +1576,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I don't have anything against a cute name, but I want something with a cooler ring to it.",
 			painting = {
 				alpha = 0.3,
@@ -1594,10 +1594,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Unbelievable... A big mystery is right at our doorstep, and I'm barred from entry! This is criminally unfair!",
 			painting = {
 				alpha = 0.3,
@@ -1609,12 +1609,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I need a school uniform! Commander, get one for me!",
 			painting = {
 				alpha = 0.3,
@@ -1629,10 +1629,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Me too! I want a uniform!",
 			painting = {
 				alpha = 0.3,
@@ -1644,8 +1644,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1654,27 +1654,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_childschool",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_childschool",
 			say = "While the racket carries on in the background, the rescue team makes their final preparations.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1685,10 +1685,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107990,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, I can go inside. Will you let me go with them?",
 			painting = {
 				alpha = 0.3,
@@ -1703,10 +1703,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'd like to come, too.",
 			painting = {
 				alpha = 0.3,
@@ -1733,10 +1733,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107990,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hrmh... Fine.",
 			painting = {
 				alpha = 0.3,
@@ -1763,10 +1763,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Alrighty! I'll be back in a minute, then.",
 			painting = {
 				alpha = 0.3,
@@ -1781,10 +1781,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mwahaha! My demon eye has already foretold the future. We shall return triumphantly!",
 			painting = {
 				alpha = 0.3,
@@ -1799,10 +1799,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah! We'll bring 'em all back safe and sound!",
 			painting = {
 				alpha = 0.3,
@@ -1814,12 +1814,12 @@ return {
 			}
 		},
 		{
-			actor = 101266,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101266,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Bye-bye, Commander.",
 			painting = {
 				alpha = 0.3,
@@ -1831,8 +1831,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Security System",
+			side = 2,
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1843,8 +1843,8 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			sequence = {
 				{
 					"\"Welcome to Little Academy.\"",
@@ -1865,8 +1865,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

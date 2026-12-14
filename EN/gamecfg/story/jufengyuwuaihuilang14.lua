@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_528",
+			bgm = "story-fogsea-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Using the location info from the first beacon, Selimiye quickly deduced the location of the second.",
-			bgm = "story-fogsea-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "Like the first, it looks utterly dilapidated.",
@@ -40,11 +40,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "Crownpolis",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Though it looks destroyed, the damage here is less severe.",
@@ -54,11 +54,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "Crownpolis",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Does that mean our repair work will proceed faster?",
@@ -68,11 +68,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hmm... In theory, yes.",
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "With Riyala Bey's help, Selimiye once again sets about repairing the beacon.",
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "While they work, I examine the records stored in this facility.",
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "The main hall's holographic projection displays a clear image of the sea serpent, confirming my suspicion that it was the one that destroyed the beacons.",
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "However, I cannot retrieve any further information even with my Siren credentials.",
@@ -140,28 +140,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "In the end, the repairs were not noticeably faster than the last. However, dazzling light did pierce the sky, signaling a successful activation.",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -289,11 +289,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "So much time has passed, but we haven't received word of the second defensive line being breached. Maybe it has shifted its full attention to us now.",
@@ -318,8 +318,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "Even Járnbarðinn breaks her silence to vote in favor of a break.",
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "Thus, we returned together to The Great Royal Fortune to rest.",
@@ -340,28 +340,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_525",
+			bgm = "danmachi-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "In the banquet hall, Royal Fortune stood in the most conspicuous place and clapped.",
-			bgm = "danmachi-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -388,11 +388,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "This marks our first meal together as a crew. As your captain...",
@@ -402,11 +402,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Libertypolis",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Captain Royal Fortune, I have a question before you bore us to death.",
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "Queen Anne's Revenge glances sideways at the empty long table.",
@@ -448,8 +448,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "She told me that she has ample supplies on her vessel, and yet...",
@@ -563,11 +563,11 @@ return {
 			}
 		},
 		{
-			actor = 9600180,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Nebula Guardian",
 			dir = 1,
+			actor = 9600180,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I have supplies. Enough for everyone to eat a few meals, at least.",
@@ -577,8 +577,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_wuaihuilang_cg1",
 			mode = 1,
+			bgName = "bg_wuaihuilang_cg1",
 			sequence = {
 				{
 					"",
@@ -586,17 +586,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -604,8 +604,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "Utterly expressionless, Járnbarðinn produces an enormous quantity of dark-red hardtack and some blocks of unidentifiable black and white matter.",
@@ -620,8 +620,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "Libertypolis",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Queen Anne's Revenge",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Is this food?",
 			typewriter = {
@@ -630,8 +630,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Járnbarðinn",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "Nebula Guardian",
 			dir = 1,
@@ -644,8 +644,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Járnbarðinn",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "Nebula Guardian",
 			dir = 1,
@@ -663,8 +663,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "Libertypolis",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Queen Anne's Revenge",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "...Did anyone else bring real food?",
 			typewriter = {
@@ -673,8 +673,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Selimiye",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -687,8 +687,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Selimiye",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -701,8 +701,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "She pulls out bags of bread and sausages.",
@@ -712,8 +712,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "Unfortunately, the patches of grey mold all over them present a slight problem.",
@@ -723,8 +723,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Selimiye",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -742,8 +742,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "Libertypolis",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Queen Anne's Revenge",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "...Did anyone else bring real food?",
 			typewriter = {
@@ -752,8 +752,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Járnbarðinn",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "Nebula Guardian",
 			dir = 1,
@@ -771,8 +771,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "Libertypolis",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Queen Anne's Revenge",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "*sigh*... I'll pass. You all eat your fill.",
 			typewriter = {
@@ -781,8 +781,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "As Anne gets up to leave, Royal Fortune stops her by pushing a glass of red wine into her hands.",
@@ -792,8 +792,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "It's followed by more glasses and more dishes being lined atop the table.",
@@ -803,8 +803,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "As if by magic, Royal Fortune covers the banquet table in a feast.",
@@ -819,8 +819,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Royal Fortune",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That's what you get for not letting me finish.",
 			typewriter = {
@@ -834,8 +834,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Royal Fortune",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You all are passengers, and I'm the captain. It's my job to treat ya right!",
 			typewriter = {
@@ -849,8 +849,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Royal Fortune",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Pretty impressive trick, huh? I've been practicing it! Go on and tell me how cool it is.",
 			typewriter = {
@@ -859,8 +859,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "She puts her hands on her hips, proudly awaiting our compliments.",
@@ -870,8 +870,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "The look on her face also indicates that she's proud to be the only person who truly knows the value of having a vessel.",
@@ -895,27 +895,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_194",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_194",
 			say = "After filling our bellies, all of us were finally able to relax.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -923,8 +923,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_194",
 			hidePaintObj = true,
 			say = "Everybody found a vacant room to stay in, and I fell into a deep, tipsy sleep.",

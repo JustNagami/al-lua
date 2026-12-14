@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
+			side = 2,
 			nameColor = "#A9F548FF",
-			say = "As night falls, I go to take a stroll around the beach. The sound of the crashing waves seems even more serene than it is during the day.",
+			bgName = "star_level_bg_598",
 			bgm = "story-richang-quiet",
+			say = "As night falls, I go to take a stroll around the beach. The sound of the crashing waves seems even more serene than it is during the day.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_598",
 			nameColor = "#A9F548FF",
 			say = "Suddenly, without warning, something catches my ankle, and I am pulled away from the edge of the waves.",
@@ -52,14 +52,14 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "There I see a girl standing by the water's edge, illuminated by a small lamp.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -69,11 +69,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_598",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201191,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Hostile? You pulled me back?",
 			typewriter = {
 				speed = 0.05,
@@ -95,14 +95,14 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "Her tone is uninterested and matter-of-fact, as if she were only ascertaining my safety out of a sense of duty.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -136,14 +136,14 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "Hostile doesn't explain further. She simply takes my hand and guides me to a safer spot.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -153,11 +153,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_598",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201191,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You're familiar with the area?",
 			typewriter = {
 				speed = 0.05,
@@ -195,11 +195,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_598",
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 201191,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "The reef isn't very big. The warm light of the lamp shines onto the white fabric, making her radiate with the beauty of a dainty moon.",
 			typewriter = {
 				speed = 0.05,
@@ -210,11 +210,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_598",
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 201191,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "I'm captivated by the sight, and feel the cold seawater rise to my feet as the waves crash against the edge of the reef.",
 			typewriter = {
 				speed = 0.05,
@@ -235,14 +235,14 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "She takes my hand again and pulls me closer to her.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -262,14 +262,14 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "She carefully gauges the distance between us and the edge of the reef before shaking her head.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -289,14 +289,14 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "Her command comes out so naturally that I'm stunned for a moment.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -345,11 +345,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_598",
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 201191,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "Hostile pauses, seemingly searching for a convincing enough reason.",
 			typewriter = {
 				speed = 0.05,
@@ -385,28 +385,28 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "Faced by her steady gaze, I put my arms around her shoulders and hold onto her tight.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "Hostile lowers her gaze and hugs me back.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -427,28 +427,28 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "The translucent white fabric dances in the sea breeze, brushing softly against the back of my hand.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "The cool fabric takes in the light, revealing the contours of her figure.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -497,14 +497,14 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "She says, before slowly shaking her head again.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

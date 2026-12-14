@@ -26,10 +26,10 @@ return {
 			},
 			arg_list = {
 				quota = 3,
-				skill_id = 151630,
+				target = "TargetSelf",
 				time = 5,
 				rant = 1500,
-				target = "TargetSelf"
+				skill_id = 151630
 			}
 		},
 		{
@@ -39,8 +39,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				skill_id = 151631,
 				target = "TargetSelf",
+				skill_id = 151631,
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -61,14 +61,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 151630,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151630,
+	color = "yellow",
 	icon = 151630,
 	last_effect = ""
 }

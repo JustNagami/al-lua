@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,20 +27,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_600",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "The extravagant hall was filled with decadent sweets and cakes of all sorts and sizes. A large portrait positioned at its center served as the jewel piece of the arrangement, looming over the room.",
+			bgName = "star_level_bg_600",
 			bgm = "theme-25ds-az",
+			say = "The extravagant hall was filled with decadent sweets and cakes of all sorts and sizes. A large portrait positioned at its center served as the jewel piece of the arrangement, looming over the room.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			say = "Valiant seemed larger than life as she puffed up her chest proudly under the portrait of herself, hands set on her waist.",
@@ -113,13 +113,13 @@ return {
 			}
 		},
 		{
-			actor = 11800011,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 25,
+			actor = 11800011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes! You look so awesome standing on that stool!",
 			typewriter = {
 				speed = 0.05,
@@ -130,10 +130,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Never mind the stool!",
 			typewriter = {
 				speed = 0.05,
@@ -157,10 +157,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ririsa, won't you sit next to me?",
 			typewriter = {
 				speed = 0.05,
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			say = "Ririsa was visibly a bit awkward about being in such a new environment. That's when a familiar face came over with teapot in hand.",
@@ -263,13 +263,13 @@ return {
 			}
 		},
 		{
-			actor = 11800011,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 25,
+			actor = 11800011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I see... So if I really want to get your cosplay right, I'll have to master the art of serving tea, won't I?",
 			typewriter = {
 				speed = 0.05,
@@ -277,13 +277,13 @@ return {
 			}
 		},
 		{
-			actor = 11800011,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 25,
+			actor = 11800011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Better strike while the teapot is hot... Would you teach me how to brew tea like you?!",
 			typewriter = {
 				speed = 0.05,
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			say = "Cheshire hopped away, ushering Ririsa into the lounge.",
@@ -367,27 +367,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_600",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_600",
 			say = "After that, Ririsa served the tea for everyone, with Cheshire keeping close watch while whispering words of encouragement.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -426,10 +426,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh?",
 			typewriter = {
 				speed = 0.05,
@@ -440,10 +440,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm...",
 			typewriter = {
 				speed = 0.05,
@@ -454,10 +454,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Indeed, this is...",
 			typewriter = {
 				speed = 0.05,
@@ -483,10 +483,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No, it's quite delicious. It's just... how do I put it...",
 			typewriter = {
 				speed = 0.05,
@@ -630,8 +630,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			say = "Cheshire plopped an adorable cat-eared headband on Ririsa's head with blinding speed.",
@@ -723,13 +723,13 @@ return {
 			}
 		},
 		{
-			actor = 11800011,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 25,
+			actor = 11800011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "All about the fun stuff... I think I have a better idea on what kind of person you are now.",
 			typewriter = {
 				speed = 0.05,
@@ -763,13 +763,13 @@ return {
 			}
 		},
 		{
-			actor = 11800011,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 25,
+			actor = 11800011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Roger that!",
 			typewriter = {
 				speed = 0.05,
@@ -777,8 +777,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			say = "The tea party was a huge hit, with plenty of smiles to go around.",
@@ -788,29 +788,29 @@ return {
 			}
 		},
 		{
-			actor = 205100,
-			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Phew... I'd say today's tea party was more of a success than usual.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -834,10 +834,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That exhibition in a few days will be something to look forward to.",
 			typewriter = {
 				speed = 0.05,

@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 102050,
-			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "X... It still showed itself in the end.",
 			bgm = "theme-ucnf-image",
+			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "X... It still showed itself in the end.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -42,10 +42,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We were like a boat sailing through a storm – laughably small compared to the sea, desperately enduring the violent waves of change.",
 			typewriter = {
 				speed = 0.05,
@@ -56,10 +56,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Despite doing all we could, though, our only choice was to keep pushing straight forward.",
 			typewriter = {
 				speed = 0.05,
@@ -67,14 +67,14 @@ return {
 			}
 		},
 		{
-			actor = 102090,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Didya hear? They've started recruiting volunteers for some controllable METAmorphosis technology!",
 			bgm = "story-dailyfuture-upspeed",
+			actor = 102090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Didya hear? They've started recruiting volunteers for some controllable METAmorphosis technology!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -84,17 +84,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -118,10 +118,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107230,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If the technology really is ripe, then I'm really interested in this risk-free way of improving our combat effectiveness.",
 			typewriter = {
 				speed = 0.05,
@@ -145,10 +145,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102290,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I want to help as much as I can...",
 			typewriter = {
 				speed = 0.05,
@@ -172,10 +172,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Frankly, I have some concerns over it as well.",
 			typewriter = {
 				speed = 0.05,
@@ -186,10 +186,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's why I think we should get a specialist's take, rather than grasp at straws by ourselves.",
 			typewriter = {
 				speed = 0.05,
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "The partition in the conference room opened, and a familiar figure revealed herself.",
@@ -234,29 +234,29 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... Honestly, many people – myself included – think there's an uncontrollable element of risk to the METAmorphosis technology.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -332,10 +332,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(There's that strange feeling again...)",
 			typewriter = {
 				speed = 0.05,
@@ -346,10 +346,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(Does this conference room hide some sort of... secret?)",
 			typewriter = {
 				speed = 0.05,
@@ -357,8 +357,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "As the girl's mind wandered, another person showed up next to Anzeel.",
@@ -475,10 +475,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(It's you again...)",
 			typewriter = {
 				speed = 0.05,
@@ -502,10 +502,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(Why do you constantly show up next to me only to then disappear, leaving no trace behind?)",
 			typewriter = {
 				speed = 0.05,
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "As the girl's mental fatigue reached its limit, the conference room before her returned to what it was.",
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "The only one to make this promise was Anzeel. The familiar figure that the girl saw had vanished once again.",
@@ -548,8 +548,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "Gone without a single trace, like nobody was there in the first place.",

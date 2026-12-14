@@ -1,10 +1,10 @@
 local var_0_0 = class("LinerTime", import("model.vo.BaseVO"))
 
 var_0_0.TYPE = {
-	TARGET = 1,
-	EXPLORE = 2,
+	EVENT = 3,
 	STORY = 4,
-	EVENT = 3
+	TARGET = 1,
+	EXPLORE = 2
 }
 var_0_0.EVENT_SUB_TYPE = {
 	STORY = 2,
@@ -12,9 +12,9 @@ var_0_0.EVENT_SUB_TYPE = {
 }
 var_0_0.BG_TYPE = {
 	DAY = "day",
-	DUSK = "dusk",
+	NIGTH = "night",
 	AURORA = "aurora",
-	NIGTH = "night"
+	DUSK = "dusk"
 }
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)

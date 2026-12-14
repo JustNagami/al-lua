@@ -6,9 +6,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 150710,
 				time = 15,
-				target = "TargetSelf",
-				skill_id = 150710
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -17,9 +17,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 150711,
 				time = 15,
-				target = "TargetSelf",
-				skill_id = 150711
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -28,9 +28,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 150712,
 				time = 15,
-				target = "TargetSelf",
-				skill_id = 150712
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -47,12 +47,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 150711,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150711,
+	color = "red",
 	icon = 150710,
 	last_effect = ""
 }

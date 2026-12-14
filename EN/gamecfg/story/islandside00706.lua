@@ -1,13 +1,13 @@
 return {
-	id = "ISLANDSIDE00706",
 	mode = 10,
+	id = "ISLANDSIDE00706",
 	cam_dir = 1,
 	map = {},
 	scripts = {
 		{
+			say = "I've gotten rid of all the bee nests on the island now.",
 			animation = "talk",
 			characterId = 0,
-			say = "I've gotten rid of all the bee nests on the island now.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

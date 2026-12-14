@@ -10,15 +10,15 @@ return {
 				},
 				fingerPos = {
 					posY = -30,
-					posX = 90,
-					rotateY = 0
+					rotateY = 0,
+					posX = 90
 				}
 			},
 			style = {
 				text = "In Free Roam, tap any yet-to-be-explored area to explore it.",
 				mode = 1,
-				posY = 350,
 				dir = -1,
+				posY = 350,
 				posX = 500
 			}
 		}

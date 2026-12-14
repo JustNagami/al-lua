@@ -1,18 +1,18 @@
 return {
 	{
-		type = 4,
 		show = false,
+		type = 4,
 		unitIdList = {
 			0
 		}
 	},
 	{
-		type = 3,
-		name = "ISLAND1001020"
+		name = "ISLAND1001020",
+		type = 3
 	},
 	{
-		type = 4,
 		show = true,
+		type = 4,
 		unitIdList = {
 			0
 		}

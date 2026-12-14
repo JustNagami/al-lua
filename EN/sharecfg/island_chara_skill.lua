@@ -46,8 +46,8 @@ pg.base.island_chara_skill = {}
 
 ;(function()
 	pg.base.island_chara_skill[1000] = {
-		id = 1000,
 		name = "Manufacturing Expertise",
+		id = 1000,
 		icon = "chara_all_skill_14",
 		desc = "When assigned to the manual workbench at the Base Factory, working speed increases by $1%.",
 		desc_add = {
@@ -174,8 +174,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1001] = {
-		id = 1001,
 		name = "Food Seller",
+		id = 1001,
 		icon = "chara_all_skill_13",
 		desc = "When assigned as staff to the Fin-'n'-Feather Grill or the Manjuu Eatery, revenue from food increases by $1%. ",
 		desc_add = {
@@ -302,8 +302,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1002] = {
-		id = 1002,
 		name = "Thirst Quencher",
+		id = 1002,
 		icon = "chara_all_skill_4",
 		desc = "When assigned as staff to Café Manjuu or the Polar Bear Teahouse, revenue from food increases by $1% and 1 food item slot is added.",
 		desc_add = {
@@ -440,8 +440,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1003] = {
-		id = 1003,
 		name = "Fruit-Growing Expertise",
+		id = 1003,
 		icon = "chara_all_skill_10",
 		desc = "When assigned to Sweetscent Orchard, working speed increases by $1%.",
 		desc_add = {
@@ -568,8 +568,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1004] = {
-		id = 1004,
 		name = "Lumberjack Expertise",
+		id = 1004,
 		icon = "chara_all_skill_2",
 		desc = "When assigned to the Verdant Woods, working speed increases by $1%.",
 		desc_add = {
@@ -696,8 +696,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1005] = {
-		id = 1005,
 		name = "Ranching Expertise",
+		id = 1005,
 		icon = "chara_all_skill_6",
 		desc = "When assigned to Laidback Ranch, working speed increases by $1%.",
 		desc_add = {
@@ -824,8 +824,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1006] = {
-		id = 1006,
 		name = "Cooking Expertise",
+		id = 1006,
 		icon = "chara_all_skill_7",
 		desc = "When assigned to the Golden Koi Restaurant, working speed increases by $1%.",
 		desc_add = {
@@ -952,8 +952,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1007] = {
-		id = 1007,
 		name = "Research Expertise",
+		id = 1007,
 		icon = "chara_all_skill_3",
 		desc = "When researching Island Technology, working speed increases by $1%.",
 		desc_add = {
@@ -1080,8 +1080,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1008] = {
-		id = 1008,
 		name = "Mining Expertise",
+		id = 1008,
 		icon = "chara_all_skill_1",
 		desc = "When assigned to Rockheap Mine, working speed increases by $1%.",
 		desc_add = {
@@ -1208,8 +1208,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1009] = {
-		id = 1009,
 		name = "Farming Expertise",
+		id = 1009,
 		icon = "chara_all_skill_5",
 		desc = "When assigned to Faircrop Fields, working speed increases by $1%.",
 		desc_add = {
@@ -1336,8 +1336,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1010] = {
-		id = 1010,
 		name = "Efficient Recovery",
+		id = 1010,
 		icon = "chara_all_skill_8",
 		desc = "Stamina recovery is increased by $1%.",
 		desc_add = {
@@ -1464,8 +1464,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1011] = {
-		id = 1011,
 		name = "Nursery Expertise",
+		id = 1011,
 		icon = "chara_all_skill_9",
 		desc = "When assigned to Newsprout Nursery, working speed increases by $1%.",
 		desc_add = {
@@ -1592,8 +1592,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1012] = {
-		id = 1012,
 		name = "Restaurant Specialty",
+		id = 1012,
 		icon = "chara_all_skill_7",
 		desc = "When assigned as staff to the Golden Koi Restaurant, revenue from food increases by $1% and 1 food item slot is added.",
 		desc_add = {
@@ -1730,8 +1730,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1013] = {
-		id = 1013,
 		name = "Fruit-Harvesting Expertise",
+		id = 1013,
 		icon = "chara_all_skill_10",
 		desc = "When performing work at Sweetscent Orchard, there is a $1% chance of getting additional output each time work is done.",
 		desc_add = {
@@ -1858,8 +1858,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1014] = {
-		id = 1014,
 		name = "Efficient Researcher",
+		id = 1014,
 		icon = "chara_all_skill_3",
 		desc = "When researching Island Technologies, stamina consumption is reduced by $1%.",
 		desc_add = {
@@ -1986,8 +1986,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1015] = {
-		id = 1015,
 		name = "Production Skill",
+		id = 1015,
 		icon = "chara_all_skill_15",
 		desc = "When assigned to industrial equipment at the Base Factory, there is a $1% chance of getting additional output each time work is done.",
 		desc_add = {
@@ -2114,8 +2114,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1016] = {
-		id = 1016,
 		name = "Gathering Skill",
+		id = 1016,
 		icon = "chara_all_skill_5",
 		desc = "When performing work at Faircrop Fields, there is a $1% chance of getting additional output each time work is done.",
 		desc_add = {
@@ -2242,8 +2242,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1017] = {
-		id = 1017,
 		name = "Grazing Skill",
+		id = 1017,
 		icon = "chara_all_skill_6",
 		desc = "When performing work at Laidback Ranch, stamina consumption is reduced by $1%.",
 		desc_add = {
@@ -2370,8 +2370,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1018] = {
-		id = 1018,
 		name = "Café Specialization",
+		id = 1018,
 		icon = "chara_all_skill_12",
 		desc = "When assigned as staff to the Manjuu Eatery, +1 menu item slots and revenue from food increases by $1%.",
 		desc_add = {
@@ -2508,8 +2508,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1019] = {
-		id = 1019,
 		name = "Modulation Skill",
+		id = 1019,
 		icon = "chara_all_skill_4",
 		desc = "When assigned as staff to Café Manjuu, there is a $1% chance of getting additional output each time work is done.",
 		desc_add = {
@@ -2636,8 +2636,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1020] = {
-		id = 1020,
 		name = "Collection Skill",
+		id = 1020,
 		icon = "chara_all_skill_2",
 		desc = "When performing work in Verdant Woods or Rockheap Mine, working speed increases by $1%.",
 		desc_add = {
@@ -2764,8 +2764,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1021] = {
-		id = 1021,
 		name = "Stamina Recovery",
+		id = 1021,
 		icon = "chara_all_skill_8",
 		desc = "Stamina recovery is increased by $1%.",
 		desc_add = {
@@ -2892,8 +2892,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1022] = {
-		id = 1022,
 		name = "Farming Skill",
+		id = 1022,
 		icon = "chara_all_skill_5",
 		desc = "When performing work in Faircrop Fields, Sweetscent Orchard, or Newsprout Nursery, working speed increases by $1%.",
 		desc_add = {
@@ -3020,8 +3020,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1023] = {
-		id = 1023,
 		name = "Total Concentration",
+		id = 1023,
 		icon = "chara_all_skill_8",
 		desc = "Stamina recovery is decreased by $1%, but working speed is increased by $2%.",
 		desc_add = {
@@ -3190,8 +3190,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1024] = {
-		id = 1024,
 		name = "Harvesting Expertise",
+		id = 1024,
 		icon = "chara_all_skill_9",
 		desc = "When working in Newsprout Nursery, there is a $1% chance of getting additional output with each harvest.",
 		desc_add = {
@@ -3318,8 +3318,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1025] = {
-		id = 1025,
 		name = "Explosives Expertise",
+		id = 1025,
 		icon = "chara_all_skill_1",
 		desc = "When working in Rockheap Mine, there is a $1% chance of getting additional output with each time work is done.",
 		desc_add = {
@@ -3446,8 +3446,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1026] = {
-		id = 1026,
 		name = "Grilling Expertise",
+		id = 1026,
 		icon = "chara_all_skill_13",
 		desc = "When working at the Fin-'n'-Feather Grill, +1 menu item slots and revenue from food increases by $1%.",
 		desc_add = {
@@ -3584,8 +3584,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1027] = {
-		id = 1027,
 		name = "Logging Expertise",
+		id = 1027,
 		icon = "chara_all_skill_16",
 		desc = "When assigned to process lumber at the Base Factory, increases working speed by $1%.",
 		desc_add = {
@@ -3712,8 +3712,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1028] = {
-		id = 1028,
 		name = "Crafting Expertise",
+		id = 1028,
 		icon = "chara_all_skill_14",
 		desc = "When assigned to the manual workbench at the Base Factory, there is a $1% chance of getting additional output each time work is done.",
 		desc_add = {
@@ -3840,8 +3840,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1029] = {
-		id = 1029,
 		name = "Full of Energy",
+		id = 1029,
 		icon = "chara_all_skill_8",
 		desc = "When working in the Verdant Woods, lumber production time is shortened by $1%. When Mogador's stamina is below 70, greeting her recovers $2 of her stamina (once per day).",
 		desc_add = {
@@ -4010,8 +4010,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1030] = {
-		id = 1030,
 		name = "Management Specialist",
+		id = 1030,
 		icon = "chara_all_skill_12",
 		desc = "When assigned as staff to any store, stamina consumption is reduced by $1%. Additionally, that store's menu item slots +1.",
 		desc_add = {
@@ -4148,8 +4148,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1031] = {
-		id = 1031,
 		name = "Lucky Greetings",
+		id = 1031,
 		icon = "chara_all_skill_18",
 		desc = "Once per day, greet Royal Fortune to obtain a random reward ($1).",
 		desc_add = {
@@ -4276,8 +4276,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1032] = {
-		id = 1032,
 		name = "Mixology Specialist",
+		id = 1032,
 		icon = "chara_all_skill_4",
 		desc = "When working at Café Manjuu, there is a $1% chance of getting additional output each time work is done. Increases sales from food by $2%.",
 		desc_add = {
@@ -4446,8 +4446,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1033] = {
-		id = 1033,
 		name = "Lucky Greetings",
+		id = 1033,
 		icon = "chara_all_skill_18",
 		desc = "Once per day, greet Ognevoy to obtain a random reward ($1).",
 		desc_add = {
@@ -4574,8 +4574,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1034] = {
-		id = 1034,
 		name = "Fishing Expertise",
+		id = 1034,
 		icon = "chara_all_skill_19",
 		desc = "When performing work at Manjuu Fish Hatchery, working speed is increased by $1%.",
 		desc_add = {
@@ -4702,8 +4702,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1035] = {
-		id = 1035,
 		name = "Woodwork Expertise",
+		id = 1035,
 		icon = "chara_all_skill_16",
 		desc = "When assigned to process lumber at the Base Factory, there is a $1% chance of getting additional output each time work is done.",
 		desc_add = {
@@ -4830,8 +4830,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[99999] = {
-		id = 99999,
 		name = "Limitless Stamina",
+		id = 99999,
 		icon = "chara_all_skill_8",
 		desc = "Workerjuus have no stamina limit and can be assigned to multiple slots at once.",
 		desc_add = {},

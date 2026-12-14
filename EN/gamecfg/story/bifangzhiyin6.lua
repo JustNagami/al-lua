@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_camelot_4",
+			bgm = "theme-shallowoftheworld",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "There was total darkness, broken up only by the faint light of an instrument panel.",
-			bgm = "theme-shallowoftheworld",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			say = "The place was abuzz with electrical noise and the sound of running machines – it was a control room of some sort.",
@@ -44,11 +44,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			side = 2,
+			actor = 900428,
 			actorName = "??? XIII",
 			hidePaintObj = true,
 			say = "Initiate search...",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			say = "A figure as pale as bone silently floated through the dark.",
@@ -69,11 +69,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			side = 2,
+			actor = 900428,
 			actorName = "??? XIII",
 			hidePaintObj = true,
 			say = "Search complete. Launch Death's Bridge.",
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			say = "The figure completed her authentication, then disappeared into the darkness again.",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Death's Bridge",
+			side = 2,
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			say = "A jarringly exaggerated, high-pitched notification sound rang out, and a hologram projection appeared in the air.",
@@ -121,9 +121,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			nameColor = "#A9F548FF",
-			portraitNoise = true,
 			actorName = "Arbiter: The Devil XV",
+			portraitNoise = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "BZZZT... Ahahahaha! BZZZT... thought it was so funny, I just had to give her a helping hand... BZZZT...",
 			typewriter = {
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			side = 2,
+			actor = 900428,
 			actorName = "??? XIII",
 			hidePaintObj = true,
 			say = "The Devil...",
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Death's Bridge",
+			side = 2,
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -162,9 +162,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			nameColor = "#A9F548FF",
-			portraitNoise = true,
 			actorName = "Arbiter: Strength VIII",
+			portraitNoise = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "BZZZT... spatial impact event caused by a category V threat... BZZZT... reorder our priority list...",
 			typewriter = {
@@ -173,11 +173,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			side = 2,
+			actor = 900428,
 			actorName = "??? XIII",
 			hidePaintObj = true,
 			say = "Strength...",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Death's Bridge",
+			side = 2,
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -203,9 +203,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			nameColor = "#A9F548FF",
-			portraitNoise = true,
 			actorName = "Arbiter: The Lovers VI",
+			portraitNoise = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "BZZZT... This much... BZZZT... not nearly enough. BZZZT... Your battlefield is right here...",
 			typewriter = {
@@ -214,11 +214,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			side = 2,
+			actor = 900428,
 			actorName = "??? XIII",
 			hidePaintObj = true,
 			say = "The Lovers...",
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Death's Bridge",
+			side = 2,
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -244,9 +244,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			nameColor = "#A9F548FF",
-			portraitNoise = true,
 			actorName = "Arbiter: The Moon XVIII",
+			portraitNoise = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "BZZZT... Coordinates are too far away... BZZZT... Unable to provide backup... BZZZT...",
 			typewriter = {
@@ -255,11 +255,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			side = 2,
+			actor = 900428,
 			actorName = "??? XIII",
 			hidePaintObj = true,
 			say = "The Moon...",
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Death's Bridge",
+			side = 2,
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -285,9 +285,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			nameColor = "#A9F548FF",
-			portraitNoise = true,
 			actorName = "Arbiter: The Empress III",
+			portraitNoise = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Warning! Insufficient monitoring permissions! Warning!",
 			typewriter = {
@@ -296,11 +296,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			side = 2,
+			actor = 900428,
 			actorName = "??? XIII",
 			hidePaintObj = true,
 			say = "The Empress...",
@@ -310,8 +310,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Death's Bridge",
+			side = 2,
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -326,9 +326,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			nameColor = "#A9F548FF",
-			portraitNoise = true,
 			actorName = "Arbiter: The Tower XVI",
+			portraitNoise = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Warning! BZZZT...",
 			typewriter = {
@@ -341,9 +341,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			nameColor = "#A9F548FF",
-			portraitNoise = true,
 			actorName = "Arbiter: The Tower XVI",
+			portraitNoise = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The person you have dialed cannot currently be reached. Please leave a message after–",
 			typewriter = {
@@ -352,11 +352,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			side = 2,
+			actor = 900428,
 			actorName = "??? XIII",
 			hidePaintObj = true,
 			say = "The Tower...",
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Death's Bridge",
+			side = 2,
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -382,9 +382,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“？”",
-			nameColor = "#FF9B93",
-			portraitNoise = true,
 			actorName = "???",
+			portraitNoise = true,
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "BZZZT... Come ooon! BZZZT... Hurry up! BZZZT... Start the train!",
 			typewriter = {
@@ -393,11 +393,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = " ",
-			side = 2,
+			actor = 900428,
 			actorName = "??? XIII",
 			hidePaintObj = true,
 			say = "...Found you.",

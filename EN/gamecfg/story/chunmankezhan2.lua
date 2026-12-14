@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_127",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "The lobby of the inn is lit with bright lights, and people frolic and smile.",
+			bgName = "star_level_bg_127",
 			bgm = "story-kezhan-china",
+			say = "The lobby of the inn is lit with bright lights, and people frolic and smile.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -67,8 +67,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_127",
 			hidePaintObj = true,
 			say = "Two suspicious sisters waded through the crowd outside the inn, matches in their pockets and steamed buns on their minds, and then slipped out to the back of the inn.",
@@ -169,27 +169,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_197",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_197",
 			say = "With a rustling sound, the two sneak into the kitchen, landing on the floor with a thud shortly followed by another.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -226,10 +226,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, I know where the ledger is! Want me to show you to it?",
 			typewriter = {
 				speed = 0.05,
@@ -237,12 +237,12 @@ return {
 			}
 		},
 		{
-			actor = 502029,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 502029,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That'd be a huge– Whuah?! Who are you?!",
 			typewriter = {
 				speed = 0.05,
@@ -250,8 +250,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "A girl with a staff in hand leaned imposingly against the kitchen door. Her sharp gaze was fixed on the two sisters.",
@@ -274,10 +274,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm Ozornoy – guard of the inn.",
 			typewriter = {
 				speed = 0.05,
@@ -288,10 +288,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Haven't seen you before. You don't work here, do you?",
 			typewriter = {
 				speed = 0.05,
@@ -328,10 +328,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Right. Learn. By sneaking in through the kitchen and looking for our ledger.",
 			typewriter = {
 				speed = 0.05,
@@ -342,10 +342,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now's your chance to tell the truth! Who do you work for, and who taught you?",
 			typewriter = {
 				speed = 0.05,
@@ -356,10 +356,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Either you give it up here and now willingly... or I'll bring you to the Manager! You crooks will get what's–",
 			typewriter = {
 				speed = 0.05,
@@ -367,8 +367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "Just as Ozornoy was about to finish lecturing them, Ning Hai and Ping Hai both reacted like a pair of students scared of having their parents called to school.",
@@ -378,12 +378,12 @@ return {
 			}
 		},
 		{
-			actor = 502029,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 502029,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ping Hai, run for it!",
 			typewriter = {
 				speed = 0.05,
@@ -396,12 +396,12 @@ return {
 			}
 		},
 		{
-			actor = 502039,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 502039,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll cover you, Sis!",
 			typewriter = {
 				speed = 0.05,
@@ -414,8 +414,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "The two immediately made a break for the lobby.",
@@ -428,10 +428,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I wasn't finished yet! Get back here!",
 			typewriter = {
 				speed = 0.05,
@@ -439,8 +439,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -449,27 +449,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_197",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_197",
 			say = "The inn has been open for quite some time now, and thanks to Moskva's and Chen Hai's oversight, everything has come together bit by bit.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -477,8 +477,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "Moskva and I just finished poring over the latest business data. I left the room to help out at the storefront.",
@@ -488,8 +488,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "That was when, suddenly...",
@@ -525,8 +525,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "Thud... Something slams into me from the front.",
@@ -536,8 +536,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "Another thud... This time, from behind.",
@@ -589,10 +589,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Manager, I caught these two sneaking around, and they took off as soon as I saw them!",
 			typewriter = {
 				speed = 0.05,
@@ -655,10 +655,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "From what I know, the Springtide Inn was previously jointly managed by two girls.",
 			typewriter = {
 				speed = 0.05,
@@ -669,10 +669,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Apparently, they ultimately ran off after the inn went bankrupt due to a lack of business.",
 			typewriter = {
 				speed = 0.05,

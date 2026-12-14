@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
-			say = "With the kidnapping of Haruna and Yui, Questy MacGuffin seemed to deem balance restored. With that, it restored the Deviluke sisters' rigging to working order.",
 			bgm = "story-richang-refreshing",
+			say = "With the kidnapping of Haruna and Yui, Questy MacGuffin seemed to deem balance restored. With that, it restored the Deviluke sisters' rigging to working order.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "Many enemies remained, but with the party's restored fighting strength, they were able to fight the rest off.",
 			typewriter = {
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "However, the victory was not a joyous one. Lala was especially anxious, but there was nothing she could do now.",
 			typewriter = {
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "Questy MacGuffin's monitor displayed the vital signs of Haruna and Yui, proving that they were still alive and well.",
 			typewriter = {
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#A9F548FF",
 			say = "BEEP BEEP!",

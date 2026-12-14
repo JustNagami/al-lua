@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"The Guide to Sardegnian Glory\n\n<size=45>2 A Lovely Time in the Garden</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_702",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Port - Garden",
+			bgName = "star_level_bg_702",
 			bgm = "story-richang-11",
+			say = "Port - Garden",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "Veneto guides me to a patch of flowers whose colors create a beautiful gradient.",
@@ -114,10 +114,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "True glory lies in the balance between reason and emotion, you see.",
 			typewriter = {
 				speed = 0.05,
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "As she says that, she leads me to the marble gazebo at the heart of the garden.",
@@ -188,8 +188,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "Plates of sweets are lined up inside. The backdrop of the garden only makes them look even more delectable.",
@@ -202,10 +202,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now, let's indulge our taste buds. Would you mind sharing your initial impressions?",
 			typewriter = {
 				speed = 0.05,
@@ -255,10 +255,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ah! Please wait! It seems I've made a mistake!",
 			typewriter = {
 				speed = 0.05,
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "The next moment, the intense smell of wasabi assaults my nostrils.",
@@ -306,10 +306,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander! My apologies!",
 			typewriter = {
 				speed = 0.05,
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "I look at her face as she hastily extends a cup of water to me. Her cheeks are flushed red with embarrassment.",
@@ -331,10 +331,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "How careless of me not to have checked... I've never been so embarrassed before.",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You must forgive me. Please, have some cannoli and zabaione to cleanse your palate. They will smooth over the intense taste.",
 			typewriter = {
 				speed = 0.05,

@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = 400
+				number = 400,
+				attr = "torpedoPower"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 400
+				number = 400,
+				attr = "loadSpeed"
 			}
 		},
 		{
@@ -33,8 +33,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "damageRatioByAmmoType_2",
-				number = 0.15
+				number = 0.15,
+				attr = "damageRatioByAmmoType_2"
 			}
 		}
 	},
@@ -46,8 +46,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 400
+					number = 400,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -56,8 +56,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 400
+					number = 400,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -66,42 +66,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
-					number = 0.15
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "torpedoPower",
-					number = 460
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 460
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "damageRatioByAmmoType_2",
-					number = 0.161
+					number = 0.15,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -114,8 +80,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 520
+					number = 460,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -124,8 +90,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 520
+					number = 460,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -134,8 +100,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
-					number = 0.172
+					number = 0.161,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -148,8 +114,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 600
+					number = 520,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -158,8 +124,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 600
+					number = 520,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -168,8 +134,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
-					number = 0.183
+					number = 0.172,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -182,8 +148,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 660
+					number = 600,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -192,8 +158,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 660
+					number = 600,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -202,8 +168,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
-					number = 0.194
+					number = 0.183,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -216,8 +182,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 720
+					number = 660,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -226,8 +192,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 720
+					number = 660,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -236,8 +202,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
-					number = 0.205
+					number = 0.194,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -250,8 +216,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 800
+					number = 720,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -260,8 +226,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 800
+					number = 720,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -270,8 +236,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
-					number = 0.216
+					number = 0.205,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -284,8 +250,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 860
+					number = 800,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -294,8 +260,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 860
+					number = 800,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -304,8 +270,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
-					number = 0.227
+					number = 0.216,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -318,8 +284,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 920
+					number = 860,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -328,8 +294,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 920
+					number = 860,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -338,8 +304,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
-					number = 0.238
+					number = 0.227,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -352,8 +318,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 1000
+					number = 920,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -362,8 +328,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1000
+					number = 920,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -372,15 +338,49 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
-					number = 0.25
+					number = 0.238,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "torpedoPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "loadSpeed"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.25,
+					attr = "damageRatioByAmmoType_2"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -24,20 +24,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
-			say = "It's been two and a half days since I returned from the Martyrium and got a message from the Eagle Union's top brass.",
 			bgm = "story-richang-light",
+			say = "It's been two and a half days since I returned from the Martyrium and got a message from the Eagle Union's top brass.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "On day one – that is, when I got the message – there was a follow-up report, stating that \"the incident in the Pacific had wrapped up, and a follow-up investigation is being performed.\"",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "On day two, all factions received a message prompting them to \"concentrate on gathering intel.\"",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "And now, I'm faced with all the information that Memphis and her crew have collected.",
@@ -132,10 +132,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As far as verifiable intel goes, yes.",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There were tons of rumors, hearsay, and urban legends, but I filtered those out.",
 			typewriter = {
 				speed = 0.05,
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "Memphis fiddles with her device and hits send. A staggering amount of files pop up on my device.",
@@ -220,10 +220,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yup. This is how much data you get when we all work together.",
 			typewriter = {
 				speed = 0.05,
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "The train tracks produce a rhythmic \"thunk-thunk\" as we move along. This is the perfect environment for reading some fiction.",
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "Outside the window, the idyllic pastures of summertime Europa continue on and on forever.",
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "I start to reminisce on how fortunate I am to be aboard this train and not sitting in yet another meeting in the Orthodoxy's capital.",
@@ -264,8 +264,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "If not for the events of yesterday, maybe that's where I'd be now...",
@@ -275,9 +275,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_541",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "July 23rd - Office",
 			typewriter = {
@@ -291,17 +291,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -337,10 +337,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_541",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I think they're inviting you to take part in a joint exercise on their turf.",
 			typewriter = {
 				speed = 0.05,
@@ -351,10 +351,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_541",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Here. Feel free to read it yourself.",
 			typewriter = {
 				speed = 0.05,
@@ -362,8 +362,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "Helena hands me a letter adorned with a wax seal.",
@@ -400,10 +400,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_541",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Since this came completely out of nowhere, I decided to look into it.",
 			typewriter = {
 				speed = 0.05,
@@ -472,9 +472,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_546",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Commander's Private Train Car - The Present",
 			typewriter = {
@@ -482,17 +482,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -559,10 +559,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My sources, too, have very little to share. You're better off probing Sara if you want some intel on that.",
 			typewriter = {
 				speed = 0.05,
@@ -586,10 +586,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, wait, I do know one thing. This happened around when Elizabeth dragged you off to... wherever she did.",
 			typewriter = {
 				speed = 0.05,
@@ -600,10 +600,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Anyway, the Sakura Empire had a sudden change of attitude.",
 			typewriter = {
 				speed = 0.05,
@@ -626,10 +626,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Azur Lane's reform. Their leaders must've finally worked something out, because now they're in favor of the idea.",
 			typewriter = {
 				speed = 0.05,
@@ -640,10 +640,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I've also heard they sent out lavish gifts to many factions...",
 			typewriter = {
 				speed = 0.05,
@@ -675,12 +675,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
-			say = "*knock knock*",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "*knock knock*",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -690,10 +690,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Who is it?",
 			typewriter = {
 				speed = 0.05,
@@ -704,10 +704,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 802030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Guichen, your humble witch. Cardinal Richelieu has invited you to join her for lunch.",
 			typewriter = {
 				speed = 0.05,
@@ -743,10 +743,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 802030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't worry, we'll have meals delivered to your companions as well.",
 			typewriter = {
 				speed = 0.05,

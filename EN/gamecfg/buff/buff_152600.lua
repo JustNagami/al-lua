@@ -28,8 +28,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 152600,
+				target = "TargetSelf",
 				countType = 152600
 			}
 		},
@@ -40,8 +40,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 3,
 				skill_id = 152601,
+				time = 3,
 				target = "TargetSelf"
 			}
 		},
@@ -52,8 +52,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 152603,
-				time = 3,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				time = 3
 			}
 		}
 	},
@@ -70,12 +70,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152600,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152600,
+	color = "red",
 	icon = 152600,
 	last_effect = ""
 }

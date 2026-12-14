@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_665",
-			say = "I step into another brightly-colored circus tent. A huge box stands out atop the stage.",
 			bgm = "theme-magicalnight-mystic",
+			say = "I step into another brightly-colored circus tent. A huge box stands out atop the stage.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -166,10 +166,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			factiontag = "Ordinary Office Worker",
 			say = "Sure, I'll try it.",
 			typewriter = {
@@ -199,10 +199,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			factiontag = "Ordinary Office Worker",
 			say = "This smells like a trap...",
 			typewriter = {
@@ -256,28 +256,28 @@ return {
 			}
 		},
 		{
-			actor = 699012,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 699012,
 			nameColor = "#A9F548FF",
 			say = "*click!*",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 699012,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 699012,
 			nameColor = "#A9F548FF",
 			say = "Suddenly, everything is enveloped in darkness.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -290,18 +290,18 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "Ordinary Office Worker",
-			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
 			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			say = "Is this your magic?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -329,10 +329,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "Ordinary Office Worker",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Honestly, it seems more like both of us are trapped now...",
 			typewriter = {
 				speed = 0.05,
@@ -389,10 +389,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "Ordinary Office Worker",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Maybe not, but we have to get there eventually.",
 			typewriter = {
 				speed = 0.05,
@@ -417,9 +417,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_665",
 			hideRecordIco = true,
 			actor = 699012,
 			nameColor = "#A9F548FF",
@@ -429,9 +429,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = false,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -473,10 +473,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "Ordinary Office Worker",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "(Why is she acting like this has happened before?)",
 			typewriter = {
 				speed = 0.05,
@@ -490,10 +490,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "Ordinary Office Worker",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Anyway, it's getting late. I have work tomorrow, so I'd like to head home. Where is the circus exit?",
 			typewriter = {
 				speed = 0.05,
@@ -514,28 +514,28 @@ return {
 			}
 		},
 		{
-			actor = 699012,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 699012,
 			nameColor = "#A9F548FF",
 			say = "She takes my hand and leads me to the tent's exit. The previously open gate is now tightly shut.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 699012,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 699012,
 			nameColor = "#A9F548FF",
 			say = "On either side of it stand a bust of a heavily armored knight and a sleeping lion.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -562,10 +562,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "Ordinary Office Worker",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Wait... Are you saying I'm trapped in this place?",
 			typewriter = {
 				speed = 0.05,
@@ -621,10 +621,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "Ordinary Office Worker",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Honestly, conquering the world sounds more exhausting than the overtime I'm already doing.",
 			typewriter = {
 				speed = 0.05,
@@ -638,10 +638,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "Ordinary Office Worker",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Isn't life more fun as it is now?",
 			typewriter = {
 				speed = 0.05,
@@ -692,14 +692,14 @@ return {
 			}
 		},
 		{
-			actor = 699012,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 699012,
 			nameColor = "#A9F548FF",
 			say = "After turning around and muttering something under her breath, she straightens up and resumes her domineering air.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

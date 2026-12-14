@@ -1,7 +1,7 @@
 return {
-	time = 10,
-	name = "2026本宁顿活动 剧情战4 海洛芬特支援",
 	init_effect = "",
+	name = "2026本宁顿活动 剧情战4 海洛芬特支援",
+	time = 10,
 	stack = 1,
 	id = 201886,
 	picture = "",

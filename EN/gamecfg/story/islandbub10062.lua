@@ -10,10 +10,10 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
-			characterId = 100600,
-			animation = "rest",
+			say = "Last minecart! C'mon, you can do it! You're almost there!",
 			hideType = 2,
-			say = "Last minecart! C'mon, you can do it! You're almost there!"
+			characterId = 100600,
+			animation = "rest"
 		}
 	}
 }

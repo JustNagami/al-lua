@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			bgm = "theme-akagi-meta",
@@ -28,27 +28,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_5",
 			say = "The tracking magic circle displayed a scene completely unlike where they were before.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -56,27 +56,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_niuyue",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_port_niuyue",
 			say = "It was a busy port, with cargo ships entering and leaving.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -114,11 +114,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			factiontag = "Tracking Pointer",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "No. It's just a vision the magic circle is showing us.",
@@ -143,11 +143,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			factiontag = "Tracking Pointer",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Do you sense anything?",
@@ -157,11 +157,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			factiontag = "Guiding Mark",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "No, nothing at all.",
@@ -186,10 +186,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_5",
 			hidePaintObj = true,
+			side = 2,
 			say = "Golden light poured down from above, spreading out in all directions from Akagi.",
 			typewriter = {
 				speed = 0.05,
@@ -207,10 +207,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_5",
 			hidePaintObj = true,
+			side = 2,
 			say = "In but a flash, the scene of NY City vanished, like a popped bubble.",
 			typewriter = {
 				speed = 0.05,
@@ -243,11 +243,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_5",
 			factiontag = "Tracking Pointer",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Could you not freak out over every little thing?",
@@ -272,11 +272,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "star_level_bg_5",
 			factiontag = "Guiding Mark",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "......",
@@ -301,27 +301,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_xiangting_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_xiangting_3",
 			say = "A turbulent sea. Abnormal weather was visible all throughout.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -359,11 +359,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_xiangting_3",
 			factiontag = "Guiding Mark",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Nope. Nothing.",
@@ -373,12 +373,12 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_5",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Next.",
 			typewriter = {
 				speed = 0.05,
@@ -396,9 +396,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_luoxuan_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "An island at sunset. Lit lamps dotted the landscape.",
 			typewriter = {
@@ -406,17 +406,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -449,11 +449,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_luoxuan_2",
 			factiontag = "Guiding Mark",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "If there are any military deployments here in the future, you'll already...",
@@ -543,11 +543,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_5",
 			factiontag = "Tracking Pointer",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "What do you think? I'm speeding things up.",
@@ -572,27 +572,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tieyiqingfeng_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tieyiqingfeng_2",
 			say = "The air over the Pacific. Scattered islands stretched as far as the eye could see.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -615,8 +615,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -640,11 +640,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
 			factiontag = "Guiding Mark",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "God, you're pale as death! Are you okay?",
@@ -669,8 +669,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -739,11 +739,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
 			factiontag = "Tracking Pointer",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Where?! Spit it out!",
@@ -783,11 +783,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
 			factiontag = "Tracking Pointer",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Next!",
@@ -807,9 +807,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_map_northsea",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A barren, frozen sea. A storm raged, leaving frost in its path.",
 			typewriter = {
@@ -817,17 +817,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -875,11 +875,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_map_northsea",
 			factiontag = "Tracking Pointer",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I'll narrow the range! Next!",
@@ -899,28 +899,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_cccpv2_2",
+			bgm = "deepblue-image",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A realm of deep blue. Giant cubes rested silently in the water, like ice cubes.",
-			bgm = "deepblue-image",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -938,11 +938,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_cccpv2_2",
 			factiontag = "Guiding Mark",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Where are we?",
@@ -967,11 +967,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_cccpv2_2",
 			factiontag = "Tracking Pointer",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "What is this? An underwater Mirror Sea?",
@@ -1006,11 +1006,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_cccpv2_2",
 			factiontag = "Tracking Pointer",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "This has to be the place. Next!",
@@ -1030,11 +1030,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
-			bgName = "bg_cccpv2_10",
 			factiontag = "Guiding Mark",
 			dir = 1,
+			bgName = "bg_cccpv2_10",
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Did... Did the colors change?",
@@ -1043,17 +1043,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1091,11 +1091,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_cccpv2_10",
 			factiontag = "Tracking Pointer",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hah... Let's see what's underneath you!",
@@ -1135,11 +1135,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_cccpv2_10",
 			factiontag = "Tracking Pointer",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I said OPEN!",
@@ -1194,28 +1194,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_4",
+			bgm = "story-ironblood-strong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A starlit battlefield. Flames blazed with ceaseless fury.",
-			bgm = "story-ironblood-strong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1248,11 +1248,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_yuhui_4",
 			factiontag = "Tracking Pointer",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yes! Commander!",
@@ -1262,28 +1262,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_147",
+			bgm = "theme-themagiciani",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A classroom. Warm sunlight shone upon the desks and chairs.",
-			bgm = "theme-themagiciani",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

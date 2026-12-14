@@ -6,8 +6,8 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_504",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			bgm = "battle-donghuang-static",
 			actor = 506020,
 			nameColor = "#A9F548FF",
@@ -18,17 +18,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,10 +39,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This is the North Sea Storm Analysis Fleet, reporting identical results. First round of attack is finished, but target shows no sign of weakening.",
 			typewriter = {
 				speed = 0.05,
@@ -53,10 +53,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "East Sea Storm Analysis Fleet here. Completed first round of saturation attack. It did nothing.",
 			typewriter = {
 				speed = 0.05,
@@ -126,15 +126,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The second round of attacks came. While the Storm itself looked unchanged, the abnormal ambient weather blanketing the area clearly let up somewhat.",
 			movableNode = {
 				{
-					time = 1000,
 					name = "dh_gongjijian",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -156,17 +156,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -174,15 +174,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Then came the third round. Storms Alpha and Delta, which were already comparatively weak, were struggling even to sustain themselves. Meanwhile, storms Beta and Gamma were starting to weaken.",
 			movableNode = {
 				{
-					time = 1000,
 					name = "dh_gongjijian",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -204,17 +204,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -222,15 +222,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Finally, the fourth round finished. The seas had turned silent.",
 			movableNode = {
 				{
-					time = 1000,
 					name = "dh_gongjijian",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -252,17 +252,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -270,8 +270,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "The Storm was fading away before everyone's eyes while the unusual weather above, too, cleared.",

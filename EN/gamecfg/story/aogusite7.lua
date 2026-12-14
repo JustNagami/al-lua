@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"A Night with the Unhulde\n\n<size=45>7 Into the Galaxy</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_558",
+			bgm = "story-richang-10",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The sun has completely set over the horizon and the curtain of night has descended.",
-			bgm = "story-richang-10",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "She claps lightly two times, and the light sources all around the tent go out one by one.",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "Everything turns black, almost like the darkness itself has answered her summons. Even the wind seems to stop on August's command.",
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "I close them gently and I sense that she's coming closer. I sit down, and she does the same.",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "The vast night sky stretches on above. The stars seem so close it feels like I could reach out and touch them.",
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "The touch of her hand is soft and cool – it's like the light of the stars on my skin.",
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "She points up at the sky, toward one star in particular.",
@@ -198,8 +198,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "She points to one, then another, connecting them like she's weaving a thread high up above.",
@@ -263,9 +263,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It shines with a light that is not of this world and only appears during the night.",
 			typewriter = {
 				speed = 0.05,
@@ -286,10 +286,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I suppose we should count our lucky stars for that.",
 			typewriter = {
 				speed = 0.05,
@@ -300,10 +300,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What's even luckier for you is that I'm here, watching the stars right by your side.",
 			typewriter = {
 				speed = 0.05,
@@ -314,10 +314,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Etch this good fortune into your memory, my familiar.",
 			typewriter = {
 				speed = 0.05,
@@ -328,10 +328,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What if I were to take it?",
 			typewriter = {
 				speed = 0.05,
@@ -342,10 +342,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, I wouldn't stop you, I know that much.",
 			typewriter = {
 				speed = 0.05,
@@ -356,10 +356,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You are my familiar. You deserve everything.",
 			typewriter = {
 				speed = 0.05,
@@ -367,8 +367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "She suddenly shifts away a bit and tilts her body, looking for an angle to the sky.",
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "Her fingertips grace my forehead.",
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "It's as if something actually fell from the skies, and she's carefully adjusting it between my eyebrows.",
@@ -464,8 +464,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "She runs her fingers along my cheek, gently stopping at the very tip of my jaw.",
@@ -475,8 +475,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "Her gaze pierces through my body like a stake.",
@@ -551,8 +551,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "All of a sudden, the starlight pouring down on us is starting to warm me up.",

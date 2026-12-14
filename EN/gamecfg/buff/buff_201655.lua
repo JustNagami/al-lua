@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "2025列克星敦II活动 代行者支援 D图",
 	init_effect = "",
+	name = "2025列克星敦II活动 代行者支援 D图",
+	time = 3,
 	stack = 1,
 	id = 201655,
 	picture = "",

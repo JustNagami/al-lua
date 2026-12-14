@@ -6,9 +6,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				weapon_id = 180003,
-				stack_count = 1,
 				initial_over_heat = false,
+				stack_count = 1,
+				weapon_id = 180003,
 				aircraft_id_list = {
 					168411
 				}
@@ -23,9 +23,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					weapon_id = 180003,
-					stack_count = 1,
 					initial_over_heat = false,
+					stack_count = 1,
+					weapon_id = 180003,
 					aircraft_id_list = {
 						168411
 					}
@@ -41,9 +41,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					weapon_id = 180003,
-					stack_count = 1,
 					initial_over_heat = false,
+					stack_count = 1,
+					weapon_id = 180003,
 					aircraft_id_list = {
 						168412
 					}
@@ -59,9 +59,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					weapon_id = 180003,
-					stack_count = 1,
 					initial_over_heat = false,
+					stack_count = 1,
+					weapon_id = 180003,
 					aircraft_id_list = {
 						168413
 					}
@@ -77,9 +77,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					weapon_id = 180003,
-					stack_count = 1,
 					initial_over_heat = false,
+					stack_count = 1,
+					weapon_id = 180003,
 					aircraft_id_list = {
 						168414
 					}
@@ -95,9 +95,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					weapon_id = 180003,
-					stack_count = 1,
 					initial_over_heat = false,
+					stack_count = 1,
+					weapon_id = 180003,
 					aircraft_id_list = {
 						168415
 					}
@@ -113,9 +113,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					weapon_id = 180003,
-					stack_count = 1,
 					initial_over_heat = false,
+					stack_count = 1,
+					weapon_id = 180003,
 					aircraft_id_list = {
 						168416
 					}
@@ -131,9 +131,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					weapon_id = 180003,
-					stack_count = 1,
 					initial_over_heat = false,
+					stack_count = 1,
+					weapon_id = 180003,
 					aircraft_id_list = {
 						168417
 					}
@@ -149,9 +149,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					weapon_id = 180003,
-					stack_count = 1,
 					initial_over_heat = false,
+					stack_count = 1,
+					weapon_id = 180003,
 					aircraft_id_list = {
 						168418
 					}
@@ -167,9 +167,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					weapon_id = 180003,
-					stack_count = 1,
 					initial_over_heat = false,
+					stack_count = 1,
+					weapon_id = 180003,
 					aircraft_id_list = {
 						168419
 					}
@@ -185,9 +185,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					weapon_id = 180003,
-					stack_count = 1,
 					initial_over_heat = false,
+					stack_count = 1,
+					weapon_id = 180003,
 					aircraft_id_list = {
 						168420
 					}
@@ -198,12 +198,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 19921,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "定点空袭武器-weapon装填总值跑满后丢出aircraft中的所有武器",
 	stack = 1,
-	id = 19921,
+	color = "red",
 	icon = 19920,
 	last_effect = ""
 }

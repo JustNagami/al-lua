@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
-			say = "Shimakaze galloped in with a message from afar. It said that an outstanding ronin had responded to my invitation.",
 			bgm = "sk-az-pv2",
+			say = "Shimakaze galloped in with a message from afar. It said that an outstanding ronin had responded to my invitation.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "There was a location stated in the message – an isolated bamboo grove – which I made my way to.",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "Now, the further I head into the grove, the more cut bamboo I see around me. I can easily infer that someone has been honing their skills here.",
 			typewriter = {
@@ -98,8 +98,8 @@ return {
 			bgName = "star_level_bg_520",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "The girl holding a bamboo sword has just finished a round of practice swings. Sweat drips from her forehead.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -111,8 +111,8 @@ return {
 			bgName = "star_level_bg_520",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Upon noticing me, she nods in affirmation and gives me a signal.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -161,11 +161,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Were you the one who cut down all these bamboo stalks?",
 			typewriter = {
 				speed = 0.05,
@@ -189,11 +189,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "And you did it with that wooden sword?",
 			typewriter = {
 				speed = 0.05,
@@ -243,11 +243,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_520",
-			actor = 205023,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 205023,
 			nameColor = "#A9F548FF",
 			say = "As soon as she finishes speaking, a watermelon appears in the air before being magnificently split in two right before my eyes.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -270,11 +270,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Huh. It IS sweet. This is some good watermelon.",
 			typewriter = {
 				speed = 0.05,
@@ -298,11 +298,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Yeah. You're something else. I'd love to hire you.",
 			typewriter = {
 				speed = 0.05,
@@ -313,11 +313,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You'll be provided with three meals a day, your own residence, and weapons and armor. You may also use the castle's training grounds as much as you want.",
 			typewriter = {
 				speed = 0.05,
@@ -328,11 +328,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "In exchange, I want you to help maintain order within the castle.",
 			typewriter = {
 				speed = 0.05,

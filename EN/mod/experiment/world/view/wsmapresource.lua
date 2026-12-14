@@ -2,10 +2,10 @@ local var_0_0 = class("WSMapResource", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	requestDarkFog = "table",
+	rtDarkFog = "userdata",
 	map = "table",
 	requestSairenFog = "table",
-	rtSairenFog = "userdata",
-	rtDarkFog = "userdata"
+	rtSairenFog = "userdata"
 }
 
 function var_0_0.Setup(arg_1_0, arg_1_1)

@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-shenguang-holy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "With the power of conception in her hand, Marco Polo materialized the Mechanicus Harbingers, familiar sights from both the World Expo and the Kerguelen Islands.",
-			bgm = "story-shenguang-holy",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "At the same time, she ordered Raffaello to travel to Florence and manifest a fleet of airships.",
@@ -63,11 +63,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "If I can use the Sources of God's Light to replicate God's Kingdom and bring Him to us, then maybe...",
@@ -77,28 +77,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Meanwhile, in the boundless land of white...",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "Marco Polo suddenly issued a series of orders that were identical to what I came up with just a moment ago.",
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "There is nothing but silence from the statue.",
@@ -284,27 +284,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "I ask the statue for answers.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -312,8 +312,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "Not long after, another door appears.",
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "I reach out to touch it, and everything changes abruptly.",
@@ -334,24 +334,24 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
-			asideType = 3,
-			say = "Record 04800501-17",
 			blackBg = true,
 			bgm = "theme-thehierophantv",
+			stopbgm = true,
+			asideType = 3,
+			say = "Record 04800501-17",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -367,9 +367,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			bgName = "bg_story_tower",
 			oldPhoto = true,
-			dir = 1,
 			actor = 900478,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -379,17 +379,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -592,13 +592,13 @@ return {
 			}
 		},
 		{
-			actor = 900478,
 			oldPhoto = true,
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_story_tower",
+			dir = 1,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's hope the final result of your experiment will be... interesting. Heheheh.",
 			typewriter = {
 				speed = 0.05,
@@ -606,28 +606,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "As it has this whole time, the statue maintains its silence.",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -661,27 +661,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "Another door appears.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -689,24 +689,24 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
-			asideType = 3,
-			say = "Record 14531224-472",
 			blackBg = true,
 			bgm = "theme-thehierophantV",
+			stopbgm = true,
+			asideType = 3,
+			say = "Record 14531224-472",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -722,9 +722,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			oldPhoto = true,
 			actor = 605070,
 			nameColor = "#A9F548FF",
@@ -735,17 +735,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -753,8 +753,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
@@ -784,8 +784,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
@@ -799,8 +799,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
@@ -846,8 +846,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
@@ -893,8 +893,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
@@ -908,28 +908,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "As it has this whole time, the statue maintains its silence.",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -976,8 +976,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "Another door appears.",
@@ -987,24 +987,24 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
-			asideType = 3,
-			say = "Record04800924-51",
 			blackBg = true,
 			bgm = "theme-thehierophantV",
+			stopbgm = true,
+			asideType = 3,
+			say = "Record04800924-51",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1018,30 +1018,30 @@ return {
 			}
 		},
 		{
-			actor = 900478,
-			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Restructuring of the security system is complete.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1064,13 +1064,13 @@ return {
 			}
 		},
 		{
-			actor = 900478,
 			oldPhoto = true,
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_story_tower",
+			dir = 1,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The buttons for options 1 through 255 are all here. Don't touch anything besides these.",
 			typewriter = {
 				speed = 0.05,
@@ -1093,13 +1093,13 @@ return {
 			}
 		},
 		{
-			actor = 900478,
 			oldPhoto = true,
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_story_tower",
+			dir = 1,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Finally, I've positioned one of my own MECHArbitrators here.",
 			typewriter = {
 				speed = 0.05,
@@ -1152,13 +1152,13 @@ return {
 			}
 		},
 		{
-			actor = 900478,
 			oldPhoto = true,
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_story_tower",
+			dir = 1,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let me know when the results are in.",
 			typewriter = {
 				speed = 0.05,
@@ -1166,28 +1166,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "As it has this whole time, the statue maintains its silence.",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1195,8 +1195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "I wait for a minute or two, but no other doors appear.",
@@ -1336,8 +1336,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "Silence. The statue offers no answers, and my voice echoes hollowly in this horizonless stretch of white nothingness.",

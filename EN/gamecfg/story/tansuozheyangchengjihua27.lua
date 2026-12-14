@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "When I get back from shopping for groceries and open the door, the living room is unusually quiet.",
+			bgName = "bg_project_explorer_room3",
 			bgm = "qe-ova-3",
+			say = "When I get back from shopping for groceries and open the door, the living room is unusually quiet.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "Before I can call out to Lora, I hear her voice through her half-open bedroom door.",
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg26",
 			mode = 1,
+			bgName = "bg_project_explorer_cg26",
 			sequence = {
 				{
 					"",
@@ -49,17 +49,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -67,8 +67,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			say = "She's lying in bed, playing with tarot cards and carefully reading a book. Apparently, she hasn't noticed my arrival.",
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			say = "A blush instantly spreads all the way to her ears. Flustered, she hides the cards under a pillow.",
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -199,8 +199,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			say = "Suddenly, she goes silent.",
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			say = "Her face turns beet-red again, as if she's embarrassed about it.",
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -258,8 +258,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			say = "Lora jumps into my arms suddenly, in an attempt to avoid further questioning.",
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -294,8 +294,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -306,27 +306,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_explorer_room3",
 			say = "When I head to the kitchen to prepare dinner, she runs after me. After a moment's hesitation, she casually asks a question.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -337,10 +337,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_project_explorer_room3",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Hey, {tb}...",
 			typewriter = {
@@ -349,14 +349,14 @@ return {
 			}
 		},
 		{
-			actor = 3200,
 			nameColor = "#A9F548FF",
-			bgName = "bg_project_explorer_room3",
-			hidePaintObj = true,
-			actorName = "Lora",
 			side = 2,
-			say = "After we eat... would you like me to do a divination for how your love life will develop tomorrow?",
+			bgName = "bg_project_explorer_room3",
 			tbActor = true,
+			actor = 3200,
+			actorName = "Lora",
+			hidePaintObj = true,
+			say = "After we eat... would you like me to do a divination for how your love life will develop tomorrow?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -366,10 +366,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_project_explorer_room3",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "As a reward, I'll tell you a little bit about what The Star card means.",
 			typewriter = {

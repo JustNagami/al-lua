@@ -6,9 +6,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_178",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_178",
 			bgm = "story-richang-westdaily",
 			actor = 102331,
 			nameColor = "#A9F548FF",
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "I spot a certain someone cleaning up spilled milk.",
@@ -60,11 +60,11 @@ return {
 			}
 		},
 		{
-			actor = 102331,
 			side = 2,
 			bgName = "star_level_bg_178",
 			spine = true,
 			dir = 1,
+			actor = 102331,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Commander...?",
@@ -215,11 +215,11 @@ return {
 			}
 		},
 		{
-			actor = 102331,
 			side = 2,
 			bgName = "star_level_bg_178",
 			spine = true,
 			dir = 1,
+			actor = 102331,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I would like your help cleaning up this spilled milk.",
@@ -241,8 +241,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "I take a cloth, squat down next to her, and start wiping up milk.",
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "Fargo smiles. It's a gentle, warm smile reminiscent of the sun itself.",
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "However, her lovely smile fades in no time.",
@@ -415,27 +415,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_178",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_178",
 			say = "I grab a towel this time and help wipe the milk off of her.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -473,8 +473,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "It's just the two of us. Fargo's blushing – a rare sight.",

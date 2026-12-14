@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -22,12 +22,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_guild_blue_n",
+			bgm = "battle-newwind",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Finally, the day the world had been waiting for has come.",
-			bgm = "battle-newwind",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -37,8 +37,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "Each and every chair in the assembly hall is filled today.",
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "This long journey of conference after conference is almost finally at its end.",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "All the confrontations, all the mutual prodding, all the compromises – this moment spells the end for all of it.",
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "It is not at the Azur Lane headquarters, but here, where the reformation talks first took place, that the curtains historically fall on an era.",
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg1",
 			mode = 1,
+			bgName = "bg_tianqiong_cg1",
 			sequence = {
 				{
 					"",
@@ -99,17 +99,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -169,8 +169,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg2",
 			mode = 1,
+			bgName = "bg_tianqiong_cg2",
 			sequence = {
 				{
 					"",
@@ -243,17 +243,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -274,8 +274,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -287,8 +287,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -313,8 +313,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -326,8 +326,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -352,8 +352,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -365,8 +365,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -378,8 +378,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -391,8 +391,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -430,8 +430,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -443,8 +443,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -456,8 +456,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -469,8 +469,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -482,8 +482,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bismarck Zwei",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -495,8 +495,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg1",
 			mode = 1,
+			bgName = "bg_tianqiong_cg1",
 			sequence = {
 				{
 					"",
@@ -504,17 +504,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -522,8 +522,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -548,8 +548,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -561,8 +561,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -587,8 +587,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -600,8 +600,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -613,8 +613,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -626,8 +626,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lexington",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -639,27 +639,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_guild_blue_n",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_guild_blue_n",
 			say = "Lexington and Bismarck's speech comes to an end.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -667,8 +667,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "The world is silent. It's waiting for me to speak next.",
@@ -678,8 +678,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "A bright world unfolds before me. All I need to do is take one step forward.",
@@ -689,8 +689,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "One step forward onto the stage. As the one who made the alliance reformation happen. As the one who led humanity to victory. As the Commander of the Azur Lane...",
@@ -700,8 +700,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "To etch the perfect ending into this story.",
@@ -711,13 +711,13 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -731,19 +731,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
+			nameColor = "#A9F548FF",
 			important = true,
+			hidePaintObj = true,
 			say = "",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -761,12 +761,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
-			important = true,
 			optionFlag = 1,
+			important = true,
 			say = "Warning: This is an important choice that will affect the ending. Are you sure?",
 			options = {
 				{
@@ -780,15 +780,15 @@ return {
 			}
 		},
 		{
-			jumpto = "ZHIMEIHAOSHIJIE8-1",
 			side = 2,
-			optionFlag = 3,
-			dir = 1,
+			jumpto = "ZHIMEIHAOSHIJIE8-1",
 			blackBg = true,
+			dir = 1,
+			optionFlag = 3,
 			say = "Yes. This is how it's meant to be.",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -800,15 +800,15 @@ return {
 			}
 		},
 		{
-			jumpto = "ZHIMEIHAOSHIJIE8-2",
 			side = 2,
-			optionFlag = 2,
-			dir = 1,
+			jumpto = "ZHIMEIHAOSHIJIE8-2",
 			blackBg = true,
+			dir = 1,
+			optionFlag = 2,
 			say = "No. Something's not right.",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1

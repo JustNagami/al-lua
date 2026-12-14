@@ -6,8 +6,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 300,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-80,
 				20,
@@ -47,8 +47,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16805001,
-							delay = 0.1,
 							sickness = 0.5,
+							delay = 0.1,
 							corrdinate = {
 								-10,
 								0,
@@ -71,9 +71,9 @@ return {
 									switchParam = 0.5
 								},
 								{
-									index = 1,
 									switchType = 1,
 									switchTo = 21,
+									index = 1,
 									switchParam = 300,
 									addBuff = {
 										201667

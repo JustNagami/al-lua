@@ -30,12 +30,12 @@ return {
 			}
 		},
 		{
-			actor = 307162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "It might bloom and bear fruit this very day...",
 			typewriter = {
 				speed = 0.05,
@@ -53,13 +53,13 @@ return {
 			}
 		},
 		{
-			actor = 307162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Yes, I think the same♡",
 			typewriter = {
 				speed = 0.05,
@@ -67,13 +67,13 @@ return {
 			}
 		},
 		{
-			actor = 307162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 307162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Haah... I guess it might be a bit too soon just yet.",
 			typewriter = {
 				speed = 0.05,

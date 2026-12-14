@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK11",
 	mode = 10,
+	id = "ISLANDDAILYTASK11",
 	map = {
 		{
 			100100,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			say = "Zzz... Hm? Commander... You got the things needed for the water mill...",
 			characterId = 100100,
 			subName = "Manager of the Mill",
-			say = "Zzz... Hm? Commander... You got the things needed for the water mill...",
 			face2Face = {
 				{
 					0,
@@ -34,28 +34,28 @@ return {
 			}
 		},
 		{
+			say = "Okay, just... Leave them over there. Thanks...",
 			animation = "think",
 			characterId = 100100,
 			subName = "Manager of the Mill",
-			say = "Okay, just... Leave them over there. Thanks...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			subName = "Manager of the Mill",
-			characterId = 100100,
 			say = "Now I can sleep a little longer...",
+			subName = "Manager of the Mill",
+			characterId = 100100,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Zzzzz...",
 			subName = "Manager of the Mill",
 			characterId = 100100,
-			say = "Zzzzz...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

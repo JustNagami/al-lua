@@ -4,27 +4,27 @@ return {
 		type = 2
 	},
 	{
-		type = 4,
 		show = false,
-		unitIdList = {
-			0,
-			10090008
-		}
-	},
-	{
-		type = 3,
-		name = "ISLAND1001015_1"
-	},
-	{
 		type = 4,
-		show = true,
 		unitIdList = {
 			0,
 			10090008
 		}
 	},
 	{
-		type = 3,
-		name = "ISLAND1001015_2"
+		name = "ISLAND1001015_1",
+		type = 3
+	},
+	{
+		show = true,
+		type = 4,
+		unitIdList = {
+			0,
+			10090008
+		}
+	},
+	{
+		name = "ISLAND1001015_2",
+		type = 3
 	}
 }

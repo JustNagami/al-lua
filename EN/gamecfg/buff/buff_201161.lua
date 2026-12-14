@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024tolove联动 EX 随机组合",
 	time = 0.5,
+	name = "2024tolove联动 EX 随机组合",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

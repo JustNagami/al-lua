@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Lora remains well-behaved. She always wakes up on time, takes her homework seriously, and stays quiet and focused when reading.",
+			bgName = "bg_project_explorer_room1",
 			bgm = "qe-ova-13",
+			say = "Lora remains well-behaved. She always wakes up on time, takes her homework seriously, and stays quiet and focused when reading.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "Thanks to that, I almost never have to worry about her... except for one thing. Her overly considerate nature occasionally leaves me with a vague anxiety.",
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "Around this time, I start taking her for walks at a park near our home.",
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "The park has lush lawns, flowers, and a small swing – which becomes her favorite toy in no time.",
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg39",
 			mode = 1,
+			bgName = "bg_project_explorer_cg39",
 			sequence = {
 				{
 					"",
@@ -70,17 +70,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -88,8 +88,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			say = "Sunset paints the clouds in warm hues. The swing begins to rock back and forth, carrying sunset's glow along with her shadow.",
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -199,8 +199,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			say = "The swing comes to a slow stop. When her feet touch the ground, she turns to face me. Curiosity changes to excitement.",
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -222,8 +222,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			say = "Lora stands up and gently takes my hand.",
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			say = "Twilight gently embraces us, bringing tranquil warmth to the small swing, her fingers, and the long path ahead of us.",

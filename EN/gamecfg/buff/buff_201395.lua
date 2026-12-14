@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025狮UR活动 塞壬支援 D图",
 	init_effect = "",
+	name = "2025狮UR活动 塞壬支援 D图",
+	time = 0,
 	stack = 1,
 	id = 201395,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201396,
-				target = "TargetSelf",
-				time = 1
+				time = 1,
+				target = "TargetSelf"
 			}
 		}
 	}

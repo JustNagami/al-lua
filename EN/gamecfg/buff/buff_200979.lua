@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024匹兹堡活动 苍红幻境",
 	time = 13,
+	name = "2024匹兹堡活动 苍红幻境",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -15,8 +15,8 @@ return {
 				"onTakeHealing"
 			},
 			arg_list = {
-				corruptRate = 0.1,
-				damageRate = 0
+				damageRate = 0,
+				corruptRate = 0.1
 			}
 		},
 		{
@@ -26,8 +26,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.05
+				number = 0.05,
+				attr = "injureRatio"
 			}
 		}
 	}

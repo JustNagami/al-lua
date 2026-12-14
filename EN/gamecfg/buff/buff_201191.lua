@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024鲁梅活动 清除杂兵",
 	time = 0,
-	color = "yellow",
+	name = "2024鲁梅活动 清除杂兵",
+	init_effect = "",
+	id = 201191,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201191,
+	color = "yellow",
 	icon = 201191,
 	last_effect = "",
 	effect_list = {

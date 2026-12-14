@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_177",
 			nameColor = "#A9F548FF",
-			say = "Only the sound of my footsteps echoes throughout the empty castle.",
 			bgm = "story-ghostnight-fascinsting",
+			say = "Only the sound of my footsteps echoes throughout the empty castle.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_177",
 			nameColor = "#A9F548FF",
 			say = "In my confused haze, I manage to lift my weary arms and open the door at the end of the corridor.",
@@ -32,29 +32,29 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_177",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Hm? Where am I?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -76,14 +76,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			actorName = "Dolls",
+			side = 2,
 			bgName = "star_level_bg_177",
 			NextIcon = 1,
-			side = 2,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "wElCOMe... weLCOme...",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -93,11 +93,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Why am I here?",
 			typewriter = {
 				speed = 0.05,
@@ -121,11 +121,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "That doesn't sound like nothing to me...",
 			typewriter = {
 				speed = 0.05,
@@ -163,11 +163,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It's not like you'll take no for an answer, right?",
 			typewriter = {
 				speed = 0.05,
@@ -205,11 +205,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Hm? But you can move?",
 			typewriter = {
 				speed = 0.05,
@@ -233,11 +233,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Doesn't sound very fair to me.",
 			typewriter = {
 				speed = 0.05,
@@ -272,14 +272,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
-			bgName = "star_level_bg_177",
 			side = 2,
+			bgName = "star_level_bg_177",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "And so, Hasty approaches with a playful smile on her face.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -312,14 +312,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
-			bgName = "star_level_bg_177",
 			side = 2,
+			bgName = "star_level_bg_177",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "Her warm breath tickles my ear, but I manage to resist the urge to scratch it.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -353,14 +353,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
-			bgName = "star_level_bg_177",
 			side = 2,
+			bgName = "star_level_bg_177",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "Hasty hops back, quirks up a playful smile, and looks for an opening.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -380,14 +380,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
-			bgName = "star_level_bg_177",
 			side = 2,
+			bgName = "star_level_bg_177",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "She stands on her tip toes, coming awfully close to me. When she gets close enough I can see her eyelashes flutter, something soft presses against my lips.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -407,14 +407,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
-			bgName = "star_level_bg_177",
 			side = 2,
+			bgName = "star_level_bg_177",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "The surprise is so great that I end up grabbing her arm out of reflex.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -435,14 +435,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
-			bgName = "star_level_bg_177",
 			side = 2,
+			bgName = "star_level_bg_177",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "Just as she gives me a devilish wink and is about to declare victory, I lift her hand with mine.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -452,11 +452,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You lost, actually.",
 			typewriter = {
 				speed = 0.05,
@@ -481,11 +481,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You're it, and I got you.",
 			typewriter = {
 				speed = 0.05,
@@ -510,11 +510,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "And the one that loses...",
 			typewriter = {
 				speed = 0.05,

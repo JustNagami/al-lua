@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "story-fogsea-light",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -29,9 +29,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_525",
 			factiontag = "Stellapolis",
 			dir = 1,
+			bgName = "star_level_bg_525",
 			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -41,9 +41,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Once it is lit, the location of the observatory will be revealed beneath the stars!",
@@ -155,11 +155,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ah, I see... Good luck to you, then!",
@@ -189,28 +189,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "theme-fogsea",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We followed Selimiye's instructions through the fog until a small island suddenly appeared within view.",
-			bgm = "theme-fogsea",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -225,10 +225,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh. Just as I predicted! We have arrived at Startrace Beacon!",
 			typewriter = {
 				speed = 0.05,
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "The grin on her face freezes once she gets a clear view of it.",
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "On the island, an old structure is partially submerged in the sea.",
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "It's clearly damaged, with its surroundings covered in destruction and debris.",
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "As if some massive creature has crushed it and dragged it, along with the rest of the island, leaving it to be eroded by the seawater for years on end.",
@@ -311,10 +311,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You mean... WE have to?",
 			typewriter = {
 				speed = 0.05,
@@ -340,10 +340,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I-I got us here, didn't I? Hah! Hahah!",
 			typewriter = {
 				speed = 0.05,
@@ -351,11 +351,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Let's just go, Commander. This place is a dud.",
@@ -393,11 +393,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Of course! Each beacon is managed by its respective observatory, and inspectors survey them every week!",

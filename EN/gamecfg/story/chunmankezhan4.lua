@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_197",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "It's around noon, and the lobby is bustling with guests. The air is filled with casual conversation intermingled with the gentle clashing of cutlery.",
+			bgName = "star_level_bg_197",
 			bgm = "story-kezhan-china",
+			say = "It's around noon, and the lobby is bustling with guests. The air is filled with casual conversation intermingled with the gentle clashing of cutlery.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "Ning Hai and Ping Hai stand at the register, checking the revenue, while they take in the sight before them.",
@@ -42,10 +42,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502027,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "To think we used to call this place the unlucky inn... They've really turned things around.",
 			typewriter = {
 				speed = 0.05,
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "After welcoming Kearsarge to the inn, I overhear the two sisters' conversation.",
@@ -106,10 +106,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502037,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's a long story.",
 			typewriter = {
 				speed = 0.05,
@@ -120,10 +120,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502027,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It goes back all the way to when we were born...",
 			typewriter = {
 				speed = 0.05,
@@ -147,19 +147,19 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "Kearsarge, have a look at the backend log text for me.",
 			fontsize = 24,
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Kearsarge, have a look at the backend log text for me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "Kearsarge nods and uses her fingers to interface with something invisible. It's like she's checking thin air.",
@@ -169,42 +169,42 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			fontsize = 24,
+			actor = 199042,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Analyzing the game's backend event logs...",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			fontsize = 24,
+			actor = 199042,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Analysis complete. No errors detected in any modules since the inn system was initiated.",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "However, comparing them to deeper-level log data reveals an abnormality: There's a recorded state described as, \"Select all and ignore.\"",
 			fontsize = 24,
+			actor = 199042,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "However, comparing them to deeper-level log data reveals an abnormality: There's a recorded state described as, \"Select all and ignore.\"",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -214,10 +214,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502027,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...At least now we've moved on from our past as bankrupt innkeepers and officially become a part of this promising new inn!",
 			typewriter = {
 				speed = 0.05,
@@ -241,10 +241,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502037,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's it. We've told our whole story.",
 			typewriter = {
 				speed = 0.05,
@@ -278,15 +278,15 @@ return {
 			}
 		},
 		{
-			actor = 502037,
+			say = "Wow! You're the best manager ever!",
 			side = 0,
 			bgName = "star_level_bg_197",
-			actorName = "Ping Hai&Ning Hai",
-			dir = 1,
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 502037,
+			actorName = "Ping Hai&Ning Hai",
 			hidePaintObj = true,
-			say = "Wow! You're the best manager ever!",
 			actorPosition = {
 				x = 100,
 				y = 0
@@ -310,8 +310,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "After seeing the two sisters off, I turn my attention to Kearsarge.",
@@ -334,9 +334,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_197",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Despite its name, this warehouse is outfitted with tables and chairs, almost like a guest room at a hotel.",
 			typewriter = {
@@ -344,17 +344,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "Over in the innermost corner, a figure sits in solitude among cables and machinery that don't feel like they fit the surroundings at all.",
@@ -393,10 +393,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702101,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Correct. When the inn's funds remain at their lowest point for a long period, this triggers the \"doomed business\" state, which in turn blocks all interactive functions.",
 			typewriter = {
 				speed = 0.05,
@@ -407,10 +407,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702101,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This was likely the reason behind Ning Hai's and Ping Hai's bankruptcy.",
 			typewriter = {
 				speed = 0.05,
@@ -434,10 +434,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What shall we do with this information?",
 			typewriter = {
 				speed = 0.05,
@@ -448,10 +448,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702101,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll work on fixing the issue now. Give me a second... Okay, it's done.",
 			typewriter = {
 				speed = 0.05,
@@ -475,10 +475,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702101,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not quite. The work was completed 0.1 seconds slower than projected.",
 			typewriter = {
 				speed = 0.05,

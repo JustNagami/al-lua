@@ -75,8 +75,8 @@ local var_0_39 = {
 		type = var_0_13
 	},
 	{
-		weight = 0.2,
 		name = "furniture_bed",
+		weight = 0.2,
 		pos_data_list = {
 			{
 				pos_name = "posBed",
@@ -86,10 +86,10 @@ local var_0_39 = {
 		type = var_0_14
 	},
 	{
+		defaut_char_index = 9,
 		name = "furniture_Fridge",
 		time = 3,
 		defaut_trigger = true,
-		defaut_char_index = 9,
 		weight = 0.15,
 		pos_data_list = {
 			{
@@ -100,9 +100,9 @@ local var_0_39 = {
 		type = var_0_15
 	},
 	{
-		time = 4,
-		name = "furniture_Hako_L1",
 		hide = true,
+		name = "furniture_Hako_L1",
+		time = 4,
 		pos_data_list = {
 			{
 				pos_name = "posHakoCL",
@@ -112,9 +112,9 @@ local var_0_39 = {
 		type = var_0_13
 	},
 	{
-		time = 4,
-		name = "furniture_Cook",
 		hide = true,
+		name = "furniture_Cook",
+		time = 4,
 		pos_data_list = {
 			{
 				pos_name = "posUpR",
@@ -124,9 +124,9 @@ local var_0_39 = {
 		type = var_0_13
 	},
 	{
-		time = 4,
-		name = "furniture_Desk_Dining",
 		hide = true,
+		name = "furniture_Desk_Dining",
+		time = 4,
 		pos_data_list = {
 			{
 				pos_name = "posUnder",
@@ -144,9 +144,9 @@ local var_0_39 = {
 		type = var_0_13
 	},
 	{
-		time = 4,
-		name = "furniture_Sofa_S",
 		hide = true,
+		name = "furniture_Sofa_S",
+		time = 4,
 		pos_data_list = {
 			{
 				pos_name = "posSofaS",
@@ -156,9 +156,9 @@ local var_0_39 = {
 		type = var_0_13
 	},
 	{
-		time = 4,
-		name = "furniture_Sofa_L",
 		hide = true,
+		name = "furniture_Sofa_L",
+		time = 4,
 		pos_data_list = {
 			{
 				pos_name = "posSofaL",
@@ -172,9 +172,9 @@ local var_0_39 = {
 		type = var_0_13
 	},
 	{
-		time = 4,
-		name = "furniture_Hako_S1_3",
 		hide = true,
+		name = "furniture_Hako_S1_3",
+		time = 4,
 		pos_data_list = {
 			{
 				pos_name = "posHakoSL",
@@ -184,9 +184,9 @@ local var_0_39 = {
 		type = var_0_13
 	},
 	{
-		time = 4,
-		name = "furniture_Desk_S",
 		hide = true,
+		name = "furniture_Desk_S",
+		time = 4,
 		pos_data_list = {
 			{
 				pos_name = "posDeskSL",
@@ -204,9 +204,9 @@ local var_0_39 = {
 		type = var_0_13
 	},
 	{
-		time = 4,
-		name = "furniture_Hako_L2",
 		hide = true,
+		name = "furniture_Hako_L2",
+		time = 4,
 		pos_data_list = {
 			{
 				pos_name = "posHakoCL",
@@ -220,9 +220,9 @@ local var_0_39 = {
 		type = var_0_13
 	},
 	{
-		time = 4,
-		name = "furniture_Desk_Study",
 		hide = true,
+		name = "furniture_Desk_Study",
+		time = 4,
 		pos_data_list = {
 			{
 				pos_name = "posDeskStudyL",
@@ -236,9 +236,9 @@ local var_0_39 = {
 		type = var_0_13
 	},
 	{
-		time = 4,
-		name = "furniture_Hako_M1",
 		hide = true,
+		name = "furniture_Hako_M1",
+		time = 4,
 		pos_data_list = {
 			{
 				pos_name = "posHakoML",
@@ -248,9 +248,9 @@ local var_0_39 = {
 		type = var_0_13
 	},
 	{
-		time = 4,
-		name = "furniture_Hako_M2",
 		hide = true,
+		name = "furniture_Hako_M2",
+		time = 4,
 		pos_data_list = {
 			{
 				pos_name = "posHakoMR",
@@ -260,9 +260,9 @@ local var_0_39 = {
 		type = var_0_13
 	},
 	{
-		time = 4,
-		name = "furniture_Hako_S2",
 		hide = true,
+		name = "furniture_Hako_S2",
+		time = 4,
 		pos_data_list = {
 			{
 				pos_name = "posHakoSR",
@@ -850,8 +850,8 @@ end
 
 local var_0_48 = {
 	{
-		start = true,
 		name = "posMoveRole_1",
+		start = true,
 		switch_parent = true,
 		finish = true,
 		finish_weight = 1,
@@ -870,9 +870,9 @@ local var_0_48 = {
 		}
 	},
 	{
-		finish = false,
 		name = "posMoveRole_3",
 		start = false,
+		finish = false,
 		finish_weight = 1,
 		next = {
 			"posMoveRole_2",
@@ -880,18 +880,18 @@ local var_0_48 = {
 		}
 	},
 	{
-		finish = true,
 		name = "posMoveRole_4",
 		start = true,
+		finish = true,
 		finish_weight = 1,
 		next = {
 			"posMoveRole_2"
 		}
 	},
 	{
-		finish = false,
 		name = "posMoveRole_5",
 		start = false,
+		finish = false,
 		finish_weight = 1,
 		next = {
 			"posMoveRole_3",
@@ -900,9 +900,9 @@ local var_0_48 = {
 		}
 	},
 	{
-		finish = false,
 		name = "posMoveRole_6",
 		start = false,
+		finish = false,
 		finish_weight = 1,
 		next = {
 			"posMoveRole_5",
@@ -911,8 +911,8 @@ local var_0_48 = {
 		}
 	},
 	{
-		start = true,
 		name = "posMoveRole_7",
+		start = true,
 		switch_parent = true,
 		finish = true,
 		finish_weight = 1,
@@ -921,18 +921,18 @@ local var_0_48 = {
 		}
 	},
 	{
-		finish = true,
 		name = "posMoveRole_8",
 		start = true,
+		finish = true,
 		finish_weight = 1,
 		next = {
 			"posMoveRole_6"
 		}
 	},
 	{
-		finish = true,
 		name = "posMoveRole_9",
 		start = true,
+		finish = true,
 		finish_weight = 1,
 		next = {
 			"posMoveRole_5"

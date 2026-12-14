@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "story-darkplan",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,19 +27,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_589",
 			say = "In my dreams, the sky and ocean invert again.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "However, my consciousness remains fixed among the stars.",
@@ -68,17 +68,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "The figure I'd glimpsed in the recordings stands amongst the stars with me and gazes at the sea overhead.",
@@ -152,8 +152,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "Merkuriy changes the subject. Her gaze remains fixed upward, and she never turns to face me.",
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "The sky formed by the vast ocean above shimmers as if its surface is metallic.",
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -347,8 +347,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "The sky at my feet trembles, like a veil about to be drawn.",
@@ -442,11 +442,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
-			bgName = "star_level_bg_589",
 			factiontag = "Stellapolis",
 			dir = 1,
+			bgName = "star_level_bg_589",
+			actor = 9600170,
 			nameColor = "#FEF15E",
 			hidePaintObj = true,
 			say = "Veil.",
@@ -455,17 +455,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -503,11 +503,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#FEF15E",
 			hidePaintObj = true,
 			say = "Inverted Tide.",
@@ -517,27 +517,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_589",
 			say = "With a shudder, the world disintegrates.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -545,8 +545,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "Merkuriy vanishes. In that last moment, I see a giant serpent with a long, trailing shadow swallow her whole.",
@@ -556,13 +556,13 @@ return {
 			}
 		},
 		{
-			actor = 900563,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_589",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "???",
 			side = 2,
+			bgName = "star_level_bg_589",
+			dir = 1,
+			actor = 900563,
+			actorName = "???",
+			hidePaintObj = true,
 			say = "The sky... delicious...",
 			typewriter = {
 				speed = 0.05,
@@ -584,8 +584,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "Its giant maw closes again, and the world plunges into nothingness.",
@@ -595,14 +595,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -622,20 +622,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_525",
+			bgm = "theme-tempest-up",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When I come to, Royal Fortune's face is mere inches away from mine.",
-			bgm = "theme-tempest-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -690,11 +690,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Nine hours or so? It's rare for ya to sleep that long.",
@@ -704,11 +704,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You're the second to last person to wake up.",
@@ -732,11 +732,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Miss Riyala Bey, of course!",
@@ -766,11 +766,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Go now, and ya might get to see the climax!",

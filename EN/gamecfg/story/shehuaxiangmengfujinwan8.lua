@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"The Opulent! The Glamorous! Luxury Bay!\n\n<size=45>8 Rapture Beneath the Blood Moon</size>",
@@ -17,22 +17,22 @@ return {
 			}
 		},
 		{
-			actor = 405071,
-			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = "login",
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "This is a special dream I've prepared for you...",
 			bgm = "story-ghostnight-fascinsting",
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = "login",
+			say = "This is a special dream I've prepared for you...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -53,28 +53,28 @@ return {
 			}
 		},
 		{
-			actor = 405071,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "At Götz's invitation, I try what she calls a full body VR experience.",
 			hideRecordIco = true,
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "At Götz's invitation, I try what she calls a full body VR experience.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 405071,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "When I open my eyes, I find myself in a room at a top of skyscraper, facing a glass curtain wall.",
 			hideRecordIco = true,
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "When I open my eyes, I find myself in a room at a top of skyscraper, facing a glass curtain wall.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -114,10 +114,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 405071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "You seem to be enjoying yourself.",
 			typewriter = {
@@ -139,28 +139,28 @@ return {
 			}
 		},
 		{
-			actor = 405071,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "With a teasing smile, Götz's tail slips through the glass like it's water, extending toward me.",
 			hideRecordIco = true,
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "With a teasing smile, Götz's tail slips through the glass like it's water, extending toward me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 405071,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "It extends before me, drawing a circle around my chest before finally wrapping around my wrist.",
 			hideRecordIco = true,
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "It extends before me, drawing a circle around my chest before finally wrapping around my wrist.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -170,10 +170,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "See... The boundaries between us are already starting to blur...",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Why don't you try it too, Commander?",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "See? You did it, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -272,10 +272,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "While beautiful, this glass barrier is also most annoying...",
 			typewriter = {
 				speed = 0.05,
@@ -286,10 +286,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "It allows me to watch you all I please, Commander... And yet it prevents me from tasting you, leaving my cravings unsatisfied...",
 			typewriter = {
 				speed = 0.05,
@@ -345,10 +345,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 405071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Can't you just cross over to this side?",
 			typewriter = {
@@ -383,14 +383,14 @@ return {
 			}
 		},
 		{
-			actor = 405071,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "True to those words, it feels as if the separation of the glass pressing against us becomes even thinner.",
 			hideRecordIco = true,
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "True to those words, it feels as if the separation of the glass pressing against us becomes even thinner.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -415,10 +415,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "I've got you now... Commander♪",
 			typewriter = {
 				speed = 0.05,
@@ -459,10 +459,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "My dear Commander♪",
 			typewriter = {
 				speed = 0.05,
@@ -473,10 +473,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Have you decided how to entertain me?",
 			typewriter = {
 				speed = 0.05,
@@ -532,10 +532,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Yes, just like that...",
 			typewriter = {
 				speed = 0.05,
@@ -546,10 +546,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = "main1",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = "main1",
 			say = "Do keep going, quench my thirst... ♪",
 			typewriter = {
 				speed = 0.05,
@@ -590,10 +590,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "I won't stop. Not until I'm satisfied~♡",
 			typewriter = {
 				speed = 0.05,

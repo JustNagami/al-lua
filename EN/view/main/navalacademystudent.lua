@@ -1,9 +1,9 @@
 local var_0_0 = class("NavalAcademyStudent")
 
 var_0_0.ShipState = {
-	Walk = "Walk",
+	Touch = "Touch",
 	Idle = "Idle",
-	Touch = "Touch"
+	Walk = "Walk"
 }
 var_0_0.normalSpeed = 15
 

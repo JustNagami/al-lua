@@ -13,12 +13,12 @@ pg.base.auction_session = {}
 
 ;(function()
 	pg.base.auction_session[1] = {
-		auction_value = "Low",
 		name = "B-Tier",
-		threshold = 5000,
-		ticket = 100,
 		id = 1,
+		auction_value = "Low",
+		threshold = 5000,
 		bottom_price = 0,
+		ticket = 100,
 		game_type = 105,
 		value_range = {
 			{
@@ -88,12 +88,12 @@ pg.base.auction_session = {}
 		}
 	}
 	pg.base.auction_session[2] = {
-		auction_value = "Medium",
 		name = "A-Tier",
-		threshold = 1000000,
-		ticket = 5000,
 		id = 2,
+		auction_value = "Medium",
+		threshold = 1000000,
 		bottom_price = 0,
+		ticket = 5000,
 		game_type = 106,
 		value_range = {
 			{
@@ -167,12 +167,12 @@ pg.base.auction_session = {}
 		}
 	}
 	pg.base.auction_session[3] = {
-		auction_value = "High",
 		name = "S-Tier",
-		threshold = 3000000,
-		ticket = 20000,
 		id = 3,
+		auction_value = "High",
+		threshold = 3000000,
 		bottom_price = 0,
+		ticket = 20000,
 		game_type = 107,
 		value_range = {
 			{
@@ -246,12 +246,12 @@ pg.base.auction_session = {}
 		}
 	}
 	pg.base.auction_session[4] = {
-		auction_value = "",
 		name = "Order Items",
-		threshold = 0,
-		ticket = 0,
 		id = 4,
+		auction_value = "",
+		threshold = 0,
 		bottom_price = 0,
+		ticket = 0,
 		game_type = 0,
 		value_range = {
 			{

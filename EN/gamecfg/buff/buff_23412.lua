@@ -8,20 +8,20 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 23412
+				skill_id = 23412,
+				target = "TargetSelf"
 			}
 		}
 	},
 	{},
-	init_effect = "",
-	name = "全弹发射",
 	time = 0,
-	color = "red",
+	name = "全弹发射",
+	init_effect = "",
+	id = 23412,
 	picture = "",
 	desc = "进入战斗后，触发全弹发射-Type VIIB型II",
 	stack = 1,
-	id = 23412,
+	color = "red",
 	icon = 20300,
 	last_effect = ""
 }

@@ -10,10 +10,10 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
-			characterId = 100100,
-			animation = "slack",
+			say = "All the flour's in the bag... probably. I hope nothing's missing...",
 			hideType = 2,
-			say = "All the flour's in the bag... probably. I hope nothing's missing..."
+			characterId = 100100,
+			animation = "slack"
 		}
 	}
 }

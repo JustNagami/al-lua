@@ -19,8 +19,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 22272,
+				target = "TargetSelf",
 				countType = 22270
 			}
 		}
@@ -28,14 +28,14 @@ return {
 	{
 		desc = "主炮每进行6次攻击，触发全弹发射-{namecode:152}级II"
 	},
-	init_effect = "",
-	name = "全弹发射",
 	time = 0,
-	color = "red",
+	name = "全弹发射",
+	init_effect = "",
+	id = 22272,
 	picture = "",
 	desc = "主炮每进行6次攻击，触发全弹发射-{namecode:152}级II",
 	stack = 1,
-	id = 22272,
+	color = "red",
 	icon = 20200,
 	last_effect = ""
 }

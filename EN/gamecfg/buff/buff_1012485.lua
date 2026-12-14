@@ -156,21 +156,21 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 2,
 					target = "TargetSelf",
+					time = 2,
 					skill_id = 1012482
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 5,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 1012485,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1012485,
+	color = "red",
 	icon = 1012480,
 	last_effect = ""
 }

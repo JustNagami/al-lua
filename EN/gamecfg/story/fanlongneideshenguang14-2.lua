@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "battle-shenguang-freely",
 			side = 2,
 			bgName = "star_level_bg_307",
+			soundeffect = "event:/battle/boom2",
+			bgm = "battle-shenguang-freely",
 			nameColor = "#A9F548FF",
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			say = "Marco Polo's position after several clashes was far from disadvantageous. If anything, her momentum was growing and growing, and the advantage was hers.",
 			typewriter = {
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			say = "As Trento said that, she took out an intricate, black cube.",
 			typewriter = {
@@ -175,16 +175,16 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_307",
-			say = "All of a sudden, a red and black fog spread out and blanketed the whole river.",
+			nameColor = "#A9F548FF",
 			bgm = "battle-shenguang-holy",
+			say = "All of a sudden, a red and black fog spread out and blanketed the whole river.",
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				},
 				{
 					active = true,
@@ -304,11 +304,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			say = "O God, I give my faith to you! Lend me your strength!",
 			typewriter = {
@@ -323,16 +323,16 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_307",
-			say = "An indescribable power surged forth, and the dark fog instantly turned ashen in color before dissipating.",
+			nameColor = "#A9F548FF",
 			bgm = "battle-shenguang-freely",
+			say = "An indescribable power surged forth, and the dark fog instantly turned ashen in color before dissipating.",
 			effects = {
 				{
-					active = false,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = false
 				},
 				{
 					active = false,
@@ -376,14 +376,14 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			fontsize = 24,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			say = "(For being a Siren creation, that machine sure is straightforward in use...)",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			say = "Marco Polo recited another prayer of sorts. The entire area was illuminated with golden light, the bodies of her and her aides glowing especially brightly.",
 			typewriter = {

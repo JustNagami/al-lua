@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "NA Ocean – Waters surrounding the Core Sector",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Dark clouds converged, waves raged. With each peal of gunfire, it felt as if the sky and sea were being pulled together into one.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "As time passed, the Singularity continued to grow stronger, and the situation in the NA Ocean's core sector grew more dire by the moment.",
@@ -58,10 +58,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Looks like the Arbiters are being overwhelmed. Hordes and hordes of enemies are starting to appear.",
 			typewriter = {
 				speed = 0.05,
@@ -72,10 +72,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "They've already bought us a lot of time and thinned out the enemy ranks.",
 			typewriter = {
 				speed = 0.05,
@@ -122,29 +122,29 @@ return {
 			}
 		},
 		{
-			actor = 105170,
-			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 105170,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Everyone, we will now be elevating our alert level!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -168,10 +168,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 205050,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "Fear not. In the name of Her Majesty the Queen, not a single enemy shall pass!",
 			typewriter = {
 				speed = 0.05,
@@ -182,10 +182,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The eastern and southern lines are all under control!",
 			typewriter = {
 				speed = 0.05,
@@ -221,10 +221,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You have the Iron Blood's full support in this operation.",
 			typewriter = {
 				speed = 0.05,
@@ -235,10 +235,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Looks like Sardegna's deployed damn near all of its fighting force...",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heh... Let's see if you've got what it takes to lead.",
 			typewriter = {
 				speed = 0.05,
@@ -278,10 +278,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sounds good 'n' all, but talk's cheap. If you mess up and the battle situation worsens, we're gonna do things our way.",
 			typewriter = {
 				speed = 0.05,
@@ -292,10 +292,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The same goes for the Iron Blood. Achieving our operational objectives remains top priority. We don't mind sustaining casualties to meet those ends.",
 			typewriter = {
 				speed = 0.05,
@@ -348,8 +348,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -361,10 +361,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Haha, don't worry about it! I'll make sure you all get your time in the spotlight!",
 			typewriter = {
 				speed = 0.05,
@@ -374,28 +374,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "star_level_bg_504",
 			actor = 9707010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "...*gasp*!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -406,10 +406,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What's wrong, Hiryuu? Is there something wrong with our formation?",
 			typewriter = {
 				speed = 0.05,
@@ -420,10 +420,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "No, it's not that... There's been a response to the ID signal! The Ashes are coming!",
 			typewriter = {
 				speed = 0.05,

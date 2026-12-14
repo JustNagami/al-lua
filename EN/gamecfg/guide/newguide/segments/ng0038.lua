@@ -18,8 +18,8 @@ return {
 			style = {
 				text = "Commander, the Arcade has just opened up! Come check it out!",
 				mode = 1,
-				posY = -238.1,
 				dir = 1,
+				posY = -238.1,
 				posX = 0
 			}
 		},

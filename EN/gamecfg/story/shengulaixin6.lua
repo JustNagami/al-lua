@@ -9,9 +9,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_308",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_308",
 			bgm = "theme-room-rosy",
 			actor = 702072,
 			nameColor = "#A9F548FF",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -59,10 +59,10 @@ return {
 			bgName = "star_level_bg_308",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Had a good rest?",
 			typewriter = {
 				speed = 0.05,
@@ -75,10 +75,10 @@ return {
 			bgName = "star_level_bg_308",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You passed out all of a sudden earlier, so I laid you down here to rest.",
 			typewriter = {
 				speed = 0.05,
@@ -91,10 +91,10 @@ return {
 			bgName = "star_level_bg_308",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I did a quick check, and I couldn't find anything physically wrong with you. However...",
 			typewriter = {
 				speed = 0.05,
@@ -165,10 +165,10 @@ return {
 			bgName = "star_level_bg_308",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Hm?!",
 			typewriter = {
 				speed = 0.05,
@@ -330,10 +330,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Voroshilov... What are you going to do?",
 			typewriter = {
 				speed = 0.05,

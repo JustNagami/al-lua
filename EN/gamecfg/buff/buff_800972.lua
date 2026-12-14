@@ -7,8 +7,8 @@ return {
 		},
 		arg_list = {
 			rant = 4000,
-			target = "TargetSelf",
-			skill_id = 800971
+			skill_id = 800971,
+			target = "TargetSelf"
 		}
 	},
 	{
@@ -21,8 +21,8 @@ return {
 				},
 				arg_list = {
 					rant = 4000,
-					target = "TargetSelf",
-					skill_id = 800971
+					skill_id = 800971,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -37,8 +37,8 @@ return {
 				},
 				arg_list = {
 					rant = 4330,
-					target = "TargetSelf",
-					skill_id = 800971
+					skill_id = 800971,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -53,8 +53,8 @@ return {
 				},
 				arg_list = {
 					rant = 4660,
-					target = "TargetSelf",
-					skill_id = 800971
+					skill_id = 800971,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -69,8 +69,8 @@ return {
 				},
 				arg_list = {
 					rant = 4990,
-					target = "TargetSelf",
-					skill_id = 800971
+					skill_id = 800971,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -85,8 +85,8 @@ return {
 				},
 				arg_list = {
 					rant = 5320,
-					target = "TargetSelf",
-					skill_id = 800971
+					skill_id = 800971,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -101,8 +101,8 @@ return {
 				},
 				arg_list = {
 					rant = 5650,
-					target = "TargetSelf",
-					skill_id = 800971
+					skill_id = 800971,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -117,8 +117,8 @@ return {
 				},
 				arg_list = {
 					rant = 5980,
-					target = "TargetSelf",
-					skill_id = 800971
+					skill_id = 800971,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -133,8 +133,8 @@ return {
 				},
 				arg_list = {
 					rant = 6310,
-					target = "TargetSelf",
-					skill_id = 800971
+					skill_id = 800971,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -149,8 +149,8 @@ return {
 				},
 				arg_list = {
 					rant = 6640,
-					target = "TargetSelf",
-					skill_id = 800971
+					skill_id = 800971,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -165,8 +165,8 @@ return {
 				},
 				arg_list = {
 					rant = 7000,
-					target = "TargetSelf",
-					skill_id = 800971
+					skill_id = 800971,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -174,12 +174,12 @@ return {
 	desc_get = "",
 	name = "检查概率是否发弹幕",
 	init_effect = "",
+	id = 800972,
 	time = 3,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 2,
-	id = 800972,
+	color = "yellow",
 	icon = 800970,
 	last_effect = ""
 }

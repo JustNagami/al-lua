@@ -26,10 +26,10 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				skill_id = 190040,
 				target = "TargetSelf",
+				minWeaponNumber = 1,
 				check_weapon = true,
+				skill_id = 190040,
 				label = {
 					"CV",
 					"DB"
@@ -47,14 +47,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 190040,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 190040,
+	color = "red",
 	icon = 190040,
 	last_effect = ""
 }

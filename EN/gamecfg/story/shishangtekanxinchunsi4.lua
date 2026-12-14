@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
-			say = "The instant I open the door, a soothing aroma dispels all of my fatigue from days of work.",
 			bgm = "china-party",
+			say = "The instant I open the door, a soothing aroma dispels all of my fatigue from days of work.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			say = "The warm illumination and refined furnishings are perfectly arranged to create a peaceful atmosphere.",
 			typewriter = {
@@ -45,14 +45,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "In the midst of it all is Murmansk, wearing an elegant Empery-style dress that highlights her proportions.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -77,10 +77,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "*inhaaale*...",
 			typewriter = {
 				speed = 0.05,
@@ -92,10 +92,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Smells good. It's very comforting...",
 			typewriter = {
 				speed = 0.05,
@@ -103,14 +103,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "The antique incense burner on the table lets out a steady trickle of smoke. Its subdued, yet comforting fragrance naturally relaxes me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -135,10 +135,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Thanks for thinking about me, Murmansk.",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You look gorgeous in that dress.",
 			typewriter = {
 				speed = 0.05,
@@ -161,14 +161,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "Hearing my compliment, she playfully spins around as if showing off how beautifully her new dress fits.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -231,11 +231,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I say try draping it over your shoulders. It fits your lighthearted personality.",
 			typewriter = {
 				speed = 0.05,
@@ -277,11 +277,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Keep it behind your back, maybe? That way, the beautiful design of your dress stands out more. It's neater and lighter too, don't you think?",
 			typewriter = {
 				speed = 0.05,
@@ -319,14 +319,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "After much experimentation, she's still unsure about what to do with her tail. But I can't help but notice that she's having fun trying different things with me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -347,14 +347,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "While she sings to herself, she suddenly tilts her head in confusion.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -375,42 +375,42 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "The song, perhaps something she'd heard once upon a time, sounds oddly exotic when it comes from her mouth.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "Meanwhile, the scent of incense intensifies. I start to feel a bit sleepy.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "Murmansk yawns and leans drowsily against the table.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -431,14 +431,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "Her tail slips off her shoulders and falls to the floor. I step forward to help pick it up–",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -473,14 +473,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "There's a playful glint in her eye.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -491,10 +491,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Umm, such as...?",
 			typewriter = {
 				speed = 0.05,
@@ -516,28 +516,28 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "The incense must be getting to me, because I promptly agree.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "She smiles happily and walks over to me, wrapping her arm around mine.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -558,14 +558,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "Her voice carries a tone of excitement, as if she's anticipating something.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

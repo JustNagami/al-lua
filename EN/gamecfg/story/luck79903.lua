@@ -1,8 +1,8 @@
 return {
-	id = "LUCK79903",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK79903",
+	fadein = 1.5,
 	scripts = {
 		{
 			actor = 799030,
@@ -23,8 +23,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 799030,
 			dir = 1,
+			actor = 799030,
 			say = "Hehe, now that I've powered up, what kind of reward do you have for me?",
 			painting = {
 				alpha = 0.3,
@@ -54,8 +54,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 799030,
 			dir = 1,
+			actor = 799030,
 			say = "As long as I'm around, your life will be happy and problem-free! Let's keep charging forward together!",
 			painting = {
 				alpha = 0.3,

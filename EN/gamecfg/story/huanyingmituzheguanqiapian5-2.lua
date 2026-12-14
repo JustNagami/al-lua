@@ -25,28 +25,28 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_650",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Scan results analyzed.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "The enormous machine TB described as the \"core\" was originally meant to be a computing node that normally managed the internal environment of the tower.",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "However, some writhing creature had taken over, continuously outputting errors and alien data.",
@@ -135,10 +135,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Analysis: Except for the corrosive growths attached to the armor, their structures are consistent with those of the mass-produced vessels used by the Sirens.",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What I'm hearing is, we just have to destroy that core machine right there, and all our problems are solved!",
 			typewriter = {
 				speed = 0.05,
@@ -201,8 +201,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -214,10 +214,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_650",
-			actorName = "Purity",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900233,
-			nameColor = "#A9F548FF",
+			actorName = "Purity",
 			hidePaintObj = true,
 			say = "...Easier said than done. How do you mean to destroy that army of Testers?",
 			typewriter = {
@@ -229,10 +229,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't we have you on our side?",
 			typewriter = {
 				speed = 0.05,
@@ -240,13 +240,13 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Purity",
 			side = 2,
+			bgName = "star_level_bg_650",
+			dir = 1,
+			actor = 900233,
+			actorName = "Purity",
+			hidePaintObj = true,
 			say = "I can't do it!",
 			typewriter = {
 				speed = 0.05,
@@ -257,10 +257,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			actorName = "Purity",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900233,
-			nameColor = "#A9F548FF",
+			actorName = "Purity",
 			hidePaintObj = true,
 			say = "Like I told you on the way here, this vessel is just a hodgepodge of junk thrown together at random because of some stupid program error!",
 			typewriter = {
@@ -272,10 +272,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_650",
-			actorName = "Purity",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900233,
-			nameColor = "#A9F548FF",
+			actorName = "Purity",
 			hidePaintObj = true,
 			say = "I can tank a few hits for you, maybe, but if you think I'm soloing all those things, you'll be sorely disappointed!",
 			typewriter = {
@@ -287,10 +287,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Tch...",
 			typewriter = {
 				speed = 0.05,
@@ -298,13 +298,13 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Purity",
 			side = 2,
+			bgName = "star_level_bg_650",
+			dir = 1,
+			actor = 900233,
+			actorName = "Purity",
+			hidePaintObj = true,
 			say = "I'm tired of you calling me useless! Look, I've got a plan, but I need to talk with your navigator first.",
 			typewriter = {
 				speed = 0.05,
@@ -312,13 +312,13 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Purity",
 			side = 2,
+			bgName = "star_level_bg_650",
+			dir = 1,
+			actor = 900233,
+			actorName = "Purity",
+			hidePaintObj = true,
 			say = "What do you think?",
 			typewriter = {
 				speed = 0.05,
@@ -341,13 +341,13 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Purity",
 			side = 2,
+			bgName = "star_level_bg_650",
+			dir = 1,
+			actor = 900233,
+			actorName = "Purity",
+			hidePaintObj = true,
 			say = "Exactly! This thing's just a crappy little machine, while you've got the resources of the entire port in the palm of your hand. So do something!",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Please wait a moment. Issuing request to the Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -412,10 +412,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Everyone, focus your firepower! Begin by securing a safe zone around us!",
 			typewriter = {
 				speed = 0.05,

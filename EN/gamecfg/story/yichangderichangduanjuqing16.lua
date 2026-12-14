@@ -17,12 +17,12 @@ return {
 			}
 		},
 		{
-			actor = 307162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Don't be scared, please. I'm not a man-eating fox. I was just hoping we could have some tea together♪",
 			typewriter = {
 				speed = 0.05,
@@ -40,13 +40,13 @@ return {
 			}
 		},
 		{
-			actor = 307162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Go right ahead and take a seat next to me.",
 			typewriter = {
 				speed = 0.05,
@@ -54,13 +54,13 @@ return {
 			}
 		},
 		{
-			actor = 307162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "I prepared some sweets to go with the tea. I hope you like them.",
 			typewriter = {
 				speed = 0.05,
@@ -68,13 +68,13 @@ return {
 			}
 		},
 		{
-			actor = 307162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 307162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Oh... That's a shame...",
 			typewriter = {
 				speed = 0.05,

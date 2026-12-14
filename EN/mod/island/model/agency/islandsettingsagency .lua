@@ -1,8 +1,8 @@
 local var_0_0 = class("IslandSettingsAgency ", import(".IslandBaseAgency"))
 
 var_0_0.FLAG_TYPES = {
-	SHOW_CARD_SOCIAL = 1,
-	SHOW_CARD_LABEL = 2
+	SHOW_CARD_LABEL = 2,
+	SHOW_CARD_SOCIAL = 1
 }
 
 function var_0_0.OnInit(arg_1_0, arg_1_1)

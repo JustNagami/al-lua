@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 40531,
 	picture = "",
 	desc = "就位追加",
 	stack = 1,
-	id = 40531,
+	color = "yellow",
 	last_effect = "",
 	effect_list = {
 		{

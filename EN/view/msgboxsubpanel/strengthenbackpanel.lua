@@ -1,11 +1,11 @@
 local var_0_0 = class("StrengthenBackPanel", import(".MsgboxSubPanel"))
 
 var_0_0.ConfigData = {
-	equipID = 96000,
+	content = "equipment_info_change_strengthen",
 	btnTxt = "text_forward",
 	isOpen = true,
 	icon = "equips/56000",
-	content = "equipment_info_change_strengthen"
+	equipID = 96000
 }
 
 function var_0_0.getUIName(arg_1_0)

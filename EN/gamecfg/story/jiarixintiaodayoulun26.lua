@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_173",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I decide to have a tour of the onboard aquarium.",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -45,12 +45,12 @@ return {
 			}
 		},
 		{
-			actor = 108080,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 108080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "C-Commander? Did you come to look at the fish?",
 			painting = {
 				alpha = 0.3,
@@ -62,8 +62,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -75,10 +75,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, hello! Good morning, Commander.",
 			painting = {
 				alpha = 0.3,
@@ -90,12 +90,12 @@ return {
 			}
 		},
 		{
-			actor = 101401,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101401,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh! Would you like to go in the aquarium with us?",
 			painting = {
 				alpha = 0.3,
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "I was only planning to have a casual look around. Now I've run into an unexpected trio.",
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "I accept their offer and follow them, leisurely walking through the aquarium.",
@@ -129,12 +129,12 @@ return {
 			}
 		},
 		{
-			actor = 107300,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107300,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do you know why they put an aquarium of all things aboard the ship?",
 			painting = {
 				alpha = 0.3,
@@ -149,10 +149,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hint: it's not just because Flasher suggested it!",
 			painting = {
 				alpha = 0.3,
@@ -179,10 +179,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101401,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is it that we don't get to see fish often? I've heard not even the submarines see them much.",
 			painting = {
 				alpha = 0.3,
@@ -197,10 +197,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Umm... Is it because we all agree that fishies are cute?",
 			painting = {
 				alpha = 0.3,
@@ -215,10 +215,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Bzzzt. Wrong-o.",
 			painting = {
 				alpha = 0.3,
@@ -233,10 +233,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's because aquariums are popular dating spots! They're nice and quiet, and the lighting is all romantic.",
 			painting = {
 				alpha = 0.3,
@@ -251,10 +251,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "When you go vacationing, you need at least ONE place to go on a date.",
 			painting = {
 				alpha = 0.3,
@@ -269,10 +269,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's why? Then it's no wonder they okayed my idea right away.",
 			painting = {
 				alpha = 0.3,
@@ -287,10 +287,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101401,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That can't be the only reason. You're just teasing us, aren't you, Jacinto?",
 			painting = {
 				alpha = 0.3,
@@ -305,10 +305,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Dang. Foiled again, and so quickly!",
 			painting = {
 				alpha = 0.3,
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "While the girls chat away, I gaze up at a big fish tank.",
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "The fish are swimming around a coral reef... with the occasional shark or whale passing by.",
@@ -381,10 +381,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Something on your mind, Commander? Are you thinking about what to do with the fish when we're back home?",
 			painting = {
 				alpha = 0.3,
@@ -396,12 +396,12 @@ return {
 			}
 		},
 		{
-			actor = 107300,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107300,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then I have good news. Flasher has already thought about that!",
 			painting = {
 				alpha = 0.3,
@@ -416,10 +416,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I-I have! I'll take them in and look after them. I don't want anything to happen to the fishies!",
 			painting = {
 				alpha = 0.3,
@@ -431,12 +431,12 @@ return {
 			}
 		},
 		{
-			actor = 101401,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101401,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you'll look after them, I'd like to help.",
 			painting = {
 				alpha = 0.3,
@@ -451,10 +451,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Y-you will? *sniffle*... Sorry, I can't... I'm just so, so happy...",
 			painting = {
 				alpha = 0.3,
@@ -466,8 +466,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -505,8 +505,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -534,8 +534,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -547,10 +547,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You really are a nice person, Commander.",
 			painting = {
 				alpha = 0.3,
@@ -565,10 +565,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I was joking about the aquarium as a date spot thing, but you know...",
 			painting = {
 				alpha = 0.3,
@@ -580,8 +580,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "San Jacinto grabs my hand.",
@@ -591,8 +591,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "She runs her slim fingers around in my palm, then locks them between mine.",
@@ -602,12 +602,12 @@ return {
 			}
 		},
 		{
-			actor = 107300,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107300,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The mood here IS perfect for a date. Let's go on one, Commander.",
 			painting = {
 				alpha = 0.3,
@@ -619,27 +619,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_173",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_173",
 			say = "I casually toured the aquarium with the three girls.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -647,8 +647,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "When I return outside, the sun has started to set. It's too early for bedtime, though, so I should check out someplace else.",

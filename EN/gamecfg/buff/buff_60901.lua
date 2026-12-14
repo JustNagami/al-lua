@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "地狱立方体",
 	time = 0,
-	color = "red",
+	name = "地狱立方体",
+	init_effect = "",
+	id = 60901,
 	picture = "",
 	desc = "",
 	stack = 20,
-	id = 60901,
+	color = "red",
 	icon = 60900,
 	last_effect = "",
 	effect_list = {
@@ -40,8 +40,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 60900,
+				target = "TargetSelf",
 				countType = 60900
 			}
 		}

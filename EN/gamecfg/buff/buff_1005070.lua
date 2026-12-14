@@ -64,9 +64,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				time = 15,
-				skill_id = 1005073,
-				target = "TargetSelf"
+				skill_id = 1005073
 			}
 		}
 	},
@@ -83,12 +83,12 @@ return {
 	desc_get = "",
 	name = "骑士之盾 +",
 	init_effect = "",
+	id = 1005070,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1005070,
+	color = "red",
 	icon = 5070,
 	last_effect = ""
 }

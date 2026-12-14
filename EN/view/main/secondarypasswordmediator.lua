@@ -51,8 +51,8 @@ function var_0_0.handleNotification(arg_6_0, arg_6_1)
 			arg_6_0:sendNotification(GAME.CANCEL_LIMITED_OPERATION)
 
 			local var_6_4 = {
-				mode = "showresttime",
 				title = "warning",
+				mode = "showresttime",
 				hideNo = true,
 				type = MSGBOX_TYPE_SECONDPWD,
 				onPreShow = function()

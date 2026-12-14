@@ -173,14 +173,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 112038,
 	picture = "",
 	desc = "装备效率提高",
 	stack = 1,
-	id = 112038,
+	color = "red",
 	icon = 112010,
 	last_effect = ""
 }

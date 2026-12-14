@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 115080,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 115080,
+	color = "red",
 	icon = 115080,
 	last_effect = "wuheqinli_huifu",
 	effect_list = {
@@ -39,10 +39,10 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
-				skill_id = 115082,
-				hpLowerBound = 0.7,
+				hpSigned = 0,
 				target = "TargetSelf",
-				hpSigned = 0
+				skill_id = 115082,
+				hpLowerBound = 0.7
 			}
 		}
 	}

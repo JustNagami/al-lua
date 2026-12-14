@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01305",
 	mode = 10,
+	id = "ISLANDSIDE01305",
 	map = {
 		{
 			100200,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			animation = "talk",
 			characterId = 0,
 			say = "The storage was a real mess, but I did manage to find some fertilizer.",
-			animation = "talk",
 			face2Face = {
 				{
 					0,
@@ -34,35 +34,35 @@ return {
 			}
 		},
 		{
+			say = "That's great! I'll mark it in my logs.",
 			animation = "clap",
 			characterId = 100200,
 			subName = "Manager of Requests",
-			say = "That's great! I'll mark it in my logs.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "Thanks for the help.",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "You're welcome. I'm just glad to be able to assist you.",
 			subName = "Manager of Requests",
 			characterId = 100200,
-			say = "You're welcome. I'm just glad to be able to assist you.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			withoutIcon = true,
 			withoutName = true,
+			withoutIcon = true,
 			say = "I'd better bring this fertilizer back to Laconia now.",
 			typewriter = {
 				speed = 0.05,

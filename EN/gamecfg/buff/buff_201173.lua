@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "2024大凤meta 召唤物 传达伤害到本体",
 	init_effect = "",
+	name = "2024大凤meta 召唤物 传达伤害到本体",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201173,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffAddAttr",
@@ -15,8 +15,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 1
+				number = 1,
+				attr = "injureRatio"
 			}
 		},
 		{

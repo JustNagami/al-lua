@@ -7,11 +7,11 @@ return {
 	},
 	scripts = {
 		{
-			fontsize = 60,
 			side = 2,
 			bgName = "star_level_bg_306",
 			dir = 1,
 			bgm = "story-worldα-brokenlight",
+			fontsize = 60,
 			actor = 900332,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -50,10 +50,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
+			side = 2,
 			say = "Anzeel grimaces at the information we find in the command center.",
 			typewriter = {
 				speed = 0.05,
@@ -252,10 +252,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			actor = 900451,
 			actorName = "Akagi META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "I may be able to procure support from the outside.",
 			typewriter = {
 				speed = 0.05,
@@ -263,8 +263,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Suddenly, a familiar figure appears out of thin air.",
@@ -284,10 +284,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_306",
 			paintingNoise = true,
-			actorName = "Akagi META",
+			nameColor = "#C3ABFF",
 			bgm = "story-amahara-stage3",
 			actor = 900451,
-			nameColor = "#C3ABFF",
+			actorName = "Akagi META",
 			hidePaintObj = true,
 			say = "Greetings, familiar stranger.",
 			typewriter = {
@@ -295,17 +295,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -355,10 +355,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			actor = 900451,
 			actorName = "Akagi META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "The Sky Realm administrative terminal found an abnormality here, so I came to look.",
 			typewriter = {
 				speed = 0.05,
@@ -408,10 +408,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "Akagi META",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "Akagi META",
 			hidePaintObj = true,
 			say = "It is fascinating. Unusual, moreover.",
 			typewriter = {
@@ -423,10 +423,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "Akagi META",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "Akagi META",
 			hidePaintObj = true,
 			say = "We understand the situation, and what's more, we've come up with a solution.",
 			typewriter = {
@@ -438,10 +438,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "Akagi META",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "Akagi META",
 			hidePaintObj = true,
 			say = "Familiar stranger, this dream is yours. Who do you think is most likely to be here at this time?",
 			typewriter = {
@@ -505,10 +505,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "Akagi META",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "Akagi META",
 			hidePaintObj = true,
 			say = "Understood. I will return to Amahara and devise a plan with the administrative terminal.",
 			typewriter = {
@@ -520,10 +520,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "Akagi META",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "Akagi META",
 			hidePaintObj = true,
 			say = "Before I go, there is one thing I must ask...",
 			typewriter = {
@@ -535,10 +535,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			actor = 900451,
 			actorName = "Akagi META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "If everyone in a dream awakens, yet the dream continues independent of them... can you still call it a dream?",
 			typewriter = {
 				speed = 0.05,
@@ -562,10 +562,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "Akagi META",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "Akagi META",
 			hidePaintObj = true,
 			say = "Heehee. Take all the time you need to think about it.",
 			typewriter = {
@@ -577,10 +577,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "Akagi META",
-			actor = 900448,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900448,
+			actorName = "Akagi META",
 			hidePaintObj = true,
 			say = "If we meet again, you may tell me your answer then.",
 			typewriter = {
@@ -589,28 +589,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_306",
+			side = 2,
+			bgm = "story-worldα-brokenlight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Akagi vanishes. Anzeel, Helena, and I all look at each other in astonishment.",
-			bgm = "story-worldα-brokenlight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -644,12 +644,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_306",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

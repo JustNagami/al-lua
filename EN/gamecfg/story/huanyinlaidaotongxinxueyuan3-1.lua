@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_599",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Z43 becomes engrossed by her own singing. As her song comes to an end, the girls regain their senses one by one.",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hm? I could swear I heard the strangest melody just now... Well, perhaps \"melody\" is glorifying it somewhat.",
 			painting = {
 				alpha = 0.3,
@@ -54,10 +54,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My head feels all weird... Oh no! And my hair's such a mess, too!",
 			painting = {
 				alpha = 0.3,
@@ -72,10 +72,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I feel as though I had a nightmare...",
 			painting = {
 				alpha = 0.3,
@@ -122,10 +122,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*pant*... *pant*... Yeah! Man, I really sang my heart out there...",
 			painting = {
 				alpha = 0.3,
@@ -140,10 +140,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Er, I mean! Augur of Destiny, now you have witnessed my might – the might of a REBEL!",
 			painting = {
 				alpha = 0.3,
@@ -158,10 +158,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is that the Commander's voice I hear? Where are you, Commander? Are you spying on us from your office?",
 			painting = {
 				alpha = 0.3,
@@ -176,10 +176,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey, back off, little lady. The only person the Commander's watching is me, anyway. Right, Commander?",
 			painting = {
 				alpha = 0.3,
@@ -191,8 +191,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			say = "U-31 flips the camera around and covers the screen with her ear-to-ear grin. Immediately, all the little shipgirls gather around and wave to me. Well, all except for one...",
@@ -205,10 +205,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My hair is super messy! I'm not letting the Commander see me like this!",
 			painting = {
 				alpha = 0.3,
@@ -255,10 +255,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, hello. I didn't know you were here, Enterprise.",
 			painting = {
 				alpha = 0.3,
@@ -305,10 +305,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Roger-roger.",
 			painting = {
 				alpha = 0.3,
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			say = "U-31 walks up to the door and tries to open it, but it won't budge no matter what she tries – strange, as it opened easily on the way in.",
@@ -334,10 +334,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's... weird. I can't get the door open.",
 			painting = {
 				alpha = 0.3,
@@ -371,10 +371,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Looks like you'll have to blow your way out after all. Take aim at the speakers and let 'er rip!",
 			painting = {
 				alpha = 0.3,
@@ -427,10 +427,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She's right... Firing your cannons might blow up the whole classroom.",
 			painting = {
 				alpha = 0.3,
@@ -445,10 +445,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My throat is dry as a bone, so please don't make me sing again.",
 			painting = {
 				alpha = 0.3,
@@ -460,8 +460,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -473,10 +473,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I've got it! Let's all team up and form a band!",
 			painting = {
 				alpha = 0.3,
@@ -491,10 +491,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101266,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A band? Sounds... fun.",
 			painting = {
 				alpha = 0.3,
@@ -509,10 +509,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sure, but Friedrich is the only one here who knows music.",
 			painting = {
 				alpha = 0.3,
@@ -527,10 +527,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And even then, she's more about conducting it than playing it...",
 			painting = {
 				alpha = 0.3,
@@ -545,10 +545,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I could teach you basic music theory, but I don't think we have time for that.",
 			painting = {
 				alpha = 0.3,
@@ -592,12 +592,12 @@ return {
 			}
 		},
 		{
-			actor = 102210,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yippee! It's time for music! I call dibs on the drums!",
 			painting = {
 				alpha = 0.3,
@@ -612,10 +612,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What kind of song should we play, though?",
 			painting = {
 				alpha = 0.3,
@@ -630,10 +630,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Simple. A song befitting a rebel such as I – a heavy metal song!",
 			painting = {
 				alpha = 0.3,
@@ -648,10 +648,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Pass. That stuff makes my ears hurt.",
 			painting = {
 				alpha = 0.3,
@@ -663,8 +663,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -673,12 +673,12 @@ return {
 			}
 		},
 		{
-			actor = 101266,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101266,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heavy metal... exhausting. Pick something else.",
 			painting = {
 				alpha = 0.3,
@@ -690,8 +690,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			say = "Unable to reach any kind of consensus, the girls turned to the camera and asked us for advice.",
@@ -704,10 +704,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You should play whatever kind of song you want. Metal, a nursery rhyme, folk, pop, whatever.",
 			painting = {
 				alpha = 0.3,
@@ -722,10 +722,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What matters is that you have fun. Remember: it just has to disrupt the melody!",
 			painting = {
 				alpha = 0.3,
@@ -749,8 +749,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "PA System",
+			side = 2,
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -764,10 +764,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey, did you hear that voice? I think someone's monitoring us!",
 			painting = {
 				alpha = 0.3,
@@ -808,10 +808,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What the...? Whuah?! Where'd all these things come from?!",
 			painting = {
 				alpha = 0.3,
@@ -823,8 +823,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -833,8 +833,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Meowfficer Bust of Hobbies",
+			side = 2,
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -845,8 +845,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "youeryuan_boss04",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -865,8 +865,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Meowfficer Bust of Hobbies",
+			side = 2,
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -877,8 +877,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "youeryuan_boss04",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -895,9 +895,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -914,9 +914,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -933,9 +933,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -952,9 +952,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -973,8 +973,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Meowfficer Bust of Hobbies",
+			side = 2,
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -985,8 +985,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "youeryuan_boss04",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1003,9 +1003,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1022,9 +1022,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1041,9 +1041,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1060,9 +1060,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1079,9 +1079,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1098,9 +1098,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1117,9 +1117,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1136,9 +1136,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1155,9 +1155,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1174,9 +1174,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1236,10 +1236,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Y-yes, nya?",
 			painting = {
 				alpha = 0.3,
@@ -1289,8 +1289,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Meowfficer Bust of Hobbies",
+			side = 2,
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -1312,10 +1312,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now they're... waving instruments around.",
 			painting = {
 				alpha = 0.3,
@@ -1327,12 +1327,12 @@ return {
 			}
 		},
 		{
-			actor = 403120,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403120,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I think they want to challenge us to a play-off.",
 			painting = {
 				alpha = 0.3,
@@ -1347,10 +1347,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh yeah? The Twinkling Little Stars are gonna rock their world!",
 			painting = {
 				alpha = 0.3,
@@ -1362,8 +1362,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1375,10 +1375,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Together, now! Let us play!",
 			painting = {
 				alpha = 0.3,

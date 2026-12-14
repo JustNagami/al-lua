@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_500",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Layer One of Aberrinth - Ancient Ruins",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,10 +52,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Commander managed to get us out of that jam, but then, something even more unexpected happened...",
 			typewriter = {
 				speed = 0.05,
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "Le Hardi points at a strikingly elaborate golden arrow stuck in the ground.",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "On closer inspection, it's carved with intricate animal-like patterns.",
@@ -127,9 +127,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(If the arrow is connected to my backstory, then maybe I'm the one who has to do something with it?)",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll leave it to you, Masséna.",
 			typewriter = {
 				speed = 0.05,
@@ -208,11 +208,11 @@ return {
 		{
 			portrait = "story_tablet",
 			side = 2,
-			bgName = "star_level_bg_500",
-			actorName = "Codex Magicus",
-			optionFlag = 1,
-			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			optionFlag = 1,
+			bgName = "star_level_bg_500",
+			hideRecordIco = true,
+			actorName = "Codex Magicus",
 			hidePaintObj = true,
 			say = "Item Obtained: Elder Elf's Arrow x1.",
 			typewriter = {
@@ -220,17 +220,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -256,10 +256,10 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_500",
-			actorName = "Codex Magicus",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
-			nameColor = "#A9F548FF",
+			actorName = "Codex Magicus",
 			hidePaintObj = true,
 			say = "Item: Elder Elf's Arrow. Crafted by an ancient elven artisan, it possesses the power to destroy all beings of darkness.",
 			typewriter = {
@@ -271,10 +271,10 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_500",
-			actorName = "Codex Magicus",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
-			nameColor = "#A9F548FF",
+			actorName = "Codex Magicus",
 			hidePaintObj = true,
 			say = "It lies dormant for now, but it can be awakened by the following incantation: \"Wounds healed by ancient slumber, ultimate disaster held at bay.\"",
 			typewriter = {
@@ -286,10 +286,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Wounds healed by ancient slumber, ultimate disaster held at bay.\"",
 			typewriter = {
 				speed = 0.05,
@@ -299,11 +299,11 @@ return {
 		{
 			portrait = "story_tablet",
 			side = 2,
-			bgName = "star_level_bg_500",
-			actorName = "Codex Magicus",
-			optionFlag = 2,
-			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			optionFlag = 2,
+			bgName = "star_level_bg_500",
+			hideRecordIco = true,
+			actorName = "Codex Magicus",
 			hidePaintObj = true,
 			say = "Item Obtained: Elder Elf's Arrow x1.",
 			typewriter = {
@@ -311,17 +311,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -332,10 +332,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(Having a strategy guide sure is convenient.)",
 			typewriter = {
 				speed = 0.05,

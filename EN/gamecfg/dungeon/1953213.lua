@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-75,
 				20,
@@ -230,17 +230,17 @@ return {
 							buffList = {},
 							phase = {
 								{
-									index = 0,
 									switchType = 1,
 									switchTo = 1,
+									index = 0,
 									switchParam = 1.5,
 									addWeapon = {}
 								},
 								{
-									switchType = 1,
+									switchParam = 4,
 									switchTo = 2,
 									index = 1,
-									switchParam = 4,
+									switchType = 1,
 									setAI = 70278,
 									addWeapon = {
 										3303201,
@@ -248,9 +248,9 @@ return {
 									}
 								},
 								{
-									index = 2,
-									switchParam = 1,
 									switchTo = 3,
+									switchParam = 1,
+									index = 2,
 									switchType = 1,
 									addBuff = {
 										201480
@@ -261,9 +261,9 @@ return {
 									}
 								},
 								{
-									index = 3,
 									switchType = 1,
 									switchTo = 4,
+									index = 3,
 									switchParam = 4,
 									addWeapon = {
 										3303203,
@@ -271,10 +271,10 @@ return {
 									}
 								},
 								{
-									switchParam = 0.5,
-									switchTo = 5,
-									index = 4,
 									switchType = 1,
+									switchTo = 5,
+									switchParam = 0.5,
+									index = 4,
 									setAI = 75016,
 									removeBuff = {
 										201480
@@ -285,36 +285,36 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 6,
+									index = 5,
 									switchParam = 0.5,
 									addBuff = {
 										201481
 									}
 								},
 								{
-									index = 6,
 									switchType = 1,
 									switchTo = 7,
+									index = 6,
 									switchParam = 2,
 									addWeapon = {
 										3303205
 									}
 								},
 								{
-									index = 7,
 									switchType = 1,
 									switchTo = 8,
+									index = 7,
 									switchParam = 5.5,
 									addWeapon = {
 										3303206
 									}
 								},
 								{
-									index = 8,
-									switchParam = 1,
 									switchTo = 9,
+									switchParam = 1,
+									index = 8,
 									switchType = 1,
 									removeBuff = {
 										201481
@@ -325,9 +325,9 @@ return {
 									}
 								},
 								{
-									index = 9,
 									switchType = 1,
 									switchTo = 10,
+									index = 9,
 									switchParam = 5,
 									addWeapon = {
 										3303207,
@@ -335,9 +335,9 @@ return {
 									}
 								},
 								{
-									index = 10,
 									switchType = 1,
 									switchTo = 11,
+									index = 10,
 									switchParam = 0.5,
 									removeWeapon = {
 										3303207,
@@ -345,9 +345,9 @@ return {
 									}
 								},
 								{
-									index = 11,
 									switchParam = 3,
 									switchTo = 12,
+									index = 11,
 									switchType = 1,
 									addBuff = {
 										201480
@@ -358,18 +358,18 @@ return {
 									}
 								},
 								{
-									index = 12,
 									switchType = 1,
 									switchTo = 13,
+									index = 12,
 									switchParam = 8,
 									addWeapon = {
 										3303211
 									}
 								},
 								{
-									index = 13,
-									switchParam = 1,
 									switchTo = 1,
+									switchParam = 1,
+									index = 13,
 									switchType = 1,
 									removeBuff = {
 										201480

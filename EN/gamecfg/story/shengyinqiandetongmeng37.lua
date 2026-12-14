@@ -7,13 +7,13 @@ return {
 	},
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-richang-light",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -35,19 +35,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_493",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_493",
 			say = "A single salvage vessel drifted atop muted waves.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -100,11 +100,11 @@ return {
 			}
 		},
 		{
-			actor = 401140,
 			side = 2,
 			bgName = "star_level_bg_493",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 401140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I knew we shouldn't have taken this job...",
@@ -144,11 +144,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_493",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "She even promised to have the Royal Artisans' Guild handle my castle's repairs!",
@@ -158,11 +158,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_493",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Plus, she gave me this incredible divine salvage vessel to use as a base, free of charge!",

@@ -9,8 +9,8 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_581",
 			dir = 1,
+			bgName = "star_level_bg_581",
 			bgm = "theme-fushun-adventure",
 			actor = 206080,
 			nameColor = "#A9F548FF",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -42,10 +42,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Auroras. What soft things. I bet they taste amazing!",
 			typewriter = {
 				speed = 0.05,
@@ -56,10 +56,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You think they'd... taste good?",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahaha. You and Perseus would make great friends.",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Excuse me, Commander... I've had a protection spell deployed this whole time, and I'm running quite low on mana.",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Could we please stop and rest for a while?",
 			typewriter = {
 				speed = 0.05,
@@ -151,10 +151,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There are a few, but it says the closest one has been overtaken by monsters.",
 			typewriter = {
 				speed = 0.05,
@@ -165,10 +165,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Follow me, then. I just have a hunch that there's a shelter somewhere nearby.",
 			typewriter = {
 				speed = 0.05,
@@ -192,11 +192,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Attention: There are no known shelters nearby. Continue forward as planned.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Attention: There are no known shelters nearby. Continue forward as planned.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -219,10 +219,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah! Trust me! My gut has never been wrong before!",
 			typewriter = {
 				speed = 0.05,
@@ -246,10 +246,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's plenty. Leave it to me!",
 			typewriter = {
 				speed = 0.05,
@@ -257,27 +257,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_583",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_583",
 			say = "30 minutes later, she actually manages to find a cave to shelter us from the blizzards.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -327,10 +327,10 @@ return {
 			portrait = 101161,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
+			actorName = "Benson",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Benson",
+			hidePaintObj = true,
 			say = "Help! Heeelp!",
 			typewriter = {
 				speed = 0.05,
@@ -341,10 +341,10 @@ return {
 			portrait = 101271,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
+			actorName = "Bailey",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Bailey",
+			hidePaintObj = true,
 			say = "Somebody help uuus!",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, someone's crying for help!",
 			typewriter = {
 				speed = 0.05,
@@ -369,10 +369,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There're loads of intelligent monsters in the Land of Auroras. For all we know, their cries for help could be a trap.",
 			typewriter = {
 				speed = 0.05,
@@ -383,10 +383,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I don't think it is. It might even be an opportunity for us.",
 			typewriter = {
 				speed = 0.05,
@@ -397,10 +397,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's go check it out, Commander!",
 			typewriter = {
 				speed = 0.05,

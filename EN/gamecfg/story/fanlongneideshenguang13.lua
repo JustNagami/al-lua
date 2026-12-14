@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
+			bgm = "battle-shenguang-freely",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "In pursuit of the enemy saboteur, Marco Polo and the gang searched for clues near the city square.",
-			bgm = "battle-shenguang-freely",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -141,11 +141,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Question. The scent stops right as you get to this square, right? Not in front of a particular building?",
@@ -170,8 +170,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -210,8 +210,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "Marco Polo walked back the way they had come, past the site where the scent had suddenly cut off.",
@@ -276,11 +276,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Check again for me, da Vinci. Is the scent still here?",
@@ -364,11 +364,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Look around you. Do you sense anything unusual?",
@@ -438,11 +438,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Oh? Tell me more.",
@@ -482,8 +482,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "Raffaello pointed in various different directions throughout her explanation.",
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "Naturally, everyone else was confused.",
@@ -519,11 +519,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ahem... If you can see the incongruities, then that makes this easier.",
@@ -533,8 +533,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "After a moment of silence, Marco Polo suddenly seemed confident.",
@@ -579,11 +579,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Can you point out all of the incongruities around us, Raffaello?",
@@ -608,11 +608,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You can't just point. Mark every single one of them for me.",
@@ -698,27 +698,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_cg_4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_cg_4",
 			say = "In the sunlight, Carducci stretched out her arm. The sun and breeze gathered in her palm.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -726,8 +726,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_4",
 			hidePaintObj = true,
 			say = "Next to her, Raffaello swiftly yet diligently sketched her renditions of the city.",
@@ -737,8 +737,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_4",
 			hidePaintObj = true,
 			say = "The wind blew each sketch into Carducci's waiting hand, and one by one, they pieced together a detailed picture of the district.",
@@ -748,11 +748,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
+			factiontag = "Republic of Florence",
 			side = 2,
 			bgName = "bg_shenguang_cg_5",
-			factiontag = "Republic of Florence",
 			hidePainting = true,
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Phew... My comparisons are going well.",
@@ -761,17 +761,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -779,11 +779,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "Republic of Florence",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "Republic of Florence",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I wouldn't have noticed so many if not for Raffaello's photographic memory.",
@@ -809,11 +809,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "Republic of Florence",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "Republic of Florence",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Your Grace, this is but one miracle wrought by the power of my faith.",
@@ -839,11 +839,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "Republic of Florence",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "Republic of Florence",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Normally, I just use it to correct imprecise language in paperwork...",
@@ -869,11 +869,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "Republic of Florence",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "Republic of Florence",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yes, yes, brain power. Let's call it that.",
@@ -883,11 +883,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "Republic of Florence",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "Republic of Florence",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Now get to work. Don't you want to break this illusion?",
@@ -914,11 +914,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "Republic of Florence",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "Republic of Florence",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "What did you just say?",
@@ -944,27 +944,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_cg_6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_cg_6",
 			say = "After a while, Raffaello had finished her work. The final page floated on the wind to Carducci.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -972,8 +972,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_6",
 			hidePaintObj = true,
 			say = "With a flash of light, a detailed restoration of the city was complete.",
@@ -999,11 +999,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "Republic of Florence",
+			side = 2,
 			bgName = "bg_shenguang_cg_6",
+			factiontag = "Republic of Florence",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "My comparison is complete, too. I marked every single difference down.",
@@ -1013,11 +1013,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "Republic of Florence",
+			side = 2,
 			bgName = "bg_shenguang_cg_6",
+			factiontag = "Republic of Florence",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Your Grace, what do we do next?",
@@ -1059,9 +1059,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Marco Polo put her hands together and mentally recited a certain name.",
 			typewriter = {
@@ -1069,17 +1069,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1093,10 +1093,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "The veil of illusion had been shattered, and the gang was back in reality.",
 			effects = {
 				{
@@ -1110,8 +1110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "Not far away, they saw an unexpected figure.",
@@ -1246,10 +1246,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "After that declaration, Bartolomeo Colleoni left an official written document and disappeared into a sudden puff of smoke.",
 			effects = {
 				{
@@ -1364,11 +1364,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "They sent people here just to declare war on me? For what purpose?",
@@ -1587,11 +1587,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Well, if what she says is to be believed, then it doesn't sound like Milan is such a steadfast ally after all.",
@@ -1732,11 +1732,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I'm in charge here. I call the shots!",
@@ -1761,11 +1761,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I'll figure out the strategy as we go. For now... Let's set sail at once!",

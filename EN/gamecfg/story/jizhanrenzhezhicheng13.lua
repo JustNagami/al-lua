@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_551",
-			say = "The curtain of night falls, and a concert is about to wrap up.",
 			bgm = "sk-az-pv2",
+			say = "The curtain of night falls, and a concert is about to wrap up.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_551",
 			say = "According to Shimakaze, our new ally has already entered the castle premises, and it's the performer up on the stage.",
 			typewriter = {
@@ -73,11 +73,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "Bathed in the pure light of the solitary moon, Brennus wears a light purple Sakuran outfit. Her hair that flows down to her waist is adorned with an elaborate hairpin.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -87,11 +87,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "Upon noticing me, she halts her hands in the midst of putting away her instrument, then looks at me directly, and extends an invitation with her gaze.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -101,11 +101,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "Then, it's just me and her standing on the stage where her performance concluded.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -128,11 +128,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_551",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 803022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It was amazing.",
 			typewriter = {
 				speed = 0.05,
@@ -143,11 +143,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_551",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 803022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Although... Somehow, I feel like you're not demonstrating your full ability.",
 			typewriter = {
 				speed = 0.05,
@@ -184,11 +184,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "Her slender fingers gently pluck the strings, leisurely producing a romantic melody.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -198,11 +198,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "I feel drawn to the sound, as though I'm falling into a hazy illusory world woven by her song.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -212,11 +212,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "The lights and shadows of the stage dissolve, and by the time I realize it, she and I are standing in the middle of a boundless lake.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -265,11 +265,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "As she leans closer to me, I pick up on a faint, familiar fragrance.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -279,11 +279,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "Her music still rings in my ears, expressing her hard-to-pin feelings. The shadows we cast under the moonlight overlap, eventually merging completely into one...",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,11 +357,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "The final note ceases, and the silver moon and the lake both gently fade away.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -371,11 +371,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "The only thing that remains is the air between us – so dense that we can sense each other's heartbeats through it.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -385,11 +385,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_551",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 803022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "What was that illusion?",
 			typewriter = {
 				speed = 0.05,

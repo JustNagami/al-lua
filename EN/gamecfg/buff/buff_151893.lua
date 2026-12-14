@@ -104,12 +104,12 @@ return {
 	desc_get = "",
 	name = "幽灵",
 	init_effect = "",
+	id = 151893,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 4,
-	id = 151893,
+	color = "red",
 	icon = 151890,
 	last_effect = ""
 }

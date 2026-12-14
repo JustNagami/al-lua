@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_169",
+			bgm = "story-richang-6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "While the girls play, almost every Meowfficer in the staff room turns back into busts.",
-			bgm = "story-richang-6",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "But a few of them continue to hold their signs up.",
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Meowfficer Bust of Studying",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -68,8 +68,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "youeryuan_boss05",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -86,9 +86,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -105,9 +105,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -124,9 +124,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -143,9 +143,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -162,9 +162,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -181,9 +181,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -200,9 +200,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -219,9 +219,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -238,9 +238,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -257,9 +257,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -281,10 +281,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ugh, these things are so annoying. Are they mad, or what?",
 			painting = {
 				alpha = 0.3,
@@ -299,10 +299,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh? They STILL want us to answer questions?",
 			painting = {
 				alpha = 0.3,
@@ -314,8 +314,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -327,10 +327,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404061,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "All work makes one a dull shipgirl, yes, but that doesn't mean we can be all play either.",
 			painting = {
 				alpha = 0.3,
@@ -345,10 +345,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205074,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But if we keep answering questions, the Meowfficers will multiply again. That'll put all of our work playing to waste.",
 			painting = {
 				alpha = 0.3,
@@ -363,10 +363,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "How about a more simple method? Every problem until now, the Meowfficers hid or kept you away from them.",
 			painting = {
 				alpha = 0.3,
@@ -400,10 +400,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Melee combat with special gear oughta keep the damages to the facility to a minimum.",
 			painting = {
 				alpha = 0.3,
@@ -418,10 +418,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Enty, are you serious about this? Those Meowfficers are kinda cute, so...",
 			painting = {
 				alpha = 0.3,
@@ -455,10 +455,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We need to prioritize rescuing the girls who are still trapped. Commander, it's time for swift decision-making.",
 			painting = {
 				alpha = 0.3,
@@ -470,10 +470,10 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Communication",
+			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hmm...",
@@ -512,12 +512,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Communication",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Alvitr, Duke of York. Are there any clues relating to innocence and fun in the admin building?",
 			typewriter = {
@@ -545,8 +545,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -667,12 +667,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Communication",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I know what we have to do. The Twinkling Little Stars can't have all the fun. The teachers have to have fun, too.",
 			typewriter = {
@@ -700,12 +700,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "Communication",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Of course. This is a world for EVERYONE to have fun in, so everyone has to join in.",
 			typewriter = {
@@ -714,8 +714,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -726,8 +726,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "PA System",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -738,8 +738,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Meowfficer Bust of Studying",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",

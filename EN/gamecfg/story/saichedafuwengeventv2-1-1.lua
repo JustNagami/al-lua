@@ -1,6 +1,6 @@
 return {
-	dialogbox = 3,
 	mode = 2,
+	dialogbox = 3,
 	once = true,
 	id = "SAICHEDAFUWENGEVENTV2-1-1",
 	skipTip = false,

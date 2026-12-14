@@ -1,9 +1,9 @@
 local var_0_0 = class("BossRushChapterRemasterHelper")
 local var_0_1 = {
-	EX = 1,
+	SP = 2,
 	SIA = 4,
 	SEA = 3,
-	SP = 2
+	EX = 1
 }
 
 function var_0_0.GetExOrSp4Filter(arg_1_0)

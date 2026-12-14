@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "theme-amahara-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,19 +27,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_wuaihuilang_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_wuaihuilang_cg2",
 			say = "I've once again arrived at the dream world where the sky and sea are inverted.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "This time, the blue-haired girl looks directly at me.",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -343,8 +343,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -357,8 +357,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "Her eyes turn vacant. I can tell that she's trying her hardest not to turn her face skyward again.",
@@ -368,8 +368,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -382,8 +382,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -396,8 +396,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -424,8 +424,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Merkuriy",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
@@ -443,8 +443,8 @@ return {
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "Stellapolis",
 			dir = 1,
-			actorName = "Merkuriy",
 			nameColor = "#FEF15E",
+			actorName = "Merkuriy",
 			hidePaintObj = true,
 			say = "Seek not the answers of days gone by... in the reflections of the stars.",
 			typewriter = {
@@ -453,8 +453,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "With that, she falls silent and gazes up at the ocean suspended above us.",
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "She does not respond. Once again, I hear the trembling rise from the depths of the sky beneath my feet.",
@@ -532,22 +532,22 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			bgName = "star_level_bg_594",
+			mode = 1,
+			asideType = 4,
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -582,27 +582,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_594",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_594",
 			say = "The world disintegrates again.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -610,8 +610,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_594",
 			hidePaintObj = true,
 			say = "The long serpent drifting through the void devours Merkuriy again and then lunges at me.",
@@ -659,13 +659,13 @@ return {
 			}
 		},
 		{
-			actor = 900563,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "???",
 			side = 2,
+			bgName = "star_level_bg_594",
+			dir = 1,
+			actor = 900563,
+			actorName = "???",
+			hidePaintObj = true,
 			say = "Commander... Are you delicious?",
 			typewriter = {
 				speed = 0.05,
@@ -673,8 +673,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_594",
 			hidePaintObj = true,
 			say = "Her maw shuts, turning the world into nothingness again.",

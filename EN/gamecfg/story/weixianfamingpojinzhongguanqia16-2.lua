@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "tl-story-richang-6",
 			side = 2,
 			bgName = "bg_tolove_2",
+			soundeffect = "event:/battle/boom2",
+			bgm = "tl-story-richang-6",
 			nameColor = "#A9F548FF",
 			say = "KABOOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lala, Final Spark",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#FF9B93",
 			say = "YOU... DARE...",
@@ -83,8 +83,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_boss01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -128,9 +128,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
+			side = 2,
 			say = "While the party was stunned by this revelation, the Lala doppelganger burst into ominous red light.",
 			typewriter = {
 				speed = 0.05,
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "The blinding light became an enormous fireball, engulfing everything alongside a world-shaking shockwave.",
 			typewriter = {
@@ -178,28 +178,28 @@ return {
 			}
 		},
 		{
-			actor = 205010,
-			side = 2,
 			bgName = "bg_tolove_2",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
+			actor = 205010,
+			nameColor = "#A9F548FF",
 			say = "Ugh... Status report, everyone?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lala, Final Spark",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#FF9B93",
 			say = ".........",
@@ -257,8 +257,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_boss01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "The same doppelganger who'd just detonated mere moments ago appeared before them once more.",
 			typewriter = {
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Questy MacGuffin",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#A9F548FF",
 			say = "WARNING! WARNING! ACTIVATING FINAL DEFENSE SYSTEM!",
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Questy MacGuffin",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#A9F548FF",
 			say = "ENTERING FINAL CHALLENGE LEVEL!",
@@ -334,8 +334,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "A big red countdown appeared on Questy MacGuffin's display.",
 			typewriter = {
@@ -344,8 +344,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Questy MacGuffin",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#A9F548FF",
 			say = "\"TEN, NINE, EIGHT...\"",
@@ -481,11 +481,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_tolove_2",
-			nameColor = "#A9F548FF",
 			dir = 1,
+			actor = 205010,
+			nameColor = "#A9F548FF",
 			say = "Royal Navy, attack!",
 			typewriter = {
 				speed = 0.05,

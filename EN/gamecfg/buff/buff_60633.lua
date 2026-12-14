@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 60630,
 	picture = "",
 	desc = "更换舰载机",
 	stack = 1,
-	id = 60630,
+	color = "yellow",
 	icon = 60610,
 	last_effect = "",
 	effect_list = {

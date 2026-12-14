@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152426,
 	time = 6,
-	color = "red",
 	picture = "",
 	desc = "敌人身上debuff",
 	stack = 1,
-	id = 152426,
+	color = "red",
 	icon = 152420,
 	last_effect = "",
 	effect_list = {
@@ -18,8 +18,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = -800
+				number = -800,
+				attr = "antiAirPower"
 			}
 		},
 		{

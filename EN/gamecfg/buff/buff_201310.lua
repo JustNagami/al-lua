@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025信标BOSS 大黄蜂meta 机制",
 	init_effect = "",
+	name = "2025信标BOSS 大黄蜂meta 机制",
+	time = 0,
 	stack = 10,
 	id = 201310,
 	picture = "",
@@ -15,8 +15,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRateExtra",
-				number = 0.06
+				number = 0.06,
+				attr = "dodgeRateExtra"
 			}
 		},
 		{

@@ -4,16 +4,16 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
 			spacing = 30,
-			asideType = 4,
-			rectAlpha = 0,
 			blackBg = true,
 			bgm = "story-date-light",
+			mode = 1,
+			asideType = 4,
+			rectAlpha = 0,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -33,9 +33,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_490",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_490",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -71,12 +71,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_4",
+			bgm = "story-weimu-link",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Today, a mysterious woman I've encountered before arrived. In my memories, she was always shrouded in black mist, and I could hear her voice, but never see her.",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -86,8 +86,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -108,28 +108,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_110",
+			bgm = "story-dailyfuture-upspeed",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "For her meeting spot, Ryouko chose the Anchorage Historical Museum.",
-			bgm = "story-dailyfuture-upspeed",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -153,10 +153,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is this about needing funding for experiments again? Or do you seek some \"special assistance\" beyond the rules?",
 			typewriter = {
 				speed = 0.05,
@@ -164,8 +164,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_110",
 			hidePaintObj = true,
 			say = "Because I've completely forgotten about this prestigious lady, I struggle to respond to this unique opener.",
@@ -178,10 +178,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Miss Ryouko, the Commander is suffering from some after-effects from the latest Mass Syncope...",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It reminds me of Akagi...",
 			typewriter = {
 				speed = 0.05,
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_110",
 			hidePaintObj = true,
 			say = "That's one name I wasn't expecting to hear right now.",
@@ -256,10 +256,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Her case is largely the same as yours. Her memory is a mess, and she has forgotten many things.",
 			typewriter = {
 				speed = 0.05,
@@ -283,10 +283,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Everyone treats this Mass Syncope and the last one as the same, but in reality, this one was far more serious.",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "From looking at the cases we're aware of, the after-symptoms of this one can be divided into six grades based on severity: S, A, B, C, D, and E.",
 			typewriter = {
 				speed = 0.05,
@@ -324,10 +324,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A mild case, in other words – fitting only into the second-lowest grade.",
 			typewriter = {
 				speed = 0.05,
@@ -338,10 +338,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In Akagi's case, her symptoms correspond to a grade of B.",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Someone with an A-grade case has suffered severe psychological trauma, and developed illnesses like mania or schizophrenia overnight. This also includes suicidal thoughts.",
 			typewriter = {
 				speed = 0.05,
@@ -392,10 +392,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Almost all of these people have been admitted to special observation wards.",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sadly, my instincts tend to be right. In fact, the reason I've done so much research into the field of mentality and consciousness is to explore the cause behind instincts.",
 			typewriter = {
 				speed = 0.05,
@@ -472,10 +472,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes.",
 			typewriter = {
 				speed = 0.05,
@@ -486,10 +486,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I've already paid the price for it once before...",
 			typewriter = {
 				speed = 0.05,
@@ -510,28 +510,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_4",
+			bgm = "theme-weimu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ryouko, like everyone else, believed that the world we're in is reality, but also that there are some \"points of suspicion\" that warrant investigation.",
-			bgm = "theme-weimu",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -539,8 +539,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "She was accompanied by two shipgirls – Kasumi META and Jintsuu META.",
@@ -550,8 +550,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "Speaking to them revealed that their attitude toward this world was the same as that of Memphis and Vestal.",
@@ -561,8 +561,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "Over the past few days, I, too, have experienced this world as reality.",
@@ -572,8 +572,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "Interestingly, never before have the members of the Council been as open to talk as they are now.",
@@ -583,8 +583,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "I'm starting to think that these people are right – that this might actually be the \"real\" world.",
@@ -594,8 +594,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "Besides, what reason would they have to lie to me?",
@@ -605,8 +605,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "I just can't understand how Helena achieved this. That's still a question firmly on my mind.",
@@ -616,8 +616,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "Just as others have doubts that they can't let go of.",
@@ -627,8 +627,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "Maybe it's because there are flaws in the data that Helena and the Tower possess. Maybe it's some other reason I can't even think of.",
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "Either way, one thing is for sure...",
@@ -649,8 +649,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "Even if this is the real world, this \"perfect\" future is flawed.",

@@ -95,8 +95,8 @@ function var_0_0.onInitItem(arg_12_0, arg_12_1)
 
 	onButton(arg_12_0, var_12_0.addBtn, function()
 		pg.MsgboxMgr.GetInstance():ShowMsgBox({
-			hideNo = true,
 			yesText = "text_apply",
+			hideNo = true,
 			type = MSGBOX_TYPE_INPUT,
 			placeholder = i18n("friend_request_msg_placeholder"),
 			title = i18n("friend_request_msg_title"),

@@ -15,10 +15,10 @@ pg.base.extraenemy_series_template = {}
 
 ;(function()
 	pg.base.extraenemy_series_template[1] = {
-		damage_resource = 586,
-		pos_x = 0,
-		chapter_name = "SECTOR-1",
 		id = 1,
+		chapter_name = "SECTOR-1",
+		pos_x = 0,
+		damage_resource = 586,
 		chapter_name2 = "Anomalous Area - Sector 1",
 		pre_chapter = {},
 		story_worldboss = {
@@ -89,10 +89,10 @@ pg.base.extraenemy_series_template = {}
 		}
 	}
 	pg.base.extraenemy_series_template[2] = {
-		damage_resource = 586,
-		pos_x = 0,
-		chapter_name = "SECTOR-2",
 		id = 2,
+		chapter_name = "SECTOR-2",
+		pos_x = 0,
+		damage_resource = 586,
 		chapter_name2 = "Anomalous Area - Sector 2",
 		pre_chapter = {
 			1
@@ -169,10 +169,10 @@ pg.base.extraenemy_series_template = {}
 		}
 	}
 	pg.base.extraenemy_series_template[3] = {
-		damage_resource = 586,
-		pos_x = 0,
-		chapter_name = "SECTOR-3",
 		id = 3,
+		chapter_name = "SECTOR-3",
+		pos_x = 0,
+		damage_resource = 586,
 		chapter_name2 = "Anomalous Area - Sector 3",
 		pre_chapter = {
 			1
@@ -249,10 +249,10 @@ pg.base.extraenemy_series_template = {}
 		}
 	}
 	pg.base.extraenemy_series_template[4] = {
-		damage_resource = 586,
-		pos_x = 0,
-		chapter_name = "SECTOR-4",
 		id = 4,
+		chapter_name = "SECTOR-4",
+		pos_x = 0,
+		damage_resource = 586,
 		chapter_name2 = "Anomalous Area - Sector 4",
 		pre_chapter = {
 			1
@@ -329,10 +329,10 @@ pg.base.extraenemy_series_template = {}
 		}
 	}
 	pg.base.extraenemy_series_template[5] = {
-		damage_resource = 586,
-		pos_x = 0,
-		chapter_name = "SECTOR-5",
 		id = 5,
+		chapter_name = "SECTOR-5",
+		pos_x = 0,
+		damage_resource = 586,
 		chapter_name2 = "Anomalous Area - Sector 5",
 		pre_chapter = {
 			1
@@ -409,10 +409,10 @@ pg.base.extraenemy_series_template = {}
 		}
 	}
 	pg.base.extraenemy_series_template[6] = {
-		damage_resource = 586,
-		pos_x = 0,
-		chapter_name = "SECTOR-6",
 		id = 6,
+		chapter_name = "SECTOR-6",
+		pos_x = 0,
+		damage_resource = 586,
 		chapter_name2 = "Anomalous Area - Sector 6",
 		pre_chapter = {
 			2,

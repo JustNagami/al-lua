@@ -1,12 +1,12 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DDAILYCONVERSATION34",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION34",
 	placeholder = {
 		"dorm3d"
 	},
@@ -14,15 +14,15 @@ return {
 		{
 			actor = 0,
 			side = 0,
-			say = "Do you want to go outside?",
-			hidePaintObj = true
+			hidePaintObj = true,
+			say = "Do you want to go outside?"
 		},
 		{
-			side = 2,
 			actorName = 20220,
+			side = 2,
+			dir = 1,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "I will gladly accompany you, my honourable {dorm3d}! You aren't, um... feeling bored, are you?",
 			typewriter = {
 				speed = 0.05,
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 20220,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			dir = 1,

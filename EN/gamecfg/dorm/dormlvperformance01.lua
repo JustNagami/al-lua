@@ -1,15 +1,15 @@
 return {
 	{
-		type = 9,
 		name = "load",
+		type = 9,
 		params = {
 			wait_timeline = true,
 			name = "Qihe_Jinmenjieshao"
 		}
 	},
 	{
-		type = 10,
 		name = "change",
+		type = 10,
 		params = {
 			scene = "map_siriushostel_01",
 			sceneRoot = "Tianlangxing_DB/SiriusHostel",
@@ -29,11 +29,11 @@ return {
 		}
 	},
 	{
-		type = 10,
 		name = "set",
+		type = 10,
 		params = {
-			back_button_trigger = false,
-			near_trigger = true
+			near_trigger = true,
+			back_button_trigger = false
 		}
 	},
 	{
@@ -49,25 +49,25 @@ return {
 		}
 	},
 	{
-		type = 12,
 		name = "show",
+		type = 12,
 		params = {
 			time = 0
 		}
 	},
 	{
-		type = 10,
-		name = "back"
+		name = "back",
+		type = 10
 	},
 	{
-		type = 9,
 		name = "unload",
+		type = 9,
 		params = {
 			name = "Qihe_Jinmenjieshao"
 		}
 	},
 	{
-		type = 12,
-		name = "hide"
+		name = "hide",
+		type = 12
 	}
 }

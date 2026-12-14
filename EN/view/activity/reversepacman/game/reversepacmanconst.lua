@@ -51,18 +51,18 @@ var_0_0.ROLE = {
 	MONSTER = "monster"
 }
 var_0_0.BUFF = {
-	BLOCK = 2,
 	GIANT = 3,
+	BLOCK = 2,
 	SPEED = 1
 }
 var_0_0.BUFF_EDU = 4
 var_0_0.STATE = {
 	SETTLEMENT = "settlement",
-	RUNNING = "running",
+	EXIT = "exit",
 	INIT = "init",
 	PREPARE = "prepare",
 	CAPTURE = "capture",
-	EXIT = "exit"
+	RUNNING = "running"
 }
 var_0_0.EVENT = {
 	CAST = "cast",
@@ -73,8 +73,8 @@ var_0_0.EVENT = {
 }
 var_0_0.SHIP_PERFORMANCE_TYPE = {
 	FAR = 3,
-	CAPTURE = 2,
-	NEAR = 1
+	NEAR = 1,
+	CAPTURE = 2
 }
 var_0_0.SHIP_PERFORMANCE_RANGE = {
 	[var_0_0.SHIP_PERFORMANCE_TYPE.NEAR] = var_0_0.GRID_SIZE.x * 3,
@@ -108,8 +108,8 @@ var_0_0.ROLE_RADIUS = {
 	[var_0_0.ROLE.MONSTER] = 30
 }
 var_0_0.GRADE = {
-	C = "C",
 	A = "A",
+	C = "C",
 	S = "S",
 	B = "B"
 }

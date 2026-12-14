@@ -13,8 +13,8 @@ return {
 				"onTakeDamage"
 			},
 			arg_list = {
-				number = 0,
-				absorb = 0.2
+				absorb = 0.2,
+				number = 0
 			}
 		}
 	},
@@ -26,8 +26,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					number = 0,
-					absorb = 0.1
+					absorb = 0.1,
+					number = 0
 				}
 			}
 		}
@@ -40,8 +40,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					number = 0,
-					absorb = 0.111
+					absorb = 0.111,
+					number = 0
 				}
 			}
 		}
@@ -54,8 +54,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					number = 0,
-					absorb = 0.122
+					absorb = 0.122,
+					number = 0
 				}
 			}
 		}
@@ -68,8 +68,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					number = 0,
-					absorb = 0.133
+					absorb = 0.133,
+					number = 0
 				}
 			}
 		}
@@ -82,8 +82,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					number = 0,
-					absorb = 0.144
+					absorb = 0.144,
+					number = 0
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					number = 0,
-					absorb = 0.155
+					absorb = 0.155,
+					number = 0
 				}
 			}
 		}
@@ -110,8 +110,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					number = 0,
-					absorb = 0.166
+					absorb = 0.166,
+					number = 0
 				}
 			}
 		}
@@ -124,8 +124,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					number = 0,
-					absorb = 0.177
+					absorb = 0.177,
+					number = 0
 				}
 			}
 		}
@@ -138,8 +138,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					number = 0,
-					absorb = 0.188
+					absorb = 0.188,
+					number = 0
 				}
 			}
 		}
@@ -152,19 +152,19 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					number = 0,
-					absorb = 0.2
+					absorb = 0.2,
+					number = 0
 				}
 			}
 		}
 	},
-	color = "yellow",
 	name = "吸引火力",
 	time = 0,
+	id = 152156,
 	picture = "",
 	desc = "承受勇战不退角色受到的所有伤害",
 	stack = 1,
-	id = 152156,
+	color = "yellow",
 	icon = 152150,
 	last_effect = ""
 }

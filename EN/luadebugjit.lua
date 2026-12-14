@@ -389,8 +389,8 @@ local function var_0_12()
 
 	function var_24_8(arg_30_0, arg_30_1)
 		local var_30_0 = {
-			["true"] = true,
-			["false"] = false
+			["false"] = false,
+			["true"] = true
 		}
 		local var_30_1 = {
 			"true",
@@ -554,12 +554,12 @@ local function var_0_12()
 	local var_24_17 = {
 		["\f"] = "\\f",
 		["\b"] = "\\b",
-		["\\"] = "\\\\",
-		["/"] = "\\/",
-		["\""] = "\\\"",
 		["\n"] = "\\n",
 		["\r"] = "\\r",
-		["\t"] = "\\t"
+		["\t"] = "\\t",
+		["\\"] = "\\\\",
+		["/"] = "\\/",
+		["\""] = "\\\""
 	}
 
 	function var_24_5.encodeString(arg_36_0)
@@ -613,16 +613,16 @@ local var_0_15
 local var_0_16 = var_0_12()
 local var_0_17 = {
 	StepIn = false,
-	Run = true,
+	isHook = true,
 	runLineCount = 0,
+	isDebugPrint = true,
+	hookType = "lrc",
+	StepOut = false,
+	Run = true,
+	DebugLuaFie = "",
 	StepNext = false,
 	isProntToConsole = 1,
 	version = "1.0.7",
-	isHook = true,
-	DebugLuaFie = "",
-	isDebugPrint = true,
-	StepOut = false,
-	hookType = "lrc",
 	fileMaps = {},
 	breakInfos = {},
 	pathCachePaths = {},
@@ -641,22 +641,22 @@ end
 
 var_0_17.event = {
 	C2S_StepOutResponse = 13,
+	S2C_StepOutRequest = 12,
+	C2S_StepInResponse = 11,
 	C2S_NextResponseOver = 9,
-	S2C_SetBreakPoints = 1,
-	C2S_NextResponse = 8,
 	S2C_ReqVar = 5,
 	C2S_DebugXpCall = 20,
 	C2S_LuaPrint = 14,
-	C2S_ReqVar = 6,
-	C2S_LoadLuaScript = 18,
+	S2C_SetBreakPoints = 1,
+	C2S_NextResponse = 8,
 	S2C_DebugClose = 21,
-	S2C_LoadLuaScript = 16,
+	C2S_ReqVar = 6,
 	S2C_NextRequest = 7,
-	C2S_HITBreakPoint = 4,
+	C2S_LoadLuaScript = 18,
 	C2S_SetBreakPoints = 2,
-	S2C_StepOutRequest = 12,
+	S2C_LoadLuaScript = 16,
 	S2C_StepInRequest = 10,
-	C2S_StepInResponse = 11,
+	C2S_HITBreakPoint = 4,
 	S2C_RUN = 3,
 	C2S_SetSocketName = 17
 }

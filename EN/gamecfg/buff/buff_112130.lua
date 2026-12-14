@@ -49,14 +49,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 112130,
 	picture = "",
 	desc = "优米雅三技能+",
 	stack = 1,
-	id = 112130,
+	color = "red",
 	icon = 112110,
 	last_effect = ""
 }

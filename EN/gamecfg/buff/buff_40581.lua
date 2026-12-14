@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 40581,
 	picture = "",
 	desc = "后勤-机动I",
 	stack = 1,
-	id = 40581,
+	color = "yellow",
 	icon = 40580,
 	last_effect = "",
 	effect_list = {

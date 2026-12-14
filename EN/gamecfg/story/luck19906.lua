@@ -1,8 +1,8 @@
 return {
-	id = "LUCK19906",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK19906",
+	fadein = 1.5,
 	scripts = {
 		{
 			actor = 199060,
@@ -23,8 +23,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 199060,
 			dir = 1,
+			actor = 199060,
 			say = "I'm ready to sortie for you any time. Even if I need a nap... I'll do my best to stay awake for you, Commander.",
 			painting = {
 				alpha = 0.3,

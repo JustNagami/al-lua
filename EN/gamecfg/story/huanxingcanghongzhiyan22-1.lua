@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
+			bgm = "theme-nagato-meta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The shipgirls sailed on through Naraka, with Nagato leading the way.",
-			bgm = "theme-nagato-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			say = "Nagato's powers easily dealt with what enemies attacked them along the way. There was no need for her META allies to even step in.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			say = "The enemies were of little concern to her – what really bothered her was the sense of obsession she felt coming out of Naraka from time to time.",
@@ -55,26 +55,26 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "False Amagi",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			nameColor = "#FF9B93",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Amagi must be brought back to life.",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -86,13 +86,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "False Amagi",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "False Amagi",
+			hidePaintObj = true,
 			say = "Why? Because she's better suited to lead our country than anyone else.",
 			typewriter = {
 				speed = 0.05,
@@ -100,13 +100,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "False Amagi",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "False Amagi",
+			hidePaintObj = true,
 			say = "Nobody can stop me. Not even you, not even Amagi herself.",
 			typewriter = {
 				speed = 0.05,
@@ -129,30 +129,30 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "False Amagi",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "False Amagi",
+			hidePaintObj = true,
 			say = "Where there is cause, there is effect, and vice versa.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -160,13 +160,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "False Amagi",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "False Amagi",
+			hidePaintObj = true,
 			say = "The falsehood is the effect, the original is the cause. It's only logical.",
 			typewriter = {
 				speed = 0.05,
@@ -204,30 +204,30 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "False Amagi",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "False Amagi",
+			hidePaintObj = true,
 			say = "I am. I have her likeness, memories, personality, way of thinking, even her mannerisms.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -235,13 +235,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "False Amagi",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "False Amagi",
+			hidePaintObj = true,
 			say = "Amagi is the only thing I am.",
 			typewriter = {
 				speed = 0.05,
@@ -249,13 +249,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "False Amagi",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "False Amagi",
+			hidePaintObj = true,
 			say = "I WOULD never do such a thing in the past. However, you're speaking to my future self.",
 			typewriter = {
 				speed = 0.05,
@@ -263,13 +263,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "False Amagi",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "False Amagi",
+			hidePaintObj = true,
 			say = "Yes... I am Amagi.",
 			typewriter = {
 				speed = 0.05,
@@ -277,13 +277,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "False Amagi",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "False Amagi",
+			hidePaintObj = true,
 			say = "I am Akagi's sister and the one most fit to lead the Sakura Empire.",
 			typewriter = {
 				speed = 0.05,
@@ -306,30 +306,30 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "False Amagi",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "False Amagi",
+			hidePaintObj = true,
 			say = "Our country needs a true leader. Reviving Amagi shall be the first step to achieving that.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -337,13 +337,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "False Amagi",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "False Amagi",
+			hidePaintObj = true,
 			say = "Naraka, heed my call and devour all!",
 			typewriter = {
 				speed = 0.05,
@@ -351,13 +351,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			oldPhoto = true,
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -420,28 +420,28 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "bg_canghongzhiyan_1",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "(Akagi did not create Naraka by her own will. She was simply manipulated by the false amalgamations.)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -452,10 +452,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "(Akagi schemed for so long, only to be manipulated and exploited by the monster spawned by her own obsession.)",
 			typewriter = {
 				speed = 0.05,
@@ -466,10 +466,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "(Then, the monster took advantage of our very minds...)",
 			typewriter = {
 				speed = 0.05,
@@ -480,10 +480,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "(What a terrible turn.)",
 			typewriter = {
 				speed = 0.05,
@@ -491,12 +491,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_1",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -571,10 +571,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "They know there is no running away, so they come right to us instead.",
 			typewriter = {
 				speed = 0.05,
@@ -585,10 +585,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "Soon, the mastermind will appear...",
 			typewriter = {
 				speed = 0.05,

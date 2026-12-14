@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025白凤UR活动 EX 烟雾玉烟雾 满层效果",
 	init_effect = "",
+	name = "2025白凤UR活动 EX 烟雾玉烟雾 满层效果",
+	time = 0,
 	stack = 1,
 	id = 201514,
 	picture = "",
@@ -15,8 +15,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.5
+				number = 0.5,
+				attr = "injureRatio"
 			}
 		},
 		{

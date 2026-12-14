@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_516",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "While I walk through the cabin quarter, I notice a certain door has been left wide open.",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_516",
 			hidePaintObj = true,
 			say = "A pink figure lies on the floor in front of the room.",
@@ -59,10 +59,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_516",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101177,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Zzz... Commander, why are you in my dream...",
 			painting = {
 				alpha = 0.3,
@@ -89,10 +89,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_516",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101177,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Bed... Oh, I just remembered... Come with Laffey...",
 			painting = {
 				alpha = 0.3,
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_516",
 			hidePaintObj = true,
 			say = "Laffey stands up, grabs me by the wrist, and pulls me into her room.",
@@ -118,26 +118,26 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 9600051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander? *yaaawn*... Laffey was gone for so long, I figured she was off trying to get you to join our pajama party...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -145,12 +145,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
+			recallOption = true,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
-			recallOption = true,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -207,10 +207,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 9600051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There's no law that says you can't do that... Isn't that right, Le Malin?",
 			typewriter = {
 				speed = 0.05,
@@ -256,13 +256,13 @@ return {
 			}
 		},
 		{
-			actor = 101310,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 101310,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ugh, you've got it all wrong... You're supposed to ask what's so wrong with sleeping just because it's daytime.",
 			painting = {
 				alpha = 0.3,
@@ -274,8 +274,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_room",
 			hidePaintObj = true,
 			say = "When I'm confronted by the pajama party attendees, I realize that I'M the one with the screwed up work-life balance.",
@@ -300,10 +300,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101177,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Laffey wanted to ask Shinano... to use her power to give everyone sweet dreams...",
 			painting = {
 				alpha = 0.3,
@@ -318,10 +318,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901113,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sigh*... We've just slept so much that it's hard to sleep any more...",
 			painting = {
 				alpha = 0.3,
@@ -333,12 +333,12 @@ return {
 			}
 		},
 		{
-			actor = 101310,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101310,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Phew... That's why I suggested we should have a pillow fight.",
 			painting = {
 				alpha = 0.3,
@@ -363,12 +363,12 @@ return {
 			}
 		},
 		{
-			actor = 901113,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 901113,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But Shinano's so hesitant to join us...",
 			painting = {
 				alpha = 0.3,
@@ -395,10 +395,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I wouldn't say I dislike them... However, this one's constitution poses a problem...",
 			painting = {
 				alpha = 0.3,
@@ -437,10 +437,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you say so... then I shall...",
 			painting = {
 				alpha = 0.3,
@@ -452,27 +452,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_room",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_room",
 			say = "They started pillow fighting, but before long, Laffey decided to lie down, clutching her pillow tight.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -483,10 +483,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101177,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Laffey too tired... Sleepy...",
 			painting = {
 				alpha = 0.3,
@@ -501,10 +501,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901113,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Me, too... But opportunities like this don't come every day. Commander, can you tell us a story?",
 			painting = {
 				alpha = 0.3,
@@ -528,12 +528,12 @@ return {
 			}
 		},
 		{
-			actor = 101310,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101310,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mm, just whatever you can tell engagingly.",
 			painting = {
 				alpha = 0.3,
@@ -570,8 +570,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_room",
 			hidePaintObj = true,
 			say = "I turn around and find that Shinano's already drifted off to dreams. Her soft, fluffy tail has stretched over and wrapped around me.",
@@ -584,10 +584,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Zzz...",
 			painting = {
 				alpha = 0.3,
@@ -599,27 +599,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_room",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_room",
 			say = "By the time I've told them a decidedly average fairy tale, Laffey, Le Malin, Nicholas, and Whydah have all fallen asleep.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -627,8 +627,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_room",
 			hidePaintObj = true,
 			say = "I gently free myself from Shinano's fluffy restraint and put a blanket over the group.",
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_room",
 			hidePaintObj = true,
 			say = "After I've closed the blackout curtains, I quietly leave the cabin, careful not to wake them.",

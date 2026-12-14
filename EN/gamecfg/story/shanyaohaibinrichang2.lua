@@ -9,11 +9,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_539",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
+			bgName = "star_level_bg_539",
 			bgm = "doa-az-story-1",
+			hideRecordIco = true,
 			actor = 10600111,
 			nameColor = "#A9F548FF",
 			say = "One afternoon, Shizuku takes me to a secret cove encircled by rocky reefs.",
@@ -22,9 +22,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -87,11 +87,11 @@ return {
 			}
 		},
 		{
-			actor = 10600111,
-			side = 2,
-			bgName = "star_level_bg_539",
 			spine = true,
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_539",
+			actor = 10600111,
 			nameColor = "#A9F548FF",
 			say = "Oh, and look here! A school of shiny fish just darted under that rock...",
 			typewriter = {
@@ -99,17 +99,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -117,14 +117,14 @@ return {
 			}
 		},
 		{
-			actor = 10600111,
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600111,
 			nameColor = "#A9F548FF",
 			say = "Her eyes sparkle with delight as she points at the gap under a moss-covered stone. In time with the motion, her tail brushes against the water's surface.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -148,10 +148,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Maybe they remember you.",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Stay still. I'll take care of it.",
 			typewriter = {
 				speed = 0.05,
@@ -323,10 +323,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Relax. We have grooming tools back at port. I'll take you there, and you'll be fixed up in no time.",
 			typewriter = {
 				speed = 0.05,
@@ -347,14 +347,14 @@ return {
 			}
 		},
 		{
-			actor = 10600111,
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600111,
 			nameColor = "#A9F548FF",
 			say = "We sit together on a rock warmed by the sunlight. All we can hear is the rhythmic ebb and flow of the tide.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

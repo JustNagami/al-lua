@@ -26,9 +26,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 115146,
 				time = 5,
-				target = "TargetSelf",
-				skill_id = 115146
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -38,8 +38,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 115148,
-				target = "TargetSelf",
-				time = 5
+				time = 5,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -53,14 +53,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 115140,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 115140,
+	color = "yellow",
 	icon = 115140,
 	last_effect = ""
 }

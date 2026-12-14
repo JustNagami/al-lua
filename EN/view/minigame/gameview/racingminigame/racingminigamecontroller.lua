@@ -364,10 +364,10 @@ end
 
 local var_0_4 = {
 	TrafficCone = "roadblocks",
-	Mire = "mire",
+	Bomb = "roadblocks",
 	Roadblock = "roadblocks",
 	SpeedBumps = "speed_bumps",
-	Bomb = "roadblocks",
+	Mire = "mire",
 	MoreTime = "more_time",
 	Invincibility = "invincibility"
 }

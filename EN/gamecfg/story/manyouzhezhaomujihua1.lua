@@ -7,22 +7,22 @@ return {
 	},
 	scripts = {
 		{
-			actor = 312010,
-			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Commander, Commander! You busy, nya? Actually, stop even if you're busy, nya!",
 			bgm = "story-richang-1",
+			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Commander, Commander! You busy, nya? Actually, stop even if you're busy, nya!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -33,10 +33,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I need ya to see my latest masterpiece, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Just as I happen to get a moment to breathe amidst my afternoon work, Akashi comes in bearing a suspicious device.",
@@ -73,10 +73,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No means no. I still have work to do.",
 			typewriter = {
 				speed = 0.05,
@@ -102,10 +102,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What did you bring in here this time?",
 			typewriter = {
 				speed = 0.05,
@@ -142,10 +142,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's no mere game, nya! I've positioned you as the Commander of the Thorn City Counterintelligence Team, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Urged on by curiosity, I accept the device and flip the switch.",
@@ -193,10 +193,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Okay... Link start, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "My brain seems to switch gears all at once as a vivid current of data rushes before me.",
@@ -219,8 +219,8 @@ return {
 			asideType = 1,
 			bgm = "story-wanderingcity-future",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_manyouzhe_cg1",
 			mode = 1,
+			bgName = "bg_manyouzhe_cg1",
 			sequence = {
 				{
 					"",
@@ -263,8 +263,8 @@ return {
 				}
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -272,8 +272,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			say = "As the darkness recedes, all of my senses are bombarded. When I open my eyes again, I'm on the roof of a skyscraper.",
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unryuu",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -296,8 +296,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unryuu",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			say = "I hear a familiar voice, as clear and gentle as rippling water.",
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unryuu",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -346,12 +346,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unryuu",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And your experienced senior, who you ought to address with respect.",
 			typewriter = {
 				speed = 0.05,
@@ -369,8 +369,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unryuu",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -382,9 +382,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_manyouzhe_cg1",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_manyouzhe_cg1",
 			spacing = 30,
 			soundeffect = "event:/ui/didi",
 			rectMargin = {
@@ -413,8 +413,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			say = "A translucent mission interface unfolds in my periphery, displaying a map with markers and a detailed route.",
@@ -424,8 +424,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unryuu",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -450,8 +450,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unryuu",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -463,8 +463,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unryuu",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -489,8 +489,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unryuu",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			say = "She turns around to face the neon abyss sprawling all around us. Gradually, her body turns to water.",
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Unryuu",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -526,8 +526,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"March of the Neversetting Sun\n\n<size=45>3 One Glorious Day</size>",
@@ -17,8 +17,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgmDelay = 2,
 			bgm = "theme-glorious-meta",
@@ -43,27 +43,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "Inside a gorgeous castle, warm sunlight filtered through the window and gently awakened a noble girl.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -98,21 +98,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -143,10 +143,10 @@ return {
 			}
 		},
 		{
-			actor = 900487,
+			factiontag = "Realm of the Neversetting Sun",
 			side = 2,
 			bgName = "star_level_bg_534",
-			factiontag = "Realm of the Neversetting Sun",
+			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "\"To the hallowed name who smiles upon our land like the sun,\"",
@@ -155,17 +155,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -282,21 +282,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -329,8 +329,8 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_600",
 			factiontag = "Realm of the Neversetting Sun",
+			bgName = "star_level_bg_600",
 			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -340,17 +340,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -400,21 +400,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -445,10 +445,10 @@ return {
 			}
 		},
 		{
-			actor = 900487,
+			factiontag = "Realm of the Neversetting Sun",
 			side = 2,
 			bgName = "star_level_bg_599",
-			factiontag = "Realm of the Neversetting Sun",
+			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Goodness... I didn't even realise how much I'd done.",
@@ -457,17 +457,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -531,21 +531,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -578,8 +578,8 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "bg_unnamearea_1",
 			factiontag = "Realm of the Neversetting Sun",
+			bgName = "bg_unnamearea_1",
 			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -589,17 +589,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -649,21 +649,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -696,8 +696,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_600",
 			factiontag = "Realm of the Neversetting Sun",
+			bgName = "star_level_bg_600",
 			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -707,17 +707,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -766,21 +766,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -813,8 +813,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "Realm of the Neversetting Sun",
+			bgName = "star_level_bg_306",
 			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -824,17 +824,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -898,21 +898,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -943,29 +943,29 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			factiontag = "Realm of the Neversetting Sun",
 			side = 2,
 			bgName = "star_level_bg_597",
-			factiontag = "Realm of the Neversetting Sun",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1053,21 +1053,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1100,8 +1100,8 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_600",
 			factiontag = "Realm of the Neversetting Sun",
+			bgName = "star_level_bg_600",
 			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -1111,17 +1111,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1171,21 +1171,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1216,10 +1216,10 @@ return {
 			}
 		},
 		{
-			actor = 900487,
+			factiontag = "Realm of the Neversetting Sun",
 			side = 2,
 			bgName = "bg_story_task",
-			factiontag = "Realm of the Neversetting Sun",
+			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "\"Since you are tongue-tied and so loath to speak, in dumb significants proclaim your thoughts...\"",
@@ -1228,17 +1228,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1327,21 +1327,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1372,27 +1372,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_598",
 			say = "Inside a gorgeous castle, the quiet moonlight lulls a noble girl to sleep.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1400,8 +1400,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "Thus ends another glorious day.",

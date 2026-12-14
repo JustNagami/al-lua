@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "theme-weimu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When Sophia said \"her place,\" she wasn't talking about a hotel room, but rather the Calabrian Pride – the flagship of the Council's 5th Task Force, anchored at the naval station.",
-			bgm = "theme-weimu",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,8 +22,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -31,8 +31,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "I'm shown to a cabin, where I find Helena.",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Although a little anxious, she maintains a comparatively calm demeanor.",
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "After going through a series of bizarre events in succession, she must have adapted to it somewhat.",
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Based on Sophia's findings, \"Helena\" in this world very specifically refers to the one standing before me.",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "The importance of this fact is self-apparent.",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "It means that the creator of this perfect future, Helena META, does not exist in this world.",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Not only is she looking down on us from a higher dimension, but she also has no place in this beautiful future.",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Perhaps that's why she had to drag another version of herself into this.",
@@ -144,27 +144,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_306",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_306",
 			say = "Tomorrow is the day when the unusual weather event will appear over Anchorage. It's also when the Council will enact its plan.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Sophia and I both suspect that this timing holds some kind of significance.",
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Helena META might even have purposefully planned this very event for these various factions to gather.",
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "I can't imagine what reason she'd have for it, but it is a chance to get in direct contact with her.",
@@ -208,10 +208,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900407,
 			actorName = "Sophia",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We should split up. I'll go to Aoste, and you'll go to Anzeel.",
 			typewriter = {
 				speed = 0.05,
@@ -222,10 +222,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900407,
 			actorName = "Sophia",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whatever happens, everyone needs to know the truth... then make a choice.",
 			typewriter = {
 				speed = 0.05,
@@ -233,12 +233,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_580",
+			bgm = "story-weimu-link",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "On my way to Anzeel's holiday house, I run into Enterprise META and Essex META.",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -248,17 +248,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "Apparently, they've been waiting here for quite some time.",
@@ -618,11 +618,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_580",
-			actor = 900406,
 			dir = 1,
+			bgm = "battle-ashes-theme",
+			actor = 900406,
 			nameColor = "#FFC960",
 			say = "Heh... Haha...",
-			bgm = "battle-ashes-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -639,17 +639,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -660,8 +660,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_580",
-			actor = 900406,
 			dir = 1,
+			actor = 900406,
 			nameColor = "#FFC960",
 			say = "Why? Why are you always thinking only about yourself?!",
 			typewriter = {
@@ -701,8 +701,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "Essex META suddenly snaps, and a dark aura starts to emanate from her.",
@@ -715,9 +715,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What the hell?! Is this META corrosion?!",
 			typewriter = {
 				speed = 0.05,
@@ -759,9 +759,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She's what?!",
 			typewriter = {
 				speed = 0.05,
@@ -774,12 +774,12 @@ return {
 			}
 		},
 		{
-			actor = 900072,
 			nameColor = "#FFC960",
-			bgName = "star_level_bg_580",
-			hidePaintObj = true,
-			actorName = "Enterprise META",
 			side = 2,
+			bgName = "star_level_bg_580",
+			actor = 900072,
+			actorName = "Enterprise META",
+			hidePaintObj = true,
 			say = "Whatever! Just calm down!",
 			typewriter = {
 				speed = 0.05,
@@ -792,12 +792,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_580",
+			bgm = "story-weimu-link",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Enterprise activates some sort of machine that causes the surrounding META corrosion to instantly vanish. Essex, meanwhile, falls into a coma.",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -809,17 +809,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -827,8 +827,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "This development was so sudden that both Enterprise and I are left speechless.",
@@ -916,27 +916,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_580",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_580",
 			say = "Enterprise takes Essex with her and leaves.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -944,8 +944,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "Now there's the one who stood by me from start to finish, unfazed by Enterprise's threats – Lexington.",
@@ -955,8 +955,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "I can take Enterprise's questions in stride. However, when it comes to Lexington, who has been given a new lease on life thanks to this world...",
@@ -982,10 +982,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Shh. You don't have to say anything.",
 			typewriter = {
 				speed = 0.05,
@@ -996,10 +996,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll support you no matter what choice you make.",
 			typewriter = {
 				speed = 0.05,
@@ -1010,10 +1010,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's go, shall we? We still have half a mountain to climb.",
 			typewriter = {
 				speed = 0.05,

@@ -1,11 +1,11 @@
 return {
-	color = "red",
+	id = 152294,
 	name = "",
 	time = 0.1,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152294,
+	color = "red",
 	icon = 152290,
 	last_effect = "",
 	effect_list = {

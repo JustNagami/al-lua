@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_613",
-			say = "As I'm strolling around the villa, I notice the light is on in the billiards room.",
 			bgm = "story-villaisland-night",
+			say = "As I'm strolling around the villa, I notice the light is on in the billiards room.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_613",
 			say = "Curious who might be in there, I push the half-open door and go in.",
 			typewriter = {
@@ -45,29 +45,29 @@ return {
 			}
 		},
 		{
-			actor = 307076,
-			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = "login",
+			side = 2,
 			dir = 1,
+			actor = 307076,
 			nameColor = "#A9F548FF",
+			live2d = "login",
 			say = "My Commander~ Did you come here to see me?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -75,14 +75,14 @@ return {
 			}
 		},
 		{
-			actor = 307076,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "In the dim room, Taihou reclines lazily on a pool table, her face showing signs of weariness.",
 			hideRecordIco = true,
+			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "In the dim room, Taihou reclines lazily on a pool table, her face showing signs of weariness.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -133,11 +133,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_613",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 307076,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I just decided to check on the billiards room.",
 			typewriter = {
@@ -146,13 +146,13 @@ return {
 			}
 		},
 		{
-			actor = 307076,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = "mission_complete",
 			dir = 1,
 			optionFlag = 1,
+			actor = 307076,
 			nameColor = "#A9F548FF",
+			live2d = "mission_complete",
 			say = "No, no. I'm certain that you sensed I was here.",
 			typewriter = {
 				speed = 0.05,
@@ -179,11 +179,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_613",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 307076,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I came to see what was going on in here, since the light was on.",
 			typewriter = {
@@ -192,13 +192,13 @@ return {
 			}
 		},
 		{
-			actor = 307076,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = "mission_complete",
 			dir = 1,
 			optionFlag = 2,
+			actor = 307076,
 			nameColor = "#A9F548FF",
+			live2d = "mission_complete",
 			say = "Heheh, of course you would notice the hint I left behind for you!",
 			typewriter = {
 				speed = 0.05,
@@ -221,28 +221,28 @@ return {
 			}
 		},
 		{
-			actor = 307076,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "She holds a pool cue tightly in her arms, her cheeks flushed with an intoxicated glow.",
 			hideRecordIco = true,
+			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "She holds a pool cue tightly in her arms, her cheeks flushed with an intoxicated glow.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 307076,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "When I approach her, the rich aroma of wine quickly explains why.",
 			hideRecordIco = true,
+			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "When I approach her, the rich aroma of wine quickly explains why.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -252,10 +252,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "I've been trying to get better at billiards, but it's just so hard to learn without a teacher...",
 			typewriter = {
 				speed = 0.05,
@@ -266,10 +266,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "And I get awfully bored when I'm all alone...",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_613",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307076,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "If you want to learn, I can teach you.",
 			typewriter = {
@@ -324,10 +324,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "I waited all this time for my Commander to finally come and give me intimate, personal instruction~",
 			typewriter = {
 				speed = 0.05,
@@ -348,14 +348,14 @@ return {
 			}
 		},
 		{
-			actor = 307076,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Her finger hooks around the hem of my shirt, and she throws herself into my arms.",
 			hideRecordIco = true,
+			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "Her finger hooks around the hem of my shirt, and she throws herself into my arms.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -365,10 +365,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "I need sooo much more guidance from you, my Commander♥",
 			typewriter = {
 				speed = 0.05,
@@ -376,14 +376,14 @@ return {
 			}
 		},
 		{
-			actor = 307076,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Our skin touches, and I'm struck by her warmth and softness.",
 			hideRecordIco = true,
+			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "Our skin touches, and I'm struck by her warmth and softness.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -393,10 +393,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = "touch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = "touch",
 			say = "I love your warmth, my Commander...",
 			typewriter = {
 				speed = 0.05,
@@ -419,14 +419,14 @@ return {
 			}
 		},
 		{
-			actor = 307076,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Her body heat still clings to it, and the grip is just a tiny bit moist.",
 			hideRecordIco = true,
+			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "Her body heat still clings to it, and the grip is just a tiny bit moist.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -436,10 +436,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "I hope you like mine, too...",
 			typewriter = {
 				speed = 0.05,
@@ -465,10 +465,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Won't you please \"teach\" me like this, my Commander?♥",
 			typewriter = {
 				speed = 0.05,
@@ -494,10 +494,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = "headtouch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "Please, my Commander~ If you're going to teach me, then you need to show me how it's done.",
 			typewriter = {
 				speed = 0.05,
@@ -505,14 +505,14 @@ return {
 			}
 		},
 		{
-			actor = 307076,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "We lock eyes. She licks her lips ecstatically.",
 			hideRecordIco = true,
+			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "We lock eyes. She licks her lips ecstatically.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -535,10 +535,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_613",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307076,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "How do you thrust your tool? How do you take control...",
 			typewriter = {
 				speed = 0.05,

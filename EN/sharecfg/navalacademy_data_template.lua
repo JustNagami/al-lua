@@ -15,51 +15,51 @@ pg.base.navalacademy_data_template = {}
 
 ;(function()
 	pg.base.navalacademy_data_template[1] = {
-		name = "Lecture Hall",
 		slot = 0,
 		painting = 0,
-		information = "",
+		name = "Lecture Hall",
 		id = 1,
+		information = "",
 		schedule = {}
 	}
 	pg.base.navalacademy_data_template[2] = {
-		name = "Gym",
 		slot = 0,
 		painting = 0,
-		information = "",
+		name = "Gym",
 		id = 2,
+		information = "",
 		schedule = {}
 	}
 	pg.base.navalacademy_data_template[3] = {
-		name = "Merchant ",
 		slot = 0,
 		painting = 0,
-		information = "",
+		name = "Merchant ",
 		id = 3,
+		information = "",
 		schedule = {}
 	}
 	pg.base.navalacademy_data_template[4] = {
-		name = "Canteen",
 		slot = 0,
 		painting = 0,
-		information = "",
+		name = "Canteen",
 		id = 4,
+		information = "",
 		schedule = {}
 	}
 	pg.base.navalacademy_data_template[5] = {
-		name = "Supply Shop",
 		slot = 0,
 		painting = 0,
-		information = "",
+		name = "Supply Shop",
 		id = 5,
+		information = "",
 		schedule = {}
 	}
 	pg.base.navalacademy_data_template[6] = {
-		name = "Tactical Academy",
 		slot = 0,
 		painting = 0,
-		information = "",
+		name = "Tactical Academy",
 		id = 6,
+		information = "",
 		schedule = {}
 	}
 end)()

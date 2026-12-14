@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "2026风帆四期 雾霭回廊",
 	init_effect = "",
+	name = "2026风帆四期 雾霭回廊",
+	time = 3,
 	stack = 1,
 	id = 201924,
 	picture = "",

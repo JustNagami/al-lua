@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
 			side = 2,
-			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_150",
 			bgm = "story-richang-sooth",
+			hideRecordIco = true,
 			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "On one spring afternoon, Evertsen invites me to her room.",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,14 +39,14 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "The door is slightly ajar. I knock a few times, but there's no answer, so I get a little worried and open it.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -145,10 +145,10 @@ return {
 			bgName = "star_level_bg_150",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It's a lot like me and the Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -170,14 +170,14 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "She whips around in surprise.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -306,28 +306,28 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "She speaks in straightforward language, but her breathing is accelerating, and her ears get pinker by the second.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "I do as she says and sit across from her. Then, I hold out my hand.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -338,10 +338,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Evertsen, can you lend me your hands for a while?",
 			typewriter = {
 				speed = 0.05,
@@ -363,28 +363,28 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "Though confused, she offers me both of her hands. Her shyness and nervousness are clear from the way they tremble.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "She probably doesn't realize it herself. Either way, I can't leave her like that.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -395,10 +395,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You're hyperventilating a little.",
 			typewriter = {
 				speed = 0.05,
@@ -410,10 +410,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "About that coevolution you were talking about earlier... Why don't we try putting theory into practice?",
 			typewriter = {
 				speed = 0.05,
@@ -425,10 +425,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Take my hand and breathe. Slowly, deeply... In, out. Good job.",
 			typewriter = {
 				speed = 0.05,
@@ -450,14 +450,14 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "I guide her breathing rhythm to help her calm down.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -468,10 +468,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Feeling better?",
 			typewriter = {
 				speed = 0.05,
@@ -508,9 +508,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_150",
 			hideRecordIco = true,
 			actor = 1101011,
 			nameColor = "#A9F548FF",
@@ -520,17 +520,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -538,14 +538,14 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "Under the soft golden sunlight, Evertsen quietly lets her feelings show.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

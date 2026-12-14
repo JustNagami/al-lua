@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"A Night with the Unhulde\n\n<size=45>5 The Unhulde's Domain</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_557",
+			bgm = "story-richang-10",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The sun sets on the westerly horizon, draping the whole campsite in golden light.",
-			bgm = "story-richang-10",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "I look around the campsite.",
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "We have a tent, our essential camping supplies form a neat stack, and the flowers encircling the camp add a soft color as the cherry on top.",
@@ -181,8 +181,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "This place has symbols, a campfire, stones, and vines. It's all here, and yet, the full picture isn't complete.",
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "The scene feels like a full painting ready to come to life, but there's not a single sound.",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "She produces a velvet bag, prudently undoes the knot, and then takes out a couple of silver bells.",
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "They're all fairly small and have minute patterns engraved on their surfaces, which reflect a cold light.",
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "She hangs a bell in all four corners of the camp.",
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "As soon as she hangs the last one, a gentle wind blows by, and the bells start ringing one by one with a clear sound.",
@@ -361,8 +361,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "First there is one sound, then another – they resonate with each other, creating a rhythm. It's like some sort of signal from space.",
@@ -385,10 +385,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_557",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So... has the ritual started?",
 			typewriter = {
 				speed = 0.05,
@@ -399,10 +399,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_557",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You really prepared a lot for this.",
 			typewriter = {
 				speed = 0.05,
@@ -435,8 +435,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "The bells continue ringing without end. She stands at the center of the campsite, a mysterious smile on her face.",
@@ -446,8 +446,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "Her figure is bathed in golden light and encased in a strange aura. It really is like she's standing in a domain of her own making.",
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "I don't even stop to ask a question, I simply walk toward her.",

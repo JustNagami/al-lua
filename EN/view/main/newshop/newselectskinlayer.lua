@@ -53,8 +53,8 @@ function var_0_0.InitData(arg_2_0)
 	arg_2_0:GetSkinClassify()
 
 	arg_2_0.filterValues = {
-		ownType = 0,
 		shipHaveType = 0,
+		ownType = 0,
 		typeType = {
 			0
 		},

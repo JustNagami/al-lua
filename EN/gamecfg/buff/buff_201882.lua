@@ -1,7 +1,7 @@
 return {
-	time = 1,
-	name = "2026本宁顿活动 剧情战4 约克城meta支援",
 	init_effect = "",
+	name = "2026本宁顿活动 剧情战4 约克城meta支援",
+	time = 1,
 	stack = 1,
 	id = 201882,
 	picture = "",

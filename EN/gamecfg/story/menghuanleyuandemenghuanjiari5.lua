@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_182",
+			bgm = "story-fantasyland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The veil of night descends, and the park's lighting shines even brighter.",
-			bgm = "story-fantasyland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -45,12 +45,12 @@ return {
 			}
 		},
 		{
-			actor = 301324,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301324,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yaaay! The spinning cups!",
 			typewriter = {
 				speed = 0.05,
@@ -58,8 +58,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "Mutsuki jumps for joy and runs toward the attraction at full speed as soon as she sees it.",
@@ -79,12 +79,12 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Watch your step, or you'll trip!",
 			typewriter = {
 				speed = 0.05,
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "Akagi looks at me and Amagi and hesitates for a moment, then runs after Mutsuki anyway.",
@@ -111,10 +111,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee.",
 			typewriter = {
 				speed = 0.05,
@@ -137,10 +137,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's nothing. Seeing her like that, I just couldn't help but laugh.",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh? What are you sure about?",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you feel you're certain about it, then there is no need for me to answer.",
 			typewriter = {
 				speed = 0.05,
@@ -215,10 +215,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You already know it in your heart. You know how I think.",
 			typewriter = {
 				speed = 0.05,
@@ -226,8 +226,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "She looks at me with clear eyes that make no attempt to conceal a smile.",
@@ -240,10 +240,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander! Dear sister!",
 			typewriter = {
 				speed = 0.05,
@@ -267,10 +267,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course. I'll be right there.",
 			typewriter = {
 				speed = 0.05,
@@ -281,10 +281,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's go, Commander. Akagi and Mutsuki are waiting for us.",
 			typewriter = {
 				speed = 0.05,
@@ -304,27 +304,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_182",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_182",
 			say = "When we arrive at the spinning cups – technically, they're honeypots, but I digress – Mutsuki's eyes already gleam with anticipation to get on.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -335,10 +335,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301324,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "They're like cotton candy – big, round, and sweet!",
 			typewriter = {
 				speed = 0.05,
@@ -346,8 +346,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -359,10 +359,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301324,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I wanna ride them!",
 			typewriter = {
 				speed = 0.05,
@@ -395,8 +395,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "The attraction comes to a stop, and she boards a cup immediately.",
@@ -409,10 +409,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301324,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ride with me, Akagi!",
 			typewriter = {
 				speed = 0.05,
@@ -436,10 +436,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She doesn't display this affection for you every day. Why not indulge her, right?",
 			typewriter = {
 				speed = 0.05,
@@ -447,12 +447,12 @@ return {
 			}
 		},
 		{
-			actor = 301324,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301324,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah! Play with me, please!",
 			typewriter = {
 				speed = 0.05,
@@ -460,8 +460,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -483,8 +483,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "Akagi shakes her head reluctantly, then sits in Mutsuki's cup with an exasperated expression.",
@@ -509,10 +509,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Certainly. Thank you.",
 			typewriter = {
 				speed = 0.05,
@@ -529,17 +529,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -547,8 +547,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fantasyland_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -559,13 +559,13 @@ return {
 			}
 		},
 		{
-			actor = 307151,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_fantasyland_cg1",
+			dir = 1,
+			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -586,8 +586,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fantasyland_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -598,13 +598,13 @@ return {
 			}
 		},
 		{
-			actor = 307151,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_fantasyland_cg1",
+			dir = 1,
+			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, it's nothing... It just occurred to me that this feels somewhat like a date between us.",
 			typewriter = {
 				speed = 0.05,
@@ -612,13 +612,13 @@ return {
 			}
 		},
 		{
-			actor = 307151,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_fantasyland_cg1",
+			dir = 1,
+			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Although we were alone in the castle before, the mood feels quite different now than it did then.",
 			typewriter = {
 				speed = 0.05,
@@ -626,8 +626,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fantasyland_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fantasyland_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -650,13 +650,13 @@ return {
 			}
 		},
 		{
-			actor = 307151,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_fantasyland_cg1",
+			dir = 1,
+			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, this has been a wonderful day and a wonderful dream for me.",
 			typewriter = {
 				speed = 0.05,
@@ -664,8 +664,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fantasyland_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -676,8 +676,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fantasyland_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -688,30 +688,30 @@ return {
 			}
 		},
 		{
-			actor = 307151,
-			side = 2,
 			bgName = "bg_fantasyland_cg2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hidePainting = true,
+			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I swear that I will never, ever leave you.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -719,13 +719,13 @@ return {
 			}
 		},
 		{
-			actor = 307151,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_fantasyland_cg2",
+			dir = 1,
+			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not in this perfect dream, nor in reality once we awaken.",
 			typewriter = {
 				speed = 0.05,
@@ -733,13 +733,13 @@ return {
 			}
 		},
 		{
-			actor = 301320,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_fantasyland_cg2",
+			dir = 1,
+			actor = 301320,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Comainder, Amagi, what are you doing?",
 			typewriter = {
 				speed = 0.05,
@@ -747,13 +747,13 @@ return {
 			}
 		},
 		{
-			actor = 307151,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_fantasyland_cg2",
+			dir = 1,
+			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ah!",
 			typewriter = {
 				speed = 0.05,
@@ -766,8 +766,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fantasyland_cg2",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -778,8 +778,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fantasyland_cg2",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -790,13 +790,13 @@ return {
 			}
 		},
 		{
-			actor = 307151,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_fantasyland_cg2",
+			dir = 1,
+			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We're talking about the fireworks. Look, over there.",
 			typewriter = {
 				speed = 0.05,
@@ -804,13 +804,13 @@ return {
 			}
 		},
 		{
-			actor = 301320,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_fantasyland_cg2",
+			dir = 1,
+			actor = 301320,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whoa! Fireworks! So pretty!",
 			typewriter = {
 				speed = 0.05,
@@ -823,13 +823,13 @@ return {
 			}
 		},
 		{
-			actor = 301320,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_fantasyland_cg2",
+			dir = 1,
+			actor = 301320,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee! Riding the spinning cups with the Comainder is so much fun!",
 			typewriter = {
 				speed = 0.05,
@@ -857,13 +857,13 @@ return {
 			}
 		},
 		{
-			actor = 301320,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_fantasyland_cg2",
+			dir = 1,
+			actor = 301320,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah, but... Hey, are you upset?",
 			typewriter = {
 				speed = 0.05,
@@ -886,27 +886,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_182",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_182",
 			say = "The cups come to a complete stop and we get out. Mutsuki, however, still hasn't had enough fun.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -952,8 +952,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "Akagi sounds vaguely disappointed about this.",
@@ -966,10 +966,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not quite, Commander. There are a few quick things we could still do.",
 			typewriter = {
 				speed = 0.05,
@@ -980,10 +980,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Allow me to look after Mutsuki.",
 			typewriter = {
 				speed = 0.05,
@@ -991,12 +991,12 @@ return {
 			}
 		},
 		{
-			actor = 301324,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301324,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yaaay! I get to have more fun! Heehee!",
 			typewriter = {
 				speed = 0.05,
@@ -1004,8 +1004,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1017,10 +1017,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In return, please keep Akagi company.",
 			typewriter = {
 				speed = 0.05,
@@ -1041,8 +1041,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "Amagi smiles and pats Akagi on the hand, then takes Mutsuki and leaves.",
@@ -1080,10 +1080,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes, let's! I'll gladly accompany you no matter where we're going♡",
 			typewriter = {
 				speed = 0.05,
@@ -1107,10 +1107,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There'll be no one to disturb us. We'll be all to ourselves. And then... Heehee...",
 			typewriter = {
 				speed = 0.05,
@@ -1143,12 +1143,12 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's going to be so wonderful! Hehehehe...",
 			typewriter = {
 				speed = 0.05,
@@ -1161,8 +1161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "She lets out a sweet laugh, then extends her hand and wraps her little finger around mine.",
@@ -1172,12 +1172,12 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's a pinky promise! We've officially struck an agreement, you and I♪",
 			typewriter = {
 				speed = 0.05,
@@ -1190,8 +1190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "Her reddish tails wag joyously while brilliant fireworks burst in the sky.",
@@ -1201,8 +1201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "This moment feels like an eternity.",

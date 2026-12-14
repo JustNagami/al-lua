@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 151450
+				skill_id = 151450,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -45,12 +45,12 @@ return {
 	desc_get = "",
 	name = "善战之舰.改",
 	init_effect = "",
+	id = 151450,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151450,
+	color = "red",
 	icon = 11640,
 	last_effect = ""
 }

@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10141",
 	mode = 9,
+	id = "ISLANDTALK10141",
 	map = {
 		{
 			101400,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			subName = "Manager of the Plantation",
 			say = "The bees' favorite spot is the woods by the hills. It has loads of flowers, and it smells nice, and... Oh, wanna taste the honey?",
 			characterId = 101400,
-			subName = "Manager of the Plantation",
 			face2Face = {
 				{
 					0,

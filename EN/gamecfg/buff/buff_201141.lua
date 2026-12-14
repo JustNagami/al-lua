@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 0.5,
+				target = "TargetSelf",
 				skill_id_list = {
 					201141,
 					201142
@@ -32,8 +32,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 1,
+				target = "TargetSelf",
 				skill_id_list = {
 					201141,
 					201142
@@ -57,8 +57,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201144,
-				target = "TargetSelf",
-				time = 5
+				time = 5,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -68,8 +68,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201145,
-				target = "TargetSelf",
-				time = 0.2
+				time = 0.2,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -84,9 +84,9 @@ return {
 	},
 	{},
 	{},
-	init_effect = "",
-	name = "2024风帆二期活动 T2怪群",
 	time = 0,
+	name = "2024风帆二期活动 T2怪群",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

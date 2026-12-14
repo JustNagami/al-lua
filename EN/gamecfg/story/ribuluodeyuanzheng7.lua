@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"March of the Neversetting Sun\n\n<size=45>7 Another Glorious Day</size>",
@@ -17,8 +17,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			bgm = "theme-glorious-meta",
 			sequence = {
@@ -53,9 +53,9 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			sequence = {
 				{
 					"Correspondence chamber",
@@ -79,8 +79,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "Realm of the Neversetting Sun",
+			bgName = "star_level_bg_306",
 			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -90,17 +90,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "The communicator that had been silent for so long suddenly rang, interrupting Glorious' train of thought.",
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -213,8 +213,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "The fragmented message cut off, and the room fell silent again.",
@@ -276,8 +276,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Her vision gradually clouded as teardrops quietly hit the floor. After all this solitude, it felt like the world had finally spoken to her again.",
@@ -287,11 +287,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "Realm of the Neversetting Sun",
 			dir = 1,
+			bgName = "star_level_bg_306",
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "What a bloody mess!",
@@ -300,17 +300,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -324,11 +324,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Realm of the Neversetting Sun",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "What are all their intelligence agencies doing?! Where in the world did that weird threat creep in from?!",
@@ -338,11 +338,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Realm of the Neversetting Sun",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Why didn't we receive a single drop of information before?!",
@@ -367,11 +367,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Realm of the Neversetting Sun",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "...Is it true that the Sirens' Combined Fleet wiped out the Iron Blood and Iris Orthodoxy?",
@@ -396,11 +396,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Realm of the Neversetting Sun",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Since we can't identify the enemy, we should conserve our forces.",
@@ -410,11 +410,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Realm of the Neversetting Sun",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Contact all fleets and order them to rally at the nearest rendezvous point, then return to base at once!",
@@ -437,11 +437,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Realm of the Neversetting Sun",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We're facing a rather unusual enemy and our second defense line has been breached. There's no guarantee the third one will hold.",
@@ -464,11 +464,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Realm of the Neversetting Sun",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Bel, contact every faction representative and call for an immediate emergency meeting.",
@@ -478,11 +478,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Realm of the Neversetting Sun",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Glorious, I have an important task for you as well.",
@@ -492,11 +492,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Realm of the Neversetting Sun",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I have a secret ally capable of dealing with this situation.",
@@ -506,11 +506,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Realm of the Neversetting Sun",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I'll send a request for help. \"In the name of the country of the neversetting sun.\" They are sure to respond.",
@@ -520,11 +520,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Realm of the Neversetting Sun",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Wait in front of the communicator. Report to me as soon as there's a reply!",
@@ -534,11 +534,11 @@ return {
 			}
 		},
 		{
-			actor = 207060,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Realm of the Neversetting Sun",
 			dir = 1,
+			actor = 207060,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Understood!",
@@ -548,10 +548,10 @@ return {
 			}
 		},
 		{
-			actor = 900487,
+			factiontag = "Realm of the Neversetting Sun",
 			side = 2,
 			bgName = "star_level_bg_306",
-			factiontag = "Realm of the Neversetting Sun",
+			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "...It's been so many years since then.",
@@ -560,17 +560,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -625,8 +625,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Glorious shook her head, frantically swallowed her surge of emotion, and then regained her calm smile.",
@@ -691,21 +691,21 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

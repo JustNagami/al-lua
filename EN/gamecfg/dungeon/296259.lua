@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 80,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -46,9 +46,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 295259,
+							sickness = 0.1,
 							delay = 0,
 							score = 0,
-							sickness = 0.1,
 							corrdinate = {
 								-10,
 								0,
@@ -63,17 +63,17 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 1.5,
+									switchType = 1,
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 1.5,
 									setAI = 20006
 								},
 								{
-									switchType = 1,
+									switchParam = 12,
 									switchTo = 2,
 									index = 1,
-									switchParam = 12,
+									switchType = 1,
 									setAI = 70252,
 									addWeapon = {
 										2980051,
@@ -81,18 +81,18 @@ return {
 									}
 								},
 								{
-									index = 2,
 									switchType = 1,
 									switchTo = 3,
+									index = 2,
 									switchParam = 2,
 									addWeapon = {
 										2980046
 									}
 								},
 								{
-									index = 3,
 									switchParam = 10,
 									switchTo = 4,
+									index = 3,
 									switchType = 1,
 									addWeapon = {
 										2980061,
@@ -105,9 +105,9 @@ return {
 									}
 								},
 								{
-									index = 4,
 									switchType = 1,
 									switchTo = 5,
+									index = 4,
 									switchParam = 2,
 									removeWeapon = {
 										2980061,
@@ -116,36 +116,36 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 6,
+									index = 5,
 									switchParam = 2,
 									addWeapon = {
 										2980081
 									}
 								},
 								{
-									index = 6,
 									switchType = 1,
 									switchTo = 7,
+									index = 6,
 									switchParam = 3,
 									addWeapon = {
 										2980086
 									}
 								},
 								{
-									index = 7,
 									switchType = 1,
 									switchTo = 8,
+									index = 7,
 									switchParam = 9.5,
 									addWeapon = {
 										2980091
 									}
 								},
 								{
-									index = 8,
 									switchType = 1,
 									switchTo = 9,
+									index = 8,
 									switchParam = 2,
 									removeWeapon = {
 										2980081,
@@ -154,9 +154,9 @@ return {
 									}
 								},
 								{
-									index = 9,
 									switchType = 1,
 									switchTo = 10,
+									index = 9,
 									switchParam = 15,
 									addWeapon = {
 										2980071,
@@ -165,10 +165,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 2,
 									switchTo = 11,
 									index = 10,
-									switchParam = 2,
+									switchType = 1,
 									setAI = 75016,
 									removeWeapon = {
 										2980046,
@@ -178,18 +178,18 @@ return {
 									}
 								},
 								{
-									index = 11,
 									switchType = 1,
 									switchTo = 12,
+									index = 11,
 									switchParam = 3.5,
 									addWeapon = {
 										2980106
 									}
 								},
 								{
-									index = 12,
 									switchType = 1,
 									switchTo = 1,
+									index = 12,
 									switchParam = 300,
 									addWeapon = {
 										2980111
@@ -203,8 +203,8 @@ return {
 							interval = 6,
 							onceNumber = 3,
 							formation = 10006,
-							delay = 2,
 							templateID = 2980001,
+							delay = 2,
 							totalNumber = 6,
 							weaponID = {
 								2980016,
@@ -220,8 +220,8 @@ return {
 							interval = 6,
 							onceNumber = 3,
 							formation = 10006,
+							templateID = 2980006,
 							delay = 4,
-							templateID = 2980006,
 							totalNumber = 6,
 							weaponID = {
 								2980026,
@@ -237,8 +237,8 @@ return {
 							interval = 4,
 							onceNumber = 4,
 							formation = 10006,
+							templateID = 2980011,
 							delay = 2,
-							templateID = 2980011,
 							totalNumber = 12,
 							weaponID = {
 								2980036,
@@ -254,8 +254,8 @@ return {
 							interval = 6,
 							onceNumber = 3,
 							formation = 10006,
-							delay = 26,
 							templateID = 2980001,
+							delay = 26,
 							totalNumber = 6,
 							weaponID = {
 								2980016,
@@ -271,8 +271,8 @@ return {
 							interval = 6,
 							onceNumber = 3,
 							formation = 10006,
+							templateID = 2980006,
 							delay = 28,
-							templateID = 2980006,
 							totalNumber = 6,
 							weaponID = {
 								2980026,
@@ -288,8 +288,8 @@ return {
 							interval = 4,
 							onceNumber = 4,
 							formation = 10006,
-							delay = 26,
 							templateID = 2980011,
+							delay = 26,
 							totalNumber = 12,
 							weaponID = {
 								2980036,
@@ -305,8 +305,8 @@ return {
 							interval = 6,
 							onceNumber = 3,
 							formation = 10006,
-							delay = 50,
 							templateID = 2980001,
+							delay = 50,
 							totalNumber = 6,
 							weaponID = {
 								2980016,
@@ -322,8 +322,8 @@ return {
 							interval = 6,
 							onceNumber = 3,
 							formation = 10006,
-							delay = 52,
 							templateID = 2980006,
+							delay = 52,
 							totalNumber = 6,
 							weaponID = {
 								2980026,
@@ -339,8 +339,8 @@ return {
 							interval = 4,
 							onceNumber = 4,
 							formation = 10006,
-							delay = 50,
 							templateID = 2980011,
+							delay = 50,
 							totalNumber = 12,
 							weaponID = {
 								2980036,

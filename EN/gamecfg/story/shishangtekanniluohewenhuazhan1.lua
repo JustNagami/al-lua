@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_303",
-			say = "As I walk through a maze-like series of corridors, a sudden burst of light appears. Looks like I've set foot in a certainly unusual place.",
 			bgm = "story-egypt-mystic",
+			say = "As I walk through a maze-like series of corridors, a sudden burst of light appears. Looks like I've set foot in a certainly unusual place.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_303",
 			say = "A faint aroma wafts through the air, and suddenly, someone calls out to me.",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "star_level_bg_303",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "star_level_bg_303",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -71,14 +71,14 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = "login",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "I look to where the voice is coming from and spot Raffaello, donning a fabulous outfit and staring at me like some sort of art critic.",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = "login",
+			say = "I look to where the voice is coming from and spot Raffaello, donning a fabulous outfit and staring at me like some sort of art critic.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -88,10 +88,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Uninvited guest? Who? Me?",
 			typewriter = {
@@ -100,14 +100,14 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "She acknowledges my evident confusion and promptly explains things.",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "She acknowledges my evident confusion and promptly explains things.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -130,10 +130,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "(Right... Someone said something like that when I entered this Nile Cultural Exhibition.)",
 			typewriter = {
@@ -145,10 +145,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "(Didn't expect that I'd be asked to roleplay, though...)",
 			typewriter = {
@@ -160,10 +160,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = "main1",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = "main1",
 			say = "Hm? Hello?",
 			typewriter = {
 				speed = 0.05,
@@ -174,10 +174,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Abhorrent intruder, how dare you space out before the guardian!",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "(We're really doing this? Okay, I'll just play along for now.)",
 			typewriter = {
@@ -226,11 +226,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "O Great Protector, I am but a tourist who haplessly wandered into your domain!",
 			typewriter = {
@@ -242,11 +242,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Please have mercy! This was an accident!",
 			typewriter = {
@@ -255,13 +255,13 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = "headtouch",
 			dir = 1,
 			optionFlag = 1,
+			actor = 605081,
 			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "Heheh. Your change in attitude might warrant a little mercy.",
 			typewriter = {
 				speed = 0.05,
@@ -287,11 +287,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "You know, I was just following the path and wound up here.",
 			typewriter = {
@@ -303,11 +303,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I think the fault isn't with me, but with how the tour route is laid out.",
 			typewriter = {
@@ -349,10 +349,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "What condition?",
 			typewriter = {
@@ -364,10 +364,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = "touch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = "touch",
 			say = "It's simple! You just need to drink all of this Eternal Beverage!",
 			typewriter = {
 				speed = 0.05,
@@ -375,28 +375,28 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "As she says this, she produces an exquisite pot.",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "As she says this, she produces an exquisite pot.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "The pot has a dull gold pattern engraved on it, and the liquid inside gives off a faint light.",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "The pot has a dull gold pattern engraved on it, and the liquid inside gives off a faint light.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -416,28 +416,28 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "She pulls a cup out of nowhere and pours the liquid into it.",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "She pulls a cup out of nowhere and pours the liquid into it.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "I drink the contents of one cup, and another, and another... No matter how much I drink, the pot gets no emptier.",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "I drink the contents of one cup, and another, and another... No matter how much I drink, the pot gets no emptier.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -447,10 +447,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Hey... What's going on here?",
 			typewriter = {
@@ -462,10 +462,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = "main4",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = "main4",
 			say = "Heehee... Finally figured it out, huh?",
 			typewriter = {
 				speed = 0.05,
@@ -473,14 +473,14 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "She stretches her body with an elegant motion and flashes a mischievous smile. My confusion is but a joke to her.",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "She stretches her body with an elegant motion and flashes a mischievous smile. My confusion is but a joke to her.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -490,10 +490,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "This pot has received a god's blessing. The blessing in question? A bottomless source!",
 			typewriter = {
 				speed = 0.05,
@@ -517,10 +517,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "...I see now. Unluckily for you, I don't give up easily.",
 			typewriter = {
@@ -529,28 +529,28 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "In opposition to this malicious god, I stubbornly drink several more cups of the liquid.",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "In opposition to this malicious god, I stubbornly drink several more cups of the liquid.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "My struggle, however, is futile. The pot is still just as full as when I started.",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "My struggle, however, is futile. The pot is still just as full as when I started.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -560,10 +560,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = "main3",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = "main3",
 			say = "Heheh... You've gotta be the best material I've ever seen. I'm not letting you leave just like that!",
 			typewriter = {
 				speed = 0.05,
@@ -574,10 +574,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Don't worry, though – I won't turn you into stone or anything.",
 			typewriter = {
 				speed = 0.05,
@@ -601,10 +601,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "So I'll be keeping you here. Forever.",
 			typewriter = {
 				speed = 0.05,
@@ -612,14 +612,14 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "She lowers her voice and draws closer, a smugly triumphant smile on her lips.",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "She lowers her voice and draws closer, a smugly triumphant smile on her lips.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

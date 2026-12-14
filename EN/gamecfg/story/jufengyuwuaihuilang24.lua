@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "story-temepest-2",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,19 +27,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_548",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_548",
 			say = "Somewhere, deep in the abyss...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,11 +47,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_548",
 			factiontag = "Echo of the Deep",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Don't run, Ormrinn Langi.",
@@ -61,11 +61,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_548",
 			factiontag = "Echo of the Deep",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We are both remnants of forgotten days. No matter where you hide, my tentacles will find you.",
@@ -75,11 +75,11 @@ return {
 			}
 		},
 		{
-			actor = 9600200,
 			side = 2,
 			bgName = "star_level_bg_548",
 			factiontag = "Echo of the Deep",
 			dir = 1,
+			actor = 9600200,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "...Are you another echo of the deep?",
@@ -89,11 +89,11 @@ return {
 			}
 		},
 		{
-			actor = 9600200,
 			side = 2,
 			bgName = "star_level_bg_548",
 			factiontag = "Echo of the Deep",
 			dir = 1,
+			actor = 9600200,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "So in the end, it was you who took control of the skelebeast horde – not Ganj-i-Sawai.",
@@ -118,11 +118,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_548",
 			factiontag = "Echo of the Deep",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I am the Church's abyssal envoy...",
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_548",
 			factiontag = "Echo of the Deep",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Don't you see? This \"crisis\" was a ploy of the Church from beginning to end.",
@@ -146,11 +146,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_548",
 			factiontag = "Echo of the Deep",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "They've long since identified the true danger and made secret arrangements against it.",
@@ -160,11 +160,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_548",
 			factiontag = "Echo of the Deep",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Come with me to the Church of the Goddess.",
@@ -174,11 +174,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_548",
 			factiontag = "Echo of the Deep",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It is our mission to defy the starry sky, and the Church is the most likely entity to accomplish that.",
@@ -203,11 +203,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_548",
 			factiontag = "Echo of the Deep",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Why do you still hesitate?",
@@ -217,11 +217,11 @@ return {
 			}
 		},
 		{
-			actor = 9600200,
 			side = 2,
 			bgName = "star_level_bg_548",
 			factiontag = "Echo of the Deep",
 			dir = 1,
+			actor = 9600200,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Will I get a lot of food if I come with you?",
@@ -261,11 +261,11 @@ return {
 			}
 		},
 		{
-			actor = 9600200,
 			side = 2,
 			bgName = "star_level_bg_548",
 			factiontag = "Echo of the Deep",
 			dir = 1,
+			actor = 9600200,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Alright. I'm in.",

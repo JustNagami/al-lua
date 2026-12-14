@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
-			say = "One hot summer afternoon, I hungrily await my food delivery while the cicadas scream outside.",
 			bgm = "story-villaisland-night",
+			say = "One hot summer afternoon, I hungrily await my food delivery while the cicadas scream outside.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
 			say = "DING DONG! DING DONG! Someone rings the doorbell.",
 			typewriter = {
@@ -45,14 +45,14 @@ return {
 			}
 		},
 		{
-			actor = 201391,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201391,
 			nameColor = "#A9F548FF",
 			say = "I look at the doorbell camera and see Gallant at the door.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -92,10 +92,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Do the Port Guards do deliveries, too? This resort reconstruction work really is tough.",
 			typewriter = {
 				speed = 0.05,
@@ -162,10 +162,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It's piping hot... Thanks for coming so soon in this heat! You're getting a big tip for this one.",
 			typewriter = {
 				speed = 0.05,
@@ -191,10 +191,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Take regular breaks. You're doing some serious exercise out there.",
 			typewriter = {
 				speed = 0.05,
@@ -287,10 +287,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Come in and rest for a while.",
 			typewriter = {
 				speed = 0.05,
@@ -329,10 +329,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Recover your strength, and your deliveries will get more efficient.",
 			typewriter = {
 				speed = 0.05,
@@ -345,10 +345,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Besides, I can't eat this whole pizza myself. I need someone to share it with.",
 			typewriter = {
 				speed = 0.05,
@@ -356,14 +356,14 @@ return {
 			}
 		},
 		{
-			actor = 201391,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201391,
 			nameColor = "#A9F548FF",
 			say = "Gallant's eyes light up.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -411,14 +411,14 @@ return {
 			}
 		},
 		{
-			actor = 201391,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201391,
 			nameColor = "#A9F548FF",
 			say = "She gleefully devours the pizza, never noticing how her sweat-soaked jacket is sticking to her skin.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -429,10 +429,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You should clean up and take that jacket off, or else you'll catch a cold from the AC.",
 			typewriter = {
 				speed = 0.05,
@@ -510,10 +510,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Mm... Delicious! I'm going to need another slice.",
 			typewriter = {
 				speed = 0.05,

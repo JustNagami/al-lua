@@ -44,14 +44,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 9,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 151111,
 	picture = "",
 	desc = "战斗中，每12秒触发一种研发中的特殊装备$1，特殊装备的效果随技能等级提高",
 	stack = 1,
-	id = 151111,
+	color = "red",
 	icon = 151110,
 	last_effect = ""
 }

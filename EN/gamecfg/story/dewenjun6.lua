@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"The Facts and Fictions of Devonshire\n\n<size=45>6 The True Devonshire</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
 			hidePaintObj = true,
-			say = "Theater - Backstage",
 			bgm = "story-richang-10",
+			say = "Theater - Backstage",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
 			hidePaintObj = true,
 			say = "Devonshire takes a seat on a cushion by the wall and urges me to sit by her side.",
@@ -62,10 +62,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Per my original plan, I was going to show you all of my different modes when the stage lights turned on.",
 			typewriter = {
 				speed = 0.05,
@@ -76,10 +76,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There are two modes I haven't shown you yet, aside from the chef, Cinderella, and fortune teller you've seen already.",
 			typewriter = {
 				speed = 0.05,
@@ -90,10 +90,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then, at the end, I would ask you a question... Which of the modes you've seen so far do you like the most?",
 			typewriter = {
 				speed = 0.05,
@@ -143,10 +143,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Have you found the answer?",
 			typewriter = {
 				speed = 0.05,
@@ -222,10 +222,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is that true, though? What if that's only another of my modes?",
 			typewriter = {
 				speed = 0.05,
@@ -236,10 +236,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "For example... sweetie mode engaged. Master, today was sooo hard on me~ Help meee!",
 			typewriter = {
 				speed = 0.05,
@@ -273,8 +273,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
 			hidePaintObj = true,
 			say = "She falls silent for a moment before eventually sighing.",
@@ -287,10 +287,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You really... threw all of my plans into disarray.",
 			typewriter = {
 				speed = 0.05,
@@ -301,10 +301,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I prepared a dozen backup plans for every possible mishap, but not a single one accounts for this situation.",
 			typewriter = {
 				speed = 0.05,
@@ -315,10 +315,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I guess I'm not as adaptable as I thought~",
 			typewriter = {
 				speed = 0.05,
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
 			hidePaintObj = true,
 			say = "Devonshire stands up and walks into the moonlight.",
@@ -353,10 +353,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I don't need modes anymore... Consider this Devonshire mode.",
 			typewriter = {
 				speed = 0.05,
@@ -367,10 +367,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "With no role or script to follow, no faked expression...",
 			typewriter = {
 				speed = 0.05,
@@ -381,10 +381,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But prepare yourself, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
 			hidePaintObj = true,
 			say = "She turns, approaches me, and leans in slightly.",
@@ -406,10 +406,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The real Devonshire might just be harder to deal with than any mode you've seen yet.",
 			typewriter = {
 				speed = 0.05,
@@ -420,10 +420,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Despite that... are you willing to continue this date, unscripted?",
 			typewriter = {
 				speed = 0.05,

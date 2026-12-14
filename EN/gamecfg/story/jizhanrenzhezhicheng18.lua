@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_167",
-			say = "After the restoration of the castle's main tower, my office is finally open again.",
 			bgm = "sk-az-pv2",
+			say = "After the restoration of the castle's main tower, my office is finally open again.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,42 +35,42 @@ return {
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "As I prepare for my own intense battle with a mountain of paperwork, a shadow stalks through my periphery.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "I follow the silhouette with my eyes and espy a woman in a tight black outfit. Her silver hair gleams in the moonlight.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "She seems to be drawing a map of the castle.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -117,28 +117,28 @@ return {
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "She tucks her map away and leaps gracefully into the night sky.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "Instantly after, the chilly night wind cuts into me. Her icy eyes pierce through me like knives.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -162,10 +162,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I don't want the other girls to be stuck working overtime with me.",
 			typewriter = {
 				speed = 0.05,
@@ -232,10 +232,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Not a bad plan, sure, but you know what they say about the best-laid plans.",
 			typewriter = {
 				speed = 0.05,
@@ -257,42 +257,42 @@ return {
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "Despite her surprised tone, the skilled ninja promptly leaps back out of reach.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "She surveys the empty balcony behind me, and then the quiet courtyard below.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "Then, her eyes turn back to me, as if she's trying to ascertain the truth of my claim.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -326,42 +326,42 @@ return {
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "She dances over the vermilion railing and darts toward a nearby rooftop.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "I feign pursuit, using the opportunity to adjust my positioning.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "As expected, the fake chase doesn't last long. She quickly stops, and I can see her expression change in the distance.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -422,28 +422,28 @@ return {
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "Soyuz strokes the kunai tied to her thigh.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "She isn't the cautious prey anymore – she has become the hunter, eyes set on her target.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -504,27 +504,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
-			say = "Her curves stand out more in the moonlight, and her long silver hair ripples in the breeze.",
 			bgm = "sk-az-pv2",
+			say = "Her curves stand out more in the moonlight, and her long silver hair ripples in the breeze.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -532,8 +532,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			say = "As I'm cornered in my dark room, the pursuit finally comes to an end.",
 			typewriter = {
@@ -542,8 +542,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			say = "But just before I can be caught, I press an inconspicuous button on the wall.",
 			typewriter = {
@@ -552,29 +552,29 @@ return {
 			}
 		},
 		{
-			actor = 705022,
-			side = 2,
 			bgName = "star_level_bg_517",
-			nameColor = "#A9F548FF",
+			side = 2,
 			withoutActorName = true,
-			say = "After a soft click, a web of thread shoots forth, spreading out to ensnare her.",
 			hideRecordIco = true,
+			actor = 705022,
+			nameColor = "#A9F548FF",
+			say = "After a soft click, a web of thread shoots forth, spreading out to ensnare her.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -587,8 +587,8 @@ return {
 			bgName = "star_level_bg_517",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Shock runs through her eyes, and she reflexively moves to evade.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -600,8 +600,8 @@ return {
 			bgName = "star_level_bg_517",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "However, her attempt at evasion only takes her into the path of danger.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -661,11 +661,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_517",
-			actor = 705022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705022,
 			nameColor = "#A9F548FF",
 			say = "Soyuz is stuck in a position where her legs are both bent and her head is nearly touching the floor. Her ninja outfit is ripped in several places.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -675,11 +675,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_517",
-			actor = 705022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705022,
 			nameColor = "#A9F548FF",
 			say = "Her silver hair is splayed across the floor, twitching with every labored breath.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -689,11 +689,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_517",
-			actor = 705022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705022,
 			nameColor = "#A9F548FF",
 			say = "However, even in this desperate predicament, she is unshaken.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

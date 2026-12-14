@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
-			say = "I awaken to a cold tile floor under me.",
 			bgm = "story-ghostnight-fascinsting",
+			say = "I awaken to a cold tile floor under me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "My attention jumps right to a beautiful woman sitting on a throne in the middle of this big hall.",
@@ -41,10 +41,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ah, finally awake, visitor?",
 			typewriter = {
 				speed = 0.05,
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Her looks and her voice alike are the definition of gorgeous, and yet, she exudes an intidimating aura.",
@@ -79,10 +79,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Saw you lyin' on the side of the road, so I brought you here.",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Speaking of, where're you from? Looked mighty battered when I found ya.",
 			typewriter = {
 				speed = 0.05,
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Her horn ornaments – hornaments, if you will – sway as she speaks. Her tone suggests that she's genuinely concerned.",
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Even knowing that she isn't human, I can't help but feel affection for her.",
@@ -168,10 +168,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Pretty based of me, wouldn'tcha say?",
 			typewriter = {
 				speed = 0.05,
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "She flashes a bright smile and nods proudly, seemingly waiting for me to praise her.",
@@ -206,10 +206,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Thing is, I didn't do it outta the kindness of my heart.",
 			typewriter = {
 				speed = 0.05,
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "A story I'd heard suddenly comes to mind – that demons trick humans into making \"deals of equivalent exchange\" with them.",
@@ -270,10 +270,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What? Ya lost me there.",
 			typewriter = {
 				speed = 0.05,
@@ -281,8 +281,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "A look of confusion forms on her face and she idly tugs on her clothes.",
@@ -321,10 +321,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahem... You owe your life to me. You must give me something worth more than that.",
 			typewriter = {
 				speed = 0.05,
@@ -345,8 +345,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "She reaches behind her throne and pulls out a hoe of gold, then throws it to me.",
@@ -356,8 +356,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "She then corrects her posture and assumes her regal looks again before continuing.",
@@ -370,10 +370,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I take it you know what this is, yes?",
 			typewriter = {
 				speed = 0.05,
@@ -384,9 +384,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...I sure do.",
 			typewriter = {
 				speed = 0.05,
@@ -407,10 +407,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Using a farming tool to slay your foes and humble them at the same time... How ingeniously devilish!",
 			typewriter = {
 				speed = 0.05,
@@ -421,10 +421,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I can use this to bury those who oppose you... How ingeniously devilish!",
 			typewriter = {
 				speed = 0.05,
@@ -448,10 +448,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yo! Don't go usin' my precious tools for none of that!",
 			typewriter = {
 				speed = 0.05,
@@ -459,8 +459,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "She puffs her cheeks up in anger and wags her finger at me.",
@@ -473,10 +473,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Listen up! Here's how you're gonna repay me: by hittin' the farms and workin' the soil with me!",
 			typewriter = {
 				speed = 0.05,
@@ -484,8 +484,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Chest held high, she looks very content with her own proclamation.",
@@ -511,10 +511,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You were bleedin' like a stuck pig, remember? It took a buttload of demon carrots to stop it!",
 			typewriter = {
 				speed = 0.05,
@@ -522,8 +522,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Rising from her throne, she slowly walks over to me.",
@@ -558,8 +558,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Her fingertips are warm and soft, and her eyes are brimming with kindness and a longing for new life.",
@@ -572,10 +572,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee! C'mon, visitor!",
 			typewriter = {
 				speed = 0.05,
@@ -586,10 +586,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's go bring new life into this world!",
 			typewriter = {
 				speed = 0.05,

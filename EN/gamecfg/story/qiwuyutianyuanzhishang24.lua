@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "story-worldα-brokenlight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "As more enemies flood in from the Long Island Defense Line, flames of war intensify near NY Harbor.",
-			bgm = "story-worldα-brokenlight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Artillery, missiles, lasers, electromagnetic weapons... There are even weapons of war that I can't comprehend.",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "The city's defense system operates at full power, throwing everything at the inscrutable enemy I know to be X. But right now, they appear only as misty, writhing shadows.",
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "I refuse to send Helena into battle. Anzeel pretends not to see, her silence speaking volumes.",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "I'm sure she thinks I just want her back at HQ to cover my ass.",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "However, the Helena from my world line is not as powerful as the one Anzeel is familiar with. This battlefield is not one she is ready for.",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "I simply did not want Anzeel to misjudge our combat capabilities and deploy our forces incorrectly as a result.",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Several hours pass. Despite the defense system's firepower, the X continue to encroach on the coast.",
@@ -116,17 +116,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "All throughout the city, strong winds start to whip up and grow in intensity.",
@@ -148,10 +148,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			actor = 900451,
 			actorName = "Akagi META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Pardon my repeated intrusion.",
 			typewriter = {
 				speed = 0.05,
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "As the situation continues to worsen, she appears again.",
@@ -173,10 +173,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			actorName = "Akagi META",
+			nameColor = "#C3ABFF",
 			bgm = "story-amahara-stage3",
 			actor = 900451,
-			nameColor = "#C3ABFF",
+			actorName = "Akagi META",
 			hidePaintObj = true,
 			say = "Tell me, familiar stranger, have you felt anything... special, as of late?",
 			typewriter = {
@@ -184,17 +184,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -218,10 +218,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "Akagi META",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "Akagi META",
 			hidePaintObj = true,
 			say = "The girls pursuing you aren't far now.",
 			typewriter = {
@@ -233,10 +233,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			actor = 900451,
 			actorName = "Akagi META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "There's just some repulsive force at work, keeping them from finding just the right frequency.",
 			typewriter = {
 				speed = 0.05,
@@ -247,10 +247,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "Akagi META",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "Akagi META",
 			hidePaintObj = true,
 			say = "The Sky Realm Administrative Terminal tried to correct this problem, but it failed.",
 			typewriter = {
@@ -262,10 +262,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "Akagi META",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "Akagi META",
 			hidePaintObj = true,
 			say = "This problem must be beyond what forces it can work within a dream.",
 			typewriter = {
@@ -274,8 +274,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "For some reason, she keeps looking in Anzeel's direction.",
@@ -314,10 +314,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			actor = 900451,
 			actorName = "Akagi META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "She thinks it's a mental prison.",
 			typewriter = {
 				speed = 0.05,
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "She heaves a sigh of apparent... relief?",
@@ -440,8 +440,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Only then do I realize that the pistol usually slung around her waist... is firmly within her grasp.",
@@ -474,8 +474,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "BANG!",
@@ -490,8 +490,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "She collapses into a pool of blood.",
@@ -501,11 +501,11 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
-			asideType = 1,
 			blackBg = true,
 			bgm = "story-worldα-brokenlight",
+			stopbgm = true,
+			asideType = 1,
 			sequence = {
 				{
 					"What just happened?",
@@ -527,17 +527,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -545,8 +545,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -564,8 +564,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -579,9 +579,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
 			mode = 1,
 			spacing = 30,
+			asideType = 4,
 			rectOffset = {
 				800,
 				800,
@@ -595,17 +595,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -615,11 +615,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actorName = "Akagi META",
+			nameColor = "#BDBDBD",
 			blackBg = true,
 			soundeffect = "event:/ui/fengling",
 			actor = 900448,
-			nameColor = "#BDBDBD",
+			actorName = "Akagi META",
 			hidePaintObj = true,
 			say = "{playername}！",
 			typewriter = {
@@ -643,12 +643,12 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			actor = 0,
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
-			say = "*pant*... *pant*...",
 			bgm = "battle-eagleunion",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "*pant*... *pant*...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -660,17 +660,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -691,8 +691,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "In the command room, Helena rushes over to me anxiously.",
@@ -715,8 +715,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Something is wrong.",
@@ -842,13 +842,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -858,10 +858,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_306",
-			nameColor = "#FFC960",
+			actorName = "Helena META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "Helena META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Found you.)",
 			typewriter = {
@@ -886,11 +886,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			portrait = 900315,
-			dir = 1,
-			actorName = "Helena META",
-			portraitNoise = true,
 			nameColor = "#FFC960",
+			dir = 1,
+			portrait = 900315,
+			portraitNoise = true,
+			actorName = "Helena META",
 			hidePaintObj = true,
 			say = "(Sorry. This took longer than I thought it would.)",
 			typewriter = {
@@ -902,11 +902,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			portrait = 900315,
-			dir = 1,
-			actorName = "Helena META",
-			portraitNoise = true,
 			nameColor = "#FFC960",
+			dir = 1,
+			portrait = 900315,
+			portraitNoise = true,
+			actorName = "Helena META",
 			hidePaintObj = true,
 			say = "(Don't move a muscle. Reinforcements are coming.)",
 			typewriter = {

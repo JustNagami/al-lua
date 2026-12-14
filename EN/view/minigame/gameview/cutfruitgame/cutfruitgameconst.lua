@@ -40,56 +40,56 @@ var_0_0.character_name = {
 var_0_0.chapter_data = {
 	{
 		speed = 75,
-		time = 60,
 		distance = 100,
+		time = 60,
 		char = 1,
 		target = 680,
 		npc = {}
 	},
 	{
 		speed = 75,
-		time = 60,
 		distance = 100,
+		time = 60,
 		char = 1,
 		target = 680,
 		npc = {}
 	},
 	{
 		speed = 75,
-		time = 60,
 		distance = 100,
+		time = 60,
 		char = 1,
 		target = 680,
 		npc = {}
 	},
 	{
 		speed = 75,
-		time = 60,
 		distance = 100,
+		time = 60,
 		char = 1,
 		target = 680,
 		npc = {}
 	},
 	{
 		speed = 75,
-		time = 60,
 		distance = 100,
+		time = 60,
 		char = 1,
 		target = 680,
 		npc = {}
 	},
 	{
 		speed = 75,
-		time = 60,
 		distance = 100,
+		time = 60,
 		char = 1,
 		target = 680,
 		npc = {}
 	},
 	{
 		speed = 75,
-		time = 60,
 		distance = 100,
+		time = 60,
 		char = 1,
 		target = 680,
 		npc = {}

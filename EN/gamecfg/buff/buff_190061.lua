@@ -18,8 +18,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 350
+				number = 350,
+				attr = "dodgeRate"
 			}
 		}
 	},
@@ -43,34 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 350
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffFixVelocity",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					add = 5,
-					mul = 0
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "dodgeRate",
-					number = 400
+					number = 350,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -95,8 +69,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 450
+					number = 400,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -121,8 +95,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 500
+					number = 450,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -147,8 +121,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 550
+					number = 500,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -173,8 +147,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 600
+					number = 550,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -199,8 +173,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 650
+					number = 600,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -225,8 +199,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 700
+					number = 650,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -251,8 +225,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 750
+					number = 700,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -277,15 +251,41 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 800
+					number = 750,
+					attr = "dodgeRate"
 				}
 			}
 		}
 	},
-	init_effect = "jinengchufared",
-	name = "",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffFixVelocity",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					add = 5,
+					mul = 0
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 800,
+					attr = "dodgeRate"
+				}
+			}
+		}
+	},
 	time = 6,
+	name = "",
+	init_effect = "jinengchufared",
 	picture = "",
 	desc = "",
 	stack = 1,

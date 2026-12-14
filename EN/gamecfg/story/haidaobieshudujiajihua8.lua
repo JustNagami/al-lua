@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Midsummer Returns: The Villa Reconstruction\n\n<size=45>8 All Is Done and It's Time to Party!</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_608",
 			hidePaintObj = true,
-			say = "In the underground game room, neon lights flicker and illuminate the figures of the guests.",
 			bgm = "story-dazy-style",
+			say = "In the underground game room, neon lights flicker and illuminate the figures of the guests.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_608",
 			hidePaintObj = true,
 			say = "Among the crowds, Hatsuzuki, wearing her beloved dress, gently shakes her glass with a strange, mischievous grin.",
@@ -53,10 +53,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_608",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900511,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There's only one rule to the game party tonight – have as much fun as you can!",
 			typewriter = {
 				speed = 0.05,
@@ -67,10 +67,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_608",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900511,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You, too, Commander! Have a good time!",
 			typewriter = {
 				speed = 0.05,
@@ -78,29 +78,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Taihou",
-			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			bgName = "bg_villaisland_cg3",
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You don't want to leave because I'm by your side, isn't that right, my Commander?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Formidable",
+			side = 2,
 			bgName = "bg_villaisland_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Taihou",
+			side = 2,
 			bgName = "bg_villaisland_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Formidable",
+			side = 2,
 			bgName = "bg_villaisland_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Taihou",
+			side = 2,
 			bgName = "bg_villaisland_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Formidable",
+			side = 2,
 			bgName = "bg_villaisland_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -199,8 +199,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Taihou",
+			side = 2,
 			bgName = "bg_villaisland_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -241,10 +241,10 @@ return {
 			portrait = 900511,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Hatsuzuki",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Hatsuzuki",
+			hidePaintObj = true,
 			say = "Sorry for butting in, but I've got drinks for you!",
 			typewriter = {
 				speed = 0.05,
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg3",
 			hidePaintObj = true,
 			say = "Hatsuzuki comes along, pushing a cart. She is my salvation in this moment of desperation.",
@@ -266,10 +266,10 @@ return {
 			portrait = 900511,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Hatsuzuki",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Hatsuzuki",
+			hidePaintObj = true,
 			say = "Heehee. Why are you making that face?",
 			typewriter = {
 				speed = 0.05,
@@ -280,10 +280,10 @@ return {
 			portrait = 900511,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Hatsuzuki",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Hatsuzuki",
+			hidePaintObj = true,
 			say = "Don't worry, I'm rooting for you in my heart!",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			portrait = 900511,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Hatsuzuki",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Hatsuzuki",
+			hidePaintObj = true,
 			say = "I'm not going to save you, though. I know how to pick my fights!",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			portrait = 201354,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Janus",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Janus",
+			hidePaintObj = true,
 			say = "Um, excuse me, Hatsuzuki... Could you bring us some juice?",
 			typewriter = {
 				speed = 0.05,
@@ -322,10 +322,10 @@ return {
 			portrait = 900511,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Hatsuzuki",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Hatsuzuki",
+			hidePaintObj = true,
 			say = "Sure thing!",
 			typewriter = {
 				speed = 0.05,
@@ -335,28 +335,28 @@ return {
 		{
 			portrait = 201354,
 			side = 2,
-			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_villaisland_cg3",
 			actorName = "Janus",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So... I can't take both feet off the ground at the same time?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -367,10 +367,10 @@ return {
 			portrait = 201354,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Janus",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Janus",
+			hidePaintObj = true,
 			say = "Ugh, this is so hard... Need to stay balanced, or I'll fall over!",
 			typewriter = {
 				speed = 0.05,
@@ -381,10 +381,10 @@ return {
 			portrait = 201340,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Jervis",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Jervis",
+			hidePaintObj = true,
 			say = "I'll keep you stable. Just breathe and take the shot.",
 			typewriter = {
 				speed = 0.05,
@@ -395,10 +395,10 @@ return {
 			portrait = 201354,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Janus",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Janus",
+			hidePaintObj = true,
 			say = "There! ...I-I did it! It went in.",
 			typewriter = {
 				speed = 0.05,
@@ -409,10 +409,10 @@ return {
 			portrait = 201340,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Jervis",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Jervis",
+			hidePaintObj = true,
 			say = "Ahem... Yes, it sure did.",
 			typewriter = {
 				speed = 0.05,
@@ -423,10 +423,10 @@ return {
 			portrait = 201340,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Jervis",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Jervis",
+			hidePaintObj = true,
 			say = "The cue ball, that is.",
 			typewriter = {
 				speed = 0.05,
@@ -437,10 +437,10 @@ return {
 			portrait = 201340,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Jervis",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Jervis",
+			hidePaintObj = true,
 			say = "I'm afraid that's a foul, Janus.",
 			typewriter = {
 				speed = 0.05,
@@ -451,10 +451,10 @@ return {
 			portrait = 201354,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Janus",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Janus",
+			hidePaintObj = true,
 			say = "A... A foul?!",
 			typewriter = {
 				speed = 0.05,
@@ -465,10 +465,10 @@ return {
 			portrait = 900511,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Hatsuzuki",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Hatsuzuki",
+			hidePaintObj = true,
 			say = "Hey! I've got the juice you asked for.",
 			typewriter = {
 				speed = 0.05,
@@ -489,8 +489,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg3",
 			hidePaintObj = true,
 			say = "Gallant and some friends are enthusiastically playing a board game. They raise their hands toward Hatsuzuki.",
@@ -503,10 +503,10 @@ return {
 			portrait = 900511,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Hatsuzuki",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Hatsuzuki",
+			hidePaintObj = true,
 			say = "I'll be right there!",
 			typewriter = {
 				speed = 0.05,
@@ -517,10 +517,10 @@ return {
 			portrait = 207040,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Victorious",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Victorious",
+			hidePaintObj = true,
 			say = "You certainly look busy. Perhaps you need the help of a gorgeous lady like me, hmm?",
 			typewriter = {
 				speed = 0.05,
@@ -531,10 +531,10 @@ return {
 			portrait = 207040,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Victorious",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Victorious",
+			hidePaintObj = true,
 			say = "I'm willing to lend a hand, but first, you must praise the beauty of the Royal Navy!",
 			typewriter = {
 				speed = 0.05,
@@ -545,10 +545,10 @@ return {
 			portrait = 202200,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Sirius",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Sirius",
+			hidePaintObj = true,
 			say = "Miss Victorious, here is the wine that you ordered.",
 			typewriter = {
 				speed = 0.05,
@@ -559,10 +559,10 @@ return {
 			portrait = 207040,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Victorious",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Victorious",
+			hidePaintObj = true,
 			say = "Actually, I withdraw my offer. Helping people just doesn't work to accentuate my beauty.",
 			typewriter = {
 				speed = 0.05,
@@ -573,26 +573,26 @@ return {
 			portrait = 201390,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actorName = "Gallant",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What?! Nooo! Why'd I have to draw the go-to-jail card?!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -629,10 +629,10 @@ return {
 			portrait = 601070,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Pompeo Magno",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Pompeo Magno",
+			hidePaintObj = true,
 			say = "Have no fear! Captain Pompey will save you!",
 			typewriter = {
 				speed = 0.05,
@@ -643,10 +643,10 @@ return {
 			portrait = 601070,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Pompeo Magno",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Pompeo Magno",
+			hidePaintObj = true,
 			say = "With this card, I'll... Hm? \"Swap\"? My character swaps statuses with the player ahead of me?",
 			typewriter = {
 				speed = 0.05,
@@ -657,10 +657,10 @@ return {
 			portrait = 601070,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Pompeo Magno",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Pompeo Magno",
+			hidePaintObj = true,
 			say = "Well... It's just a game! A trifling matter like this could never perturb the almighty Captain Pompey!",
 			typewriter = {
 				speed = 0.05,
@@ -671,10 +671,10 @@ return {
 			portrait = 601070,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Pompeo Magno",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Pompeo Magno",
+			hidePaintObj = true,
 			say = "Urgh... My stomach hurts all of a sudden... Can I leave my seat for five minu– Actually, until the end of the round?",
 			typewriter = {
 				speed = 0.05,
@@ -685,10 +685,10 @@ return {
 			portrait = 501020,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Fu Shun",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Fu Shun",
+			hidePaintObj = true,
 			say = "Oh, a property purchase card! It's for the... Wait, it's for the haunted hotel?! Oh hell yeah!",
 			typewriter = {
 				speed = 0.05,
@@ -699,10 +699,10 @@ return {
 			portrait = 601070,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Pompeo Magno",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Pompeo Magno",
+			hidePaintObj = true,
 			say = "So, owning this property means you can actually make everyone who passes by cough up a hefty sightseeing fee?!",
 			typewriter = {
 				speed = 0.05,
@@ -713,10 +713,10 @@ return {
 			portrait = 601070,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Pompeo Magno",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Pompeo Magno",
+			hidePaintObj = true,
 			say = "Phew! Good thing I landed in prison. Hahaha!",
 			typewriter = {
 				speed = 0.05,
@@ -740,10 +740,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			portrait = 501070,
-			dir = 1,
-			actorName = "Fei Yuen",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 501070,
+			actorName = "Fei Yuen",
 			hidePaintObj = true,
 			say = "Did you say... \"haunted\"?",
 			typewriter = {
@@ -752,8 +752,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg3",
 			hidePaintObj = true,
 			say = "The very next moment, Fei Yuen's piece rushes toward the haunted hotel without a hint of hesitation.",
@@ -766,10 +766,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			portrait = 501070,
-			dir = 1,
-			actorName = "Fei Yuen",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 501070,
+			actorName = "Fei Yuen",
 			hidePaintObj = true,
 			say = "Heheh! Lady Yuen's time has come!",
 			typewriter = {
@@ -781,10 +781,10 @@ return {
 			portrait = 501070,
 			side = 2,
 			bgName = "bg_villaisland_cg3",
-			hidePaintObj = true,
+			actorName = "Fei Yuen",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Fei Yuen",
+			hidePaintObj = true,
 			say = "Onward at full speed! This is our vacation adventure!",
 			typewriter = {
 				speed = 0.05,
@@ -792,8 +792,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg3",
 			hidePaintObj = true,
 			say = "Just as her piece lands on the haunted hotel, Janus finally sinks a red ball into the pocket.",
@@ -803,8 +803,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg3",
 			hidePaintObj = true,
 			say = "After an intense feeding battle, Taihou and Formidable, in a synchronized move, launch their next offensive...",
@@ -814,8 +814,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg3",
 			hidePaintObj = true,
 			say = "Amidst cheers and laughter, all my fatigue melts into pleasant memories. Our hard work has paid off.",
@@ -825,8 +825,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg3",
 			hidePaintObj = true,
 			say = "This never-ending villa vacation has only just begun.",
@@ -836,8 +836,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			bgName = "bg_villaisland_3",
 			asideType = 1,
 			bgm = "story-dazy-style",
@@ -848,17 +848,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10031",
 	mode = 9,
+	id = "ISLANDTALK10031",
 	map = {
 		{
 			100300,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "Manager of Logistics",
 			animation = "nod",
 			characterId = 100300,
 			say = "Building materials, tools, supplies – as long as you can find it in the harbor, I'll try my best to procure it.",
-			subName = "Manager of Logistics",
 			face2Face = {
 				{
 					0,

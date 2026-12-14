@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "damageToArmorRateEnhance_3",
-				number = 0.01
+				number = 0.01,
+				attr = "damageToArmorRateEnhance_3"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "damageToArmorRateEnhance_2",
-				number = 0.01
+				number = 0.01,
+				attr = "damageToArmorRateEnhance_2"
 			}
 		}
 	},
@@ -36,8 +36,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.01
+					number = 0.01,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			},
 			{
@@ -46,32 +46,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.01
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.02
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.02
+					number = 0.01,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -84,8 +60,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.03
+					number = 0.02,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			},
 			{
@@ -94,8 +70,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.03
+					number = 0.02,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -108,8 +84,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.04
+					number = 0.03,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			},
 			{
@@ -118,8 +94,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.04
+					number = 0.03,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -132,8 +108,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.05
+					number = 0.04,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			},
 			{
@@ -142,8 +118,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.05
+					number = 0.04,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -156,8 +132,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.06
+					number = 0.05,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			},
 			{
@@ -166,8 +142,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.06
+					number = 0.05,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -180,8 +156,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.07
+					number = 0.06,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			},
 			{
@@ -190,8 +166,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.07
+					number = 0.06,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -204,8 +180,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.08
+					number = 0.07,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			},
 			{
@@ -214,8 +190,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.08
+					number = 0.07,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -228,8 +204,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.09
+					number = 0.08,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			},
 			{
@@ -238,8 +214,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.09
+					number = 0.08,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
@@ -252,8 +228,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.1
+					number = 0.09,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			},
 			{
@@ -262,15 +238,39 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_2",
-					number = 0.1
+					number = 0.09,
+					attr = "damageToArmorRateEnhance_2"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.1,
+					attr = "damageToArmorRateEnhance_3"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.1,
+					attr = "damageToArmorRateEnhance_2"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "属性提升",
 	stack = 1,

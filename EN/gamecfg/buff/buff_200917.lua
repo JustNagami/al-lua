@@ -33,14 +33,14 @@ return {
 	},
 	{},
 	{},
-	init_effect = "",
-	name = "2024阿尔萨斯活动 潜艇功能",
 	time = 1,
-	color = "yellow",
+	name = "2024阿尔萨斯活动 潜艇功能",
+	init_effect = "",
+	id = 200917,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 200917,
+	color = "yellow",
 	icon = 200917,
 	last_effect = ""
 }

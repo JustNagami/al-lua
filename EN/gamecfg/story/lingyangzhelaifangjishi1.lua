@@ -8,30 +8,30 @@ return {
 	},
 	scripts = {
 		{
-			actor = 206030,
-			side = 2,
 			bgName = "star_level_bg_700",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Oh, big brother! And Navi, too.",
 			bgm = "qe-ova-1",
+			actor = 206030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Oh, big brother! And Navi, too.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -42,10 +42,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_700",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "Navi",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey, look at that, dweeb. This girl's just standing there with her stuffed animal, doing nothing. What's up with that?",
 			typewriter = {
 				speed = 0.05,
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_700",
 			hidePaintObj = true,
 			say = "Unicorn nods a little, then shakes her head.",
@@ -122,12 +122,12 @@ return {
 			}
 		},
 		{
-			actor = 206030,
 			side = 2,
 			bgName = "star_level_bg_700",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But when I got here, I had no idea what to do, so I've just been standing here and thinking...",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_700",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(Tell her the thought is good enough.)",
 			typewriter = {
 				speed = 0.05,
@@ -162,10 +162,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_700",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(Tell her you're glad that she's here.)",
 			typewriter = {
 				speed = 0.05,
@@ -199,8 +199,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_700",
 			hidePaintObj = true,
 			say = "Unicorn smiles brightly.",
@@ -213,10 +213,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_700",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "Navi",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh. So you don't have to try so hard for this dweeb to approve of you.",
 			typewriter = {
 				speed = 0.05,
@@ -227,10 +227,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_700",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "Navi",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "N-not that I care about anyone's approval!",
 			typewriter = {
 				speed = 0.05,
@@ -241,10 +241,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_700",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			fontsize = 24,
 			actor = -2,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "I was just thinking that maybe, at times, it wouldn't be so bad to have someone pay a little extra attention to me...",
 			typewriter = {
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_700",
 			hidePaintObj = true,
 			say = "I give Unicorn a gentle pat on the head, then leave with Navi.",

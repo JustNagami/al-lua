@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-suihuoproject",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_324",
 			say = "A star blazed on in the boundless expanse of space.",
 			typewriter = {
@@ -37,9 +37,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_324",
 			say = "Around that star, in space that was normally empty, a few semicircular frameworks appeared.",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_324",
 			say = "Countless spacecraft swarmed around the structures, working to complete them.",
 			typewriter = {
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_324",
 			say = "Using singularities formed by solar wind, they traveled from here to their destinations, gradually extending the frameworks.",
 			typewriter = {
@@ -243,30 +243,30 @@ return {
 			}
 		},
 		{
-			actor = 900530,
+			bgm = "theme-unknown-undefined",
 			side = 2,
 			bgName = "star_level_bg_493",
-			hideRecordIco = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 900530,
 			nameColor = "#A9F548FF",
 			say = "??? - ???",
-			bgm = "theme-unknown-undefined",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -277,24 +277,24 @@ return {
 			actor = 900530,
 			side = 2,
 			bgName = "star_level_bg_493",
-			nameColor = "#A9F548FF",
-			withoutActorName = true,
-			say = "Light brighter than the sun itself burned high in the firmament.",
 			hideRecordIco = true,
+			withoutActorName = true,
+			nameColor = "#A9F548FF",
+			say = "Light brighter than the sun itself burned high in the firmament.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 900530,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_493",
 			side = 2,
+			bgName = "star_level_bg_493",
 			dir = 1,
+			hideRecordIco = true,
+			actor = 900530,
 			actorName = "??",
 			say = "...",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -303,8 +303,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900467,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 0,
 						y = 0
@@ -313,14 +313,14 @@ return {
 			}
 		},
 		{
-			actor = 900530,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_493",
 			side = 2,
+			bgName = "star_level_bg_493",
 			dir = 1,
+			hideRecordIco = true,
+			actor = 900530,
 			actorName = "??",
 			say = "...",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -329,8 +329,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900481,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 0,
 						y = 0
@@ -339,14 +339,14 @@ return {
 			}
 		},
 		{
-			actor = 900530,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_493",
 			side = 2,
+			bgName = "star_level_bg_493",
 			dir = 1,
+			hideRecordIco = true,
+			actor = 900530,
 			actorName = "?",
 			say = "Enough staring already.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -355,8 +355,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900284,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 0,
 						y = 0
@@ -365,14 +365,14 @@ return {
 			}
 		},
 		{
-			actor = 900530,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_493",
 			side = 2,
+			bgName = "star_level_bg_493",
 			dir = 1,
+			hideRecordIco = true,
+			actor = 900530,
 			actorName = "?",
 			say = "It's time to go.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -392,14 +392,14 @@ return {
 			}
 		},
 		{
-			actor = 900530,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_493",
 			side = 2,
+			bgName = "star_level_bg_493",
 			dir = 1,
+			hideRecordIco = true,
+			actor = 900530,
 			actorName = "?",
 			say = "Good luck to you...",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -419,14 +419,14 @@ return {
 			}
 		},
 		{
-			actor = 900530,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_493",
 			side = 2,
+			bgName = "star_level_bg_493",
 			dir = 1,
+			hideRecordIco = true,
+			actor = 900530,
 			actorName = "?",
 			say = "Tower.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "battle-shenguang-freely",
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "battle-shenguang-freely",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -102,12 +102,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_307",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -153,11 +153,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "Republic of Venice",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "They're actually pushing us back...",
@@ -167,11 +167,11 @@ return {
 			}
 		},
 		{
-			actor = 9703060,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "Republic of Venice",
 			dir = 1,
+			actor = 9703060,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "It's hard to fully carry out an ambush decided on the spur of the moment.",
@@ -181,11 +181,11 @@ return {
 			}
 		},
 		{
-			actor = 9703060,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "Republic of Venice",
 			dir = 1,
+			actor = 9703060,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Victory is out of our grasp... We should retreat, Trento.",
@@ -195,11 +195,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "Republic of Venice",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "You're right... I thought this was our chance to take her out, but alas...",
@@ -209,11 +209,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "Republic of Venice",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Next time we meet, Marco Polo, we will attack you head-on.",
@@ -223,8 +223,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1,
 					dur = 1,
 					x = 2500
@@ -290,11 +290,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I AM calm. Why pursue them in the first place and risk walking into another trap of theirs?",

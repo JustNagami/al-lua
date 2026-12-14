@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"The Opulent! The Glamorous! Luxury Bay!\n\n<size=45>19 The Missing Jewel that Shows Itself</size>",
@@ -32,9 +32,9 @@ return {
 				3
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -45,10 +45,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900543,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I just saw something unbelievable...",
 			typewriter = {
 				speed = 0.05,
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_660",
 			hidePaintObj = true,
 			say = "The moment I step off the elevator at the top level of the hotel, Janus leaps into my arms like a scared kitten.",
@@ -67,8 +67,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_660",
 			hidePaintObj = true,
 			say = "I catch her and comb my fingers through her hair to calm her.",
@@ -91,27 +91,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_660",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_660",
 			say = "I came here because Akashi sent me an emergency call, but I have no idea what happened.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -122,10 +122,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900543,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It happened while I was going to call the kitties for meal time...",
 			typewriter = {
 				speed = 0.05,
@@ -136,10 +136,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900543,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Something shiny was bobbing up and down inside the pool!",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900543,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So I looked in, and...",
 			typewriter = {
 				speed = 0.05,
@@ -164,10 +164,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
+			actorName = "？？？",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "？？？",
+			hidePaintObj = true,
 			say = "The Star of Luxury was in there! The missing jewel was inside the pool of all places, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_660",
 			hidePaintObj = true,
 			say = "The elevator door behind me opens with me a \"ding,\" and Akashi bolts out and dives straight into the pool to try to fish up the jewel.",
@@ -194,10 +194,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My deposit is safe now, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -205,8 +205,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_660",
 			hidePaintObj = true,
 			say = "Akashi flails around inside the water to search for the jewel, but she comes up empty-handed.",
@@ -242,10 +242,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900543,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "R-right... I've never seen anything like this before...",
 			typewriter = {
 				speed = 0.05,
@@ -256,10 +256,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900543,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So I immediately went to call for help...",
 			typewriter = {
 				speed = 0.05,
@@ -283,10 +283,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And yet when we arrived here, there was nothing in the pool!",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's not there! I can't find it! Where did it go, nya?!",
 			typewriter = {
 				speed = 0.05,
@@ -308,8 +308,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -321,10 +321,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I dove in to look for it too, but there really was nothing in there~",
 			typewriter = {
 				speed = 0.05,
@@ -335,10 +335,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Perhaps you mistook it for something else? We cannot discredit the possibility of a mirage!",
 			typewriter = {
 				speed = 0.05,
@@ -349,10 +349,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Given it was floating in the water, maybe it just flew off on its own?",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Come to think of it, how is a big, heavy jewel supposed to float on top of water anyway?",
 			typewriter = {
 				speed = 0.05,
@@ -377,10 +377,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900543,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "B-but, I really did see it with my own eyes...",
 			typewriter = {
 				speed = 0.05,
@@ -417,9 +417,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In other words, there must be some trick at play at here. Such as...",
 			typewriter = {
 				speed = 0.05,
@@ -440,10 +440,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nyaaaah! Who cares how it was floating?! The problem is that it isn't here!",
 			typewriter = {
 				speed = 0.05,
@@ -459,10 +459,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My money... Err, I mean, our vacation is hanging in the balance here! We have to find that jewel, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -473,10 +473,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander! You've got to get all hands on deck, including the security team, and start looking into this, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -526,10 +526,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nya...?",
 			typewriter = {
 				speed = 0.05,
@@ -540,10 +540,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's right! We're all dyin' to sunbathe on the beach!",
 			typewriter = {
 				speed = 0.05,
@@ -554,10 +554,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you really want us to help you search for it... You'll need to reward us considerably.",
 			typewriter = {
 				speed = 0.05,
@@ -568,10 +568,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wh-what do you mean, nya...?",
 			typewriter = {
 				speed = 0.05,
@@ -608,10 +608,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ugh... F-fine, I'll do it, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -622,10 +622,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I-I'll cover all costs pertaining to this search, nya...! So long as we find that jewel, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -633,8 +633,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Everyone",
+			side = 2,
 			bgName = "star_level_bg_660",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -658,8 +658,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_660",
 			hidePaintObj = true,
 			say = "And so, our search for the missing Star of Luxury begins...",

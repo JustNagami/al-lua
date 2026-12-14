@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "login-2022401us",
 			side = 2,
 			bgName = "bg_qiyuan_cg7",
+			soundeffect = "event:/battle/boom2",
+			bgm = "login-2022401us",
 			nameColor = "#A9F548FF",
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "Amidst explosions and blinding light, a faint gap in the Calamitous One's seemingly flawless defenses finally reveals itself.",
 			typewriter = {
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Masséna",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "Right then, Masséna turns into a ray of blue light and thrusts at the Calamitous One.",
 			typewriter = {
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"Futile. Barrage Curtain!\"",
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "With those words, the ancient golem further intensifies its onslaught. A web of cannon fire envelops the surroundings as the thick mist becomes blazing hot.",
 			typewriter = {
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "Masséna's evasive maneuvers, however, are impeccably on point, and she takes not a single hit. Not even a scorching spark is able to come near her.",
 			typewriter = {
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "Once her target is finally within range, she twirls her body and adjusts her position with an adept spin.",
 			typewriter = {
@@ -160,8 +160,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "Then, the very next moment...",
 			typewriter = {
@@ -170,8 +170,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "Several azure shadows take form around her and lunge toward the Calamitous One with great force.",
 			typewriter = {
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Masséna",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"You... What?\"",
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"My wounds... aren't healing...\"",
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"Most... impressive.\"",
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"But you shall pay dearly for angering me.\"",
@@ -236,8 +236,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "Slowly, the Calamitous One raises her arm. A tear forms in the sky, from which boundless malice and a fiery meteor emerge.",
 			typewriter = {
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"How long are you going to play games with those little insects, Clemenceau?\"",
@@ -270,8 +270,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"Finish them already! Before you're consumed by the shadow of death that cursed you!\"",
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "A pitch-black magic circle appears at Clemenceau's feet which then instantly moves directly below the meteor's projection.",
 			typewriter = {
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"What are you doing?\"",
@@ -455,8 +455,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"You will die.\"",
@@ -494,8 +494,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "Clemenceau's expression twists in agony. It's like something is draining all the life force out of her.",
 			typewriter = {
@@ -504,8 +504,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "Countless black chains rise from the magic circle, each one binding itself to the meteor, locked in place by incantations.",
 			typewriter = {
@@ -540,8 +540,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"I will return this land one day. You will be no more than bones in the ground by then.\"",
@@ -619,14 +619,14 @@ return {
 			}
 		},
 		{
-			actor = 402071,
 			side = 2,
 			bgName = "bg_qiyuan_cg7",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "For the first time, Codex Magicus shows its true self. A soft light illuminates the meteor as pure-white flowers bloom from it one after another.",
 			hideRecordIco = true,
+			actor = 402071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "For the first time, Codex Magicus shows its true self. A soft light illuminates the meteor as pure-white flowers bloom from it one after another.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -723,8 +723,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "In the final moment before my consciousness goes out from exhaustion, I issue the attack order. Mustering my last ounce of strength, I throw the evil-cleansing arrow forward.",
 			typewriter = {
@@ -733,8 +733,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "The blessed Elder Elf's Arrow pierces right through the Calamitous One's chest.",
 			typewriter = {
@@ -743,8 +743,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "Her death is not a cold, lonesome one. A clean light bursts out from the wound in her chest, like moonlight – it's her annihilation, but also her salvation.",
 			typewriter = {
@@ -753,9 +753,9 @@ return {
 			}
 		},
 		{
+			spacing = 40,
 			time = 50,
 			mode = 6,
-			spacing = 40,
 			bgm = "theme-fushun-adventure",
 			layout = {
 				{

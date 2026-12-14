@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				quota = 2,
-				time = 20,
 				target = "TargetSelf",
+				time = 20,
 				random_skill_tag = "xiaoyunxianbaowu"
 			}
 		}
@@ -26,12 +26,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152454,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152454,
+	color = "yellow",
 	icon = 152450,
 	last_effect = ""
 }

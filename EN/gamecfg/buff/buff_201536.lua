@@ -26,17 +26,17 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 0.2,
+				target = "TargetSelf",
 				skill_id = 201536
 			}
 		}
 	},
 	{},
 	{},
-	time = 1.5,
-	name = "2025风帆三期EX 莱姆号 空袭监听",
 	init_effect = "",
+	name = "2025风帆三期EX 莱姆号 空袭监听",
+	time = 1.5,
 	stack = 1,
 	id = 201536,
 	picture = "",

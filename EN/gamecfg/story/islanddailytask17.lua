@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK17",
 	mode = 10,
+	id = "ISLANDDAILYTASK17",
 	map = {
 		{
 			100500,
@@ -19,8 +19,8 @@ return {
 	},
 	scripts = {
 		{
-			characterId = 0,
 			say = "Amerigo, I got them to calm down.",
+			characterId = 0,
 			face2Face = {
 				{
 					0,
@@ -33,46 +33,46 @@ return {
 			}
 		},
 		{
+			say = "Really? You did?",
 			animation = "amaze",
 			characterId = 100500,
 			subName = "Manager of the Ranch",
-			say = "Really? You did?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "You just need to find their cozy place and comfort them patiently.",
 			animation = "nod",
 			characterId = 0,
-			say = "You just need to find their cozy place and comfort them patiently.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "But that's exactly what I tried...",
 			subName = "Manager of the Ranch",
 			characterId = 100500,
-			say = "But that's exactly what I tried...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Was I just not patient enough? That can't be it, right?",
 			animation = "doubt",
 			characterId = 100500,
 			subName = "Manager of the Ranch",
-			say = "Was I just not patient enough? That can't be it, right?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "Take it easy. Try doing it nice and slow from now on.",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,8 +1,8 @@
 return {
-	id = 201783,
-	name = "2026伯利欣根活动 EX 治疗窃取",
 	cd = 0,
+	name = "2026伯利欣根活动 EX 治疗窃取",
 	painting = 0,
+	id = 201783,
 	effect_list = {
 		{
 			target_choise = "TargetSelf",

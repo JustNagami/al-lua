@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Whence Flowers Bear No Fruit\n\n<size=45>6 Obsession Rooted in the Past</size>",
@@ -14,13 +14,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			bgm = "nagato-boss",
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "nagato-boss",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -92,29 +92,29 @@ return {
 			}
 		},
 		{
-			actor = 9706010,
-			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 9706010,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Kh... I'm losing my mind here. I wanna cut something!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -135,29 +135,29 @@ return {
 			}
 		},
 		{
-			actor = 305110,
-			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hold on a second! Zuihou, Zuikaku!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -168,10 +168,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Are you saying those META ships are this branch's... OUR Hiyou and Junyou?",
 			typewriter = {
 				speed = 0.05,
@@ -416,10 +416,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yamashiro gave me this paralyzing agent... Uhh, let's see...",
 			typewriter = {
 				speed = 0.05,
@@ -427,12 +427,12 @@ return {
 			}
 		},
 		{
-			actor = 306040,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There! If we use this, we can temporarily suppress them! Then, we use the opportunity to rush in and go for the K.O.!",
 			typewriter = {
 				speed = 0.05,
@@ -484,13 +484,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -500,10 +500,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey, everyone! Sorry, I was eavesdropping a little!",
 			typewriter = {
 				speed = 0.05,
@@ -514,10 +514,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My mansion has a defensive barrier set up around it. We should be able to purify them there!",
 			typewriter = {
 				speed = 0.05,
@@ -528,10 +528,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Please! Just get them to me, and I'll handle the rest!",
 			typewriter = {
 				speed = 0.05,
@@ -555,10 +555,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't mention it. I'm just doing what's right.",
 			typewriter = {
 				speed = 0.05,
@@ -569,10 +569,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There you have it, everyone. Let's ground those two!",
 			typewriter = {
 				speed = 0.05,
@@ -585,28 +585,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_192",
+			bgm = "musashi-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sometime later, at Yamashiro's mansion...",
-			bgm = "musashi-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -614,8 +614,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
 			hidePaintObj = true,
 			say = "The gang managed to drag Hiyou and Junyou to the mansion, where they quickly set upon the purification ritual.",
@@ -625,8 +625,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
 			hidePaintObj = true,
 			say = "As Zuikaku theorized, their META corrosion hadn't advanced far enough to block their recovery.",
@@ -730,10 +730,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oooh, I'm so happy you're okay!",
 			typewriter = {
 				speed = 0.05,
@@ -944,10 +944,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is it an illusion made by the contaminated Prime Barrier?",
 			typewriter = {
 				speed = 0.05,
@@ -1033,29 +1033,29 @@ return {
 			}
 		},
 		{
-			actor = 307060,
-			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I-I had no idea all of that happened...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

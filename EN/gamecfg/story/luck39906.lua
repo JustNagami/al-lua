@@ -1,8 +1,8 @@
 return {
-	id = "LUCK39906",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK39906",
+	fadein = 1.5,
 	scripts = {
 		{
 			actor = 399060,
@@ -23,8 +23,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 399060,
 			dir = 1,
+			actor = 399060,
 			say = "However, because my power grows, it's only natural that your offerings to the Dragon God double as well.",
 			painting = {
 				alpha = 0.3,
@@ -39,8 +39,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 399060,
 			dir = 1,
+			actor = 399060,
 			say = "To receive, you have to give. Surely you understand this principle, Commander?",
 			painting = {
 				alpha = 0.3,
@@ -55,8 +55,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 399060,
 			dir = 1,
+			actor = 399060,
 			say = "What I'm saying is... Offer the Dragon God more snacks, and make the contents of the snacks better!",
 			painting = {
 				alpha = 0.3,

@@ -5,9 +5,9 @@ var_0_0.edge2area = {
 	default = "map_middle"
 }
 var_0_0.Buildings = {
-	[13] = "jiujiuchonglang",
-	[15] = "huahuashijie",
 	[16] = "jiujiupubu",
+	[15] = "huahuashijie",
+	[13] = "jiujiuchonglang",
 	[14] = "jiujiutiaoshui"
 }
 

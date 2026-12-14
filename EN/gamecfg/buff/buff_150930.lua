@@ -6,8 +6,8 @@ return {
 				"onBeHit"
 			},
 			arg_list = {
-				countTarget = 9,
 				time = 1,
+				countTarget = 9,
 				countType = 150930
 			}
 		},
@@ -17,8 +17,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 150930,
+				target = "TargetSelf",
 				countType = 150930
 			}
 		},
@@ -28,8 +28,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 150931,
+				target = "TargetSelf",
 				countType = 150930
 			}
 		}
@@ -47,12 +47,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 150930,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150930,
+	color = "red",
 	icon = 150930,
 	last_effect = ""
 }

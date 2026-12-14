@@ -16,9 +16,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 114119,
 				time = 10,
-				target = "TargetSelf",
-				skill_id = 114119
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -32,14 +32,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "光明之风",
 	time = 0,
-	color = "red",
+	name = "光明之风",
+	init_effect = "",
+	id = 114110,
 	picture = "",
 	desc = "每10秒，触发光明之风",
 	stack = 1,
-	id = 114110,
+	color = "red",
 	icon = 114110,
 	last_effect = ""
 }

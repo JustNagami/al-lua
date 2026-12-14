@@ -7,15 +7,15 @@ return {
 	},
 	scripts = {
 		{
-			bgName = "bg_zhenlixueyuan_cg2",
 			mode = 1,
 			asideType = 4,
+			bgName = "bg_zhenlixueyuan_cg2",
 			spacing = 30,
 			bgm = "story-richang-afterschool",
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,14 +47,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -74,29 +74,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "After a blinding flash of light, I open my eyes and find myself in the center of a massive teleportation device.",
 			bgm = "story-nonightcity",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "After a blinding flash of light, I open my eyes and find myself in the center of a massive teleportation device.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -107,10 +107,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 701091,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Welcome to BoMST, legendary Agent {playername}!",
 			typewriter = {
@@ -122,10 +122,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
-			NextIcon = 1,
 			dir = 1,
-			actor = 701091,
 			nameColor = "#A9F548FF",
+			actor = 701091,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "You've finally answered my direct summons!",
 			typewriter = {
@@ -156,11 +156,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_156",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 701091,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "That's short for the Bureau of Magical Science and Technology!",
 			typewriter = {
@@ -172,11 +172,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_156",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 2,
 			actor = 701091,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Hold your horses, now. I'm trying to explain the whole adventure part!",
 			typewriter = {
@@ -188,11 +188,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_156",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 3,
 			actor = 701091,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "STOP! Shut up! Do you want us to get sued? I know it's similar, but that's not what this is!",
 			typewriter = {
@@ -204,10 +204,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 701091,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "At any rate, our office has decided to entrust you with an SSS-grade mission.",
 			typewriter = {
@@ -216,13 +216,13 @@ return {
 			}
 		},
 		{
-			actor = 701091,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_156",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_156",
+			dir = 1,
+			actor = 701091,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Your destination is Veritas Academy. Mariya, the imperial princess of a neighboring nation, will be studying there for seven days.",
 			typewriter = {
 				speed = 0.05,
@@ -233,10 +233,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 701091,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "You must infiltrate the academy as a student. Ensure that she is protected, and neutralize any and all threats.",
 			typewriter = {
@@ -245,13 +245,13 @@ return {
 			}
 		},
 		{
-			actor = 701091,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_156",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_156",
+			dir = 1,
+			actor = 701091,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "We have also positioned another agent inside the academy to assist you.",
 			typewriter = {
 				speed = 0.05,
@@ -262,10 +262,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 701091,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Once you're in, you should be able to establish contact through a secret code.",
 			typewriter = {
@@ -277,10 +277,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 701091,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "If you can get through those seven days without incident, you can consider your mission a success."
 		},
@@ -288,10 +288,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I don't feel so good about the \"without incident\" part...",
 			typewriter = {
 				speed = 0.05,
@@ -302,10 +302,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 701091,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "That's enough tutorializing! Go, my legendary agent! Head to Veritas Academy and begin your mission!",
 			typewriter = {
@@ -314,20 +314,20 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

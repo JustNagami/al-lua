@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "storymap_lianhediguo",
+			bgm = "theme-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The next day, the four freelancers joined us on the Tribunal's Hand. We arrived at the Regensburg City entrance to the divine waterways.",
-			bgm = "theme-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,10 +31,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Though called divine by the locals, they were really a network of canals left by the Antiochus.",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -48,10 +48,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This canal network did more than just connect the Empire's major cities – it also featured various so-called \"divine relays\" along its route, aiding in long-distance communication.",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -65,10 +65,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Large, high-speed transport vessels were positioned within as well. Since the Tribunal's Hand fit inside, we opted to travel that way.",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -82,10 +82,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The waterways were technically owned by the Emperor of the Holy Unitas Empire.",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -99,10 +99,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "However, management of them was delegated to specific people.",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -116,10 +116,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "Regardless of these details, traveling from Regensburg City to Brandenburg meant passing through three other cities.",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "Regardless of these details, traveling from Regensburg City to Brandenburg meant passing through three other cities.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -133,10 +133,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "These were Strasbourg City, Mainz City, and Magdeburg City, in order.",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "These were Strasbourg City, Mainz City, and Magdeburg City, in order.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -151,10 +151,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "Based on our speed so far, we would reach Strasbourg City this evening.",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "Based on our speed so far, we would reach Strasbourg City this evening.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -170,10 +170,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "There, we would rendezvous with U-2501 and Z15 to bring them along.",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "There, we would rendezvous with U-2501 and Z15 to bring them along.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -192,28 +192,28 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_518",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, we've received confirmation that the route ahead is clear. We may launch the transport ship now.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -234,22 +234,22 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -271,20 +271,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_557",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "The transport ship arrives at Strasbourg City, bathed in evening light.",
+			bgName = "star_level_bg_557",
 			bgm = "story-hrr",
+			say = "The transport ship arrives at Strasbourg City, bathed in evening light.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "Elbe, the person in charge of this waterway, comes to greet us at the entrance. U-2501 and Z15 are with her.",
@@ -303,8 +303,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "Unfortunately, they come with bad tidings.",
@@ -314,11 +314,11 @@ return {
 			}
 		},
 		{
-			actor = 401150,
 			side = 2,
 			bgName = "star_level_bg_557",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 401150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We finished our investigation, everyone!",
@@ -373,11 +373,11 @@ return {
 			}
 		},
 		{
-			actor = 9706050,
 			side = 2,
 			bgName = "star_level_bg_557",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9706050,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Ugh... As if we didn't have enough trouble on our hands.",

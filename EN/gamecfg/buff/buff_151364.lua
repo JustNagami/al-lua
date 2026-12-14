@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "jinengchufared",
+	id = 151364,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151364,
+	color = "red",
 	icon = 151360,
 	last_effect = "",
 	blink = {
@@ -24,8 +24,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_U552SKILL",
-				number = 0.1
+				number = 0.1,
+				attr = "DMG_TAG_EHC_U552SKILL"
 			}
 		}
 	}

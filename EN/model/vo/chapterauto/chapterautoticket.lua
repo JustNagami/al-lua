@@ -1,9 +1,9 @@
 local var_0_0 = class("ChapterAutoTicket")
 
 var_0_0.TYPE = {
-	MAIN = 1,
+	TIME = 3,
 	WORLD = 2,
-	TIME = 3
+	MAIN = 1
 }
 var_0_0.GET_SHOW_ID = {
 	[var_0_0.TYPE.MAIN] = 68710,
@@ -103,9 +103,9 @@ function var_0_0.GetExpireTimeByArg(arg_11_0)
 				local var_15_3 = (var_15_1 - 1) % 12 + 1
 
 				return var_11_2:Table2ServerTime({
-					sec = 0,
-					min = 0,
 					hour = 0,
+					min = 0,
+					sec = 0,
 					day = 1,
 					year = var_15_2,
 					month = var_15_3
@@ -115,9 +115,9 @@ function var_0_0.GetExpireTimeByArg(arg_11_0)
 				local var_16_0 = tonumber(var_11_2:STimeDescS(var_11_2:GetServerTime(), "%Y")) + var_11_1 + 1
 
 				return var_11_2:Table2ServerTime({
-					min = 0,
-					month = 1,
 					hour = 0,
+					month = 1,
+					min = 0,
 					sec = 0,
 					day = 1,
 					year = var_16_0

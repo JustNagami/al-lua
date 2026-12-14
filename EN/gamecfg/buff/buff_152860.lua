@@ -30,14 +30,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 152860,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152860,
+	color = "red",
 	icon = 152860,
 	last_effect = ""
 }

@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,20 +32,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_305",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "After traversing the waterway to Genoa, Götz's team rushed to the Hagiobull Alliance military base.",
+			bgName = "star_level_bg_305",
 			bgm = "theme-hrr",
+			say = "After traversing the waterway to Genoa, Götz's team rushed to the Hagiobull Alliance military base.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "As a coastal city protected by the Imperial barrier, Genoa had preserved a portion of the coastal region.",
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "This made it the ideal location to observe the netherworld and perform deep-dives, and many of the remnants of the Sardegnia League's forces were concentrated here.",
@@ -186,11 +186,11 @@ return {
 			}
 		},
 		{
-			actor = 602040,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 602040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Avignon isn't too far away. Once their ritual is done, we can come up with an excuse to make them come here.",
@@ -285,11 +285,11 @@ return {
 			}
 		},
 		{
-			actor = 602040,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 602040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When will you go under? And how deep do you plan to?",
@@ -314,11 +314,11 @@ return {
 			}
 		},
 		{
-			actor = 408150,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 408150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I want to confirm some theories...",
@@ -441,11 +441,11 @@ return {
 			}
 		},
 		{
-			actor = 408150,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 408150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It might not only include evil thoughts... Maybe it includes negative emotion, too... [As the war gets worse for us, the negative emotion of despair gets stronger! <(_ _)>]",
@@ -470,11 +470,11 @@ return {
 			}
 		},
 		{
-			actor = 408150,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 408150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "So it's only a theory... I need to verify it. [I wanna investigate it all night っ ̯ -。]",
@@ -499,11 +499,11 @@ return {
 			}
 		},
 		{
-			actor = 401140,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 401140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It's dangerous at night... Why don't we wait until daytime?",

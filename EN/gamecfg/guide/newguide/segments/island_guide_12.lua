@@ -8,15 +8,15 @@ return {
 			style = {
 				text = "Tap the button below to view character details.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "/UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandGetShipUI(Clone)/main/go",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "/UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandGetShipUI(Clone)/main/go"
 			}
 		},
 		{
@@ -25,15 +25,15 @@ return {
 			style = {
 				text = "Each character has their own skills and abilities in Island Planner. \nYou can use Island EXP Textbooks to increase the levels of their skills and abilities.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = -200,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "/UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandShipInfoUI(Clone)/adapt/main_panel",
-						pathIndex = -1
+						path = "/UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandShipInfoUI(Clone)/adapt/main_panel"
 					}
 				}
 			}
@@ -44,15 +44,15 @@ return {
 			style = {
 				text = "On the Outfits menu, you can change the appearance of your character.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "/UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandShipMainUI(Clone)/top/toggles/dress",
 				pathIndex = -1,
+				path = "/UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandShipMainUI(Clone)/top/toggles/dress",
 				triggerType = {
 					2,
 					true
@@ -65,15 +65,15 @@ return {
 			style = {
 				text = "Outfits consist of a costume and 3 kinds of accessories.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "/UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandShipDressUI(Clone)/adapt/right_panel/toggles",
-						pathIndex = -1
+						path = "/UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandShipDressUI(Clone)/adapt/right_panel/toggles"
 					}
 				}
 			}
@@ -84,15 +84,15 @@ return {
 			style = {
 				text = "Tap to close the character details screen.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "/UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandShipMainUI(Clone)/top/back",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "/UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandShipMainUI(Clone)/top/back"
 			}
 		},
 		{
@@ -101,15 +101,15 @@ return {
 			style = {
 				text = "Tap to leave the Island Authority Permit machine.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "/UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandInviteUI(Clone)/top/back",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "/UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandInviteUI(Clone)/top/back"
 			}
 		},
 		{

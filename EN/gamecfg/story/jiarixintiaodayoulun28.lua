@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "On my walk, I happen upon the cabin area.",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hiii, everyone! This is the beautiful and talented Eagle Union CB-2, Guam, coming at you live!",
 			painting = {
 				alpha = 0.3,
@@ -51,12 +51,12 @@ return {
 			}
 		},
 		{
-			actor = 202300,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202300,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And I'm Charybdis of the Royal Navy. I'm honoured to be here as a guest interviewer.",
 			painting = {
 				alpha = 0.3,
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "While I'm pondering various reasons, I suddenly realize that their voices are just around the corner.",
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "Before I can respond, a large black object suddenly appears in my field of vision – a microphone, held by Guam.",
@@ -105,10 +105,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Look at that! We've got a surprise guest! It's none other than the Commander!",
 			painting = {
 				alpha = 0.3,
@@ -132,12 +132,12 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ooh, you almost got it right on the first try! I think we'll let our guest interviewer handle this question.",
 			painting = {
 				alpha = 0.3,
@@ -152,10 +152,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Pow, pow! Over to you, Charybdis!",
 			painting = {
 				alpha = 0.3,
@@ -170,10 +170,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Good evening, Master. To answer your question, Guam is doing a survey to measure passenger satisfaction.",
 			painting = {
 				alpha = 0.3,
@@ -185,12 +185,12 @@ return {
 			}
 		},
 		{
-			actor = 202300,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202300,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Originally, a different Royal Maid was going to be the guest interviewer, but she had to cancel due to urgent business and the task fell on me.",
 			painting = {
 				alpha = 0.3,
@@ -205,10 +205,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Speaking of the Royal Maids, we're actually responsible for all the service onboard the ship. Our motto is, \"Any task – anywhere.\"",
 			painting = {
 				alpha = 0.3,
@@ -220,12 +220,12 @@ return {
 			}
 		},
 		{
-			actor = 202300,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202300,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I hope that answers your question. By the way, Master, what brings you to the cabin area?",
 			painting = {
 				alpha = 0.3,
@@ -240,10 +240,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I believe your personal cabin is on another deck entirely.",
 			painting = {
 				alpha = 0.3,
@@ -270,10 +270,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whoa, so it's just like I said! You really ARE a surprise guest!",
 			painting = {
 				alpha = 0.3,
@@ -288,10 +288,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You're also a golden goose for news and I need an egg! You'll be our first interviewee!",
 			painting = {
 				alpha = 0.3,
@@ -306,10 +306,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Admit it, you're curious to hear what questions we've got!",
 			painting = {
 				alpha = 0.3,
@@ -321,12 +321,12 @@ return {
 			}
 		},
 		{
-			actor = 202300,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202300,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, Master? Would you please answer a few questions?",
 			painting = {
 				alpha = 0.3,
@@ -350,12 +350,12 @@ return {
 			}
 		},
 		{
-			actor = 202300,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202300,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whew... Okay, let's begin.",
 			painting = {
 				alpha = 0.3,
@@ -370,10 +370,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Have you slept well the past two days? Was your bed neither too soft nor too hard? Are you satisfied with your selection of pillows?",
 			painting = {
 				alpha = 0.3,
@@ -388,10 +388,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wow, listen to you go! Alright, my camera's prepped and ready to capture the Commander's answers!",
 			painting = {
 				alpha = 0.3,
@@ -415,12 +415,12 @@ return {
 			}
 		},
 		{
-			actor = 202300,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202300,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Thank you. Your praise honours all of us. Next question – how was your experience with your room cleaning?",
 			painting = {
 				alpha = 0.3,
@@ -459,10 +459,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee. Your cabin matters the most to us, so we strive to meet the highest possible standards for it.",
 			painting = {
 				alpha = 0.3,
@@ -477,10 +477,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now, let's put the questions on hold and instead demonstrate the Royal Maids' capabilities both to you and the viewers.",
 			painting = {
 				alpha = 0.3,
@@ -492,12 +492,12 @@ return {
 			}
 		},
 		{
-			actor = 202300,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202300,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Master, Miss Guam, would you please come with me into the next cabin? I'd like to show you our SOP.",
 			painting = {
 				alpha = 0.3,
@@ -521,12 +521,12 @@ return {
 			}
 		},
 		{
-			actor = 202300,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202300,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Indeed. Belfast calls it the SPOCC, short for, \"standards and procedures of cabin cleaning.\"",
 			painting = {
 				alpha = 0.3,
@@ -538,8 +538,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "Charybdis escorts me and Guam to the door to a cabin.",
@@ -552,10 +552,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This cabin is being cleaned right now. Miss Guam, I trust you to handle the camerawork.",
 			painting = {
 				alpha = 0.3,
@@ -570,10 +570,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No problemo. Recordiiing... now! Action!",
 			painting = {
 				alpha = 0.3,
@@ -585,8 +585,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "As Charybdis opens the door, a loud gunshot rings out.",
@@ -596,8 +596,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "The firearm has a silencer equipped, but it does little to stifle the noise at such close range.",
@@ -610,10 +610,10 @@ return {
 			portrait = 202080,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			portraitNoise = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You have nowhere left to run.",
 			painting = {
 				alpha = 0.3,
@@ -630,8 +630,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "Inside the cabin, Sheffield has her gun trained on a small creature crawling along the floor at high speed.",
@@ -665,8 +665,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "Gloucester swings gallantly, smashing a striking stain on the floor with her clenched fist.",
@@ -679,10 +679,10 @@ return {
 			portrait = 202300,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			portraitNoise = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh dear! Wrong room.",
 			painting = {
 				alpha = 0.3,
@@ -694,8 +694,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "Charybdis maintains a professional smile as she swiftly closes the door.",
@@ -732,10 +732,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Miss Guam.",
 			painting = {
 				alpha = 0.3,
@@ -747,8 +747,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "Guam gulps.",
@@ -761,10 +761,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Y-yes?",
 			painting = {
 				alpha = 0.3,
@@ -779,10 +779,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do you think you could send this part to the cutting room floor?",
 			painting = {
 				alpha = 0.3,
@@ -797,10 +797,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And, Master, if you'd be so kind, please try to obliterate all memory of this.",
 			painting = {
 				alpha = 0.3,
@@ -824,8 +824,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "Charybdis switches off the camera immediately and makes absolutely sure the recording has been wiped. Only then does she let me and Guam go.",
@@ -835,8 +835,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "I have plans to visit the water park soon, so I should go there now.",

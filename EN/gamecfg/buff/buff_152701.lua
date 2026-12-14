@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 2000
+				number = 2000,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = 2000
+				number = 2000,
+				attr = "torpedoPower"
 			}
 		},
 		{
@@ -56,8 +56,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2000
+					number = 2000,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -67,8 +67,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 2000
+					number = 2000,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -99,8 +99,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2240
+					number = 2240,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -110,8 +110,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 2240
+					number = 2240,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -142,8 +142,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2480
+					number = 2480,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -153,8 +153,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 2480
+					number = 2480,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -185,8 +185,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2800
+					number = 2800,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -196,8 +196,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 2800
+					number = 2800,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -228,8 +228,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 3100
+					number = 3100,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -239,8 +239,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 3100
+					number = 3100,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -271,8 +271,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 3400
+					number = 3400,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -282,8 +282,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 3400
+					number = 3400,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -314,8 +314,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 3800
+					number = 3800,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -325,8 +325,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 3800
+					number = 3800,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -357,8 +357,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 4160
+					number = 4160,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -368,8 +368,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 4160
+					number = 4160,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -400,8 +400,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 4520
+					number = 4520,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -411,8 +411,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 4520
+					number = 4520,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -443,8 +443,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 5000
+					number = 5000,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -454,8 +454,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 5000
+					number = 5000,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -477,9 +477,9 @@ return {
 			}
 		}
 	},
-	time = 30,
 	name = "属性变更",
 	init_effect = "jinengchufared",
+	time = 30,
 	picture = "",
 	desc = "炮击、雷击提升",
 	stack = 1,

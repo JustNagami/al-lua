@@ -7,10 +7,10 @@ return {
 	desc = "回复耐久",
 	effect_list = {
 		{
-			type = "BattleSkillHeal",
-			casterAniEffect = "",
-			target_choise = "TargetHelpLeastHPRatio",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillHeal",
+			target_choise = "TargetHelpLeastHPRatio",
 			arg_list = {
 				maxHPRatio = 0.02
 			}

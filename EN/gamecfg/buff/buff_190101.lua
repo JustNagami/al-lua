@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 6,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "受到伤害提高",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.03
+				number = 0.03,
+				attr = "injureRatio"
 			}
 		}
 	}

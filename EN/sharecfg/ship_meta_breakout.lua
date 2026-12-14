@@ -283,32 +283,32 @@ pg.base.ship_meta_breakout = {}
 ;(function()
 	pg.base.ship_meta_breakout[9701011] = {
 		breakout_view = "Unlock Cinders of Hope – Hunter/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9701012,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9701011,
 		item1 = 21015,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			79961
 		}
 	}
 	pg.base.ship_meta_breakout[9701012] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9701011,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9701013,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9701012,
 		item1 = 21015,
-		pre_id = 9701011,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -316,62 +316,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9701013] = {
 		breakout_view = "Improve Cinders of Hope – Hunter/All weapons' efficiency +5%",
+		item2 = 21001,
+		pre_id = 9701012,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9701014,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9701013,
 		item1 = 21015,
-		pre_id = 9701012,
+		level = 70,
 		weapon_ids = {
 			79962
 		}
 	}
 	pg.base.ship_meta_breakout[9701014] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9701013,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9701014,
 		item1 = 21015,
-		pre_id = 9701013,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9701021] = {
 		breakout_view = "Unlock Cinders of Hope - Fortune/Main Gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9701022,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9701021,
 		item1 = 21016,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			79991
 		}
 	}
 	pg.base.ship_meta_breakout[9701022] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9701021,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9701023,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9701022,
 		item1 = 21016,
-		pre_id = 9701021,
+		level = 30,
 		weapon_ids = {
 			107,
 			107
@@ -379,62 +379,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9701023] = {
 		breakout_view = "Improve Cinders of Hope - Fortune/All weapons' efficiency +5%",
+		item2 = 21001,
+		pre_id = 9701022,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9701024,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9701023,
 		item1 = 21016,
-		pre_id = 9701022,
+		level = 70,
 		weapon_ids = {
 			79992
 		}
 	}
 	pg.base.ship_meta_breakout[9701024] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9701023,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9701024,
 		item1 = 21016,
-		pre_id = 9701023,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9701031] = {
 		breakout_view = "Unlock Smoldering Core – Hatakaze/Torpedo efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9701032,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9701031,
 		item1 = 21024,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			170141
 		}
 	}
 	pg.base.ship_meta_breakout[9701032] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Torpedo efficiency +10%",
+		item2 = 21001,
+		pre_id = 9701031,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9701033,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9701032,
 		item1 = 21024,
-		pre_id = 9701031,
+		level = 30,
 		weapon_ids = {
 			105,
 			105
@@ -442,62 +442,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9701033] = {
 		breakout_view = "Improve Smoldering Core – Hatakaze/All weapons' efficiency +5%",
+		item2 = 21001,
+		pre_id = 9701032,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9701034,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9701033,
 		item1 = 21024,
-		pre_id = 9701032,
+		level = 70,
 		weapon_ids = {
 			170142
 		}
 	}
 	pg.base.ship_meta_breakout[9701034] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9701033,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9701034,
 		item1 = 21024,
-		pre_id = 9701033,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9701041] = {
 		breakout_view = "Unlock Ashen Might – Kimberly/All weapons' efficiency +2%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9701042,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9701041,
 		item1 = 21029,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80101
 		}
 	}
 	pg.base.ship_meta_breakout[9701042] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/All weapons' efficiency +3%",
+		item2 = 21001,
+		pre_id = 9701041,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9701043,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9701042,
 		item1 = 21029,
-		pre_id = 9701041,
+		level = 30,
 		weapon_ids = {
 			105,
 			105
@@ -505,62 +505,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9701043] = {
 		breakout_view = "Improve Ashen Might – Kimberly/All weapons' efficiency +5%",
+		item2 = 21001,
+		pre_id = 9701042,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9701044,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9701043,
 		item1 = 21029,
-		pre_id = 9701042,
+		level = 70,
 		weapon_ids = {
 			80102
 		}
 	}
 	pg.base.ship_meta_breakout[9701044] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9701043,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9701044,
 		item1 = 21029,
-		pre_id = 9701043,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9701051] = {
 		breakout_view = "Unlock Ashen Might - Vampire/Torpedo efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9701052,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9701051,
 		item1 = 21032,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80221
 		}
 	}
 	pg.base.ship_meta_breakout[9701052] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9701051,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9701053,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9701052,
 		item1 = 21032,
-		pre_id = 9701051,
+		level = 30,
 		weapon_ids = {
 			105,
 			105
@@ -568,62 +568,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9701053] = {
 		breakout_view = "Improve Ashen Might - Vampire/All weapons' efficiency +5%",
+		item2 = 21001,
+		pre_id = 9701052,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9701054,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9701053,
 		item1 = 21032,
-		pre_id = 9701052,
+		level = 70,
 		weapon_ids = {
 			80222
 		}
 	}
 	pg.base.ship_meta_breakout[9701054] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9701053,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9701054,
 		item1 = 21032,
-		pre_id = 9701053,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9701061] = {
 		breakout_view = "Unlock Framework of Logic - Kasumi/Torpedo efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9701062,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9701061,
 		item1 = 21036,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			170571
 		}
 	}
 	pg.base.ship_meta_breakout[9701062] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Torpedo efficiency +10%",
+		item2 = 21001,
+		pre_id = 9701061,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9701063,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9701062,
 		item1 = 21036,
-		pre_id = 9701061,
+		level = 30,
 		weapon_ids = {
 			107,
 			107
@@ -631,62 +631,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9701063] = {
 		breakout_view = "Improve Framework of Logic - Kasumi/All weapons' efficiency +5%",
+		item2 = 21001,
+		pre_id = 9701062,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9701064,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9701063,
 		item1 = 21036,
-		pre_id = 9701062,
+		level = 70,
 		weapon_ids = {
 			170572
 		}
 	}
 	pg.base.ship_meta_breakout[9701064] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9701063,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9701064,
 		item1 = 21036,
-		pre_id = 9701063,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9701071] = {
 		breakout_view = "Unlock Cinders of Hope - Grenville/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9701072,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9701071,
 		item1 = 21047,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			170761
 		}
 	}
 	pg.base.ship_meta_breakout[9701072] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9701071,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9701073,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9701072,
 		item1 = 21047,
-		pre_id = 9701071,
+		level = 30,
 		weapon_ids = {
 			107,
 			107
@@ -694,62 +694,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9701073] = {
 		breakout_view = "Improve Cinders of Hope - Grenville/All weapons' efficiency +5%",
+		item2 = 21001,
+		pre_id = 9701072,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9701074,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9701073,
 		item1 = 21047,
-		pre_id = 9701072,
+		level = 70,
 		weapon_ids = {
 			170762
 		}
 	}
 	pg.base.ship_meta_breakout[9701074] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9701073,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9701074,
 		item1 = 21047,
-		pre_id = 9701073,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9701081] = {
 		breakout_view = "Unlock Smoldering Core - Kawakaze/Torpedo efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9701082,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9701081,
 		item1 = 21049,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			170791
 		}
 	}
 	pg.base.ship_meta_breakout[9701082] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Torpedo efficiency +10%",
+		item2 = 21001,
+		pre_id = 9701081,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9701083,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9701082,
 		item1 = 21049,
-		pre_id = 9701081,
+		level = 30,
 		weapon_ids = {
 			107,
 			107
@@ -757,62 +757,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9701083] = {
 		breakout_view = "Improve Smoldering Core - Kawakaze/All weapons' efficiency +5%",
+		item2 = 21001,
+		pre_id = 9701082,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9701084,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9701083,
 		item1 = 21049,
-		pre_id = 9701082,
+		level = 70,
 		weapon_ids = {
 			170792
 		}
 	}
 	pg.base.ship_meta_breakout[9701084] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9701083,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9701084,
 		item1 = 21049,
-		pre_id = 9701083,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9701091] = {
 		breakout_view = "Unlock Ashen Might – Yuudachi/Torpedo efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9701092,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9701091,
 		item1 = 21051,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80531
 		}
 	}
 	pg.base.ship_meta_breakout[9701092] = {
 		breakout_view = "Main gun base +1/Torpedo preload +1/Torpedo efficiency +10%",
+		item2 = 21001,
+		pre_id = 9701091,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9701093,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9701092,
 		item1 = 21051,
-		pre_id = 9701091,
+		level = 30,
 		weapon_ids = {
 			100,
 			107
@@ -820,62 +820,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9701093] = {
 		breakout_view = "Improve Ashen Might – Yuudachi/All weapons' efficiency +5%",
+		item2 = 21001,
+		pre_id = 9701092,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9701094,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9701093,
 		item1 = 21051,
-		pre_id = 9701092,
+		level = 70,
 		weapon_ids = {
 			80532
 		}
 	}
 	pg.base.ship_meta_breakout[9701094] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9701093,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9701094,
 		item1 = 21051,
-		pre_id = 9701093,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9701101] = {
 		breakout_view = "Unlock Ashen Might - Dewey/All weapons' efficiency +2%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9701102,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9701101,
 		item1 = 21052,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			170861
 		}
 	}
 	pg.base.ship_meta_breakout[9701102] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/All weapons' efficiency +3%",
+		item2 = 21001,
+		pre_id = 9701101,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9701103,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9701102,
 		item1 = 21052,
-		pre_id = 9701101,
+		level = 30,
 		weapon_ids = {
 			107,
 			107
@@ -883,62 +883,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9701103] = {
 		breakout_view = "Improve Ashen Might - Dewey/All weapons' efficiency +5%",
+		item2 = 21001,
+		pre_id = 9701102,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9701104,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9701103,
 		item1 = 21052,
-		pre_id = 9701102,
+		level = 70,
 		weapon_ids = {
 			170862
 		}
 	}
 	pg.base.ship_meta_breakout[9701104] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9701103,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9701104,
 		item1 = 21052,
-		pre_id = 9701103,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9701111] = {
 		breakout_view = "Unlock Cinders of Hope - Carabiniere/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9701112,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9701111,
 		item1 = 21056,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80583
 		}
 	}
 	pg.base.ship_meta_breakout[9701112] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9701111,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9701113,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9701112,
 		item1 = 21056,
-		pre_id = 9701111,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -946,62 +946,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9701113] = {
 		breakout_view = "Improve Cinders of Hope - Carabiniere/All weapons' efficiency +5%",
+		item2 = 21001,
+		pre_id = 9701112,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9701114,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9701113,
 		item1 = 21056,
-		pre_id = 9701112,
+		level = 70,
 		weapon_ids = {
 			80584
 		}
 	}
 	pg.base.ship_meta_breakout[9701114] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9701113,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9701114,
 		item1 = 21056,
-		pre_id = 9701113,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9701121] = {
 		breakout_view = "Unlock Cinders of Hope - Bristol/All weapons' efficiency +2%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9701122,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9701121,
 		item1 = 21062,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80641
 		}
 	}
 	pg.base.ship_meta_breakout[9701122] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/All weapons' efficiency +3%",
+		item2 = 21001,
+		pre_id = 9701121,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9701123,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9701122,
 		item1 = 21062,
-		pre_id = 9701121,
+		level = 30,
 		weapon_ids = {
 			108,
 			108
@@ -1009,62 +1009,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9701123] = {
 		breakout_view = "Improve Cinders of Hope - Bristol/All weapons' efficiency +5%",
+		item2 = 21001,
+		pre_id = 9701122,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9701124,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9701123,
 		item1 = 21062,
-		pre_id = 9701122,
+		level = 70,
 		weapon_ids = {
 			80642
 		}
 	}
 	pg.base.ship_meta_breakout[9701124] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9701123,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9701124,
 		item1 = 21062,
-		pre_id = 9701123,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9701131] = {
 		breakout_view = "Unlock Flickering Light - Soobrazitelny/Main gun efficiency +5%",
+		item2 = 21066,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9701132,
-		repair = 0,
-		item2 = 21066,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9701131,
 		item1 = 21066,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			171161
 		}
 	}
 	pg.base.ship_meta_breakout[9701132] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Main gun efficiency +10%",
+		item2 = 21066,
+		pre_id = 9701131,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9701133,
-		repair = 0,
-		item2 = 21066,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9701132,
 		item1 = 21066,
-		pre_id = 9701131,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -1072,62 +1072,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9701133] = {
 		breakout_view = "Improve Flickering Light - Soobrazilteny/All weapons' efficiency +5%",
+		item2 = 21066,
+		pre_id = 9701132,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9701134,
-		repair = 0,
-		item2 = 21066,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9701133,
 		item1 = 21066,
-		pre_id = 9701132,
+		level = 70,
 		weapon_ids = {
 			171162
 		}
 	}
 	pg.base.ship_meta_breakout[9701134] = {
 		breakout_view = "None",
+		item2 = 21066,
+		pre_id = 9701133,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21066,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9701134,
 		item1 = 21066,
-		pre_id = 9701133,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9701141] = {
 		breakout_view = "Unlock Cinders of Hope - Kersaint/Main gun efficiency +5%",
+		item2 = 21067,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9701142,
-		repair = 0,
-		item2 = 21067,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9701141,
 		item1 = 21067,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			171201
 		}
 	}
 	pg.base.ship_meta_breakout[9701142] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Main gun efficiency +10%",
+		item2 = 21067,
+		pre_id = 9701141,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9701143,
-		repair = 0,
-		item2 = 21067,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9701142,
 		item1 = 21067,
-		pre_id = 9701141,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -1135,62 +1135,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9701143] = {
 		breakout_view = "Improve Cinders of Hope - Kersaint/All weapons' efficiency +5%",
+		item2 = 21067,
+		pre_id = 9701142,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9701144,
-		repair = 0,
-		item2 = 21067,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9701143,
 		item1 = 21067,
-		pre_id = 9701142,
+		level = 70,
 		weapon_ids = {
 			171202
 		}
 	}
 	pg.base.ship_meta_breakout[9701144] = {
 		breakout_view = "None",
+		item2 = 21067,
+		pre_id = 9701143,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21067,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9701144,
 		item1 = 21067,
-		pre_id = 9701143,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9701151] = {
 		breakout_view = "Unlock Cinders of Hope - Le Terrible/Main gun efficiency +5%",
+		item2 = 21068,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9701152,
-		repair = 0,
-		item2 = 21068,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9701151,
 		item1 = 21068,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80751
 		}
 	}
 	pg.base.ship_meta_breakout[9701152] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Main gun efficiency +10%",
+		item2 = 21068,
+		pre_id = 9701151,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9701153,
-		repair = 0,
-		item2 = 21068,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9701152,
 		item1 = 21068,
-		pre_id = 9701151,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -1198,62 +1198,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9701153] = {
 		breakout_view = "Improve Cinders of Hope - Le Terrible/All weapons' efficiency +5%",
+		item2 = 21068,
+		pre_id = 9701152,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9701154,
-		repair = 0,
-		item2 = 21068,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9701153,
 		item1 = 21068,
-		pre_id = 9701152,
+		level = 70,
 		weapon_ids = {
 			80752
 		}
 	}
 	pg.base.ship_meta_breakout[9701154] = {
 		breakout_view = "None",
+		item2 = 21068,
+		pre_id = 9701153,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21068,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9701154,
 		item1 = 21068,
-		pre_id = 9701153,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9702011] = {
 		breakout_view = "Unlock Ashen Might – Helena/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9702012,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9702011,
 		item1 = 21003,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			79731
 		}
 	}
 	pg.base.ship_meta_breakout[9702012] = {
 		breakout_view = "Main gun base +1/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9702011,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9702013,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9702012,
 		item1 = 21003,
-		pre_id = 9702011,
+		level = 30,
 		weapon_ids = {
 			12100,
 			12100
@@ -1261,62 +1261,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9702013] = {
 		breakout_view = "Improve Ashen Might - Helena/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9702012,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9702014,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9702013,
 		item1 = 21003,
-		pre_id = 9702012,
+		level = 70,
 		weapon_ids = {
 			79732
 		}
 	}
 	pg.base.ship_meta_breakout[9702014] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9702013,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9702014,
 		item1 = 21003,
-		pre_id = 9702013,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9702021] = {
 		breakout_view = "Unlock Framework of Logic – Memphis/All weapons' efficiency +2%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9702022,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9702021,
 		item1 = 21011,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			79871
 		}
 	}
 	pg.base.ship_meta_breakout[9702022] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/All weapons' efficiency +3%",
+		item2 = 21001,
+		pre_id = 9702021,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9702023,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9702022,
 		item1 = 21011,
-		pre_id = 9702021,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -1324,62 +1324,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9702023] = {
 		breakout_view = "Improve Framework of Logic – Memphis/All weapons' efficiency +5%",
+		item2 = 21001,
+		pre_id = 9702022,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9702024,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9702023,
 		item1 = 21011,
-		pre_id = 9702022,
+		level = 70,
 		weapon_ids = {
 			79872
 		}
 	}
 	pg.base.ship_meta_breakout[9702024] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9702023,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9702024,
 		item1 = 21011,
-		pre_id = 9702023,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9702031] = {
 		breakout_view = "Unlock Ashen Might – Sheffield/Main gun efficiency +5%",
+		item2 = 21018,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9702032,
-		repair = 0,
-		item2 = 21018,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9702031,
 		item1 = 21018,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			170011
 		}
 	}
 	pg.base.ship_meta_breakout[9702032] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Torpedo efficiency +10%",
+		item2 = 21018,
+		pre_id = 9702031,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9702033,
-		repair = 0,
-		item2 = 21018,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9702032,
 		item1 = 21018,
-		pre_id = 9702031,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -1387,62 +1387,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9702033] = {
 		breakout_view = "Improve Ashen Might – Sheffield/Main gun efficiency +15%",
+		item2 = 21018,
+		pre_id = 9702032,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9702034,
-		repair = 0,
-		item2 = 21018,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9702033,
 		item1 = 21018,
-		pre_id = 9702032,
+		level = 70,
 		weapon_ids = {
 			170012
 		}
 	}
 	pg.base.ship_meta_breakout[9702034] = {
 		breakout_view = "None",
+		item2 = 21018,
+		pre_id = 9702033,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21018,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9702034,
 		item1 = 21018,
-		pre_id = 9702033,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9702041] = {
 		breakout_view = "Unlock Cinders of Hope - La Galissonnière/Main gun efficiency +5%",
+		item2 = 21020,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9702042,
-		repair = 0,
-		item2 = 21020,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9702041,
 		item1 = 21020,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			170041
 		}
 	}
 	pg.base.ship_meta_breakout[9702042] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Torpedo efficiency +10%",
+		item2 = 21020,
+		pre_id = 9702041,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9702043,
-		repair = 0,
-		item2 = 21020,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9702042,
 		item1 = 21020,
-		pre_id = 9702041,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -1450,62 +1450,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9702043] = {
 		breakout_view = "Improve Cinders of Hope - La Galissonnière/Main gun efficiency +10%",
+		item2 = 21020,
+		pre_id = 9702042,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9702044,
-		repair = 0,
-		item2 = 21020,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9702043,
 		item1 = 21020,
-		pre_id = 9702042,
+		level = 70,
 		weapon_ids = {
 			170042
 		}
 	}
 	pg.base.ship_meta_breakout[9702044] = {
 		breakout_view = "None",
+		item2 = 21020,
+		pre_id = 9702043,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21020,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9702044,
 		item1 = 21020,
-		pre_id = 9702043,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9702051] = {
 		breakout_view = "Unlock Framework of Logic – Jintsuu/Main gun efficiency +5%",
+		item2 = 21025,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9702052,
-		repair = 0,
-		item2 = 21025,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9702051,
 		item1 = 21025,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			170171
 		}
 	}
 	pg.base.ship_meta_breakout[9702052] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Torpedo efficiency +10%",
+		item2 = 21025,
+		pre_id = 9702051,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9702053,
-		repair = 0,
-		item2 = 21025,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9702052,
 		item1 = 21025,
-		pre_id = 9702051,
+		level = 30,
 		weapon_ids = {
 			105,
 			105
@@ -1513,62 +1513,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9702053] = {
 		breakout_view = "Improve Framework of Logic – Jintsuu/Torpedo efficiency +15%",
+		item2 = 21025,
+		pre_id = 9702052,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9702054,
-		repair = 0,
-		item2 = 21025,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9702053,
 		item1 = 21025,
-		pre_id = 9702052,
+		level = 70,
 		weapon_ids = {
 			170172
 		}
 	}
 	pg.base.ship_meta_breakout[9702054] = {
 		breakout_view = "None",
+		item2 = 21025,
+		pre_id = 9702053,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21025,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9702054,
 		item1 = 21025,
-		pre_id = 9702053,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9702061] = {
 		breakout_view = "Unlock Cinders of Hope - Kirov/Main gun efficiency +5%",
+		item2 = 21028,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9702062,
-		repair = 0,
-		item2 = 21028,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9702061,
 		item1 = 21028,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			170241
 		}
 	}
 	pg.base.ship_meta_breakout[9702062] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Main gun efficiency +10%",
+		item2 = 21028,
+		pre_id = 9702061,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9702063,
-		repair = 0,
-		item2 = 21028,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9702062,
 		item1 = 21028,
-		pre_id = 9702061,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -1576,62 +1576,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9702063] = {
 		breakout_view = "Improve Cinders of Hope - Kirov/Main gun efficiency +15%",
+		item2 = 21028,
+		pre_id = 9702062,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9702064,
-		repair = 0,
-		item2 = 21028,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9702063,
 		item1 = 21028,
-		pre_id = 9702062,
+		level = 70,
 		weapon_ids = {
 			170242
 		}
 	}
 	pg.base.ship_meta_breakout[9702064] = {
 		breakout_view = "None",
+		item2 = 21028,
+		pre_id = 9702063,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21028,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9702064,
 		item1 = 21028,
-		pre_id = 9702063,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9702071] = {
 		breakout_view = "Unlock Flickering Light - Pamiat' Merkuria/Main gun efficiency +5%",
+		item2 = 21030,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9702072,
-		repair = 0,
-		item2 = 21030,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9702071,
 		item1 = 21030,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			170411
 		}
 	}
 	pg.base.ship_meta_breakout[9702072] = {
 		breakout_view = "Main gun base +1/Main gun efficiency +10%",
+		item2 = 21030,
+		pre_id = 9702071,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9702073,
-		repair = 0,
-		item2 = 21030,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9702072,
 		item1 = 21030,
-		pre_id = 9702071,
+		level = 30,
 		weapon_ids = {
 			7200,
 			7200
@@ -1639,62 +1639,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9702073] = {
 		breakout_view = "Improve Flickering Light - Pamiat' Merkuria/Main gun efficiency +15%",
+		item2 = 21030,
+		pre_id = 9702072,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9702074,
-		repair = 0,
-		item2 = 21030,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9702073,
 		item1 = 21030,
-		pre_id = 9702072,
+		level = 70,
 		weapon_ids = {
 			170412
 		}
 	}
 	pg.base.ship_meta_breakout[9702074] = {
 		breakout_view = "None",
+		item2 = 21030,
+		pre_id = 9702073,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21030,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9702074,
 		item1 = 21030,
-		pre_id = 9702073,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9702081] = {
 		breakout_view = "Unlock Framework of Logic - Boise/Main gun efficiency +5%",
+		item2 = 21053,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9702082,
-		repair = 0,
-		item2 = 21053,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9702081,
 		item1 = 21053,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			70121
 		}
 	}
 	pg.base.ship_meta_breakout[9702082] = {
 		breakout_view = "Main gun base +1/Main gun efficiency +10%",
+		item2 = 21053,
+		pre_id = 9702081,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9702083,
-		repair = 0,
-		item2 = 21053,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9702082,
 		item1 = 21053,
-		pre_id = 9702081,
+		level = 30,
 		weapon_ids = {
 			12100,
 			12100
@@ -1702,62 +1702,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9702083] = {
 		breakout_view = "Improve Framework of Logic - Boise/Main gun efficiency +15%",
+		item2 = 21053,
+		pre_id = 9702082,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9702084,
-		repair = 0,
-		item2 = 21053,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9702083,
 		item1 = 21053,
-		pre_id = 9702082,
+		level = 70,
 		weapon_ids = {
 			70122
 		}
 	}
 	pg.base.ship_meta_breakout[9702084] = {
 		breakout_view = "None",
+		item2 = 21053,
+		pre_id = 9702083,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21053,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9702084,
 		item1 = 21053,
-		pre_id = 9702083,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9702091] = {
 		breakout_view = "Unlock Ashen Might - Cleveland/Main gun efficiency +5%",
+		item2 = 21055,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9702092,
-		repair = 0,
-		item2 = 21055,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9702091,
 		item1 = 21055,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80551
 		}
 	}
 	pg.base.ship_meta_breakout[9702092] = {
 		breakout_view = "Main gun base +1/Main gun efficiency +10%",
+		item2 = 21055,
+		pre_id = 9702091,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9702093,
-		repair = 0,
-		item2 = 21055,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9702092,
 		item1 = 21055,
-		pre_id = 9702091,
+		level = 30,
 		weapon_ids = {
 			12100,
 			12100
@@ -1765,62 +1765,62 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9702093] = {
 		breakout_view = "Improve Ashen Might - Cleveland/Main gun efficiency +15%",
+		item2 = 21055,
+		pre_id = 9702092,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9702094,
-		repair = 0,
-		item2 = 21055,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9702093,
 		item1 = 21055,
-		pre_id = 9702092,
+		level = 70,
 		weapon_ids = {
 			80552
 		}
 	}
 	pg.base.ship_meta_breakout[9702094] = {
 		breakout_view = "None",
+		item2 = 21055,
+		pre_id = 9702093,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21055,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9702094,
 		item1 = 21055,
-		pre_id = 9702093,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9702101] = {
 		breakout_view = "Unlock Cinders of Hope - Köln/All weapons' efficiency +2%",
+		item2 = 21059,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9702102,
-		repair = 0,
-		item2 = 21059,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9702101,
 		item1 = 21059,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80621
 		}
 	}
 	pg.base.ship_meta_breakout[9702102] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/All weapons' efficiency +3%",
+		item2 = 21059,
+		pre_id = 9702101,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9702103,
-		repair = 0,
-		item2 = 21059,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9702102,
 		item1 = 21059,
-		pre_id = 9702101,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -1828,64 +1828,64 @@ pg.base.ship_meta_breakout = {}
 	}
 	pg.base.ship_meta_breakout[9702103] = {
 		breakout_view = "Improve Cinders of Hope - Köln/All weapons' efficiency +5%",
+		item2 = 21059,
+		pre_id = 9702102,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9702104,
-		repair = 0,
-		item2 = 21059,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9702103,
 		item1 = 21059,
-		pre_id = 9702102,
+		level = 70,
 		weapon_ids = {
 			80622
 		}
 	}
 	pg.base.ship_meta_breakout[9702104] = {
 		breakout_view = "None",
+		item2 = 21059,
+		pre_id = 9702103,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21059,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9702104,
 		item1 = 21059,
-		pre_id = 9702103,
+		level = 0,
 		weapon_ids = {}
 	}
 end)()
 ;(function()
 	pg.base.ship_meta_breakout[9702111] = {
 		breakout_view = "Unlock Cinders of Hope - Regensburg/Main gun efficiency +5%",
+		item2 = 21058,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9702112,
-		repair = 0,
-		item2 = 21058,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9702111,
 		item1 = 21058,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80611
 		}
 	}
 	pg.base.ship_meta_breakout[9702112] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Main gun efficiency +10%",
+		item2 = 21058,
+		pre_id = 9702111,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9702113,
-		repair = 0,
-		item2 = 21058,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9702112,
 		item1 = 21058,
-		pre_id = 9702111,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -1893,62 +1893,62 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9702113] = {
 		breakout_view = "Improve Cinders of Hope - Regensburg/All weapons' efficiency +5%",
+		item2 = 21058,
+		pre_id = 9702112,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9702114,
-		repair = 0,
-		item2 = 21058,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9702113,
 		item1 = 21058,
-		pre_id = 9702112,
+		level = 70,
 		weapon_ids = {
 			80612
 		}
 	}
 	pg.base.ship_meta_breakout[9702114] = {
 		breakout_view = "None",
+		item2 = 21058,
+		pre_id = 9702113,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21058,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9702114,
 		item1 = 21058,
-		pre_id = 9702113,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9702121] = {
 		breakout_view = "Unlock Cinders of Hope - Königsberg/All weapons' efficiency +2%",
+		item2 = 21060,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9702122,
-		repair = 0,
-		item2 = 21060,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9702121,
 		item1 = 21060,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80631
 		}
 	}
 	pg.base.ship_meta_breakout[9702122] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/All weapons' efficiency +3%",
+		item2 = 21060,
+		pre_id = 9702121,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9702123,
-		repair = 0,
-		item2 = 21060,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9702122,
 		item1 = 21060,
-		pre_id = 9702121,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -1956,62 +1956,62 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9702123] = {
 		breakout_view = "Improve Cinders of Hope - Königsberg/All weapons' efficiency +5%",
+		item2 = 21060,
+		pre_id = 9702122,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9702124,
-		repair = 0,
-		item2 = 21060,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9702123,
 		item1 = 21060,
-		pre_id = 9702122,
+		level = 70,
 		weapon_ids = {
 			80632
 		}
 	}
 	pg.base.ship_meta_breakout[9702124] = {
 		breakout_view = "None",
+		item2 = 21060,
+		pre_id = 9702123,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21060,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9702124,
 		item1 = 21060,
-		pre_id = 9702123,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9702131] = {
 		breakout_view = "Unlock Cinders of Hope - Nürnberg/All weapons' efficiency +2%",
+		item2 = 21060,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9702132,
-		repair = 0,
-		item2 = 21060,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9702131,
 		item1 = 21063,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80671
 		}
 	}
 	pg.base.ship_meta_breakout[9702132] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/All weapons' efficiency +3%",
+		item2 = 21060,
+		pre_id = 9702131,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9702133,
-		repair = 0,
-		item2 = 21060,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9702132,
 		item1 = 21063,
-		pre_id = 9702131,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -2019,62 +2019,62 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9702133] = {
 		breakout_view = "Improve Cinders of Hope - Nürnberg/All weapons' efficiency +5%",
+		item2 = 21060,
+		pre_id = 9702132,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9702134,
-		repair = 0,
-		item2 = 21060,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9702133,
 		item1 = 21063,
-		pre_id = 9702132,
+		level = 70,
 		weapon_ids = {
 			80672
 		}
 	}
 	pg.base.ship_meta_breakout[9702134] = {
 		breakout_view = "None",
+		item2 = 21060,
+		pre_id = 9702133,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21060,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9702134,
 		item1 = 21063,
-		pre_id = 9702133,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9703011] = {
 		breakout_view = "Unlock Flickering Light – Trento/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9703012,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9703011,
 		item1 = 21013,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			79931
 		}
 	}
 	pg.base.ship_meta_breakout[9703012] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Torpedo efficiency +10%",
+		item2 = 21001,
+		pre_id = 9703011,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9703013,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9703012,
 		item1 = 21013,
-		pre_id = 9703011,
+		level = 30,
 		weapon_ids = {
 			105,
 			105
@@ -2082,62 +2082,62 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9703013] = {
 		breakout_view = "Improve Flickering Light – Trento/Torpedo efficiency +15%",
+		item2 = 21001,
+		pre_id = 9703012,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9703014,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9703013,
 		item1 = 21013,
-		pre_id = 9703012,
+		level = 70,
 		weapon_ids = {
 			79932
 		}
 	}
 	pg.base.ship_meta_breakout[9703014] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9703013,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9703014,
 		item1 = 21013,
-		pre_id = 9703013,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9703021] = {
 		breakout_view = "Unlock Cinders of Hope – Algérie/Main Gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9703022,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9703021,
 		item1 = 21023,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80011
 		}
 	}
 	pg.base.ship_meta_breakout[9703022] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Torpedo efficiency +10%",
+		item2 = 21001,
+		pre_id = 9703021,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9703023,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9703022,
 		item1 = 21023,
-		pre_id = 9703021,
+		level = 30,
 		weapon_ids = {
 			105,
 			105
@@ -2145,62 +2145,62 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9703023] = {
 		breakout_view = "Improve Cinders of Hope – Algérie/Torpedo efficiency +15%",
+		item2 = 21001,
+		pre_id = 9703022,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9703024,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9703023,
 		item1 = 21023,
-		pre_id = 9703022,
+		level = 70,
 		weapon_ids = {
 			80012
 		}
 	}
 	pg.base.ship_meta_breakout[9703024] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9703023,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9703024,
 		item1 = 21023,
-		pre_id = 9703023,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9703031] = {
 		breakout_view = "Unlock Cinders of Hope - Foch/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9703032,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9703031,
 		item1 = 21034,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80281
 		}
 	}
 	pg.base.ship_meta_breakout[9703032] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Torpedo efficiency +10%",
+		item2 = 21001,
+		pre_id = 9703031,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9703033,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9703032,
 		item1 = 21034,
-		pre_id = 9703031,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -2208,62 +2208,62 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9703033] = {
 		breakout_view = "Improve Cinders of Hope - Foch/Torpedo efficiency +15%",
+		item2 = 21001,
+		pre_id = 9703032,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9703034,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9703033,
 		item1 = 21034,
-		pre_id = 9703032,
+		level = 70,
 		weapon_ids = {
 			80282
 		}
 	}
 	pg.base.ship_meta_breakout[9703034] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9703033,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9703034,
 		item1 = 21034,
-		pre_id = 9703033,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9703041] = {
 		breakout_view = "Unlock Ashen Might - Wichita/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9703042,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9703041,
 		item1 = 21035,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80291
 		}
 	}
 	pg.base.ship_meta_breakout[9703042] = {
 		breakout_view = "Main gun base +1/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9703041,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9703043,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9703042,
 		item1 = 21035,
-		pre_id = 9703041,
+		level = 30,
 		weapon_ids = {
 			13000,
 			13000
@@ -2271,62 +2271,62 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9703043] = {
 		breakout_view = "Improve Ashen Might - Wichita/All weapons' efficiency +5%",
+		item2 = 21001,
+		pre_id = 9703042,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9703044,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9703043,
 		item1 = 21035,
-		pre_id = 9703042,
+		level = 70,
 		weapon_ids = {
 			80292
 		}
 	}
 	pg.base.ship_meta_breakout[9703044] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9703043,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9703044,
 		item1 = 21035,
-		pre_id = 9703043,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9703051] = {
 		breakout_view = "Unlock Cinders of Hope - Admiral Hipper I/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9703052,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9703051,
 		item1 = 21042,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80401
 		}
 	}
 	pg.base.ship_meta_breakout[9703052] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9703051,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9703053,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9703052,
 		item1 = 21042,
-		pre_id = 9703051,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -2334,62 +2334,62 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9703053] = {
 		breakout_view = "Improve Cinders of Hope - Admiral Hipper I/Torpedo efficiency +15%",
+		item2 = 21001,
+		pre_id = 9703052,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9703054,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9703053,
 		item1 = 21042,
-		pre_id = 9703052,
+		level = 70,
 		weapon_ids = {
 			80402
 		}
 	}
 	pg.base.ship_meta_breakout[9703054] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9703053,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9703054,
 		item1 = 21042,
-		pre_id = 9703053,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9703061] = {
 		breakout_view = "Unlock Cinders of Hope - Bolzano/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9703062,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9703061,
 		item1 = 21043,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			80431
 		}
 	}
 	pg.base.ship_meta_breakout[9703062] = {
 		breakout_view = "Torpedo base +1/Torpedo preload +1/Torpedo efficiency +10%",
+		item2 = 21001,
+		pre_id = 9703061,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9703063,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9703062,
 		item1 = 21043,
-		pre_id = 9703061,
+		level = 30,
 		weapon_ids = {
 			106,
 			106
@@ -2397,46 +2397,46 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9703063] = {
 		breakout_view = "Improve Cinders of Hope - Bolzano/Torpedo efficiency +15%",
+		item2 = 21001,
+		pre_id = 9703062,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9703064,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9703063,
 		item1 = 21043,
-		pre_id = 9703062,
+		level = 70,
 		weapon_ids = {
 			80432
 		}
 	}
 	pg.base.ship_meta_breakout[9703064] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9703063,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9703064,
 		item1 = 21043,
-		pre_id = 9703063,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9704011] = {
 		breakout_view = "Unlock Cinders of Hope - Gneisenau/Main gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9704012,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9704011,
 		item1 = 21007,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			44000,
 			44000
@@ -2444,32 +2444,32 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9704012] = {
 		breakout_view = "Unlock special secondary guns/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9704011,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9704013,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9704012,
 		item1 = 21007,
-		pre_id = 9704011,
+		level = 30,
 		weapon_ids = {
 			446
 		}
 	}
 	pg.base.ship_meta_breakout[9704013] = {
 		breakout_view = "Improve Cinders of Hope - Gneisenau/ Main gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9704012,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9704014,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9704013,
 		item1 = 21007,
-		pre_id = 9704012,
+		level = 70,
 		weapon_ids = {
 			44000,
 			44000,
@@ -2478,30 +2478,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9704014] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9704013,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9704014,
 		item1 = 21007,
-		pre_id = 9704013,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9704021] = {
 		breakout_view = "Unlock Ashen Might - Scharnhorst/Main gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9704022,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9704021,
 		item1 = 21009,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			44000,
 			44000
@@ -2509,32 +2509,32 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9704022] = {
 		breakout_view = "Unlock special secondary guns/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9704021,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9704023,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9704022,
 		item1 = 21009,
-		pre_id = 9704021,
+		level = 30,
 		weapon_ids = {
 			446
 		}
 	}
 	pg.base.ship_meta_breakout[9704023] = {
 		breakout_view = "Improve Ashen Might - Scharnhorst/ Main gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9704022,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9704024,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9704023,
 		item1 = 21009,
-		pre_id = 9704022,
+		level = 70,
 		weapon_ids = {
 			44000,
 			44000,
@@ -2543,30 +2543,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9704024] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9704023,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9704024,
 		item1 = 21009,
-		pre_id = 9704023,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9704031] = {
 		breakout_view = "Unlock Ashen Might – Repulse/Main gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9704032,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9704031,
 		item1 = 21012,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			24100,
 			24100
@@ -2574,16 +2574,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9704032] = {
 		breakout_view = "Secondary Gun base +2/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9704031,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9704033,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9704032,
 		item1 = 21012,
-		pre_id = 9704031,
+		level = 30,
 		weapon_ids = {
 			21200,
 			21200,
@@ -2592,16 +2592,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9704033] = {
 		breakout_view = "Improve Ashen Might – Repulse/ Main gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9704032,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9704034,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9704033,
 		item1 = 21012,
-		pre_id = 9704032,
+		level = 70,
 		weapon_ids = {
 			24100,
 			24100,
@@ -2610,30 +2610,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9704034] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9704033,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9704034,
 		item1 = 21012,
-		pre_id = 9704033,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9704041] = {
 		breakout_view = "Unlock Ashen Might - Renown/Main gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9704042,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9704041,
 		item1 = 21014,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			24100,
 			24100
@@ -2641,16 +2641,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9704042] = {
 		breakout_view = "Secondary Gun base +2/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9704041,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9704043,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9704042,
 		item1 = 21014,
-		pre_id = 9704041,
+		level = 30,
 		weapon_ids = {
 			21200,
 			21200,
@@ -2659,16 +2659,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9704043] = {
 		breakout_view = "Improve Ashen Might - Renown/Main gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9704042,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9704044,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9704043,
 		item1 = 21014,
-		pre_id = 9704042,
+		level = 70,
 		weapon_ids = {
 			24100,
 			24100,
@@ -2677,30 +2677,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9704044] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9704043,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9704044,
 		item1 = 21014,
-		pre_id = 9704043,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9704051] = {
 		breakout_view = "Unlock Cinders of Hope - Hiei/Main gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9704052,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9704051,
 		item1 = 21038,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			34000,
 			34000
@@ -2708,16 +2708,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9704052] = {
 		breakout_view = "Secondary Gun base +2/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9704051,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9704053,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9704052,
 		item1 = 21038,
-		pre_id = 9704051,
+		level = 30,
 		weapon_ids = {
 			101,
 			101,
@@ -2726,16 +2726,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9704053] = {
 		breakout_view = "Improve Cinders of Hope - Hiei/Main gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9704052,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9704054,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9704053,
 		item1 = 21038,
-		pre_id = 9704052,
+		level = 70,
 		weapon_ids = {
 			34000,
 			34000,
@@ -2744,46 +2744,46 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9704054] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9704053,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9704054,
 		item1 = 21038,
-		pre_id = 9704053,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9704061] = {
 		breakout_view = "Unlock Cinders of Hope - Dunkerque/Main gun preload +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9704062,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9704061,
 		item1 = 21050,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			90300
 		}
 	}
 	pg.base.ship_meta_breakout[9704062] = {
 		breakout_view = "Secondary Gun base +2/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9704061,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9704063,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9704062,
 		item1 = 21050,
-		pre_id = 9704061,
+		level = 30,
 		weapon_ids = {
 			101,
 			101,
@@ -2792,16 +2792,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9704063] = {
 		breakout_view = "Improve Cinders of Hope - Dunkerque/Main gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9704062,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9704064,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9704063,
 		item1 = 21050,
-		pre_id = 9704062,
+		level = 70,
 		weapon_ids = {
 			90300,
 			90300
@@ -2809,30 +2809,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9704064] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9704063,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9704064,
 		item1 = 21050,
-		pre_id = 9704063,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9705011] = {
 		breakout_view = "Unlock Ashen Might – Fusou/Main gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9705012,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9705011,
 		item1 = 21005,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			34000,
 			34000
@@ -2840,16 +2840,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705012] = {
 		breakout_view = "Secondary Gun base +2/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9705011,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9705013,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9705012,
 		item1 = 21005,
-		pre_id = 9705011,
+		level = 30,
 		weapon_ids = {
 			101,
 			101,
@@ -2858,16 +2858,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705013] = {
 		breakout_view = "Improve Ashen Might – Fusou/Main gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9705012,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9705014,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9705013,
 		item1 = 21005,
-		pre_id = 9705012,
+		level = 70,
 		weapon_ids = {
 			34000,
 			34000,
@@ -2876,30 +2876,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705014] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9705013,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9705014,
 		item1 = 21005,
-		pre_id = 9705013,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9705021] = {
 		breakout_view = "Unlock Flickering Light – Yamashiro/Main gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9705022,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9705021,
 		item1 = 21010,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			34000,
 			34000
@@ -2907,16 +2907,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705022] = {
 		breakout_view = "Secondary Gun base +2/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9705021,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9705023,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9705022,
 		item1 = 21010,
-		pre_id = 9705021,
+		level = 30,
 		weapon_ids = {
 			101,
 			101,
@@ -2925,16 +2925,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705023] = {
 		breakout_view = "Improve Flickering Light – Yamashiro/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9705022,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9705024,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9705023,
 		item1 = 21010,
-		pre_id = 9705022,
+		level = 70,
 		weapon_ids = {
 			34000,
 			34000
@@ -2942,30 +2942,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705024] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9705023,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9705024,
 		item1 = 21010,
-		pre_id = 9705023,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9705031] = {
 		breakout_view = "Unlock Framework of Logic – Arizona/Main gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9705032,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9705031,
 		item1 = 21017,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			14100,
 			14100
@@ -2973,16 +2973,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705032] = {
 		breakout_view = "Secondary Gun base +2/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9705031,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9705033,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9705032,
 		item1 = 21017,
-		pre_id = 9705031,
+		level = 30,
 		weapon_ids = {
 			11100,
 			11100,
@@ -2991,16 +2991,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705033] = {
 		breakout_view = "Improve Framework of Logic – Arizona/Main gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9705032,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9705034,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9705033,
 		item1 = 21017,
-		pre_id = 9705032,
+		level = 70,
 		weapon_ids = {
 			14100,
 			14100,
@@ -3009,30 +3009,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705034] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9705033,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9705034,
 		item1 = 21017,
-		pre_id = 9705033,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9705041] = {
 		breakout_view = "Unlock Cinders of Hope - Queen Elizabeth/Main gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9705042,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9705041,
 		item1 = 21019,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			14100,
 			14100
@@ -3040,16 +3040,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705042] = {
 		breakout_view = "Secondary Gun base +2/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9705041,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9705043,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9705042,
 		item1 = 21019,
-		pre_id = 9705041,
+		level = 30,
 		weapon_ids = {
 			11100,
 			11100,
@@ -3058,16 +3058,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705043] = {
 		breakout_view = "Improve Cinders of Hope - Queen Elizabeth/Main gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9705042,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9705044,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9705043,
 		item1 = 21019,
-		pre_id = 9705042,
+		level = 70,
 		weapon_ids = {
 			14100,
 			14100,
@@ -3076,30 +3076,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705044] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9705043,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9705044,
 		item1 = 21019,
-		pre_id = 9705043,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9705051] = {
 		breakout_view = "Unlock Framework of Logic - Rodney/Main gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9705052,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9705051,
 		item1 = 21031,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			24200,
 			24200
@@ -3107,16 +3107,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705052] = {
 		breakout_view = "Secondary Gun base +2/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9705051,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9705053,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9705052,
 		item1 = 21031,
-		pre_id = 9705051,
+		level = 30,
 		weapon_ids = {
 			22100,
 			22100,
@@ -3125,16 +3125,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705053] = {
 		breakout_view = "Improve Framework of Logic - Rodney/Main gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9705052,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9705054,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9705053,
 		item1 = 21031,
-		pre_id = 9705052,
+		level = 70,
 		weapon_ids = {
 			24200,
 			24200,
@@ -3143,30 +3143,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705054] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9705053,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9705054,
 		item1 = 21031,
-		pre_id = 9705053,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9705061] = {
 		breakout_view = "Unlock Smoldering Core - Nagato/Main gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9705062,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9705061,
 		item1 = 21037,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			34100,
 			34100
@@ -3174,16 +3174,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705062] = {
 		breakout_view = "Secondary Gun base +2/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9705061,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9705063,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9705062,
 		item1 = 21037,
-		pre_id = 9705061,
+		level = 30,
 		weapon_ids = {
 			101,
 			101,
@@ -3192,16 +3192,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705063] = {
 		breakout_view = "Improve Smoldering Core - Nagato/Main gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9705062,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9705064,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9705063,
 		item1 = 21037,
-		pre_id = 9705062,
+		level = 70,
 		weapon_ids = {
 			34100,
 			34100,
@@ -3210,30 +3210,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705064] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9705063,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9705064,
 		item1 = 21037,
-		pre_id = 9705063,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9705071] = {
 		breakout_view = "Unlock Cinders of Hope - Giulio Cesare/Main gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9705072,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9705071,
 		item1 = 21040,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			95480,
 			95480
@@ -3241,16 +3241,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705072] = {
 		breakout_view = "Secondary Gun base +2/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9705071,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9705073,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9705072,
 		item1 = 21040,
-		pre_id = 9705071,
+		level = 30,
 		weapon_ids = {
 			101,
 			101,
@@ -3259,16 +3259,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705073] = {
 		breakout_view = "Improve Cinders of Hope - Giulio Cesare/Main gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9705072,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9705074,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9705073,
 		item1 = 21040,
-		pre_id = 9705072,
+		level = 70,
 		weapon_ids = {
 			95480,
 			95480,
@@ -3277,30 +3277,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705074] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9705073,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9705074,
 		item1 = 21040,
-		pre_id = 9705073,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9705081] = {
 		breakout_view = "Unlock Cinders of Hope - Andrea Doria/Main gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9705082,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9705081,
 		item1 = 21044,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			95480,
 			95480
@@ -3308,16 +3308,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705082] = {
 		breakout_view = "Secondary Gun base +2/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9705081,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9705083,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9705082,
 		item1 = 21044,
-		pre_id = 9705081,
+		level = 30,
 		weapon_ids = {
 			101,
 			101,
@@ -3326,16 +3326,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705083] = {
 		breakout_view = "Improve Cinders of Hope - Andrea Doria/Main gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9705082,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9705084,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9705083,
 		item1 = 21044,
-		pre_id = 9705082,
+		level = 70,
 		weapon_ids = {
 			95480,
 			95480,
@@ -3344,30 +3344,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705084] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9705083,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9705084,
 		item1 = 21044,
-		pre_id = 9705083,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9705091] = {
 		breakout_view = "Unlock Ashen Might - Nevada/Main gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9705092,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9705091,
 		item1 = 21046,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			14100,
 			14100
@@ -3375,16 +3375,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705092] = {
 		breakout_view = "Secondary Gun base +2/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9705091,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9705093,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9705092,
 		item1 = 21046,
-		pre_id = 9705091,
+		level = 30,
 		weapon_ids = {
 			11100,
 			11100,
@@ -3393,16 +3393,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705093] = {
 		breakout_view = "Improve Ashen Might - Nevada/Main gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9705092,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9705094,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9705093,
 		item1 = 21046,
-		pre_id = 9705092,
+		level = 70,
 		weapon_ids = {
 			14100,
 			14100,
@@ -3411,30 +3411,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705094] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9705093,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9705094,
 		item1 = 21046,
-		pre_id = 9705093,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9705101] = {
 		breakout_view = "Unlock Cinders of Hope – Gangut/Main gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9705102,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9705101,
 		item1 = 21057,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			85420,
 			85420
@@ -3442,16 +3442,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705102] = {
 		breakout_view = "Secondary Gun base +2/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9705101,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9705103,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9705102,
 		item1 = 21057,
-		pre_id = 9705101,
+		level = 30,
 		weapon_ids = {
 			101,
 			101,
@@ -3460,16 +3460,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705103] = {
 		breakout_view = "Improve Cinders of Hope – Gangut/Main gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9705102,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9705104,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9705103,
 		item1 = 21057,
-		pre_id = 9705102,
+		level = 70,
 		weapon_ids = {
 			85420,
 			85420,
@@ -3478,32 +3478,32 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9705104] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9705103,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9705104,
 		item1 = 21057,
-		pre_id = 9705103,
+		level = 0,
 		weapon_ids = {}
 	}
 end)()
 ;(function()
 	pg.base.ship_meta_breakout[9706011] = {
 		breakout_view = "Unlock Ashen Might – Hiyou/All Torpedo Bombers +1/Aircraft efficiency +3%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9706012,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9706011,
 		item1 = 21006,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			60281,
 			54011
@@ -3511,16 +3511,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9706012] = {
 		breakout_view = "Hangar capacity +1/All fighters +1/Aircraft efficiency +5%",
+		item2 = 21001,
+		pre_id = 9706011,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9706013,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9706012,
 		item1 = 21006,
-		pre_id = 9706011,
+		level = 30,
 		weapon_ids = {
 			60282,
 			54011,
@@ -3530,16 +3530,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9706013] = {
 		breakout_view = "Improve Ashen Might – Hiyou/All Dive Bombers +2/Aircraft efficiency +7%",
+		item2 = 21001,
+		pre_id = 9706012,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9706014,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9706013,
 		item1 = 21006,
-		pre_id = 9706012,
+		level = 70,
 		weapon_ids = {
 			60283,
 			54012,
@@ -3549,30 +3549,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9706014] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9706013,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9706014,
 		item1 = 21006,
-		pre_id = 9706013,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9706021] = {
 		breakout_view = "Unlock Ashen Might – Junyou/All Dive Bombers +1/Aircraft efficiency +3%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9706022,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9706021,
 		item1 = 21008,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			60281,
 			54011
@@ -3580,16 +3580,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9706022] = {
 		breakout_view = "Hangar capacity +1/All fighters +1/Aircraft efficiency +5%",
+		item2 = 21001,
+		pre_id = 9706021,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9706023,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9706022,
 		item1 = 21008,
-		pre_id = 9706021,
+		level = 30,
 		weapon_ids = {
 			60282,
 			54011,
@@ -3599,16 +3599,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9706023] = {
 		breakout_view = "Improve Ashen Might – Junyou/All Torpedo Bombers +2/Aircraft efficiency +7%",
+		item2 = 21001,
+		pre_id = 9706022,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9706024,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9706023,
 		item1 = 21008,
-		pre_id = 9706022,
+		level = 70,
 		weapon_ids = {
 			60283,
 			54012,
@@ -3618,30 +3618,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9706024] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9706023,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9706024,
 		item1 = 21008,
-		pre_id = 9706023,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9706031] = {
 		breakout_view = "Unlock Ashen Might – Princeton/All fighters +1/Fighter efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9706032,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9706031,
 		item1 = 21026,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			60391,
 			54011
@@ -3649,16 +3649,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9706032] = {
 		breakout_view = "Hangar capacity +1/All Torpedo Bombers +1/Fighter efficiency +10%",
+		item2 = 21001,
+		pre_id = 9706031,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9706033,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9706032,
 		item1 = 21026,
-		pre_id = 9706031,
+		level = 30,
 		weapon_ids = {
 			60392,
 			54011,
@@ -3668,16 +3668,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9706033] = {
 		breakout_view = "Improve Ashen Might – Princeton/All aircraft +1/Torpedo Bomber efficiency +15%",
+		item2 = 21001,
+		pre_id = 9706032,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9706034,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9706033,
 		item1 = 21026,
-		pre_id = 9706032,
+		level = 70,
 		weapon_ids = {
 			60393,
 			54012,
@@ -3687,30 +3687,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9706034] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9706033,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9706034,
 		item1 = 21026,
-		pre_id = 9706033,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9706041] = {
 		breakout_view = "Unlock Smoldering Core - Houshou/All Fighters +1/Aircraft efficiency +3%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9706042,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9706041,
 		item1 = 21039,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			60181,
 			54011
@@ -3718,16 +3718,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9706042] = {
 		breakout_view = "Hangar capacity +1/All Torpedo Bombers +1/Aircraft efficiency +5%",
+		item2 = 21001,
+		pre_id = 9706041,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9706043,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9706042,
 		item1 = 21039,
-		pre_id = 9706041,
+		level = 30,
 		weapon_ids = {
 			60182,
 			54011,
@@ -3737,16 +3737,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9706043] = {
 		breakout_view = "Improve Smoldering Core - Houshou/All aircraft +1/Main gun base+1/Aircraft efficiency +7%",
+		item2 = 21001,
+		pre_id = 9706042,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9706044,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9706043,
 		item1 = 21039,
-		pre_id = 9706042,
+		level = 70,
 		weapon_ids = {
 			60183,
 			54012,
@@ -3756,30 +3756,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9706044] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9706043,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9706044,
 		item1 = 21039,
-		pre_id = 9706043,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9706051] = {
 		breakout_view = "Unlock Cinders of Hope - Elbe/All Dive Bombers +1/Fighter efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9706052,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9706051,
 		item1 = 21061,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			60591,
 			54014
@@ -3787,16 +3787,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9706052] = {
 		breakout_view = "Hangar capacity +1/All Fighters +1/Fighter efficiency +10%",
+		item2 = 21001,
+		pre_id = 9706051,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9706053,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9706052,
 		item1 = 21061,
-		pre_id = 9706051,
+		level = 30,
 		weapon_ids = {
 			60591,
 			54014,
@@ -3806,16 +3806,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9706053] = {
 		breakout_view = "Improve Cinders of Hope - Elbe/All aircraft +1/Dive Bomber efficiency +10%",
+		item2 = 21001,
+		pre_id = 9706052,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9706054,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9706053,
 		item1 = 21061,
-		pre_id = 9706052,
+		level = 70,
 		weapon_ids = {
 			60593,
 			54015,
@@ -3825,30 +3825,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9706054] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9706053,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9706054,
 		item1 = 21061,
-		pre_id = 9706053,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9707011] = {
 		breakout_view = "Unlock Ashen Might - Hiryuu/All Torpedo Bombers +1/Torpedo Bomber efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9707012,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9707011,
 		item1 = 21001,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			60161,
 			54014
@@ -3856,16 +3856,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707012] = {
 		breakout_view = "Hangar capacity +1/All fighters +1/Torpedo Bomber efficiency +10%",
+		item2 = 21001,
+		pre_id = 9707011,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9707013,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9707012,
 		item1 = 21001,
-		pre_id = 9707011,
+		level = 30,
 		weapon_ids = {
 			60162,
 			54014,
@@ -3875,16 +3875,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707013] = {
 		breakout_view = "Improve Ashen Might - Hiryuu/All Aircraft +1/Torpedo Bomber efficiency +15%",
+		item2 = 21001,
+		pre_id = 9707012,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9707014,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9707013,
 		item1 = 21001,
-		pre_id = 9707012,
+		level = 70,
 		weapon_ids = {
 			60163,
 			54015,
@@ -3894,30 +3894,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707014] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9707013,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9707014,
 		item1 = 21001,
-		pre_id = 9707013,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9707021] = {
 		breakout_view = "Unlock Ashen Might – Ark Royal/All Torpedo Bombers +1/Torpedo Bomber efficiency +3%",
+		item2 = 21002,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9707022,
-		repair = 0,
-		item2 = 21002,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9707021,
 		item1 = 21002,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			60101,
 			54014
@@ -3925,16 +3925,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707022] = {
 		breakout_view = "Hangar capacity +1/All Dive Bombers +1/Torpedo Bomber efficiency +5%",
+		item2 = 21002,
+		pre_id = 9707021,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9707023,
-		repair = 0,
-		item2 = 21002,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9707022,
 		item1 = 21002,
-		pre_id = 9707021,
+		level = 30,
 		weapon_ids = {
 			60102,
 			54014,
@@ -3944,16 +3944,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707023] = {
 		breakout_view = "Improve Ashen Might – Ark Royal/All Torpedo Bombers +1/Torpedo Bomber efficiency +7%",
+		item2 = 21002,
+		pre_id = 9707022,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9707024,
-		repair = 0,
-		item2 = 21002,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9707023,
 		item1 = 21002,
-		pre_id = 9707022,
+		level = 70,
 		weapon_ids = {
 			60103,
 			54015,
@@ -3963,30 +3963,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707024] = {
 		breakout_view = "None",
+		item2 = 21002,
+		pre_id = 9707023,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21002,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9707024,
 		item1 = 21002,
-		pre_id = 9707023,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9707031] = {
 		breakout_view = "Unlock Flickering Light – Souryuu/All Dive Bombers +1/Dive Bombers efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9707032,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9707031,
 		item1 = 21004,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			60151,
 			54014
@@ -3994,16 +3994,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707032] = {
 		breakout_view = "Hangar capacity +1/All fighters +1/Dive Bombers efficiency +10%",
+		item2 = 21001,
+		pre_id = 9707031,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9707033,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9707032,
 		item1 = 21004,
-		pre_id = 9707031,
+		level = 30,
 		weapon_ids = {
 			60152,
 			54014,
@@ -4013,16 +4013,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707033] = {
 		breakout_view = "Improve Flickering Light – Souryuu/All aircraft +1/Dive Bombers efficiency +15%",
+		item2 = 21001,
+		pre_id = 9707032,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9707034,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9707033,
 		item1 = 21004,
-		pre_id = 9707032,
+		level = 70,
 		weapon_ids = {
 			60153,
 			54015,
@@ -4032,30 +4032,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707034] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9707033,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9707034,
 		item1 = 21004,
-		pre_id = 9707033,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9707041] = {
 		breakout_view = "Unlock Flickering Light - Béarn/All aircraft +1/Aircraft efficiency +3%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9707042,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9707041,
 		item1 = 21033,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			60511,
 			54014
@@ -4063,16 +4063,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707042] = {
 		breakout_view = "Hangar capacity +1/Secondary Gun base +1/Aircraft efficiency +5%",
+		item2 = 21001,
+		pre_id = 9707041,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9707043,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9707042,
 		item1 = 21033,
-		pre_id = 9707041,
+		level = 30,
 		weapon_ids = {
 			60512,
 			54014,
@@ -4082,16 +4082,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707043] = {
 		breakout_view = "Improve Flickering Light - Béarn/All aircraft +1/Aircraft efficiency +7%",
+		item2 = 21001,
+		pre_id = 9707042,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9707044,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9707043,
 		item1 = 21033,
-		pre_id = 9707042,
+		level = 70,
 		weapon_ids = {
 			60513,
 			54015,
@@ -4101,30 +4101,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707044] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9707043,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9707044,
 		item1 = 21033,
-		pre_id = 9707043,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9707051] = {
 		breakout_view = "Unlock Flickering Light - Taihou/All Dive Bombers +1/Dive Bomber Efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9707052,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9707051,
 		item1 = 21041,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			60331,
 			54014
@@ -4132,16 +4132,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707052] = {
 		breakout_view = "Hangar Capacity +1/All Torpedo Bombers +1/Fighter Efficiency +10%",
+		item2 = 21001,
+		pre_id = 9707051,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9707053,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9707052,
 		item1 = 21041,
-		pre_id = 9707051,
+		level = 30,
 		weapon_ids = {
 			60332,
 			54014,
@@ -4151,16 +4151,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707053] = {
 		breakout_view = "Upgrade Flickering Light - Taihou/All Aircraft +1/Torpedo Bomber Efficiency +15%",
+		item2 = 21001,
+		pre_id = 9707052,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9707054,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9707053,
 		item1 = 21041,
-		pre_id = 9707052,
+		level = 70,
 		weapon_ids = {
 			60333,
 			54015,
@@ -4170,30 +4170,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707054] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9707053,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9707054,
 		item1 = 21041,
-		pre_id = 9707053,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9707061] = {
 		breakout_view = "Unlock Ashen Might - Hornet/All fighters +1/Aircraft efficiency +3%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9707062,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9707061,
 		item1 = 21045,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			60081,
 			54014
@@ -4201,16 +4201,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707062] = {
 		breakout_view = "Hangar capacity +1/Dive Bombers +1/Aircraft efficiency +5%",
+		item2 = 21001,
+		pre_id = 9707061,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9707063,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9707062,
 		item1 = 21045,
-		pre_id = 9707061,
+		level = 30,
 		weapon_ids = {
 			60082,
 			54014,
@@ -4220,16 +4220,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707063] = {
 		breakout_view = "Improve Ashen Might - Hornet/All aircraft +1/Aircraft efficiency +7%",
+		item2 = 21001,
+		pre_id = 9707062,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9707064,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9707063,
 		item1 = 21045,
-		pre_id = 9707062,
+		level = 70,
 		weapon_ids = {
 			60083,
 			54015,
@@ -4239,30 +4239,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707064] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9707063,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9707064,
 		item1 = 21045,
-		pre_id = 9707063,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9707071] = {
 		breakout_view = "Unlock Cinders of Hope - Glorious/All fighters +1/Fighter efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9707072,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9707071,
 		item1 = 21048,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			60221,
 			54014
@@ -4270,16 +4270,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707072] = {
 		breakout_view = "Hangar capacity +1/All torpedo bombers +1/Torpedo bomber efficiency +5%",
+		item2 = 21001,
+		pre_id = 9707071,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9707073,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9707072,
 		item1 = 21048,
-		pre_id = 9707071,
+		level = 30,
 		weapon_ids = {
 			60222,
 			54014,
@@ -4289,16 +4289,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707073] = {
 		breakout_view = "Improve Cinders of Hope - Glorious/All fighters +1/Fighter efficiency +15%",
+		item2 = 21001,
+		pre_id = 9707072,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9707074,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9707073,
 		item1 = 21048,
-		pre_id = 9707072,
+		level = 70,
 		weapon_ids = {
 			60223,
 			54015,
@@ -4308,30 +4308,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707074] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9707073,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9707074,
 		item1 = 21048,
-		pre_id = 9707073,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9707081] = {
 		breakout_view = "Unlock Framework of Logic - Yorktown/All Fighters +1/Aircraft efficiency +3%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9707082,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9707081,
 		item1 = 21054,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			60081,
 			54014
@@ -4339,16 +4339,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707082] = {
 		breakout_view = "Hangar capacity +1/Dive Bombers +1/Aircraft efficiency +5%",
+		item2 = 21001,
+		pre_id = 9707081,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9707083,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9707082,
 		item1 = 21054,
-		pre_id = 9707081,
+		level = 30,
 		weapon_ids = {
 			60082,
 			54014,
@@ -4358,16 +4358,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707083] = {
 		breakout_view = "Improve Framework of Logic - Yorktown/All aircraft +1/Aircraft efficiency +7%",
+		item2 = 21001,
+		pre_id = 9707082,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9707084,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9707083,
 		item1 = 21054,
-		pre_id = 9707082,
+		level = 70,
 		weapon_ids = {
 			60083,
 			54015,
@@ -4377,30 +4377,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707084] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9707083,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9707084,
 		item1 = 21054,
-		pre_id = 9707083,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9707091] = {
 		breakout_view = "Unlock Ashen Might - Victorious/All Torpedo Bombers +1/Aircraft efficiency +2%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9707092,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9707091,
 		item1 = 21065,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			60271,
 			54014
@@ -4408,16 +4408,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707092] = {
 		breakout_view = "Hangar capacity +1/All Dive Bombers +1/Aircraft efficiency +3%",
+		item2 = 21001,
+		pre_id = 9707091,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9707093,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9707092,
 		item1 = 21065,
-		pre_id = 9707091,
+		level = 30,
 		weapon_ids = {
 			60272,
 			54014,
@@ -4427,16 +4427,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707093] = {
 		breakout_view = "Improve Ashen Might - Victorious/All aircraft +1/Aircraft efficiency +5%",
+		item2 = 21001,
+		pre_id = 9707092,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9707094,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9707093,
 		item1 = 21065,
-		pre_id = 9707092,
+		level = 70,
 		weapon_ids = {
 			60273,
 			54015,
@@ -4446,30 +4446,30 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707094] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9707093,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9707094,
 		item1 = 21065,
-		pre_id = 9707093,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9707101] = {
 		breakout_view = "Unlock Ashen Might - Saratoga/All fighters +1/Aircraft efficiency +3%",
+		item2 = 21064,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9707102,
-		repair = 0,
-		item2 = 21064,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9707101,
 		item1 = 21064,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			60081,
 			54014
@@ -4477,16 +4477,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707102] = {
 		breakout_view = "Hangar capacity +1/All dive bombers +1/Aircraft efficiency +5%",
+		item2 = 21064,
+		pre_id = 9707101,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9707103,
-		repair = 0,
-		item2 = 21064,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9707102,
 		item1 = 21064,
-		pre_id = 9707101,
+		level = 30,
 		weapon_ids = {
 			60082,
 			54014,
@@ -4496,16 +4496,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707103] = {
 		breakout_view = "Improve Ashen Might - Saratoga/All aircraft +1/Aircraft efficiency +7%",
+		item2 = 21064,
+		pre_id = 9707102,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9707104,
-		repair = 0,
-		item2 = 21064,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9707103,
 		item1 = 21064,
-		pre_id = 9707102,
+		level = 70,
 		weapon_ids = {
 			60083,
 			54015,
@@ -4515,46 +4515,46 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9707104] = {
 		breakout_view = "None",
+		item2 = 21064,
+		pre_id = 9707103,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21064,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9707104,
 		item1 = 21064,
-		pre_id = 9707103,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9708011] = {
 		breakout_view = "Unlock Flickering Light – U-556/Torpedo efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 1000,
 		breakout_id = 9708012,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9708011,
 		item1 = 21021,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			170071
 		}
 	}
 	pg.base.ship_meta_breakout[9708012] = {
 		breakout_view = "Torpedo base +1/Improve Hunting range",
+		item2 = 21001,
+		pre_id = 9708011,
+		repair = 0,
 		gold = 3000,
 		breakout_id = 9708013,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9708012,
 		item1 = 21021,
-		pre_id = 9708011,
+		level = 30,
 		weapon_ids = {
 			140,
 			140,
@@ -4564,102 +4564,102 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9708013] = {
 		breakout_view = "Improve Flickering Light – U-556/Torpedo efficiency +10%",
+		item2 = 21001,
+		pre_id = 9708012,
+		repair = 0,
 		gold = 10000,
 		breakout_id = 9708014,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9708013,
 		item1 = 21021,
-		pre_id = 9708012,
+		level = 70,
 		weapon_ids = {
 			170072
 		}
 	}
 	pg.base.ship_meta_breakout[9708014] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9708013,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9708014,
 		item1 = 21021,
-		pre_id = 9708013,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9712011] = {
 		breakout_view = "Unlock Framework of Logic – Vestal/Strategy: Emergency Repair chances +1/AA gun efficiency +3%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9712012,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9712011,
 		item1 = 21022,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9712012] = {
 		breakout_view = "Team ammo +1/AA gun base +1/AA gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 9712011,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9712013,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9712012,
 		item1 = 21022,
-		pre_id = 9712011,
+		level = 30,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9712013] = {
 		breakout_view = "Improve Framework of Logic – Vestal/Strategy: Emergency Repair chances +1/AA gun efficiency +7%",
+		item2 = 21001,
+		pre_id = 9712012,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9712014,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9712013,
 		item1 = 21022,
-		pre_id = 9712012,
+		level = 70,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9712014] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9712013,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9712014,
 		item1 = 21022,
-		pre_id = 9712013,
+		level = 0,
 		weapon_ids = {}
 	}
 	pg.base.ship_meta_breakout[9713011] = {
 		breakout_view = "Unlock Cinders of Hope - Erebus/Secondary Gun base +1/Main gun efficiency +5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
 		gold = 500,
 		breakout_id = 9713012,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 10,
 		item2_num = 0,
 		id = 9713011,
 		item1 = 21027,
-		pre_id = 0,
+		level = 10,
 		weapon_ids = {
 			21000,
 			21000
@@ -4667,16 +4667,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9713012] = {
 		breakout_view = "Main gun base +1/Main gun efficiency +10%",
+		item2 = 21001,
+		pre_id = 9713011,
+		repair = 0,
 		gold = 1500,
 		breakout_id = 9713013,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 1,
-		level = 30,
 		item2_num = 0,
 		id = 9713012,
 		item1 = 21027,
-		pre_id = 9713011,
+		level = 30,
 		weapon_ids = {
 			24100,
 			24100
@@ -4684,16 +4684,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9713013] = {
 		breakout_view = "Improve Cinders of Hope - Erebus/Secondary Gun base +1/Main gun efficiency +15%",
+		item2 = 21001,
+		pre_id = 9713012,
+		repair = 0,
 		gold = 2500,
 		breakout_id = 9713014,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 2,
-		level = 70,
 		item2_num = 0,
 		id = 9713013,
 		item1 = 21027,
-		pre_id = 9713012,
+		level = 70,
 		weapon_ids = {
 			21000,
 			21000,
@@ -4702,16 +4702,16 @@ end)()
 	}
 	pg.base.ship_meta_breakout[9713014] = {
 		breakout_view = "None",
+		item2 = 21001,
+		pre_id = 9713013,
+		repair = 0,
 		gold = 0,
 		breakout_id = 0,
-		repair = 0,
-		item2 = 21001,
 		item1_num = 0,
-		level = 0,
 		item2_num = 0,
 		id = 9713014,
 		item1 = 21027,
-		pre_id = 9713013,
+		level = 0,
 		weapon_ids = {}
 	}
 end)()

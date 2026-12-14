@@ -10,10 +10,10 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
-			characterId = 100300,
-			animation = "clap",
+			say = "Checking the quantity, verifying the quality – Stephen's a prodigy♪",
 			hideType = 2,
-			say = "Checking the quantity, verifying the quality – Stephen's a prodigy♪"
+			characterId = 100300,
+			animation = "clap"
 		}
 	}
 }

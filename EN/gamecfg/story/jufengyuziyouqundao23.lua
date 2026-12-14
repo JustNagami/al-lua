@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			bgm = "story-tempest-marching",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Later that night, after an exhausting day of searching the metallic cave, Royal Fortune took her wooden compass in hand and drifted off to dreamland, hopes high in her heart.",
-			bgm = "story-tempest-marching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,28 +33,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_538",
+			bgm = "theme-unknown-undefined",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "In an endless stretch of ocean, rows of tightly-packed Echo Fleet ships stood in line.",
-			bgm = "theme-unknown-undefined",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "This enemy, once thought invincible, had now been forced into a desperate situation.",
@@ -76,10 +76,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900234,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I am... Compiler...",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900234,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You invaded the ▇▇▇▇▇'s system and altered my ▇▇▇▇▇▇▇▇▇▇'s memory...",
 			typewriter = {
 				speed = 0.05,
@@ -117,10 +117,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900234,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Who in the world are you?!",
 			typewriter = {
 				speed = 0.05,
@@ -128,28 +128,28 @@ return {
 			}
 		},
 		{
-			actor = 900530,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Up in the heavens hung a ball of light that glowed even brighter than the sun.",
 			hideRecordIco = true,
+			actor = 900530,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Up in the heavens hung a ball of light that glowed even brighter than the sun.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 900530,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Inside the light were practically countless, giant eyes that stared down at all the threats below with cold indifference.",
 			hideRecordIco = true,
+			actor = 900530,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Inside the light were practically countless, giant eyes that stared down at all the threats below with cold indifference.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -159,10 +159,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900234,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You made the ▇▇▇▇'s ▇▇▇ into a ▇▇▇▇▇▇▇▇? ▇▇▇▇ ▇▇▇▇▇?!",
 			typewriter = {
 				speed = 0.05,
@@ -202,9 +202,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_525",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			bgName = "star_level_bg_525",
 			bgm = "story-tempest-marching",
 			actor = 9600010,
 			nameColor = "#A9F548FF",
@@ -215,17 +215,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "Awoken by sheer shock, Royal Fortune almost dropped her wooden compass.",
@@ -244,11 +244,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That little one called herself \"Compiler,\" didn't she?",
@@ -273,11 +273,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "And what was that ball of light?",
@@ -287,11 +287,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It kinda reminds me of the runes the Federation uses in the Blessing for the Guardian...",

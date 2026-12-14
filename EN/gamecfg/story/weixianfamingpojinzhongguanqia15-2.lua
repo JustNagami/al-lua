@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "After a hard-fought battle, the Royal Navy had finally reached their destination.",
 			bgm = "story-richang-7",
+			say = "After a hard-fought battle, the Royal Navy had finally reached their destination.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "Someone quickly replied to Lala's calls – it was Yui, who was being restrained by a doppelganger alongside Haruna.",
 			typewriter = {
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Nana, Wave Guardian",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#FF9B93",
 			say = "......",
@@ -80,8 +80,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_renxing03",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -100,8 +100,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Momo, Wind Sentinel",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#FF9B93",
 			say = "......",
@@ -111,8 +111,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_renxing01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#A9F548FF",
 			say = "BEEP BEEP!",

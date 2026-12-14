@@ -2,8 +2,8 @@ local var_0_0 = LuaProfiler
 local var_0_1 = jit and require("jit.vmdef")
 local var_0_2 = {
 	event = {
-		[20] = "_xpcall.__call",
-		[142] = "event.__call"
+		[142] = "event.__call",
+		[20] = "_xpcall.__call"
 	},
 	slot = {
 		[11] = "slot.__call"
@@ -13,8 +13,8 @@ local var_0_2 = {
 	}
 }
 local var_0_3 = {
-	ipairs_aux = 1,
 	["_xpcall.__call"] = 1,
+	ipairs_aux = 1,
 	unknow = 1
 }
 local var_0_4 = {

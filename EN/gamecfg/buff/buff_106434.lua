@@ -6,9 +6,9 @@ return {
 				"onManualTorpedoReady"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				minTargetNumber = 1,
 				skill_id = 106434,
-				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -29,14 +29,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 106434,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 106434,
+	color = "red",
 	icon = 106430,
 	last_effect = ""
 }

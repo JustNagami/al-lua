@@ -23,9 +23,9 @@ return {
 	desc_get = "",
 	name = "春菜技能回血弹条用",
 	time = 1,
-	stack = 1,
 	color = "blue",
 	picture = "",
-	id = 111147,
-	desc = ""
+	desc = "",
+	stack = 1,
+	id = 111147
 }

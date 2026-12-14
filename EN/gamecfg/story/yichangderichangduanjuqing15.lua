@@ -30,12 +30,12 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Am I being a bother, maybe?",
 			typewriter = {
 				speed = 0.05,
@@ -53,13 +53,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Heheh, I'll help myself, then~",
 			typewriter = {
 				speed = 0.05,
@@ -67,13 +67,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Relax, would you? I know not to take it too far... I think...",
 			typewriter = {
 				speed = 0.05,
@@ -81,13 +81,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "That's good~ Nervousness and disgust are not the same thing, after all.",
 			typewriter = {
 				speed = 0.05,
@@ -95,13 +95,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "I'll try taking things a little slower from now on~",
 			typewriter = {
 				speed = 0.05,

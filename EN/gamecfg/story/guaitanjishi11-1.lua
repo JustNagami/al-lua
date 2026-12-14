@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_583",
+			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ten minutes earlier...",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -61,10 +61,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Waaahhhh... This was all for nothing! How are we supposed to get out of here now?!",
 			typewriter = {
 				speed = 0.05,
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Radio",
+			side = 2,
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -195,9 +195,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "Chief of the Office of Paranormal Affairs",
 			dir = 1,
+			actorName = "Z13",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "Z13",
 			hidePaintObj = true,
 			say = "Office of Paranormal Affairs Chief Z13 speaking~ Do you have any supernatural problems that need solving?",
 			typewriter = {
@@ -209,10 +209,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "All right! She sounds like a pro, too.",
 			typewriter = {
 				speed = 0.05,
@@ -223,10 +223,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Help us! We're stuck inside the White Night Manor, there are scary nurses and monsters in every corner! Please, come help us!",
 			typewriter = {
 				speed = 0.05,
@@ -239,9 +239,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "Chief of the Office of Paranormal Affairs",
 			dir = 1,
+			actorName = "Z13",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "Z13",
 			hidePaintObj = true,
 			say = "Okay~ Consider your call for help accepted~",
 			typewriter = {
@@ -268,9 +268,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "Chief of the Office of Paranormal Affairs",
 			dir = 1,
+			actorName = "Z13",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "Z13",
 			hidePaintObj = true,
 			say = "A helicopter...? O-of course! Sending out a helicopter during emergencies is the bare minimum as far as solutions go!",
 			typewriter = {
@@ -284,9 +284,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "Chief of the Office of Paranormal Affairs",
 			dir = 1,
+			actorName = "Z13",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "Z13",
 			hidePaintObj = true,
 			say = "We'll arrive at the rooftop of the adjacent building right away! Let's meet there!",
 			typewriter = {
@@ -313,9 +313,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "Chief of the Office of Paranormal Affairs",
 			dir = 1,
+			actorName = "Z13",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "Z13",
 			hidePaintObj = true,
 			say = "Okay! All staff, report to the dressing room stat! Get changed and ready to go! The finale needs a thrilling chase scene!",
 			typewriter = {
@@ -329,11 +329,11 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "Stagehand",
 			dir = 1,
-			paintingNoise = true,
-			portrait = 201150,
-			fontsize = 24,
-			actorName = "Griffin",
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			fontsize = 24,
+			portrait = 201150,
+			actorName = "Griffin",
 			hidePaintObj = true,
 			say = "Careful! The radio's still on!",
 			typewriter = {
@@ -347,9 +347,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "Chief of the Office of Paranormal Affairs",
 			dir = 1,
+			actorName = "Z13",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "Z13",
 			hidePaintObj = true,
 			say = "Huh?! Oh, you're right...",
 			typewriter = {

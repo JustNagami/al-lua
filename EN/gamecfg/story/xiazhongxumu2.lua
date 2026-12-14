@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,16 +15,16 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			mode = 1,
 			bgName = "star_level_bg_593",
 			spacing = 30,
-			asideType = 4,
 			bgm = "story-whiterichard-chasing",
+			actor = 900322,
+			mode = 1,
+			asideType = 4,
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -177,28 +177,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_538",
+			bgm = "theme-brokenworld-sad",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "An almost imperceptible ripple ran through a hauntingly silent world.",
-			bgm = "theme-brokenworld-sad",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -226,11 +226,11 @@ return {
 			expression = 1,
 			side = 1,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900479,
 			say = "So this is the test ground where the Professor once fought~",
+			dir = 1,
+			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -244,10 +244,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm. Not a single living thing is left. It must have been a really brutal fight.",
 			typewriter = {
 				speed = 0.05,
@@ -255,13 +255,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
+			say = "Did the Antiochus force do this? What a sight that must've been... I wish I could've seen it.",
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
-			say = "Did the Antiochus force do this? What a sight that must've been... I wish I could've seen it.",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -275,10 +275,10 @@ return {
 			expression = 1,
 			side = 1,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Aww, what a shame~ The Antiochus abandoned this place without even cleaning up after themselves.",
 			typewriter = {
 				speed = 0.05,
@@ -289,10 +289,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you dig deep enough, even the coldest of graves can unearth so many stories.",
 			typewriter = {
 				speed = 0.05,
@@ -300,13 +300,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
+			say = "Such a shame... But who could've imagined the Observer System's database would get leaked?",
 			side = 1,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
-			say = "Such a shame... But who could've imagined the Observer System's database would get leaked?",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -320,10 +320,10 @@ return {
 			expression = 1,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hahaha! Found something!",
 			typewriter = {
 				speed = 0.05,
@@ -347,10 +347,10 @@ return {
 			expression = 2,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Three, two, one...",
 			typewriter = {
 				speed = 0.05,
@@ -375,17 +375,17 @@ return {
 			bgName = "star_level_bg_538",
 			bgm = "story-thinking-philosophy",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -413,8 +413,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "A black vortex blew through, gathering and coalescing tiny particles.",
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "In the blink of an eye, the sea was carpeted with wreckage.",
@@ -451,12 +451,12 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "Pale...",
 			typewriter = {
 				speed = 0.05,
@@ -473,11 +473,11 @@ return {
 			expression = 1,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900479,
 			say = "Modified mimic entities~",
+			dir = 1,
+			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -504,10 +504,10 @@ return {
 			expression = 6,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Professor would never make something like those.",
 			typewriter = {
 				speed = 0.05,
@@ -528,13 +528,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
+			say = "They'll make for a cute toy for making test sites fun AND replayable~",
 			side = 1,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
-			say = "They'll make for a cute toy for making test sites fun AND replayable~",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -561,11 +561,11 @@ return {
 			expression = 2,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900479,
 			say = "Same! Count of three again?",
+			dir = 1,
+			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -592,10 +592,10 @@ return {
 			expression = 2,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 900479,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "Go!",
 			typewriter = {
 				speed = 0.05,
@@ -603,20 +603,20 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_538",
 			mode = 1,
+			bgName = "star_level_bg_538",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -630,8 +630,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "unknownV_BHR_zhongxun",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -656,8 +656,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "A black vortex blew through again, the wreckage reverting to tiny particles and coalescing once more.",
@@ -667,8 +667,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "unknownV_BHR_zhongxun",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -687,8 +687,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "Before long, a new kind of mimic entity, based on the Antiochus executor series, was born.",
@@ -698,8 +698,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "unknownV_BHR_zhongxun",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -718,14 +718,14 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
-			say = "Our new toy is ready!",
 			bgm = "theme-richard-white",
+			actor = 900322,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
+			say = "Our new toy is ready!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -741,11 +741,11 @@ return {
 			expression = 5,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900479,
 			say = "Aww, so cute!",
+			dir = 1,
+			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -772,10 +772,10 @@ return {
 			expression = 5,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Which makes feats like this as easy as pie!",
 			typewriter = {
 				speed = 0.05,
@@ -786,10 +786,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Stupid Zero. Imagine the look on her face right now! I bet she's so mad that she's crying~",
 			typewriter = {
 				speed = 0.05,
@@ -797,13 +797,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
+			say = "Heheh. How about we name this one a Class R mimic entity?",
 			side = 1,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
-			say = "Heheh. How about we name this one a Class R mimic entity?",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -817,10 +817,10 @@ return {
 			expression = 1,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Class R mimic entity!",
 			typewriter = {
 				speed = 0.05,
@@ -867,28 +867,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
+			bgm = "theme-glorious-meta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A black storm engulfed sky and sea alike. Scenes from the past began to emerge.",
-			bgm = "theme-glorious-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -915,13 +915,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
+			say = "They were all destroyed at different times, and in different ways... Hmm.",
 			side = 0,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
-			say = "They were all destroyed at different times, and in different ways... Hmm.",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -945,13 +945,13 @@ return {
 			}
 		},
 		{
-			actor = 900479,
+			say = "They weren't destroyed by the Antiochus legions? Do you think they got some special \"attention\" from the Professor?",
 			side = 1,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900479,
 			nameColor = "#A9F548FF",
-			say = "They weren't destroyed by the Antiochus legions? Do you think they got some special \"attention\" from the Professor?",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0

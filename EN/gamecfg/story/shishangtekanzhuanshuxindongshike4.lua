@@ -11,10 +11,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
+			bgm = "story-nonightcity",
 			actor = 102351,
 			nameColor = "#A9F548FF",
 			say = "Wow! Lucky you, Commander! You pulled TWO surprise cards right off the bat!",
-			bgm = "story-nonightcity",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -256,8 +256,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_146",
 			spine = true,
+			bgName = "star_level_bg_146",
 			actor = 102351,
 			nameColor = "#A9F548FF",
 			say = "Aww, I lost again.",
@@ -266,17 +266,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -284,14 +284,14 @@ return {
 			}
 		},
 		{
-			actor = 102351,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102351,
 			nameColor = "#A9F548FF",
 			say = "Pasadena loses twice more... and I get to pull two more surprise cards.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -428,10 +428,10 @@ return {
 			bgName = "star_level_bg_146",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 102351,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I guess I can start too, then?",
 			typewriter = {
 				speed = 0.05,

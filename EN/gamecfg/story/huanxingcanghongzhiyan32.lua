@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -23,12 +23,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_6",
 			hidePaintObj = true,
-			say = "Everyone had been notified of our evacuation plan. Just as we were planning to move out...",
 			bgm = "story-newsakura",
+			say = "Everyone had been notified of our evacuation plan. Just as we were planning to move out...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -38,10 +38,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We can finally go home, Amagi...",
 			typewriter = {
 				speed = 0.05,
@@ -52,10 +52,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Once the Singularity closes and peace returns to our homeland once more, I'm sure you'll be amazed at how much the Sakura Empire has changed.",
 			typewriter = {
 				speed = 0.05,
@@ -79,10 +79,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But, Kaga... If I use this information housed within your soul, the current version of you will disappear...",
 			typewriter = {
 				speed = 0.05,
@@ -156,10 +156,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I guess this counts as a happy ending?",
 			typewriter = {
 				speed = 0.05,
@@ -170,10 +170,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Gosh, it feels like whenever you take charge, even the most impossible situations turn into miracles time and time again.",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sorry, I don't think I did anything useful this time...",
 			typewriter = {
 				speed = 0.05,
@@ -210,10 +210,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander...",
 			typewriter = {
 				speed = 0.05,
@@ -224,10 +224,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Um... Once again, thank you, from the bottom of my heart.",
 			typewriter = {
 				speed = 0.05,
@@ -238,10 +238,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Once we're back home, after everything is over...",
 			typewriter = {
 				speed = 0.05,
@@ -249,12 +249,12 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do you think we could have, umm... a private heart-to-heart?",
 			typewriter = {
 				speed = 0.05,
@@ -291,13 +291,13 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And I trust that at the end, it will surely lead me to you.",
 			typewriter = {
 				speed = 0.05,
@@ -333,33 +333,33 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			hidePainting = true,
-			portraitNoise = true,
 			dir = 1,
 			optionFlag = 1,
-			portrait = 900315,
+			hidePainting = true,
 			bgm = "theme-thetowerxvi",
 			actor = 900315,
 			nameColor = "#FFC960",
-			bgName = "bg_canghongzhiyan_6",
+			portraitNoise = true,
 			hidePaintObj = true,
+			portrait = 900315,
+			bgName = "bg_canghongzhiyan_6",
 			say = "(Commander, there's been a problem.)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -408,13 +408,13 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course, Commander. I shall take your words to heart.",
 			typewriter = {
 				speed = 0.05,
@@ -437,32 +437,32 @@ return {
 		{
 			portrait = 900315,
 			side = 2,
-			bgName = "bg_canghongzhiyan_6",
-			actor = 900315,
 			dir = 1,
 			optionFlag = 2,
-			hidePainting = true,
-			bgm = "theme-thetowerxvi",
 			portraitNoise = true,
+			bgm = "theme-thetowerxvi",
+			actor = 900315,
 			nameColor = "#FFC960",
+			bgName = "bg_canghongzhiyan_6",
 			hidePaintObj = true,
+			hidePainting = true,
 			say = "(Commander, there's been a problem.)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -588,9 +588,9 @@ return {
 			hidePainting = true,
 			dir = 1,
 			optionFlag = 3,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Let's put the date plans on hold. We've got a problem.)",
@@ -620,9 +620,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(I told them that we'd be back in an hour, but it doesn't look like the Prime Barrier is going to hold out for that long.)",
@@ -637,9 +637,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(If the Prime Barrier collapses, the Naraka Singularity will trigger an apocalyptic disaster in test site beta.)",
@@ -680,9 +680,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(There is one way.)",
@@ -697,9 +697,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Do you remember that when Naraka opened, there was a risk that all other Singularities would become active at once?)",
@@ -714,9 +714,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(The reason for that is, all the active Singularities in this test site are interconnected.)",
@@ -744,9 +744,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(The best route is through the Singularity at the center of the NA Ocean.)",
@@ -761,9 +761,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(That was originally factored in as an emergency backup plan, so it won't be hard to work that into our route.)",
@@ -791,9 +791,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Who knows. Though, I suspect that things might be pretty calm over there for the next few months, thanks to the help of some \"friend neighbors\".)",
@@ -886,9 +886,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Fair enough, but as long as Naraka – the ground zero – is closed, I'm sure I can come up with some way of dealing with the rest of the fallout.)",
@@ -916,9 +916,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(I mean, I could tell you, but are you sure you're in the mood for a twelve-hour lecture at this particular point of time?)",
@@ -946,9 +946,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(\"Orders received. Is there anything else you need from me?\" ...Commander?)",
@@ -976,9 +976,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Heehee. One ride straight back home, coming right up.)",
@@ -988,23 +988,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-designfleet-vii",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1038,22 +1038,22 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			soundeffect = "event:/ui/fengling",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

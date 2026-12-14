@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10011",
 	mode = 9,
+	id = "ISLANDTALK10011",
 	map = {
 		{
 			100100,
@@ -19,8 +19,8 @@ return {
 	},
 	scripts = {
 		{
-			characterId = 100100,
 			say = "Such nice weather... Let me... snooze for a little longer...",
+			characterId = 100100,
 			face2Face = {
 				{
 					0,

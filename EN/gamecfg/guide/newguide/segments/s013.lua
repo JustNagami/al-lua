@@ -10,8 +10,8 @@ return {
 		{
 			alpha = 0.327,
 			style = {
-				dir = -1,
 				mode = 2,
+				dir = -1,
 				posY = -50.56,
 				posX = -163.2,
 				text = var_0_0[1]
@@ -35,23 +35,23 @@ return {
 			}
 		},
 		{
-			alpha = 0.547,
 			waitScene = "StoreHouseScene",
+			alpha = 0.547,
 			style = {
-				dir = 1,
 				mode = 2,
+				dir = 1,
 				posY = 65,
 				posX = -93.8,
 				text = var_0_0[2]
 			},
 			spriteui = {
-				path = "UICamera/Canvas/UIMain/StoreHouseUI(Clone)/adapt/item_scrollview/item_grid",
+				pathIndex = "#",
 				childPath = "bg/icon_bg/icon",
-				pathIndex = "#"
+				path = "UICamera/Canvas/UIMain/StoreHouseUI(Clone)/adapt/item_scrollview/item_grid"
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/StoreHouseUI(Clone)/adapt/item_scrollview/item_grid",
 				pathIndex = "#",
+				path = "UICamera/Canvas/UIMain/StoreHouseUI(Clone)/adapt/item_scrollview/item_grid",
 				triggerType = {
 					1
 				},
@@ -64,15 +64,15 @@ return {
 		{
 			alpha = 0.298,
 			style = {
-				dir = 1,
 				mode = 2,
+				dir = 1,
 				posY = -252,
 				posX = -393,
 				text = var_0_0[3]
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/ItemInfoUI(Clone)/window/actions/use_one_button",
 				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/ItemInfoUI(Clone)/window/actions/use_one_button",
 				triggerType = {
 					1
 				},
@@ -85,15 +85,15 @@ return {
 		{
 			alpha = 0.298,
 			style = {
-				dir = 1,
 				mode = 2,
+				dir = 1,
 				posY = -252,
 				posX = -393,
 				text = var_0_0[3]
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/ItemInfoUI(Clone)/operate/actions/confirm_button",
 				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/ItemInfoUI(Clone)/operate/actions/confirm_button",
 				triggerType = {
 					1
 				},

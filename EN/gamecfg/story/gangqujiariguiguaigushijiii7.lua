@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,30 +18,30 @@ return {
 			}
 		},
 		{
-			actor = 9600131,
-			side = 2,
-			bgName = "star_level_bg_130",
 			spine = true,
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_130",
+			bgm = "story-ghostnight-fascinsting",
+			actor = 9600131,
 			nameColor = "#A9F548FF",
 			say = "Hmph. Here to try to break my will again? Nothing new is going to happen. I will not yield!",
-			bgm = "story-ghostnight-fascinsting",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,28 +49,28 @@ return {
 			}
 		},
 		{
-			actor = 9600131,
 			side = 2,
 			bgName = "star_level_bg_130",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600131,
 			nameColor = "#A9F548FF",
 			say = "Lying down in a dark, metallic cage, Lyme musters the strength to lift her head.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 9600131,
 			side = 2,
 			bgName = "star_level_bg_130",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600131,
 			nameColor = "#A9F548FF",
 			say = "Her hands are bound behind her back, and from the gleam in her eyes, it looks like whatever sanity she has left is giving way to pure fury.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

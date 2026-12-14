@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 115040,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 115040,
+	color = "red",
 	icon = 115010,
 	last_effect = "",
 	effect_list = {
@@ -28,8 +28,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 115042,
-				target = "TargetSelf",
-				killer = "self"
+				killer = "self",
+				target = "TargetSelf"
 			}
 		}
 	}

@@ -5,9 +5,9 @@ var_0_0.TYPE = {
 	FLOOR = 2,
 	DECORATION = 3,
 	BED = 4,
+	TABLE = 6,
 	COUCH = 5,
-	WALLPAPER = 1,
-	TABLE = 6
+	WALLPAPER = 1
 }
 var_0_0.TYPE2NAME = {
 	"dorm3d_furnitrue_type_wallpaper",

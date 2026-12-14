@@ -27,99 +27,99 @@ local var_0_25 = "beach_guard_e7_desc"
 local var_0_26 = {
 	{
 		{
-			id = 900913,
-			icon = "char_1_icon",
 			img = "char_1",
 			img_desc = "char_1_desc",
+			id = 900913,
+			icon = "char_1_icon",
 			desc = var_0_1
 		},
 		{
-			id = 319011,
-			icon = "char_2_icon",
 			img = "char_2",
 			img_desc = "char_2_desc",
+			id = 319011,
+			icon = "char_2_icon",
 			desc = var_0_2
 		},
 		{
-			id = 605021,
-			icon = "char_3_icon",
 			img = "char_3",
 			img_desc = "char_3_desc",
+			id = 605021,
+			icon = "char_3_icon",
 			desc = var_0_3
 		},
 		{
-			id = 102231,
-			icon = "char_4_icon",
 			img = "char_4",
 			img_desc = "char_4_desc",
+			id = 102231,
+			icon = "char_4_icon",
 			desc = var_0_4
 		},
 		{
-			id = 302211,
-			icon = "char_5_icon",
 			img = "char_5",
 			img_desc = "char_5_desc",
+			id = 302211,
+			icon = "char_5_icon",
 			desc = var_0_5
 		},
 		{
-			img = "m_craft",
 			icon = "m_craft_icon",
+			img = "m_craft",
 			name = var_0_9,
 			desc = var_0_6
 		},
 		{
-			img = "m_atk",
 			icon = "m_atk_icon",
+			img = "m_atk",
 			name = var_0_10,
 			desc = var_0_7
 		},
 		{
-			img = "m_guard",
 			icon = "m_guard_icon",
+			img = "m_guard",
 			name = var_0_11,
 			desc = var_0_8
 		}
 	},
 	{
 		{
-			img = "e1",
 			icon = "e1_icon",
+			img = "e1",
 			name = var_0_12,
 			desc = var_0_19
 		},
 		{
-			img = "e2",
 			icon = "e2_icon",
+			img = "e2",
 			name = var_0_13,
 			desc = var_0_20
 		},
 		{
-			img = "e3",
 			icon = "e3_icon",
+			img = "e3",
 			name = var_0_14,
 			desc = var_0_21
 		},
 		{
-			img = "e4",
 			icon = "e4_icon",
+			img = "e4",
 			name = var_0_15,
 			desc = var_0_22
 		},
 		{
-			img = "e5",
 			icon = "e5_icon",
+			img = "e5",
 			name = var_0_16,
 			desc = var_0_23
 		},
 		{
-			img = "e6",
 			icon = "e6_icon",
+			img = "e6",
 			name = var_0_17,
 			desc = var_0_24
 		},
 		{
-			img = "e7",
 			icon = "e7_icon",
+			img = "e7",
 			name = var_0_18,
 			desc = var_0_25
 		}

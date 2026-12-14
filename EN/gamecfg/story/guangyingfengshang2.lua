@@ -7,21 +7,21 @@ return {
 	},
 	scripts = {
 		{
-			actor = 605091,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
+			bgm = "story-richang-light",
+			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "...The waters of my mind are calming.",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -53,14 +53,14 @@ return {
 			}
 		},
 		{
-			actor = 605091,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "Francesco Caracciolo, sitting idly in front of the couch, slowly turns to face me. Her soft skin under the lamplight radiates a faint glow.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -121,10 +121,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Don't stress over it – you'll be fine. Let's start with a few test pictures, shall we?",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "We could try a different pose. Just sit on the floor and lean against the couch... Yeah, that's it.",
 			typewriter = {
 				speed = 0.05,
@@ -166,10 +166,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Now tilt your head a little further to the left... Oh, that's too much. Go back a little.",
 			typewriter = {
 				speed = 0.05,
@@ -195,10 +195,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Yeah. That's a great angle.",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Try to relax. Imagine that it's a regular, quiet afternoon, and we're just having a chat as usual.",
 			typewriter = {
 				speed = 0.05,
@@ -255,10 +255,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Relax your muscles and try to find the most comfortable pose for you.",
 			typewriter = {
 				speed = 0.05,
@@ -266,14 +266,14 @@ return {
 			}
 		},
 		{
-			actor = 605091,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "Despite the jitter of hesitation in her eyes, she does as I ask and slowly stretches out her legs. The tips of her round toes gently touch me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -316,28 +316,28 @@ return {
 			}
 		},
 		{
-			actor = 605091,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "She gives me a knowing nod, and I raise my camera in readiness to capture her relaxed, natural self.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605091,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "Before I can do that, though, something happens that throws me for a loop.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -433,8 +433,8 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
 			soundeffect = "event:/ui/kuaimen",
+			hideRecordIco = true,
 			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "Snap goes the shutter. My fingers act on instinct and take the picture.",

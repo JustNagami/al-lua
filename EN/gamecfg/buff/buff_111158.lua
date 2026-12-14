@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "",
 	init_effect = "",
+	name = "",
+	time = 0,
+	picture = "",
+	desc = "近距离敌人标签",
 	stack = 1,
 	id = 111158,
-	picture = "",
 	last_effect = "",
-	desc = "近距离敌人标签",
 	effect_list = {
 		{
 			type = "BattleBuffAddTag",

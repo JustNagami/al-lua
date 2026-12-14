@@ -120,8 +120,8 @@ return {
 			}
 		}
 	},
-	id = 201821,
-	name = "2026本宁顿活动 侵蚀性络合物",
 	cd = 0,
-	painting = "sairenboss20"
+	name = "2026本宁顿活动 侵蚀性络合物",
+	painting = "sairenboss20",
+	id = 201821
 }

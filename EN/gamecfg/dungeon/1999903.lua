@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-75,
 				20,
@@ -74,9 +74,9 @@ return {
 					spawn = {
 						{
 							deadFX = "chengbao_yanhua_stg",
+							sickness = 0.5,
 							delay = 0,
 							monsterTemplateID = 16589301,
-							sickness = 0.5,
 							corrdinate = {
 								30,
 								0,
@@ -89,9 +89,9 @@ return {
 						},
 						{
 							deadFX = "chengbao_yanhua_stg",
+							sickness = 0.5,
 							delay = 0,
 							monsterTemplateID = 16589301,
-							sickness = 0.5,
 							corrdinate = {
 								30,
 								0,
@@ -127,9 +127,9 @@ return {
 					spawn = {
 						{
 							deadFX = "chengbao_yanhua_stg",
+							sickness = 0.5,
 							delay = 0,
 							monsterTemplateID = 16589301,
-							sickness = 0.5,
 							corrdinate = {
 								30,
 								0,
@@ -142,9 +142,9 @@ return {
 						},
 						{
 							deadFX = "chengbao_yanhua_stg",
+							sickness = 0.5,
 							delay = 1,
 							monsterTemplateID = 16589301,
-							sickness = 0.5,
 							corrdinate = {
 								30,
 								0,
@@ -157,9 +157,9 @@ return {
 						},
 						{
 							deadFX = "chengbao_yanhua_stg",
+							sickness = 0.5,
 							delay = 1,
 							monsterTemplateID = 16589301,
-							sickness = 0.5,
 							corrdinate = {
 								30,
 								0,
@@ -172,9 +172,9 @@ return {
 						},
 						{
 							deadFX = "chengbao_yanhua_stg",
+							sickness = 0.5,
 							delay = 0,
 							monsterTemplateID = 16589301,
-							sickness = 0.5,
 							corrdinate = {
 								30,
 								0,
@@ -210,9 +210,9 @@ return {
 					spawn = {
 						{
 							deadFX = "chengbao_yanhua_stg",
+							sickness = 0.5,
 							delay = 0,
 							monsterTemplateID = 16589301,
-							sickness = 0.5,
 							corrdinate = {
 								30,
 								0,
@@ -225,9 +225,9 @@ return {
 						},
 						{
 							deadFX = "chengbao_yanhua_stg",
+							sickness = 0.5,
 							delay = 0,
 							monsterTemplateID = 16589301,
-							sickness = 0.5,
 							corrdinate = {
 								30,
 								0,
@@ -240,9 +240,9 @@ return {
 						},
 						{
 							deadFX = "chengbao_yanhua_stg",
+							sickness = 0.5,
 							delay = 0,
 							monsterTemplateID = 16589301,
-							sickness = 0.5,
 							corrdinate = {
 								30,
 								0,
@@ -288,9 +288,9 @@ return {
 					spawn = {
 						{
 							score = 0,
-							moveCast = true,
-							delay = 0,
 							monsterTemplateID = 16814903,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								-5,
 								0,
@@ -302,33 +302,33 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 1.5,
+									switchType = 1,
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 1.5,
 									setAI = 20006
 								},
 								{
-									switchType = 1,
+									switchParam = 2.5,
 									switchTo = 2,
 									index = 1,
-									switchParam = 2.5,
+									switchType = 1,
 									setAI = 70252,
 									addWeapon = {
 										3359301
 									}
 								},
 								{
-									switchParam = 1,
+									switchType = 1,
 									switchTo = 3,
 									index = 2,
-									switchType = 1,
+									switchParam = 1,
 									setAI = 70125
 								},
 								{
-									index = 3,
 									switchParam = 8,
 									switchTo = 4,
+									index = 3,
 									switchType = 1,
 									addWeapon = {
 										3359302,
@@ -339,18 +339,18 @@ return {
 									}
 								},
 								{
-									index = 4,
 									switchType = 1,
 									switchTo = 5,
+									index = 4,
 									switchParam = 1,
 									removeWeapon = {
 										3359303
 									}
 								},
 								{
-									index = 5,
 									switchParam = 3,
 									switchTo = 6,
+									index = 5,
 									switchType = 1,
 									addWeapon = {
 										3359304,
@@ -361,19 +361,19 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 12,
 									switchTo = 7,
 									index = 6,
-									switchParam = 12,
+									switchType = 1,
 									setAI = 70252,
 									addWeapon = {
 										3359306
 									}
 								},
 								{
-									index = 7,
 									switchType = 1,
 									switchTo = 1,
+									index = 7,
 									switchParam = 2,
 									removeWeapon = {
 										3359304,

@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_150",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "story-richang-sooth",
+			hideRecordIco = true,
 			actor = 503013,
 			nameColor = "#A9F548FF",
 			say = "I arrive at Chien Wu's studio. The door is slightly ajar, giving me a glimpse of her hunched over her desk.",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,14 +31,14 @@ return {
 			}
 		},
 		{
-			actor = 503013,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503013,
 			nameColor = "#A9F548FF",
 			say = "Her pencil glides softly across paper, sketching out perfect curves.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -164,10 +164,10 @@ return {
 			bgName = "star_level_bg_150",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It's such an incredible design that I struggle to rate it. Can you show me more... details?",
 			typewriter = {
 				speed = 0.05,
@@ -252,10 +252,10 @@ return {
 			bgName = "star_level_bg_150",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Form, color, and... material?",
 			typewriter = {
 				speed = 0.05,
@@ -339,10 +339,10 @@ return {
 			bgName = "star_level_bg_150",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "What you're saying is, my rating should be influenced by your appearance?",
 			typewriter = {
 				speed = 0.05,
@@ -370,8 +370,8 @@ return {
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
 			soundeffect = "event:/ui/kuaimen",
+			hideRecordIco = true,
 			actor = 503013,
 			nameColor = "#A9F548FF",
 			say = "*snap!*",
@@ -406,10 +406,10 @@ return {
 			bgName = "star_level_bg_150",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I hereby dub this photo \"The Designer and the Three Elements.\"",
 			typewriter = {
 				speed = 0.05,
@@ -478,10 +478,10 @@ return {
 			bgName = "star_level_bg_150",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Wait, you want me to touch you?",
 			typewriter = {
 				speed = 0.05,

@@ -1,7 +1,7 @@
 return {
 	{
-		characterId = 30407,
-		say = "Commander... would you mind keeping me company a bit longer?"
+		say = "Commander... would you mind keeping me company a bit longer?",
+		characterId = 30407
 	},
 	{
 		emoji = 10,

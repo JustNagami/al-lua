@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_dal3",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The port's many fleets displayed an eye-opening performance in this battle, as of course did the Spirits.",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_dal3",
 			hidePaintObj = true,
 			say = "This was despite their inability to flex their full power, possibly due to some negative effects of having crossed worlds.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_dal3",
 			hidePaintObj = true,
 			say = "Even so, perhaps partly owing to the power of their riggings, there was not a foe who could stop them. They had free rein over the battlefield.",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_dal3",
 			hidePaintObj = true,
 			say = "And so, by their powers combined, they were able to clear out all the enemies in this stretch of the sea.",
@@ -69,10 +69,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whew... Our search and destroy was successful, and we managed to link back up with everyone. Glad everything worked out.",
 			typewriter = {
 				speed = 0.05,
@@ -83,17 +83,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -169,10 +169,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, I suppose that's– Hm? Tohka? Commander? What's the matter? You've got expressions like you're at a funeral.",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hrmh... I am getting a bad premonition.",
 			typewriter = {
 				speed = 0.05,
@@ -233,10 +233,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Exactly. It's as though it's building up to something dangerous.",
 			typewriter = {
 				speed = 0.05,
@@ -247,10 +247,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Warning: High energy readings detected at the center of the area. Prepare for impact.",
 			typewriter = {
 				speed = 0.05,
@@ -261,10 +261,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait, what?! Quick, everyone grab on to something!",
 			typewriter = {
 				speed = 0.05,
@@ -272,12 +272,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_211",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "BOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_211",
 			hidePaintObj = true,
 			say = "From the previously empty center of the area, a muddy-green shockwave suddenly burst out.",
@@ -334,8 +334,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_211",
 			hidePaintObj = true,
 			say = "While Fraxinus AL's shields barely managed to withstand it, a chilling impact sound echoed throughout it.",
@@ -345,8 +345,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_211",
 			hidePaintObj = true,
 			say = "Immediately after, the shockwave spread further and further, dyeing everything in its path a dark green.",
@@ -359,10 +359,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What the hell... is that?",
 			typewriter = {
 				speed = 0.05,
@@ -370,28 +370,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_dal4",
+			bgm = "theme-dos",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A new area appeared amidst all the ominous green.",
-			bgm = "theme-dos",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_dal4",
 			hidePaintObj = true,
 			say = "Everything about this area seemed to defy the laws of physics and nature itself.",
@@ -410,8 +410,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_dal4",
 			hidePaintObj = true,
 			say = "It was where the Virtual Tower was supposed to be – except now it had taken on a nightmarish appearance.",
@@ -460,10 +460,10 @@ return {
 			portrait = 102160,
 			side = 2,
 			bgName = "bg_dal4",
-			hidePaintObj = true,
+			actorName = "Memphis",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Memphis",
+			hidePaintObj = true,
 			say = "Roger!",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_dal4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, since Fraxinus AL was able to defend against that shockwave, I think it may be able to enter the area.",
 			typewriter = {
 				speed = 0.05,
@@ -488,10 +488,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_dal4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I suggest we gather intel around the periphery before you send in your main fleets.",
 			typewriter = {
 				speed = 0.05,
@@ -514,10 +514,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_dal4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then we have a plan! Fraxinus AL, go forth!",
 			typewriter = {
 				speed = 0.05,

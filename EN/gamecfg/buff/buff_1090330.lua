@@ -15,9 +15,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				time = 5,
-				skill_id = 1090330,
-				target = "TargetSelf"
+				skill_id = 1090330
 			}
 		}
 	},
@@ -34,12 +34,12 @@ return {
 	desc_get = "",
 	name = "雷击指挥·白露",
 	init_effect = "",
+	id = 1090330,
 	time = 0,
-	color = "yellow",
 	picture = "1",
 	desc = "",
 	stack = 1,
-	id = 1090330,
+	color = "yellow",
 	icon = 1010,
 	last_effect = ""
 }

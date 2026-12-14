@@ -29,8 +29,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 111243,
-				minTargetNumber = 1,
 				target = "TargetShipTag",
+				minTargetNumber = 1,
 				ship_tag_list = {
 					"haruna_miehuo"
 				}
@@ -47,14 +47,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 111240,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 111240,
+	color = "red",
 	icon = 111240,
 	last_effect = ""
 }

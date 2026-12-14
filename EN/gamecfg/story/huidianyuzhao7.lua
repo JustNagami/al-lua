@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,9 +15,9 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-shenguang-holy",
 			sequence = {
 				{
@@ -35,19 +35,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_507",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_507",
 			say = "Brandenburg. The capital and beating heart of the Holy Unitas Empire.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "The Comitium was once overflowing with people. It was the epicenter of countless decrees that would reach every corner of the empire.",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "But today, less than a third of the Comitium's seats were filled. Even the towering throne remained vacant.",
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "A grim atmosphere still lingered over the place, as if silently anticipating a rain of blades.",
@@ -88,8 +88,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "After a while, a voice finally came from one of the seven seats closest to the throne.",
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "A lone voice echoed through the hall.",
@@ -140,11 +140,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_507",
 			factiontag = "Archbishop of the Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "By the decree of the Hagiobull, should the empire ever face an existential threat, the electors' succession system shall be determined based on the warship's rank.",
@@ -154,11 +154,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_507",
 			factiontag = "Archbishop of the Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Therefore, I propose that the current Archbishop of Regensburg exercises the authority of elector, as successor to the Archbishop of Mainz.",
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "The hall was enveloped in silence, but discussion soon began to sprout until the forum was filled with a mixture of agreement and disagreement.",
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "The motion passed without much fanfare, and soon, a person steps up from beneath to take the seat next to Köln.",
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "What was silence but a moment ago quickly turned into an uproar.",
@@ -246,9 +246,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_507",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_507",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -280,9 +280,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_507",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_507",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -306,9 +306,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_507",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_507",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -324,8 +324,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "Suddenly, a clear voice rang out. Though it did not come from one of the seven seats, it was still enough to silence the hall.",
@@ -405,8 +405,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "No one had anything to say in retort.",
@@ -444,8 +444,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "Königsberg turned her back and marched straight towards the door.",
@@ -586,11 +586,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_507",
 			factiontag = "Archbishop of the Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Everyone, do you remember the ancient rituals as described in the Hagiobull?",
@@ -615,8 +615,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "The arguments once again intensified. When Königsberg sat down again, she smiled at Köln as if everything was according to plan.",
@@ -641,22 +641,22 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-darkplan",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -678,8 +678,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_450",
 			hidePaintObj = true,
 			say = "Guided by Prinz Eugen, our group soon arrived at the ruins of a castle on the outskirts of Regensburg.",
@@ -689,8 +689,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_450",
 			hidePaintObj = true,
 			say = "As I looked down across the ruins, the scenery around me began to change without my notice.",
@@ -716,10 +716,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_450",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Woah, do you see that?! The weeds look like they're getting absorbed back into the ground!",
 			typewriter = {
 				speed = 0.05,
@@ -740,8 +740,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_450",
 			hidePaintObj = true,
 			say = "Everyone could notice the anomalous changes taking place right away.",
@@ -754,10 +754,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_450",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We've been investigating this place closely for god knows how long now... but of course, the clues lay themselves bare as soon as you show up, Commander... Heehee.",
 			typewriter = {
 				speed = 0.05,
@@ -778,8 +778,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_450",
 			hidePaintObj = true,
 			say = "Beams of light began to erupt from the ancient rock formations one after another, illuminating the ruins with an otherworldly brightness.",
@@ -792,10 +792,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_450",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not good! Everyone, with me!",
 			typewriter = {
 				speed = 0.05,
@@ -806,10 +806,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_450",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Algérie, Galissonnière, you two head towards the plane while escorting the Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -817,27 +817,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_1104",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_1104",
 			say = "As soon as the hatch closed, my entire world was enveloped in pure white—",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -845,9 +845,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_1104",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_1104",
 			spacing = 30,
 			rectAlpha = 0,
 			bgm = "battle-shenguang-holy",
@@ -881,9 +881,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_1104",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_1104",
 			spacing = 30,
 			rectAlpha = 0,
 			rectMargin = {
@@ -912,14 +912,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

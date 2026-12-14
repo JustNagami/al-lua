@@ -20,73 +20,73 @@ pg.base.activity_guidepage = {}
 
 ;(function()
 	pg.base.activity_guidepage[1] = {
-		type = 1,
-		re_activity_id = 2,
 		extra_reward = "",
+		re_activity_id = 2,
+		type = 1,
 		id = 1,
 		banner = 1003,
 		active_teamplate_id = 1000003
 	}
 	pg.base.activity_guidepage[2] = {
-		type = 1,
-		re_activity_id = 3,
 		extra_reward = "",
+		re_activity_id = 3,
+		type = 1,
 		id = 2,
 		banner = 1013,
 		active_teamplate_id = 1000023
 	}
 	pg.base.activity_guidepage[3] = {
-		type = 1,
-		re_activity_id = 4,
 		extra_reward = "",
+		re_activity_id = 4,
+		type = 1,
 		id = 3,
 		banner = 1023,
 		active_teamplate_id = 1000043
 	}
 	pg.base.activity_guidepage[4] = {
-		type = 1,
-		re_activity_id = 5,
 		extra_reward = "",
+		re_activity_id = 5,
+		type = 1,
 		id = 4,
 		banner = 1033,
 		active_teamplate_id = 1000063
 	}
 	pg.base.activity_guidepage[5] = {
-		type = 1,
-		re_activity_id = 6,
 		extra_reward = "",
+		re_activity_id = 6,
+		type = 1,
 		id = 5,
 		banner = 1043,
 		active_teamplate_id = 1000083
 	}
 	pg.base.activity_guidepage[6] = {
-		type = 1,
-		re_activity_id = 7,
 		extra_reward = "",
+		re_activity_id = 7,
+		type = 1,
 		id = 6,
 		banner = 1053,
 		active_teamplate_id = 1000103
 	}
 	pg.base.activity_guidepage[7] = {
-		type = 1,
-		re_activity_id = 8,
 		extra_reward = "",
+		re_activity_id = 8,
+		type = 1,
 		id = 7,
 		banner = 1063,
 		active_teamplate_id = 1000123
 	}
 	pg.base.activity_guidepage[8] = {
-		type = 1,
-		re_activity_id = 9,
 		extra_reward = "",
+		re_activity_id = 9,
+		type = 1,
 		id = 8,
 		banner = 1067,
 		active_teamplate_id = 1000143
 	}
 	pg.base.activity_guidepage[9] = {
-		type = 1,
-		re_activity_id = 0,
 		extra_reward = "",
+		re_activity_id = 0,
+		type = 1,
 		id = 9,
 		banner = 4,
 		active_teamplate_id = 51410

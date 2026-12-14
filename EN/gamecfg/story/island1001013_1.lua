@@ -4,25 +4,25 @@ return {
 	map = {},
 	scripts = {
 		{
-			characterId = 0,
 			say = "There she is. The green cat!",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
 			characterId = 0,
-			say = "What's she doing, sneaking into the café like that? That's suspicious.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "What's she doing, sneaking into the café like that? That's suspicious.",
+			characterId = 0,
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			say = "Bet she's up to no good. I'm gonna tail her!",
 			animation = "nod",
 			characterId = 0,
-			say = "Bet she's up to no good. I'm gonna tail her!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

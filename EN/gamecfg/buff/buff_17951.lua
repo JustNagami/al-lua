@@ -13,9 +13,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "cannonPower",
+				number = 500,
 				convertAttr = "dodgeRate",
-				number = 500
+				attr = "cannonPower"
 			}
 		}
 	},
@@ -27,9 +27,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 500,
 					convertAttr = "dodgeRate",
-					number = 500
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -42,9 +42,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 610,
 					convertAttr = "dodgeRate",
-					number = 610
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -57,9 +57,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 720,
 					convertAttr = "dodgeRate",
-					number = 720
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -72,9 +72,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 830,
 					convertAttr = "dodgeRate",
-					number = 830
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -87,9 +87,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 940,
 					convertAttr = "dodgeRate",
-					number = 940
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -102,9 +102,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 1050,
 					convertAttr = "dodgeRate",
-					number = 1050
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -117,9 +117,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 1160,
 					convertAttr = "dodgeRate",
-					number = 1160
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -132,9 +132,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 1270,
 					convertAttr = "dodgeRate",
-					number = 1270
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -147,9 +147,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 1380,
 					convertAttr = "dodgeRate",
-					number = 1380
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -162,16 +162,16 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
+					number = 1500,
 					convertAttr = "dodgeRate",
-					number = 1500
+					attr = "cannonPower"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,

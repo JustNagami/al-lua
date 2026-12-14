@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
 			side = 2,
-			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_606",
 			bgm = "story-richang-sooth",
+			hideRecordIco = true,
 			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "I'm awoken in the morning by the gentle mewing of a cat. The scent of food wafts in and beckons me to the kitchen.",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -65,42 +65,42 @@ return {
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "She turns to me. The cat at her feet, eagerly devouring its food, looks up for a moment.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "Kazan is wearing only a thin skirt that accentuates her curves. She smiles sweetly at me from the kitchen counter.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "Birdsong and the sizzling of the pot blend with her silhouette, making for a truly wonderful morning scene.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -111,10 +111,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I can't believe I slept in so much. Did you turn off my alarms?",
 			typewriter = {
 				speed = 0.05,
@@ -147,14 +147,14 @@ return {
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "When I'm about to respond, I feel soft fur brush against my leg, so I squat down and pet this needy kitty.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -191,10 +191,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Is that all you want?",
 			typewriter = {
 				speed = 0.05,
@@ -270,10 +270,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I slept great.",
 			typewriter = {
 				speed = 0.05,
@@ -307,42 +307,42 @@ return {
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "I reach for a cup, but she takes it first and lifts it to her lips.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "Then, she gently blows on the milk. The warm steam mists her skin, tinting her cheeks with a soft glow.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "She takes a small sip. It leaves a faint milky trace on her lips and a spark of pleasure in her eyes.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -361,28 +361,28 @@ return {
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "Our fingers touch as I accept the milk. Kazan takes the opportunity to hook her pinky around mine.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "The gentle smell of milk is right under my nose.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -454,8 +454,8 @@ return {
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
-			actor = 705091,
 			optionFlag = 1,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "Come here, Commander. I'll give you a nice, warm hug.",
 			typewriter = {
@@ -481,8 +481,8 @@ return {
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
-			actor = 705091,
 			optionFlag = 2,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "Come quickly... I'll give you a nice, warm hug.",
 			typewriter = {
@@ -491,14 +491,14 @@ return {
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "Like last night, her embrace is so tight that it gives me almost no space to breathe.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

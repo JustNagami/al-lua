@@ -32,8 +32,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_SlowerThanKansas",
-				number = 0.035
+				number = 0.035,
+				attr = "DMG_TAG_EHC_SlowerThanKansas"
 			}
 		}
 	},
@@ -71,48 +71,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanKansas",
-					number = 0.035
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddProficiency",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					number = 0.1,
-					label = {
-						"MG"
-					},
-					index = {
-						1
-					}
-				}
-			},
-			{
-				type = "BattleBuffFixVelocity",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					add = 5,
-					mul = 0
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanKansas",
-					number = 0.04
+					number = 0.035,
+					attr = "DMG_TAG_EHC_SlowerThanKansas"
 				}
 			}
 		}
@@ -151,8 +111,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanKansas",
-					number = 0.045
+					number = 0.04,
+					attr = "DMG_TAG_EHC_SlowerThanKansas"
 				}
 			}
 		}
@@ -191,8 +151,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanKansas",
-					number = 0.05
+					number = 0.045,
+					attr = "DMG_TAG_EHC_SlowerThanKansas"
 				}
 			}
 		}
@@ -231,8 +191,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanKansas",
-					number = 0.055
+					number = 0.05,
+					attr = "DMG_TAG_EHC_SlowerThanKansas"
 				}
 			}
 		}
@@ -271,8 +231,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanKansas",
-					number = 0.06
+					number = 0.055,
+					attr = "DMG_TAG_EHC_SlowerThanKansas"
 				}
 			}
 		}
@@ -311,8 +271,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanKansas",
-					number = 0.065
+					number = 0.06,
+					attr = "DMG_TAG_EHC_SlowerThanKansas"
 				}
 			}
 		}
@@ -351,8 +311,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanKansas",
-					number = 0.07
+					number = 0.065,
+					attr = "DMG_TAG_EHC_SlowerThanKansas"
 				}
 			}
 		}
@@ -391,8 +351,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanKansas",
-					number = 0.075
+					number = 0.07,
+					attr = "DMG_TAG_EHC_SlowerThanKansas"
 				}
 			}
 		}
@@ -431,20 +391,60 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanKansas",
-					number = 0.08
+					number = 0.075,
+					attr = "DMG_TAG_EHC_SlowerThanKansas"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddProficiency",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.1,
+					label = {
+						"MG"
+					},
+					index = {
+						1
+					}
+				}
+			},
+			{
+				type = "BattleBuffFixVelocity",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					add = 5,
+					mul = 0
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.08,
+					attr = "DMG_TAG_EHC_SlowerThanKansas"
+				}
+			}
+		}
+	},
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 18989,
 	picture = "",
 	desc = "装备效率提高",
 	stack = 1,
-	id = 18989,
+	color = "red",
 	icon = 19980,
 	last_effect = ""
 }

@@ -6,20 +6,20 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_596",
-			actor = 9701070,
 			dir = 1,
+			bgName = "star_level_bg_596",
+			bgm = "theme-brokenworld-sad",
+			actor = 9701070,
 			nameColor = "#FFC960",
 			say = "Seems quite a few Arbiters have gathered here.",
-			bgm = "theme-brokenworld-sad",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -93,28 +93,28 @@ return {
 			}
 		},
 		{
-			actor = 9707070,
-			side = 2,
 			bgName = "star_level_bg_596",
-			nameColor = "#FFC960",
+			side = 2,
 			dir = 1,
+			actor = 9707070,
+			nameColor = "#FFC960",
 			say = "......",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -160,28 +160,28 @@ return {
 			}
 		},
 		{
-			actor = 9702060,
-			side = 2,
 			bgName = "star_level_bg_596",
-			nameColor = "#FFC960",
+			side = 2,
 			dir = 1,
+			actor = 9702060,
+			nameColor = "#FFC960",
 			say = "......",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -253,29 +253,29 @@ return {
 			}
 		},
 		{
-			actorName = "Communicator",
 			side = 2,
 			bgName = "star_level_bg_596",
+			actorName = "Communicator",
+			soundeffect = "event:/ui/didi",
 			bgm = "story-startravel",
 			nameColor = "#A9F548FF",
 			say = "BEEP BEEP!",
-			soundeffect = "event:/ui/didi",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -377,8 +377,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "Get into positions! Take it down!",
 			typewriter = {

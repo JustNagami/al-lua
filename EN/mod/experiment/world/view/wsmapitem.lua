@@ -2,9 +2,9 @@ local var_0_0 = class("WSMapItem", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	cell = "table",
-	transform = "userdata",
+	theme = "table",
 	rtArtifacts = "userdata",
-	theme = "table"
+	transform = "userdata"
 }
 
 function var_0_0.GetResName()

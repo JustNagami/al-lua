@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK12",
 	mode = 10,
+	id = "ISLANDDAILYTASK12",
 	map = {
 		{
 			101100,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "Bless your heart, Commander!",
 			animation = "nod",
 			characterId = 101100,
 			subName = "Manager of the Orchard",
-			say = "Bless your heart, Commander!",
 			face2Face = {
 				{
 					0,
@@ -35,18 +35,18 @@ return {
 			}
 		},
 		{
+			say = "You needn't worry about the orchard now!",
 			subName = "Manager of the Orchard",
 			characterId = 101100,
-			say = "You needn't worry about the orchard now!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "I'll take good care of it!",
 			subName = "Manager of the Orchard",
 			characterId = 101100,
-			say = "I'll take good care of it!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

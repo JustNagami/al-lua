@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_2",
+			bgm = "story-antix-past",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When the tower begins to shine for the first time, I've already taken my place in the command center built by Compiler.",
-			bgm = "story-antix-past",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -19,17 +19,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_2",
 			hidePaintObj = true,
 			say = "The monitor shows an impressive breadth of information on our allied forces.",
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_2",
 			hidePaintObj = true,
 			say = "In a sparse few hours, she would have us ready to go to war.",
@@ -293,27 +293,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "storymap_qiangweizhanqu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "storymap_qiangweizhanqu",
 			say = "Though our ultimate goal is buying time, that doesn't mean we can afford to focus all of our forces around the Rose Tower right away.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -321,8 +321,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "storymap_qiangweizhanqu",
 			hidePaintObj = true,
 			say = "We have multiple combat sectors available to us, and the enemy has no unified control structure. That means that intercepting them in the outside sectors is the ideal strategy, using space to buy more time.",
@@ -332,10 +332,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "As the person most familiar with the battlefields here, Glorious will take charge of everything from the Rose Tower. Elizabeth, Belfast, and Vanguard will assist in defending the first combat sector.",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "As the person most familiar with the battlefields here, Glorious will take charge of everything from the Rose Tower. Elizabeth, Belfast, and Vanguard will assist in defending the first combat sector.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -348,10 +348,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sectors two, three, and six will be defended by Compiler's Siren fleet, assisted by Renown and Repulse – those most experienced with fighting alongside Sirens.",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -365,10 +365,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Miss D and I will be working with Compiler through this process.",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -382,10 +382,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "I put Lion's team in charge of the fourth sector. They'll use the Mesektet's mobility to secure strategic advantages.",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "I put Lion's team in charge of the fourth sector. They'll use the Mesektet's mobility to secure strategic advantages.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -400,10 +400,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "The fifth sector is vast enough for the Queen's Light to exploit, so I assigned Elizabeth META's team to it.",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "The fifth sector is vast enough for the Queen's Light to exploit, so I assigned Elizabeth META's team to it.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -419,10 +419,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "At the same time, Compiler will operate Siren facilities in surrounding combat sectors and other sea regions to disrupt the enemy on a wide scale.",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "At the same time, Compiler will operate Siren facilities in surrounding combat sectors and other sea regions to disrupt the enemy on a wide scale.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -441,29 +441,29 @@ return {
 			}
 		},
 		{
-			actor = 900230,
-			side = 2,
 			bgName = "bg_gaotaqiangwei_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Combat commencement signal received from Glorious.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

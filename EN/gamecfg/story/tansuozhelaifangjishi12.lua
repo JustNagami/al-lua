@@ -8,30 +8,30 @@ return {
 	},
 	scripts = {
 		{
-			actor = 302210,
-			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Ah, Commander. And Lora, too.",
 			bgm = "qe-ova-13",
+			actor = 302210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Ah, Commander. And Lora, too.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -55,10 +55,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "Lora",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Man, I envy you, Noshiro. You're so organized, and you get stuff done in a flash!",
 			typewriter = {
 				speed = 0.05,
@@ -69,10 +69,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As long as you divide your time rationally, you can achieve a lot even in limiting circumstances.",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why don't you give it a try, Lora?",
 			typewriter = {
 				speed = 0.05,
@@ -97,10 +97,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "Lora",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "M-me? But I'm not...",
 			typewriter = {
 				speed = 0.05,
@@ -111,10 +111,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Calm down and think things through. It might help you unleash your full potential.",
 			typewriter = {
 				speed = 0.05,
@@ -167,12 +167,12 @@ return {
 			}
 		},
 		{
-			actor = 302210,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 302210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It might seem a little boring, but laying out clear plans prevents unnecessary confusion. This schedule looks pretty sound, wouldn't you say?",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's a solid plan if I ever saw one.",
 			typewriter = {
 				speed = 0.05,
@@ -207,10 +207,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah. Looks pretty efficient to me.",
 			typewriter = {
 				speed = 0.05,
@@ -221,10 +221,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Your approval is proof that this approach is the right call.",
 			typewriter = {
 				speed = 0.05,
@@ -235,10 +235,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "All we need to do now is follow the plan as it's been laid out.",
 			typewriter = {
 				speed = 0.05,
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "Noshiro takes the written schedule and carefully stores it in a folder.",
@@ -260,10 +260,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "Lora",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Taking something complicated and breaking it down into easier things...",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "Lora",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "When you face difficulties, I guess you don't need to try to change who you are...",
 			typewriter = {
 				speed = 0.05,
@@ -288,10 +288,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "Lora",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Maybe I can become more composed by using reason to process my emotions?",
 			typewriter = {
 				speed = 0.05,
@@ -302,10 +302,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, when something is causing you trouble, the first thing you should do is write it down on paper.",
 			typewriter = {
 				speed = 0.05,
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "After seeing Noshiro off as she neatly finished her task, Lora and I turn and leave.",

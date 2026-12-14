@@ -3531,10 +3531,10 @@ pg.base.ship_meta_skilltask = {}
 
 ;(function()
 	pg.base.ship_meta_skilltask[1] = {
+		level = 1,
 		id = 1,
 		need_exp = 4000,
 		skill_ID = 800040,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -3616,10 +3616,10 @@ pg.base.ship_meta_skilltask = {}
 		}
 	}
 	pg.base.ship_meta_skilltask[2] = {
+		level = 2,
 		id = 2,
 		need_exp = 5000,
 		skill_ID = 800040,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -3695,10 +3695,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[3] = {
+		level = 3,
 		id = 3,
 		need_exp = 8000,
 		skill_ID = 800040,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -3774,10 +3774,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[4] = {
+		level = 4,
 		id = 4,
 		need_exp = 12000,
 		skill_ID = 800040,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -3858,10 +3858,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[5] = {
+		level = 5,
 		id = 5,
 		need_exp = 16000,
 		skill_ID = 800040,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -3947,10 +3947,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[6] = {
+		level = 6,
 		id = 6,
 		need_exp = 20000,
 		skill_ID = 800040,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -4036,10 +4036,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[7] = {
+		level = 7,
 		id = 7,
 		need_exp = 26000,
 		skill_ID = 800040,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -4130,10 +4130,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[8] = {
+		level = 8,
 		id = 8,
 		need_exp = 38000,
 		skill_ID = 800040,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -4224,10 +4224,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[9] = {
+		level = 9,
 		id = 9,
 		need_exp = 60000,
 		skill_ID = 800040,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -4318,10 +4318,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[10] = {
+		level = 1,
 		id = 10,
 		need_exp = 4000,
 		skill_ID = 800050,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -4403,10 +4403,10 @@ pg.base.ship_meta_skilltask = {}
 		}
 	}
 	pg.base.ship_meta_skilltask[11] = {
+		level = 2,
 		id = 11,
 		need_exp = 5000,
 		skill_ID = 800050,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -4482,10 +4482,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[12] = {
+		level = 3,
 		id = 12,
 		need_exp = 8000,
 		skill_ID = 800050,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -4561,10 +4561,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[13] = {
+		level = 4,
 		id = 13,
 		need_exp = 12000,
 		skill_ID = 800050,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -4645,10 +4645,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[14] = {
+		level = 5,
 		id = 14,
 		need_exp = 16000,
 		skill_ID = 800050,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -4734,10 +4734,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[15] = {
+		level = 6,
 		id = 15,
 		need_exp = 20000,
 		skill_ID = 800050,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -4823,10 +4823,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[16] = {
+		level = 7,
 		id = 16,
 		need_exp = 26000,
 		skill_ID = 800050,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -4917,10 +4917,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[17] = {
+		level = 8,
 		id = 17,
 		need_exp = 38000,
 		skill_ID = 800050,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -5011,10 +5011,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[18] = {
+		level = 9,
 		id = 18,
 		need_exp = 60000,
 		skill_ID = 800050,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -5105,10 +5105,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[19] = {
+		level = 1,
 		id = 19,
 		need_exp = 4000,
 		skill_ID = 800060,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -5190,10 +5190,10 @@ pg.base.ship_meta_skilltask = {}
 		}
 	}
 	pg.base.ship_meta_skilltask[20] = {
+		level = 2,
 		id = 20,
 		need_exp = 5000,
 		skill_ID = 800060,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -5269,10 +5269,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[21] = {
+		level = 3,
 		id = 21,
 		need_exp = 8000,
 		skill_ID = 800060,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -5348,10 +5348,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[22] = {
+		level = 4,
 		id = 22,
 		need_exp = 12000,
 		skill_ID = 800060,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -5432,10 +5432,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[23] = {
+		level = 5,
 		id = 23,
 		need_exp = 16000,
 		skill_ID = 800060,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -5521,10 +5521,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[24] = {
+		level = 6,
 		id = 24,
 		need_exp = 20000,
 		skill_ID = 800060,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -5610,10 +5610,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[25] = {
+		level = 7,
 		id = 25,
 		need_exp = 26000,
 		skill_ID = 800060,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -5704,10 +5704,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[26] = {
+		level = 8,
 		id = 26,
 		need_exp = 38000,
 		skill_ID = 800060,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -5798,10 +5798,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[27] = {
+		level = 9,
 		id = 27,
 		need_exp = 60000,
 		skill_ID = 800060,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -5892,10 +5892,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[28] = {
+		level = 1,
 		id = 28,
 		need_exp = 4000,
 		skill_ID = 800010,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -5977,10 +5977,10 @@ pg.base.ship_meta_skilltask = {}
 		}
 	}
 	pg.base.ship_meta_skilltask[29] = {
+		level = 2,
 		id = 29,
 		need_exp = 5000,
 		skill_ID = 800010,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -6056,10 +6056,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[30] = {
+		level = 3,
 		id = 30,
 		need_exp = 8000,
 		skill_ID = 800010,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -6135,10 +6135,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[31] = {
+		level = 4,
 		id = 31,
 		need_exp = 12000,
 		skill_ID = 800010,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -6219,10 +6219,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[32] = {
+		level = 5,
 		id = 32,
 		need_exp = 16000,
 		skill_ID = 800010,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -6308,10 +6308,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[33] = {
+		level = 6,
 		id = 33,
 		need_exp = 20000,
 		skill_ID = 800010,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -6397,10 +6397,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[34] = {
+		level = 7,
 		id = 34,
 		need_exp = 26000,
 		skill_ID = 800010,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -6491,10 +6491,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[35] = {
+		level = 8,
 		id = 35,
 		need_exp = 38000,
 		skill_ID = 800010,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -6585,10 +6585,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[36] = {
+		level = 9,
 		id = 36,
 		need_exp = 60000,
 		skill_ID = 800010,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -6679,10 +6679,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[37] = {
+		level = 1,
 		id = 37,
 		need_exp = 4000,
 		skill_ID = 800020,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -6764,10 +6764,10 @@ pg.base.ship_meta_skilltask = {}
 		}
 	}
 	pg.base.ship_meta_skilltask[38] = {
+		level = 2,
 		id = 38,
 		need_exp = 5000,
 		skill_ID = 800020,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -6843,10 +6843,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[39] = {
+		level = 3,
 		id = 39,
 		need_exp = 8000,
 		skill_ID = 800020,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -6922,10 +6922,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[40] = {
+		level = 4,
 		id = 40,
 		need_exp = 12000,
 		skill_ID = 800020,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -7006,10 +7006,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[41] = {
+		level = 5,
 		id = 41,
 		need_exp = 16000,
 		skill_ID = 800020,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -7095,10 +7095,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[42] = {
+		level = 6,
 		id = 42,
 		need_exp = 20000,
 		skill_ID = 800020,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -7184,10 +7184,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[43] = {
+		level = 7,
 		id = 43,
 		need_exp = 26000,
 		skill_ID = 800020,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -7278,10 +7278,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[44] = {
+		level = 8,
 		id = 44,
 		need_exp = 38000,
 		skill_ID = 800020,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -7372,10 +7372,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[45] = {
+		level = 9,
 		id = 45,
 		need_exp = 60000,
 		skill_ID = 800020,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -7466,10 +7466,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[46] = {
+		level = 1,
 		id = 46,
 		need_exp = 4000,
 		skill_ID = 800030,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -7551,10 +7551,10 @@ pg.base.ship_meta_skilltask = {}
 		}
 	}
 	pg.base.ship_meta_skilltask[47] = {
+		level = 2,
 		id = 47,
 		need_exp = 5000,
 		skill_ID = 800030,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -7630,10 +7630,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[48] = {
+		level = 3,
 		id = 48,
 		need_exp = 8000,
 		skill_ID = 800030,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -7709,10 +7709,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[49] = {
+		level = 4,
 		id = 49,
 		need_exp = 12000,
 		skill_ID = 800030,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -7793,10 +7793,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[50] = {
+		level = 5,
 		id = 50,
 		need_exp = 16000,
 		skill_ID = 800030,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -7882,10 +7882,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[51] = {
+		level = 6,
 		id = 51,
 		need_exp = 20000,
 		skill_ID = 800030,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -7971,10 +7971,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[52] = {
+		level = 7,
 		id = 52,
 		need_exp = 26000,
 		skill_ID = 800030,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -8065,10 +8065,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[53] = {
+		level = 8,
 		id = 53,
 		need_exp = 38000,
 		skill_ID = 800030,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -8159,10 +8159,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[54] = {
+		level = 9,
 		id = 54,
 		need_exp = 60000,
 		skill_ID = 800030,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -8253,10 +8253,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[55] = {
+		level = 1,
 		id = 55,
 		need_exp = 4000,
 		skill_ID = 800090,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -8338,10 +8338,10 @@ pg.base.ship_meta_skilltask = {}
 		}
 	}
 	pg.base.ship_meta_skilltask[56] = {
+		level = 2,
 		id = 56,
 		need_exp = 5000,
 		skill_ID = 800090,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -8417,10 +8417,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[57] = {
+		level = 3,
 		id = 57,
 		need_exp = 8000,
 		skill_ID = 800090,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -8496,10 +8496,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[58] = {
+		level = 4,
 		id = 58,
 		need_exp = 12000,
 		skill_ID = 800090,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -8580,10 +8580,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[59] = {
+		level = 5,
 		id = 59,
 		need_exp = 16000,
 		skill_ID = 800090,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -8669,10 +8669,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[60] = {
+		level = 6,
 		id = 60,
 		need_exp = 20000,
 		skill_ID = 800090,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -8758,10 +8758,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[61] = {
+		level = 7,
 		id = 61,
 		need_exp = 26000,
 		skill_ID = 800090,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -8852,10 +8852,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[62] = {
+		level = 8,
 		id = 62,
 		need_exp = 38000,
 		skill_ID = 800090,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -8946,10 +8946,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[63] = {
+		level = 9,
 		id = 63,
 		need_exp = 60000,
 		skill_ID = 800090,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -9040,10 +9040,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[64] = {
+		level = 1,
 		id = 64,
 		need_exp = 4000,
 		skill_ID = 800100,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -9125,10 +9125,10 @@ pg.base.ship_meta_skilltask = {}
 		}
 	}
 	pg.base.ship_meta_skilltask[65] = {
+		level = 2,
 		id = 65,
 		need_exp = 5000,
 		skill_ID = 800100,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -9204,10 +9204,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[66] = {
+		level = 3,
 		id = 66,
 		need_exp = 8000,
 		skill_ID = 800100,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -9283,10 +9283,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[67] = {
+		level = 4,
 		id = 67,
 		need_exp = 12000,
 		skill_ID = 800100,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -9367,10 +9367,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[68] = {
+		level = 5,
 		id = 68,
 		need_exp = 16000,
 		skill_ID = 800100,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -9456,10 +9456,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[69] = {
+		level = 6,
 		id = 69,
 		need_exp = 20000,
 		skill_ID = 800100,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -9545,10 +9545,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[70] = {
+		level = 7,
 		id = 70,
 		need_exp = 26000,
 		skill_ID = 800100,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -9639,10 +9639,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[71] = {
+		level = 8,
 		id = 71,
 		need_exp = 38000,
 		skill_ID = 800100,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -9733,10 +9733,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[72] = {
+		level = 9,
 		id = 72,
 		need_exp = 60000,
 		skill_ID = 800100,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -9827,10 +9827,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[73] = {
+		level = 1,
 		id = 73,
 		need_exp = 4000,
 		skill_ID = 800110,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -9912,10 +9912,10 @@ pg.base.ship_meta_skilltask = {}
 		}
 	}
 	pg.base.ship_meta_skilltask[74] = {
+		level = 2,
 		id = 74,
 		need_exp = 5000,
 		skill_ID = 800110,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -9991,10 +9991,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[75] = {
+		level = 3,
 		id = 75,
 		need_exp = 8000,
 		skill_ID = 800110,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -10070,10 +10070,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[76] = {
+		level = 4,
 		id = 76,
 		need_exp = 12000,
 		skill_ID = 800110,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -10154,10 +10154,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[77] = {
+		level = 5,
 		id = 77,
 		need_exp = 16000,
 		skill_ID = 800110,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -10243,10 +10243,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[78] = {
+		level = 6,
 		id = 78,
 		need_exp = 20000,
 		skill_ID = 800110,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -10332,10 +10332,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[79] = {
+		level = 7,
 		id = 79,
 		need_exp = 26000,
 		skill_ID = 800110,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -10426,10 +10426,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80] = {
+		level = 8,
 		id = 80,
 		need_exp = 38000,
 		skill_ID = 800110,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -10520,10 +10520,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[81] = {
+		level = 9,
 		id = 81,
 		need_exp = 60000,
 		skill_ID = 800110,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -10614,10 +10614,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[82] = {
+		level = 1,
 		id = 82,
 		need_exp = 4000,
 		skill_ID = 800130,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -10699,10 +10699,10 @@ pg.base.ship_meta_skilltask = {}
 		}
 	}
 	pg.base.ship_meta_skilltask[83] = {
+		level = 2,
 		id = 83,
 		need_exp = 5000,
 		skill_ID = 800130,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -10778,10 +10778,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[84] = {
+		level = 3,
 		id = 84,
 		need_exp = 8000,
 		skill_ID = 800130,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -10857,10 +10857,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[85] = {
+		level = 4,
 		id = 85,
 		need_exp = 12000,
 		skill_ID = 800130,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -10941,10 +10941,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[86] = {
+		level = 5,
 		id = 86,
 		need_exp = 16000,
 		skill_ID = 800130,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -11030,10 +11030,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[87] = {
+		level = 6,
 		id = 87,
 		need_exp = 20000,
 		skill_ID = 800130,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -11119,10 +11119,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[88] = {
+		level = 7,
 		id = 88,
 		need_exp = 26000,
 		skill_ID = 800130,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -11213,10 +11213,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[89] = {
+		level = 8,
 		id = 89,
 		need_exp = 38000,
 		skill_ID = 800130,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -11307,10 +11307,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[90] = {
+		level = 9,
 		id = 90,
 		need_exp = 60000,
 		skill_ID = 800130,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -11401,10 +11401,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[91] = {
+		level = 1,
 		id = 91,
 		need_exp = 4000,
 		skill_ID = 800140,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -11486,10 +11486,10 @@ pg.base.ship_meta_skilltask = {}
 		}
 	}
 	pg.base.ship_meta_skilltask[92] = {
+		level = 2,
 		id = 92,
 		need_exp = 5000,
 		skill_ID = 800140,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -11565,10 +11565,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[93] = {
+		level = 3,
 		id = 93,
 		need_exp = 8000,
 		skill_ID = 800140,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -11644,10 +11644,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[94] = {
+		level = 4,
 		id = 94,
 		need_exp = 12000,
 		skill_ID = 800140,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -11728,10 +11728,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[95] = {
+		level = 5,
 		id = 95,
 		need_exp = 16000,
 		skill_ID = 800140,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -11817,10 +11817,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[96] = {
+		level = 6,
 		id = 96,
 		need_exp = 20000,
 		skill_ID = 800140,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -11906,10 +11906,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[97] = {
+		level = 7,
 		id = 97,
 		need_exp = 26000,
 		skill_ID = 800140,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -12000,10 +12000,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[98] = {
+		level = 8,
 		id = 98,
 		need_exp = 38000,
 		skill_ID = 800140,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -12094,10 +12094,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[99] = {
+		level = 9,
 		id = 99,
 		need_exp = 60000,
 		skill_ID = 800140,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -12188,10 +12188,10 @@ pg.base.ship_meta_skilltask = {}
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[100] = {
+		level = 1,
 		id = 100,
 		need_exp = 4000,
 		skill_ID = 800150,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -12275,10 +12275,10 @@ pg.base.ship_meta_skilltask = {}
 end)()
 ;(function()
 	pg.base.ship_meta_skilltask[101] = {
+		level = 2,
 		id = 101,
 		need_exp = 5000,
 		skill_ID = 800150,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -12354,10 +12354,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[102] = {
+		level = 3,
 		id = 102,
 		need_exp = 8000,
 		skill_ID = 800150,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -12433,10 +12433,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[103] = {
+		level = 4,
 		id = 103,
 		need_exp = 12000,
 		skill_ID = 800150,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -12517,10 +12517,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[104] = {
+		level = 5,
 		id = 104,
 		need_exp = 16000,
 		skill_ID = 800150,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -12606,10 +12606,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[105] = {
+		level = 6,
 		id = 105,
 		need_exp = 20000,
 		skill_ID = 800150,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -12695,10 +12695,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[106] = {
+		level = 7,
 		id = 106,
 		need_exp = 26000,
 		skill_ID = 800150,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -12789,10 +12789,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[107] = {
+		level = 8,
 		id = 107,
 		need_exp = 38000,
 		skill_ID = 800150,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -12883,10 +12883,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[108] = {
+		level = 9,
 		id = 108,
 		need_exp = 60000,
 		skill_ID = 800150,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -12977,10 +12977,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[109] = {
+		level = 1,
 		id = 109,
 		need_exp = 4000,
 		skill_ID = 800170,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -13062,10 +13062,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[110] = {
+		level = 2,
 		id = 110,
 		need_exp = 5000,
 		skill_ID = 800170,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -13141,10 +13141,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[111] = {
+		level = 3,
 		id = 111,
 		need_exp = 8000,
 		skill_ID = 800170,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -13220,10 +13220,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[112] = {
+		level = 4,
 		id = 112,
 		need_exp = 12000,
 		skill_ID = 800170,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -13304,10 +13304,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[113] = {
+		level = 5,
 		id = 113,
 		need_exp = 16000,
 		skill_ID = 800170,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -13393,10 +13393,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[114] = {
+		level = 6,
 		id = 114,
 		need_exp = 20000,
 		skill_ID = 800170,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -13482,10 +13482,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[115] = {
+		level = 7,
 		id = 115,
 		need_exp = 26000,
 		skill_ID = 800170,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -13576,10 +13576,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[116] = {
+		level = 8,
 		id = 116,
 		need_exp = 38000,
 		skill_ID = 800170,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -13670,10 +13670,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[117] = {
+		level = 9,
 		id = 117,
 		need_exp = 60000,
 		skill_ID = 800170,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -13764,10 +13764,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[118] = {
+		level = 1,
 		id = 118,
 		need_exp = 4000,
 		skill_ID = 800180,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -13849,10 +13849,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[119] = {
+		level = 2,
 		id = 119,
 		need_exp = 5000,
 		skill_ID = 800180,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -13928,10 +13928,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[120] = {
+		level = 3,
 		id = 120,
 		need_exp = 8000,
 		skill_ID = 800180,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -14007,10 +14007,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[121] = {
+		level = 4,
 		id = 121,
 		need_exp = 12000,
 		skill_ID = 800180,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -14091,10 +14091,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[122] = {
+		level = 5,
 		id = 122,
 		need_exp = 16000,
 		skill_ID = 800180,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -14180,10 +14180,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[123] = {
+		level = 6,
 		id = 123,
 		need_exp = 20000,
 		skill_ID = 800180,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -14269,10 +14269,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[124] = {
+		level = 7,
 		id = 124,
 		need_exp = 26000,
 		skill_ID = 800180,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -14363,10 +14363,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[125] = {
+		level = 8,
 		id = 125,
 		need_exp = 38000,
 		skill_ID = 800180,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -14457,10 +14457,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[126] = {
+		level = 9,
 		id = 126,
 		need_exp = 60000,
 		skill_ID = 800180,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -14551,10 +14551,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[127] = {
+		level = 1,
 		id = 127,
 		need_exp = 4000,
 		skill_ID = 800190,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -14636,10 +14636,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[128] = {
+		level = 2,
 		id = 128,
 		need_exp = 5000,
 		skill_ID = 800190,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -14715,10 +14715,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[129] = {
+		level = 3,
 		id = 129,
 		need_exp = 8000,
 		skill_ID = 800190,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -14794,10 +14794,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[130] = {
+		level = 4,
 		id = 130,
 		need_exp = 12000,
 		skill_ID = 800190,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -14878,10 +14878,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[131] = {
+		level = 5,
 		id = 131,
 		need_exp = 16000,
 		skill_ID = 800190,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -14967,10 +14967,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[132] = {
+		level = 6,
 		id = 132,
 		need_exp = 20000,
 		skill_ID = 800190,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -15056,10 +15056,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[133] = {
+		level = 7,
 		id = 133,
 		need_exp = 26000,
 		skill_ID = 800190,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -15150,10 +15150,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[134] = {
+		level = 8,
 		id = 134,
 		need_exp = 38000,
 		skill_ID = 800190,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -15244,10 +15244,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[135] = {
+		level = 9,
 		id = 135,
 		need_exp = 60000,
 		skill_ID = 800190,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -15338,10 +15338,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[136] = {
+		level = 1,
 		id = 136,
 		need_exp = 4000,
 		skill_ID = 800220,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -15423,10 +15423,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[137] = {
+		level = 2,
 		id = 137,
 		need_exp = 5000,
 		skill_ID = 800220,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -15502,10 +15502,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[138] = {
+		level = 3,
 		id = 138,
 		need_exp = 8000,
 		skill_ID = 800220,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -15581,10 +15581,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[139] = {
+		level = 4,
 		id = 139,
 		need_exp = 12000,
 		skill_ID = 800220,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -15665,10 +15665,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[140] = {
+		level = 5,
 		id = 140,
 		need_exp = 16000,
 		skill_ID = 800220,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -15754,10 +15754,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[141] = {
+		level = 6,
 		id = 141,
 		need_exp = 20000,
 		skill_ID = 800220,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -15843,10 +15843,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[142] = {
+		level = 7,
 		id = 142,
 		need_exp = 26000,
 		skill_ID = 800220,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -15937,10 +15937,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[143] = {
+		level = 8,
 		id = 143,
 		need_exp = 38000,
 		skill_ID = 800220,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -16031,10 +16031,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[144] = {
+		level = 9,
 		id = 144,
 		need_exp = 60000,
 		skill_ID = 800220,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -16125,10 +16125,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[145] = {
+		level = 1,
 		id = 145,
 		need_exp = 4000,
 		skill_ID = 800230,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -16210,10 +16210,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[146] = {
+		level = 2,
 		id = 146,
 		need_exp = 5000,
 		skill_ID = 800230,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -16289,10 +16289,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[147] = {
+		level = 3,
 		id = 147,
 		need_exp = 8000,
 		skill_ID = 800230,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -16368,10 +16368,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[148] = {
+		level = 4,
 		id = 148,
 		need_exp = 12000,
 		skill_ID = 800230,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -16452,10 +16452,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[149] = {
+		level = 5,
 		id = 149,
 		need_exp = 16000,
 		skill_ID = 800230,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -16541,10 +16541,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[150] = {
+		level = 6,
 		id = 150,
 		need_exp = 20000,
 		skill_ID = 800230,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -16630,10 +16630,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[151] = {
+		level = 7,
 		id = 151,
 		need_exp = 26000,
 		skill_ID = 800230,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -16724,10 +16724,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[152] = {
+		level = 8,
 		id = 152,
 		need_exp = 38000,
 		skill_ID = 800230,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -16818,10 +16818,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[153] = {
+		level = 9,
 		id = 153,
 		need_exp = 60000,
 		skill_ID = 800230,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -16912,10 +16912,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[154] = {
+		level = 1,
 		id = 154,
 		need_exp = 4000,
 		skill_ID = 800240,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -16997,10 +16997,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[155] = {
+		level = 2,
 		id = 155,
 		need_exp = 5000,
 		skill_ID = 800240,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -17076,10 +17076,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[156] = {
+		level = 3,
 		id = 156,
 		need_exp = 8000,
 		skill_ID = 800240,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -17155,10 +17155,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[157] = {
+		level = 4,
 		id = 157,
 		need_exp = 12000,
 		skill_ID = 800240,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -17239,10 +17239,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[158] = {
+		level = 5,
 		id = 158,
 		need_exp = 16000,
 		skill_ID = 800240,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -17328,10 +17328,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[159] = {
+		level = 6,
 		id = 159,
 		need_exp = 20000,
 		skill_ID = 800240,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -17417,10 +17417,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[160] = {
+		level = 7,
 		id = 160,
 		need_exp = 26000,
 		skill_ID = 800240,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -17511,10 +17511,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[161] = {
+		level = 8,
 		id = 161,
 		need_exp = 38000,
 		skill_ID = 800240,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -17605,10 +17605,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[162] = {
+		level = 9,
 		id = 162,
 		need_exp = 60000,
 		skill_ID = 800240,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -17699,10 +17699,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[163] = {
+		level = 1,
 		id = 163,
 		need_exp = 4000,
 		skill_ID = 800260,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -17784,10 +17784,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[164] = {
+		level = 2,
 		id = 164,
 		need_exp = 5000,
 		skill_ID = 800260,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -17863,10 +17863,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[165] = {
+		level = 3,
 		id = 165,
 		need_exp = 8000,
 		skill_ID = 800260,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -17942,10 +17942,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[166] = {
+		level = 4,
 		id = 166,
 		need_exp = 12000,
 		skill_ID = 800260,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -18026,10 +18026,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[167] = {
+		level = 5,
 		id = 167,
 		need_exp = 16000,
 		skill_ID = 800260,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -18115,10 +18115,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[168] = {
+		level = 6,
 		id = 168,
 		need_exp = 20000,
 		skill_ID = 800260,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -18204,10 +18204,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[169] = {
+		level = 7,
 		id = 169,
 		need_exp = 26000,
 		skill_ID = 800260,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -18298,10 +18298,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[170] = {
+		level = 8,
 		id = 170,
 		need_exp = 38000,
 		skill_ID = 800260,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -18392,10 +18392,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[171] = {
+		level = 9,
 		id = 171,
 		need_exp = 60000,
 		skill_ID = 800260,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -18486,10 +18486,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[172] = {
+		level = 1,
 		id = 172,
 		need_exp = 4000,
 		skill_ID = 800270,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -18571,10 +18571,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[173] = {
+		level = 2,
 		id = 173,
 		need_exp = 5000,
 		skill_ID = 800270,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -18650,10 +18650,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[174] = {
+		level = 3,
 		id = 174,
 		need_exp = 8000,
 		skill_ID = 800270,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -18729,10 +18729,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[175] = {
+		level = 4,
 		id = 175,
 		need_exp = 12000,
 		skill_ID = 800270,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -18813,10 +18813,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[176] = {
+		level = 5,
 		id = 176,
 		need_exp = 16000,
 		skill_ID = 800270,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -18902,10 +18902,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[177] = {
+		level = 6,
 		id = 177,
 		need_exp = 20000,
 		skill_ID = 800270,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -18991,10 +18991,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[178] = {
+		level = 7,
 		id = 178,
 		need_exp = 26000,
 		skill_ID = 800270,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -19085,10 +19085,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[179] = {
+		level = 8,
 		id = 179,
 		need_exp = 38000,
 		skill_ID = 800270,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -19179,10 +19179,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[180] = {
+		level = 9,
 		id = 180,
 		need_exp = 60000,
 		skill_ID = 800270,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -19273,10 +19273,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[181] = {
+		level = 1,
 		id = 181,
 		need_exp = 4000,
 		skill_ID = 800280,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -19358,10 +19358,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[182] = {
+		level = 2,
 		id = 182,
 		need_exp = 5000,
 		skill_ID = 800280,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -19437,10 +19437,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[183] = {
+		level = 3,
 		id = 183,
 		need_exp = 8000,
 		skill_ID = 800280,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -19516,10 +19516,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[184] = {
+		level = 4,
 		id = 184,
 		need_exp = 12000,
 		skill_ID = 800280,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -19600,10 +19600,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[185] = {
+		level = 5,
 		id = 185,
 		need_exp = 16000,
 		skill_ID = 800280,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -19689,10 +19689,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[186] = {
+		level = 6,
 		id = 186,
 		need_exp = 20000,
 		skill_ID = 800280,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -19778,10 +19778,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[187] = {
+		level = 7,
 		id = 187,
 		need_exp = 26000,
 		skill_ID = 800280,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -19872,10 +19872,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[188] = {
+		level = 8,
 		id = 188,
 		need_exp = 38000,
 		skill_ID = 800280,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -19966,10 +19966,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[189] = {
+		level = 9,
 		id = 189,
 		need_exp = 60000,
 		skill_ID = 800280,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -20060,10 +20060,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[190] = {
+		level = 1,
 		id = 190,
 		need_exp = 4000,
 		skill_ID = 800300,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -20145,10 +20145,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[191] = {
+		level = 2,
 		id = 191,
 		need_exp = 5000,
 		skill_ID = 800300,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -20224,10 +20224,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[192] = {
+		level = 3,
 		id = 192,
 		need_exp = 8000,
 		skill_ID = 800300,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -20303,10 +20303,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[193] = {
+		level = 4,
 		id = 193,
 		need_exp = 12000,
 		skill_ID = 800300,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -20387,10 +20387,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[194] = {
+		level = 5,
 		id = 194,
 		need_exp = 16000,
 		skill_ID = 800300,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -20476,10 +20476,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[195] = {
+		level = 6,
 		id = 195,
 		need_exp = 20000,
 		skill_ID = 800300,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -20565,10 +20565,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[196] = {
+		level = 7,
 		id = 196,
 		need_exp = 26000,
 		skill_ID = 800300,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -20659,10 +20659,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[197] = {
+		level = 8,
 		id = 197,
 		need_exp = 38000,
 		skill_ID = 800300,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -20753,10 +20753,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[198] = {
+		level = 9,
 		id = 198,
 		need_exp = 60000,
 		skill_ID = 800300,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -20847,10 +20847,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[199] = {
+		level = 1,
 		id = 199,
 		need_exp = 4000,
 		skill_ID = 800310,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -20932,10 +20932,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[200] = {
+		level = 2,
 		id = 200,
 		need_exp = 5000,
 		skill_ID = 800310,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -21013,10 +21013,10 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_skilltask[201] = {
+		level = 3,
 		id = 201,
 		need_exp = 8000,
 		skill_ID = 800310,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -21092,10 +21092,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[202] = {
+		level = 4,
 		id = 202,
 		need_exp = 12000,
 		skill_ID = 800310,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -21176,10 +21176,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[203] = {
+		level = 5,
 		id = 203,
 		need_exp = 16000,
 		skill_ID = 800310,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -21265,10 +21265,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[204] = {
+		level = 6,
 		id = 204,
 		need_exp = 20000,
 		skill_ID = 800310,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -21354,10 +21354,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[205] = {
+		level = 7,
 		id = 205,
 		need_exp = 26000,
 		skill_ID = 800310,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -21448,10 +21448,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[206] = {
+		level = 8,
 		id = 206,
 		need_exp = 38000,
 		skill_ID = 800310,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -21542,10 +21542,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[207] = {
+		level = 9,
 		id = 207,
 		need_exp = 60000,
 		skill_ID = 800310,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -21636,10 +21636,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[208] = {
+		level = 1,
 		id = 208,
 		need_exp = 4000,
 		skill_ID = 800320,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -21721,10 +21721,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[209] = {
+		level = 2,
 		id = 209,
 		need_exp = 5000,
 		skill_ID = 800320,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -21800,10 +21800,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[210] = {
+		level = 3,
 		id = 210,
 		need_exp = 8000,
 		skill_ID = 800320,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -21879,10 +21879,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[211] = {
+		level = 4,
 		id = 211,
 		need_exp = 12000,
 		skill_ID = 800320,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -21963,10 +21963,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[212] = {
+		level = 5,
 		id = 212,
 		need_exp = 16000,
 		skill_ID = 800320,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -22052,10 +22052,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[213] = {
+		level = 6,
 		id = 213,
 		need_exp = 20000,
 		skill_ID = 800320,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -22141,10 +22141,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[214] = {
+		level = 7,
 		id = 214,
 		need_exp = 26000,
 		skill_ID = 800320,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -22235,10 +22235,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[215] = {
+		level = 8,
 		id = 215,
 		need_exp = 38000,
 		skill_ID = 800320,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -22329,10 +22329,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[216] = {
+		level = 9,
 		id = 216,
 		need_exp = 60000,
 		skill_ID = 800320,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -22423,10 +22423,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[217] = {
+		level = 1,
 		id = 217,
 		need_exp = 4000,
 		skill_ID = 800340,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -22508,10 +22508,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[218] = {
+		level = 2,
 		id = 218,
 		need_exp = 5000,
 		skill_ID = 800340,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -22587,10 +22587,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[219] = {
+		level = 3,
 		id = 219,
 		need_exp = 8000,
 		skill_ID = 800340,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -22666,10 +22666,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[220] = {
+		level = 4,
 		id = 220,
 		need_exp = 12000,
 		skill_ID = 800340,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -22750,10 +22750,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[221] = {
+		level = 5,
 		id = 221,
 		need_exp = 16000,
 		skill_ID = 800340,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -22839,10 +22839,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[222] = {
+		level = 6,
 		id = 222,
 		need_exp = 20000,
 		skill_ID = 800340,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -22928,10 +22928,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[223] = {
+		level = 7,
 		id = 223,
 		need_exp = 26000,
 		skill_ID = 800340,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -23022,10 +23022,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[224] = {
+		level = 8,
 		id = 224,
 		need_exp = 38000,
 		skill_ID = 800340,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -23116,10 +23116,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[225] = {
+		level = 9,
 		id = 225,
 		need_exp = 60000,
 		skill_ID = 800340,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -23210,10 +23210,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[226] = {
+		level = 1,
 		id = 226,
 		need_exp = 4000,
 		skill_ID = 800350,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -23295,10 +23295,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[227] = {
+		level = 2,
 		id = 227,
 		need_exp = 5000,
 		skill_ID = 800350,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -23374,10 +23374,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[228] = {
+		level = 3,
 		id = 228,
 		need_exp = 8000,
 		skill_ID = 800350,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -23453,10 +23453,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[229] = {
+		level = 4,
 		id = 229,
 		need_exp = 12000,
 		skill_ID = 800350,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -23537,10 +23537,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[230] = {
+		level = 5,
 		id = 230,
 		need_exp = 16000,
 		skill_ID = 800350,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -23626,10 +23626,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[231] = {
+		level = 6,
 		id = 231,
 		need_exp = 20000,
 		skill_ID = 800350,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -23715,10 +23715,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[232] = {
+		level = 7,
 		id = 232,
 		need_exp = 26000,
 		skill_ID = 800350,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -23809,10 +23809,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[233] = {
+		level = 8,
 		id = 233,
 		need_exp = 38000,
 		skill_ID = 800350,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -23903,10 +23903,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[234] = {
+		level = 9,
 		id = 234,
 		need_exp = 60000,
 		skill_ID = 800350,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -23997,10 +23997,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[235] = {
+		level = 1,
 		id = 235,
 		need_exp = 4000,
 		skill_ID = 800360,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -24082,10 +24082,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[236] = {
+		level = 2,
 		id = 236,
 		need_exp = 5000,
 		skill_ID = 800360,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -24161,10 +24161,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[237] = {
+		level = 3,
 		id = 237,
 		need_exp = 8000,
 		skill_ID = 800360,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -24240,10 +24240,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[238] = {
+		level = 4,
 		id = 238,
 		need_exp = 12000,
 		skill_ID = 800360,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -24324,10 +24324,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[239] = {
+		level = 5,
 		id = 239,
 		need_exp = 16000,
 		skill_ID = 800360,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -24413,10 +24413,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[240] = {
+		level = 6,
 		id = 240,
 		need_exp = 20000,
 		skill_ID = 800360,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -24502,10 +24502,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[241] = {
+		level = 7,
 		id = 241,
 		need_exp = 26000,
 		skill_ID = 800360,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -24596,10 +24596,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[242] = {
+		level = 8,
 		id = 242,
 		need_exp = 38000,
 		skill_ID = 800360,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -24690,10 +24690,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[243] = {
+		level = 9,
 		id = 243,
 		need_exp = 60000,
 		skill_ID = 800360,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -24784,10 +24784,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[244] = {
+		level = 1,
 		id = 244,
 		need_exp = 4000,
 		skill_ID = 800380,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -24869,10 +24869,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[245] = {
+		level = 2,
 		id = 245,
 		need_exp = 5000,
 		skill_ID = 800380,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -24948,10 +24948,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[246] = {
+		level = 3,
 		id = 246,
 		need_exp = 8000,
 		skill_ID = 800380,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -25027,10 +25027,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[247] = {
+		level = 4,
 		id = 247,
 		need_exp = 12000,
 		skill_ID = 800380,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -25111,10 +25111,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[248] = {
+		level = 5,
 		id = 248,
 		need_exp = 16000,
 		skill_ID = 800380,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -25200,10 +25200,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[249] = {
+		level = 6,
 		id = 249,
 		need_exp = 20000,
 		skill_ID = 800380,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -25289,10 +25289,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[250] = {
+		level = 7,
 		id = 250,
 		need_exp = 26000,
 		skill_ID = 800380,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -25383,10 +25383,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[251] = {
+		level = 8,
 		id = 251,
 		need_exp = 38000,
 		skill_ID = 800380,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -25477,10 +25477,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[252] = {
+		level = 9,
 		id = 252,
 		need_exp = 60000,
 		skill_ID = 800380,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -25571,10 +25571,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[253] = {
+		level = 1,
 		id = 253,
 		need_exp = 4000,
 		skill_ID = 800390,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -25656,10 +25656,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[254] = {
+		level = 2,
 		id = 254,
 		need_exp = 5000,
 		skill_ID = 800390,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -25735,10 +25735,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[255] = {
+		level = 3,
 		id = 255,
 		need_exp = 8000,
 		skill_ID = 800390,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -25814,10 +25814,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[256] = {
+		level = 4,
 		id = 256,
 		need_exp = 12000,
 		skill_ID = 800390,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -25898,10 +25898,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[257] = {
+		level = 5,
 		id = 257,
 		need_exp = 16000,
 		skill_ID = 800390,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -25987,10 +25987,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[258] = {
+		level = 6,
 		id = 258,
 		need_exp = 20000,
 		skill_ID = 800390,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -26076,10 +26076,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[259] = {
+		level = 7,
 		id = 259,
 		need_exp = 26000,
 		skill_ID = 800390,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -26170,10 +26170,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[260] = {
+		level = 8,
 		id = 260,
 		need_exp = 38000,
 		skill_ID = 800390,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -26264,10 +26264,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[261] = {
+		level = 9,
 		id = 261,
 		need_exp = 60000,
 		skill_ID = 800390,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -26358,10 +26358,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[262] = {
+		level = 1,
 		id = 262,
 		need_exp = 4000,
 		skill_ID = 800400,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -26443,10 +26443,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[263] = {
+		level = 2,
 		id = 263,
 		need_exp = 5000,
 		skill_ID = 800400,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -26522,10 +26522,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[264] = {
+		level = 3,
 		id = 264,
 		need_exp = 8000,
 		skill_ID = 800400,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -26601,10 +26601,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[265] = {
+		level = 4,
 		id = 265,
 		need_exp = 12000,
 		skill_ID = 800400,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -26685,10 +26685,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[266] = {
+		level = 5,
 		id = 266,
 		need_exp = 16000,
 		skill_ID = 800400,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -26774,10 +26774,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[267] = {
+		level = 6,
 		id = 267,
 		need_exp = 20000,
 		skill_ID = 800400,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -26863,10 +26863,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[268] = {
+		level = 7,
 		id = 268,
 		need_exp = 26000,
 		skill_ID = 800400,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -26957,10 +26957,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[269] = {
+		level = 8,
 		id = 269,
 		need_exp = 38000,
 		skill_ID = 800400,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -27051,10 +27051,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[270] = {
+		level = 9,
 		id = 270,
 		need_exp = 60000,
 		skill_ID = 800400,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -27145,10 +27145,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[271] = {
+		level = 1,
 		id = 271,
 		need_exp = 4000,
 		skill_ID = 800420,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -27230,10 +27230,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[272] = {
+		level = 2,
 		id = 272,
 		need_exp = 5000,
 		skill_ID = 800420,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -27309,10 +27309,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[273] = {
+		level = 3,
 		id = 273,
 		need_exp = 8000,
 		skill_ID = 800420,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -27388,10 +27388,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[274] = {
+		level = 4,
 		id = 274,
 		need_exp = 12000,
 		skill_ID = 800420,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -27472,10 +27472,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[275] = {
+		level = 5,
 		id = 275,
 		need_exp = 16000,
 		skill_ID = 800420,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -27561,10 +27561,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[276] = {
+		level = 6,
 		id = 276,
 		need_exp = 20000,
 		skill_ID = 800420,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -27650,10 +27650,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[277] = {
+		level = 7,
 		id = 277,
 		need_exp = 26000,
 		skill_ID = 800420,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -27744,10 +27744,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[278] = {
+		level = 8,
 		id = 278,
 		need_exp = 38000,
 		skill_ID = 800420,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -27838,10 +27838,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[279] = {
+		level = 9,
 		id = 279,
 		need_exp = 60000,
 		skill_ID = 800420,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -27932,10 +27932,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[280] = {
+		level = 1,
 		id = 280,
 		need_exp = 4000,
 		skill_ID = 800430,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -28017,10 +28017,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[281] = {
+		level = 2,
 		id = 281,
 		need_exp = 5000,
 		skill_ID = 800430,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -28096,10 +28096,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[282] = {
+		level = 3,
 		id = 282,
 		need_exp = 8000,
 		skill_ID = 800430,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -28175,10 +28175,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[283] = {
+		level = 4,
 		id = 283,
 		need_exp = 12000,
 		skill_ID = 800430,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -28259,10 +28259,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[284] = {
+		level = 5,
 		id = 284,
 		need_exp = 16000,
 		skill_ID = 800430,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -28348,10 +28348,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[285] = {
+		level = 6,
 		id = 285,
 		need_exp = 20000,
 		skill_ID = 800430,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -28437,10 +28437,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[286] = {
+		level = 7,
 		id = 286,
 		need_exp = 26000,
 		skill_ID = 800430,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -28531,10 +28531,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[287] = {
+		level = 8,
 		id = 287,
 		need_exp = 38000,
 		skill_ID = 800430,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -28625,10 +28625,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[288] = {
+		level = 9,
 		id = 288,
 		need_exp = 60000,
 		skill_ID = 800430,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -28719,10 +28719,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[289] = {
+		level = 1,
 		id = 289,
 		need_exp = 4000,
 		skill_ID = 800440,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -28804,10 +28804,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[290] = {
+		level = 2,
 		id = 290,
 		need_exp = 5000,
 		skill_ID = 800440,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -28883,10 +28883,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[291] = {
+		level = 3,
 		id = 291,
 		need_exp = 8000,
 		skill_ID = 800440,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -28962,10 +28962,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[292] = {
+		level = 4,
 		id = 292,
 		need_exp = 12000,
 		skill_ID = 800440,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -29046,10 +29046,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[293] = {
+		level = 5,
 		id = 293,
 		need_exp = 16000,
 		skill_ID = 800440,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -29135,10 +29135,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[294] = {
+		level = 6,
 		id = 294,
 		need_exp = 20000,
 		skill_ID = 800440,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -29224,10 +29224,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[295] = {
+		level = 7,
 		id = 295,
 		need_exp = 26000,
 		skill_ID = 800440,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -29318,10 +29318,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[296] = {
+		level = 8,
 		id = 296,
 		need_exp = 38000,
 		skill_ID = 800440,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -29412,10 +29412,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[297] = {
+		level = 9,
 		id = 297,
 		need_exp = 60000,
 		skill_ID = 800440,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -29506,10 +29506,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[298] = {
+		level = 1,
 		id = 298,
 		need_exp = 4000,
 		skill_ID = 800460,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -29591,10 +29591,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[299] = {
+		level = 2,
 		id = 299,
 		need_exp = 5000,
 		skill_ID = 800460,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -29670,10 +29670,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[300] = {
+		level = 3,
 		id = 300,
 		need_exp = 8000,
 		skill_ID = 800460,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -29751,10 +29751,10 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_skilltask[301] = {
+		level = 4,
 		id = 301,
 		need_exp = 12000,
 		skill_ID = 800460,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -29835,10 +29835,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[302] = {
+		level = 5,
 		id = 302,
 		need_exp = 16000,
 		skill_ID = 800460,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -29924,10 +29924,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[303] = {
+		level = 6,
 		id = 303,
 		need_exp = 20000,
 		skill_ID = 800460,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -30013,10 +30013,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[304] = {
+		level = 7,
 		id = 304,
 		need_exp = 26000,
 		skill_ID = 800460,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -30107,10 +30107,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[305] = {
+		level = 8,
 		id = 305,
 		need_exp = 38000,
 		skill_ID = 800460,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -30201,10 +30201,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[306] = {
+		level = 9,
 		id = 306,
 		need_exp = 60000,
 		skill_ID = 800460,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -30295,10 +30295,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[307] = {
+		level = 1,
 		id = 307,
 		need_exp = 4000,
 		skill_ID = 800470,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -30380,10 +30380,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[308] = {
+		level = 2,
 		id = 308,
 		need_exp = 5000,
 		skill_ID = 800470,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -30459,10 +30459,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[309] = {
+		level = 3,
 		id = 309,
 		need_exp = 8000,
 		skill_ID = 800470,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -30538,10 +30538,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[310] = {
+		level = 4,
 		id = 310,
 		need_exp = 12000,
 		skill_ID = 800470,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -30622,10 +30622,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[311] = {
+		level = 5,
 		id = 311,
 		need_exp = 16000,
 		skill_ID = 800470,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -30711,10 +30711,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[312] = {
+		level = 6,
 		id = 312,
 		need_exp = 20000,
 		skill_ID = 800470,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -30800,10 +30800,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[313] = {
+		level = 7,
 		id = 313,
 		need_exp = 26000,
 		skill_ID = 800470,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -30894,10 +30894,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[314] = {
+		level = 8,
 		id = 314,
 		need_exp = 38000,
 		skill_ID = 800470,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -30988,10 +30988,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[315] = {
+		level = 9,
 		id = 315,
 		need_exp = 60000,
 		skill_ID = 800470,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -31082,10 +31082,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[316] = {
+		level = 1,
 		id = 316,
 		need_exp = 4000,
 		skill_ID = 800480,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -31167,10 +31167,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[317] = {
+		level = 2,
 		id = 317,
 		need_exp = 5000,
 		skill_ID = 800480,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -31246,10 +31246,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[318] = {
+		level = 3,
 		id = 318,
 		need_exp = 8000,
 		skill_ID = 800480,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -31325,10 +31325,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[319] = {
+		level = 4,
 		id = 319,
 		need_exp = 12000,
 		skill_ID = 800480,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -31409,10 +31409,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[320] = {
+		level = 5,
 		id = 320,
 		need_exp = 16000,
 		skill_ID = 800480,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -31498,10 +31498,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[321] = {
+		level = 6,
 		id = 321,
 		need_exp = 20000,
 		skill_ID = 800480,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -31587,10 +31587,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[322] = {
+		level = 7,
 		id = 322,
 		need_exp = 26000,
 		skill_ID = 800480,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -31681,10 +31681,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[323] = {
+		level = 8,
 		id = 323,
 		need_exp = 38000,
 		skill_ID = 800480,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -31775,10 +31775,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[324] = {
+		level = 9,
 		id = 324,
 		need_exp = 60000,
 		skill_ID = 800480,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -31869,10 +31869,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[325] = {
+		level = 1,
 		id = 325,
 		need_exp = 4000,
 		skill_ID = 800500,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -31954,10 +31954,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[326] = {
+		level = 2,
 		id = 326,
 		need_exp = 5000,
 		skill_ID = 800500,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -32033,10 +32033,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[327] = {
+		level = 3,
 		id = 327,
 		need_exp = 8000,
 		skill_ID = 800500,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -32112,10 +32112,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[328] = {
+		level = 4,
 		id = 328,
 		need_exp = 12000,
 		skill_ID = 800500,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -32196,10 +32196,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[329] = {
+		level = 5,
 		id = 329,
 		need_exp = 16000,
 		skill_ID = 800500,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -32285,10 +32285,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[330] = {
+		level = 6,
 		id = 330,
 		need_exp = 20000,
 		skill_ID = 800500,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -32374,10 +32374,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[331] = {
+		level = 7,
 		id = 331,
 		need_exp = 26000,
 		skill_ID = 800500,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -32468,10 +32468,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[332] = {
+		level = 8,
 		id = 332,
 		need_exp = 38000,
 		skill_ID = 800500,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -32562,10 +32562,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[333] = {
+		level = 9,
 		id = 333,
 		need_exp = 60000,
 		skill_ID = 800500,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -32656,10 +32656,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[334] = {
+		level = 1,
 		id = 334,
 		need_exp = 4000,
 		skill_ID = 800510,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -32741,10 +32741,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[335] = {
+		level = 2,
 		id = 335,
 		need_exp = 5000,
 		skill_ID = 800510,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -32820,10 +32820,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[336] = {
+		level = 3,
 		id = 336,
 		need_exp = 8000,
 		skill_ID = 800510,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -32899,10 +32899,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[337] = {
+		level = 4,
 		id = 337,
 		need_exp = 12000,
 		skill_ID = 800510,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -32983,10 +32983,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[338] = {
+		level = 5,
 		id = 338,
 		need_exp = 16000,
 		skill_ID = 800510,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -33072,10 +33072,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[339] = {
+		level = 6,
 		id = 339,
 		need_exp = 20000,
 		skill_ID = 800510,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -33161,10 +33161,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[340] = {
+		level = 7,
 		id = 340,
 		need_exp = 26000,
 		skill_ID = 800510,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -33255,10 +33255,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[341] = {
+		level = 8,
 		id = 341,
 		need_exp = 38000,
 		skill_ID = 800510,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -33349,10 +33349,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[342] = {
+		level = 9,
 		id = 342,
 		need_exp = 60000,
 		skill_ID = 800510,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -33443,10 +33443,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[343] = {
+		level = 1,
 		id = 343,
 		need_exp = 4000,
 		skill_ID = 800520,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -33528,10 +33528,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[344] = {
+		level = 2,
 		id = 344,
 		need_exp = 5000,
 		skill_ID = 800520,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -33607,10 +33607,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[345] = {
+		level = 3,
 		id = 345,
 		need_exp = 8000,
 		skill_ID = 800520,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -33686,10 +33686,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[346] = {
+		level = 4,
 		id = 346,
 		need_exp = 12000,
 		skill_ID = 800520,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -33770,10 +33770,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[347] = {
+		level = 5,
 		id = 347,
 		need_exp = 16000,
 		skill_ID = 800520,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -33859,10 +33859,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[348] = {
+		level = 6,
 		id = 348,
 		need_exp = 20000,
 		skill_ID = 800520,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -33948,10 +33948,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[349] = {
+		level = 7,
 		id = 349,
 		need_exp = 26000,
 		skill_ID = 800520,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -34042,10 +34042,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[350] = {
+		level = 8,
 		id = 350,
 		need_exp = 38000,
 		skill_ID = 800520,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -34136,10 +34136,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[351] = {
+		level = 9,
 		id = 351,
 		need_exp = 60000,
 		skill_ID = 800520,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -34230,10 +34230,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[352] = {
+		level = 1,
 		id = 352,
 		need_exp = 4000,
 		skill_ID = 800540,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -34315,10 +34315,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[353] = {
+		level = 2,
 		id = 353,
 		need_exp = 5000,
 		skill_ID = 800540,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -34394,10 +34394,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[354] = {
+		level = 3,
 		id = 354,
 		need_exp = 8000,
 		skill_ID = 800540,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -34473,10 +34473,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[355] = {
+		level = 4,
 		id = 355,
 		need_exp = 12000,
 		skill_ID = 800540,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -34557,10 +34557,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[356] = {
+		level = 5,
 		id = 356,
 		need_exp = 16000,
 		skill_ID = 800540,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -34646,10 +34646,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[357] = {
+		level = 6,
 		id = 357,
 		need_exp = 20000,
 		skill_ID = 800540,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -34735,10 +34735,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[358] = {
+		level = 7,
 		id = 358,
 		need_exp = 26000,
 		skill_ID = 800540,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -34829,10 +34829,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[359] = {
+		level = 8,
 		id = 359,
 		need_exp = 38000,
 		skill_ID = 800540,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -34923,10 +34923,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[360] = {
+		level = 9,
 		id = 360,
 		need_exp = 60000,
 		skill_ID = 800540,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -35017,10 +35017,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[361] = {
+		level = 1,
 		id = 361,
 		need_exp = 4000,
 		skill_ID = 800550,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -35102,10 +35102,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[362] = {
+		level = 2,
 		id = 362,
 		need_exp = 5000,
 		skill_ID = 800550,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -35181,10 +35181,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[363] = {
+		level = 3,
 		id = 363,
 		need_exp = 8000,
 		skill_ID = 800550,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -35260,10 +35260,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[364] = {
+		level = 4,
 		id = 364,
 		need_exp = 12000,
 		skill_ID = 800550,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -35344,10 +35344,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[365] = {
+		level = 5,
 		id = 365,
 		need_exp = 16000,
 		skill_ID = 800550,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -35433,10 +35433,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[366] = {
+		level = 6,
 		id = 366,
 		need_exp = 20000,
 		skill_ID = 800550,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -35522,10 +35522,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[367] = {
+		level = 7,
 		id = 367,
 		need_exp = 26000,
 		skill_ID = 800550,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -35616,10 +35616,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[368] = {
+		level = 8,
 		id = 368,
 		need_exp = 38000,
 		skill_ID = 800550,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -35710,10 +35710,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[369] = {
+		level = 9,
 		id = 369,
 		need_exp = 60000,
 		skill_ID = 800550,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -35804,10 +35804,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[370] = {
+		level = 1,
 		id = 370,
 		need_exp = 4000,
 		skill_ID = 800560,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -35889,10 +35889,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[371] = {
+		level = 2,
 		id = 371,
 		need_exp = 5000,
 		skill_ID = 800560,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -35968,10 +35968,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[372] = {
+		level = 3,
 		id = 372,
 		need_exp = 8000,
 		skill_ID = 800560,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -36047,10 +36047,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[373] = {
+		level = 4,
 		id = 373,
 		need_exp = 12000,
 		skill_ID = 800560,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -36131,10 +36131,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[374] = {
+		level = 5,
 		id = 374,
 		need_exp = 16000,
 		skill_ID = 800560,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -36220,10 +36220,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[375] = {
+		level = 6,
 		id = 375,
 		need_exp = 20000,
 		skill_ID = 800560,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -36309,10 +36309,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[376] = {
+		level = 7,
 		id = 376,
 		need_exp = 26000,
 		skill_ID = 800560,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -36403,10 +36403,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[377] = {
+		level = 8,
 		id = 377,
 		need_exp = 38000,
 		skill_ID = 800560,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -36497,10 +36497,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[378] = {
+		level = 9,
 		id = 378,
 		need_exp = 60000,
 		skill_ID = 800560,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -36591,10 +36591,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[379] = {
+		level = 1,
 		id = 379,
 		need_exp = 2000,
 		skill_ID = 800580,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -36676,10 +36676,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[380] = {
+		level = 2,
 		id = 380,
 		need_exp = 2500,
 		skill_ID = 800580,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -36755,10 +36755,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[381] = {
+		level = 3,
 		id = 381,
 		need_exp = 4000,
 		skill_ID = 800580,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -36834,10 +36834,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[382] = {
+		level = 4,
 		id = 382,
 		need_exp = 6000,
 		skill_ID = 800580,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -36918,10 +36918,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[383] = {
+		level = 5,
 		id = 383,
 		need_exp = 8000,
 		skill_ID = 800580,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -37007,10 +37007,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[384] = {
+		level = 6,
 		id = 384,
 		need_exp = 10000,
 		skill_ID = 800580,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -37096,10 +37096,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[385] = {
+		level = 7,
 		id = 385,
 		need_exp = 13000,
 		skill_ID = 800580,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -37190,10 +37190,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[386] = {
+		level = 8,
 		id = 386,
 		need_exp = 19000,
 		skill_ID = 800580,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -37284,10 +37284,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[387] = {
+		level = 9,
 		id = 387,
 		need_exp = 30000,
 		skill_ID = 800580,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -37378,10 +37378,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[388] = {
+		level = 1,
 		id = 388,
 		need_exp = 2000,
 		skill_ID = 800590,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -37463,10 +37463,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[389] = {
+		level = 2,
 		id = 389,
 		need_exp = 2500,
 		skill_ID = 800590,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -37542,10 +37542,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[390] = {
+		level = 3,
 		id = 390,
 		need_exp = 4000,
 		skill_ID = 800590,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -37621,10 +37621,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[391] = {
+		level = 4,
 		id = 391,
 		need_exp = 6000,
 		skill_ID = 800590,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -37705,10 +37705,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[392] = {
+		level = 5,
 		id = 392,
 		need_exp = 8000,
 		skill_ID = 800590,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -37794,10 +37794,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[393] = {
+		level = 6,
 		id = 393,
 		need_exp = 10000,
 		skill_ID = 800590,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -37883,10 +37883,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[394] = {
+		level = 7,
 		id = 394,
 		need_exp = 13000,
 		skill_ID = 800590,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -37977,10 +37977,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[395] = {
+		level = 8,
 		id = 395,
 		need_exp = 19000,
 		skill_ID = 800590,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -38071,10 +38071,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[396] = {
+		level = 9,
 		id = 396,
 		need_exp = 30000,
 		skill_ID = 800590,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -38165,10 +38165,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[397] = {
+		level = 1,
 		id = 397,
 		need_exp = 2000,
 		skill_ID = 800610,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -38250,10 +38250,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[398] = {
+		level = 2,
 		id = 398,
 		need_exp = 2500,
 		skill_ID = 800610,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -38329,10 +38329,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[399] = {
+		level = 3,
 		id = 399,
 		need_exp = 4000,
 		skill_ID = 800610,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -38408,10 +38408,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[400] = {
+		level = 4,
 		id = 400,
 		need_exp = 6000,
 		skill_ID = 800610,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -38494,10 +38494,10 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_skilltask[401] = {
+		level = 5,
 		id = 401,
 		need_exp = 8000,
 		skill_ID = 800610,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -38583,10 +38583,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[402] = {
+		level = 6,
 		id = 402,
 		need_exp = 10000,
 		skill_ID = 800610,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -38672,10 +38672,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[403] = {
+		level = 7,
 		id = 403,
 		need_exp = 13000,
 		skill_ID = 800610,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -38766,10 +38766,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[404] = {
+		level = 8,
 		id = 404,
 		need_exp = 19000,
 		skill_ID = 800610,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -38860,10 +38860,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[405] = {
+		level = 9,
 		id = 405,
 		need_exp = 30000,
 		skill_ID = 800610,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -38954,10 +38954,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[406] = {
+		level = 1,
 		id = 406,
 		need_exp = 2000,
 		skill_ID = 800620,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -39039,10 +39039,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[407] = {
+		level = 2,
 		id = 407,
 		need_exp = 2500,
 		skill_ID = 800620,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -39118,10 +39118,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[408] = {
+		level = 3,
 		id = 408,
 		need_exp = 4000,
 		skill_ID = 800620,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -39197,10 +39197,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[409] = {
+		level = 4,
 		id = 409,
 		need_exp = 6000,
 		skill_ID = 800620,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -39281,10 +39281,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[410] = {
+		level = 5,
 		id = 410,
 		need_exp = 8000,
 		skill_ID = 800620,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -39370,10 +39370,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[411] = {
+		level = 6,
 		id = 411,
 		need_exp = 10000,
 		skill_ID = 800620,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -39459,10 +39459,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[412] = {
+		level = 7,
 		id = 412,
 		need_exp = 13000,
 		skill_ID = 800620,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -39553,10 +39553,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[413] = {
+		level = 8,
 		id = 413,
 		need_exp = 19000,
 		skill_ID = 800620,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -39647,10 +39647,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[414] = {
+		level = 9,
 		id = 414,
 		need_exp = 30000,
 		skill_ID = 800620,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -39741,10 +39741,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[415] = {
+		level = 1,
 		id = 415,
 		need_exp = 4000,
 		skill_ID = 800640,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -39826,10 +39826,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[416] = {
+		level = 2,
 		id = 416,
 		need_exp = 5000,
 		skill_ID = 800640,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -39905,10 +39905,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[417] = {
+		level = 3,
 		id = 417,
 		need_exp = 8000,
 		skill_ID = 800640,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -39984,10 +39984,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[418] = {
+		level = 4,
 		id = 418,
 		need_exp = 12000,
 		skill_ID = 800640,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -40068,10 +40068,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[419] = {
+		level = 5,
 		id = 419,
 		need_exp = 16000,
 		skill_ID = 800640,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -40157,10 +40157,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[420] = {
+		level = 6,
 		id = 420,
 		need_exp = 20000,
 		skill_ID = 800640,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -40246,10 +40246,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[421] = {
+		level = 7,
 		id = 421,
 		need_exp = 26000,
 		skill_ID = 800640,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -40340,10 +40340,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[422] = {
+		level = 8,
 		id = 422,
 		need_exp = 38000,
 		skill_ID = 800640,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -40434,10 +40434,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[423] = {
+		level = 9,
 		id = 423,
 		need_exp = 60000,
 		skill_ID = 800640,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -40528,10 +40528,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[424] = {
+		level = 1,
 		id = 424,
 		need_exp = 4000,
 		skill_ID = 800650,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -40613,10 +40613,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[425] = {
+		level = 2,
 		id = 425,
 		need_exp = 5000,
 		skill_ID = 800650,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -40692,10 +40692,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[426] = {
+		level = 3,
 		id = 426,
 		need_exp = 8000,
 		skill_ID = 800650,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -40771,10 +40771,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[427] = {
+		level = 4,
 		id = 427,
 		need_exp = 12000,
 		skill_ID = 800650,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -40855,10 +40855,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[428] = {
+		level = 5,
 		id = 428,
 		need_exp = 16000,
 		skill_ID = 800650,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -40944,10 +40944,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[429] = {
+		level = 6,
 		id = 429,
 		need_exp = 20000,
 		skill_ID = 800650,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -41033,10 +41033,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[430] = {
+		level = 7,
 		id = 430,
 		need_exp = 26000,
 		skill_ID = 800650,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -41127,10 +41127,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[431] = {
+		level = 8,
 		id = 431,
 		need_exp = 38000,
 		skill_ID = 800650,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -41221,10 +41221,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[432] = {
+		level = 9,
 		id = 432,
 		need_exp = 60000,
 		skill_ID = 800650,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -41315,10 +41315,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[433] = {
+		level = 1,
 		id = 433,
 		need_exp = 4000,
 		skill_ID = 800660,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -41400,10 +41400,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[434] = {
+		level = 2,
 		id = 434,
 		need_exp = 5000,
 		skill_ID = 800660,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -41479,10 +41479,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[435] = {
+		level = 3,
 		id = 435,
 		need_exp = 8000,
 		skill_ID = 800660,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -41558,10 +41558,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[436] = {
+		level = 4,
 		id = 436,
 		need_exp = 12000,
 		skill_ID = 800660,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -41642,10 +41642,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[437] = {
+		level = 5,
 		id = 437,
 		need_exp = 16000,
 		skill_ID = 800660,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -41731,10 +41731,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[438] = {
+		level = 6,
 		id = 438,
 		need_exp = 20000,
 		skill_ID = 800660,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -41820,10 +41820,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[439] = {
+		level = 7,
 		id = 439,
 		need_exp = 26000,
 		skill_ID = 800660,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -41914,10 +41914,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[440] = {
+		level = 8,
 		id = 440,
 		need_exp = 38000,
 		skill_ID = 800660,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -42008,10 +42008,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[441] = {
+		level = 9,
 		id = 441,
 		need_exp = 60000,
 		skill_ID = 800660,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -42102,10 +42102,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[442] = {
+		level = 1,
 		id = 442,
 		need_exp = 2000,
 		skill_ID = 800680,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -42187,10 +42187,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[443] = {
+		level = 2,
 		id = 443,
 		need_exp = 2500,
 		skill_ID = 800680,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -42266,10 +42266,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[444] = {
+		level = 3,
 		id = 444,
 		need_exp = 4000,
 		skill_ID = 800680,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -42345,10 +42345,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[445] = {
+		level = 4,
 		id = 445,
 		need_exp = 6000,
 		skill_ID = 800680,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -42429,10 +42429,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[446] = {
+		level = 5,
 		id = 446,
 		need_exp = 8000,
 		skill_ID = 800680,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -42518,10 +42518,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[447] = {
+		level = 6,
 		id = 447,
 		need_exp = 10000,
 		skill_ID = 800680,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -42607,10 +42607,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[448] = {
+		level = 7,
 		id = 448,
 		need_exp = 13000,
 		skill_ID = 800680,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -42701,10 +42701,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[449] = {
+		level = 8,
 		id = 449,
 		need_exp = 19000,
 		skill_ID = 800680,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -42795,10 +42795,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[450] = {
+		level = 9,
 		id = 450,
 		need_exp = 30000,
 		skill_ID = 800680,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -42889,10 +42889,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[451] = {
+		level = 1,
 		id = 451,
 		need_exp = 2000,
 		skill_ID = 800690,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -42974,10 +42974,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[452] = {
+		level = 2,
 		id = 452,
 		need_exp = 2500,
 		skill_ID = 800690,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -43053,10 +43053,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[453] = {
+		level = 3,
 		id = 453,
 		need_exp = 4000,
 		skill_ID = 800690,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -43132,10 +43132,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[454] = {
+		level = 4,
 		id = 454,
 		need_exp = 6000,
 		skill_ID = 800690,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -43216,10 +43216,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[455] = {
+		level = 5,
 		id = 455,
 		need_exp = 8000,
 		skill_ID = 800690,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -43305,10 +43305,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[456] = {
+		level = 6,
 		id = 456,
 		need_exp = 10000,
 		skill_ID = 800690,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -43394,10 +43394,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[457] = {
+		level = 7,
 		id = 457,
 		need_exp = 13000,
 		skill_ID = 800690,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -43488,10 +43488,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[458] = {
+		level = 8,
 		id = 458,
 		need_exp = 19000,
 		skill_ID = 800690,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -43582,10 +43582,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[459] = {
+		level = 9,
 		id = 459,
 		need_exp = 30000,
 		skill_ID = 800690,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -43676,10 +43676,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[460] = {
+		level = 1,
 		id = 460,
 		need_exp = 4000,
 		skill_ID = 800710,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -43761,10 +43761,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[461] = {
+		level = 2,
 		id = 461,
 		need_exp = 5000,
 		skill_ID = 800710,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -43840,10 +43840,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[462] = {
+		level = 3,
 		id = 462,
 		need_exp = 8000,
 		skill_ID = 800710,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -43919,10 +43919,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[463] = {
+		level = 4,
 		id = 463,
 		need_exp = 12000,
 		skill_ID = 800710,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -44003,10 +44003,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[464] = {
+		level = 5,
 		id = 464,
 		need_exp = 16000,
 		skill_ID = 800710,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -44092,10 +44092,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[465] = {
+		level = 6,
 		id = 465,
 		need_exp = 20000,
 		skill_ID = 800710,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -44181,10 +44181,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[466] = {
+		level = 7,
 		id = 466,
 		need_exp = 26000,
 		skill_ID = 800710,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -44275,10 +44275,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[467] = {
+		level = 8,
 		id = 467,
 		need_exp = 38000,
 		skill_ID = 800710,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -44369,10 +44369,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[468] = {
+		level = 9,
 		id = 468,
 		need_exp = 60000,
 		skill_ID = 800710,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -44463,10 +44463,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[469] = {
+		level = 1,
 		id = 469,
 		need_exp = 4000,
 		skill_ID = 800720,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -44548,10 +44548,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[470] = {
+		level = 2,
 		id = 470,
 		need_exp = 5000,
 		skill_ID = 800720,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -44627,10 +44627,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[471] = {
+		level = 3,
 		id = 471,
 		need_exp = 8000,
 		skill_ID = 800720,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -44706,10 +44706,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[472] = {
+		level = 4,
 		id = 472,
 		need_exp = 12000,
 		skill_ID = 800720,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -44790,10 +44790,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[473] = {
+		level = 5,
 		id = 473,
 		need_exp = 16000,
 		skill_ID = 800720,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -44879,10 +44879,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[474] = {
+		level = 6,
 		id = 474,
 		need_exp = 20000,
 		skill_ID = 800720,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -44968,10 +44968,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[475] = {
+		level = 7,
 		id = 475,
 		need_exp = 26000,
 		skill_ID = 800720,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -45062,10 +45062,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[476] = {
+		level = 8,
 		id = 476,
 		need_exp = 38000,
 		skill_ID = 800720,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -45156,10 +45156,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[477] = {
+		level = 9,
 		id = 477,
 		need_exp = 60000,
 		skill_ID = 800720,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -45250,10 +45250,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[478] = {
+		level = 1,
 		id = 478,
 		need_exp = 4000,
 		skill_ID = 800730,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -45335,10 +45335,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[479] = {
+		level = 2,
 		id = 479,
 		need_exp = 5000,
 		skill_ID = 800730,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -45414,10 +45414,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[480] = {
+		level = 3,
 		id = 480,
 		need_exp = 8000,
 		skill_ID = 800730,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -45493,10 +45493,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[481] = {
+		level = 4,
 		id = 481,
 		need_exp = 12000,
 		skill_ID = 800730,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -45577,10 +45577,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[482] = {
+		level = 5,
 		id = 482,
 		need_exp = 16000,
 		skill_ID = 800730,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -45666,10 +45666,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[483] = {
+		level = 6,
 		id = 483,
 		need_exp = 20000,
 		skill_ID = 800730,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -45755,10 +45755,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[484] = {
+		level = 7,
 		id = 484,
 		need_exp = 26000,
 		skill_ID = 800730,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -45849,10 +45849,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[485] = {
+		level = 8,
 		id = 485,
 		need_exp = 38000,
 		skill_ID = 800730,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -45943,10 +45943,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[486] = {
+		level = 9,
 		id = 486,
 		need_exp = 60000,
 		skill_ID = 800730,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -46037,10 +46037,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[487] = {
+		level = 1,
 		id = 487,
 		need_exp = 2000,
 		skill_ID = 800750,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -46122,10 +46122,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[488] = {
+		level = 2,
 		id = 488,
 		need_exp = 2500,
 		skill_ID = 800750,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -46201,10 +46201,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[489] = {
+		level = 3,
 		id = 489,
 		need_exp = 4000,
 		skill_ID = 800750,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -46280,10 +46280,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[490] = {
+		level = 4,
 		id = 490,
 		need_exp = 6000,
 		skill_ID = 800750,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -46364,10 +46364,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[491] = {
+		level = 5,
 		id = 491,
 		need_exp = 8000,
 		skill_ID = 800750,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -46453,10 +46453,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[492] = {
+		level = 6,
 		id = 492,
 		need_exp = 10000,
 		skill_ID = 800750,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -46542,10 +46542,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[493] = {
+		level = 7,
 		id = 493,
 		need_exp = 13000,
 		skill_ID = 800750,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -46636,10 +46636,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[494] = {
+		level = 8,
 		id = 494,
 		need_exp = 19000,
 		skill_ID = 800750,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -46730,10 +46730,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[495] = {
+		level = 9,
 		id = 495,
 		need_exp = 30000,
 		skill_ID = 800750,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -46824,10 +46824,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[496] = {
+		level = 1,
 		id = 496,
 		need_exp = 2000,
 		skill_ID = 800760,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -46909,10 +46909,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[497] = {
+		level = 2,
 		id = 497,
 		need_exp = 2500,
 		skill_ID = 800760,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -46988,10 +46988,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[498] = {
+		level = 3,
 		id = 498,
 		need_exp = 4000,
 		skill_ID = 800760,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -47067,10 +47067,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[499] = {
+		level = 4,
 		id = 499,
 		need_exp = 6000,
 		skill_ID = 800760,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -47151,10 +47151,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[500] = {
+		level = 5,
 		id = 500,
 		need_exp = 8000,
 		skill_ID = 800760,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -47242,10 +47242,10 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_skilltask[501] = {
+		level = 6,
 		id = 501,
 		need_exp = 10000,
 		skill_ID = 800760,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -47331,10 +47331,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[502] = {
+		level = 7,
 		id = 502,
 		need_exp = 13000,
 		skill_ID = 800760,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -47425,10 +47425,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[503] = {
+		level = 8,
 		id = 503,
 		need_exp = 19000,
 		skill_ID = 800760,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -47519,10 +47519,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[504] = {
+		level = 9,
 		id = 504,
 		need_exp = 30000,
 		skill_ID = 800760,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -47613,10 +47613,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[505] = {
+		level = 1,
 		id = 505,
 		need_exp = 4000,
 		skill_ID = 800780,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -47698,10 +47698,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[506] = {
+		level = 2,
 		id = 506,
 		need_exp = 5000,
 		skill_ID = 800780,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -47777,10 +47777,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[507] = {
+		level = 3,
 		id = 507,
 		need_exp = 8000,
 		skill_ID = 800780,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -47856,10 +47856,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[508] = {
+		level = 4,
 		id = 508,
 		need_exp = 12000,
 		skill_ID = 800780,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -47940,10 +47940,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[509] = {
+		level = 5,
 		id = 509,
 		need_exp = 16000,
 		skill_ID = 800780,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -48029,10 +48029,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[510] = {
+		level = 6,
 		id = 510,
 		need_exp = 20000,
 		skill_ID = 800780,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -48118,10 +48118,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[511] = {
+		level = 7,
 		id = 511,
 		need_exp = 26000,
 		skill_ID = 800780,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -48212,10 +48212,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[512] = {
+		level = 8,
 		id = 512,
 		need_exp = 38000,
 		skill_ID = 800780,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -48306,10 +48306,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[513] = {
+		level = 9,
 		id = 513,
 		need_exp = 60000,
 		skill_ID = 800780,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -48400,10 +48400,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[514] = {
+		level = 1,
 		id = 514,
 		need_exp = 4000,
 		skill_ID = 800790,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -48485,10 +48485,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[515] = {
+		level = 2,
 		id = 515,
 		need_exp = 5000,
 		skill_ID = 800790,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -48564,10 +48564,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[516] = {
+		level = 3,
 		id = 516,
 		need_exp = 8000,
 		skill_ID = 800790,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -48643,10 +48643,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[517] = {
+		level = 4,
 		id = 517,
 		need_exp = 12000,
 		skill_ID = 800790,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -48727,10 +48727,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[518] = {
+		level = 5,
 		id = 518,
 		need_exp = 16000,
 		skill_ID = 800790,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -48816,10 +48816,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[519] = {
+		level = 6,
 		id = 519,
 		need_exp = 20000,
 		skill_ID = 800790,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -48905,10 +48905,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[520] = {
+		level = 7,
 		id = 520,
 		need_exp = 26000,
 		skill_ID = 800790,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -48999,10 +48999,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[521] = {
+		level = 8,
 		id = 521,
 		need_exp = 38000,
 		skill_ID = 800790,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -49093,10 +49093,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[522] = {
+		level = 9,
 		id = 522,
 		need_exp = 60000,
 		skill_ID = 800790,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -49187,10 +49187,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[523] = {
+		level = 1,
 		id = 523,
 		need_exp = 4000,
 		skill_ID = 800800,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -49272,10 +49272,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[524] = {
+		level = 2,
 		id = 524,
 		need_exp = 5000,
 		skill_ID = 800800,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -49351,10 +49351,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[525] = {
+		level = 3,
 		id = 525,
 		need_exp = 8000,
 		skill_ID = 800800,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -49430,10 +49430,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[526] = {
+		level = 4,
 		id = 526,
 		need_exp = 12000,
 		skill_ID = 800800,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -49514,10 +49514,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[527] = {
+		level = 5,
 		id = 527,
 		need_exp = 16000,
 		skill_ID = 800800,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -49603,10 +49603,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[528] = {
+		level = 6,
 		id = 528,
 		need_exp = 20000,
 		skill_ID = 800800,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -49692,10 +49692,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[529] = {
+		level = 7,
 		id = 529,
 		need_exp = 26000,
 		skill_ID = 800800,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -49786,10 +49786,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[530] = {
+		level = 8,
 		id = 530,
 		need_exp = 38000,
 		skill_ID = 800800,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -49880,10 +49880,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[531] = {
+		level = 9,
 		id = 531,
 		need_exp = 60000,
 		skill_ID = 800800,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -49974,10 +49974,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[532] = {
+		level = 1,
 		id = 532,
 		need_exp = 2000,
 		skill_ID = 800820,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -50059,10 +50059,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[533] = {
+		level = 2,
 		id = 533,
 		need_exp = 2500,
 		skill_ID = 800820,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -50138,10 +50138,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[534] = {
+		level = 3,
 		id = 534,
 		need_exp = 4000,
 		skill_ID = 800820,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -50217,10 +50217,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[535] = {
+		level = 4,
 		id = 535,
 		need_exp = 6000,
 		skill_ID = 800820,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -50301,10 +50301,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[536] = {
+		level = 5,
 		id = 536,
 		need_exp = 8000,
 		skill_ID = 800820,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -50390,10 +50390,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[537] = {
+		level = 6,
 		id = 537,
 		need_exp = 10000,
 		skill_ID = 800820,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -50479,10 +50479,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[538] = {
+		level = 7,
 		id = 538,
 		need_exp = 13000,
 		skill_ID = 800820,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -50573,10 +50573,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[539] = {
+		level = 8,
 		id = 539,
 		need_exp = 19000,
 		skill_ID = 800820,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -50667,10 +50667,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[540] = {
+		level = 9,
 		id = 540,
 		need_exp = 30000,
 		skill_ID = 800820,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -50761,10 +50761,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[541] = {
+		level = 1,
 		id = 541,
 		need_exp = 2000,
 		skill_ID = 800830,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -50846,10 +50846,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[542] = {
+		level = 2,
 		id = 542,
 		need_exp = 2500,
 		skill_ID = 800830,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -50925,10 +50925,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[543] = {
+		level = 3,
 		id = 543,
 		need_exp = 4000,
 		skill_ID = 800830,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -51004,10 +51004,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[544] = {
+		level = 4,
 		id = 544,
 		need_exp = 6000,
 		skill_ID = 800830,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -51088,10 +51088,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[545] = {
+		level = 5,
 		id = 545,
 		need_exp = 8000,
 		skill_ID = 800830,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -51177,10 +51177,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[546] = {
+		level = 6,
 		id = 546,
 		need_exp = 10000,
 		skill_ID = 800830,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -51266,10 +51266,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[547] = {
+		level = 7,
 		id = 547,
 		need_exp = 13000,
 		skill_ID = 800830,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -51360,10 +51360,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[548] = {
+		level = 8,
 		id = 548,
 		need_exp = 19000,
 		skill_ID = 800830,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -51454,10 +51454,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[549] = {
+		level = 9,
 		id = 549,
 		need_exp = 30000,
 		skill_ID = 800830,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -51548,10 +51548,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[550] = {
+		level = 1,
 		id = 550,
 		need_exp = 4000,
 		skill_ID = 800850,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -51633,10 +51633,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[551] = {
+		level = 2,
 		id = 551,
 		need_exp = 5000,
 		skill_ID = 800850,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -51712,10 +51712,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[552] = {
+		level = 3,
 		id = 552,
 		need_exp = 8000,
 		skill_ID = 800850,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -51791,10 +51791,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[553] = {
+		level = 4,
 		id = 553,
 		need_exp = 12000,
 		skill_ID = 800850,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -51875,10 +51875,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[554] = {
+		level = 5,
 		id = 554,
 		need_exp = 16000,
 		skill_ID = 800850,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -51964,10 +51964,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[555] = {
+		level = 6,
 		id = 555,
 		need_exp = 20000,
 		skill_ID = 800850,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -52053,10 +52053,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[556] = {
+		level = 7,
 		id = 556,
 		need_exp = 26000,
 		skill_ID = 800850,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -52147,10 +52147,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[557] = {
+		level = 8,
 		id = 557,
 		need_exp = 38000,
 		skill_ID = 800850,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -52241,10 +52241,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[558] = {
+		level = 9,
 		id = 558,
 		need_exp = 60000,
 		skill_ID = 800850,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -52335,10 +52335,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[559] = {
+		level = 1,
 		id = 559,
 		need_exp = 4000,
 		skill_ID = 800860,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -52420,10 +52420,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[560] = {
+		level = 2,
 		id = 560,
 		need_exp = 5000,
 		skill_ID = 800860,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -52499,10 +52499,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[561] = {
+		level = 3,
 		id = 561,
 		need_exp = 8000,
 		skill_ID = 800860,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -52578,10 +52578,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[562] = {
+		level = 4,
 		id = 562,
 		need_exp = 12000,
 		skill_ID = 800860,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -52662,10 +52662,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[563] = {
+		level = 5,
 		id = 563,
 		need_exp = 16000,
 		skill_ID = 800860,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -52751,10 +52751,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[564] = {
+		level = 6,
 		id = 564,
 		need_exp = 20000,
 		skill_ID = 800860,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -52840,10 +52840,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[565] = {
+		level = 7,
 		id = 565,
 		need_exp = 26000,
 		skill_ID = 800860,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -52934,10 +52934,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[566] = {
+		level = 8,
 		id = 566,
 		need_exp = 38000,
 		skill_ID = 800860,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -53028,10 +53028,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[567] = {
+		level = 9,
 		id = 567,
 		need_exp = 60000,
 		skill_ID = 800860,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -53122,10 +53122,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[568] = {
+		level = 1,
 		id = 568,
 		need_exp = 4000,
 		skill_ID = 800870,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -53207,10 +53207,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[569] = {
+		level = 2,
 		id = 569,
 		need_exp = 5000,
 		skill_ID = 800870,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -53286,10 +53286,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[570] = {
+		level = 3,
 		id = 570,
 		need_exp = 8000,
 		skill_ID = 800870,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -53365,10 +53365,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[571] = {
+		level = 4,
 		id = 571,
 		need_exp = 12000,
 		skill_ID = 800870,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -53449,10 +53449,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[572] = {
+		level = 5,
 		id = 572,
 		need_exp = 16000,
 		skill_ID = 800870,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -53538,10 +53538,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[573] = {
+		level = 6,
 		id = 573,
 		need_exp = 20000,
 		skill_ID = 800870,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -53627,10 +53627,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[574] = {
+		level = 7,
 		id = 574,
 		need_exp = 26000,
 		skill_ID = 800870,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -53721,10 +53721,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[575] = {
+		level = 8,
 		id = 575,
 		need_exp = 38000,
 		skill_ID = 800870,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -53815,10 +53815,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[576] = {
+		level = 9,
 		id = 576,
 		need_exp = 60000,
 		skill_ID = 800870,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -53909,10 +53909,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[577] = {
+		level = 1,
 		id = 577,
 		need_exp = 2000,
 		skill_ID = 800890,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -53994,10 +53994,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[578] = {
+		level = 2,
 		id = 578,
 		need_exp = 2500,
 		skill_ID = 800890,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -54073,10 +54073,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[579] = {
+		level = 3,
 		id = 579,
 		need_exp = 4000,
 		skill_ID = 800890,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -54152,10 +54152,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[580] = {
+		level = 4,
 		id = 580,
 		need_exp = 6000,
 		skill_ID = 800890,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -54236,10 +54236,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[581] = {
+		level = 5,
 		id = 581,
 		need_exp = 8000,
 		skill_ID = 800890,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -54325,10 +54325,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[582] = {
+		level = 6,
 		id = 582,
 		need_exp = 10000,
 		skill_ID = 800890,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -54414,10 +54414,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[583] = {
+		level = 7,
 		id = 583,
 		need_exp = 13000,
 		skill_ID = 800890,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -54508,10 +54508,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[584] = {
+		level = 8,
 		id = 584,
 		need_exp = 19000,
 		skill_ID = 800890,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -54602,10 +54602,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[585] = {
+		level = 9,
 		id = 585,
 		need_exp = 30000,
 		skill_ID = 800890,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -54696,10 +54696,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[586] = {
+		level = 1,
 		id = 586,
 		need_exp = 2000,
 		skill_ID = 800900,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -54781,10 +54781,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[587] = {
+		level = 2,
 		id = 587,
 		need_exp = 2500,
 		skill_ID = 800900,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -54860,10 +54860,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[588] = {
+		level = 3,
 		id = 588,
 		need_exp = 4000,
 		skill_ID = 800900,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -54939,10 +54939,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[589] = {
+		level = 4,
 		id = 589,
 		need_exp = 6000,
 		skill_ID = 800900,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -55023,10 +55023,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[590] = {
+		level = 5,
 		id = 590,
 		need_exp = 8000,
 		skill_ID = 800900,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -55112,10 +55112,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[591] = {
+		level = 6,
 		id = 591,
 		need_exp = 10000,
 		skill_ID = 800900,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -55201,10 +55201,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[592] = {
+		level = 7,
 		id = 592,
 		need_exp = 13000,
 		skill_ID = 800900,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -55295,10 +55295,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[593] = {
+		level = 8,
 		id = 593,
 		need_exp = 19000,
 		skill_ID = 800900,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -55389,10 +55389,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[594] = {
+		level = 9,
 		id = 594,
 		need_exp = 30000,
 		skill_ID = 800900,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -55483,10 +55483,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[595] = {
+		level = 1,
 		id = 595,
 		need_exp = 4000,
 		skill_ID = 800920,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -55568,10 +55568,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[596] = {
+		level = 2,
 		id = 596,
 		need_exp = 5000,
 		skill_ID = 800920,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -55647,10 +55647,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[597] = {
+		level = 3,
 		id = 597,
 		need_exp = 8000,
 		skill_ID = 800920,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -55726,10 +55726,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[598] = {
+		level = 4,
 		id = 598,
 		need_exp = 12000,
 		skill_ID = 800920,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -55810,10 +55810,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[599] = {
+		level = 5,
 		id = 599,
 		need_exp = 16000,
 		skill_ID = 800920,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -55899,10 +55899,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[600] = {
+		level = 6,
 		id = 600,
 		need_exp = 20000,
 		skill_ID = 800920,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -55990,10 +55990,10 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_skilltask[601] = {
+		level = 7,
 		id = 601,
 		need_exp = 26000,
 		skill_ID = 800920,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -56084,10 +56084,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[602] = {
+		level = 8,
 		id = 602,
 		need_exp = 38000,
 		skill_ID = 800920,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -56178,10 +56178,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[603] = {
+		level = 9,
 		id = 603,
 		need_exp = 60000,
 		skill_ID = 800920,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -56272,10 +56272,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[604] = {
+		level = 1,
 		id = 604,
 		need_exp = 4000,
 		skill_ID = 800930,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -56357,10 +56357,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[605] = {
+		level = 2,
 		id = 605,
 		need_exp = 5000,
 		skill_ID = 800930,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -56436,10 +56436,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[606] = {
+		level = 3,
 		id = 606,
 		need_exp = 8000,
 		skill_ID = 800930,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -56515,10 +56515,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[607] = {
+		level = 4,
 		id = 607,
 		need_exp = 12000,
 		skill_ID = 800930,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -56599,10 +56599,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[608] = {
+		level = 5,
 		id = 608,
 		need_exp = 16000,
 		skill_ID = 800930,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -56688,10 +56688,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[609] = {
+		level = 6,
 		id = 609,
 		need_exp = 20000,
 		skill_ID = 800930,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -56777,10 +56777,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[610] = {
+		level = 7,
 		id = 610,
 		need_exp = 26000,
 		skill_ID = 800930,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -56871,10 +56871,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[611] = {
+		level = 8,
 		id = 611,
 		need_exp = 38000,
 		skill_ID = 800930,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -56965,10 +56965,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[612] = {
+		level = 9,
 		id = 612,
 		need_exp = 60000,
 		skill_ID = 800930,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -57059,10 +57059,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[613] = {
+		level = 1,
 		id = 613,
 		need_exp = 4000,
 		skill_ID = 800940,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -57144,10 +57144,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[614] = {
+		level = 2,
 		id = 614,
 		need_exp = 5000,
 		skill_ID = 800940,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -57223,10 +57223,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[615] = {
+		level = 3,
 		id = 615,
 		need_exp = 8000,
 		skill_ID = 800940,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -57302,10 +57302,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[616] = {
+		level = 4,
 		id = 616,
 		need_exp = 12000,
 		skill_ID = 800940,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -57386,10 +57386,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[617] = {
+		level = 5,
 		id = 617,
 		need_exp = 16000,
 		skill_ID = 800940,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -57475,10 +57475,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[618] = {
+		level = 6,
 		id = 618,
 		need_exp = 20000,
 		skill_ID = 800940,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -57564,10 +57564,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[619] = {
+		level = 7,
 		id = 619,
 		need_exp = 26000,
 		skill_ID = 800940,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -57658,10 +57658,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[620] = {
+		level = 8,
 		id = 620,
 		need_exp = 38000,
 		skill_ID = 800940,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -57752,10 +57752,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[621] = {
+		level = 9,
 		id = 621,
 		need_exp = 60000,
 		skill_ID = 800940,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -57846,10 +57846,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[622] = {
+		level = 1,
 		id = 622,
 		need_exp = 2000,
 		skill_ID = 800960,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -57931,10 +57931,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[623] = {
+		level = 2,
 		id = 623,
 		need_exp = 2500,
 		skill_ID = 800960,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -58010,10 +58010,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[624] = {
+		level = 3,
 		id = 624,
 		need_exp = 4000,
 		skill_ID = 800960,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -58089,10 +58089,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[625] = {
+		level = 4,
 		id = 625,
 		need_exp = 6000,
 		skill_ID = 800960,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -58173,10 +58173,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[626] = {
+		level = 5,
 		id = 626,
 		need_exp = 8000,
 		skill_ID = 800960,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -58262,10 +58262,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[627] = {
+		level = 6,
 		id = 627,
 		need_exp = 10000,
 		skill_ID = 800960,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -58351,10 +58351,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[628] = {
+		level = 7,
 		id = 628,
 		need_exp = 13000,
 		skill_ID = 800960,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -58445,10 +58445,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[629] = {
+		level = 8,
 		id = 629,
 		need_exp = 19000,
 		skill_ID = 800960,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -58539,10 +58539,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[630] = {
+		level = 9,
 		id = 630,
 		need_exp = 30000,
 		skill_ID = 800960,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -58633,10 +58633,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[631] = {
+		level = 1,
 		id = 631,
 		need_exp = 2000,
 		skill_ID = 800970,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -58718,10 +58718,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[632] = {
+		level = 2,
 		id = 632,
 		need_exp = 2500,
 		skill_ID = 800970,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -58797,10 +58797,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[633] = {
+		level = 3,
 		id = 633,
 		need_exp = 4000,
 		skill_ID = 800970,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -58876,10 +58876,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[634] = {
+		level = 4,
 		id = 634,
 		need_exp = 6000,
 		skill_ID = 800970,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -58960,10 +58960,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[635] = {
+		level = 5,
 		id = 635,
 		need_exp = 8000,
 		skill_ID = 800970,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -59049,10 +59049,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[636] = {
+		level = 6,
 		id = 636,
 		need_exp = 10000,
 		skill_ID = 800970,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -59138,10 +59138,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[637] = {
+		level = 7,
 		id = 637,
 		need_exp = 13000,
 		skill_ID = 800970,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -59232,10 +59232,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[638] = {
+		level = 8,
 		id = 638,
 		need_exp = 19000,
 		skill_ID = 800970,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -59326,10 +59326,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[639] = {
+		level = 9,
 		id = 639,
 		need_exp = 30000,
 		skill_ID = 800970,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -59420,10 +59420,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[640] = {
+		level = 1,
 		id = 640,
 		need_exp = 2000,
 		skill_ID = 800990,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -59505,10 +59505,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[641] = {
+		level = 2,
 		id = 641,
 		need_exp = 2500,
 		skill_ID = 800990,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -59584,10 +59584,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[642] = {
+		level = 3,
 		id = 642,
 		need_exp = 4000,
 		skill_ID = 800990,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -59663,10 +59663,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[643] = {
+		level = 4,
 		id = 643,
 		need_exp = 6000,
 		skill_ID = 800990,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -59747,10 +59747,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[644] = {
+		level = 5,
 		id = 644,
 		need_exp = 8000,
 		skill_ID = 800990,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -59836,10 +59836,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[645] = {
+		level = 6,
 		id = 645,
 		need_exp = 10000,
 		skill_ID = 800990,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -59925,10 +59925,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[646] = {
+		level = 7,
 		id = 646,
 		need_exp = 13000,
 		skill_ID = 800990,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -60019,10 +60019,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[647] = {
+		level = 8,
 		id = 647,
 		need_exp = 19000,
 		skill_ID = 800990,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -60113,10 +60113,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[648] = {
+		level = 9,
 		id = 648,
 		need_exp = 30000,
 		skill_ID = 800990,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -60207,10 +60207,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[649] = {
+		level = 1,
 		id = 649,
 		need_exp = 2000,
 		skill_ID = 801000,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -60292,10 +60292,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[650] = {
+		level = 2,
 		id = 650,
 		need_exp = 2500,
 		skill_ID = 801000,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -60371,10 +60371,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[651] = {
+		level = 3,
 		id = 651,
 		need_exp = 4000,
 		skill_ID = 801000,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -60450,10 +60450,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[652] = {
+		level = 4,
 		id = 652,
 		need_exp = 6000,
 		skill_ID = 801000,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -60534,10 +60534,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[653] = {
+		level = 5,
 		id = 653,
 		need_exp = 8000,
 		skill_ID = 801000,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -60623,10 +60623,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[654] = {
+		level = 6,
 		id = 654,
 		need_exp = 10000,
 		skill_ID = 801000,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -60712,10 +60712,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[655] = {
+		level = 7,
 		id = 655,
 		need_exp = 13000,
 		skill_ID = 801000,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -60806,10 +60806,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[656] = {
+		level = 8,
 		id = 656,
 		need_exp = 19000,
 		skill_ID = 801000,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -60900,10 +60900,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[657] = {
+		level = 9,
 		id = 657,
 		need_exp = 30000,
 		skill_ID = 801000,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -60994,10 +60994,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[658] = {
+		level = 1,
 		id = 658,
 		need_exp = 4000,
 		skill_ID = 801020,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -61079,10 +61079,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[659] = {
+		level = 2,
 		id = 659,
 		need_exp = 5000,
 		skill_ID = 801020,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -61158,10 +61158,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[660] = {
+		level = 3,
 		id = 660,
 		need_exp = 8000,
 		skill_ID = 801020,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -61237,10 +61237,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[661] = {
+		level = 4,
 		id = 661,
 		need_exp = 12000,
 		skill_ID = 801020,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -61321,10 +61321,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[662] = {
+		level = 5,
 		id = 662,
 		need_exp = 16000,
 		skill_ID = 801020,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -61410,10 +61410,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[663] = {
+		level = 6,
 		id = 663,
 		need_exp = 20000,
 		skill_ID = 801020,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -61499,10 +61499,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[664] = {
+		level = 7,
 		id = 664,
 		need_exp = 26000,
 		skill_ID = 801020,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -61593,10 +61593,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[665] = {
+		level = 8,
 		id = 665,
 		need_exp = 38000,
 		skill_ID = 801020,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -61687,10 +61687,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[666] = {
+		level = 9,
 		id = 666,
 		need_exp = 60000,
 		skill_ID = 801020,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -61781,10 +61781,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[667] = {
+		level = 1,
 		id = 667,
 		need_exp = 4000,
 		skill_ID = 801030,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -61866,10 +61866,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[668] = {
+		level = 2,
 		id = 668,
 		need_exp = 5000,
 		skill_ID = 801030,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -61945,10 +61945,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[669] = {
+		level = 3,
 		id = 669,
 		need_exp = 8000,
 		skill_ID = 801030,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -62024,10 +62024,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[670] = {
+		level = 4,
 		id = 670,
 		need_exp = 12000,
 		skill_ID = 801030,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -62108,10 +62108,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[671] = {
+		level = 5,
 		id = 671,
 		need_exp = 16000,
 		skill_ID = 801030,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -62197,10 +62197,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[672] = {
+		level = 6,
 		id = 672,
 		need_exp = 20000,
 		skill_ID = 801030,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -62286,10 +62286,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[673] = {
+		level = 7,
 		id = 673,
 		need_exp = 26000,
 		skill_ID = 801030,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -62380,10 +62380,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[674] = {
+		level = 8,
 		id = 674,
 		need_exp = 38000,
 		skill_ID = 801030,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -62474,10 +62474,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[675] = {
+		level = 9,
 		id = 675,
 		need_exp = 60000,
 		skill_ID = 801030,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -62568,10 +62568,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[676] = {
+		level = 1,
 		id = 676,
 		need_exp = 4000,
 		skill_ID = 801040,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -62653,10 +62653,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[677] = {
+		level = 2,
 		id = 677,
 		need_exp = 5000,
 		skill_ID = 801040,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -62732,10 +62732,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[678] = {
+		level = 3,
 		id = 678,
 		need_exp = 8000,
 		skill_ID = 801040,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -62811,10 +62811,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[679] = {
+		level = 4,
 		id = 679,
 		need_exp = 12000,
 		skill_ID = 801040,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -62895,10 +62895,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[680] = {
+		level = 5,
 		id = 680,
 		need_exp = 16000,
 		skill_ID = 801040,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -62984,10 +62984,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[681] = {
+		level = 6,
 		id = 681,
 		need_exp = 20000,
 		skill_ID = 801040,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -63073,10 +63073,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[682] = {
+		level = 7,
 		id = 682,
 		need_exp = 26000,
 		skill_ID = 801040,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -63167,10 +63167,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[683] = {
+		level = 8,
 		id = 683,
 		need_exp = 38000,
 		skill_ID = 801040,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -63261,10 +63261,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[684] = {
+		level = 9,
 		id = 684,
 		need_exp = 60000,
 		skill_ID = 801040,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -63355,10 +63355,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[685] = {
+		level = 1,
 		id = 685,
 		need_exp = 2000,
 		skill_ID = 801060,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -63440,10 +63440,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[686] = {
+		level = 2,
 		id = 686,
 		need_exp = 2500,
 		skill_ID = 801060,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -63519,10 +63519,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[687] = {
+		level = 3,
 		id = 687,
 		need_exp = 4000,
 		skill_ID = 801060,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -63598,10 +63598,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[688] = {
+		level = 4,
 		id = 688,
 		need_exp = 6000,
 		skill_ID = 801060,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -63682,10 +63682,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[689] = {
+		level = 5,
 		id = 689,
 		need_exp = 8000,
 		skill_ID = 801060,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -63771,10 +63771,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[690] = {
+		level = 6,
 		id = 690,
 		need_exp = 10000,
 		skill_ID = 801060,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -63860,10 +63860,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[691] = {
+		level = 7,
 		id = 691,
 		need_exp = 13000,
 		skill_ID = 801060,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -63954,10 +63954,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[692] = {
+		level = 8,
 		id = 692,
 		need_exp = 19000,
 		skill_ID = 801060,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -64048,10 +64048,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[693] = {
+		level = 9,
 		id = 693,
 		need_exp = 30000,
 		skill_ID = 801060,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -64142,10 +64142,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[694] = {
+		level = 1,
 		id = 694,
 		need_exp = 2000,
 		skill_ID = 801070,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -64227,10 +64227,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[695] = {
+		level = 2,
 		id = 695,
 		need_exp = 2500,
 		skill_ID = 801070,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -64306,10 +64306,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[696] = {
+		level = 3,
 		id = 696,
 		need_exp = 4000,
 		skill_ID = 801070,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -64385,10 +64385,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[697] = {
+		level = 4,
 		id = 697,
 		need_exp = 6000,
 		skill_ID = 801070,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -64469,10 +64469,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[698] = {
+		level = 5,
 		id = 698,
 		need_exp = 8000,
 		skill_ID = 801070,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -64558,10 +64558,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[699] = {
+		level = 6,
 		id = 699,
 		need_exp = 10000,
 		skill_ID = 801070,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -64647,10 +64647,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[700] = {
+		level = 7,
 		id = 700,
 		need_exp = 13000,
 		skill_ID = 801070,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -64743,10 +64743,10 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_skilltask[701] = {
+		level = 8,
 		id = 701,
 		need_exp = 19000,
 		skill_ID = 801070,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -64837,10 +64837,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[702] = {
+		level = 9,
 		id = 702,
 		need_exp = 30000,
 		skill_ID = 801070,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -64931,10 +64931,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[703] = {
+		level = 1,
 		id = 703,
 		need_exp = 4000,
 		skill_ID = 801090,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -65016,10 +65016,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[704] = {
+		level = 2,
 		id = 704,
 		need_exp = 5000,
 		skill_ID = 801090,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -65095,10 +65095,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[705] = {
+		level = 3,
 		id = 705,
 		need_exp = 8000,
 		skill_ID = 801090,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -65174,10 +65174,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[706] = {
+		level = 4,
 		id = 706,
 		need_exp = 12000,
 		skill_ID = 801090,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -65258,10 +65258,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[707] = {
+		level = 5,
 		id = 707,
 		need_exp = 16000,
 		skill_ID = 801090,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -65347,10 +65347,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[708] = {
+		level = 6,
 		id = 708,
 		need_exp = 20000,
 		skill_ID = 801090,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -65436,10 +65436,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[709] = {
+		level = 7,
 		id = 709,
 		need_exp = 26000,
 		skill_ID = 801090,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -65530,10 +65530,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[710] = {
+		level = 8,
 		id = 710,
 		need_exp = 38000,
 		skill_ID = 801090,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -65624,10 +65624,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[711] = {
+		level = 9,
 		id = 711,
 		need_exp = 60000,
 		skill_ID = 801090,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -65718,10 +65718,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[712] = {
+		level = 1,
 		id = 712,
 		need_exp = 4000,
 		skill_ID = 801100,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -65803,10 +65803,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[713] = {
+		level = 2,
 		id = 713,
 		need_exp = 5000,
 		skill_ID = 801100,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -65882,10 +65882,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[714] = {
+		level = 3,
 		id = 714,
 		need_exp = 8000,
 		skill_ID = 801100,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -65961,10 +65961,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[715] = {
+		level = 4,
 		id = 715,
 		need_exp = 12000,
 		skill_ID = 801100,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -66045,10 +66045,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[716] = {
+		level = 5,
 		id = 716,
 		need_exp = 16000,
 		skill_ID = 801100,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -66134,10 +66134,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[717] = {
+		level = 6,
 		id = 717,
 		need_exp = 20000,
 		skill_ID = 801100,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -66223,10 +66223,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[718] = {
+		level = 7,
 		id = 718,
 		need_exp = 26000,
 		skill_ID = 801100,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -66317,10 +66317,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[719] = {
+		level = 8,
 		id = 719,
 		need_exp = 38000,
 		skill_ID = 801100,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -66411,10 +66411,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[720] = {
+		level = 9,
 		id = 720,
 		need_exp = 60000,
 		skill_ID = 801100,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -66505,10 +66505,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[721] = {
+		level = 1,
 		id = 721,
 		need_exp = 4000,
 		skill_ID = 801110,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -66590,10 +66590,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[722] = {
+		level = 2,
 		id = 722,
 		need_exp = 5000,
 		skill_ID = 801110,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -66669,10 +66669,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[723] = {
+		level = 3,
 		id = 723,
 		need_exp = 8000,
 		skill_ID = 801110,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -66748,10 +66748,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[724] = {
+		level = 4,
 		id = 724,
 		need_exp = 12000,
 		skill_ID = 801110,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -66832,10 +66832,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[725] = {
+		level = 5,
 		id = 725,
 		need_exp = 16000,
 		skill_ID = 801110,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -66921,10 +66921,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[726] = {
+		level = 6,
 		id = 726,
 		need_exp = 20000,
 		skill_ID = 801110,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -67010,10 +67010,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[727] = {
+		level = 7,
 		id = 727,
 		need_exp = 26000,
 		skill_ID = 801110,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -67104,10 +67104,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[728] = {
+		level = 8,
 		id = 728,
 		need_exp = 38000,
 		skill_ID = 801110,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -67198,10 +67198,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[729] = {
+		level = 9,
 		id = 729,
 		need_exp = 60000,
 		skill_ID = 801110,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -67292,10 +67292,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[730] = {
+		level = 1,
 		id = 730,
 		need_exp = 4000,
 		skill_ID = 801130,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -67377,10 +67377,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[731] = {
+		level = 2,
 		id = 731,
 		need_exp = 5000,
 		skill_ID = 801130,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -67456,10 +67456,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[732] = {
+		level = 3,
 		id = 732,
 		need_exp = 8000,
 		skill_ID = 801130,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -67535,10 +67535,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[733] = {
+		level = 4,
 		id = 733,
 		need_exp = 12000,
 		skill_ID = 801130,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -67619,10 +67619,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[734] = {
+		level = 5,
 		id = 734,
 		need_exp = 16000,
 		skill_ID = 801130,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -67708,10 +67708,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[735] = {
+		level = 6,
 		id = 735,
 		need_exp = 20000,
 		skill_ID = 801130,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -67797,10 +67797,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[736] = {
+		level = 7,
 		id = 736,
 		need_exp = 26000,
 		skill_ID = 801130,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -67891,10 +67891,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[737] = {
+		level = 8,
 		id = 737,
 		need_exp = 38000,
 		skill_ID = 801130,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -67985,10 +67985,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[738] = {
+		level = 9,
 		id = 738,
 		need_exp = 60000,
 		skill_ID = 801130,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -68079,10 +68079,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[739] = {
+		level = 1,
 		id = 739,
 		need_exp = 4000,
 		skill_ID = 801140,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -68164,10 +68164,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[740] = {
+		level = 2,
 		id = 740,
 		need_exp = 5000,
 		skill_ID = 801140,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -68243,10 +68243,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[741] = {
+		level = 3,
 		id = 741,
 		need_exp = 8000,
 		skill_ID = 801140,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -68322,10 +68322,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[742] = {
+		level = 4,
 		id = 742,
 		need_exp = 12000,
 		skill_ID = 801140,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -68406,10 +68406,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[743] = {
+		level = 5,
 		id = 743,
 		need_exp = 16000,
 		skill_ID = 801140,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -68495,10 +68495,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[744] = {
+		level = 6,
 		id = 744,
 		need_exp = 20000,
 		skill_ID = 801140,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -68584,10 +68584,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[745] = {
+		level = 7,
 		id = 745,
 		need_exp = 26000,
 		skill_ID = 801140,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -68678,10 +68678,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[746] = {
+		level = 8,
 		id = 746,
 		need_exp = 38000,
 		skill_ID = 801140,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -68772,10 +68772,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[747] = {
+		level = 9,
 		id = 747,
 		need_exp = 60000,
 		skill_ID = 801140,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -68866,10 +68866,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[748] = {
+		level = 1,
 		id = 748,
 		need_exp = 4000,
 		skill_ID = 801150,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -68951,10 +68951,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[749] = {
+		level = 2,
 		id = 749,
 		need_exp = 5000,
 		skill_ID = 801150,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -69030,10 +69030,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[750] = {
+		level = 3,
 		id = 750,
 		need_exp = 8000,
 		skill_ID = 801150,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -69109,10 +69109,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[751] = {
+		level = 4,
 		id = 751,
 		need_exp = 12000,
 		skill_ID = 801150,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -69193,10 +69193,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[752] = {
+		level = 5,
 		id = 752,
 		need_exp = 16000,
 		skill_ID = 801150,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -69282,10 +69282,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[753] = {
+		level = 6,
 		id = 753,
 		need_exp = 20000,
 		skill_ID = 801150,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -69371,10 +69371,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[754] = {
+		level = 7,
 		id = 754,
 		need_exp = 26000,
 		skill_ID = 801150,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -69465,10 +69465,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[755] = {
+		level = 8,
 		id = 755,
 		need_exp = 38000,
 		skill_ID = 801150,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -69559,10 +69559,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[756] = {
+		level = 9,
 		id = 756,
 		need_exp = 60000,
 		skill_ID = 801150,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -69653,10 +69653,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[757] = {
+		level = 1,
 		id = 757,
 		need_exp = 2000,
 		skill_ID = 801170,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -69738,10 +69738,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[758] = {
+		level = 2,
 		id = 758,
 		need_exp = 2500,
 		skill_ID = 801170,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -69817,10 +69817,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[759] = {
+		level = 3,
 		id = 759,
 		need_exp = 4000,
 		skill_ID = 801170,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -69896,10 +69896,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[760] = {
+		level = 4,
 		id = 760,
 		need_exp = 6000,
 		skill_ID = 801170,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -69980,10 +69980,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[761] = {
+		level = 5,
 		id = 761,
 		need_exp = 8000,
 		skill_ID = 801170,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -70069,10 +70069,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[762] = {
+		level = 6,
 		id = 762,
 		need_exp = 10000,
 		skill_ID = 801170,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -70158,10 +70158,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[763] = {
+		level = 7,
 		id = 763,
 		need_exp = 13000,
 		skill_ID = 801170,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -70252,10 +70252,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[764] = {
+		level = 8,
 		id = 764,
 		need_exp = 19000,
 		skill_ID = 801170,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -70346,10 +70346,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[765] = {
+		level = 9,
 		id = 765,
 		need_exp = 30000,
 		skill_ID = 801170,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -70440,10 +70440,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[766] = {
+		level = 1,
 		id = 766,
 		need_exp = 2000,
 		skill_ID = 801180,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -70525,10 +70525,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[767] = {
+		level = 2,
 		id = 767,
 		need_exp = 2500,
 		skill_ID = 801180,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -70604,10 +70604,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[768] = {
+		level = 3,
 		id = 768,
 		need_exp = 4000,
 		skill_ID = 801180,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -70683,10 +70683,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[769] = {
+		level = 4,
 		id = 769,
 		need_exp = 6000,
 		skill_ID = 801180,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -70767,10 +70767,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[770] = {
+		level = 5,
 		id = 770,
 		need_exp = 8000,
 		skill_ID = 801180,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -70856,10 +70856,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[771] = {
+		level = 6,
 		id = 771,
 		need_exp = 10000,
 		skill_ID = 801180,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -70945,10 +70945,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[772] = {
+		level = 7,
 		id = 772,
 		need_exp = 13000,
 		skill_ID = 801180,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -71039,10 +71039,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[773] = {
+		level = 8,
 		id = 773,
 		need_exp = 19000,
 		skill_ID = 801180,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -71133,10 +71133,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[774] = {
+		level = 9,
 		id = 774,
 		need_exp = 30000,
 		skill_ID = 801180,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -71227,10 +71227,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[775] = {
+		level = 1,
 		id = 775,
 		need_exp = 4000,
 		skill_ID = 801200,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -71312,10 +71312,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[776] = {
+		level = 2,
 		id = 776,
 		need_exp = 5000,
 		skill_ID = 801200,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -71391,10 +71391,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[777] = {
+		level = 3,
 		id = 777,
 		need_exp = 8000,
 		skill_ID = 801200,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -71470,10 +71470,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[778] = {
+		level = 4,
 		id = 778,
 		need_exp = 12000,
 		skill_ID = 801200,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -71554,10 +71554,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[779] = {
+		level = 5,
 		id = 779,
 		need_exp = 16000,
 		skill_ID = 801200,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -71643,10 +71643,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[780] = {
+		level = 6,
 		id = 780,
 		need_exp = 20000,
 		skill_ID = 801200,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -71732,10 +71732,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[781] = {
+		level = 7,
 		id = 781,
 		need_exp = 26000,
 		skill_ID = 801200,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -71826,10 +71826,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[782] = {
+		level = 8,
 		id = 782,
 		need_exp = 38000,
 		skill_ID = 801200,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -71920,10 +71920,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[783] = {
+		level = 9,
 		id = 783,
 		need_exp = 60000,
 		skill_ID = 801200,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -72014,10 +72014,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[784] = {
+		level = 1,
 		id = 784,
 		need_exp = 4000,
 		skill_ID = 801210,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -72099,10 +72099,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[785] = {
+		level = 2,
 		id = 785,
 		need_exp = 5000,
 		skill_ID = 801210,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -72178,10 +72178,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[786] = {
+		level = 3,
 		id = 786,
 		need_exp = 8000,
 		skill_ID = 801210,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -72257,10 +72257,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[787] = {
+		level = 4,
 		id = 787,
 		need_exp = 12000,
 		skill_ID = 801210,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -72341,10 +72341,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[788] = {
+		level = 5,
 		id = 788,
 		need_exp = 16000,
 		skill_ID = 801210,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -72430,10 +72430,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[789] = {
+		level = 6,
 		id = 789,
 		need_exp = 20000,
 		skill_ID = 801210,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -72519,10 +72519,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[790] = {
+		level = 7,
 		id = 790,
 		need_exp = 26000,
 		skill_ID = 801210,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -72613,10 +72613,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[791] = {
+		level = 8,
 		id = 791,
 		need_exp = 38000,
 		skill_ID = 801210,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -72707,10 +72707,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[792] = {
+		level = 9,
 		id = 792,
 		need_exp = 60000,
 		skill_ID = 801210,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -72801,10 +72801,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[793] = {
+		level = 1,
 		id = 793,
 		need_exp = 4000,
 		skill_ID = 801220,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -72886,10 +72886,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[794] = {
+		level = 2,
 		id = 794,
 		need_exp = 5000,
 		skill_ID = 801220,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -72965,10 +72965,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[795] = {
+		level = 3,
 		id = 795,
 		need_exp = 8000,
 		skill_ID = 801220,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -73044,10 +73044,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[796] = {
+		level = 4,
 		id = 796,
 		need_exp = 12000,
 		skill_ID = 801220,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -73128,10 +73128,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[797] = {
+		level = 5,
 		id = 797,
 		need_exp = 16000,
 		skill_ID = 801220,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -73217,10 +73217,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[798] = {
+		level = 6,
 		id = 798,
 		need_exp = 20000,
 		skill_ID = 801220,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -73306,10 +73306,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[799] = {
+		level = 7,
 		id = 799,
 		need_exp = 26000,
 		skill_ID = 801220,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -73400,10 +73400,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[800] = {
+		level = 8,
 		id = 800,
 		need_exp = 38000,
 		skill_ID = 801220,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -73496,10 +73496,10 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_skilltask[801] = {
+		level = 9,
 		id = 801,
 		need_exp = 60000,
 		skill_ID = 801220,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -73590,10 +73590,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[802] = {
+		level = 1,
 		id = 802,
 		need_exp = 2000,
 		skill_ID = 801240,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -73675,10 +73675,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[803] = {
+		level = 2,
 		id = 803,
 		need_exp = 2500,
 		skill_ID = 801240,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -73754,10 +73754,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[804] = {
+		level = 3,
 		id = 804,
 		need_exp = 4000,
 		skill_ID = 801240,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -73833,10 +73833,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[805] = {
+		level = 4,
 		id = 805,
 		need_exp = 6000,
 		skill_ID = 801240,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -73917,10 +73917,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[806] = {
+		level = 5,
 		id = 806,
 		need_exp = 8000,
 		skill_ID = 801240,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -74006,10 +74006,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[807] = {
+		level = 6,
 		id = 807,
 		need_exp = 10000,
 		skill_ID = 801240,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -74095,10 +74095,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[808] = {
+		level = 7,
 		id = 808,
 		need_exp = 13000,
 		skill_ID = 801240,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -74189,10 +74189,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[809] = {
+		level = 8,
 		id = 809,
 		need_exp = 19000,
 		skill_ID = 801240,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -74283,10 +74283,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[810] = {
+		level = 9,
 		id = 810,
 		need_exp = 30000,
 		skill_ID = 801240,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -74377,10 +74377,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[811] = {
+		level = 1,
 		id = 811,
 		need_exp = 2000,
 		skill_ID = 801250,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -74462,10 +74462,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[812] = {
+		level = 2,
 		id = 812,
 		need_exp = 2500,
 		skill_ID = 801250,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -74541,10 +74541,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[813] = {
+		level = 3,
 		id = 813,
 		need_exp = 4000,
 		skill_ID = 801250,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -74620,10 +74620,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[814] = {
+		level = 4,
 		id = 814,
 		need_exp = 6000,
 		skill_ID = 801250,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -74704,10 +74704,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[815] = {
+		level = 5,
 		id = 815,
 		need_exp = 8000,
 		skill_ID = 801250,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -74793,10 +74793,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[816] = {
+		level = 6,
 		id = 816,
 		need_exp = 10000,
 		skill_ID = 801250,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -74882,10 +74882,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[817] = {
+		level = 7,
 		id = 817,
 		need_exp = 13000,
 		skill_ID = 801250,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -74976,10 +74976,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[818] = {
+		level = 8,
 		id = 818,
 		need_exp = 19000,
 		skill_ID = 801250,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -75070,10 +75070,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[819] = {
+		level = 9,
 		id = 819,
 		need_exp = 30000,
 		skill_ID = 801250,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -75164,10 +75164,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[820] = {
+		level = 1,
 		id = 820,
 		need_exp = 4000,
 		skill_ID = 801270,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -75249,10 +75249,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[821] = {
+		level = 2,
 		id = 821,
 		need_exp = 5000,
 		skill_ID = 801270,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -75328,10 +75328,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[822] = {
+		level = 3,
 		id = 822,
 		need_exp = 8000,
 		skill_ID = 801270,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -75407,10 +75407,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[823] = {
+		level = 4,
 		id = 823,
 		need_exp = 12000,
 		skill_ID = 801270,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -75491,10 +75491,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[824] = {
+		level = 5,
 		id = 824,
 		need_exp = 16000,
 		skill_ID = 801270,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -75580,10 +75580,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[825] = {
+		level = 6,
 		id = 825,
 		need_exp = 20000,
 		skill_ID = 801270,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -75669,10 +75669,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[826] = {
+		level = 7,
 		id = 826,
 		need_exp = 26000,
 		skill_ID = 801270,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -75763,10 +75763,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[827] = {
+		level = 8,
 		id = 827,
 		need_exp = 38000,
 		skill_ID = 801270,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -75857,10 +75857,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[828] = {
+		level = 9,
 		id = 828,
 		need_exp = 60000,
 		skill_ID = 801270,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -75951,10 +75951,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[829] = {
+		level = 1,
 		id = 829,
 		need_exp = 4000,
 		skill_ID = 801280,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -76036,10 +76036,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[830] = {
+		level = 2,
 		id = 830,
 		need_exp = 5000,
 		skill_ID = 801280,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -76115,10 +76115,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[831] = {
+		level = 3,
 		id = 831,
 		need_exp = 8000,
 		skill_ID = 801280,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -76194,10 +76194,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[832] = {
+		level = 4,
 		id = 832,
 		need_exp = 12000,
 		skill_ID = 801280,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -76278,10 +76278,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[833] = {
+		level = 5,
 		id = 833,
 		need_exp = 16000,
 		skill_ID = 801280,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -76367,10 +76367,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[834] = {
+		level = 6,
 		id = 834,
 		need_exp = 20000,
 		skill_ID = 801280,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -76456,10 +76456,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[835] = {
+		level = 7,
 		id = 835,
 		need_exp = 26000,
 		skill_ID = 801280,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -76550,10 +76550,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[836] = {
+		level = 8,
 		id = 836,
 		need_exp = 38000,
 		skill_ID = 801280,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -76644,10 +76644,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[837] = {
+		level = 9,
 		id = 837,
 		need_exp = 60000,
 		skill_ID = 801280,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -76738,10 +76738,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[838] = {
+		level = 1,
 		id = 838,
 		need_exp = 4000,
 		skill_ID = 801290,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -76823,10 +76823,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[839] = {
+		level = 2,
 		id = 839,
 		need_exp = 5000,
 		skill_ID = 801290,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -76902,10 +76902,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[840] = {
+		level = 3,
 		id = 840,
 		need_exp = 8000,
 		skill_ID = 801290,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -76981,10 +76981,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[841] = {
+		level = 4,
 		id = 841,
 		need_exp = 12000,
 		skill_ID = 801290,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -77065,10 +77065,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[842] = {
+		level = 5,
 		id = 842,
 		need_exp = 16000,
 		skill_ID = 801290,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -77154,10 +77154,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[843] = {
+		level = 6,
 		id = 843,
 		need_exp = 20000,
 		skill_ID = 801290,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -77243,10 +77243,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[844] = {
+		level = 7,
 		id = 844,
 		need_exp = 26000,
 		skill_ID = 801290,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -77337,10 +77337,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[845] = {
+		level = 8,
 		id = 845,
 		need_exp = 38000,
 		skill_ID = 801290,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -77431,10 +77431,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[846] = {
+		level = 9,
 		id = 846,
 		need_exp = 60000,
 		skill_ID = 801290,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -77525,10 +77525,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[847] = {
+		level = 1,
 		id = 847,
 		need_exp = 2000,
 		skill_ID = 801320,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -77610,10 +77610,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[848] = {
+		level = 2,
 		id = 848,
 		need_exp = 2500,
 		skill_ID = 801320,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -77689,10 +77689,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[849] = {
+		level = 3,
 		id = 849,
 		need_exp = 4000,
 		skill_ID = 801320,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -77768,10 +77768,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[850] = {
+		level = 4,
 		id = 850,
 		need_exp = 6000,
 		skill_ID = 801320,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -77852,10 +77852,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[851] = {
+		level = 5,
 		id = 851,
 		need_exp = 8000,
 		skill_ID = 801320,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -77941,10 +77941,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[852] = {
+		level = 6,
 		id = 852,
 		need_exp = 10000,
 		skill_ID = 801320,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -78030,10 +78030,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[853] = {
+		level = 7,
 		id = 853,
 		need_exp = 13000,
 		skill_ID = 801320,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -78124,10 +78124,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[854] = {
+		level = 8,
 		id = 854,
 		need_exp = 19000,
 		skill_ID = 801320,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -78218,10 +78218,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[855] = {
+		level = 9,
 		id = 855,
 		need_exp = 30000,
 		skill_ID = 801320,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -78312,10 +78312,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[856] = {
+		level = 1,
 		id = 856,
 		need_exp = 2000,
 		skill_ID = 801330,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -78397,10 +78397,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[857] = {
+		level = 2,
 		id = 857,
 		need_exp = 2500,
 		skill_ID = 801330,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -78476,10 +78476,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[858] = {
+		level = 3,
 		id = 858,
 		need_exp = 4000,
 		skill_ID = 801330,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -78555,10 +78555,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[859] = {
+		level = 4,
 		id = 859,
 		need_exp = 6000,
 		skill_ID = 801330,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -78639,10 +78639,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[860] = {
+		level = 5,
 		id = 860,
 		need_exp = 8000,
 		skill_ID = 801330,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -78728,10 +78728,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[861] = {
+		level = 6,
 		id = 861,
 		need_exp = 10000,
 		skill_ID = 801330,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -78817,10 +78817,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[862] = {
+		level = 7,
 		id = 862,
 		need_exp = 13000,
 		skill_ID = 801330,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -78911,10 +78911,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[863] = {
+		level = 8,
 		id = 863,
 		need_exp = 19000,
 		skill_ID = 801330,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -79005,10 +79005,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[864] = {
+		level = 9,
 		id = 864,
 		need_exp = 30000,
 		skill_ID = 801330,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -79099,10 +79099,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[865] = {
+		level = 1,
 		id = 865,
 		need_exp = 4000,
 		skill_ID = 801350,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -79184,10 +79184,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[866] = {
+		level = 2,
 		id = 866,
 		need_exp = 5000,
 		skill_ID = 801350,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -79263,10 +79263,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[867] = {
+		level = 3,
 		id = 867,
 		need_exp = 8000,
 		skill_ID = 801350,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -79342,10 +79342,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[868] = {
+		level = 4,
 		id = 868,
 		need_exp = 12000,
 		skill_ID = 801350,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -79426,10 +79426,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[869] = {
+		level = 5,
 		id = 869,
 		need_exp = 16000,
 		skill_ID = 801350,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -79515,10 +79515,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[870] = {
+		level = 6,
 		id = 870,
 		need_exp = 20000,
 		skill_ID = 801350,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -79604,10 +79604,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[871] = {
+		level = 7,
 		id = 871,
 		need_exp = 26000,
 		skill_ID = 801350,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -79698,10 +79698,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[872] = {
+		level = 8,
 		id = 872,
 		need_exp = 38000,
 		skill_ID = 801350,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -79792,10 +79792,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[873] = {
+		level = 9,
 		id = 873,
 		need_exp = 60000,
 		skill_ID = 801350,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -79886,10 +79886,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[874] = {
+		level = 1,
 		id = 874,
 		need_exp = 4000,
 		skill_ID = 801360,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -79971,10 +79971,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[875] = {
+		level = 2,
 		id = 875,
 		need_exp = 5000,
 		skill_ID = 801360,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -80050,10 +80050,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[876] = {
+		level = 3,
 		id = 876,
 		need_exp = 8000,
 		skill_ID = 801360,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -80129,10 +80129,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[877] = {
+		level = 4,
 		id = 877,
 		need_exp = 12000,
 		skill_ID = 801360,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -80213,10 +80213,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[878] = {
+		level = 5,
 		id = 878,
 		need_exp = 16000,
 		skill_ID = 801360,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -80302,10 +80302,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[879] = {
+		level = 6,
 		id = 879,
 		need_exp = 20000,
 		skill_ID = 801360,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -80391,10 +80391,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[880] = {
+		level = 7,
 		id = 880,
 		need_exp = 26000,
 		skill_ID = 801360,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -80485,10 +80485,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[881] = {
+		level = 8,
 		id = 881,
 		need_exp = 38000,
 		skill_ID = 801360,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -80579,10 +80579,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[882] = {
+		level = 9,
 		id = 882,
 		need_exp = 60000,
 		skill_ID = 801360,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -80673,10 +80673,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[883] = {
+		level = 1,
 		id = 883,
 		need_exp = 4000,
 		skill_ID = 801370,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -80758,10 +80758,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[884] = {
+		level = 2,
 		id = 884,
 		need_exp = 5000,
 		skill_ID = 801370,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -80837,10 +80837,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[885] = {
+		level = 3,
 		id = 885,
 		need_exp = 8000,
 		skill_ID = 801370,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -80916,10 +80916,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[886] = {
+		level = 4,
 		id = 886,
 		need_exp = 12000,
 		skill_ID = 801370,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -81000,10 +81000,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[887] = {
+		level = 5,
 		id = 887,
 		need_exp = 16000,
 		skill_ID = 801370,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -81089,10 +81089,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[888] = {
+		level = 6,
 		id = 888,
 		need_exp = 20000,
 		skill_ID = 801370,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -81178,10 +81178,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[889] = {
+		level = 7,
 		id = 889,
 		need_exp = 26000,
 		skill_ID = 801370,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -81272,10 +81272,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[890] = {
+		level = 8,
 		id = 890,
 		need_exp = 38000,
 		skill_ID = 801370,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -81366,10 +81366,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[891] = {
+		level = 9,
 		id = 891,
 		need_exp = 60000,
 		skill_ID = 801370,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -81460,10 +81460,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[892] = {
+		level = 1,
 		id = 892,
 		need_exp = 4000,
 		skill_ID = 801390,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -81545,10 +81545,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[893] = {
+		level = 2,
 		id = 893,
 		need_exp = 5000,
 		skill_ID = 801390,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -81624,10 +81624,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[894] = {
+		level = 3,
 		id = 894,
 		need_exp = 8000,
 		skill_ID = 801390,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -81703,10 +81703,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[895] = {
+		level = 4,
 		id = 895,
 		need_exp = 12000,
 		skill_ID = 801390,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -81787,10 +81787,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[896] = {
+		level = 5,
 		id = 896,
 		need_exp = 16000,
 		skill_ID = 801390,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -81876,10 +81876,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[897] = {
+		level = 6,
 		id = 897,
 		need_exp = 20000,
 		skill_ID = 801390,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -81965,10 +81965,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[898] = {
+		level = 7,
 		id = 898,
 		need_exp = 26000,
 		skill_ID = 801390,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -82059,10 +82059,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[899] = {
+		level = 8,
 		id = 899,
 		need_exp = 38000,
 		skill_ID = 801390,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -82153,10 +82153,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[900] = {
+		level = 9,
 		id = 900,
 		need_exp = 60000,
 		skill_ID = 801390,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -82249,10 +82249,10 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_skilltask[901] = {
+		level = 1,
 		id = 901,
 		need_exp = 4000,
 		skill_ID = 801400,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -82334,10 +82334,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[902] = {
+		level = 2,
 		id = 902,
 		need_exp = 5000,
 		skill_ID = 801400,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -82413,10 +82413,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[903] = {
+		level = 3,
 		id = 903,
 		need_exp = 8000,
 		skill_ID = 801400,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -82492,10 +82492,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[904] = {
+		level = 4,
 		id = 904,
 		need_exp = 12000,
 		skill_ID = 801400,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -82576,10 +82576,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[905] = {
+		level = 5,
 		id = 905,
 		need_exp = 16000,
 		skill_ID = 801400,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -82665,10 +82665,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[906] = {
+		level = 6,
 		id = 906,
 		need_exp = 20000,
 		skill_ID = 801400,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -82754,10 +82754,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[907] = {
+		level = 7,
 		id = 907,
 		need_exp = 26000,
 		skill_ID = 801400,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -82848,10 +82848,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[908] = {
+		level = 8,
 		id = 908,
 		need_exp = 38000,
 		skill_ID = 801400,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -82942,10 +82942,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[909] = {
+		level = 9,
 		id = 909,
 		need_exp = 60000,
 		skill_ID = 801400,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -83036,10 +83036,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[910] = {
+		level = 1,
 		id = 910,
 		need_exp = 4000,
 		skill_ID = 801410,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -83121,10 +83121,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[911] = {
+		level = 2,
 		id = 911,
 		need_exp = 5000,
 		skill_ID = 801410,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -83200,10 +83200,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[912] = {
+		level = 3,
 		id = 912,
 		need_exp = 8000,
 		skill_ID = 801410,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -83279,10 +83279,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[913] = {
+		level = 4,
 		id = 913,
 		need_exp = 12000,
 		skill_ID = 801410,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -83363,10 +83363,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[914] = {
+		level = 5,
 		id = 914,
 		need_exp = 16000,
 		skill_ID = 801410,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -83452,10 +83452,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[915] = {
+		level = 6,
 		id = 915,
 		need_exp = 20000,
 		skill_ID = 801410,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -83541,10 +83541,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[916] = {
+		level = 7,
 		id = 916,
 		need_exp = 26000,
 		skill_ID = 801410,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -83635,10 +83635,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[917] = {
+		level = 8,
 		id = 917,
 		need_exp = 38000,
 		skill_ID = 801410,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -83729,10 +83729,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[918] = {
+		level = 9,
 		id = 918,
 		need_exp = 60000,
 		skill_ID = 801410,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -83823,10 +83823,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[919] = {
+		level = 1,
 		id = 919,
 		need_exp = 2000,
 		skill_ID = 801430,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -83908,10 +83908,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[920] = {
+		level = 2,
 		id = 920,
 		need_exp = 2500,
 		skill_ID = 801430,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -83987,10 +83987,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[921] = {
+		level = 3,
 		id = 921,
 		need_exp = 4000,
 		skill_ID = 801430,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -84066,10 +84066,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[922] = {
+		level = 4,
 		id = 922,
 		need_exp = 6000,
 		skill_ID = 801430,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -84150,10 +84150,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[923] = {
+		level = 5,
 		id = 923,
 		need_exp = 8000,
 		skill_ID = 801430,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -84239,10 +84239,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[924] = {
+		level = 6,
 		id = 924,
 		need_exp = 10000,
 		skill_ID = 801430,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -84328,10 +84328,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[925] = {
+		level = 7,
 		id = 925,
 		need_exp = 13000,
 		skill_ID = 801430,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -84422,10 +84422,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[926] = {
+		level = 8,
 		id = 926,
 		need_exp = 19000,
 		skill_ID = 801430,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -84516,10 +84516,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[927] = {
+		level = 9,
 		id = 927,
 		need_exp = 30000,
 		skill_ID = 801430,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -84610,10 +84610,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[928] = {
+		level = 1,
 		id = 928,
 		need_exp = 2000,
 		skill_ID = 801440,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -84695,10 +84695,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[929] = {
+		level = 2,
 		id = 929,
 		need_exp = 2500,
 		skill_ID = 801440,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -84774,10 +84774,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[930] = {
+		level = 3,
 		id = 930,
 		need_exp = 4000,
 		skill_ID = 801440,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -84853,10 +84853,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[931] = {
+		level = 4,
 		id = 931,
 		need_exp = 6000,
 		skill_ID = 801440,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -84937,10 +84937,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[932] = {
+		level = 5,
 		id = 932,
 		need_exp = 8000,
 		skill_ID = 801440,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -85026,10 +85026,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[933] = {
+		level = 6,
 		id = 933,
 		need_exp = 10000,
 		skill_ID = 801440,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -85115,10 +85115,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[934] = {
+		level = 7,
 		id = 934,
 		need_exp = 13000,
 		skill_ID = 801440,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -85209,10 +85209,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[935] = {
+		level = 8,
 		id = 935,
 		need_exp = 19000,
 		skill_ID = 801440,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -85303,10 +85303,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[936] = {
+		level = 9,
 		id = 936,
 		need_exp = 30000,
 		skill_ID = 801440,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -85397,10 +85397,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[937] = {
+		level = 1,
 		id = 937,
 		need_exp = 2000,
 		skill_ID = 801460,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -85482,10 +85482,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[938] = {
+		level = 2,
 		id = 938,
 		need_exp = 2500,
 		skill_ID = 801460,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -85561,10 +85561,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[939] = {
+		level = 3,
 		id = 939,
 		need_exp = 4000,
 		skill_ID = 801460,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -85640,10 +85640,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[940] = {
+		level = 4,
 		id = 940,
 		need_exp = 6000,
 		skill_ID = 801460,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -85724,10 +85724,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[941] = {
+		level = 5,
 		id = 941,
 		need_exp = 8000,
 		skill_ID = 801460,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -85813,10 +85813,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[942] = {
+		level = 6,
 		id = 942,
 		need_exp = 10000,
 		skill_ID = 801460,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -85902,10 +85902,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[943] = {
+		level = 7,
 		id = 943,
 		need_exp = 13000,
 		skill_ID = 801460,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -85996,10 +85996,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[944] = {
+		level = 8,
 		id = 944,
 		need_exp = 19000,
 		skill_ID = 801460,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -86090,10 +86090,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[945] = {
+		level = 9,
 		id = 945,
 		need_exp = 30000,
 		skill_ID = 801460,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -86184,10 +86184,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[946] = {
+		level = 1,
 		id = 946,
 		need_exp = 2000,
 		skill_ID = 801470,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -86269,10 +86269,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[947] = {
+		level = 2,
 		id = 947,
 		need_exp = 2500,
 		skill_ID = 801470,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -86348,10 +86348,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[948] = {
+		level = 3,
 		id = 948,
 		need_exp = 4000,
 		skill_ID = 801470,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -86427,10 +86427,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[949] = {
+		level = 4,
 		id = 949,
 		need_exp = 6000,
 		skill_ID = 801470,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -86511,10 +86511,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[950] = {
+		level = 5,
 		id = 950,
 		need_exp = 8000,
 		skill_ID = 801470,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -86600,10 +86600,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[951] = {
+		level = 6,
 		id = 951,
 		need_exp = 10000,
 		skill_ID = 801470,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -86689,10 +86689,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[952] = {
+		level = 7,
 		id = 952,
 		need_exp = 13000,
 		skill_ID = 801470,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -86783,10 +86783,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[953] = {
+		level = 8,
 		id = 953,
 		need_exp = 19000,
 		skill_ID = 801470,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -86877,10 +86877,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[954] = {
+		level = 9,
 		id = 954,
 		need_exp = 30000,
 		skill_ID = 801470,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -86971,10 +86971,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[955] = {
+		level = 1,
 		id = 955,
 		need_exp = 4000,
 		skill_ID = 801490,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -87056,10 +87056,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[956] = {
+		level = 2,
 		id = 956,
 		need_exp = 5000,
 		skill_ID = 801490,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -87135,10 +87135,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[957] = {
+		level = 3,
 		id = 957,
 		need_exp = 8000,
 		skill_ID = 801490,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -87214,10 +87214,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[958] = {
+		level = 4,
 		id = 958,
 		need_exp = 12000,
 		skill_ID = 801490,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -87298,10 +87298,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[959] = {
+		level = 5,
 		id = 959,
 		need_exp = 16000,
 		skill_ID = 801490,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -87387,10 +87387,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[960] = {
+		level = 6,
 		id = 960,
 		need_exp = 20000,
 		skill_ID = 801490,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -87476,10 +87476,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[961] = {
+		level = 7,
 		id = 961,
 		need_exp = 26000,
 		skill_ID = 801490,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -87570,10 +87570,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[962] = {
+		level = 8,
 		id = 962,
 		need_exp = 38000,
 		skill_ID = 801490,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -87664,10 +87664,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[963] = {
+		level = 9,
 		id = 963,
 		need_exp = 60000,
 		skill_ID = 801490,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -87758,10 +87758,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[964] = {
+		level = 1,
 		id = 964,
 		need_exp = 4000,
 		skill_ID = 801500,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -87843,10 +87843,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[965] = {
+		level = 2,
 		id = 965,
 		need_exp = 5000,
 		skill_ID = 801500,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -87922,10 +87922,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[966] = {
+		level = 3,
 		id = 966,
 		need_exp = 8000,
 		skill_ID = 801500,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -88001,10 +88001,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[967] = {
+		level = 4,
 		id = 967,
 		need_exp = 12000,
 		skill_ID = 801500,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -88085,10 +88085,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[968] = {
+		level = 5,
 		id = 968,
 		need_exp = 16000,
 		skill_ID = 801500,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -88174,10 +88174,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[969] = {
+		level = 6,
 		id = 969,
 		need_exp = 20000,
 		skill_ID = 801500,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -88263,10 +88263,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[970] = {
+		level = 7,
 		id = 970,
 		need_exp = 26000,
 		skill_ID = 801500,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -88357,10 +88357,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[971] = {
+		level = 8,
 		id = 971,
 		need_exp = 38000,
 		skill_ID = 801500,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -88451,10 +88451,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[972] = {
+		level = 9,
 		id = 972,
 		need_exp = 60000,
 		skill_ID = 801500,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -88545,10 +88545,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[973] = {
+		level = 1,
 		id = 973,
 		need_exp = 4000,
 		skill_ID = 801510,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -88630,10 +88630,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[974] = {
+		level = 2,
 		id = 974,
 		need_exp = 5000,
 		skill_ID = 801510,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -88709,10 +88709,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[975] = {
+		level = 3,
 		id = 975,
 		need_exp = 8000,
 		skill_ID = 801510,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -88788,10 +88788,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[976] = {
+		level = 4,
 		id = 976,
 		need_exp = 12000,
 		skill_ID = 801510,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -88872,10 +88872,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[977] = {
+		level = 5,
 		id = 977,
 		need_exp = 16000,
 		skill_ID = 801510,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -88961,10 +88961,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[978] = {
+		level = 6,
 		id = 978,
 		need_exp = 20000,
 		skill_ID = 801510,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -89050,10 +89050,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[979] = {
+		level = 7,
 		id = 979,
 		need_exp = 26000,
 		skill_ID = 801510,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -89144,10 +89144,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[980] = {
+		level = 8,
 		id = 980,
 		need_exp = 38000,
 		skill_ID = 801510,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -89238,10 +89238,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[981] = {
+		level = 9,
 		id = 981,
 		need_exp = 60000,
 		skill_ID = 801510,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -89332,10 +89332,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[982] = {
+		level = 1,
 		id = 982,
 		need_exp = 4000,
 		skill_ID = 801530,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -89417,10 +89417,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[983] = {
+		level = 2,
 		id = 983,
 		need_exp = 5000,
 		skill_ID = 801530,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -89496,10 +89496,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[984] = {
+		level = 3,
 		id = 984,
 		need_exp = 8000,
 		skill_ID = 801530,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -89575,10 +89575,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[985] = {
+		level = 4,
 		id = 985,
 		need_exp = 12000,
 		skill_ID = 801530,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -89659,10 +89659,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[986] = {
+		level = 5,
 		id = 986,
 		need_exp = 16000,
 		skill_ID = 801530,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -89748,10 +89748,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[987] = {
+		level = 6,
 		id = 987,
 		need_exp = 20000,
 		skill_ID = 801530,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -89837,10 +89837,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[988] = {
+		level = 7,
 		id = 988,
 		need_exp = 26000,
 		skill_ID = 801530,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -89931,10 +89931,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[989] = {
+		level = 8,
 		id = 989,
 		need_exp = 38000,
 		skill_ID = 801530,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -90025,10 +90025,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[990] = {
+		level = 9,
 		id = 990,
 		need_exp = 60000,
 		skill_ID = 801530,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -90119,10 +90119,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[991] = {
+		level = 1,
 		id = 991,
 		need_exp = 4000,
 		skill_ID = 801540,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -90204,10 +90204,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[992] = {
+		level = 2,
 		id = 992,
 		need_exp = 5000,
 		skill_ID = 801540,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -90283,10 +90283,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[993] = {
+		level = 3,
 		id = 993,
 		need_exp = 8000,
 		skill_ID = 801540,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -90362,10 +90362,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[994] = {
+		level = 4,
 		id = 994,
 		need_exp = 12000,
 		skill_ID = 801540,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -90446,10 +90446,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[995] = {
+		level = 5,
 		id = 995,
 		need_exp = 16000,
 		skill_ID = 801540,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -90535,10 +90535,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[996] = {
+		level = 6,
 		id = 996,
 		need_exp = 20000,
 		skill_ID = 801540,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -90624,10 +90624,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[997] = {
+		level = 7,
 		id = 997,
 		need_exp = 26000,
 		skill_ID = 801540,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -90718,10 +90718,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[998] = {
+		level = 8,
 		id = 998,
 		need_exp = 38000,
 		skill_ID = 801540,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -90812,10 +90812,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[999] = {
+		level = 9,
 		id = 999,
 		need_exp = 60000,
 		skill_ID = 801540,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -90906,10 +90906,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1000] = {
+		level = 1,
 		id = 1000,
 		need_exp = 4000,
 		skill_ID = 801550,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -90993,10 +90993,10 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_skilltask[1001] = {
+		level = 2,
 		id = 1001,
 		need_exp = 5000,
 		skill_ID = 801550,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -91072,10 +91072,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1002] = {
+		level = 3,
 		id = 1002,
 		need_exp = 8000,
 		skill_ID = 801550,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -91151,10 +91151,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1003] = {
+		level = 4,
 		id = 1003,
 		need_exp = 12000,
 		skill_ID = 801550,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -91235,10 +91235,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1004] = {
+		level = 5,
 		id = 1004,
 		need_exp = 16000,
 		skill_ID = 801550,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -91324,10 +91324,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1005] = {
+		level = 6,
 		id = 1005,
 		need_exp = 20000,
 		skill_ID = 801550,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -91413,10 +91413,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1006] = {
+		level = 7,
 		id = 1006,
 		need_exp = 26000,
 		skill_ID = 801550,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -91507,10 +91507,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1007] = {
+		level = 8,
 		id = 1007,
 		need_exp = 38000,
 		skill_ID = 801550,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -91601,10 +91601,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1008] = {
+		level = 9,
 		id = 1008,
 		need_exp = 60000,
 		skill_ID = 801550,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -91695,10 +91695,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1009] = {
+		level = 1,
 		id = 1009,
 		need_exp = 2000,
 		skill_ID = 801570,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -91780,10 +91780,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1010] = {
+		level = 2,
 		id = 1010,
 		need_exp = 2500,
 		skill_ID = 801570,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -91859,10 +91859,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1011] = {
+		level = 3,
 		id = 1011,
 		need_exp = 4000,
 		skill_ID = 801570,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -91938,10 +91938,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1012] = {
+		level = 4,
 		id = 1012,
 		need_exp = 6000,
 		skill_ID = 801570,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -92022,10 +92022,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1013] = {
+		level = 5,
 		id = 1013,
 		need_exp = 8000,
 		skill_ID = 801570,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -92111,10 +92111,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1014] = {
+		level = 6,
 		id = 1014,
 		need_exp = 10000,
 		skill_ID = 801570,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -92200,10 +92200,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1015] = {
+		level = 7,
 		id = 1015,
 		need_exp = 13000,
 		skill_ID = 801570,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -92294,10 +92294,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1016] = {
+		level = 8,
 		id = 1016,
 		need_exp = 19000,
 		skill_ID = 801570,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -92388,10 +92388,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1017] = {
+		level = 9,
 		id = 1017,
 		need_exp = 30000,
 		skill_ID = 801570,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -92482,10 +92482,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1018] = {
+		level = 1,
 		id = 1018,
 		need_exp = 2000,
 		skill_ID = 801580,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -92567,10 +92567,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1019] = {
+		level = 2,
 		id = 1019,
 		need_exp = 2500,
 		skill_ID = 801580,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -92646,10 +92646,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1020] = {
+		level = 3,
 		id = 1020,
 		need_exp = 4000,
 		skill_ID = 801580,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -92725,10 +92725,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1021] = {
+		level = 4,
 		id = 1021,
 		need_exp = 6000,
 		skill_ID = 801580,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -92809,10 +92809,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1022] = {
+		level = 5,
 		id = 1022,
 		need_exp = 8000,
 		skill_ID = 801580,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -92898,10 +92898,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1023] = {
+		level = 6,
 		id = 1023,
 		need_exp = 10000,
 		skill_ID = 801580,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -92987,10 +92987,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1024] = {
+		level = 7,
 		id = 1024,
 		need_exp = 13000,
 		skill_ID = 801580,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -93081,10 +93081,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1025] = {
+		level = 8,
 		id = 1025,
 		need_exp = 19000,
 		skill_ID = 801580,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -93175,10 +93175,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1026] = {
+		level = 9,
 		id = 1026,
 		need_exp = 30000,
 		skill_ID = 801580,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -93269,10 +93269,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1027] = {
+		level = 1,
 		id = 1027,
 		need_exp = 4000,
 		skill_ID = 801600,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -93354,10 +93354,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1028] = {
+		level = 2,
 		id = 1028,
 		need_exp = 5000,
 		skill_ID = 801600,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -93433,10 +93433,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1029] = {
+		level = 3,
 		id = 1029,
 		need_exp = 8000,
 		skill_ID = 801600,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -93512,10 +93512,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1030] = {
+		level = 4,
 		id = 1030,
 		need_exp = 12000,
 		skill_ID = 801600,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -93596,10 +93596,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1031] = {
+		level = 5,
 		id = 1031,
 		need_exp = 16000,
 		skill_ID = 801600,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -93685,10 +93685,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1032] = {
+		level = 6,
 		id = 1032,
 		need_exp = 20000,
 		skill_ID = 801600,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -93774,10 +93774,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1033] = {
+		level = 7,
 		id = 1033,
 		need_exp = 26000,
 		skill_ID = 801600,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -93868,10 +93868,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1034] = {
+		level = 8,
 		id = 1034,
 		need_exp = 38000,
 		skill_ID = 801600,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -93962,10 +93962,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1035] = {
+		level = 9,
 		id = 1035,
 		need_exp = 60000,
 		skill_ID = 801600,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -94056,10 +94056,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1036] = {
+		level = 1,
 		id = 1036,
 		need_exp = 4000,
 		skill_ID = 801610,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -94141,10 +94141,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1037] = {
+		level = 2,
 		id = 1037,
 		need_exp = 5000,
 		skill_ID = 801610,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -94220,10 +94220,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1038] = {
+		level = 3,
 		id = 1038,
 		need_exp = 8000,
 		skill_ID = 801610,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -94299,10 +94299,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1039] = {
+		level = 4,
 		id = 1039,
 		need_exp = 12000,
 		skill_ID = 801610,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -94383,10 +94383,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1040] = {
+		level = 5,
 		id = 1040,
 		need_exp = 16000,
 		skill_ID = 801610,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -94472,10 +94472,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1041] = {
+		level = 6,
 		id = 1041,
 		need_exp = 20000,
 		skill_ID = 801610,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -94561,10 +94561,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1042] = {
+		level = 7,
 		id = 1042,
 		need_exp = 26000,
 		skill_ID = 801610,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -94655,10 +94655,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1043] = {
+		level = 8,
 		id = 1043,
 		need_exp = 38000,
 		skill_ID = 801610,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -94749,10 +94749,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1044] = {
+		level = 9,
 		id = 1044,
 		need_exp = 60000,
 		skill_ID = 801610,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -94843,10 +94843,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1045] = {
+		level = 1,
 		id = 1045,
 		need_exp = 4000,
 		skill_ID = 801620,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -94928,10 +94928,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1046] = {
+		level = 2,
 		id = 1046,
 		need_exp = 5000,
 		skill_ID = 801620,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -95007,10 +95007,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1047] = {
+		level = 3,
 		id = 1047,
 		need_exp = 8000,
 		skill_ID = 801620,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -95086,10 +95086,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1048] = {
+		level = 4,
 		id = 1048,
 		need_exp = 12000,
 		skill_ID = 801620,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -95170,10 +95170,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1049] = {
+		level = 5,
 		id = 1049,
 		need_exp = 16000,
 		skill_ID = 801620,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -95259,10 +95259,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1050] = {
+		level = 6,
 		id = 1050,
 		need_exp = 20000,
 		skill_ID = 801620,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -95348,10 +95348,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1051] = {
+		level = 7,
 		id = 1051,
 		need_exp = 26000,
 		skill_ID = 801620,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -95442,10 +95442,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1052] = {
+		level = 8,
 		id = 1052,
 		need_exp = 38000,
 		skill_ID = 801620,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -95536,10 +95536,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1053] = {
+		level = 9,
 		id = 1053,
 		need_exp = 60000,
 		skill_ID = 801620,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -95630,10 +95630,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1054] = {
+		level = 1,
 		id = 1054,
 		need_exp = 4000,
 		skill_ID = 801640,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -95715,10 +95715,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1055] = {
+		level = 2,
 		id = 1055,
 		need_exp = 5000,
 		skill_ID = 801640,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -95794,10 +95794,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1056] = {
+		level = 3,
 		id = 1056,
 		need_exp = 8000,
 		skill_ID = 801640,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -95873,10 +95873,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1057] = {
+		level = 4,
 		id = 1057,
 		need_exp = 12000,
 		skill_ID = 801640,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -95957,10 +95957,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1058] = {
+		level = 5,
 		id = 1058,
 		need_exp = 16000,
 		skill_ID = 801640,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -96046,10 +96046,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1059] = {
+		level = 6,
 		id = 1059,
 		need_exp = 20000,
 		skill_ID = 801640,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -96135,10 +96135,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1060] = {
+		level = 7,
 		id = 1060,
 		need_exp = 26000,
 		skill_ID = 801640,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -96229,10 +96229,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1061] = {
+		level = 8,
 		id = 1061,
 		need_exp = 38000,
 		skill_ID = 801640,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -96323,10 +96323,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1062] = {
+		level = 9,
 		id = 1062,
 		need_exp = 60000,
 		skill_ID = 801640,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -96417,10 +96417,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1063] = {
+		level = 1,
 		id = 1063,
 		need_exp = 4000,
 		skill_ID = 801650,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -96502,10 +96502,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1064] = {
+		level = 2,
 		id = 1064,
 		need_exp = 5000,
 		skill_ID = 801650,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -96581,10 +96581,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1065] = {
+		level = 3,
 		id = 1065,
 		need_exp = 8000,
 		skill_ID = 801650,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -96660,10 +96660,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1066] = {
+		level = 4,
 		id = 1066,
 		need_exp = 12000,
 		skill_ID = 801650,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -96744,10 +96744,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1067] = {
+		level = 5,
 		id = 1067,
 		need_exp = 16000,
 		skill_ID = 801650,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -96833,10 +96833,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1068] = {
+		level = 6,
 		id = 1068,
 		need_exp = 20000,
 		skill_ID = 801650,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -96922,10 +96922,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1069] = {
+		level = 7,
 		id = 1069,
 		need_exp = 26000,
 		skill_ID = 801650,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -97016,10 +97016,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1070] = {
+		level = 8,
 		id = 1070,
 		need_exp = 38000,
 		skill_ID = 801650,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -97110,10 +97110,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1071] = {
+		level = 9,
 		id = 1071,
 		need_exp = 60000,
 		skill_ID = 801650,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -97204,10 +97204,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1072] = {
+		level = 1,
 		id = 1072,
 		need_exp = 4000,
 		skill_ID = 801660,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -97289,10 +97289,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1073] = {
+		level = 2,
 		id = 1073,
 		need_exp = 5000,
 		skill_ID = 801660,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -97368,10 +97368,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1074] = {
+		level = 3,
 		id = 1074,
 		need_exp = 8000,
 		skill_ID = 801660,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -97447,10 +97447,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1075] = {
+		level = 4,
 		id = 1075,
 		need_exp = 12000,
 		skill_ID = 801660,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -97531,10 +97531,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1076] = {
+		level = 5,
 		id = 1076,
 		need_exp = 16000,
 		skill_ID = 801660,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -97620,10 +97620,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1077] = {
+		level = 6,
 		id = 1077,
 		need_exp = 20000,
 		skill_ID = 801660,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -97709,10 +97709,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1078] = {
+		level = 7,
 		id = 1078,
 		need_exp = 26000,
 		skill_ID = 801660,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -97803,10 +97803,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1079] = {
+		level = 8,
 		id = 1079,
 		need_exp = 38000,
 		skill_ID = 801660,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -97897,10 +97897,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1080] = {
+		level = 9,
 		id = 1080,
 		need_exp = 60000,
 		skill_ID = 801660,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -97991,10 +97991,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1081] = {
+		level = 1,
 		id = 1081,
 		need_exp = 2000,
 		skill_ID = 801680,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -98076,10 +98076,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1082] = {
+		level = 2,
 		id = 1082,
 		need_exp = 2500,
 		skill_ID = 801680,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -98155,10 +98155,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1083] = {
+		level = 3,
 		id = 1083,
 		need_exp = 4000,
 		skill_ID = 801680,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -98234,10 +98234,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1084] = {
+		level = 4,
 		id = 1084,
 		need_exp = 6000,
 		skill_ID = 801680,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -98318,10 +98318,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1085] = {
+		level = 5,
 		id = 1085,
 		need_exp = 8000,
 		skill_ID = 801680,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -98407,10 +98407,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1086] = {
+		level = 6,
 		id = 1086,
 		need_exp = 10000,
 		skill_ID = 801680,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -98496,10 +98496,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1087] = {
+		level = 7,
 		id = 1087,
 		need_exp = 13000,
 		skill_ID = 801680,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -98590,10 +98590,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1088] = {
+		level = 8,
 		id = 1088,
 		need_exp = 19000,
 		skill_ID = 801680,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -98684,10 +98684,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1089] = {
+		level = 9,
 		id = 1089,
 		need_exp = 30000,
 		skill_ID = 801680,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -98778,10 +98778,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1090] = {
+		level = 1,
 		id = 1090,
 		need_exp = 2000,
 		skill_ID = 801690,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -98863,10 +98863,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1091] = {
+		level = 2,
 		id = 1091,
 		need_exp = 2500,
 		skill_ID = 801690,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -98942,10 +98942,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1092] = {
+		level = 3,
 		id = 1092,
 		need_exp = 4000,
 		skill_ID = 801690,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -99021,10 +99021,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1093] = {
+		level = 4,
 		id = 1093,
 		need_exp = 6000,
 		skill_ID = 801690,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -99105,10 +99105,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1094] = {
+		level = 5,
 		id = 1094,
 		need_exp = 8000,
 		skill_ID = 801690,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -99194,10 +99194,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1095] = {
+		level = 6,
 		id = 1095,
 		need_exp = 10000,
 		skill_ID = 801690,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -99283,10 +99283,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1096] = {
+		level = 7,
 		id = 1096,
 		need_exp = 13000,
 		skill_ID = 801690,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -99377,10 +99377,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1097] = {
+		level = 8,
 		id = 1097,
 		need_exp = 19000,
 		skill_ID = 801690,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -99471,10 +99471,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1098] = {
+		level = 9,
 		id = 1098,
 		need_exp = 30000,
 		skill_ID = 801690,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -99565,10 +99565,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1108] = {
+		level = 1,
 		id = 1108,
 		need_exp = 2000,
 		skill_ID = 801710,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -99650,10 +99650,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1109] = {
+		level = 2,
 		id = 1109,
 		need_exp = 2500,
 		skill_ID = 801710,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -99731,10 +99731,10 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_skilltask[1110] = {
+		level = 3,
 		id = 1110,
 		need_exp = 4000,
 		skill_ID = 801710,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -99810,10 +99810,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1111] = {
+		level = 4,
 		id = 1111,
 		need_exp = 6000,
 		skill_ID = 801710,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -99894,10 +99894,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1112] = {
+		level = 5,
 		id = 1112,
 		need_exp = 8000,
 		skill_ID = 801710,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -99983,10 +99983,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1113] = {
+		level = 6,
 		id = 1113,
 		need_exp = 10000,
 		skill_ID = 801710,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -100072,10 +100072,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1114] = {
+		level = 7,
 		id = 1114,
 		need_exp = 13000,
 		skill_ID = 801710,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -100166,10 +100166,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1115] = {
+		level = 8,
 		id = 1115,
 		need_exp = 19000,
 		skill_ID = 801710,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -100260,10 +100260,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1116] = {
+		level = 9,
 		id = 1116,
 		need_exp = 30000,
 		skill_ID = 801710,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -100354,10 +100354,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1117] = {
+		level = 1,
 		id = 1117,
 		need_exp = 2000,
 		skill_ID = 801720,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -100439,10 +100439,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1118] = {
+		level = 2,
 		id = 1118,
 		need_exp = 2500,
 		skill_ID = 801720,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -100518,10 +100518,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1119] = {
+		level = 3,
 		id = 1119,
 		need_exp = 4000,
 		skill_ID = 801720,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -100597,10 +100597,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1120] = {
+		level = 4,
 		id = 1120,
 		need_exp = 6000,
 		skill_ID = 801720,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -100681,10 +100681,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1121] = {
+		level = 5,
 		id = 1121,
 		need_exp = 8000,
 		skill_ID = 801720,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -100770,10 +100770,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1122] = {
+		level = 6,
 		id = 1122,
 		need_exp = 10000,
 		skill_ID = 801720,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -100859,10 +100859,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1123] = {
+		level = 7,
 		id = 1123,
 		need_exp = 13000,
 		skill_ID = 801720,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -100953,10 +100953,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1124] = {
+		level = 8,
 		id = 1124,
 		need_exp = 19000,
 		skill_ID = 801720,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -101047,10 +101047,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1125] = {
+		level = 9,
 		id = 1125,
 		need_exp = 30000,
 		skill_ID = 801720,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -101141,10 +101141,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1126] = {
+		level = 1,
 		id = 1126,
 		need_exp = 2000,
 		skill_ID = 801730,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -101226,10 +101226,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1127] = {
+		level = 2,
 		id = 1127,
 		need_exp = 2500,
 		skill_ID = 801730,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -101305,10 +101305,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1128] = {
+		level = 3,
 		id = 1128,
 		need_exp = 4000,
 		skill_ID = 801730,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -101384,10 +101384,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1129] = {
+		level = 4,
 		id = 1129,
 		need_exp = 6000,
 		skill_ID = 801730,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -101468,10 +101468,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1130] = {
+		level = 5,
 		id = 1130,
 		need_exp = 8000,
 		skill_ID = 801730,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -101557,10 +101557,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1131] = {
+		level = 6,
 		id = 1131,
 		need_exp = 10000,
 		skill_ID = 801730,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -101646,10 +101646,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1132] = {
+		level = 7,
 		id = 1132,
 		need_exp = 13000,
 		skill_ID = 801730,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -101740,10 +101740,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1133] = {
+		level = 8,
 		id = 1133,
 		need_exp = 19000,
 		skill_ID = 801730,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -101834,10 +101834,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1134] = {
+		level = 9,
 		id = 1134,
 		need_exp = 30000,
 		skill_ID = 801730,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -101928,10 +101928,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1135] = {
+		level = 1,
 		id = 1135,
 		need_exp = 4000,
 		skill_ID = 801750,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -102013,10 +102013,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1136] = {
+		level = 2,
 		id = 1136,
 		need_exp = 5000,
 		skill_ID = 801750,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -102092,10 +102092,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1137] = {
+		level = 3,
 		id = 1137,
 		need_exp = 8000,
 		skill_ID = 801750,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -102171,10 +102171,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1138] = {
+		level = 4,
 		id = 1138,
 		need_exp = 12000,
 		skill_ID = 801750,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -102255,10 +102255,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1139] = {
+		level = 5,
 		id = 1139,
 		need_exp = 16000,
 		skill_ID = 801750,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -102344,10 +102344,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1140] = {
+		level = 6,
 		id = 1140,
 		need_exp = 20000,
 		skill_ID = 801750,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -102433,10 +102433,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1141] = {
+		level = 7,
 		id = 1141,
 		need_exp = 26000,
 		skill_ID = 801750,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -102527,10 +102527,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1142] = {
+		level = 8,
 		id = 1142,
 		need_exp = 38000,
 		skill_ID = 801750,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -102621,10 +102621,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1143] = {
+		level = 9,
 		id = 1143,
 		need_exp = 60000,
 		skill_ID = 801750,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -102715,10 +102715,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1144] = {
+		level = 1,
 		id = 1144,
 		need_exp = 4000,
 		skill_ID = 801760,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -102800,10 +102800,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1145] = {
+		level = 2,
 		id = 1145,
 		need_exp = 5000,
 		skill_ID = 801760,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -102879,10 +102879,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1146] = {
+		level = 3,
 		id = 1146,
 		need_exp = 8000,
 		skill_ID = 801760,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -102958,10 +102958,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1147] = {
+		level = 4,
 		id = 1147,
 		need_exp = 12000,
 		skill_ID = 801760,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -103042,10 +103042,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1148] = {
+		level = 5,
 		id = 1148,
 		need_exp = 16000,
 		skill_ID = 801760,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -103131,10 +103131,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1149] = {
+		level = 6,
 		id = 1149,
 		need_exp = 20000,
 		skill_ID = 801760,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -103220,10 +103220,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1150] = {
+		level = 7,
 		id = 1150,
 		need_exp = 26000,
 		skill_ID = 801760,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -103314,10 +103314,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1151] = {
+		level = 8,
 		id = 1151,
 		need_exp = 38000,
 		skill_ID = 801760,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -103408,10 +103408,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1152] = {
+		level = 9,
 		id = 1152,
 		need_exp = 60000,
 		skill_ID = 801760,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -103502,10 +103502,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1153] = {
+		level = 1,
 		id = 1153,
 		need_exp = 4000,
 		skill_ID = 801770,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -103587,10 +103587,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1154] = {
+		level = 2,
 		id = 1154,
 		need_exp = 5000,
 		skill_ID = 801770,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -103666,10 +103666,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1155] = {
+		level = 3,
 		id = 1155,
 		need_exp = 8000,
 		skill_ID = 801770,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -103745,10 +103745,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1156] = {
+		level = 4,
 		id = 1156,
 		need_exp = 12000,
 		skill_ID = 801770,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -103829,10 +103829,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1157] = {
+		level = 5,
 		id = 1157,
 		need_exp = 16000,
 		skill_ID = 801770,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -103918,10 +103918,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1158] = {
+		level = 6,
 		id = 1158,
 		need_exp = 20000,
 		skill_ID = 801770,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -104007,10 +104007,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1159] = {
+		level = 7,
 		id = 1159,
 		need_exp = 26000,
 		skill_ID = 801770,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -104101,10 +104101,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1160] = {
+		level = 8,
 		id = 1160,
 		need_exp = 38000,
 		skill_ID = 801770,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -104195,10 +104195,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1161] = {
+		level = 9,
 		id = 1161,
 		need_exp = 60000,
 		skill_ID = 801770,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -104289,10 +104289,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1162] = {
+		level = 1,
 		id = 1162,
 		need_exp = 4000,
 		skill_ID = 801800,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -104374,10 +104374,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1163] = {
+		level = 2,
 		id = 1163,
 		need_exp = 5000,
 		skill_ID = 801800,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -104453,10 +104453,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1164] = {
+		level = 3,
 		id = 1164,
 		need_exp = 8000,
 		skill_ID = 801800,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -104532,10 +104532,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1165] = {
+		level = 4,
 		id = 1165,
 		need_exp = 12000,
 		skill_ID = 801800,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -104616,10 +104616,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1166] = {
+		level = 5,
 		id = 1166,
 		need_exp = 16000,
 		skill_ID = 801800,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -104705,10 +104705,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1167] = {
+		level = 6,
 		id = 1167,
 		need_exp = 20000,
 		skill_ID = 801800,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -104794,10 +104794,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1168] = {
+		level = 7,
 		id = 1168,
 		need_exp = 26000,
 		skill_ID = 801800,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -104888,10 +104888,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1169] = {
+		level = 8,
 		id = 1169,
 		need_exp = 38000,
 		skill_ID = 801800,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -104982,10 +104982,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1170] = {
+		level = 9,
 		id = 1170,
 		need_exp = 60000,
 		skill_ID = 801800,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -105076,10 +105076,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1171] = {
+		level = 1,
 		id = 1171,
 		need_exp = 4000,
 		skill_ID = 801810,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -105161,10 +105161,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1172] = {
+		level = 2,
 		id = 1172,
 		need_exp = 5000,
 		skill_ID = 801810,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -105240,10 +105240,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1173] = {
+		level = 3,
 		id = 1173,
 		need_exp = 8000,
 		skill_ID = 801810,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -105319,10 +105319,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1174] = {
+		level = 4,
 		id = 1174,
 		need_exp = 12000,
 		skill_ID = 801810,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -105403,10 +105403,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1175] = {
+		level = 5,
 		id = 1175,
 		need_exp = 16000,
 		skill_ID = 801810,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -105492,10 +105492,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1176] = {
+		level = 6,
 		id = 1176,
 		need_exp = 20000,
 		skill_ID = 801810,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -105581,10 +105581,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1177] = {
+		level = 7,
 		id = 1177,
 		need_exp = 26000,
 		skill_ID = 801810,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -105675,10 +105675,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1178] = {
+		level = 8,
 		id = 1178,
 		need_exp = 38000,
 		skill_ID = 801810,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -105769,10 +105769,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1179] = {
+		level = 9,
 		id = 1179,
 		need_exp = 60000,
 		skill_ID = 801810,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -105863,10 +105863,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1180] = {
+		level = 1,
 		id = 1180,
 		need_exp = 4000,
 		skill_ID = 801820,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -105948,10 +105948,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1181] = {
+		level = 2,
 		id = 1181,
 		need_exp = 5000,
 		skill_ID = 801820,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -106027,10 +106027,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1182] = {
+		level = 3,
 		id = 1182,
 		need_exp = 8000,
 		skill_ID = 801820,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -106106,10 +106106,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1183] = {
+		level = 4,
 		id = 1183,
 		need_exp = 12000,
 		skill_ID = 801820,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -106190,10 +106190,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1184] = {
+		level = 5,
 		id = 1184,
 		need_exp = 16000,
 		skill_ID = 801820,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -106279,10 +106279,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1185] = {
+		level = 6,
 		id = 1185,
 		need_exp = 20000,
 		skill_ID = 801820,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -106368,10 +106368,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1186] = {
+		level = 7,
 		id = 1186,
 		need_exp = 26000,
 		skill_ID = 801820,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -106462,10 +106462,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1187] = {
+		level = 8,
 		id = 1187,
 		need_exp = 38000,
 		skill_ID = 801820,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -106556,10 +106556,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1188] = {
+		level = 9,
 		id = 1188,
 		need_exp = 60000,
 		skill_ID = 801820,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -106650,10 +106650,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1189] = {
+		level = 1,
 		id = 1189,
 		need_exp = 2000,
 		skill_ID = 801840,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -106735,10 +106735,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1190] = {
+		level = 2,
 		id = 1190,
 		need_exp = 2500,
 		skill_ID = 801840,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -106814,10 +106814,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1191] = {
+		level = 3,
 		id = 1191,
 		need_exp = 4000,
 		skill_ID = 801840,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -106893,10 +106893,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1192] = {
+		level = 4,
 		id = 1192,
 		need_exp = 6000,
 		skill_ID = 801840,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -106977,10 +106977,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1193] = {
+		level = 5,
 		id = 1193,
 		need_exp = 8000,
 		skill_ID = 801840,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -107066,10 +107066,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1194] = {
+		level = 6,
 		id = 1194,
 		need_exp = 10000,
 		skill_ID = 801840,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -107155,10 +107155,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1195] = {
+		level = 7,
 		id = 1195,
 		need_exp = 13000,
 		skill_ID = 801840,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -107249,10 +107249,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1196] = {
+		level = 8,
 		id = 1196,
 		need_exp = 19000,
 		skill_ID = 801840,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -107343,10 +107343,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1197] = {
+		level = 9,
 		id = 1197,
 		need_exp = 30000,
 		skill_ID = 801840,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -107437,10 +107437,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1198] = {
+		level = 1,
 		id = 1198,
 		need_exp = 2000,
 		skill_ID = 801850,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -107522,10 +107522,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1199] = {
+		level = 2,
 		id = 1199,
 		need_exp = 2500,
 		skill_ID = 801850,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -107601,10 +107601,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1200] = {
+		level = 3,
 		id = 1200,
 		need_exp = 4000,
 		skill_ID = 801850,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -107680,10 +107680,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1201] = {
+		level = 4,
 		id = 1201,
 		need_exp = 6000,
 		skill_ID = 801850,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -107764,10 +107764,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1202] = {
+		level = 5,
 		id = 1202,
 		need_exp = 8000,
 		skill_ID = 801850,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -107853,10 +107853,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1203] = {
+		level = 6,
 		id = 1203,
 		need_exp = 10000,
 		skill_ID = 801850,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -107942,10 +107942,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1204] = {
+		level = 7,
 		id = 1204,
 		need_exp = 13000,
 		skill_ID = 801850,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -108036,10 +108036,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1205] = {
+		level = 8,
 		id = 1205,
 		need_exp = 19000,
 		skill_ID = 801850,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -108130,10 +108130,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1206] = {
+		level = 9,
 		id = 1206,
 		need_exp = 30000,
 		skill_ID = 801850,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -108224,10 +108224,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1207] = {
+		level = 1,
 		id = 1207,
 		need_exp = 4000,
 		skill_ID = 801870,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -108309,10 +108309,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1208] = {
+		level = 2,
 		id = 1208,
 		need_exp = 5000,
 		skill_ID = 801870,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -108388,10 +108388,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1209] = {
+		level = 3,
 		id = 1209,
 		need_exp = 8000,
 		skill_ID = 801870,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -108469,10 +108469,10 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_skilltask[1210] = {
+		level = 4,
 		id = 1210,
 		need_exp = 12000,
 		skill_ID = 801870,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -108553,10 +108553,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1211] = {
+		level = 5,
 		id = 1211,
 		need_exp = 16000,
 		skill_ID = 801870,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -108642,10 +108642,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1212] = {
+		level = 6,
 		id = 1212,
 		need_exp = 20000,
 		skill_ID = 801870,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -108731,10 +108731,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1213] = {
+		level = 7,
 		id = 1213,
 		need_exp = 26000,
 		skill_ID = 801870,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -108825,10 +108825,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1214] = {
+		level = 8,
 		id = 1214,
 		need_exp = 38000,
 		skill_ID = 801870,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -108919,10 +108919,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1215] = {
+		level = 9,
 		id = 1215,
 		need_exp = 60000,
 		skill_ID = 801870,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -109013,10 +109013,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1216] = {
+		level = 1,
 		id = 1216,
 		need_exp = 4000,
 		skill_ID = 801880,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -109098,10 +109098,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1217] = {
+		level = 2,
 		id = 1217,
 		need_exp = 5000,
 		skill_ID = 801880,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -109177,10 +109177,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1218] = {
+		level = 3,
 		id = 1218,
 		need_exp = 8000,
 		skill_ID = 801880,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -109256,10 +109256,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1219] = {
+		level = 4,
 		id = 1219,
 		need_exp = 12000,
 		skill_ID = 801880,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -109340,10 +109340,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1220] = {
+		level = 5,
 		id = 1220,
 		need_exp = 16000,
 		skill_ID = 801880,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -109429,10 +109429,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1221] = {
+		level = 6,
 		id = 1221,
 		need_exp = 20000,
 		skill_ID = 801880,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -109518,10 +109518,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1222] = {
+		level = 7,
 		id = 1222,
 		need_exp = 26000,
 		skill_ID = 801880,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -109612,10 +109612,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1223] = {
+		level = 8,
 		id = 1223,
 		need_exp = 38000,
 		skill_ID = 801880,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -109706,10 +109706,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1224] = {
+		level = 9,
 		id = 1224,
 		need_exp = 60000,
 		skill_ID = 801880,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -109800,10 +109800,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1225] = {
+		level = 1,
 		id = 1225,
 		need_exp = 4000,
 		skill_ID = 801890,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -109885,10 +109885,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1226] = {
+		level = 2,
 		id = 1226,
 		need_exp = 5000,
 		skill_ID = 801890,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -109964,10 +109964,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1227] = {
+		level = 3,
 		id = 1227,
 		need_exp = 8000,
 		skill_ID = 801890,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -110043,10 +110043,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1228] = {
+		level = 4,
 		id = 1228,
 		need_exp = 12000,
 		skill_ID = 801890,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -110127,10 +110127,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1229] = {
+		level = 5,
 		id = 1229,
 		need_exp = 16000,
 		skill_ID = 801890,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -110216,10 +110216,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1230] = {
+		level = 6,
 		id = 1230,
 		need_exp = 20000,
 		skill_ID = 801890,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -110305,10 +110305,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1231] = {
+		level = 7,
 		id = 1231,
 		need_exp = 26000,
 		skill_ID = 801890,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -110399,10 +110399,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1232] = {
+		level = 8,
 		id = 1232,
 		need_exp = 38000,
 		skill_ID = 801890,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -110493,10 +110493,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1233] = {
+		level = 9,
 		id = 1233,
 		need_exp = 60000,
 		skill_ID = 801890,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -110587,10 +110587,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1234] = {
+		level = 1,
 		id = 1234,
 		need_exp = 2000,
 		skill_ID = 801910,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -110672,10 +110672,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1235] = {
+		level = 2,
 		id = 1235,
 		need_exp = 2500,
 		skill_ID = 801910,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -110751,10 +110751,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1236] = {
+		level = 3,
 		id = 1236,
 		need_exp = 4000,
 		skill_ID = 801910,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -110830,10 +110830,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1237] = {
+		level = 4,
 		id = 1237,
 		need_exp = 6000,
 		skill_ID = 801910,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -110914,10 +110914,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1238] = {
+		level = 5,
 		id = 1238,
 		need_exp = 8000,
 		skill_ID = 801910,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -111003,10 +111003,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1239] = {
+		level = 6,
 		id = 1239,
 		need_exp = 10000,
 		skill_ID = 801910,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -111092,10 +111092,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1240] = {
+		level = 7,
 		id = 1240,
 		need_exp = 13000,
 		skill_ID = 801910,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -111186,10 +111186,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1241] = {
+		level = 8,
 		id = 1241,
 		need_exp = 19000,
 		skill_ID = 801910,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -111280,10 +111280,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1242] = {
+		level = 9,
 		id = 1242,
 		need_exp = 30000,
 		skill_ID = 801910,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -111374,10 +111374,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1243] = {
+		level = 1,
 		id = 1243,
 		need_exp = 2000,
 		skill_ID = 801920,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -111459,10 +111459,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1244] = {
+		level = 2,
 		id = 1244,
 		need_exp = 2500,
 		skill_ID = 801920,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -111538,10 +111538,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1245] = {
+		level = 3,
 		id = 1245,
 		need_exp = 4000,
 		skill_ID = 801920,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -111617,10 +111617,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1246] = {
+		level = 4,
 		id = 1246,
 		need_exp = 6000,
 		skill_ID = 801920,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -111701,10 +111701,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1247] = {
+		level = 5,
 		id = 1247,
 		need_exp = 8000,
 		skill_ID = 801920,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -111790,10 +111790,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1248] = {
+		level = 6,
 		id = 1248,
 		need_exp = 10000,
 		skill_ID = 801920,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -111879,10 +111879,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1249] = {
+		level = 7,
 		id = 1249,
 		need_exp = 13000,
 		skill_ID = 801920,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -111973,10 +111973,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1250] = {
+		level = 8,
 		id = 1250,
 		need_exp = 19000,
 		skill_ID = 801920,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -112067,10 +112067,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1251] = {
+		level = 9,
 		id = 1251,
 		need_exp = 30000,
 		skill_ID = 801920,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -112161,10 +112161,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1252] = {
+		level = 1,
 		id = 1252,
 		need_exp = 2000,
 		skill_ID = 801940,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -112246,10 +112246,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1253] = {
+		level = 2,
 		id = 1253,
 		need_exp = 2500,
 		skill_ID = 801940,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -112325,10 +112325,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1254] = {
+		level = 3,
 		id = 1254,
 		need_exp = 4000,
 		skill_ID = 801940,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -112404,10 +112404,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1255] = {
+		level = 4,
 		id = 1255,
 		need_exp = 6000,
 		skill_ID = 801940,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -112488,10 +112488,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1256] = {
+		level = 5,
 		id = 1256,
 		need_exp = 8000,
 		skill_ID = 801940,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -112577,10 +112577,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1257] = {
+		level = 6,
 		id = 1257,
 		need_exp = 10000,
 		skill_ID = 801940,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -112666,10 +112666,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1258] = {
+		level = 7,
 		id = 1258,
 		need_exp = 13000,
 		skill_ID = 801940,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -112760,10 +112760,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1259] = {
+		level = 8,
 		id = 1259,
 		need_exp = 19000,
 		skill_ID = 801940,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -112854,10 +112854,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1260] = {
+		level = 9,
 		id = 1260,
 		need_exp = 30000,
 		skill_ID = 801940,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -112948,10 +112948,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1261] = {
+		level = 1,
 		id = 1261,
 		need_exp = 2000,
 		skill_ID = 801950,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -113033,10 +113033,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1262] = {
+		level = 2,
 		id = 1262,
 		need_exp = 2500,
 		skill_ID = 801950,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -113112,10 +113112,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1263] = {
+		level = 3,
 		id = 1263,
 		need_exp = 4000,
 		skill_ID = 801950,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -113191,10 +113191,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1264] = {
+		level = 4,
 		id = 1264,
 		need_exp = 6000,
 		skill_ID = 801950,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -113275,10 +113275,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1265] = {
+		level = 5,
 		id = 1265,
 		need_exp = 8000,
 		skill_ID = 801950,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -113364,10 +113364,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1266] = {
+		level = 6,
 		id = 1266,
 		need_exp = 10000,
 		skill_ID = 801950,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -113453,10 +113453,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1267] = {
+		level = 7,
 		id = 1267,
 		need_exp = 13000,
 		skill_ID = 801950,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -113547,10 +113547,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1268] = {
+		level = 8,
 		id = 1268,
 		need_exp = 19000,
 		skill_ID = 801950,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -113641,10 +113641,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1269] = {
+		level = 9,
 		id = 1269,
 		need_exp = 30000,
 		skill_ID = 801950,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -113735,10 +113735,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1270] = {
+		level = 1,
 		id = 1270,
 		need_exp = 4000,
 		skill_ID = 801970,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -113820,10 +113820,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1271] = {
+		level = 2,
 		id = 1271,
 		need_exp = 5000,
 		skill_ID = 801970,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -113899,10 +113899,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1272] = {
+		level = 3,
 		id = 1272,
 		need_exp = 8000,
 		skill_ID = 801970,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -113978,10 +113978,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1273] = {
+		level = 4,
 		id = 1273,
 		need_exp = 12000,
 		skill_ID = 801970,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -114062,10 +114062,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1274] = {
+		level = 5,
 		id = 1274,
 		need_exp = 16000,
 		skill_ID = 801970,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -114151,10 +114151,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1275] = {
+		level = 6,
 		id = 1275,
 		need_exp = 20000,
 		skill_ID = 801970,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -114240,10 +114240,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1276] = {
+		level = 7,
 		id = 1276,
 		need_exp = 26000,
 		skill_ID = 801970,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -114334,10 +114334,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1277] = {
+		level = 8,
 		id = 1277,
 		need_exp = 38000,
 		skill_ID = 801970,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -114428,10 +114428,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1278] = {
+		level = 9,
 		id = 1278,
 		need_exp = 60000,
 		skill_ID = 801970,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -114522,10 +114522,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1279] = {
+		level = 1,
 		id = 1279,
 		need_exp = 4000,
 		skill_ID = 801980,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -114607,10 +114607,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1280] = {
+		level = 2,
 		id = 1280,
 		need_exp = 5000,
 		skill_ID = 801980,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -114686,10 +114686,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1281] = {
+		level = 3,
 		id = 1281,
 		need_exp = 8000,
 		skill_ID = 801980,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -114765,10 +114765,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1282] = {
+		level = 4,
 		id = 1282,
 		need_exp = 12000,
 		skill_ID = 801980,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -114849,10 +114849,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1283] = {
+		level = 5,
 		id = 1283,
 		need_exp = 16000,
 		skill_ID = 801980,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -114938,10 +114938,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1284] = {
+		level = 6,
 		id = 1284,
 		need_exp = 20000,
 		skill_ID = 801980,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -115027,10 +115027,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1285] = {
+		level = 7,
 		id = 1285,
 		need_exp = 26000,
 		skill_ID = 801980,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -115121,10 +115121,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1286] = {
+		level = 8,
 		id = 1286,
 		need_exp = 38000,
 		skill_ID = 801980,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -115215,10 +115215,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1287] = {
+		level = 9,
 		id = 1287,
 		need_exp = 60000,
 		skill_ID = 801980,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -115309,10 +115309,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1288] = {
+		level = 1,
 		id = 1288,
 		need_exp = 4000,
 		skill_ID = 801990,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -115394,10 +115394,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1289] = {
+		level = 2,
 		id = 1289,
 		need_exp = 5000,
 		skill_ID = 801990,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -115473,10 +115473,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1290] = {
+		level = 3,
 		id = 1290,
 		need_exp = 8000,
 		skill_ID = 801990,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -115552,10 +115552,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1291] = {
+		level = 4,
 		id = 1291,
 		need_exp = 12000,
 		skill_ID = 801990,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -115636,10 +115636,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1292] = {
+		level = 5,
 		id = 1292,
 		need_exp = 16000,
 		skill_ID = 801990,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -115725,10 +115725,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1293] = {
+		level = 6,
 		id = 1293,
 		need_exp = 20000,
 		skill_ID = 801990,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -115814,10 +115814,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1294] = {
+		level = 7,
 		id = 1294,
 		need_exp = 26000,
 		skill_ID = 801990,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -115908,10 +115908,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1295] = {
+		level = 8,
 		id = 1295,
 		need_exp = 38000,
 		skill_ID = 801990,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -116002,10 +116002,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1296] = {
+		level = 9,
 		id = 1296,
 		need_exp = 60000,
 		skill_ID = 801990,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -116096,10 +116096,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1297] = {
+		level = 1,
 		id = 1297,
 		need_exp = 4000,
 		skill_ID = 802010,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -116181,10 +116181,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1298] = {
+		level = 2,
 		id = 1298,
 		need_exp = 5000,
 		skill_ID = 802010,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -116260,10 +116260,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1299] = {
+		level = 3,
 		id = 1299,
 		need_exp = 8000,
 		skill_ID = 802010,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -116339,10 +116339,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1300] = {
+		level = 4,
 		id = 1300,
 		need_exp = 12000,
 		skill_ID = 802010,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -116423,10 +116423,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1301] = {
+		level = 5,
 		id = 1301,
 		need_exp = 16000,
 		skill_ID = 802010,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -116512,10 +116512,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1302] = {
+		level = 6,
 		id = 1302,
 		need_exp = 20000,
 		skill_ID = 802010,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -116601,10 +116601,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1303] = {
+		level = 7,
 		id = 1303,
 		need_exp = 26000,
 		skill_ID = 802010,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -116695,10 +116695,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1304] = {
+		level = 8,
 		id = 1304,
 		need_exp = 38000,
 		skill_ID = 802010,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -116789,10 +116789,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1305] = {
+		level = 9,
 		id = 1305,
 		need_exp = 60000,
 		skill_ID = 802010,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -116883,10 +116883,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1306] = {
+		level = 1,
 		id = 1306,
 		need_exp = 4000,
 		skill_ID = 802020,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -116968,10 +116968,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1307] = {
+		level = 2,
 		id = 1307,
 		need_exp = 5000,
 		skill_ID = 802020,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -117047,10 +117047,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1308] = {
+		level = 3,
 		id = 1308,
 		need_exp = 8000,
 		skill_ID = 802020,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -117126,10 +117126,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1309] = {
+		level = 4,
 		id = 1309,
 		need_exp = 12000,
 		skill_ID = 802020,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -117212,10 +117212,10 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_skilltask[1310] = {
+		level = 5,
 		id = 1310,
 		need_exp = 16000,
 		skill_ID = 802020,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -117301,10 +117301,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1311] = {
+		level = 6,
 		id = 1311,
 		need_exp = 20000,
 		skill_ID = 802020,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -117390,10 +117390,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1312] = {
+		level = 7,
 		id = 1312,
 		need_exp = 26000,
 		skill_ID = 802020,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -117484,10 +117484,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1313] = {
+		level = 8,
 		id = 1313,
 		need_exp = 38000,
 		skill_ID = 802020,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -117578,10 +117578,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1314] = {
+		level = 9,
 		id = 1314,
 		need_exp = 60000,
 		skill_ID = 802020,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -117672,10 +117672,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1315] = {
+		level = 1,
 		id = 1315,
 		need_exp = 4000,
 		skill_ID = 802030,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -117757,10 +117757,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1316] = {
+		level = 2,
 		id = 1316,
 		need_exp = 5000,
 		skill_ID = 802030,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -117836,10 +117836,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1317] = {
+		level = 3,
 		id = 1317,
 		need_exp = 8000,
 		skill_ID = 802030,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -117915,10 +117915,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1318] = {
+		level = 4,
 		id = 1318,
 		need_exp = 12000,
 		skill_ID = 802030,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -117999,10 +117999,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1319] = {
+		level = 5,
 		id = 1319,
 		need_exp = 16000,
 		skill_ID = 802030,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -118088,10 +118088,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1320] = {
+		level = 6,
 		id = 1320,
 		need_exp = 20000,
 		skill_ID = 802030,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -118177,10 +118177,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1321] = {
+		level = 7,
 		id = 1321,
 		need_exp = 26000,
 		skill_ID = 802030,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -118271,10 +118271,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1322] = {
+		level = 8,
 		id = 1322,
 		need_exp = 38000,
 		skill_ID = 802030,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -118365,10 +118365,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1323] = {
+		level = 9,
 		id = 1323,
 		need_exp = 60000,
 		skill_ID = 802030,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -118459,10 +118459,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1324] = {
+		level = 1,
 		id = 1324,
 		need_exp = 2000,
 		skill_ID = 802050,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -118544,10 +118544,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1325] = {
+		level = 2,
 		id = 1325,
 		need_exp = 2500,
 		skill_ID = 802050,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -118623,10 +118623,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1326] = {
+		level = 3,
 		id = 1326,
 		need_exp = 4000,
 		skill_ID = 802050,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -118702,10 +118702,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1327] = {
+		level = 4,
 		id = 1327,
 		need_exp = 6000,
 		skill_ID = 802050,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -118786,10 +118786,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1328] = {
+		level = 5,
 		id = 1328,
 		need_exp = 8000,
 		skill_ID = 802050,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -118875,10 +118875,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1329] = {
+		level = 6,
 		id = 1329,
 		need_exp = 10000,
 		skill_ID = 802050,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -118964,10 +118964,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1330] = {
+		level = 7,
 		id = 1330,
 		need_exp = 13000,
 		skill_ID = 802050,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -119058,10 +119058,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1331] = {
+		level = 8,
 		id = 1331,
 		need_exp = 19000,
 		skill_ID = 802050,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -119152,10 +119152,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1332] = {
+		level = 9,
 		id = 1332,
 		need_exp = 30000,
 		skill_ID = 802050,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -119246,10 +119246,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1333] = {
+		level = 1,
 		id = 1333,
 		need_exp = 2000,
 		skill_ID = 802060,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -119331,10 +119331,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1334] = {
+		level = 2,
 		id = 1334,
 		need_exp = 2500,
 		skill_ID = 802060,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -119410,10 +119410,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1335] = {
+		level = 3,
 		id = 1335,
 		need_exp = 4000,
 		skill_ID = 802060,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -119489,10 +119489,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1336] = {
+		level = 4,
 		id = 1336,
 		need_exp = 6000,
 		skill_ID = 802060,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -119573,10 +119573,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1337] = {
+		level = 5,
 		id = 1337,
 		need_exp = 8000,
 		skill_ID = 802060,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -119662,10 +119662,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1338] = {
+		level = 6,
 		id = 1338,
 		need_exp = 10000,
 		skill_ID = 802060,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -119751,10 +119751,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1339] = {
+		level = 7,
 		id = 1339,
 		need_exp = 13000,
 		skill_ID = 802060,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -119845,10 +119845,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1340] = {
+		level = 8,
 		id = 1340,
 		need_exp = 19000,
 		skill_ID = 802060,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -119939,10 +119939,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1341] = {
+		level = 9,
 		id = 1341,
 		need_exp = 30000,
 		skill_ID = 802060,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -120033,10 +120033,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1342] = {
+		level = 1,
 		id = 1342,
 		need_exp = 4000,
 		skill_ID = 802080,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -120118,10 +120118,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1343] = {
+		level = 2,
 		id = 1343,
 		need_exp = 5000,
 		skill_ID = 802080,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -120197,10 +120197,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1344] = {
+		level = 3,
 		id = 1344,
 		need_exp = 8000,
 		skill_ID = 802080,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -120276,10 +120276,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1345] = {
+		level = 4,
 		id = 1345,
 		need_exp = 12000,
 		skill_ID = 802080,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -120360,10 +120360,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1346] = {
+		level = 5,
 		id = 1346,
 		need_exp = 16000,
 		skill_ID = 802080,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -120449,10 +120449,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1347] = {
+		level = 6,
 		id = 1347,
 		need_exp = 20000,
 		skill_ID = 802080,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -120538,10 +120538,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1348] = {
+		level = 7,
 		id = 1348,
 		need_exp = 26000,
 		skill_ID = 802080,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -120632,10 +120632,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1349] = {
+		level = 8,
 		id = 1349,
 		need_exp = 38000,
 		skill_ID = 802080,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -120726,10 +120726,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1350] = {
+		level = 9,
 		id = 1350,
 		need_exp = 60000,
 		skill_ID = 802080,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -120820,10 +120820,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1351] = {
+		level = 1,
 		id = 1351,
 		need_exp = 4000,
 		skill_ID = 802090,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -120905,10 +120905,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1352] = {
+		level = 2,
 		id = 1352,
 		need_exp = 5000,
 		skill_ID = 802090,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -120984,10 +120984,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1353] = {
+		level = 3,
 		id = 1353,
 		need_exp = 8000,
 		skill_ID = 802090,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -121063,10 +121063,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1354] = {
+		level = 4,
 		id = 1354,
 		need_exp = 12000,
 		skill_ID = 802090,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -121147,10 +121147,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1355] = {
+		level = 5,
 		id = 1355,
 		need_exp = 16000,
 		skill_ID = 802090,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -121236,10 +121236,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1356] = {
+		level = 6,
 		id = 1356,
 		need_exp = 20000,
 		skill_ID = 802090,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -121325,10 +121325,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1357] = {
+		level = 7,
 		id = 1357,
 		need_exp = 26000,
 		skill_ID = 802090,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -121419,10 +121419,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1358] = {
+		level = 8,
 		id = 1358,
 		need_exp = 38000,
 		skill_ID = 802090,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -121513,10 +121513,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1359] = {
+		level = 9,
 		id = 1359,
 		need_exp = 60000,
 		skill_ID = 802090,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -121607,10 +121607,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1360] = {
+		level = 1,
 		id = 1360,
 		need_exp = 4000,
 		skill_ID = 802110,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -121692,10 +121692,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1361] = {
+		level = 2,
 		id = 1361,
 		need_exp = 5000,
 		skill_ID = 802110,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -121771,10 +121771,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1362] = {
+		level = 3,
 		id = 1362,
 		need_exp = 8000,
 		skill_ID = 802110,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -121850,10 +121850,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1363] = {
+		level = 4,
 		id = 1363,
 		need_exp = 12000,
 		skill_ID = 802110,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -121934,10 +121934,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1364] = {
+		level = 5,
 		id = 1364,
 		need_exp = 16000,
 		skill_ID = 802110,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -122023,10 +122023,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1365] = {
+		level = 6,
 		id = 1365,
 		need_exp = 20000,
 		skill_ID = 802110,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -122112,10 +122112,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1366] = {
+		level = 7,
 		id = 1366,
 		need_exp = 26000,
 		skill_ID = 802110,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -122206,10 +122206,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1367] = {
+		level = 8,
 		id = 1367,
 		need_exp = 38000,
 		skill_ID = 802110,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -122300,10 +122300,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1368] = {
+		level = 9,
 		id = 1368,
 		need_exp = 60000,
 		skill_ID = 802110,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -122394,10 +122394,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1369] = {
+		level = 1,
 		id = 1369,
 		need_exp = 4000,
 		skill_ID = 802120,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -122479,10 +122479,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1370] = {
+		level = 2,
 		id = 1370,
 		need_exp = 5000,
 		skill_ID = 802120,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -122558,10 +122558,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1371] = {
+		level = 3,
 		id = 1371,
 		need_exp = 8000,
 		skill_ID = 802120,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -122637,10 +122637,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1372] = {
+		level = 4,
 		id = 1372,
 		need_exp = 12000,
 		skill_ID = 802120,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -122721,10 +122721,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1373] = {
+		level = 5,
 		id = 1373,
 		need_exp = 16000,
 		skill_ID = 802120,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -122810,10 +122810,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1374] = {
+		level = 6,
 		id = 1374,
 		need_exp = 20000,
 		skill_ID = 802120,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -122899,10 +122899,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1375] = {
+		level = 7,
 		id = 1375,
 		need_exp = 26000,
 		skill_ID = 802120,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -122993,10 +122993,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1376] = {
+		level = 8,
 		id = 1376,
 		need_exp = 38000,
 		skill_ID = 802120,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -123087,10 +123087,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1377] = {
+		level = 9,
 		id = 1377,
 		need_exp = 60000,
 		skill_ID = 802120,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -123181,10 +123181,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1378] = {
+		level = 1,
 		id = 1378,
 		need_exp = 4000,
 		skill_ID = 802130,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -123266,10 +123266,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1379] = {
+		level = 2,
 		id = 1379,
 		need_exp = 5000,
 		skill_ID = 802130,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -123345,10 +123345,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1380] = {
+		level = 3,
 		id = 1380,
 		need_exp = 8000,
 		skill_ID = 802130,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -123424,10 +123424,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1381] = {
+		level = 4,
 		id = 1381,
 		need_exp = 12000,
 		skill_ID = 802130,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -123508,10 +123508,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1382] = {
+		level = 5,
 		id = 1382,
 		need_exp = 16000,
 		skill_ID = 802130,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -123597,10 +123597,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1383] = {
+		level = 6,
 		id = 1383,
 		need_exp = 20000,
 		skill_ID = 802130,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -123686,10 +123686,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1384] = {
+		level = 7,
 		id = 1384,
 		need_exp = 26000,
 		skill_ID = 802130,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -123780,10 +123780,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1385] = {
+		level = 8,
 		id = 1385,
 		need_exp = 38000,
 		skill_ID = 802130,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -123874,10 +123874,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1386] = {
+		level = 9,
 		id = 1386,
 		need_exp = 60000,
 		skill_ID = 802130,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -123968,10 +123968,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1387] = {
+		level = 1,
 		id = 1387,
 		need_exp = 2000,
 		skill_ID = 802150,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -124053,10 +124053,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1388] = {
+		level = 2,
 		id = 1388,
 		need_exp = 2500,
 		skill_ID = 802150,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -124132,10 +124132,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1389] = {
+		level = 3,
 		id = 1389,
 		need_exp = 4000,
 		skill_ID = 802150,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -124211,10 +124211,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1390] = {
+		level = 4,
 		id = 1390,
 		need_exp = 6000,
 		skill_ID = 802150,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -124295,10 +124295,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1391] = {
+		level = 5,
 		id = 1391,
 		need_exp = 8000,
 		skill_ID = 802150,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -124384,10 +124384,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1392] = {
+		level = 6,
 		id = 1392,
 		need_exp = 10000,
 		skill_ID = 802150,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -124473,10 +124473,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1393] = {
+		level = 7,
 		id = 1393,
 		need_exp = 13000,
 		skill_ID = 802150,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -124567,10 +124567,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1394] = {
+		level = 8,
 		id = 1394,
 		need_exp = 19000,
 		skill_ID = 802150,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -124661,10 +124661,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1395] = {
+		level = 9,
 		id = 1395,
 		need_exp = 30000,
 		skill_ID = 802150,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -124755,10 +124755,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1396] = {
+		level = 1,
 		id = 1396,
 		need_exp = 2000,
 		skill_ID = 802160,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -124840,10 +124840,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1397] = {
+		level = 2,
 		id = 1397,
 		need_exp = 2500,
 		skill_ID = 802160,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -124919,10 +124919,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1398] = {
+		level = 3,
 		id = 1398,
 		need_exp = 4000,
 		skill_ID = 802160,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -124998,10 +124998,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1399] = {
+		level = 4,
 		id = 1399,
 		need_exp = 6000,
 		skill_ID = 802160,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -125082,10 +125082,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1400] = {
+		level = 5,
 		id = 1400,
 		need_exp = 8000,
 		skill_ID = 802160,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -125171,10 +125171,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1401] = {
+		level = 6,
 		id = 1401,
 		need_exp = 10000,
 		skill_ID = 802160,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -125260,10 +125260,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1402] = {
+		level = 7,
 		id = 1402,
 		need_exp = 13000,
 		skill_ID = 802160,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -125354,10 +125354,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1403] = {
+		level = 8,
 		id = 1403,
 		need_exp = 19000,
 		skill_ID = 802160,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -125448,10 +125448,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1404] = {
+		level = 9,
 		id = 1404,
 		need_exp = 30000,
 		skill_ID = 802160,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -125542,10 +125542,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1405] = {
+		level = 1,
 		id = 1405,
 		need_exp = 2000,
 		skill_ID = 802180,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -125627,10 +125627,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1406] = {
+		level = 2,
 		id = 1406,
 		need_exp = 2500,
 		skill_ID = 802180,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -125706,10 +125706,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1407] = {
+		level = 3,
 		id = 1407,
 		need_exp = 4000,
 		skill_ID = 802180,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -125785,10 +125785,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1408] = {
+		level = 4,
 		id = 1408,
 		need_exp = 6000,
 		skill_ID = 802180,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -125869,10 +125869,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1409] = {
+		level = 5,
 		id = 1409,
 		need_exp = 8000,
 		skill_ID = 802180,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -125960,10 +125960,10 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_skilltask[1410] = {
+		level = 6,
 		id = 1410,
 		need_exp = 10000,
 		skill_ID = 802180,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -126049,10 +126049,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1411] = {
+		level = 7,
 		id = 1411,
 		need_exp = 13000,
 		skill_ID = 802180,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -126143,10 +126143,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1412] = {
+		level = 8,
 		id = 1412,
 		need_exp = 19000,
 		skill_ID = 802180,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -126237,10 +126237,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1413] = {
+		level = 9,
 		id = 1413,
 		need_exp = 30000,
 		skill_ID = 802180,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -126331,10 +126331,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1414] = {
+		level = 1,
 		id = 1414,
 		need_exp = 2000,
 		skill_ID = 802190,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -126416,10 +126416,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1415] = {
+		level = 2,
 		id = 1415,
 		need_exp = 2500,
 		skill_ID = 802190,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -126495,10 +126495,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1416] = {
+		level = 3,
 		id = 1416,
 		need_exp = 4000,
 		skill_ID = 802190,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -126574,10 +126574,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1417] = {
+		level = 4,
 		id = 1417,
 		need_exp = 6000,
 		skill_ID = 802190,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -126658,10 +126658,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1418] = {
+		level = 5,
 		id = 1418,
 		need_exp = 8000,
 		skill_ID = 802190,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -126747,10 +126747,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1419] = {
+		level = 6,
 		id = 1419,
 		need_exp = 10000,
 		skill_ID = 802190,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -126836,10 +126836,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1420] = {
+		level = 7,
 		id = 1420,
 		need_exp = 13000,
 		skill_ID = 802190,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -126930,10 +126930,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1421] = {
+		level = 8,
 		id = 1421,
 		need_exp = 19000,
 		skill_ID = 802190,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -127024,10 +127024,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1422] = {
+		level = 9,
 		id = 1422,
 		need_exp = 30000,
 		skill_ID = 802190,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -127118,10 +127118,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1423] = {
+		level = 1,
 		id = 1423,
 		need_exp = 4000,
 		skill_ID = 802210,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -127203,10 +127203,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1424] = {
+		level = 2,
 		id = 1424,
 		need_exp = 5000,
 		skill_ID = 802210,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -127282,10 +127282,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1425] = {
+		level = 3,
 		id = 1425,
 		need_exp = 8000,
 		skill_ID = 802210,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -127361,10 +127361,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1426] = {
+		level = 4,
 		id = 1426,
 		need_exp = 12000,
 		skill_ID = 802210,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -127445,10 +127445,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1427] = {
+		level = 5,
 		id = 1427,
 		need_exp = 16000,
 		skill_ID = 802210,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -127534,10 +127534,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1428] = {
+		level = 6,
 		id = 1428,
 		need_exp = 20000,
 		skill_ID = 802210,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -127623,10 +127623,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1429] = {
+		level = 7,
 		id = 1429,
 		need_exp = 26000,
 		skill_ID = 802210,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -127717,10 +127717,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1430] = {
+		level = 8,
 		id = 1430,
 		need_exp = 38000,
 		skill_ID = 802210,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -127811,10 +127811,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1431] = {
+		level = 9,
 		id = 1431,
 		need_exp = 60000,
 		skill_ID = 802210,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -127905,10 +127905,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1432] = {
+		level = 1,
 		id = 1432,
 		need_exp = 4000,
 		skill_ID = 802220,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -127990,10 +127990,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1433] = {
+		level = 2,
 		id = 1433,
 		need_exp = 5000,
 		skill_ID = 802220,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -128069,10 +128069,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1434] = {
+		level = 3,
 		id = 1434,
 		need_exp = 8000,
 		skill_ID = 802220,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -128148,10 +128148,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1435] = {
+		level = 4,
 		id = 1435,
 		need_exp = 12000,
 		skill_ID = 802220,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -128232,10 +128232,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1436] = {
+		level = 5,
 		id = 1436,
 		need_exp = 16000,
 		skill_ID = 802220,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -128321,10 +128321,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1437] = {
+		level = 6,
 		id = 1437,
 		need_exp = 20000,
 		skill_ID = 802220,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -128410,10 +128410,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1438] = {
+		level = 7,
 		id = 1438,
 		need_exp = 26000,
 		skill_ID = 802220,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -128504,10 +128504,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1439] = {
+		level = 8,
 		id = 1439,
 		need_exp = 38000,
 		skill_ID = 802220,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -128598,10 +128598,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1440] = {
+		level = 9,
 		id = 1440,
 		need_exp = 60000,
 		skill_ID = 802220,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -128692,10 +128692,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1441] = {
+		level = 1,
 		id = 1441,
 		need_exp = 4000,
 		skill_ID = 802240,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -128777,10 +128777,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1442] = {
+		level = 2,
 		id = 1442,
 		need_exp = 5000,
 		skill_ID = 802240,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -128856,10 +128856,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1443] = {
+		level = 3,
 		id = 1443,
 		need_exp = 8000,
 		skill_ID = 802240,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -128935,10 +128935,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1444] = {
+		level = 4,
 		id = 1444,
 		need_exp = 12000,
 		skill_ID = 802240,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -129019,10 +129019,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1445] = {
+		level = 5,
 		id = 1445,
 		need_exp = 16000,
 		skill_ID = 802240,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -129108,10 +129108,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1446] = {
+		level = 6,
 		id = 1446,
 		need_exp = 20000,
 		skill_ID = 802240,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -129197,10 +129197,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1447] = {
+		level = 7,
 		id = 1447,
 		need_exp = 26000,
 		skill_ID = 802240,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -129291,10 +129291,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1448] = {
+		level = 8,
 		id = 1448,
 		need_exp = 38000,
 		skill_ID = 802240,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -129385,10 +129385,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1449] = {
+		level = 9,
 		id = 1449,
 		need_exp = 60000,
 		skill_ID = 802240,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -129479,10 +129479,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1450] = {
+		level = 1,
 		id = 1450,
 		need_exp = 4000,
 		skill_ID = 802250,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -129564,10 +129564,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1451] = {
+		level = 2,
 		id = 1451,
 		need_exp = 5000,
 		skill_ID = 802250,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -129643,10 +129643,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1452] = {
+		level = 3,
 		id = 1452,
 		need_exp = 8000,
 		skill_ID = 802250,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -129722,10 +129722,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1453] = {
+		level = 4,
 		id = 1453,
 		need_exp = 12000,
 		skill_ID = 802250,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -129806,10 +129806,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1454] = {
+		level = 5,
 		id = 1454,
 		need_exp = 16000,
 		skill_ID = 802250,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -129895,10 +129895,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1455] = {
+		level = 6,
 		id = 1455,
 		need_exp = 20000,
 		skill_ID = 802250,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -129984,10 +129984,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1456] = {
+		level = 7,
 		id = 1456,
 		need_exp = 26000,
 		skill_ID = 802250,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -130078,10 +130078,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1457] = {
+		level = 8,
 		id = 1457,
 		need_exp = 38000,
 		skill_ID = 802250,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -130172,10 +130172,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1458] = {
+		level = 9,
 		id = 1458,
 		need_exp = 60000,
 		skill_ID = 802250,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -130266,10 +130266,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1459] = {
+		level = 1,
 		id = 1459,
 		need_exp = 4000,
 		skill_ID = 802260,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -130351,10 +130351,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1460] = {
+		level = 2,
 		id = 1460,
 		need_exp = 5000,
 		skill_ID = 802260,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -130430,10 +130430,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1461] = {
+		level = 3,
 		id = 1461,
 		need_exp = 8000,
 		skill_ID = 802260,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -130509,10 +130509,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1462] = {
+		level = 4,
 		id = 1462,
 		need_exp = 12000,
 		skill_ID = 802260,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -130593,10 +130593,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1463] = {
+		level = 5,
 		id = 1463,
 		need_exp = 16000,
 		skill_ID = 802260,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -130682,10 +130682,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1464] = {
+		level = 6,
 		id = 1464,
 		need_exp = 20000,
 		skill_ID = 802260,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -130771,10 +130771,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1465] = {
+		level = 7,
 		id = 1465,
 		need_exp = 26000,
 		skill_ID = 802260,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -130865,10 +130865,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1466] = {
+		level = 8,
 		id = 1466,
 		need_exp = 38000,
 		skill_ID = 802260,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -130959,10 +130959,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1467] = {
+		level = 9,
 		id = 1467,
 		need_exp = 60000,
 		skill_ID = 802260,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -131053,10 +131053,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1468] = {
+		level = 1,
 		id = 1468,
 		need_exp = 2000,
 		skill_ID = 802280,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -131138,10 +131138,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1469] = {
+		level = 2,
 		id = 1469,
 		need_exp = 2500,
 		skill_ID = 802280,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -131217,10 +131217,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1470] = {
+		level = 3,
 		id = 1470,
 		need_exp = 4000,
 		skill_ID = 802280,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -131296,10 +131296,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1471] = {
+		level = 4,
 		id = 1471,
 		need_exp = 6000,
 		skill_ID = 802280,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -131380,10 +131380,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1472] = {
+		level = 5,
 		id = 1472,
 		need_exp = 8000,
 		skill_ID = 802280,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -131469,10 +131469,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1473] = {
+		level = 6,
 		id = 1473,
 		need_exp = 10000,
 		skill_ID = 802280,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -131558,10 +131558,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1474] = {
+		level = 7,
 		id = 1474,
 		need_exp = 13000,
 		skill_ID = 802280,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -131652,10 +131652,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1475] = {
+		level = 8,
 		id = 1475,
 		need_exp = 19000,
 		skill_ID = 802280,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -131746,10 +131746,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1476] = {
+		level = 9,
 		id = 1476,
 		need_exp = 30000,
 		skill_ID = 802280,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -131840,10 +131840,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1477] = {
+		level = 1,
 		id = 1477,
 		need_exp = 2000,
 		skill_ID = 802290,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -131925,10 +131925,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1478] = {
+		level = 2,
 		id = 1478,
 		need_exp = 2500,
 		skill_ID = 802290,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -132004,10 +132004,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1479] = {
+		level = 3,
 		id = 1479,
 		need_exp = 4000,
 		skill_ID = 802290,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -132083,10 +132083,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1480] = {
+		level = 4,
 		id = 1480,
 		need_exp = 6000,
 		skill_ID = 802290,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -132167,10 +132167,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1481] = {
+		level = 5,
 		id = 1481,
 		need_exp = 8000,
 		skill_ID = 802290,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -132256,10 +132256,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1482] = {
+		level = 6,
 		id = 1482,
 		need_exp = 10000,
 		skill_ID = 802290,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -132345,10 +132345,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1483] = {
+		level = 7,
 		id = 1483,
 		need_exp = 13000,
 		skill_ID = 802290,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -132439,10 +132439,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1484] = {
+		level = 8,
 		id = 1484,
 		need_exp = 19000,
 		skill_ID = 802290,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -132533,10 +132533,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1485] = {
+		level = 9,
 		id = 1485,
 		need_exp = 30000,
 		skill_ID = 802290,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -132627,10 +132627,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80231001] = {
+		level = 1,
 		id = 80231001,
 		need_exp = 4000,
 		skill_ID = 802310,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -132712,10 +132712,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[80231002] = {
+		level = 2,
 		id = 80231002,
 		need_exp = 5000,
 		skill_ID = 802310,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -132791,10 +132791,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80231003] = {
+		level = 3,
 		id = 80231003,
 		need_exp = 8000,
 		skill_ID = 802310,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -132870,10 +132870,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80231004] = {
+		level = 4,
 		id = 80231004,
 		need_exp = 12000,
 		skill_ID = 802310,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -132954,10 +132954,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80231005] = {
+		level = 5,
 		id = 80231005,
 		need_exp = 16000,
 		skill_ID = 802310,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -133043,10 +133043,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80231006] = {
+		level = 6,
 		id = 80231006,
 		need_exp = 20000,
 		skill_ID = 802310,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -133132,10 +133132,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80231007] = {
+		level = 7,
 		id = 80231007,
 		need_exp = 26000,
 		skill_ID = 802310,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -133226,10 +133226,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80231008] = {
+		level = 8,
 		id = 80231008,
 		need_exp = 38000,
 		skill_ID = 802310,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -133320,10 +133320,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80231009] = {
+		level = 9,
 		id = 80231009,
 		need_exp = 60000,
 		skill_ID = 802310,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -133414,10 +133414,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80232001] = {
+		level = 1,
 		id = 80232001,
 		need_exp = 4000,
 		skill_ID = 802320,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -133499,10 +133499,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[80232002] = {
+		level = 2,
 		id = 80232002,
 		need_exp = 5000,
 		skill_ID = 802320,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -133578,10 +133578,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80232003] = {
+		level = 3,
 		id = 80232003,
 		need_exp = 8000,
 		skill_ID = 802320,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -133657,10 +133657,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80232004] = {
+		level = 4,
 		id = 80232004,
 		need_exp = 12000,
 		skill_ID = 802320,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -133741,10 +133741,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80232005] = {
+		level = 5,
 		id = 80232005,
 		need_exp = 16000,
 		skill_ID = 802320,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -133830,10 +133830,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80232006] = {
+		level = 6,
 		id = 80232006,
 		need_exp = 20000,
 		skill_ID = 802320,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -133919,10 +133919,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80232007] = {
+		level = 7,
 		id = 80232007,
 		need_exp = 26000,
 		skill_ID = 802320,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -134013,10 +134013,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80232008] = {
+		level = 8,
 		id = 80232008,
 		need_exp = 38000,
 		skill_ID = 802320,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -134107,10 +134107,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80232009] = {
+		level = 9,
 		id = 80232009,
 		need_exp = 60000,
 		skill_ID = 802320,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -134201,10 +134201,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1486] = {
+		level = 1,
 		id = 1486,
 		need_exp = 4000,
 		skill_ID = 802370,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -134286,10 +134286,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1487] = {
+		level = 2,
 		id = 1487,
 		need_exp = 5000,
 		skill_ID = 802370,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -134365,10 +134365,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1488] = {
+		level = 3,
 		id = 1488,
 		need_exp = 8000,
 		skill_ID = 802370,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -134444,10 +134444,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1489] = {
+		level = 4,
 		id = 1489,
 		need_exp = 12000,
 		skill_ID = 802370,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -134528,10 +134528,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1490] = {
+		level = 5,
 		id = 1490,
 		need_exp = 16000,
 		skill_ID = 802370,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -134617,10 +134617,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1491] = {
+		level = 6,
 		id = 1491,
 		need_exp = 20000,
 		skill_ID = 802370,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -134708,10 +134708,10 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_skilltask[1492] = {
+		level = 7,
 		id = 1492,
 		need_exp = 26000,
 		skill_ID = 802370,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -134802,10 +134802,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1493] = {
+		level = 8,
 		id = 1493,
 		need_exp = 38000,
 		skill_ID = 802370,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -134896,10 +134896,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1494] = {
+		level = 9,
 		id = 1494,
 		need_exp = 60000,
 		skill_ID = 802370,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -134990,10 +134990,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1495] = {
+		level = 1,
 		id = 1495,
 		need_exp = 4000,
 		skill_ID = 802380,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -135075,10 +135075,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1496] = {
+		level = 2,
 		id = 1496,
 		need_exp = 5000,
 		skill_ID = 802380,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -135154,10 +135154,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1497] = {
+		level = 3,
 		id = 1497,
 		need_exp = 8000,
 		skill_ID = 802380,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -135233,10 +135233,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1498] = {
+		level = 4,
 		id = 1498,
 		need_exp = 12000,
 		skill_ID = 802380,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -135317,10 +135317,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1499] = {
+		level = 5,
 		id = 1499,
 		need_exp = 16000,
 		skill_ID = 802380,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -135406,10 +135406,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1500] = {
+		level = 6,
 		id = 1500,
 		need_exp = 20000,
 		skill_ID = 802380,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -135495,10 +135495,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1501] = {
+		level = 7,
 		id = 1501,
 		need_exp = 26000,
 		skill_ID = 802380,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -135589,10 +135589,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1502] = {
+		level = 8,
 		id = 1502,
 		need_exp = 38000,
 		skill_ID = 802380,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -135683,10 +135683,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1503] = {
+		level = 9,
 		id = 1503,
 		need_exp = 60000,
 		skill_ID = 802380,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -135777,10 +135777,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1504] = {
+		level = 1,
 		id = 1504,
 		need_exp = 4000,
 		skill_ID = 802390,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -135862,10 +135862,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[1505] = {
+		level = 2,
 		id = 1505,
 		need_exp = 5000,
 		skill_ID = 802390,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -135941,10 +135941,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1506] = {
+		level = 3,
 		id = 1506,
 		need_exp = 8000,
 		skill_ID = 802390,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -136020,10 +136020,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1507] = {
+		level = 4,
 		id = 1507,
 		need_exp = 12000,
 		skill_ID = 802390,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -136104,10 +136104,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1508] = {
+		level = 5,
 		id = 1508,
 		need_exp = 16000,
 		skill_ID = 802390,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -136193,10 +136193,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1509] = {
+		level = 6,
 		id = 1509,
 		need_exp = 20000,
 		skill_ID = 802390,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -136282,10 +136282,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1510] = {
+		level = 7,
 		id = 1510,
 		need_exp = 26000,
 		skill_ID = 802390,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -136376,10 +136376,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1511] = {
+		level = 8,
 		id = 1511,
 		need_exp = 38000,
 		skill_ID = 802390,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -136470,10 +136470,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[1512] = {
+		level = 9,
 		id = 1512,
 		need_exp = 60000,
 		skill_ID = 802390,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -136564,10 +136564,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80234001] = {
+		level = 1,
 		id = 80234001,
 		need_exp = 2000,
 		skill_ID = 802340,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -136649,10 +136649,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[80234002] = {
+		level = 2,
 		id = 80234002,
 		need_exp = 2500,
 		skill_ID = 802340,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -136728,10 +136728,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80234003] = {
+		level = 3,
 		id = 80234003,
 		need_exp = 4000,
 		skill_ID = 802340,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -136807,10 +136807,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80234004] = {
+		level = 4,
 		id = 80234004,
 		need_exp = 6000,
 		skill_ID = 802340,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -136891,10 +136891,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80234005] = {
+		level = 5,
 		id = 80234005,
 		need_exp = 8000,
 		skill_ID = 802340,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -136980,10 +136980,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80234006] = {
+		level = 6,
 		id = 80234006,
 		need_exp = 10000,
 		skill_ID = 802340,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -137069,10 +137069,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80234007] = {
+		level = 7,
 		id = 80234007,
 		need_exp = 13000,
 		skill_ID = 802340,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -137163,10 +137163,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80234008] = {
+		level = 8,
 		id = 80234008,
 		need_exp = 19000,
 		skill_ID = 802340,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -137257,10 +137257,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80234009] = {
+		level = 9,
 		id = 80234009,
 		need_exp = 30000,
 		skill_ID = 802340,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -137351,10 +137351,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235001] = {
+		level = 1,
 		id = 80235001,
 		need_exp = 2000,
 		skill_ID = 802350,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -137436,10 +137436,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[80235002] = {
+		level = 2,
 		id = 80235002,
 		need_exp = 2500,
 		skill_ID = 802350,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -137515,10 +137515,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235003] = {
+		level = 3,
 		id = 80235003,
 		need_exp = 4000,
 		skill_ID = 802350,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -137594,10 +137594,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235004] = {
+		level = 4,
 		id = 80235004,
 		need_exp = 6000,
 		skill_ID = 802350,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -137678,10 +137678,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235005] = {
+		level = 5,
 		id = 80235005,
 		need_exp = 8000,
 		skill_ID = 802350,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -137767,10 +137767,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235006] = {
+		level = 6,
 		id = 80235006,
 		need_exp = 10000,
 		skill_ID = 802350,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -137856,10 +137856,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235007] = {
+		level = 7,
 		id = 80235007,
 		need_exp = 13000,
 		skill_ID = 802350,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -137950,10 +137950,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235008] = {
+		level = 8,
 		id = 80235008,
 		need_exp = 19000,
 		skill_ID = 802350,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -138044,10 +138044,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235009] = {
+		level = 9,
 		id = 80235009,
 		need_exp = 30000,
 		skill_ID = 802350,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -138138,10 +138138,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235010] = {
+		level = 1,
 		id = 80235010,
 		need_exp = 2000,
 		skill_ID = 802410,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -138223,10 +138223,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[80235011] = {
+		level = 2,
 		id = 80235011,
 		need_exp = 2500,
 		skill_ID = 802410,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -138302,10 +138302,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235012] = {
+		level = 3,
 		id = 80235012,
 		need_exp = 4000,
 		skill_ID = 802410,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -138381,10 +138381,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235013] = {
+		level = 4,
 		id = 80235013,
 		need_exp = 6000,
 		skill_ID = 802410,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -138465,10 +138465,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235014] = {
+		level = 5,
 		id = 80235014,
 		need_exp = 8000,
 		skill_ID = 802410,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -138554,10 +138554,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235015] = {
+		level = 6,
 		id = 80235015,
 		need_exp = 10000,
 		skill_ID = 802410,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -138643,10 +138643,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235016] = {
+		level = 7,
 		id = 80235016,
 		need_exp = 13000,
 		skill_ID = 802410,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -138737,10 +138737,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235017] = {
+		level = 8,
 		id = 80235017,
 		need_exp = 19000,
 		skill_ID = 802410,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -138831,10 +138831,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235018] = {
+		level = 9,
 		id = 80235018,
 		need_exp = 30000,
 		skill_ID = 802410,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -138925,10 +138925,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235019] = {
+		level = 1,
 		id = 80235019,
 		need_exp = 2000,
 		skill_ID = 802420,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -139010,10 +139010,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[80235020] = {
+		level = 2,
 		id = 80235020,
 		need_exp = 2500,
 		skill_ID = 802420,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -139089,10 +139089,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235021] = {
+		level = 3,
 		id = 80235021,
 		need_exp = 4000,
 		skill_ID = 802420,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -139168,10 +139168,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235022] = {
+		level = 4,
 		id = 80235022,
 		need_exp = 6000,
 		skill_ID = 802420,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -139252,10 +139252,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235023] = {
+		level = 5,
 		id = 80235023,
 		need_exp = 8000,
 		skill_ID = 802420,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -139341,10 +139341,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235024] = {
+		level = 6,
 		id = 80235024,
 		need_exp = 10000,
 		skill_ID = 802420,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -139430,10 +139430,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235025] = {
+		level = 7,
 		id = 80235025,
 		need_exp = 13000,
 		skill_ID = 802420,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -139524,10 +139524,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235026] = {
+		level = 8,
 		id = 80235026,
 		need_exp = 19000,
 		skill_ID = 802420,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -139618,10 +139618,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80235027] = {
+		level = 9,
 		id = 80235027,
 		need_exp = 30000,
 		skill_ID = 802420,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -139712,10 +139712,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80244001] = {
+		level = 1,
 		id = 80244001,
 		need_exp = 4000,
 		skill_ID = 802440,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -139797,10 +139797,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[80244002] = {
+		level = 2,
 		id = 80244002,
 		need_exp = 5000,
 		skill_ID = 802440,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -139876,10 +139876,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80244003] = {
+		level = 3,
 		id = 80244003,
 		need_exp = 8000,
 		skill_ID = 802440,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -139955,10 +139955,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80244004] = {
+		level = 4,
 		id = 80244004,
 		need_exp = 12000,
 		skill_ID = 802440,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -140039,10 +140039,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80244005] = {
+		level = 5,
 		id = 80244005,
 		need_exp = 16000,
 		skill_ID = 802440,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -140128,10 +140128,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80244006] = {
+		level = 6,
 		id = 80244006,
 		need_exp = 20000,
 		skill_ID = 802440,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -140217,10 +140217,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80244007] = {
+		level = 7,
 		id = 80244007,
 		need_exp = 26000,
 		skill_ID = 802440,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -140311,10 +140311,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80244008] = {
+		level = 8,
 		id = 80244008,
 		need_exp = 38000,
 		skill_ID = 802440,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -140405,10 +140405,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80244009] = {
+		level = 9,
 		id = 80244009,
 		need_exp = 60000,
 		skill_ID = 802440,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -140499,10 +140499,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80245001] = {
+		level = 1,
 		id = 80245001,
 		need_exp = 4000,
 		skill_ID = 802450,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -140584,10 +140584,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[80245002] = {
+		level = 2,
 		id = 80245002,
 		need_exp = 5000,
 		skill_ID = 802450,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -140663,10 +140663,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80245003] = {
+		level = 3,
 		id = 80245003,
 		need_exp = 8000,
 		skill_ID = 802450,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -140742,10 +140742,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80245004] = {
+		level = 4,
 		id = 80245004,
 		need_exp = 12000,
 		skill_ID = 802450,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -140826,10 +140826,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80245005] = {
+		level = 5,
 		id = 80245005,
 		need_exp = 16000,
 		skill_ID = 802450,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -140915,10 +140915,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80245006] = {
+		level = 6,
 		id = 80245006,
 		need_exp = 20000,
 		skill_ID = 802450,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -141004,10 +141004,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80245007] = {
+		level = 7,
 		id = 80245007,
 		need_exp = 26000,
 		skill_ID = 802450,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -141098,10 +141098,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80245008] = {
+		level = 8,
 		id = 80245008,
 		need_exp = 38000,
 		skill_ID = 802450,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -141192,10 +141192,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80245009] = {
+		level = 9,
 		id = 80245009,
 		need_exp = 60000,
 		skill_ID = 802450,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,
@@ -141286,10 +141286,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80246001] = {
+		level = 1,
 		id = 80246001,
 		need_exp = 4000,
 		skill_ID = 802460,
-		level = 1,
 		skill_levelup_task = {
 			{
 				1,
@@ -141371,10 +141371,10 @@ end)()
 		}
 	}
 	pg.base.ship_meta_skilltask[80246002] = {
+		level = 2,
 		id = 80246002,
 		need_exp = 5000,
 		skill_ID = 802460,
-		level = 2,
 		skill_levelup_task = {
 			{
 				1,
@@ -141450,10 +141450,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80246003] = {
+		level = 3,
 		id = 80246003,
 		need_exp = 8000,
 		skill_ID = 802460,
-		level = 3,
 		skill_levelup_task = {
 			{
 				1,
@@ -141529,10 +141529,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80246004] = {
+		level = 4,
 		id = 80246004,
 		need_exp = 12000,
 		skill_ID = 802460,
-		level = 4,
 		skill_levelup_task = {
 			{
 				1,
@@ -141613,10 +141613,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80246005] = {
+		level = 5,
 		id = 80246005,
 		need_exp = 16000,
 		skill_ID = 802460,
-		level = 5,
 		skill_levelup_task = {
 			{
 				1,
@@ -141702,10 +141702,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80246006] = {
+		level = 6,
 		id = 80246006,
 		need_exp = 20000,
 		skill_ID = 802460,
-		level = 6,
 		skill_levelup_task = {
 			{
 				1,
@@ -141791,10 +141791,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80246007] = {
+		level = 7,
 		id = 80246007,
 		need_exp = 26000,
 		skill_ID = 802460,
-		level = 7,
 		skill_levelup_task = {
 			{
 				1,
@@ -141885,10 +141885,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80246008] = {
+		level = 8,
 		id = 80246008,
 		need_exp = 38000,
 		skill_ID = 802460,
-		level = 8,
 		skill_levelup_task = {
 			{
 				1,
@@ -141979,10 +141979,10 @@ end)()
 		skill_unlock = {}
 	}
 	pg.base.ship_meta_skilltask[80246009] = {
+		level = 9,
 		id = 80246009,
 		need_exp = 60000,
 		skill_ID = 802460,
-		level = 9,
 		skill_levelup_task = {
 			{
 				1,

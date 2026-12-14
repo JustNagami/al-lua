@@ -24,11 +24,11 @@ return {
 					},
 					phase = {
 						{
-							switchType = 1,
+							switchParam = 300,
 							switchTo = 1,
 							sickness = 0.1,
 							index = 0,
-							switchParam = 300,
+							switchType = 1,
 							setAI = 70266
 						}
 					}

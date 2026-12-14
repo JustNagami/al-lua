@@ -4,22 +4,22 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "......",
 			bgm = "story-richang-11",
+			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "......",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "It beggars belief. How can there not have been a single customer when today is Valentine's Day?",
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "I step out of the shop into the usually bustling shopping district, which is now unusually quiet.",
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "As I stand there, confused, a crowd appears across the street from me.",
@@ -128,10 +128,10 @@ return {
 			portrait = 601100,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "Attilio Regolo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Attilio Regolo",
+			hidePaintObj = true,
 			say = "Bunny, my trusted aide! Lead us to where the Commander is!",
 			typewriter = {
 				speed = 0.05,
@@ -142,10 +142,10 @@ return {
 			portrait = 808010,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "Surcouf",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Surcouf",
+			hidePaintObj = true,
 			say = "Oh, look! The Commander's right over there! Commandeeer! Hold on! People wanna give you their chocolates!",
 			typewriter = {
 				speed = 0.05,
@@ -169,10 +169,10 @@ return {
 			portrait = 207030,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "Illustrious",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Illustrious",
+			hidePaintObj = true,
 			say = "Happy Valentine's Day, my dear Commander! I'd like to present to you this box of my chocolate!",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			portrait = 901070,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "Mogador",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Mogador",
+			hidePaintObj = true,
 			say = "Commandeeer, I've got chocolate made just for you! Don't worry, I promise I didn't put anything weird in it♥",
 			typewriter = {
 				speed = 0.05,
@@ -197,10 +197,10 @@ return {
 			portrait = 403010,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "Admiral Hipper",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Admiral Hipper",
+			hidePaintObj = true,
 			say = "Hmph! That idiot wants someone's chocolate more than anyone else's, and it's mine!",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			portrait = 403030,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "Prinz Eugen",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Prinz Eugen",
+			hidePaintObj = true,
 			say = "My, how confident. Maybe you and I should see who's most worthy through a competition, hmm?",
 			typewriter = {
 				speed = 0.05,
@@ -222,8 +222,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "The pressure of the approaching crowd gets to me, so I try to rush back into the shop... only to find my escape route is blocked.",
@@ -233,12 +233,12 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, we made chocolates for you as well!",
 			typewriter = {
 				speed = 0.05,
@@ -246,8 +246,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "The cheers and shouts around me grow muffled, and I'm soon buried under a warm wave of chocolate...",
@@ -293,27 +293,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_171",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_171",
 			say = "In the end, I was given a small hill's worth of chocolate. As you might expect, eating it all proved quite the challenge.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -321,8 +321,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "You could certainly call it... a luxuriously sweet problem.",
@@ -332,8 +332,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "I want to repay them for all their kindness...",
@@ -343,8 +343,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "And to that end, I'll have to make some unforgettable Valentine's memories with them.",
@@ -354,11 +354,11 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
-			rectAlpha = 0,
 			blackBg = true,
+			mode = 1,
+			asideType = 4,
+			rectAlpha = 0,
 			rectMargin = {
 				100,
 				100,
@@ -378,8 +378,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

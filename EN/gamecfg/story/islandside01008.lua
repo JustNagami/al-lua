@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01008",
 	mode = 10,
+	id = "ISLANDSIDE01008",
 	map = {
 		{
 			100400,
@@ -19,8 +19,8 @@ return {
 	},
 	scripts = {
 		{
-			characterId = 0,
 			say = "(If we're talking fresh carrots, the farm should have heaps of them.)",
+			characterId = 0,
 			face2Face = {
 				{
 					0,
@@ -33,46 +33,46 @@ return {
 			}
 		},
 		{
+			animation = "talk",
 			say = "Commander? I just got back from the fields. Do you need any ingredients?",
 			characterId = 100400,
 			subName = "Manager of the Farm",
-			animation = "talk",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "I'm looking for some fresh carrots.",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Carrots, you say? Luckily, we just harvested a bunch today.",
 			subName = "Manager of the Farm",
 			characterId = 100400,
-			say = "Carrots, you say? Luckily, we just harvested a bunch today.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Here you go. Juicy and just pulled out of the ground.",
 			animation = "nod",
 			characterId = 100400,
 			subName = "Manager of the Farm",
-			say = "Here you go. Juicy and just pulled out of the ground.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Don't be modest. Take as many as you need!",
 			subName = "Manager of the Farm",
 			characterId = 100400,
-			say = "Don't be modest. Take as many as you need!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

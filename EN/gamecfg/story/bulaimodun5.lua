@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Consultation Corner's Day Off\n\n<size=45>5 Tell Me Your Troubles!</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
-			say = "After Baltimore left, Bremerton excused herself for a moment to change into the new pajamas I gave her.",
 			bgm = "story-richang-3",
+			say = "After Baltimore left, Bremerton excused herself for a moment to change into the new pajamas I gave her.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "While I wait for her, I happen to notice the consulting office sign on the floor.",
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "I pick up the sign.",
@@ -60,29 +60,29 @@ return {
 			}
 		},
 		{
-			actor = 103244,
-			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 103244,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Tadaaa! Sorry for the wait! But doesn't it look good on me?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -98,10 +98,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait, Commander? Why'd you put up that sign?",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ooh! You really sound like a counselor, Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Okay, I'll play along~",
 			typewriter = {
 				speed = 0.05,
@@ -174,10 +174,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Umm... Where do I begin?",
 			typewriter = {
 				speed = 0.05,
@@ -200,10 +200,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not really? It was easy stuff for me!",
 			typewriter = {
 				speed = 0.05,
@@ -214,10 +214,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But if I had to say, I guess it was pretty stressful...",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Like... Would I be able to solve people's problems? Would my advice really help them?",
 			typewriter = {
 				speed = 0.05,
@@ -254,10 +254,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah! I think everything turned out great!",
 			typewriter = {
 				speed = 0.05,
@@ -268,10 +268,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But... Now that I've relaxed after all that stress, it's gotten a little hard to focus...",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hm? How did you know about the tennis ball thing?",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh! I know! That's why you schemed to make me rest!",
 			typewriter = {
 				speed = 0.05,
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "I confirm her suspicions, and she flashes a bright smile.",
@@ -333,10 +333,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Roger that! To live up to you and Baltimore's wishes, I'm gonna rest and relax like never before~",
 			typewriter = {
 				speed = 0.05,
@@ -347,10 +347,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But fiiirst... Let's play a game, Commander!",
 			typewriter = {
 				speed = 0.05,

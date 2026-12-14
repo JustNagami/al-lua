@@ -24,8 +24,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.04
+				number = 0.04,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -59,8 +59,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.04
+					number = 0.04,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -95,8 +95,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.046
+					number = 0.046,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -131,8 +131,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.052
+					number = 0.052,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -167,8 +167,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.06
+					number = 0.06,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -203,8 +203,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.066
+					number = 0.066,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -239,8 +239,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.072
+					number = 0.072,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -275,8 +275,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.08
+					number = 0.08,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -311,8 +311,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.086
+					number = 0.086,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -347,8 +347,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.092
+					number = 0.092,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -383,8 +383,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.1
+					number = 0.1,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -400,14 +400,14 @@ return {
 			}
 		}
 	},
-	time = 10.1,
 	name = "",
 	init_effect = "",
-	color = "red",
+	id = 150592,
+	time = 10.1,
 	picture = "",
 	desc = "伤害提高",
 	stack = 1,
-	id = 150592,
+	color = "red",
 	icon = 150590,
 	last_effect = "gangyishawa_bodyguard"
 }

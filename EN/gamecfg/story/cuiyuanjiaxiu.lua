@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_520",
+			bgm = "theme-yixian-soft-loop",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "By a stroke of serendipity, I find myself stepping into a quiet place.",
-			bgm = "theme-yixian-soft-loop",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "The verdant bamboo forest sways gently as the wind passes through, echoing the melodies of nature.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "In the middle of that beautiful scenery that seemed like something right out of a painting, my eyes are drawn to a graceful figure in the corner of the garden.",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "That person's name is Chen Hai. She seems to be doing some needlework with a gentle expression on her face, and when she notices me, she slightly lifts her head.",
@@ -69,10 +69,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, good day, Commander.",
 			painting = {
 				alpha = 0.3,
@@ -87,10 +87,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I didn't expect to run into you here... Heehee. Could it be, that you came looking for me?",
 			painting = {
 				alpha = 0.3,
@@ -117,10 +117,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Perfectly serene, like a piece of heaven on earth, right?",
 			painting = {
 				alpha = 0.3,
@@ -147,10 +147,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Haha. I'm glad we're of one mind, Commander.",
 			painting = {
 				alpha = 0.3,
@@ -162,12 +162,12 @@ return {
 			}
 		},
 		{
-			actor = 506013,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 506013,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm also quite fond of this place. It puts my heart at ease, and helps me organize my thoughts–",
 			painting = {
 				alpha = 0.3,
@@ -194,10 +194,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Embroidering? Yes, but that is not solely an exercise in femininity.",
 			painting = {
 				alpha = 0.3,
@@ -212,10 +212,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Each move in a game of Go represents the player's thoughts and planning, while also ascertaining if there is resolution in their heart.",
 			painting = {
 				alpha = 0.3,
@@ -227,12 +227,12 @@ return {
 			}
 		},
 		{
-			actor = 506013,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 506013,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The same can be said for embroidery – each movement of the needle must weave through the gaps in the opus's frame, and one would do well to plan each move.",
 			painting = {
 				alpha = 0.3,
@@ -247,10 +247,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If Go emphasizes the big picture, then embroidery calls for rigorous attention to detail. In both cases, however, concentration, perseverance, and dedication are required.",
 			painting = {
 				alpha = 0.3,
@@ -265,10 +265,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "These two things seem as different as night and day, but they actually have quite a lot in common, right?",
 			painting = {
 				alpha = 0.3,
@@ -313,13 +313,13 @@ return {
 			}
 		},
 		{
-			actor = 506013,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 506013,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Though, if you're interested in learning embroidery, I don't mind showing you the ropes...",
 			painting = {
 				alpha = 0.3,
@@ -382,13 +382,13 @@ return {
 			}
 		},
 		{
-			actor = 506013,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 506013,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There's much I'd like to learn from you too still, so you're always welcome to come here and keep me company.",
 			painting = {
 				alpha = 0.3,
@@ -419,13 +419,13 @@ return {
 			}
 		},
 		{
-			actor = 506013,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 506013,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, you're curious about my little piece of embroidery here?",
 			painting = {
 				alpha = 0.3,
@@ -475,12 +475,12 @@ return {
 			}
 		},
 		{
-			actor = 506013,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 506013,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Since I'm sure you're interested in this piece in my hands right now...",
 			painting = {
 				alpha = 0.3,
@@ -495,10 +495,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I suppose you could call it a present I was making for you, Commander.",
 			painting = {
 				alpha = 0.3,
@@ -513,10 +513,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In the pursuit of more intricate designs and patterns, I've employed a special technique known as \"Three-Azures Embroidery\".",
 			painting = {
 				alpha = 0.3,
@@ -531,10 +531,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The style is clean and elegant, and uses soft tones... The very same technique can be seen on the clothes that I am wearing now.",
 			painting = {
 				alpha = 0.3,
@@ -549,10 +549,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Every stitch is careful and deliberate, filled with my intent to convey my feelings towards you.",
 			painting = {
 				alpha = 0.3,
@@ -564,12 +564,12 @@ return {
 			}
 		},
 		{
-			actor = 506013,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 506013,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Once I am done with this piece of work, I do hope that you will find it to your liking.",
 			painting = {
 				alpha = 0.3,
@@ -596,10 +596,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm glad to hear that... But right now, since we're already here together...",
 			painting = {
 				alpha = 0.3,
@@ -611,8 +611,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "Chen Hai suddenly sets down her handiwork on the stone table, and picks up the instrument lying right now to her.",
@@ -622,8 +622,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "Her long, slender fingers dance across the strings, the notes spreading forth like a gentle breeze across a placid lake.",
@@ -633,8 +633,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "Her music is graceful and melodious, yet still imbued with her unique poise and calmness. Slowly, gradually, it fills up this quiet world.",
@@ -647,10 +647,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you don't mind, why not stay here a bit longer?",
 			painting = {
 				alpha = 0.3,
@@ -662,12 +662,12 @@ return {
 			}
 		},
 		{
-			actor = 506013,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 506013,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There's plenty I'd still like to share with you... Whether it's my experiences learning embroidery, or my knowledge of Go.",
 			painting = {
 				alpha = 0.3,
@@ -682,10 +682,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Though, if you'd like to take a nap, I'll also be more than glad to keep you company, continuing to work on my embroidery until you wake up again.",
 			painting = {
 				alpha = 0.3,
@@ -700,10 +700,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whatever the case, I hope we can continue to cherish our wonderful time together.",
 			painting = {
 				alpha = 0.3,
@@ -715,8 +715,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "The girl's sweet giggles flow into my ears along with her music.",

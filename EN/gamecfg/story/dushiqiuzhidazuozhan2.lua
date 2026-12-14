@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,28 +15,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_529",
+			bgm = "story-dailyfuture-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Skyscrapers with reflective finishes pierced the clouds like a crystalline forest, while holographic billboards floated in midair, creating a kaleidoscope of color.",
-			bgm = "story-dailyfuture-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_529",
 			hidePaintObj = true,
 			say = "Holograms and giant screens filled the station, though they were invisible to the passersby rushing in and out at a dizzying pace.",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_529",
 			hidePaintObj = true,
 			say = "This city was in constant motion – a well-oiled machine.",
@@ -66,11 +66,11 @@ return {
 			}
 		},
 		{
-			actor = 301892,
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Real Estate Agent",
 			dir = 1,
+			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hi there! Are you Javelin? I'm Hatsuzuki – it's nice to finally put a face to the name. Happy to be of service to you today!",
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_529",
 			hidePaintObj = true,
 			say = "A girl radiating raw energy appeared before Javelin, halting her plans to look around the city.",
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 301892,
 			side = 2,
-			bgName = "star_level_bg_570",
 			factiontag = "Real Estate Agent",
 			dir = 1,
+			bgName = "star_level_bg_570",
+			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "This one is in a fantastic location! City hall is within walking distance, and you can see a beautiful flow of energy when you wake up in the morning!",
@@ -145,17 +145,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -176,11 +176,11 @@ return {
 			}
 		},
 		{
-			actor = 301892,
 			side = 2,
 			bgName = "star_level_bg_570",
 			factiontag = "Real Estate Agent",
 			dir = 1,
+			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "As for the price, it's...",
@@ -205,9 +205,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_109",
 			factiontag = "Real Estate Agent",
 			dir = 1,
+			bgName = "star_level_bg_109",
 			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -217,17 +217,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -278,9 +278,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_154",
 			factiontag = "Real Estate Agent",
 			dir = 1,
+			bgName = "star_level_bg_154",
 			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -290,17 +290,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -351,11 +351,11 @@ return {
 			}
 		},
 		{
-			actor = 301892,
 			side = 2,
 			bgName = "star_level_bg_154",
 			factiontag = "Real Estate Agent",
 			dir = 1,
+			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The rooftop is all yours! And look at that view! There's great airflow and natural light! Plus, you get a natural wake-up call from the breeze every morning!",
@@ -378,11 +378,11 @@ return {
 			}
 		},
 		{
-			actor = 301892,
 			side = 2,
 			bgName = "star_level_bg_154",
 			factiontag = "Real Estate Agent",
 			dir = 1,
+			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It means direct contact with nature~ Look on the bright side – you won't have to pay as much for AC during the summer!",
@@ -420,8 +420,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "As Javelin hesitated, Hatsuzuki seized the opportunity to deal the finishing blow.",
@@ -431,11 +431,11 @@ return {
 			}
 		},
 		{
-			actor = 301892,
 			side = 2,
 			bgName = "star_level_bg_154",
 			factiontag = "Real Estate Agent",
 			dir = 1,
+			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Besides, it's the top floor! You've got the penthouse suite, baby! Doesn't that sound fancy?",
@@ -486,11 +486,11 @@ return {
 			}
 		},
 		{
-			actor = 301892,
 			side = 2,
 			bgName = "star_level_bg_154",
 			factiontag = "Real Estate Agent",
 			dir = 1,
+			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sounds nice, doesn't it? Oh, wait a second. I just got a message...",

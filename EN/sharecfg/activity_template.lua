@@ -4876,41 +4876,41 @@ pg.base.activity_template = {}
 ;(function()
 	pg.base.activity_template[1] = {
 		mark = 20170614,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 1,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[2] = {
 		mark = 2016091500,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 2,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 1,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[3] = {
 		mark = 20170406,
-		title_res_tag = "7days_login",
 		time = "always",
 		type = 3,
 		login_pop = 99,
 		config_id = 1,
 		is_show = 1,
 		config_client = "",
+		title_res_tag = "7days_login",
 		id = 3,
 		page_core = "",
 		config_data = {},
@@ -4921,13 +4921,13 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4] = {
 		mark = 20170406,
-		title_res_tag = "level_award",
 		time = "always",
 		type = 4,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 1,
 		config_client = "",
+		title_res_tag = "level_award",
 		id = 4,
 		page_core = "",
 		config_data = {},
@@ -4938,34 +4938,34 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[5] = {
 		mark = 20170406,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 5,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[6] = {
 		mark = 20170601,
-		title_res_tag = "month_sign",
 		time = "always",
 		type = 6,
 		login_pop = 99,
 		config_id = 6,
 		is_show = 1,
 		config_client = "",
+		title_res_tag = "month_sign",
 		id = 6,
 		page_core = "",
 		config_data = {},
 		page_info = {
-			ui_name = "monthsignpage",
-			ui_name2 = "monthsignpage_special",
 			class_name = "MonthSignPage",
+			ui_name2 = "monthsignpage_special",
+			ui_name = "monthsignpage",
 			sub_ui = {
 				"MonthSignReSignUI"
 			}
@@ -4973,13 +4973,13 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[7] = {
 		mark = 2016091500,
-		title_res_tag = "",
 		page_info = "",
 		type = 7,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 7,
 		page_core = "",
 		config_data = {},
@@ -5015,13 +5015,13 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[9] = {
 		mark = 20170406,
-		title_res_tag = "charge_award",
 		time = "always",
 		type = 9,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
 		config_client = "",
+		title_res_tag = "charge_award",
 		id = 9,
 		page_core = "",
 		config_data = {},
@@ -5032,14 +5032,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[21] = {
 		mark = 20170726,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5001,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 21,
 		page_core = "",
 		config_data = {
@@ -5061,8 +5061,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[40] = {
 		mark = 20251009,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 0,
 		login_pop = 0,
 		config_id = 0,
@@ -5075,84 +5075,84 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[920] = {
 		mark = 20210318,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 920,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 920,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[4008] = {
 		mark = 20210610,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 4008,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4008,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[4100] = {
 		mark = 20210909,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 4100,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4100,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[4180] = {
 		mark = 20211209,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 4180,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4180,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[4282] = {
 		mark = 20220310,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 4282,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4282,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[4724] = {
 		mark = 20230309,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4724,
 		page_core = "",
 		config_data = {
@@ -5161,8 +5161,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4877] = {
 		mark = 20230525,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 1,
@@ -5198,8 +5198,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4885] = {
 		mark = 20230601,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -5219,12 +5219,12 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4887] = {
 		mark = 20230831,
-		title_res_tag = "card_puzzle",
 		type = 102,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
 		config_client = "",
+		title_res_tag = "card_puzzle",
 		id = 4887,
 		page_core = "",
 		config_data = {
@@ -5276,12 +5276,12 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4888] = {
 		mark = 20230608,
-		title_res_tag = "dunhuang",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 43,
+		title_res_tag = "dunhuang",
 		id = 4888,
 		page_core = "",
 		config_data = {
@@ -5330,14 +5330,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4889] = {
 		mark = 20230608,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 21,
 		login_pop = 0,
 		config_id = 99913,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4889,
 		page_core = "",
 		config_data = {
@@ -5357,8 +5357,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4890] = {
 		mark = 20230615,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 43,
 		login_pop = 0,
 		config_id = 0,
@@ -5402,14 +5402,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4891] = {
 		mark = 20230615,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4891,
 		page_core = "",
 		config_data = {
@@ -5435,14 +5435,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4892] = {
 		mark = 20230615,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4892,
 		page_core = "",
 		config_data = {
@@ -5455,27 +5455,27 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4893] = {
 		mark = 20230621,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4893,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[4894] = {
 		mark = 20230621,
-		title_res_tag = "2022days_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 42,
 		is_show = 20,
 		config_client = "",
+		title_res_tag = "2022days_login",
 		id = 4894,
 		page_core = "",
 		config_data = {},
@@ -5486,14 +5486,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4895] = {
 		mark = 20230621,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4895,
 		page_core = "",
 		config_data = {
@@ -5507,8 +5507,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4896] = {
 		mark = 20230621,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 356,
@@ -5521,14 +5521,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4897] = {
 		mark = 20230621,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4897,
 		page_core = "",
 		config_data = {
@@ -5556,12 +5556,12 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4898] = {
 		mark = 20230621,
-		title_res_tag = "NewMeixiV4_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "NewMeixiV4_main",
 		id = 4898,
 		page_core = "",
 		config_data = {
@@ -5582,8 +5582,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4899] = {
 		mark = 20230621,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -5607,14 +5607,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4900] = {
 		mark = 20230621,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4900,
 		page_core = "",
 		config_data = {
@@ -5626,13 +5626,13 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4901] = {
 		mark = 20230621,
-		title_res_tag = "NewMeixiV4_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 4901,
 		is_show = 49,
 		config_client = "",
+		title_res_tag = "NewMeixiV4_pt",
 		id = 4901,
 		page_core = "",
 		config_data = {},
@@ -5643,8 +5643,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4902] = {
 		mark = 20230621,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -5661,12 +5661,12 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4903] = {
 		mark = 20230621,
-		title_res_tag = "NewMeixiV4_frame",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 48,
+		title_res_tag = "NewMeixiV4_frame",
 		id = 4903,
 		page_core = "",
 		config_data = {},
@@ -5704,12 +5704,12 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4904] = {
 		mark = 20230621,
-		title_res_tag = "NewMeixiV4_skirmish",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 47,
+		title_res_tag = "NewMeixiV4_skirmish",
 		id = 4904,
 		page_core = "",
 		config_data = {
@@ -5762,14 +5762,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4905] = {
 		mark = 20230621,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4905,
 		page_core = "",
 		config_data = {
@@ -5778,8 +5778,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4906] = {
 		mark = 20230621,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -5831,13 +5831,13 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4907] = {
 		mark = 20230621,
-		title_res_tag = "YidaliV2_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 43,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 4907,
 		page_core = "",
 		config_data = {},
@@ -5848,42 +5848,42 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4908] = {
 		mark = 20230621,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 12,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4908,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[4910] = {
 		mark = 20230621,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 4893,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4910,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[4914] = {
 		mark = 20230629,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4914,
 		page_core = "",
 		config_data = {
@@ -5895,8 +5895,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4915] = {
 		mark = 20230629,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 52,
 		login_pop = 0,
 		config_id = 11,
@@ -5934,28 +5934,28 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4916] = {
 		mark = 20230629,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 4916,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4916,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[4917] = {
 		mark = 20230629,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4917,
 		page_core = "",
 		config_data = {
@@ -5970,26 +5970,26 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4918] = {
 		mark = 20230629,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4918,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[4919] = {
 		mark = 20230629,
-		title_res_tag = "SkinGuide3",
 		time = "stop",
 		type = 86,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 55,
+		title_res_tag = "SkinGuide3",
 		id = 4919,
 		page_core = "",
 		config_data = {
@@ -6017,14 +6017,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4920] = {
 		mark = 20230629,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4920,
 		page_core = "",
 		config_data = {
@@ -6033,14 +6033,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4921] = {
 		mark = 20230629,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4921,
 		page_core = "",
 		config_data = {
@@ -6051,8 +6051,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4922] = {
 		mark = 20230629,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 46,
 		login_pop = 0,
 		config_id = 2018,
@@ -6065,14 +6065,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4925] = {
 		mark = 20230720,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4925,
 		page_core = "",
 		config_data = {
@@ -6111,14 +6111,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4926] = {
 		mark = 20230720,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4926,
 		page_core = "",
 		config_data = {
@@ -6132,8 +6132,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4927] = {
 		mark = 20230720,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 359,
@@ -6146,8 +6146,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4928] = {
 		mark = 20230720,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 46,
@@ -6186,14 +6186,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4929] = {
 		mark = 20230720,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4929,
 		page_core = "",
 		config_data = {
@@ -6205,8 +6205,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4930] = {
 		mark = 20230720,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -6260,8 +6260,8 @@ pg.base.activity_template = {}
 				0.89,
 				1
 			},
-			painting = "qianlai_pt",
 			pt_id = 359,
+			painting = "qianlai_pt",
 			bgm = "ssss-az-story",
 			outline = {
 				0,
@@ -6273,14 +6273,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4931] = {
 		mark = 20230720,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4931,
 		page_core = "",
 		config_data = {
@@ -6289,12 +6289,12 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4932] = {
 		mark = 20230720,
-		title_res_tag = "SSSS_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 40,
+		title_res_tag = "SSSS_main",
 		id = 4932,
 		page_core = "",
 		config_data = {
@@ -6320,27 +6320,27 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4933] = {
 		mark = 20230720,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 51,
 		login_pop = 0,
 		config_id = 5,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4933,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[4934] = {
 		mark = 20230720,
-		title_res_tag = "SSSS_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 4934,
 		is_show = 38,
 		config_client = "",
+		title_res_tag = "SSSS_pt",
 		id = 4934,
 		page_core = "",
 		config_data = {},
@@ -6351,8 +6351,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4935] = {
 		mark = 20230720,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 21,
 		login_pop = 0,
 		config_id = 0,
@@ -6393,12 +6393,12 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4937] = {
 		mark = 20230720,
-		title_res_tag = "SSSS_collect",
 		time = "stop",
 		type = 103,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 39,
+		title_res_tag = "SSSS_collect",
 		id = 4937,
 		page_core = "",
 		config_data = {},
@@ -6449,8 +6449,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4938] = {
 		mark = 20230720,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
@@ -6488,8 +6488,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4939] = {
 		mark = 20230720,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 5,
@@ -6523,8 +6523,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4940] = {
 		mark = 20230803,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -6543,12 +6543,12 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4941] = {
 		mark = 20230803,
-		title_res_tag = "Marseillaise_sp",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 4941,
 		is_show = 41,
+		title_res_tag = "Marseillaise_sp",
 		id = 4941,
 		page_core = "",
 		config_data = {},
@@ -6563,8 +6563,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4942] = {
 		mark = 20230803,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 361,
@@ -6577,14 +6577,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4943] = {
 		mark = 20230803,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4943,
 		page_core = "",
 		config_data = {
@@ -6598,8 +6598,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4946] = {
 		mark = 20230803,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -6623,13 +6623,13 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4947] = {
 		mark = 20230803,
-		title_res_tag = "yamaijia_fuke",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 37,
 		config_client = "",
+		title_res_tag = "yamaijia_fuke",
 		id = 4947,
 		page_core = "",
 		config_data = {
@@ -6662,13 +6662,13 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4948] = {
 		mark = 20230810,
-		title_res_tag = "sading_frame",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 11,
 		is_show = 43,
 		config_client = "",
+		title_res_tag = "sading_frame",
 		id = 4948,
 		page_core = "",
 		config_data = {},
@@ -6679,13 +6679,13 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4949] = {
 		mark = 20230810,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 25,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 4949,
 		page_core = "",
 		config_data = {},
@@ -6719,12 +6719,12 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4950] = {
 		mark = 20230810,
-		title_res_tag = "Georgia_catchup",
 		time = "stop",
 		type = 69,
 		login_pop = 0,
 		config_id = 22,
 		is_show = 40,
+		title_res_tag = "Georgia_catchup",
 		id = 4950,
 		page_core = "",
 		config_data = {},
@@ -6738,12 +6738,12 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4951] = {
 		mark = 20230810,
-		title_res_tag = "expo_ticket",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 42,
+		title_res_tag = "expo_ticket",
 		id = 4951,
 		page_core = "",
 		config_data = {
@@ -6808,14 +6808,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4953] = {
 		mark = 20230817,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4953,
 		page_core = "",
 		config_data = {
@@ -6842,26 +6842,26 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4954] = {
 		mark = 20230817,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4954,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[4955] = {
 		mark = 20230817,
-		title_res_tag = "clemenceau_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 4955,
 		is_show = 49,
+		title_res_tag = "clemenceau_pt",
 		id = 4955,
 		page_core = "",
 		config_data = {},
@@ -6875,8 +6875,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4956] = {
 		mark = 20230817,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -6920,21 +6920,21 @@ pg.base.activity_template = {}
 				1,
 				1
 			},
+			pt_id = 365,
 			use_secretary = false,
-			painting = "banerwei_pt",
-			pt_id = 365
+			painting = "banerwei_pt"
 		}
 	}
 	pg.base.activity_template[4957] = {
 		mark = 20230817,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4957,
 		page_core = "",
 		config_data = {
@@ -6948,8 +6948,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4958] = {
 		mark = 20230817,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 365,
@@ -6962,14 +6962,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4959] = {
 		mark = 20230817,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4959,
 		page_core = "",
 		config_data = {
@@ -6978,13 +6978,13 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4960] = {
 		mark = 20230817,
-		title_res_tag = "jifu_skin",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 48,
 		config_client = "",
+		title_res_tag = "jifu_skin",
 		id = 4960,
 		page_core = "",
 		config_data = {
@@ -7024,8 +7024,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4961] = {
 		mark = 20230817,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 47,
@@ -7051,12 +7051,12 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4962] = {
 		mark = 20230817,
-		title_res_tag = "SkinGuide4",
 		time = "stop",
 		type = 86,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 47,
+		title_res_tag = "SkinGuide4",
 		id = 4962,
 		page_core = "",
 		config_data = {
@@ -7084,8 +7084,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4963] = {
 		mark = 20230817,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 104,
 		login_pop = 0,
 		config_id = 0,
@@ -7167,28 +7167,28 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4964] = {
 		mark = 20230817,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 4964,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4964,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[4965] = {
 		mark = 20230817,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4965,
 		page_core = "",
 		config_data = {
@@ -7214,26 +7214,26 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4966] = {
 		mark = 20230817,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 41,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4966,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[4967] = {
 		mark = 20230817,
-		title_res_tag = "clemenceau_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "clemenceau_main",
 		id = 4967,
 		page_core = "",
 		config_data = {
@@ -7254,8 +7254,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4968] = {
 		mark = 20230817,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -7279,14 +7279,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4969] = {
 		mark = 20230817,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4969,
 		page_core = "",
 		config_data = {
@@ -7298,14 +7298,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4970] = {
 		mark = 20230817,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4970,
 		page_core = "",
 		config_data = {
@@ -7319,12 +7319,12 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4971] = {
 		mark = 20230831,
-		title_res_tag = "bulvxieersp_skin",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 37,
 		config_client = "",
+		title_res_tag = "bulvxieersp_skin",
 		id = 4971,
 		page_core = "",
 		config_data = {
@@ -7391,14 +7391,14 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4972] = {
 		mark = 20230907,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4972,
 		page_core = "",
 		config_data = {
@@ -7411,13 +7411,13 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4973] = {
 		mark = 20230907,
-		title_res_tag = "activity",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 12,
 		is_show = 40,
 		config_client = "",
+		title_res_tag = "activity",
 		id = 4973,
 		page_core = "",
 		config_data = {},
@@ -7428,12 +7428,12 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4974] = {
 		mark = 20230907,
-		title_res_tag = "yueyeweiyang",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 39,
+		title_res_tag = "yueyeweiyang",
 		id = 4974,
 		page_core = "",
 		config_data = {
@@ -7498,12 +7498,12 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4975] = {
 		mark = 20230907,
-		title_res_tag = "Georgia_catchup",
 		time = "stop",
 		type = 69,
 		login_pop = 0,
 		config_id = 23,
 		is_show = 38,
+		title_res_tag = "Georgia_catchup",
 		id = 4975,
 		page_core = "",
 		config_data = {},
@@ -7517,26 +7517,26 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4976] = {
 		mark = 20230907,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 26,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4976,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[4978] = {
 		mark = 20230914,
-		title_res_tag = "yunxian_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 4978,
 		is_show = 49,
+		title_res_tag = "yunxian_pt",
 		id = 4978,
 		page_core = "",
 		config_data = {},
@@ -7550,8 +7550,8 @@ pg.base.activity_template = {}
 	}
 	pg.base.activity_template[4979] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -7595,22 +7595,22 @@ pg.base.activity_template = {}
 				1,
 				1
 			},
+			pt_id = 368,
 			use_secretary = false,
-			painting = "chuyue_pt",
-			pt_id = 368
+			painting = "chuyue_pt"
 		}
 	}
 end)()
 ;(function()
 	pg.base.activity_template[4980] = {
 		mark = 20230914,
-		title_res_tag = "japan_sixth_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 47,
 		is_show = 22,
 		config_client = "",
+		title_res_tag = "japan_sixth_login",
 		id = 4980,
 		page_core = "",
 		config_data = {},
@@ -7621,14 +7621,14 @@ end)()
 	}
 	pg.base.activity_template[4981] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 91,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4981,
 		page_core = "",
 		config_data = {
@@ -7647,8 +7647,8 @@ end)()
 	}
 	pg.base.activity_template[4982] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -7924,14 +7924,14 @@ end)()
 	}
 	pg.base.activity_template[4983] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 4983,
 		page_core = "",
 		config_data = {
@@ -7952,12 +7952,12 @@ end)()
 	}
 	pg.base.activity_template[4990] = {
 		mark = 20230914,
-		title_res_tag = "zhaodaizhuang",
 		time = "stop",
 		type = 105,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 27,
+		title_res_tag = "zhaodaizhuang",
 		id = 4990,
 		page_core = "",
 		config_data = {
@@ -8022,8 +8022,8 @@ end)()
 		},
 		config_client = {
 			scene = "SIXTH_ANNIVERSARY_JP",
-			lihoushanstory = "DUJIACUNSHENMISHIJIANDIAOCHA2",
 			biaohoushanstory = "DUJIACUNSHENMISHIJIANDIAOCHA1",
+			lihoushanstory = "DUJIACUNSHENMISHIJIANDIAOCHA2",
 			ships = {
 				"jianye_4",
 				"bailong_3",
@@ -8052,8 +8052,8 @@ end)()
 	}
 	pg.base.activity_template[4991] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 48,
@@ -8066,12 +8066,12 @@ end)()
 	}
 	pg.base.activity_template[5001] = {
 		mark = 20230914,
-		title_res_tag = "yunxian_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "yunxian_main",
 		id = 5001,
 		page_core = "",
 		config_data = {
@@ -8092,8 +8092,8 @@ end)()
 	}
 	pg.base.activity_template[5002] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -8117,14 +8117,14 @@ end)()
 	}
 	pg.base.activity_template[5003] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5003,
 		page_core = "",
 		config_data = {
@@ -8154,14 +8154,14 @@ end)()
 	}
 	pg.base.activity_template[5004] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5004,
 		page_core = "",
 		config_data = {
@@ -8173,8 +8173,8 @@ end)()
 	}
 	pg.base.activity_template[5005] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
@@ -8189,14 +8189,14 @@ end)()
 	}
 	pg.base.activity_template[5006] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5006,
 		page_core = "",
 		config_data = {
@@ -8210,8 +8210,8 @@ end)()
 	}
 	pg.base.activity_template[5007] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 368,
@@ -8224,14 +8224,14 @@ end)()
 	}
 	pg.base.activity_template[5008] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5008,
 		page_core = "",
 		config_data = {
@@ -8240,12 +8240,12 @@ end)()
 	}
 	pg.base.activity_template[5009] = {
 		mark = 20230914,
-		title_res_tag = "skin_magazine1",
 		time = "stop",
 		type = 86,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 48,
+		title_res_tag = "skin_magazine1",
 		id = 5009,
 		page_core = "",
 		config_data = {
@@ -8278,14 +8278,14 @@ end)()
 	}
 	pg.base.activity_template[5010] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 55,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5010,
 		page_core = "",
 		config_data = {
@@ -8296,28 +8296,28 @@ end)()
 	}
 	pg.base.activity_template[5012] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 30,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5012,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5013] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5013,
 		page_core = "",
 		config_data = {
@@ -8332,26 +8332,26 @@ end)()
 	}
 	pg.base.activity_template[5014] = {
 		mark = 20230914,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 5005,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5014,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5015] = {
 		mark = 20230921,
-		title_res_tag = "skin_magazine2",
 		time = "stop",
 		type = 86,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 48,
+		title_res_tag = "skin_magazine2",
 		id = 5015,
 		page_core = "",
 		config_data = {
@@ -8379,14 +8379,14 @@ end)()
 	}
 	pg.base.activity_template[5016] = {
 		mark = 20230921,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5016,
 		page_core = "",
 		config_data = {
@@ -8395,13 +8395,13 @@ end)()
 	}
 	pg.base.activity_template[5017] = {
 		mark = 20230921,
-		title_res_tag = "Javelin_dressSkin",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 48,
 		config_client = "",
+		title_res_tag = "Javelin_dressSkin",
 		id = 5017,
 		page_core = "",
 		config_data = {
@@ -8441,14 +8441,14 @@ end)()
 	}
 	pg.base.activity_template[5018] = {
 		mark = 20230921,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5018,
 		page_core = "",
 		config_data = {
@@ -8462,12 +8462,12 @@ end)()
 	}
 	pg.base.activity_template[5019] = {
 		mark = 20230928,
-		title_res_tag = "skin_magazine3",
 		time = "stop",
 		type = 86,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 48,
+		title_res_tag = "skin_magazine3",
 		id = 5019,
 		page_core = "",
 		config_data = {
@@ -8503,12 +8503,12 @@ end)()
 	}
 	pg.base.activity_template[5020] = {
 		mark = 20230928,
-		id = 5020,
-		title_res_tag = "racing",
 		type = 57,
 		login_pop = 0,
 		config_id = 49,
 		is_show = 48,
+		title_res_tag = "racing",
+		id = 5020,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -8548,13 +8548,13 @@ end)()
 	}
 	pg.base.activity_template[5021] = {
 		mark = 20230928,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5021,
 		page_core = "",
 		config_data = {
@@ -8591,13 +8591,13 @@ end)()
 	}
 	pg.base.activity_template[5022] = {
 		mark = 20231012,
-		title_res_tag = "neihuada_skin",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 29,
 		config_client = "",
+		title_res_tag = "neihuada_skin",
 		id = 5022,
 		page_core = "",
 		config_data = {
@@ -8637,12 +8637,12 @@ end)()
 	}
 	pg.base.activity_template[5023] = {
 		mark = 20231019,
-		id = 5023,
-		title_res_tag = "pirate",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 48,
+		title_res_tag = "pirate",
+		id = 5023,
 		page_core = "",
 		config_data = {
 			{
@@ -8743,12 +8743,12 @@ end)()
 	}
 	pg.base.activity_template[5047] = {
 		mark = 20231026,
-		title_res_tag = "",
 		page_info = "",
 		type = 57,
 		login_pop = 0,
 		config_id = 50,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5047,
 		page_core = "",
 		config_data = {},
@@ -8792,14 +8792,14 @@ end)()
 	}
 	pg.base.activity_template[5048] = {
 		mark = 20231026,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5048,
 		page_core = "",
 		config_data = {
@@ -8814,8 +8814,8 @@ end)()
 	}
 	pg.base.activity_template[5049] = {
 		mark = 20231026,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -8862,21 +8862,21 @@ end)()
 				1,
 				1
 			},
+			pt_id = 376,
 			use_secretary = false,
 			painting = "jinluhao_pt",
-			pt_id = 376,
 			bgm = "theme-SeaAndSun-image"
 		}
 	}
 	pg.base.activity_template[5050] = {
 		mark = 20231026,
-		title_res_tag = "pirate_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5050,
 		is_show = 36,
 		config_client = "",
+		title_res_tag = "pirate_pt",
 		id = 5050,
 		page_core = "",
 		config_data = {},
@@ -8887,12 +8887,12 @@ end)()
 	}
 	pg.base.activity_template[5051] = {
 		mark = 20231026,
-		id = 5051,
-		title_res_tag = "pirate_main",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "pirate_main",
+		id = 5051,
 		page_core = "",
 		config_data = {
 			1760001,
@@ -8941,13 +8941,13 @@ end)()
 	}
 	pg.base.activity_template[5052] = {
 		mark = 20231026,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5052,
 		page_core = "",
 		config_data = {
@@ -8983,12 +8983,12 @@ end)()
 	}
 	pg.base.activity_template[5053] = {
 		mark = 20231026,
-		id = 5053,
-		title_res_tag = "castle",
 		type = 74,
 		login_pop = 0,
 		config_id = 5053,
 		is_show = 37,
+		title_res_tag = "castle",
+		id = 5053,
 		page_core = "",
 		config_data = {
 			{
@@ -9050,13 +9050,13 @@ end)()
 	}
 	pg.base.activity_template[5054] = {
 		mark = 20231026,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5054,
 		page_core = "",
 		config_data = {
@@ -9099,12 +9099,12 @@ end)()
 	}
 	pg.base.activity_template[5055] = {
 		mark = 20231026,
-		title_res_tag = "",
 		page_info = "",
 		type = 106,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5055,
 		page_core = "",
 		config_data = {
@@ -9318,13 +9318,13 @@ end)()
 	}
 	pg.base.activity_template[5056] = {
 		mark = 20231026,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5056,
 		page_core = "",
 		config_data = {
@@ -9363,13 +9363,13 @@ end)()
 	}
 	pg.base.activity_template[5057] = {
 		mark = 20231026,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5057,
 		page_core = "",
 		config_data = {
@@ -9425,8 +9425,8 @@ end)()
 	}
 	pg.base.activity_template[5058] = {
 		mark = 20231026,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 376,
@@ -9439,13 +9439,13 @@ end)()
 	}
 	pg.base.activity_template[5059] = {
 		mark = 20231026,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5059,
 		page_core = "",
 		config_data = {},
@@ -9479,14 +9479,14 @@ end)()
 	}
 	pg.base.activity_template[5060] = {
 		mark = 20231026,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5060,
 		page_core = "",
 		config_data = {
@@ -9500,13 +9500,13 @@ end)()
 	}
 	pg.base.activity_template[5061] = {
 		mark = 20231026,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5061,
 		page_core = "",
 		config_data = {
@@ -9548,14 +9548,14 @@ end)()
 	}
 	pg.base.activity_template[5062] = {
 		mark = 20231109,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5062,
 		page_core = "",
 		config_data = {
@@ -9564,13 +9564,13 @@ end)()
 	}
 	pg.base.activity_template[5063] = {
 		mark = 20231109,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 14,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5063,
 		page_core = "",
 		config_data = {},
@@ -9604,13 +9604,13 @@ end)()
 	}
 	pg.base.activity_template[5064] = {
 		mark = 20231109,
-		title_res_tag = "DaofengV2_frame",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 13,
 		is_show = 37,
 		config_client = "",
+		title_res_tag = "DaofengV2_frame",
 		id = 5064,
 		page_core = "",
 		config_data = {},
@@ -9621,12 +9621,12 @@ end)()
 	}
 	pg.base.activity_template[5065] = {
 		mark = 20231109,
-		title_res_tag = "",
 		page_info = "",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5065,
 		page_core = "",
 		config_data = {
@@ -9665,12 +9665,12 @@ end)()
 	}
 	pg.base.activity_template[5066] = {
 		mark = 20231109,
-		title_res_tag = "YidaliV2_login",
 		type = 3,
 		login_pop = 0,
 		config_id = 48,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 5066,
 		page_core = "",
 		config_data = {},
@@ -9708,13 +9708,13 @@ end)()
 	}
 	pg.base.activity_template[5067] = {
 		mark = 20231109,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5067,
 		page_core = "",
 		config_data = {},
@@ -9748,26 +9748,26 @@ end)()
 	}
 	pg.base.activity_template[5068] = {
 		mark = 20231109,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 5067,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5068,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5069] = {
 		mark = 20231109,
-		id = 5069,
-		title_res_tag = "daofeng_main",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 40,
+		title_res_tag = "daofeng_main",
+		id = 5069,
 		page_core = "",
 		config_data = {
 			1560001,
@@ -9814,12 +9814,12 @@ end)()
 	}
 	pg.base.activity_template[5070] = {
 		mark = 20231109,
-		title_res_tag = "",
 		page_info = "",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5070,
 		page_core = "",
 		config_data = {
@@ -9865,13 +9865,13 @@ end)()
 	}
 	pg.base.activity_template[5071] = {
 		mark = 20231109,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5071,
 		page_core = "",
 		config_data = {
@@ -9925,7 +9925,6 @@ end)()
 	}
 	pg.base.activity_template[5072] = {
 		mark = 20231109,
-		title_res_tag = "",
 		page_info = "",
 		type = 16,
 		login_pop = 0,
@@ -9933,6 +9932,7 @@ end)()
 		is_show = 0,
 		config_data = "100",
 		config_client = "",
+		title_res_tag = "",
 		id = 5072,
 		page_core = "",
 		time = {
@@ -9965,13 +9965,13 @@ end)()
 	}
 	pg.base.activity_template[5073] = {
 		mark = 20231109,
-		title_res_tag = "daofeng_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5073,
 		is_show = 38,
 		config_client = "",
+		title_res_tag = "daofeng_pt",
 		id = 5073,
 		page_core = "",
 		config_data = {},
@@ -9982,14 +9982,14 @@ end)()
 	}
 	pg.base.activity_template[5074] = {
 		mark = 20231109,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5074,
 		page_core = "",
 		config_data = {
@@ -10001,8 +10001,8 @@ end)()
 	}
 	pg.base.activity_template[5075] = {
 		mark = 20231109,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -10042,20 +10042,20 @@ end)()
 				1,
 				1
 			},
-			painting = "zhumo_pt",
 			pt_id = 378,
+			painting = "zhumo_pt",
 			bgm = "map-longgong"
 		}
 	}
 	pg.base.activity_template[5077] = {
 		mark = 20231109,
-		title_res_tag = "",
 		page_info = "",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5077,
 		page_core = "",
 		config_data = {
@@ -10096,12 +10096,12 @@ end)()
 	}
 	pg.base.activity_template[5078] = {
 		mark = 20231116,
-		id = 5078,
-		title_res_tag = "collection_event_pt",
 		type = 11,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 30,
+		title_res_tag = "collection_event_pt",
+		id = 5078,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -10141,12 +10141,12 @@ end)()
 	}
 	pg.base.activity_template[5079] = {
 		mark = 20231116,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5079,
 		page_core = "",
 		config_data = {
@@ -10198,9 +10198,9 @@ end)()
 				0.925,
 				1
 			},
+			painting = "mengfeisi_pt",
 			pt_id = 379,
 			use_secretary = false,
-			painting = "mengfeisi_pt",
 			event_shop = true,
 			outline = {
 				0,
@@ -10212,13 +10212,13 @@ end)()
 	}
 	pg.base.activity_template[5080] = {
 		mark = 20231214,
-		title_res_tag = "",
 		page_info = "",
 		type = 68,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5080,
 		page_core = "",
 		config_data = {},
@@ -10252,12 +10252,12 @@ end)()
 	}
 	pg.base.activity_template[5081] = {
 		mark = 20231214,
-		title_res_tag = "blackfriday",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5081,
 		is_show = 41,
+		title_res_tag = "blackfriday",
 		id = 5081,
 		page_core = "",
 		config_data = {
@@ -10624,12 +10624,12 @@ end)()
 	}
 	pg.base.activity_template[5082] = {
 		mark = 20231214,
-		title_res_tag = "",
 		page_info = "",
 		type = 109,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5082,
 		page_core = "",
 		config_data = {
@@ -10672,8 +10672,8 @@ end)()
 	}
 	pg.base.activity_template[5090] = {
 		mark = 20231123,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 380,
@@ -10686,14 +10686,14 @@ end)()
 	}
 	pg.base.activity_template[5091] = {
 		mark = 20231123,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5091,
 		page_core = "",
 		config_data = {
@@ -10707,14 +10707,14 @@ end)()
 	}
 	pg.base.activity_template[5092] = {
 		mark = 20231123,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5092,
 		page_core = "",
 		config_data = {
@@ -10727,14 +10727,14 @@ end)()
 	}
 	pg.base.activity_template[5093] = {
 		mark = 20231123,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 21,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5093,
 		page_core = "",
 		config_data = {
@@ -10749,8 +10749,8 @@ end)()
 	}
 	pg.base.activity_template[5094] = {
 		mark = 20231123,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -10956,8 +10956,8 @@ end)()
 	}
 	pg.base.activity_template[5095] = {
 		mark = 20231123,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
@@ -11000,13 +11000,13 @@ end)()
 	}
 	pg.base.activity_template[5096] = {
 		mark = 20231123,
-		title_res_tag = "senrankagura_task",
 		time = "stop",
 		type = 61,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 47,
 		config_client = "",
+		title_res_tag = "senrankagura_task",
 		id = 5096,
 		page_core = "",
 		config_data = {},
@@ -11017,8 +11017,8 @@ end)()
 	}
 	pg.base.activity_template[5097] = {
 		mark = 20231123,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -11064,8 +11064,8 @@ end)()
 				1,
 				1
 			},
-			painting = "banjiu_pt",
 			pt_id = 380,
+			painting = "banjiu_pt",
 			bgm = "sk-az-pv1",
 			enter = {
 				{
@@ -11105,13 +11105,13 @@ end)()
 	}
 	pg.base.activity_template[5098] = {
 		mark = 20231123,
-		title_res_tag = "senrankagura_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5098,
 		is_show = 48,
 		config_client = "",
+		title_res_tag = "senrankagura_pt",
 		id = 5098,
 		page_core = "",
 		config_data = {},
@@ -11122,8 +11122,8 @@ end)()
 	}
 	pg.base.activity_template[5099] = {
 		mark = 20231123,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 107,
 		login_pop = 0,
 		config_id = 1,
@@ -11177,14 +11177,14 @@ end)()
 	}
 	pg.base.activity_template[5100] = {
 		mark = 20231123,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5100,
 		page_core = "",
 		config_data = {
@@ -11196,12 +11196,12 @@ end)()
 	}
 	pg.base.activity_template[5101] = {
 		mark = 20231123,
-		title_res_tag = "senrankagura_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "senrankagura_main",
 		id = 5101,
 		page_core = "",
 		config_data = {
@@ -11228,14 +11228,14 @@ end)()
 	}
 	pg.base.activity_template[5102] = {
 		mark = 20231123,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5102,
 		page_core = "",
 		config_data = {
@@ -11250,8 +11250,8 @@ end)()
 	}
 	pg.base.activity_template[5103] = {
 		mark = 20231123,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
@@ -11283,13 +11283,13 @@ end)()
 	}
 	pg.base.activity_template[5104] = {
 		mark = 20231214,
-		title_res_tag = "activity",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 14,
 		is_show = 39,
 		config_client = "",
+		title_res_tag = "activity",
 		id = 5104,
 		page_core = "",
 		config_data = {},
@@ -11300,12 +11300,12 @@ end)()
 	}
 	pg.base.activity_template[5105] = {
 		mark = 20231214,
-		title_res_tag = "qingkongzhixia",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 38,
+		title_res_tag = "qingkongzhixia",
 		id = 5105,
 		page_core = "",
 		config_data = {
@@ -11370,12 +11370,12 @@ end)()
 	}
 	pg.base.activity_template[5106] = {
 		mark = 20231214,
-		title_res_tag = "Georgia_catchup",
 		time = "stop",
 		type = 69,
 		login_pop = 0,
 		config_id = 24,
 		is_show = 37,
+		title_res_tag = "Georgia_catchup",
 		id = 5106,
 		page_core = "",
 		config_data = {},
@@ -11389,13 +11389,13 @@ end)()
 	}
 	pg.base.activity_template[5107] = {
 		mark = 20231214,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 27,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5107,
 		page_core = "",
 		config_data = {},
@@ -11429,13 +11429,13 @@ end)()
 	}
 	pg.base.activity_template[5108] = {
 		mark = 20231214,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5108,
 		page_core = "",
 		config_data = {
@@ -11475,12 +11475,12 @@ end)()
 	}
 	pg.base.activity_template[5131] = {
 		mark = 20231221,
-		id = 5131,
-		title_res_tag = "xinghaizhuguang_main",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "xinghaizhuguang_main",
+		id = 5131,
 		page_core = "",
 		config_data = {
 			1780001,
@@ -11527,12 +11527,12 @@ end)()
 	}
 	pg.base.activity_template[5132] = {
 		mark = 20231221,
-		title_res_tag = "",
 		page_info = "",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5132,
 		page_core = "",
 		config_data = {
@@ -11578,13 +11578,13 @@ end)()
 	}
 	pg.base.activity_template[5133] = {
 		mark = 20231221,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5133,
 		page_core = "",
 		config_data = {
@@ -11641,13 +11641,13 @@ end)()
 	}
 	pg.base.activity_template[5134] = {
 		mark = 20231221,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5134,
 		page_core = "",
 		config_data = {
@@ -11686,14 +11686,14 @@ end)()
 	}
 	pg.base.activity_template[5135] = {
 		mark = 20231221,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5135,
 		page_core = "",
 		config_data = {
@@ -11707,7 +11707,6 @@ end)()
 	}
 	pg.base.activity_template[5136] = {
 		mark = 20231221,
-		title_res_tag = "",
 		page_info = "",
 		type = 16,
 		login_pop = 0,
@@ -11715,6 +11714,7 @@ end)()
 		is_show = 0,
 		config_data = "100",
 		config_client = "",
+		title_res_tag = "",
 		id = 5136,
 		page_core = "",
 		time = {
@@ -11747,13 +11747,13 @@ end)()
 	}
 	pg.base.activity_template[5137] = {
 		mark = 20231221,
-		title_res_tag = "xinghaizhuguang_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5137,
 		is_show = 49,
 		config_client = "",
+		title_res_tag = "xinghaizhuguang_pt",
 		id = 5137,
 		page_core = "",
 		config_data = {},
@@ -11764,12 +11764,12 @@ end)()
 	}
 	pg.base.activity_template[5138] = {
 		mark = 20231221,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5138,
 		page_core = "",
 		config_data = {
@@ -11844,9 +11844,9 @@ end)()
 				1,
 				1
 			},
+			pt_id = 384,
 			use_secretary = false,
 			painting = "lafeiii_pt",
-			pt_id = 384,
 			category = {
 				{
 					"activity_shop_template_extratext",
@@ -11898,12 +11898,12 @@ end)()
 	}
 	pg.base.activity_template[5140] = {
 		mark = 20231221,
-		title_res_tag = "VampireSkin",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 47,
 		config_client = "",
+		title_res_tag = "VampireSkin",
 		id = 5140,
 		page_core = "",
 		config_data = {
@@ -11970,13 +11970,13 @@ end)()
 	}
 	pg.base.activity_template[5141] = {
 		mark = 20231221,
-		title_res_tag = "",
 		page_info = "",
 		type = 57,
 		login_pop = 0,
 		config_id = 51,
 		is_show = 0,
 		config_data = "0",
+		title_res_tag = "",
 		id = 5141,
 		page_core = "",
 		time = {
@@ -12024,12 +12024,12 @@ end)()
 	}
 	pg.base.activity_template[5142] = {
 		mark = 20231221,
-		id = 5142,
-		title_res_tag = "hsxuyuan",
 		type = 63,
 		login_pop = 0,
 		config_id = 5,
 		is_show = 46,
+		title_res_tag = "hsxuyuan",
+		id = 5142,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -12077,12 +12077,12 @@ end)()
 	}
 	pg.base.activity_template[5143] = {
 		mark = 20231221,
-		id = 5143,
-		title_res_tag = "SkinGuide5",
 		type = 86,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 48,
+		title_res_tag = "SkinGuide5",
+		id = 5143,
 		page_core = "",
 		config_data = {
 			19614,
@@ -12140,13 +12140,13 @@ end)()
 	}
 	pg.base.activity_template[5144] = {
 		mark = 20231221,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5144,
 		page_core = "",
 		config_data = {
@@ -12195,13 +12195,13 @@ end)()
 	}
 	pg.base.activity_template[5145] = {
 		mark = 20231221,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5145,
 		page_core = "",
 		config_data = {
@@ -12237,13 +12237,13 @@ end)()
 	}
 	pg.base.activity_template[5146] = {
 		mark = 20231221,
-		title_res_tag = "",
 		page_info = "",
 		type = 110,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5146,
 		page_core = "",
 		config_data = {},
@@ -12277,13 +12277,13 @@ end)()
 	}
 	pg.base.activity_template[5147] = {
 		mark = 20231221,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5147,
 		page_core = "",
 		config_data = {
@@ -12323,13 +12323,13 @@ end)()
 	}
 	pg.base.activity_template[5148] = {
 		mark = 20231221,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5148,
 		page_core = "",
 		config_data = {},
@@ -12363,14 +12363,14 @@ end)()
 	}
 	pg.base.activity_template[5149] = {
 		mark = 20231221,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 5148,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5149,
 		page_core = "",
 		config_data = {}
@@ -12379,12 +12379,12 @@ end)()
 ;(function()
 	pg.base.activity_template[5150] = {
 		mark = 20231228,
-		id = 5150,
-		title_res_tag = "skin_magazine4",
 		type = 86,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 48,
+		title_res_tag = "skin_magazine4",
+		id = 5150,
 		page_core = "",
 		config_data = {
 			19661,
@@ -12438,13 +12438,13 @@ end)()
 	}
 	pg.base.activity_template[5151] = {
 		mark = 20231228,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5151,
 		page_core = "",
 		config_data = {
@@ -12480,12 +12480,12 @@ end)()
 	}
 	pg.base.activity_template[5152] = {
 		mark = 20240104,
-		title_res_tag = "NewYear24_login",
 		type = 3,
 		login_pop = 0,
 		config_id = 50,
 		is_show = 30,
 		config_client = "",
+		title_res_tag = "NewYear24_login",
 		id = 5152,
 		page_core = "",
 		config_data = {},
@@ -12523,13 +12523,13 @@ end)()
 	}
 	pg.base.activity_template[5153] = {
 		mark = 20240104,
-		title_res_tag = "",
 		page_info = "",
 		type = 30,
 		login_pop = 0,
 		config_id = 81,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5153,
 		page_core = "",
 		config_data = {},
@@ -12563,12 +12563,12 @@ end)()
 	}
 	pg.base.activity_template[5154] = {
 		mark = 20240104,
-		title_res_tag = "beachgamepage",
 		type = 57,
 		login_pop = 0,
 		config_id = 37,
 		is_show = 30,
 		config_client = "",
+		title_res_tag = "beachgamepage",
 		id = 5154,
 		page_core = "",
 		config_data = {},
@@ -12606,13 +12606,13 @@ end)()
 	}
 	pg.base.activity_template[5160] = {
 		mark = 20240111,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5160,
 		page_core = "",
 		config_data = {
@@ -12648,13 +12648,13 @@ end)()
 	}
 	pg.base.activity_template[5161] = {
 		mark = 20240111,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 15,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5161,
 		page_core = "",
 		config_data = {},
@@ -12688,12 +12688,12 @@ end)()
 	}
 	pg.base.activity_template[5162] = {
 		mark = 20240111,
-		title_res_tag = "dexiV3_frame",
 		type = 87,
 		login_pop = 0,
 		config_id = 15,
 		is_show = 37,
 		config_client = "",
+		title_res_tag = "dexiV3_frame",
 		id = 5162,
 		page_core = "",
 		config_data = {},
@@ -12731,12 +12731,12 @@ end)()
 	}
 	pg.base.activity_template[5163] = {
 		mark = 20240111,
-		title_res_tag = "",
 		page_info = "",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5163,
 		page_core = "",
 		config_data = {
@@ -12775,12 +12775,12 @@ end)()
 	}
 	pg.base.activity_template[5164] = {
 		mark = 20240111,
-		title_res_tag = "YidaliV2_login",
 		type = 3,
 		login_pop = 0,
 		config_id = 51,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 5164,
 		page_core = "",
 		config_data = {},
@@ -12818,13 +12818,13 @@ end)()
 	}
 	pg.base.activity_template[5165] = {
 		mark = 20240111,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5165,
 		page_core = "",
 		config_data = {},
@@ -12858,13 +12858,13 @@ end)()
 	}
 	pg.base.activity_template[5166] = {
 		mark = 20240111,
-		title_res_tag = "",
 		page_info = "",
 		type = 10,
 		login_pop = 0,
 		config_id = 5165,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5166,
 		page_core = "",
 		config_data = {},
@@ -12898,12 +12898,12 @@ end)()
 	}
 	pg.base.activity_template[5167] = {
 		mark = 20240111,
-		id = 5167,
-		title_res_tag = "dexiur_main",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 40,
+		title_res_tag = "dexiur_main",
+		id = 5167,
 		page_core = "",
 		config_data = {
 			1600001,
@@ -12951,12 +12951,12 @@ end)()
 	}
 	pg.base.activity_template[5168] = {
 		mark = 20240111,
-		title_res_tag = "",
 		page_info = "",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5168,
 		page_core = "",
 		config_data = {
@@ -13003,13 +13003,13 @@ end)()
 	}
 	pg.base.activity_template[5169] = {
 		mark = 20240111,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5169,
 		page_core = "",
 		config_data = {
@@ -13064,7 +13064,6 @@ end)()
 	}
 	pg.base.activity_template[5170] = {
 		mark = 20240111,
-		title_res_tag = "",
 		page_info = "",
 		type = 16,
 		login_pop = 0,
@@ -13072,6 +13071,7 @@ end)()
 		is_show = 0,
 		config_data = "100",
 		config_client = "",
+		title_res_tag = "",
 		id = 5170,
 		page_core = "",
 		time = {
@@ -13104,12 +13104,12 @@ end)()
 	}
 	pg.base.activity_template[5171] = {
 		mark = 20240111,
-		title_res_tag = "dexiur_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 5171,
 		is_show = 38,
 		config_client = "",
+		title_res_tag = "dexiur_pt",
 		id = 5171,
 		page_core = "",
 		config_data = {},
@@ -13147,13 +13147,13 @@ end)()
 	}
 	pg.base.activity_template[5172] = {
 		mark = 20240111,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5172,
 		page_core = "",
 		config_data = {
@@ -13192,12 +13192,12 @@ end)()
 	}
 	pg.base.activity_template[5173] = {
 		mark = 20240111,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5173,
 		page_core = "",
 		config_data = {
@@ -13271,13 +13271,13 @@ end)()
 	}
 	pg.base.activity_template[5174] = {
 		mark = 20240111,
-		title_res_tag = "",
 		page_info = "",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5174,
 		page_core = "",
 		config_data = {
@@ -13318,13 +13318,13 @@ end)()
 	}
 	pg.base.activity_template[5175] = {
 		mark = 20240130,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5175,
 		page_core = "",
 		config_data = {
@@ -13363,13 +13363,13 @@ end)()
 	}
 	pg.base.activity_template[5176] = {
 		mark = 20240130,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5176,
 		page_core = "",
 		config_data = {
@@ -13408,13 +13408,13 @@ end)()
 	}
 	pg.base.activity_template[5177] = {
 		mark = 20240130,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5177,
 		page_core = "",
 		config_data = {
@@ -13459,8 +13459,8 @@ end)()
 	}
 	pg.base.activity_template[5178] = {
 		mark = 20240130,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 52,
 		login_pop = 0,
 		config_id = 12,
@@ -13471,8 +13471,8 @@ end)()
 		config_data = {},
 		config_client = {
 			scene = "ActivityBossHuanChangScene",
-			buff_scene = "ActivityBossHuanChangBuffSelectLayer",
 			entrance_bg = "activitybanner/temp10",
+			buff_scene = "ActivityBossHuanChangBuffSelectLayer",
 			story = {
 				{
 					10000,
@@ -13499,13 +13499,13 @@ end)()
 	}
 	pg.base.activity_template[5179] = {
 		mark = 20240130,
-		title_res_tag = "",
 		page_info = "",
 		type = 74,
 		login_pop = 0,
 		config_id = 5179,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5179,
 		page_core = "",
 		config_data = {},
@@ -13539,13 +13539,13 @@ end)()
 	}
 	pg.base.activity_template[5180] = {
 		mark = 20240130,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5180,
 		page_core = "",
 		config_data = {
@@ -13587,13 +13587,13 @@ end)()
 	}
 	pg.base.activity_template[5181] = {
 		mark = 20240130,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
 		config_data = "activity_drop_5181",
+		title_res_tag = "",
 		id = 5181,
 		page_core = "",
 		time = {
@@ -13644,7 +13644,6 @@ end)()
 	}
 	pg.base.activity_template[5183] = {
 		mark = 20240130,
-		title_res_tag = "",
 		page_info = "",
 		type = 46,
 		login_pop = 0,
@@ -13652,6 +13651,7 @@ end)()
 		is_show = 0,
 		config_data = "100",
 		config_client = "",
+		title_res_tag = "",
 		id = 5183,
 		page_core = "",
 		time = {
@@ -13684,12 +13684,12 @@ end)()
 	}
 	pg.base.activity_template[5184] = {
 		mark = 20240130,
-		id = 5184,
-		title_res_tag = "skin_spring1",
 		type = 86,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 44,
+		title_res_tag = "skin_spring1",
+		id = 5184,
 		page_core = "",
 		config_data = {
 			19693,
@@ -13743,12 +13743,12 @@ end)()
 	}
 	pg.base.activity_template[5185] = {
 		mark = 20240130,
-		id = 5185,
-		title_res_tag = "fireworks_pt_2024",
 		type = 74,
 		login_pop = 0,
 		config_id = 5185,
 		is_show = 45,
+		title_res_tag = "fireworks_pt_2024",
+		id = 5185,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -13788,12 +13788,12 @@ end)()
 	}
 	pg.base.activity_template[5186] = {
 		mark = 20240130,
-		title_res_tag = "",
 		page_info = "",
 		type = 92,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5186,
 		page_core = "",
 		config_data = {
@@ -13865,13 +13865,13 @@ end)()
 	}
 	pg.base.activity_template[5187] = {
 		mark = 20240130,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5187,
 		page_core = "",
 		config_data = {
@@ -13907,12 +13907,12 @@ end)()
 	}
 	pg.base.activity_template[5188] = {
 		mark = 20240130,
-		title_res_tag = "",
 		page_info = "",
 		type = 64,
 		login_pop = 0,
 		config_id = 5,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5188,
 		page_core = "",
 		config_data = {},
@@ -13966,12 +13966,12 @@ end)()
 	}
 	pg.base.activity_template[5189] = {
 		mark = 20240130,
-		title_res_tag = "",
 		page_info = "",
 		type = 43,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5189,
 		page_core = "",
 		config_data = {
@@ -14037,13 +14037,13 @@ end)()
 	}
 	pg.base.activity_template[5190] = {
 		mark = 20240130,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5190,
 		page_core = "",
 		config_data = {
@@ -14096,12 +14096,12 @@ end)()
 	}
 	pg.base.activity_template[5191] = {
 		mark = 20240130,
-		id = 5191,
-		title_res_tag = "feiyun",
 		type = 3,
 		login_pop = 0,
 		config_id = 52,
 		is_show = 47,
+		title_res_tag = "feiyun",
+		id = 5191,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -14153,12 +14153,12 @@ end)()
 	}
 	pg.base.activity_template[5192] = {
 		mark = 20240130,
-		title_res_tag = "taiyuan_g",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "taiyuan_g",
 		id = 5192,
 		page_core = "",
 		config_data = {
@@ -14225,12 +14225,12 @@ end)()
 	}
 	pg.base.activity_template[5193] = {
 		mark = 20240130,
-		title_res_tag = "",
 		page_info = "",
 		type = 57,
 		login_pop = 0,
 		config_id = 53,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5193,
 		page_core = "",
 		config_data = {},
@@ -14274,12 +14274,12 @@ end)()
 	}
 	pg.base.activity_template[5194] = {
 		mark = 20240130,
-		id = 5194,
-		title_res_tag = "NewYearGreeting",
 		type = 74,
 		login_pop = 0,
 		config_id = 5194,
 		is_show = 48,
+		title_res_tag = "NewYearGreeting",
+		id = 5194,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -14321,13 +14321,13 @@ end)()
 	}
 	pg.base.activity_template[5195] = {
 		mark = 20240130,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5195,
 		page_core = "",
 		config_data = {
@@ -14388,13 +14388,13 @@ end)()
 	}
 	pg.base.activity_template[5196] = {
 		mark = 20240206,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5196,
 		page_core = "",
 		config_data = {
@@ -14430,13 +14430,13 @@ end)()
 	}
 	pg.base.activity_template[5197] = {
 		mark = 20240229,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5197,
 		page_core = "",
 		config_data = {
@@ -14472,12 +14472,12 @@ end)()
 	}
 	pg.base.activity_template[5200] = {
 		mark = 20240206,
-		id = 5200,
-		title_res_tag = "skin_spring2",
 		type = 86,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 49,
+		title_res_tag = "skin_spring2",
+		id = 5200,
 		page_core = "",
 		config_data = {
 			19770,
@@ -14531,13 +14531,13 @@ end)()
 	}
 	pg.base.activity_template[5201] = {
 		mark = 20240206,
-		title_res_tag = "",
 		page_info = "",
 		type = 29,
 		login_pop = 0,
 		config_id = 15,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5201,
 		page_core = "",
 		config_data = {
@@ -14580,12 +14580,12 @@ end)()
 	}
 	pg.base.activity_template[5202] = {
 		mark = 20240222,
-		title_res_tag = "",
 		page_info = "",
 		type = 57,
 		login_pop = 0,
 		config_id = 54,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5202,
 		page_core = "",
 		config_data = {},
@@ -14622,12 +14622,12 @@ end)()
 	}
 	pg.base.activity_template[5210] = {
 		mark = 20240222,
-		id = 5210,
-		title_res_tag = "Georgia_catchup",
 		type = 69,
 		login_pop = 0,
 		config_id = 25,
 		is_show = 36,
+		title_res_tag = "Georgia_catchup",
+		id = 5210,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -14667,12 +14667,12 @@ end)()
 	}
 	pg.base.activity_template[5211] = {
 		mark = 20240222,
-		title_res_tag = "activity",
 		type = 87,
 		login_pop = 0,
 		config_id = 16,
 		is_show = 38,
 		config_client = "",
+		title_res_tag = "activity",
 		id = 5211,
 		page_core = "",
 		config_data = {},
@@ -14710,12 +14710,12 @@ end)()
 	}
 	pg.base.activity_template[5212] = {
 		mark = 20240222,
-		id = 5212,
-		title_res_tag = "xiangshanerxing",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 37,
+		title_res_tag = "xiangshanerxing",
+		id = 5212,
 		page_core = "",
 		config_data = {
 			{
@@ -14807,13 +14807,13 @@ end)()
 	}
 	pg.base.activity_template[5213] = {
 		mark = 20240222,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 28,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5213,
 		page_core = "",
 		config_data = {},
@@ -14847,12 +14847,12 @@ end)()
 	}
 	pg.base.activity_template[5221] = {
 		mark = 20240229,
-		id = 5221,
-		title_res_tag = "maoxiv4_main",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 42,
+		title_res_tag = "maoxiv4_main",
+		id = 5221,
 		page_core = "",
 		config_data = {
 			1790001,
@@ -14899,12 +14899,12 @@ end)()
 	}
 	pg.base.activity_template[5222] = {
 		mark = 20240229,
-		title_res_tag = "",
 		page_info = "",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5222,
 		page_core = "",
 		config_data = {
@@ -14950,13 +14950,13 @@ end)()
 	}
 	pg.base.activity_template[5223] = {
 		mark = 20240229,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5223,
 		page_core = "",
 		config_data = {},
@@ -14990,12 +14990,12 @@ end)()
 	}
 	pg.base.activity_template[5224] = {
 		mark = 20240229,
-		id = 5224,
-		title_res_tag = "sleeplesscity",
 		type = 74,
 		login_pop = 0,
 		config_id = 5224,
 		is_show = 39,
+		title_res_tag = "sleeplesscity",
+		id = 5224,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -15060,13 +15060,13 @@ end)()
 	}
 	pg.base.activity_template[5225] = {
 		mark = 20240229,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5225,
 		page_core = "",
 		config_data = {
@@ -15124,13 +15124,13 @@ end)()
 	}
 	pg.base.activity_template[5226] = {
 		mark = 20240229,
-		title_res_tag = "",
 		page_info = "",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5226,
 		page_core = "",
 		config_data = {
@@ -15171,7 +15171,6 @@ end)()
 	}
 	pg.base.activity_template[5227] = {
 		mark = 20240229,
-		title_res_tag = "",
 		page_info = "",
 		type = 16,
 		login_pop = 0,
@@ -15179,6 +15178,7 @@ end)()
 		is_show = 0,
 		config_data = "100",
 		config_client = "",
+		title_res_tag = "",
 		id = 5227,
 		page_core = "",
 		time = {
@@ -15211,13 +15211,13 @@ end)()
 	}
 	pg.base.activity_template[5228] = {
 		mark = 20240229,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5228,
 		page_core = "",
 		config_data = {
@@ -15259,12 +15259,12 @@ end)()
 	}
 	pg.base.activity_template[5229] = {
 		mark = 20240229,
-		title_res_tag = "maoxiv4_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 5229,
 		is_show = 40,
 		config_client = "",
+		title_res_tag = "maoxiv4_pt",
 		id = 5229,
 		page_core = "",
 		config_data = {},
@@ -15302,12 +15302,12 @@ end)()
 	}
 	pg.base.activity_template[5230] = {
 		mark = 20240229,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5230,
 		page_core = "",
 		config_data = {
@@ -15374,20 +15374,20 @@ end)()
 				1,
 				1
 			},
+			pt_id = 396,
 			use_secretary = false,
-			painting = "shuixingjinian_alter_pt",
-			pt_id = 396
+			painting = "shuixingjinian_alter_pt"
 		}
 	}
 	pg.base.activity_template[5231] = {
 		mark = 20240229,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5231,
 		page_core = "",
 		config_data = {
@@ -15426,13 +15426,13 @@ end)()
 	}
 	pg.base.activity_template[5232] = {
 		mark = 20240229,
-		title_res_tag = "",
 		page_info = "",
 		type = 10,
 		login_pop = 0,
 		config_id = 5223,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5232,
 		page_core = "",
 		config_data = {},
@@ -15466,12 +15466,12 @@ end)()
 	}
 	pg.base.activity_template[5233] = {
 		mark = 20240314,
-		id = 5233,
-		title_res_tag = "yidalisp_main",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 44,
+		title_res_tag = "yidalisp_main",
+		id = 5233,
 		page_core = "",
 		config_data = {
 			1630001,
@@ -15518,13 +15518,13 @@ end)()
 	}
 	pg.base.activity_template[5234] = {
 		mark = 20240314,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5234,
 		page_core = "",
 		config_data = {
@@ -15574,14 +15574,14 @@ end)()
 	}
 	pg.base.activity_template[5235] = {
 		mark = 20240314,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5235,
 		page_core = "",
 		config_data = {
@@ -15595,8 +15595,8 @@ end)()
 	}
 	pg.base.activity_template[5236] = {
 		mark = 20240314,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 397,
@@ -15609,12 +15609,12 @@ end)()
 	}
 	pg.base.activity_template[5237] = {
 		mark = 20240314,
-		id = 5237,
-		title_res_tag = "yidalisp_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 5237,
 		is_show = 43,
+		title_res_tag = "yidalisp_pt",
+		id = 5237,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -15654,12 +15654,12 @@ end)()
 	}
 	pg.base.activity_template[5238] = {
 		mark = 20240314,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5238,
 		page_core = "",
 		config_data = {
@@ -15721,20 +15721,20 @@ end)()
 				1,
 				1
 			},
+			pt_id = 397,
 			use_secretary = false,
-			painting = "pangpeimagenuo_pt",
-			pt_id = 397
+			painting = "pangpeimagenuo_pt"
 		}
 	}
 	pg.base.activity_template[5239] = {
 		mark = 20240314,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5239,
 		page_core = "",
 		config_data = {
@@ -15770,12 +15770,12 @@ end)()
 	}
 	pg.base.activity_template[5240] = {
 		mark = 20240314,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5240,
 		page_core = "",
 		config_data = {},
@@ -15827,12 +15827,12 @@ end)()
 	}
 	pg.base.activity_template[5241] = {
 		mark = 20240314,
-		title_res_tag = "",
 		page_info = "",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5241,
 		page_core = "",
 		config_data = {
@@ -15871,12 +15871,12 @@ end)()
 	}
 	pg.base.activity_template[5242] = {
 		mark = 20240314,
-		title_res_tag = "YidaliV2_login",
 		type = 3,
 		login_pop = 0,
 		config_id = 53,
 		is_show = 42,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 5242,
 		page_core = "",
 		config_data = {},
@@ -15914,12 +15914,12 @@ end)()
 	}
 	pg.base.activity_template[5243] = {
 		mark = 20240314,
-		id = 5243,
-		title_res_tag = "z46skin",
 		type = 3,
 		login_pop = 0,
 		config_id = 55,
 		is_show = 40,
+		title_res_tag = "z46skin",
+		id = 5243,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -15975,13 +15975,13 @@ end)()
 	}
 	pg.base.activity_template[5244] = {
 		mark = 20240321,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5244,
 		page_core = "",
 		config_data = {
@@ -16021,12 +16021,12 @@ end)()
 	}
 	pg.base.activity_template[5245] = {
 		mark = 20240321,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5245,
 		page_core = "",
 		config_data = {
@@ -16092,13 +16092,13 @@ end)()
 	}
 	pg.base.activity_template[5246] = {
 		mark = 20240321,
-		title_res_tag = "",
 		page_info = "",
 		type = 70,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5246,
 		page_core = "",
 		config_data = {},
@@ -16132,12 +16132,12 @@ end)()
 	}
 	pg.base.activity_template[5247] = {
 		mark = 20240321,
-		id = 5247,
-		title_res_tag = "MonopolyEp_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 5247,
 		is_show = 38,
+		title_res_tag = "MonopolyEp_pt",
+		id = 5247,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -16200,13 +16200,13 @@ end)()
 	}
 	pg.base.activity_template[5248] = {
 		mark = 20240321,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5248,
 		page_core = "",
 		config_data = {
@@ -16257,13 +16257,13 @@ end)()
 	}
 	pg.base.activity_template[5249] = {
 		mark = 20240321,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 21,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5249,
 		page_core = "",
 		config_data = {},
@@ -16297,12 +16297,12 @@ end)()
 	}
 	pg.base.activity_template[5260] = {
 		mark = 20240328,
-		title_res_tag = "yishijie_pt",
 		time = "stop",
 		type = 111,
 		login_pop = 0,
 		config_id = 5264,
 		is_show = 0,
+		title_res_tag = "yishijie_pt",
 		id = 5260,
 		page_core = "",
 		config_data = {
@@ -16323,12 +16323,12 @@ end)()
 	}
 	pg.base.activity_template[5261] = {
 		mark = 20240328,
-		title_res_tag = "",
 		page_info = "",
 		type = 89,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5261,
 		page_core = "",
 		config_data = {
@@ -16390,13 +16390,13 @@ end)()
 	}
 	pg.base.activity_template[5262] = {
 		mark = 20240328,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5262,
 		page_core = "",
 		config_data = {
@@ -16434,14 +16434,14 @@ end)()
 	}
 	pg.base.activity_template[5263] = {
 		mark = 20240328,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5263,
 		page_core = "",
 		config_data = {
@@ -16450,12 +16450,12 @@ end)()
 	}
 	pg.base.activity_template[5264] = {
 		mark = 20240328,
-		title_res_tag = "",
 		page_info = "",
 		type = 22,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5264,
 		page_core = "",
 		config_data = {
@@ -16504,12 +16504,12 @@ end)()
 	}
 	pg.base.activity_template[5265] = {
 		mark = 20240328,
-		title_res_tag = "",
 		page_info = "",
 		type = 112,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5265,
 		page_core = "",
 		config_data = {
@@ -16587,26 +16587,26 @@ end)()
 	}
 	pg.base.activity_template[5266] = {
 		mark = 20240328,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 23,
 		login_pop = 0,
 		config_id = 5267,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5266,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5267] = {
 		mark = 20240328,
-		title_res_tag = "2024aprilfool",
 		time = "stop",
 		type = 21,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "2024aprilfool",
 		id = 5267,
 		page_core = "",
 		config_data = {},
@@ -16617,15 +16617,15 @@ end)()
 		config_client = {
 			{},
 			"JUEXINGDEHUANGJIN1",
-			comStory = "JUEXINGDEHUANGJIN2",
+			lastChapter = 1360005,
 			subView = "AprilFoolKinBurinSubView",
-			lastChapter = 1360005
+			comStory = "JUEXINGDEHUANGJIN2"
 		}
 	}
 	pg.base.activity_template[5268] = {
 		mark = 20240328,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 402,
@@ -16638,12 +16638,12 @@ end)()
 	}
 	pg.base.activity_template[5269] = {
 		mark = 20240328,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5269,
 		page_core = "",
 		config_data = {
@@ -16753,13 +16753,13 @@ end)()
 	}
 	pg.base.activity_template[5270] = {
 		mark = 20240328,
-		title_res_tag = "",
 		page_info = "",
 		type = 74,
 		login_pop = 0,
 		config_id = 5270,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5270,
 		page_core = "",
 		config_data = {},
@@ -16793,13 +16793,13 @@ end)()
 	}
 	pg.base.activity_template[5271] = {
 		mark = 20240328,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5271,
 		page_core = "",
 		config_data = {
@@ -16838,13 +16838,13 @@ end)()
 	}
 	pg.base.activity_template[5272] = {
 		mark = 20240328,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5272,
 		page_core = "",
 		config_data = {
@@ -16880,12 +16880,12 @@ end)()
 	}
 	pg.base.activity_template[5273] = {
 		mark = 20240328,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5273,
 		page_core = "",
 		config_data = {},
@@ -16935,13 +16935,13 @@ end)()
 	}
 	pg.base.activity_template[5274] = {
 		mark = 20240328,
-		title_res_tag = "",
 		page_info = "",
 		type = 74,
 		login_pop = 0,
 		config_id = 5274,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5274,
 		page_core = "",
 		config_data = {},
@@ -16975,13 +16975,13 @@ end)()
 	}
 	pg.base.activity_template[5280] = {
 		mark = 20240411,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5280,
 		page_core = "",
 		config_data = {
@@ -17017,13 +17017,13 @@ end)()
 	}
 	pg.base.activity_template[5281] = {
 		mark = 20240411,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 16,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5281,
 		page_core = "",
 		config_data = {},
@@ -17057,12 +17057,12 @@ end)()
 	}
 	pg.base.activity_template[5282] = {
 		mark = 20240411,
-		title_res_tag = "maoxiV3_frame",
 		type = 87,
 		login_pop = 0,
 		config_id = 17,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "maoxiV3_frame",
 		id = 5282,
 		page_core = "",
 		config_data = {},
@@ -17100,12 +17100,12 @@ end)()
 	}
 	pg.base.activity_template[5283] = {
 		mark = 20240411,
-		title_res_tag = "",
 		page_info = "",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5283,
 		page_core = "",
 		config_data = {
@@ -17144,12 +17144,12 @@ end)()
 	}
 	pg.base.activity_template[5284] = {
 		mark = 20240411,
-		title_res_tag = "YidaliV2_login",
 		type = 3,
 		login_pop = 0,
 		config_id = 56,
 		is_show = 44,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 5284,
 		page_core = "",
 		config_data = {},
@@ -17187,13 +17187,13 @@ end)()
 	}
 	pg.base.activity_template[5285] = {
 		mark = 20240411,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5285,
 		page_core = "",
 		config_data = {},
@@ -17227,13 +17227,13 @@ end)()
 	}
 	pg.base.activity_template[5286] = {
 		mark = 20240411,
-		title_res_tag = "",
 		page_info = "",
 		type = 10,
 		login_pop = 0,
 		config_id = 5285,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5286,
 		page_core = "",
 		config_data = {},
@@ -17269,12 +17269,12 @@ end)()
 ;(function()
 	pg.base.activity_template[5287] = {
 		mark = 20240411,
-		id = 5287,
-		title_res_tag = "maoxiV3_main",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 48,
+		title_res_tag = "maoxiV3_main",
+		id = 5287,
 		page_core = "",
 		config_data = {
 			1620001,
@@ -17321,12 +17321,12 @@ end)()
 	}
 	pg.base.activity_template[5288] = {
 		mark = 20240411,
-		title_res_tag = "",
 		page_info = "",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5288,
 		page_core = "",
 		config_data = {
@@ -17372,13 +17372,13 @@ end)()
 	}
 	pg.base.activity_template[5289] = {
 		mark = 20240411,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5289,
 		page_core = "",
 		config_data = {
@@ -17433,8 +17433,8 @@ end)()
 	}
 	pg.base.activity_template[5290] = {
 		mark = 20240411,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 403,
@@ -17447,14 +17447,14 @@ end)()
 	}
 	pg.base.activity_template[5291] = {
 		mark = 20240411,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5291,
 		page_core = "",
 		config_data = {
@@ -17468,12 +17468,12 @@ end)()
 	}
 	pg.base.activity_template[5292] = {
 		mark = 20240411,
-		title_res_tag = "maoxiV3_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 5292,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "maoxiV3_pt",
 		id = 5292,
 		page_core = "",
 		config_data = {},
@@ -17511,12 +17511,12 @@ end)()
 	}
 	pg.base.activity_template[5293] = {
 		mark = 20240411,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5293,
 		page_core = "",
 		config_data = {
@@ -17578,21 +17578,21 @@ end)()
 				1,
 				1
 			},
+			pt_id = 403,
 			use_secretary = false,
-			painting = "jifu_pt",
-			pt_id = 403
+			painting = "jifu_pt"
 		}
 	}
 	pg.base.activity_template[5294] = {
 		mark = 20240411,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5294,
 		page_core = "",
 		config_data = {
@@ -17604,12 +17604,12 @@ end)()
 	}
 	pg.base.activity_template[5295] = {
 		mark = 20240411,
-		id = 5295,
-		title_res_tag = "votingaward",
 		type = 86,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 39,
+		title_res_tag = "votingaward",
+		id = 5295,
 		page_core = "",
 		config_data = {
 			19920,
@@ -17651,12 +17651,12 @@ end)()
 	}
 	pg.base.activity_template[5296] = {
 		mark = 20240411,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5296,
 		page_core = "",
 		config_data = {
@@ -17698,12 +17698,12 @@ end)()
 	}
 	pg.base.activity_template[5297] = {
 		mark = 20240411,
-		id = 5297,
-		title_res_tag = "little_chaijun",
 		type = 74,
 		login_pop = 0,
 		config_id = 5297,
 		is_show = 47,
+		title_res_tag = "little_chaijun",
+		id = 5297,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -17743,12 +17743,12 @@ end)()
 	}
 	pg.base.activity_template[5298] = {
 		mark = 20240411,
-		title_res_tag = "",
 		page_info = "",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5298,
 		page_core = "",
 		config_data = {
@@ -17821,13 +17821,13 @@ end)()
 	}
 	pg.base.activity_template[5299] = {
 		mark = 20240411,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5299,
 		page_core = "",
 		config_data = {
@@ -17864,12 +17864,12 @@ end)()
 	}
 	pg.base.activity_template[5305] = {
 		mark = 20240418,
-		id = 5305,
-		title_res_tag = "bianhuakaianxianglai",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 40,
+		title_res_tag = "bianhuakaianxianglai",
+		id = 5305,
 		page_core = "",
 		config_data = {
 			{
@@ -17960,12 +17960,12 @@ end)()
 	}
 	pg.base.activity_template[5301] = {
 		mark = 20240425,
-		id = 5301,
-		title_res_tag = "idol_v3_main",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "idol_v3_main",
+		id = 5301,
 		page_core = "",
 		config_data = {
 			1800001,
@@ -18019,7 +18019,6 @@ end)()
 	}
 	pg.base.activity_template[5302] = {
 		mark = 20240425,
-		title_res_tag = "",
 		page_info = "",
 		type = 16,
 		login_pop = 0,
@@ -18027,6 +18026,7 @@ end)()
 		is_show = 0,
 		config_data = "100",
 		config_client = "",
+		title_res_tag = "",
 		id = 5302,
 		page_core = "",
 		time = {
@@ -18059,13 +18059,13 @@ end)()
 	}
 	pg.base.activity_template[5303] = {
 		mark = 20240425,
-		title_res_tag = "",
 		page_info = "",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5303,
 		page_core = "",
 		config_data = {
@@ -18106,13 +18106,13 @@ end)()
 	}
 	pg.base.activity_template[5306] = {
 		mark = 20240425,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5306,
 		page_core = "",
 		config_data = {
@@ -18153,12 +18153,12 @@ end)()
 	}
 	pg.base.activity_template[5307] = {
 		mark = 20240425,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5307,
 		page_core = "",
 		config_data = {},
@@ -18212,12 +18212,12 @@ end)()
 	}
 	pg.base.activity_template[5308] = {
 		mark = 20240425,
-		id = 5308,
-		title_res_tag = "ouxiangleiji3_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 5308,
 		is_show = 40,
+		title_res_tag = "ouxiangleiji3_pt",
+		id = 5308,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -18257,12 +18257,12 @@ end)()
 	}
 	pg.base.activity_template[5309] = {
 		mark = 20240425,
-		title_res_tag = "",
 		page_info = "",
 		type = 21,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5309,
 		page_core = "",
 		config_data = {
@@ -18326,12 +18326,12 @@ end)()
 	}
 	pg.base.activity_template[5310] = {
 		mark = 20240425,
-		title_res_tag = "idol_v3_game",
 		type = 57,
 		login_pop = 0,
 		config_id = 12,
 		is_show = 45,
 		config_data = "0",
+		title_res_tag = "idol_v3_game",
 		id = 5310,
 		page_core = "",
 		time = {
@@ -18379,12 +18379,12 @@ end)()
 	}
 	pg.base.activity_template[5311] = {
 		mark = 20240425,
-		id = 5311,
-		title_res_tag = "skin_idol3",
 		type = 86,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 40,
+		title_res_tag = "skin_idol3",
+		id = 5311,
 		page_core = "",
 		config_data = {
 			19998,
@@ -18438,13 +18438,13 @@ end)()
 	}
 	pg.base.activity_template[5312] = {
 		mark = 20240425,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5312,
 		page_core = "",
 		config_data = {
@@ -18511,13 +18511,13 @@ end)()
 	}
 	pg.base.activity_template[5313] = {
 		mark = 20240425,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5313,
 		page_core = "",
 		config_data = {
@@ -18556,12 +18556,12 @@ end)()
 	}
 	pg.base.activity_template[5314] = {
 		mark = 20240425,
-		title_res_tag = "xiaoxinnong",
 		type = 74,
 		login_pop = 0,
 		config_id = 5314,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "xiaoxinnong",
 		id = 5314,
 		page_core = "",
 		config_data = {},
@@ -18599,12 +18599,12 @@ end)()
 	}
 	pg.base.activity_template[5315] = {
 		mark = 20240425,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5315,
 		page_core = "",
 		config_data = {
@@ -18646,26 +18646,26 @@ end)()
 	}
 	pg.base.activity_template[5316] = {
 		mark = 20240425,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 16,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5316,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5317] = {
 		mark = 20240425,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5317,
 		page_core = "",
 		config_data = {
@@ -18731,19 +18731,19 @@ end)()
 				1,
 				1
 			},
-			painting = "mougen_pt",
 			pt_id = 407,
+			painting = "mougen_pt",
 			bgm = "song-Alizarin-full-inst"
 		}
 	}
 	pg.base.activity_template[5318] = {
 		mark = 20240516,
-		id = 5318,
-		title_res_tag = "Georgia_catchup",
 		type = 69,
 		login_pop = 0,
 		config_id = 26,
 		is_show = 35,
+		title_res_tag = "Georgia_catchup",
+		id = 5318,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -18783,12 +18783,12 @@ end)()
 	}
 	pg.base.activity_template[5320] = {
 		mark = 20240509,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5320,
 		page_core = "",
 		config_data = {
@@ -18830,12 +18830,12 @@ end)()
 	}
 	pg.base.activity_template[5321] = {
 		mark = 20240509,
-		id = 5321,
-		title_res_tag = "littlespee_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 5321,
 		is_show = 44,
+		title_res_tag = "littlespee_pt",
+		id = 5321,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -18870,8 +18870,8 @@ end)()
 			ui_name = "LittleSpeeRePage"
 		},
 		config_client = {
-			activateStory = "WEIJIAOXIAOSIPEIBOJUE2",
 			performStory = "51002",
+			activateStory = "WEIJIAOXIAOSIPEIBOJUE2",
 			story = {
 				{
 					"WEIJIAOXIAOSIPEIBOJUE1"
@@ -18887,13 +18887,13 @@ end)()
 	}
 	pg.base.activity_template[5322] = {
 		mark = 20240516,
-		title_res_tag = "",
 		page_info = "",
 		type = 113,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5322,
 		page_core = "",
 		config_data = {},
@@ -18927,13 +18927,13 @@ end)()
 	}
 	pg.base.activity_template[5323] = {
 		mark = 20240516,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5323,
 		page_core = "",
 		config_data = {
@@ -18981,12 +18981,12 @@ end)()
 	}
 	pg.base.activity_template[5324] = {
 		mark = 20240516,
-		id = 5324,
-		title_res_tag = "liner_sign",
 		type = 18,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 38,
+		title_res_tag = "liner_sign",
+		id = 5324,
 		page_core = "",
 		config_data = {
 			{
@@ -19059,12 +19059,12 @@ end)()
 	}
 	pg.base.activity_template[5331] = {
 		mark = 20240521,
-		id = 5331,
-		title_res_tag = "aersasi_main",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 45,
+		title_res_tag = "aersasi_main",
+		id = 5331,
 		page_core = "",
 		config_data = {
 			1810001,
@@ -19111,12 +19111,12 @@ end)()
 	}
 	pg.base.activity_template[5332] = {
 		mark = 20240521,
-		title_res_tag = "",
 		page_info = "",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5332,
 		page_core = "",
 		config_data = {
@@ -19162,7 +19162,6 @@ end)()
 	}
 	pg.base.activity_template[5333] = {
 		mark = 20240521,
-		title_res_tag = "",
 		page_info = "",
 		type = 16,
 		login_pop = 0,
@@ -19170,6 +19169,7 @@ end)()
 		is_show = 0,
 		config_data = "100",
 		config_client = "",
+		title_res_tag = "",
 		id = 5333,
 		page_core = "",
 		time = {
@@ -19202,13 +19202,13 @@ end)()
 	}
 	pg.base.activity_template[5334] = {
 		mark = 20240521,
-		title_res_tag = "",
 		page_info = "",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5334,
 		page_core = "",
 		config_data = {
@@ -19249,12 +19249,12 @@ end)()
 	}
 	pg.base.activity_template[5335] = {
 		mark = 20240521,
-		title_res_tag = "",
 		page_info = "",
 		type = 114,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5335,
 		page_core = "",
 		config_data = {
@@ -19464,20 +19464,20 @@ end)()
 				"diliyasite_3"
 			},
 			backHillBgm = {
-				day = "story-richang-5",
-				night = "story-richang-8"
+				night = "story-richang-8",
+				day = "story-richang-5"
 			}
 		}
 	}
 	pg.base.activity_template[5336] = {
 		mark = 20240521,
-		title_res_tag = "",
 		page_info = "",
 		type = 110,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5336,
 		page_core = "",
 		config_data = {},
@@ -19511,13 +19511,13 @@ end)()
 	}
 	pg.base.activity_template[5337] = {
 		mark = 20240521,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5337,
 		page_core = "",
 		config_data = {
@@ -19557,13 +19557,13 @@ end)()
 	}
 	pg.base.activity_template[5339] = {
 		mark = 20240521,
-		title_res_tag = "",
 		page_info = "",
 		type = 55,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5339,
 		page_core = "",
 		config_data = {
@@ -19601,12 +19601,12 @@ end)()
 	}
 	pg.base.activity_template[5340] = {
 		mark = 20240516,
-		title_res_tag = "activity",
 		type = 87,
 		login_pop = 0,
 		config_id = 18,
 		is_show = 36,
 		config_client = "",
+		title_res_tag = "activity",
 		id = 5340,
 		page_core = "",
 		config_data = {},
@@ -19644,12 +19644,12 @@ end)()
 	}
 	pg.base.activity_template[5341] = {
 		mark = 20240516,
-		id = 5341,
-		title_res_tag = "bifangzhiyin",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 37,
+		title_res_tag = "bifangzhiyin",
+		id = 5341,
 		page_core = "",
 		config_data = {
 			{
@@ -19730,13 +19730,13 @@ end)()
 	}
 	pg.base.activity_template[5342] = {
 		mark = 20240516,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 29,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5342,
 		page_core = "",
 		config_data = {},
@@ -19770,13 +19770,13 @@ end)()
 	}
 	pg.base.activity_template[5343] = {
 		mark = 20240521,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5343,
 		page_core = "",
 		config_data = {
@@ -19815,13 +19815,13 @@ end)()
 	}
 	pg.base.activity_template[5344] = {
 		mark = 20240521,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5344,
 		page_core = "",
 		config_data = {
@@ -19879,14 +19879,14 @@ end)()
 	}
 	pg.base.activity_template[5345] = {
 		mark = 20240521,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5345,
 		page_core = "",
 		config_data = {
@@ -19895,12 +19895,12 @@ end)()
 	}
 	pg.base.activity_template[5346] = {
 		mark = 20240521,
-		title_res_tag = "aersasi_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 5346,
 		is_show = 44,
 		config_client = "",
+		title_res_tag = "aersasi_pt",
 		id = 5346,
 		page_core = "",
 		config_data = {},
@@ -19938,13 +19938,13 @@ end)()
 	}
 	pg.base.activity_template[5347] = {
 		mark = 20240521,
-		title_res_tag = "",
 		page_info = "",
 		type = 30,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5347,
 		page_core = "",
 		config_data = {},
@@ -19978,12 +19978,12 @@ end)()
 	}
 	pg.base.activity_template[5348] = {
 		mark = 20240521,
-		title_res_tag = "qizhounianqiandao",
 		type = 3,
 		login_pop = 0,
 		config_id = 58,
 		is_show = 40,
 		config_client = "",
+		title_res_tag = "qizhounianqiandao",
 		id = 5348,
 		page_core = "",
 		config_data = {},
@@ -20021,12 +20021,12 @@ end)()
 	}
 	pg.base.activity_template[5350] = {
 		mark = 20240521,
-		id = 5350,
-		title_res_tag = "zhaodaizhuang",
 		type = 70,
 		login_pop = 0,
 		config_id = 5350,
 		is_show = 42,
+		title_res_tag = "zhaodaizhuang",
+		id = 5350,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -20068,12 +20068,12 @@ end)()
 	}
 	pg.base.activity_template[5351] = {
 		mark = 20240521,
-		id = 5351,
-		title_res_tag = "urexchange",
 		type = 115,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 43,
+		title_res_tag = "urexchange",
+		id = 5351,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -20108,11 +20108,11 @@ end)()
 			ui_name = "UrExchangeMogadorPage"
 		},
 		config_client = {
-			shopId = 5354,
 			uPtId = 411,
 			activitytime = 5344,
-			expedition = 9802,
+			shopId = 5354,
 			ptId = 410,
+			expedition = 9802,
 			taskConfig = {
 				{
 					1,
@@ -20183,12 +20183,12 @@ end)()
 	}
 	pg.base.activity_template[5352] = {
 		mark = 20240521,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5352,
 		page_core = "",
 		config_data = {},
@@ -20226,13 +20226,13 @@ end)()
 	}
 	pg.base.activity_template[5353] = {
 		mark = 20240521,
-		title_res_tag = "",
 		page_info = "",
 		type = 10,
 		login_pop = 0,
 		config_id = 5352,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5353,
 		page_core = "",
 		config_data = {},
@@ -20266,12 +20266,12 @@ end)()
 	}
 	pg.base.activity_template[5354] = {
 		mark = 20240521,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5354,
 		page_core = "",
 		config_data = {
@@ -20343,14 +20343,13 @@ end)()
 				1,
 				1
 			},
+			pt_id = 410,
 			use_secretary = false,
-			painting = "beiyaenalter_pt",
-			pt_id = 410
+			painting = "beiyaenalter_pt"
 		}
 	}
 	pg.base.activity_template[5355] = {
 		mark = 20240521,
-		title_res_tag = "",
 		page_info = "",
 		type = 57,
 		login_pop = 0,
@@ -20358,6 +20357,7 @@ end)()
 		is_show = 0,
 		config_data = "0",
 		config_client = "",
+		title_res_tag = "",
 		id = 5355,
 		page_core = "",
 		time = {
@@ -20390,12 +20390,12 @@ end)()
 	}
 	pg.base.activity_template[5360] = {
 		mark = 20240530,
-		id = 5360,
-		title_res_tag = "zhenhaimuseum",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 48,
+		title_res_tag = "zhenhaimuseum",
+		id = 5360,
 		page_core = "",
 		config_data = {
 			{
@@ -20467,12 +20467,12 @@ end)()
 	}
 	pg.base.activity_template[5361] = {
 		mark = 20240530,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5361,
 		page_core = "",
 		config_data = {
@@ -20514,12 +20514,12 @@ end)()
 	}
 	pg.base.activity_template[5362] = {
 		mark = 20240530,
-		title_res_tag = "xiaodadi_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 5362,
 		is_show = 47,
 		config_client = "",
+		title_res_tag = "xiaodadi_pt",
 		id = 5362,
 		page_core = "",
 		config_data = {},
@@ -20557,14 +20557,14 @@ end)()
 	}
 	pg.base.activity_template[5363] = {
 		mark = 20240530,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5363,
 		page_core = "",
 		config_data = {
@@ -20573,12 +20573,12 @@ end)()
 	}
 	pg.base.activity_template[5364] = {
 		mark = 20240606,
-		id = 5364,
-		title_res_tag = "longwuskin",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 45,
+		title_res_tag = "longwuskin",
+		id = 5364,
 		page_core = "",
 		config_data = {
 			{
@@ -20657,12 +20657,12 @@ end)()
 	}
 	pg.base.activity_template[5365] = {
 		mark = 20240613,
-		title_res_tag = "kelifulan_skin",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 43,
 		config_client = "",
+		title_res_tag = "kelifulan_skin",
 		id = 5365,
 		page_core = "",
 		config_data = {
@@ -20729,13 +20729,13 @@ end)()
 	}
 	pg.base.activity_template[5366] = {
 		mark = 20240613,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5366,
 		page_core = "",
 		config_data = {
@@ -20775,13 +20775,13 @@ end)()
 	}
 	pg.base.activity_template[5367] = {
 		mark = 20240620,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5367,
 		page_core = "",
 		config_data = {
@@ -20817,13 +20817,13 @@ end)()
 	}
 	pg.base.activity_template[5368] = {
 		mark = 20240620,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 17,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5368,
 		page_core = "",
 		config_data = {},
@@ -20857,13 +20857,13 @@ end)()
 	}
 	pg.base.activity_template[5369] = {
 		mark = 20240620,
-		title_res_tag = "dexiV3_frame",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 19,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "dexiV3_frame",
 		id = 5369,
 		page_core = "",
 		config_data = {},
@@ -20874,12 +20874,12 @@ end)()
 	}
 	pg.base.activity_template[5370] = {
 		mark = 20240620,
-		title_res_tag = "",
 		page_info = "",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5370,
 		page_core = "",
 		config_data = {
@@ -20918,12 +20918,12 @@ end)()
 	}
 	pg.base.activity_template[5371] = {
 		mark = 20240620,
-		title_res_tag = "YidaliV2_login",
 		type = 3,
 		login_pop = 0,
 		config_id = 59,
 		is_show = 44,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 5371,
 		page_core = "",
 		config_data = {},
@@ -20961,13 +20961,13 @@ end)()
 	}
 	pg.base.activity_template[5372] = {
 		mark = 20240620,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5372,
 		page_core = "",
 		config_data = {},
@@ -21001,12 +21001,12 @@ end)()
 	}
 	pg.base.activity_template[5374] = {
 		mark = 20240620,
-		id = 5374,
-		title_res_tag = "gonghai_main",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 47,
+		title_res_tag = "gonghai_main",
+		id = 5374,
 		page_core = "",
 		config_data = {
 			1640001,
@@ -21053,12 +21053,12 @@ end)()
 	}
 	pg.base.activity_template[5375] = {
 		mark = 20240620,
-		title_res_tag = "",
 		page_info = "",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5375,
 		page_core = "",
 		config_data = {
@@ -21104,13 +21104,13 @@ end)()
 	}
 	pg.base.activity_template[5376] = {
 		mark = 20240620,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5376,
 		page_core = "",
 		config_data = {
@@ -21164,8 +21164,8 @@ end)()
 	}
 	pg.base.activity_template[5377] = {
 		mark = 20240620,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 414,
@@ -21178,14 +21178,14 @@ end)()
 	}
 	pg.base.activity_template[5378] = {
 		mark = 20240620,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5378,
 		page_core = "",
 		config_data = {
@@ -21199,12 +21199,12 @@ end)()
 	}
 	pg.base.activity_template[5379] = {
 		mark = 20240620,
-		title_res_tag = "gonghai_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5379,
 		is_show = 45,
+		title_res_tag = "gonghai_pt",
 		id = 5379,
 		page_core = "",
 		config_data = {},
@@ -21218,8 +21218,8 @@ end)()
 	}
 	pg.base.activity_template[5380] = {
 		mark = 20240620,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -21259,9 +21259,9 @@ end)()
 				1,
 				1
 			},
+			pt_id = 414,
 			painting = "saidelici_pt",
 			use_secretary = false,
-			pt_id = 414,
 			outline = {
 				0,
 				0,
@@ -21272,13 +21272,13 @@ end)()
 	}
 	pg.base.activity_template[5381] = {
 		mark = 20240620,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5381,
 		page_core = "",
 		config_data = {
@@ -21317,26 +21317,26 @@ end)()
 	}
 	pg.base.activity_template[5401] = {
 		mark = 20240627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5401,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5402] = {
 		mark = 20240627,
-		title_res_tag = "kingdergarten",
 		time = "stop",
 		type = 93,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 48,
+		title_res_tag = "kingdergarten",
 		id = 5402,
 		page_core = "",
 		config_data = {
@@ -21352,10 +21352,10 @@ end)()
 		},
 		config_client = {
 			scene = "BossRushAlvitScene",
-			mediator = "BossRushAlvitMediator",
 			openStory = "HUANYINLAIDAOTONGXINXUEYUAN1",
-			endStory = "HUANYINLAIDAOTONGXINXUEYUAN10",
 			entrance_bg = "activitybanner/temp10",
+			endStory = "HUANYINLAIDAOTONGXINXUEYUAN10",
+			mediator = "BossRushAlvitMediator",
 			tasks = {
 				20308
 			},
@@ -21373,8 +21373,8 @@ end)()
 	}
 	pg.base.activity_template[5403] = {
 		mark = 20240627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 94,
 		login_pop = 0,
 		config_id = 0,
@@ -21387,8 +21387,8 @@ end)()
 	}
 	pg.base.activity_template[5404] = {
 		mark = 20240627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5404,
@@ -21404,14 +21404,14 @@ end)()
 	}
 	pg.base.activity_template[5405] = {
 		mark = 20240627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5405,
 		page_core = "",
 		config_data = {
@@ -21423,14 +21423,14 @@ end)()
 	}
 	pg.base.activity_template[5406] = {
 		mark = 20240627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5406,
 		page_core = "",
 		config_data = {
@@ -21453,14 +21453,14 @@ end)()
 	}
 	pg.base.activity_template[5407] = {
 		mark = 20240627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5407,
 		page_core = "",
 		config_data = {
@@ -21469,8 +21469,8 @@ end)()
 	}
 	pg.base.activity_template[5408] = {
 		mark = 20240627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 421,
@@ -21483,14 +21483,14 @@ end)()
 	}
 	pg.base.activity_template[5409] = {
 		mark = 20240627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 91,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5409,
 		page_core = "",
 		config_data = {
@@ -21509,14 +21509,14 @@ end)()
 	}
 	pg.base.activity_template[5410] = {
 		mark = 20240620,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5410,
 		page_core = "",
 		config_data = {
@@ -21528,13 +21528,13 @@ end)()
 	}
 	pg.base.activity_template[5415] = {
 		mark = 20240711,
-		title_res_tag = "haitianskin",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "haitianskin",
 		id = 5415,
 		page_core = "",
 		config_data = {
@@ -21574,14 +21574,14 @@ end)()
 	}
 	pg.base.activity_template[5418] = {
 		mark = 20240718,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5418,
 		page_core = "",
 		config_data = {
@@ -21593,14 +21593,14 @@ end)()
 	}
 	pg.base.activity_template[5420] = {
 		mark = 20240718,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5420,
 		page_core = "",
 		config_data = {
@@ -21609,26 +21609,26 @@ end)()
 	}
 	pg.base.activity_template[5421] = {
 		mark = 20240718,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 18,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5421,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5422] = {
 		mark = 20240718,
-		title_res_tag = "yingxiV3_frame",
 		type = 87,
 		login_pop = 0,
 		config_id = 20,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "yingxiV3_frame",
 		id = 5422,
 		page_core = "",
 		config_data = {},
@@ -21666,8 +21666,8 @@ end)()
 	}
 	pg.base.activity_template[5423] = {
 		mark = 20240718,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -21684,13 +21684,13 @@ end)()
 	}
 	pg.base.activity_template[5424] = {
 		mark = 20240718,
-		title_res_tag = "YidaliV2_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 60,
 		is_show = 44,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 5424,
 		page_core = "",
 		config_data = {},
@@ -21701,27 +21701,27 @@ end)()
 	}
 	pg.base.activity_template[5425] = {
 		mark = 20240718,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5425,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5426] = {
 		mark = 20240718,
-		title_res_tag = "",
 		page_info = "",
 		type = 10,
 		login_pop = 0,
 		config_id = 5425,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5426,
 		page_core = "",
 		config_data = {},
@@ -21755,12 +21755,12 @@ end)()
 	}
 	pg.base.activity_template[5427] = {
 		mark = 20240718,
-		title_res_tag = "yingxiV3_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 48,
+		title_res_tag = "yingxiV3_main",
 		id = 5427,
 		page_core = "",
 		config_data = {
@@ -21781,8 +21781,8 @@ end)()
 	}
 	pg.base.activity_template[5428] = {
 		mark = 20240718,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -21808,14 +21808,14 @@ end)()
 ;(function()
 	pg.base.activity_template[5429] = {
 		mark = 20240718,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5429,
 		page_core = "",
 		config_data = {
@@ -21843,8 +21843,8 @@ end)()
 	}
 	pg.base.activity_template[5430] = {
 		mark = 20240718,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 422,
@@ -21857,14 +21857,14 @@ end)()
 	}
 	pg.base.activity_template[5431] = {
 		mark = 20240718,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5431,
 		page_core = "",
 		config_data = {
@@ -21878,13 +21878,13 @@ end)()
 	}
 	pg.base.activity_template[5432] = {
 		mark = 20240718,
-		title_res_tag = "yingxiV3_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5432,
 		is_show = 44,
 		config_client = "",
+		title_res_tag = "yingxiV3_pt",
 		id = 5432,
 		page_core = "",
 		config_data = {},
@@ -21895,8 +21895,8 @@ end)()
 	}
 	pg.base.activity_template[5433] = {
 		mark = 20240718,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -21937,21 +21937,21 @@ end)()
 				1,
 				1
 			},
+			pt_id = 422,
 			use_secretary = false,
-			painting = "jiaweisi_pt",
-			pt_id = 422
+			painting = "jiaweisi_pt"
 		}
 	}
 	pg.base.activity_template[5434] = {
 		mark = 20240718,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5434,
 		page_core = "",
 		config_data = {
@@ -21963,14 +21963,14 @@ end)()
 	}
 	pg.base.activity_template[5435] = {
 		mark = 20240725,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5435,
 		page_core = "",
 		config_data = {
@@ -21979,13 +21979,13 @@ end)()
 	}
 	pg.base.activity_template[5436] = {
 		mark = 20240725,
-		title_res_tag = "yamaijia_fuke",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "yamaijia_fuke",
 		id = 5436,
 		page_core = "",
 		config_data = {
@@ -22018,13 +22018,13 @@ end)()
 	}
 	pg.base.activity_template[5460] = {
 		mark = 20240725,
-		title_res_tag = "monopoly_car2024",
 		time = "stop",
 		type = 51,
 		login_pop = 0,
 		config_id = 8,
 		is_show = 48,
 		config_client = "",
+		title_res_tag = "monopoly_car2024",
 		id = 5460,
 		page_core = "",
 		config_data = {},
@@ -22035,14 +22035,14 @@ end)()
 	}
 	pg.base.activity_template[5461] = {
 		mark = 20240725,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5461,
 		page_core = "",
 		config_data = {
@@ -22051,8 +22051,8 @@ end)()
 	}
 	pg.base.activity_template[5501] = {
 		mark = 20240725,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -22077,14 +22077,14 @@ end)()
 	}
 	pg.base.activity_template[5502] = {
 		mark = 20240725,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5502,
 		page_core = "",
 		config_data = {
@@ -22095,14 +22095,14 @@ end)()
 	}
 	pg.base.activity_template[5503] = {
 		mark = 20240725,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5503,
 		page_core = "",
 		config_data = {
@@ -22116,12 +22116,12 @@ end)()
 	}
 	pg.base.activity_template[5504] = {
 		mark = 20240725,
-		title_res_tag = "skin_SummerRacing",
 		time = "stop",
 		type = 86,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 47,
+		title_res_tag = "skin_SummerRacing",
 		id = 5504,
 		page_core = "",
 		config_data = {
@@ -22149,12 +22149,12 @@ end)()
 	}
 	pg.base.activity_template[5505] = {
 		mark = 20240725,
-		title_res_tag = "HuanMeng_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5505,
 		is_show = 46,
+		title_res_tag = "HuanMeng_pt",
 		id = 5505,
 		page_core = "",
 		config_data = {},
@@ -22168,8 +22168,8 @@ end)()
 	}
 	pg.base.activity_template[5506] = {
 		mark = 20240725,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 30,
@@ -22179,29 +22179,29 @@ end)()
 		page_core = "",
 		config_data = {},
 		config_client = {
-			name = "sitelasibao_expup_name",
 			icon = "sitelasibao_expup",
+			name = "sitelasibao_expup_name",
 			desc = "sitelasibao_expup_desc"
 		}
 	}
 	pg.base.activity_template[5507] = {
 		mark = 20240725,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5507,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5508] = {
 		mark = 20240725,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -22243,21 +22243,21 @@ end)()
 				1,
 				1
 			},
+			pt_id = 426,
 			use_secretary = false,
-			painting = "sitelasibao_pt",
-			pt_id = 426
+			painting = "sitelasibao_pt"
 		}
 	}
 	pg.base.activity_template[5509] = {
 		mark = 20240725,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5509,
 		page_core = "",
 		config_data = {
@@ -22280,8 +22280,8 @@ end)()
 	}
 	pg.base.activity_template[5510] = {
 		mark = 20240725,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 426,
@@ -22294,12 +22294,12 @@ end)()
 	}
 	pg.base.activity_template[5511] = {
 		mark = 20240808,
-		title_res_tag = "Georgia_catchup",
 		time = "stop",
 		type = 69,
 		login_pop = 0,
 		config_id = 27,
 		is_show = 44,
+		title_res_tag = "Georgia_catchup",
 		id = 5511,
 		page_core = "",
 		config_data = {},
@@ -22313,12 +22313,12 @@ end)()
 	}
 	pg.base.activity_template[5512] = {
 		mark = 20240808,
-		title_res_tag = "zhuhongmiju",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 46,
+		title_res_tag = "zhuhongmiju",
 		id = 5512,
 		page_core = "",
 		config_data = {
@@ -22383,13 +22383,13 @@ end)()
 	}
 	pg.base.activity_template[5513] = {
 		mark = 20240808,
-		title_res_tag = "activity",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 21,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "activity",
 		id = 5513,
 		page_core = "",
 		config_data = {},
@@ -22400,26 +22400,26 @@ end)()
 	}
 	pg.base.activity_template[5514] = {
 		mark = 20240808,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 31,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5514,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5521] = {
 		mark = 20240815,
-		title_res_tag = "tieyiqingfeng",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 49,
+		title_res_tag = "tieyiqingfeng",
 		id = 5521,
 		page_core = "",
 		config_data = {
@@ -22440,8 +22440,8 @@ end)()
 	}
 	pg.base.activity_template[5522] = {
 		mark = 20240815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -22465,8 +22465,8 @@ end)()
 	}
 	pg.base.activity_template[5523] = {
 		mark = 20240815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 116,
 		login_pop = 0,
 		config_id = 0,
@@ -22525,13 +22525,13 @@ end)()
 	}
 	pg.base.activity_template[5524] = {
 		mark = 20240815,
-		title_res_tag = "tieyiqingfeng_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5524,
 		is_show = 48,
 		config_client = "",
+		title_res_tag = "tieyiqingfeng_pt",
 		id = 5524,
 		page_core = "",
 		config_data = {},
@@ -22542,14 +22542,14 @@ end)()
 	}
 	pg.base.activity_template[5525] = {
 		mark = 20240815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5525,
 		page_core = "",
 		config_data = {
@@ -22561,14 +22561,14 @@ end)()
 	}
 	pg.base.activity_template[5526] = {
 		mark = 20240815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5526,
 		page_core = "",
 		config_data = {
@@ -22598,14 +22598,14 @@ end)()
 	}
 	pg.base.activity_template[5527] = {
 		mark = 20240815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5527,
 		page_core = "",
 		config_data = {
@@ -22614,7 +22614,6 @@ end)()
 	}
 	pg.base.activity_template[5528] = {
 		mark = 20240815,
-		title_res_tag = "",
 		page_info = "",
 		type = 16,
 		login_pop = 0,
@@ -22622,6 +22621,7 @@ end)()
 		is_show = 0,
 		config_data = "100",
 		config_client = "",
+		title_res_tag = "",
 		id = 5528,
 		page_core = "",
 		time = {
@@ -22654,13 +22654,13 @@ end)()
 	}
 	pg.base.activity_template[5529] = {
 		mark = 20240815,
-		title_res_tag = "",
 		page_info = "",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5529,
 		page_core = "",
 		config_data = {
@@ -22701,26 +22701,26 @@ end)()
 	}
 	pg.base.activity_template[5530] = {
 		mark = 20240815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5530,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5531] = {
 		mark = 20240815,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5531,
 		page_core = "",
 		config_data = {
@@ -22786,15 +22786,15 @@ end)()
 				1,
 				1
 			},
+			pt_id = 427,
 			use_secretary = false,
-			painting = "fage_pt",
-			pt_id = 427
+			painting = "fage_pt"
 		}
 	}
 	pg.base.activity_template[5532] = {
 		mark = 20240815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 56,
@@ -22807,14 +22807,14 @@ end)()
 	}
 	pg.base.activity_template[5533] = {
 		mark = 20240815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5533,
 		page_core = "",
 		config_data = {
@@ -22827,14 +22827,14 @@ end)()
 	}
 	pg.base.activity_template[5534] = {
 		mark = 20240815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5534,
 		page_core = "",
 		config_data = {
@@ -22869,8 +22869,8 @@ end)()
 	}
 	pg.base.activity_template[5535] = {
 		mark = 20240815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 117,
 		login_pop = 0,
 		config_id = 65014,
@@ -22904,14 +22904,14 @@ end)()
 	}
 	pg.base.activity_template[5536] = {
 		mark = 20240815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5536,
 		page_core = "",
 		config_data = {
@@ -22931,13 +22931,13 @@ end)()
 	}
 	pg.base.activity_template[5537] = {
 		mark = 20240815,
-		title_res_tag = "dianqi",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 47,
 		config_client = "",
+		title_res_tag = "dianqi",
 		id = 5537,
 		page_core = "",
 		config_data = {
@@ -22977,8 +22977,8 @@ end)()
 	}
 	pg.base.activity_template[5541] = {
 		mark = 20240829,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -22999,14 +22999,14 @@ end)()
 	}
 	pg.base.activity_template[5542] = {
 		mark = 20240829,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5542,
 		page_core = "",
 		config_data = {
@@ -23022,13 +23022,13 @@ end)()
 	}
 	pg.base.activity_template[5543] = {
 		mark = 20240829,
-		title_res_tag = "RuiFengSp",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5543,
 		is_show = 41,
 		config_client = "",
+		title_res_tag = "RuiFengSp",
 		id = 5543,
 		page_core = "",
 		config_data = {},
@@ -23039,8 +23039,8 @@ end)()
 	}
 	pg.base.activity_template[5544] = {
 		mark = 20240829,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 429,
@@ -23053,14 +23053,14 @@ end)()
 	}
 	pg.base.activity_template[5545] = {
 		mark = 20240829,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5545,
 		page_core = "",
 		config_data = {
@@ -23069,8 +23069,8 @@ end)()
 	}
 	pg.base.activity_template[5546] = {
 		mark = 20240829,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -23095,14 +23095,14 @@ end)()
 	}
 	pg.base.activity_template[5547] = {
 		mark = 20240905,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5547,
 		page_core = "",
 		config_data = {
@@ -23115,12 +23115,12 @@ end)()
 	}
 	pg.base.activity_template[5548] = {
 		mark = 20240905,
-		title_res_tag = "dreamland_sign",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 47,
+		title_res_tag = "dreamland_sign",
 		id = 5548,
 		page_core = "",
 		config_data = {
@@ -23166,14 +23166,14 @@ end)()
 	}
 	pg.base.activity_template[5549] = {
 		mark = 20240815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5549,
 		page_core = "",
 		config_data = {
@@ -23194,12 +23194,12 @@ end)()
 	}
 	pg.base.activity_template[5550] = {
 		mark = 20240905,
-		title_res_tag = "Georgia_catchup",
 		time = "stop",
 		type = 69,
 		login_pop = 0,
 		config_id = 28,
 		is_show = 42,
+		title_res_tag = "Georgia_catchup",
 		id = 5550,
 		page_core = "",
 		config_data = {},
@@ -23213,12 +23213,12 @@ end)()
 	}
 	pg.base.activity_template[5551] = {
 		mark = 20240905,
-		title_res_tag = "huijuyucianzhichen",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 42,
+		title_res_tag = "huijuyucianzhichen",
 		id = 5551,
 		page_core = "",
 		config_data = {
@@ -23283,13 +23283,13 @@ end)()
 	}
 	pg.base.activity_template[5552] = {
 		mark = 20240905,
-		title_res_tag = "activity",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 22,
 		is_show = 41,
 		config_client = "",
+		title_res_tag = "activity",
 		id = 5552,
 		page_core = "",
 		config_data = {},
@@ -23300,22 +23300,22 @@ end)()
 	}
 	pg.base.activity_template[5553] = {
 		mark = 20240905,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 32,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5553,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5560] = {
 		mark = 20240912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 118,
 		login_pop = 0,
 		config_id = 0,
@@ -23331,14 +23331,14 @@ end)()
 	}
 	pg.base.activity_template[5561] = {
 		mark = 20240912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 100,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5561,
 		page_core = "",
 		config_data = {
@@ -23349,12 +23349,12 @@ end)()
 	}
 	pg.base.activity_template[5562] = {
 		mark = 20240912,
-		title_res_tag = "huanxingcanghongzhiyan",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 46,
+		title_res_tag = "huanxingcanghongzhiyan",
 		id = 5562,
 		page_core = "",
 		config_data = {
@@ -23376,8 +23376,8 @@ end)()
 	}
 	pg.base.activity_template[5563] = {
 		mark = 20240912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -23403,41 +23403,41 @@ end)()
 	}
 	pg.base.activity_template[5564] = {
 		mark = 20240912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 57,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5564,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5565] = {
 		mark = 20240912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 30,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5565,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5566] = {
 		mark = 20240912,
-		title_res_tag = "huanxingcanghongzhiyan_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5566,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "huanxingcanghongzhiyan_pt",
 		id = 5566,
 		page_core = "",
 		config_data = {},
@@ -23448,14 +23448,14 @@ end)()
 	}
 	pg.base.activity_template[5567] = {
 		mark = 20240912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5567,
 		page_core = "",
 		config_data = {
@@ -23467,13 +23467,13 @@ end)()
 	}
 	pg.base.activity_template[5569] = {
 		mark = 20240912,
-		title_res_tag = "japan_seventh_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 62,
 		is_show = 42,
 		config_client = "",
+		title_res_tag = "japan_seventh_login",
 		id = 5569,
 		page_core = "",
 		config_data = {},
@@ -23484,8 +23484,8 @@ end)()
 	}
 	pg.base.activity_template[5572] = {
 		mark = 20240912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -23534,15 +23534,15 @@ end)()
 				1,
 				1
 			},
+			pt_id = 431,
 			use_secretary = false,
-			painting = "birui_alter_pt",
-			pt_id = 431
+			painting = "birui_alter_pt"
 		}
 	}
 	pg.base.activity_template[5573] = {
 		mark = 20240912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
@@ -23558,36 +23558,36 @@ end)()
 	}
 	pg.base.activity_template[5574] = {
 		mark = 20240912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 5573,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5574,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5575] = {
 		mark = 20240912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5575,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5576] = {
 		mark = 20240912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 431,
@@ -23600,14 +23600,14 @@ end)()
 	}
 	pg.base.activity_template[5577] = {
 		mark = 20240912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5577,
 		page_core = "",
 		config_data = {
@@ -23621,14 +23621,14 @@ end)()
 	}
 	pg.base.activity_template[5578] = {
 		mark = 20240912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5578,
 		page_core = "",
 		config_data = {
@@ -23637,12 +23637,12 @@ end)()
 	}
 	pg.base.activity_template[5581] = {
 		mark = 20240919,
-		title_res_tag = "TianlangxingEmoji",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 47,
+		title_res_tag = "TianlangxingEmoji",
 		id = 5581,
 		page_core = "",
 		config_data = {
@@ -23695,14 +23695,14 @@ end)()
 	}
 	pg.base.activity_template[5582] = {
 		mark = 20240919,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5582,
 		page_core = "",
 		config_data = {
@@ -23711,13 +23711,13 @@ end)()
 	}
 	pg.base.activity_template[5583] = {
 		mark = 20240926,
-		title_res_tag = "Javelin_dressSkin",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 48,
 		config_client = "",
+		title_res_tag = "Javelin_dressSkin",
 		id = 5583,
 		page_core = "",
 		config_data = {
@@ -23757,13 +23757,13 @@ end)()
 	}
 	pg.base.activity_template[5585] = {
 		mark = 20241010,
-		title_res_tag = "jifu_skin",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 44,
 		config_client = "",
+		title_res_tag = "jifu_skin",
 		id = 5585,
 		page_core = "",
 		config_data = {
@@ -23803,14 +23803,14 @@ end)()
 	}
 	pg.base.activity_template[5590] = {
 		mark = 20241017,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5590,
 		page_core = "",
 		config_data = {
@@ -23819,14 +23819,14 @@ end)()
 	}
 	pg.base.activity_template[5591] = {
 		mark = 20241017,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5591,
 		page_core = "",
 		config_data = {
@@ -23838,27 +23838,27 @@ end)()
 	}
 	pg.base.activity_template[5592] = {
 		mark = 20241017,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 19,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5592,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5593] = {
 		mark = 20241017,
-		title_res_tag = "sading_frame",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 23,
 		is_show = 44,
 		config_client = "",
+		title_res_tag = "sading_frame",
 		id = 5593,
 		page_core = "",
 		config_data = {},
@@ -23869,8 +23869,8 @@ end)()
 	}
 	pg.base.activity_template[5594] = {
 		mark = 20241017,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -23887,13 +23887,13 @@ end)()
 	}
 	pg.base.activity_template[5595] = {
 		mark = 20241017,
-		title_res_tag = "YidaliV2_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 63,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 5595,
 		page_core = "",
 		config_data = {},
@@ -23904,26 +23904,26 @@ end)()
 	}
 	pg.base.activity_template[5596] = {
 		mark = 20241017,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5596,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5597] = {
 		mark = 20241017,
-		title_res_tag = "yidaliV3_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 49,
+		title_res_tag = "yidaliV3_main",
 		id = 5597,
 		page_core = "",
 		config_data = {
@@ -23944,8 +23944,8 @@ end)()
 	}
 	pg.base.activity_template[5598] = {
 		mark = 20241017,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -23969,14 +23969,14 @@ end)()
 	}
 	pg.base.activity_template[5599] = {
 		mark = 20241017,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5599,
 		page_core = "",
 		config_data = {
@@ -24004,8 +24004,8 @@ end)()
 	}
 	pg.base.activity_template[5600] = {
 		mark = 20241017,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 433,
@@ -24018,14 +24018,14 @@ end)()
 	}
 	pg.base.activity_template[5601] = {
 		mark = 20241017,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5601,
 		page_core = "",
 		config_data = {
@@ -24039,12 +24039,12 @@ end)()
 	}
 	pg.base.activity_template[5602] = {
 		mark = 20241017,
-		title_res_tag = "yidaliV3_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5602,
 		is_show = 45,
+		title_res_tag = "yidaliV3_pt",
 		id = 5602,
 		page_core = "",
 		config_data = {},
@@ -24058,8 +24058,8 @@ end)()
 	}
 	pg.base.activity_template[5603] = {
 		mark = 20241017,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -24099,9 +24099,9 @@ end)()
 				1,
 				1
 			},
+			pt_id = 433,
 			painting = "zhusaipei_pt",
 			use_secretary = false,
-			pt_id = 433,
 			outline = {
 				0,
 				0,
@@ -24112,12 +24112,12 @@ end)()
 	}
 	pg.base.activity_template[5604] = {
 		mark = 20241017,
-		title_res_tag = "yidaliV3_skin",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 46,
+		title_res_tag = "yidaliV3_skin",
 		id = 5604,
 		page_core = "",
 		config_data = {
@@ -24175,14 +24175,14 @@ end)()
 	}
 	pg.base.activity_template[5617] = {
 		mark = 20241024,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5617,
 		page_core = "",
 		config_data = {
@@ -24191,14 +24191,14 @@ end)()
 	}
 	pg.base.activity_template[5618] = {
 		mark = 20241024,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5618,
 		page_core = "",
 		config_data = {
@@ -24210,7 +24210,6 @@ end)()
 	}
 	pg.base.activity_template[5619] = {
 		mark = 20241024,
-		title_res_tag = "",
 		page_info = "",
 		type = 16,
 		login_pop = 0,
@@ -24218,6 +24217,7 @@ end)()
 		is_show = 0,
 		config_data = "100",
 		config_client = "",
+		title_res_tag = "",
 		id = 5619,
 		page_core = "",
 		time = {
@@ -24250,14 +24250,14 @@ end)()
 	}
 	pg.base.activity_template[5620] = {
 		mark = 20241024,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5620,
 		page_core = "",
 		config_data = {
@@ -24290,12 +24290,12 @@ end)()
 	}
 	pg.base.activity_template[5621] = {
 		mark = 20241024,
-		title_res_tag = "StormSeaMainPage",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 49,
+		title_res_tag = "StormSeaMainPage",
 		id = 5621,
 		page_core = "",
 		config_data = {
@@ -24319,14 +24319,14 @@ end)()
 	}
 	pg.base.activity_template[5622] = {
 		mark = 20241024,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5622,
 		page_core = "",
 		config_data = {
@@ -24341,12 +24341,12 @@ end)()
 	}
 	pg.base.activity_template[5623] = {
 		mark = 20241024,
-		title_res_tag = "GhostSkinStory",
 		time = "stop",
 		type = 117,
 		login_pop = 0,
 		config_id = 65037,
 		is_show = 47,
+		title_res_tag = "GhostSkinStory",
 		id = 5623,
 		page_core = "",
 		config_data = {},
@@ -24408,14 +24408,14 @@ end)()
 	}
 	pg.base.activity_template[5624] = {
 		mark = 20241024,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5624,
 		page_core = "",
 		config_data = {
@@ -24440,12 +24440,12 @@ end)()
 	}
 	pg.base.activity_template[5625] = {
 		mark = 20241024,
-		title_res_tag = "pirate",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 46,
+		title_res_tag = "pirate",
 		id = 5625,
 		page_core = "",
 		config_data = {
@@ -24520,8 +24520,8 @@ end)()
 	}
 	pg.base.activity_template[5626] = {
 		mark = 20241024,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 50,
@@ -24543,8 +24543,8 @@ end)()
 	}
 	pg.base.activity_template[5627] = {
 		mark = 20241024,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
@@ -24584,8 +24584,8 @@ end)()
 ;(function()
 	pg.base.activity_template[5628] = {
 		mark = 20241024,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 5,
@@ -24615,26 +24615,26 @@ end)()
 	}
 	pg.base.activity_template[5629] = {
 		mark = 20241024,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 58,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5629,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5630] = {
 		mark = 20241024,
-		title_res_tag = "StormSeaPtPage",
 		type = 74,
 		login_pop = 0,
 		config_id = 5630,
 		is_show = 48,
 		config_client = "",
+		title_res_tag = "StormSeaPtPage",
 		id = 5630,
 		page_core = "",
 		config_data = {},
@@ -24672,12 +24672,12 @@ end)()
 	}
 	pg.base.activity_template[5631] = {
 		mark = 20241024,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5631,
 		page_core = "",
 		config_data = {
@@ -24749,9 +24749,9 @@ end)()
 				1,
 				1
 			},
+			pt_id = 435,
 			painting = "hemuhao_pt",
 			use_secretary = false,
-			pt_id = 435,
 			outline = {
 				0,
 				0,
@@ -24762,14 +24762,14 @@ end)()
 	}
 	pg.base.activity_template[5632] = {
 		mark = 20241024,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5632,
 		page_core = "",
 		config_data = {
@@ -24781,8 +24781,8 @@ end)()
 	}
 	pg.base.activity_template[5633] = {
 		mark = 20241114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
@@ -24797,41 +24797,41 @@ end)()
 	}
 	pg.base.activity_template[5634] = {
 		mark = 20241114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 5633,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5634,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5637] = {
 		mark = 20241114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 33,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5637,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5638] = {
 		mark = 20241114,
-		title_res_tag = "japanV3_frame",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 24,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "japanV3_frame",
 		id = 5638,
 		page_core = "",
 		config_data = {},
@@ -24842,8 +24842,8 @@ end)()
 	}
 	pg.base.activity_template[5639] = {
 		mark = 20241114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -24860,13 +24860,13 @@ end)()
 	}
 	pg.base.activity_template[5640] = {
 		mark = 20241114,
-		title_res_tag = "YidaliV2_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 64,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 5640,
 		page_core = "",
 		config_data = {},
@@ -24877,12 +24877,12 @@ end)()
 	}
 	pg.base.activity_template[5641] = {
 		mark = 20241114,
-		title_res_tag = "japanV3_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 49,
+		title_res_tag = "japanV3_main",
 		id = 5641,
 		page_core = "",
 		config_data = {
@@ -24903,8 +24903,8 @@ end)()
 	}
 	pg.base.activity_template[5642] = {
 		mark = 20241114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -24928,14 +24928,14 @@ end)()
 	}
 	pg.base.activity_template[5643] = {
 		mark = 20241114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5643,
 		page_core = "",
 		config_data = {
@@ -24963,8 +24963,8 @@ end)()
 	}
 	pg.base.activity_template[5644] = {
 		mark = 20241114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 437,
@@ -24977,14 +24977,14 @@ end)()
 	}
 	pg.base.activity_template[5645] = {
 		mark = 20241114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5645,
 		page_core = "",
 		config_data = {
@@ -24998,13 +24998,13 @@ end)()
 	}
 	pg.base.activity_template[5646] = {
 		mark = 20241114,
-		title_res_tag = "japanV3_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5646,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "japanV3_pt",
 		id = 5646,
 		page_core = "",
 		config_data = {},
@@ -25015,8 +25015,8 @@ end)()
 	}
 	pg.base.activity_template[5647] = {
 		mark = 20241114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -25061,21 +25061,21 @@ end)()
 				1,
 				1
 			},
+			pt_id = 437,
 			use_secretary = false,
-			painting = "ruoyue_pt",
-			pt_id = 437
+			painting = "ruoyue_pt"
 		}
 	}
 	pg.base.activity_template[5648] = {
 		mark = 20241114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5648,
 		page_core = "",
 		config_data = {
@@ -25087,14 +25087,14 @@ end)()
 	}
 	pg.base.activity_template[5649] = {
 		mark = 20241114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5649,
 		page_core = "",
 		config_data = {
@@ -25103,8 +25103,8 @@ end)()
 	}
 	pg.base.activity_template[5650] = {
 		mark = 20241114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 120,
 		login_pop = 0,
 		config_id = 0,
@@ -25179,8 +25179,8 @@ end)()
 	}
 	pg.base.activity_template[5651] = {
 		mark = 20241114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -25288,13 +25288,13 @@ end)()
 	}
 	pg.base.activity_template[5652] = {
 		mark = 20241114,
-		title_res_tag = "",
 		page_info = "",
 		type = 68,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5652,
 		page_core = "",
 		config_data = {},
@@ -25328,12 +25328,12 @@ end)()
 	}
 	pg.base.activity_template[5653] = {
 		mark = 20241114,
-		id = 5653,
-		title_res_tag = "blackfriday",
 		type = 74,
 		login_pop = 0,
 		config_id = 5653,
 		is_show = 41,
+		title_res_tag = "blackfriday",
+		id = 5653,
 		page_core = "",
 		config_data = {
 			70716,
@@ -25722,8 +25722,8 @@ end)()
 	}
 	pg.base.activity_template[5654] = {
 		mark = 20241114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 109,
 		login_pop = 0,
 		config_id = 2,
@@ -25742,8 +25742,8 @@ end)()
 	}
 	pg.base.activity_template[5655] = {
 		mark = 20241114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 108,
 		login_pop = 0,
 		config_id = 0,
@@ -25784,12 +25784,12 @@ end)()
 	}
 	pg.base.activity_template[5656] = {
 		mark = 20241114,
-		title_res_tag = "japanV3_skin",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 48,
+		title_res_tag = "japanV3_skin",
 		id = 5656,
 		page_core = "",
 		config_data = {
@@ -25847,12 +25847,12 @@ end)()
 	}
 	pg.base.activity_template[5679] = {
 		mark = 20241121,
-		title_res_tag = "weixianfamingpojinzhong",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "weixianfamingpojinzhong",
 		id = 5679,
 		page_core = "",
 		config_data = {
@@ -25883,8 +25883,8 @@ end)()
 	}
 	pg.base.activity_template[5680] = {
 		mark = 20241121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -25929,13 +25929,13 @@ end)()
 	}
 	pg.base.activity_template[5681] = {
 		mark = 20241121,
-		title_res_tag = "",
 		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 59,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5681,
 		page_core = "",
 		config_data = {},
@@ -25946,14 +25946,14 @@ end)()
 	}
 	pg.base.activity_template[5682] = {
 		mark = 20241121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5682,
 		page_core = "",
 		config_data = {
@@ -26020,8 +26020,8 @@ end)()
 	}
 	pg.base.activity_template[5683] = {
 		mark = 20241121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 440,
@@ -26034,14 +26034,14 @@ end)()
 	}
 	pg.base.activity_template[5684] = {
 		mark = 20241121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5684,
 		page_core = "",
 		config_data = {
@@ -26055,12 +26055,12 @@ end)()
 	}
 	pg.base.activity_template[5685] = {
 		mark = 20241121,
-		title_res_tag = "zuozhanshouhuoleijizhong",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5685,
 		is_show = 49,
+		title_res_tag = "zuozhanshouhuoleijizhong",
 		id = 5685,
 		page_core = "",
 		config_data = {},
@@ -26081,8 +26081,8 @@ end)()
 	}
 	pg.base.activity_template[5686] = {
 		mark = 20241121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -26125,21 +26125,21 @@ end)()
 				1,
 				1
 			},
+			pt_id = 440,
 			use_secretary = false,
-			painting = "mengmeng_pt",
-			pt_id = 440
+			painting = "mengmeng_pt"
 		}
 	}
 	pg.base.activity_template[5687] = {
 		mark = 20241121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5687,
 		page_core = "",
 		config_data = {
@@ -26151,14 +26151,14 @@ end)()
 	}
 	pg.base.activity_template[5688] = {
 		mark = 20241121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5688,
 		page_core = "",
 		config_data = {
@@ -26167,12 +26167,12 @@ end)()
 	}
 	pg.base.activity_template[5689] = {
 		mark = 20241121,
-		title_res_tag = "",
 		page_info = "",
 		type = 21,
 		login_pop = 0,
 		config_id = 904414,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5689,
 		page_core = "",
 		config_data = {
@@ -26241,12 +26241,12 @@ end)()
 	}
 	pg.base.activity_template[5690] = {
 		mark = 20241121,
-		title_res_tag = "tolovecollect",
 		time = "stop",
 		type = 103,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 48,
+		title_res_tag = "tolovecollect",
 		id = 5690,
 		page_core = "",
 		config_data = {},
@@ -26296,12 +26296,12 @@ end)()
 	}
 	pg.base.activity_template[5691] = {
 		mark = 20241121,
-		title_res_tag = "",
 		time = "stop",
 		type = 1001,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5691,
 		page_core = "",
 		config_data = {
@@ -26331,28 +26331,28 @@ end)()
 	}
 	pg.base.activity_template[5692] = {
 		mark = 20241121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5692,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5693] = {
 		mark = 20241121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5693,
 		page_core = "",
 		config_data = {
@@ -26366,8 +26366,8 @@ end)()
 	}
 	pg.base.activity_template[5694] = {
 		mark = 20241121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 441,
@@ -26380,13 +26380,13 @@ end)()
 	}
 	pg.base.activity_template[5695] = {
 		mark = 20241205,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5695,
 		page_core = "",
 		config_data = {
@@ -26426,12 +26426,12 @@ end)()
 	}
 	pg.base.activity_template[5698] = {
 		mark = 20241212,
-		title_res_tag = "Georgia_catchup",
 		time = "stop",
 		type = 69,
 		login_pop = 0,
 		config_id = 29,
 		is_show = 44,
+		title_res_tag = "Georgia_catchup",
 		id = 5698,
 		page_core = "",
 		config_data = {},
@@ -26445,12 +26445,12 @@ end)()
 	}
 	pg.base.activity_template[5699] = {
 		mark = 20241212,
-		title_res_tag = "lingyuwaideguitu",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 43,
+		title_res_tag = "lingyuwaideguitu",
 		id = 5699,
 		page_core = "",
 		config_data = {
@@ -26505,13 +26505,13 @@ end)()
 	}
 	pg.base.activity_template[5700] = {
 		mark = 20241212,
-		title_res_tag = "activity",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 25,
 		is_show = 42,
 		config_client = "",
+		title_res_tag = "activity",
 		id = 5700,
 		page_core = "",
 		config_data = {},
@@ -26522,28 +26522,28 @@ end)()
 	}
 	pg.base.activity_template[5701] = {
 		mark = 20241212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 34,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5701,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5707] = {
 		mark = 20241219,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5707,
 		page_core = "",
 		config_data = {
@@ -26552,12 +26552,12 @@ end)()
 	}
 	pg.base.activity_template[5711] = {
 		mark = 20241219,
-		title_res_tag = "xingguangxiadeyuhui",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "xingguangxiadeyuhui",
 		id = 5711,
 		page_core = "",
 		config_data = {
@@ -26579,8 +26579,8 @@ end)()
 	}
 	pg.base.activity_template[5712] = {
 		mark = 20241219,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -26606,14 +26606,14 @@ end)()
 	}
 	pg.base.activity_template[5713] = {
 		mark = 20241219,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5713,
 		page_core = "",
 		config_data = {
@@ -26625,14 +26625,14 @@ end)()
 	}
 	pg.base.activity_template[5714] = {
 		mark = 20241219,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5714,
 		page_core = "",
 		config_data = {
@@ -26663,14 +26663,14 @@ end)()
 	}
 	pg.base.activity_template[5715] = {
 		mark = 20241219,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5715,
 		page_core = "",
 		config_data = {
@@ -26684,8 +26684,8 @@ end)()
 	}
 	pg.base.activity_template[5716] = {
 		mark = 20241219,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 448,
@@ -26698,26 +26698,26 @@ end)()
 	}
 	pg.base.activity_template[5717] = {
 		mark = 20241219,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 60,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5717,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5718] = {
 		mark = 20241219,
-		title_res_tag = "xingguangxiadeyuhui_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5718,
 		is_show = 47,
+		title_res_tag = "xingguangxiadeyuhui_pt",
 		id = 5718,
 		page_core = "",
 		config_data = {},
@@ -26739,8 +26739,8 @@ end)()
 	}
 	pg.base.activity_template[5719] = {
 		mark = 20241219,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -26793,19 +26793,19 @@ end)()
 				1,
 				1
 			},
+			pt_id = 448,
 			use_secretary = false,
-			painting = "xipeier_pt",
-			pt_id = 448
+			painting = "xipeier_pt"
 		}
 	}
 	pg.base.activity_template[5720] = {
 		mark = 20241219,
-		title_res_tag = "hsxuyuan",
 		time = "stop",
 		type = 63,
 		login_pop = 0,
 		config_id = 6,
 		is_show = 48,
+		title_res_tag = "hsxuyuan",
 		id = 5720,
 		page_core = "",
 		config_data = {},
@@ -26827,12 +26827,12 @@ end)()
 	}
 	pg.base.activity_template[5721] = {
 		mark = 20241219,
-		title_res_tag = "jieri_1",
 		time = "stop",
 		type = 86,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 45,
+		title_res_tag = "jieri_1",
 		id = 5721,
 		page_core = "",
 		config_data = {
@@ -26872,28 +26872,28 @@ end)()
 	}
 	pg.base.activity_template[5722] = {
 		mark = 20241219,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 110,
 		login_pop = 0,
 		config_id = 5,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5722,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5723] = {
 		mark = 20241219,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5723,
 		page_core = "",
 		config_data = {
@@ -26906,40 +26906,40 @@ end)()
 	}
 	pg.base.activity_template[5724] = {
 		mark = 20241219,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5724,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5725] = {
 		mark = 20241219,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 5724,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5725,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5726] = {
 		mark = 20241219,
-		title_res_tag = "urexchange",
 		time = "stop",
 		type = 115,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 48,
+		title_res_tag = "urexchange",
 		id = 5726,
 		page_core = "",
 		config_data = {},
@@ -26948,11 +26948,11 @@ end)()
 			ui_name = "UrExchangeZ52Page"
 		},
 		config_client = {
-			shopId = 5719,
 			uPtId = 449,
 			activitytime = 5714,
-			expedition = 9803,
+			shopId = 5719,
 			ptId = 448,
+			expedition = 9803,
 			taskConfig = {
 				{
 					1,
@@ -27023,14 +27023,14 @@ end)()
 	}
 	pg.base.activity_template[5732] = {
 		mark = 20241219,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5732,
 		page_core = "",
 		config_data = {
@@ -27043,14 +27043,14 @@ end)()
 	}
 	pg.base.activity_template[5733] = {
 		mark = 20241219,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5733,
 		page_core = "",
 		config_data = {
@@ -27067,13 +27067,13 @@ end)()
 	}
 	pg.base.activity_template[5734] = {
 		mark = 20241219,
-		title_res_tag = "VampireSkin",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "VampireSkin",
 		id = 5734,
 		page_core = "",
 		config_data = {
@@ -27113,12 +27113,12 @@ end)()
 	}
 	pg.base.activity_template[5735] = {
 		mark = 20241226,
-		id = 5735,
-		title_res_tag = "skin_magazine5",
 		type = 86,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 45,
+		title_res_tag = "skin_magazine5",
+		id = 5735,
 		page_core = "",
 		config_data = {
 			21062,
@@ -27180,12 +27180,12 @@ end)()
 	}
 	pg.base.activity_template[5736] = {
 		mark = 20250102,
-		id = 5736,
-		title_res_tag = "collection_event_pt",
 		type = 11,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 44,
+		title_res_tag = "collection_event_pt",
+		id = 5736,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -27225,8 +27225,8 @@ end)()
 	}
 	pg.base.activity_template[5737] = {
 		mark = 20250102,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -27256,9 +27256,9 @@ end)()
 				0.925,
 				1
 			},
+			painting = "mengfeisi_pt",
 			pt_id = 453,
 			use_secretary = false,
-			painting = "mengfeisi_pt",
 			event_shop = true,
 			outline = {
 				0,
@@ -27270,14 +27270,14 @@ end)()
 	}
 	pg.base.activity_template[5738] = {
 		mark = 20241226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5738,
 		page_core = "",
 		config_data = {
@@ -27286,13 +27286,13 @@ end)()
 	}
 	pg.base.activity_template[5739] = {
 		mark = 20241226,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5739,
 		page_core = "",
 		config_data = {
@@ -27335,13 +27335,13 @@ end)()
 	}
 	pg.base.activity_template[5745] = {
 		mark = 20250109,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 22,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5745,
 		page_core = "",
 		config_data = {},
@@ -27375,13 +27375,13 @@ end)()
 	}
 	pg.base.activity_template[5746] = {
 		mark = 20250109,
-		title_res_tag = "meixi_ii_frame",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 26,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "meixi_ii_frame",
 		id = 5746,
 		page_core = "",
 		config_data = {},
@@ -27392,12 +27392,12 @@ end)()
 	}
 	pg.base.activity_template[5747] = {
 		mark = 20250109,
-		title_res_tag = "",
 		page_info = "",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5747,
 		page_core = "",
 		config_data = {
@@ -27436,12 +27436,12 @@ end)()
 	}
 	pg.base.activity_template[5748] = {
 		mark = 20250109,
-		title_res_tag = "YidaliV2_login",
 		type = 3,
 		login_pop = 0,
 		config_id = 66,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 5748,
 		page_core = "",
 		config_data = {},
@@ -27479,12 +27479,12 @@ end)()
 	}
 	pg.base.activity_template[5749] = {
 		mark = 20250109,
-		id = 5749,
-		title_res_tag = "AmericanII_main",
 		type = 12,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 49,
+		title_res_tag = "AmericanII_main",
+		id = 5749,
 		page_core = "",
 		config_data = {
 			1700001,
@@ -27531,12 +27531,12 @@ end)()
 	}
 	pg.base.activity_template[5750] = {
 		mark = 20250109,
-		title_res_tag = "",
 		page_info = "",
 		type = 12,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5750,
 		page_core = "",
 		config_data = {
@@ -27582,13 +27582,13 @@ end)()
 	}
 	pg.base.activity_template[5751] = {
 		mark = 20250109,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5751,
 		page_core = "",
 		config_data = {
@@ -27643,8 +27643,8 @@ end)()
 	}
 	pg.base.activity_template[5752] = {
 		mark = 20250109,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 458,
@@ -27657,14 +27657,14 @@ end)()
 	}
 	pg.base.activity_template[5753] = {
 		mark = 20250109,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5753,
 		page_core = "",
 		config_data = {
@@ -27678,12 +27678,12 @@ end)()
 	}
 	pg.base.activity_template[5754] = {
 		mark = 20250109,
-		title_res_tag = "AmericanII_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5754,
 		is_show = 46,
+		title_res_tag = "AmericanII_pt",
 		id = 5754,
 		page_core = "",
 		config_data = {},
@@ -27697,8 +27697,8 @@ end)()
 	}
 	pg.base.activity_template[5755] = {
 		mark = 20250109,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -27744,20 +27744,20 @@ end)()
 				1,
 				1
 			},
+			pt_id = 458,
 			use_secretary = false,
-			painting = "dahuangfengII_pt",
-			pt_id = 458
+			painting = "dahuangfengII_pt"
 		}
 	}
 	pg.base.activity_template[5756] = {
 		mark = 20250109,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5756,
 		page_core = "",
 		config_data = {
@@ -27796,13 +27796,13 @@ end)()
 	}
 	pg.base.activity_template[5757] = {
 		mark = 20250109,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5757,
 		page_core = "",
 		config_data = {
@@ -27838,12 +27838,12 @@ end)()
 	}
 	pg.base.activity_template[5758] = {
 		mark = 20250109,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5758,
 		page_core = "",
 		config_data = {},
@@ -27880,26 +27880,26 @@ end)()
 	}
 	pg.base.activity_template[5759] = {
 		mark = 20250109,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 5758,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5759,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5760] = {
 		mark = 20250109,
-		id = 5760,
-		title_res_tag = "AmericanII_skin",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 47,
+		title_res_tag = "AmericanII_skin",
+		id = 5760,
 		page_core = "",
 		config_data = {
 			{
@@ -27983,12 +27983,12 @@ end)()
 	}
 	pg.base.activity_template[5765] = {
 		mark = 20250116,
-		title_res_tag = "",
 		type = 57,
 		login_pop = 0,
 		config_id = 61,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5765,
 		page_core = "",
 		config_data = {},
@@ -28026,13 +28026,13 @@ end)()
 	}
 	pg.base.activity_template[5766] = {
 		mark = 20250116,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
 		config_data = "activity_drop_5766",
+		title_res_tag = "",
 		id = 5766,
 		page_core = "",
 		time = {
@@ -28081,13 +28081,13 @@ end)()
 	}
 	pg.base.activity_template[5767] = {
 		mark = 20250116,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5767,
 		page_core = "",
 		config_data = {
@@ -28127,12 +28127,12 @@ end)()
 	}
 	pg.base.activity_template[5768] = {
 		mark = 20250116,
-		id = 5768,
-		title_res_tag = "jianwu",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "jianwu",
+		id = 5768,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -28173,14 +28173,14 @@ end)()
 	}
 	pg.base.activity_template[5769] = {
 		mark = 20250116,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5769,
 		page_core = "",
 		config_data = {
@@ -28197,13 +28197,13 @@ end)()
 	}
 	pg.base.activity_template[5770] = {
 		mark = 20250116,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5770,
 		page_core = "",
 		config_data = {
@@ -28242,13 +28242,13 @@ end)()
 	}
 	pg.base.activity_template[5771] = {
 		mark = 20250116,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5771,
 		page_core = "",
 		config_data = {
@@ -28287,8 +28287,8 @@ end)()
 	}
 	pg.base.activity_template[5772] = {
 		mark = 20250116,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 52,
 		login_pop = 0,
 		config_id = 13,
@@ -28299,8 +28299,8 @@ end)()
 		config_data = {},
 		config_client = {
 			scene = "ActivityBossJianwuScene",
-			buff_scene = "ActivityBossJianwuBuffSelectLayer",
 			entrance_bg = "activitybanner/temp10",
+			buff_scene = "ActivityBossJianwuBuffSelectLayer",
 			story = {
 				{
 					10000,
@@ -28327,27 +28327,27 @@ end)()
 	}
 	pg.base.activity_template[5773] = {
 		mark = 20250116,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5773,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5773,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5774] = {
 		mark = 20250116,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5774,
 		page_core = "",
 		config_data = {
@@ -28389,7 +28389,6 @@ end)()
 	}
 	pg.base.activity_template[5776] = {
 		mark = 20250116,
-		title_res_tag = "",
 		page_info = "",
 		type = 46,
 		login_pop = 0,
@@ -28397,6 +28396,7 @@ end)()
 		is_show = 0,
 		config_data = "100",
 		config_client = "",
+		title_res_tag = "",
 		id = 5776,
 		page_core = "",
 		time = {
@@ -28431,12 +28431,12 @@ end)()
 ;(function()
 	pg.base.activity_template[5777] = {
 		mark = 20250116,
-		title_res_tag = "skin_spring3",
 		time = "stop",
 		type = 86,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 47,
+		title_res_tag = "skin_spring3",
 		id = 5777,
 		page_core = "",
 		config_data = {
@@ -28468,13 +28468,13 @@ end)()
 	}
 	pg.base.activity_template[5778] = {
 		mark = 20250116,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5778,
 		page_core = "",
 		config_data = {
@@ -28510,12 +28510,12 @@ end)()
 	}
 	pg.base.activity_template[5779] = {
 		mark = 20250116,
-		title_res_tag = "",
 		page_info = "",
 		type = 64,
 		login_pop = 0,
 		config_id = 6,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5779,
 		page_core = "",
 		config_data = {},
@@ -28569,12 +28569,12 @@ end)()
 	}
 	pg.base.activity_template[5780] = {
 		mark = 20250116,
-		title_res_tag = "",
 		page_info = "",
 		type = 43,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5780,
 		page_core = "",
 		config_data = {
@@ -28640,13 +28640,13 @@ end)()
 	}
 	pg.base.activity_template[5781] = {
 		mark = 20250116,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5781,
 		page_core = "",
 		config_data = {
@@ -28699,12 +28699,12 @@ end)()
 	}
 	pg.base.activity_template[5782] = {
 		mark = 20250116,
-		title_res_tag = "fubo",
 		type = 3,
 		login_pop = 0,
 		config_id = 67,
 		is_show = 48,
 		config_client = "",
+		title_res_tag = "fubo",
 		id = 5782,
 		page_core = "",
 		config_data = {},
@@ -28742,12 +28742,12 @@ end)()
 	}
 	pg.base.activity_template[5783] = {
 		mark = 20250116,
-		id = 5783,
-		title_res_tag = "NewYearGreeting",
 		type = 74,
 		login_pop = 0,
 		config_id = 5783,
 		is_show = 49,
+		title_res_tag = "NewYearGreeting",
+		id = 5783,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -28789,13 +28789,13 @@ end)()
 	}
 	pg.base.activity_template[5784] = {
 		mark = 20250116,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5784,
 		page_core = "",
 		config_data = {
@@ -28856,12 +28856,12 @@ end)()
 	}
 	pg.base.activity_template[5785] = {
 		mark = 20250123,
-		title_res_tag = "",
 		page_info = "",
 		type = 74,
 		login_pop = 0,
 		config_id = 5785,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5785,
 		page_core = "",
 		config_data = {},
@@ -28904,13 +28904,13 @@ end)()
 	}
 	pg.base.activity_template[5786] = {
 		mark = 20250123,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5786,
 		page_core = "",
 		config_data = {
@@ -28961,12 +28961,12 @@ end)()
 	}
 	pg.base.activity_template[5787] = {
 		mark = 20250123,
-		title_res_tag = "",
 		page_info = "",
 		type = 100,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5787,
 		page_core = "",
 		config_data = {
@@ -29015,13 +29015,13 @@ end)()
 	}
 	pg.base.activity_template[5788] = {
 		mark = 20250123,
-		title_res_tag = "",
 		page_info = "",
 		type = 21,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5788,
 		page_core = "",
 		config_data = {
@@ -29068,13 +29068,13 @@ end)()
 	}
 	pg.base.activity_template[5789] = {
 		mark = 20250123,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5789,
 		page_core = "",
 		config_data = {
@@ -29110,12 +29110,12 @@ end)()
 	}
 	pg.base.activity_template[5790] = {
 		mark = 20250123,
-		id = 5790,
-		title_res_tag = "spring4",
 		type = 86,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 47,
+		title_res_tag = "spring4",
+		id = 5790,
 		page_core = "",
 		config_data = {
 			21221,
@@ -29173,13 +29173,13 @@ end)()
 	}
 	pg.base.activity_template[5791] = {
 		mark = 20250123,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5791,
 		page_core = "",
 		config_data = {
@@ -29219,14 +29219,14 @@ end)()
 	}
 	pg.base.activity_template[5792] = {
 		mark = 20250206,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5792,
 		page_core = "",
 		config_data = {
@@ -29249,14 +29249,14 @@ end)()
 	}
 	pg.base.activity_template[5793] = {
 		mark = 20250206,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5793,
 		page_core = "",
 		config_data = {
@@ -29270,8 +29270,8 @@ end)()
 	}
 	pg.base.activity_template[5794] = {
 		mark = 20250206,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 470,
@@ -29284,12 +29284,12 @@ end)()
 	}
 	pg.base.activity_template[5795] = {
 		mark = 20250206,
-		id = 5795,
-		title_res_tag = "bulvxieersp_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 5795,
 		is_show = 48,
+		title_res_tag = "bulvxieersp_pt",
+		id = 5795,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -29329,12 +29329,12 @@ end)()
 	}
 	pg.base.activity_template[5796] = {
 		mark = 20250206,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5796,
 		page_core = "",
 		config_data = {
@@ -29401,21 +29401,21 @@ end)()
 				1,
 				1
 			},
+			pt_id = 470,
 			use_secretary = false,
-			painting = "bulvxieer_pt",
-			pt_id = 470
+			painting = "bulvxieer_pt"
 		}
 	}
 	pg.base.activity_template[5797] = {
 		mark = 20250206,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5797,
 		page_core = "",
 		config_data = {
@@ -29424,8 +29424,8 @@ end)()
 	}
 	pg.base.activity_template[5798] = {
 		mark = 20250206,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
@@ -29453,8 +29453,8 @@ end)()
 	}
 	pg.base.activity_template[5799] = {
 		mark = 20250206,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -29471,13 +29471,13 @@ end)()
 	}
 	pg.base.activity_template[5800] = {
 		mark = 20250206,
-		title_res_tag = "dexiV3_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 68,
 		is_show = 48,
 		config_client = "",
+		title_res_tag = "dexiV3_login",
 		id = 5800,
 		page_core = "",
 		config_data = {},
@@ -29488,14 +29488,14 @@ end)()
 	}
 	pg.base.activity_template[5801] = {
 		mark = 20250206,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5801,
 		page_core = "",
 		config_data = {
@@ -29507,12 +29507,12 @@ end)()
 	}
 	pg.base.activity_template[5802] = {
 		mark = 20250206,
-		title_res_tag = "bulvxieersp_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 49,
+		title_res_tag = "bulvxieersp_main",
 		id = 5802,
 		page_core = "",
 		config_data = {
@@ -29533,12 +29533,12 @@ end)()
 	}
 	pg.base.activity_template[5803] = {
 		mark = 20250206,
-		title_res_tag = "",
 		page_info = "",
 		type = 57,
 		login_pop = 0,
 		config_id = 62,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5803,
 		page_core = "",
 		config_data = {},
@@ -29575,12 +29575,12 @@ end)()
 	}
 	pg.base.activity_template[5806] = {
 		mark = 20250213,
-		title_res_tag = "ValentineQte",
 		type = 57,
 		login_pop = 0,
 		config_id = 63,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "ValentineQte",
 		id = 5806,
 		page_core = "",
 		config_data = {},
@@ -29618,13 +29618,13 @@ end)()
 	}
 	pg.base.activity_template[5807] = {
 		mark = 20250213,
-		title_res_tag = "",
 		page_info = "",
 		type = 29,
 		login_pop = 0,
 		config_id = 15,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5807,
 		page_core = "",
 		config_data = {
@@ -29667,12 +29667,12 @@ end)()
 	}
 	pg.base.activity_template[5808] = {
 		mark = 20250220,
-		title_res_tag = "Georgia_catchup",
 		time = "stop",
 		type = 69,
 		login_pop = 0,
 		config_id = 30,
 		is_show = 45,
+		title_res_tag = "Georgia_catchup",
 		id = 5808,
 		page_core = "",
 		config_data = {},
@@ -29686,12 +29686,12 @@ end)()
 	}
 	pg.base.activity_template[5809] = {
 		mark = 20250220,
-		title_res_tag = "yidaliv4",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 46,
+		title_res_tag = "yidaliv4",
 		id = 5809,
 		page_core = "",
 		config_data = {
@@ -29756,13 +29756,13 @@ end)()
 	}
 	pg.base.activity_template[5810] = {
 		mark = 20250220,
-		title_res_tag = "activity4",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 27,
 		is_show = 47,
 		config_client = "",
+		title_res_tag = "activity4",
 		id = 5810,
 		page_core = "",
 		config_data = {},
@@ -29773,13 +29773,13 @@ end)()
 	}
 	pg.base.activity_template[5811] = {
 		mark = 20250220,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 35,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5811,
 		page_core = "",
 		config_data = {},
@@ -29813,14 +29813,14 @@ end)()
 	}
 	pg.base.activity_template[5812] = {
 		mark = 20250227,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5812,
 		page_core = "",
 		config_data = {
@@ -29837,12 +29837,12 @@ end)()
 	}
 	pg.base.activity_template[5821] = {
 		mark = 20250227,
-		id = 5821,
-		title_res_tag = "raffaello_main",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "raffaello_main",
+		id = 5821,
 		page_core = "",
 		config_data = {
 			1890001,
@@ -29890,12 +29890,12 @@ end)()
 	}
 	pg.base.activity_template[5822] = {
 		mark = 20250227,
-		title_res_tag = "",
 		page_info = "",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5822,
 		page_core = "",
 		config_data = {
@@ -29943,13 +29943,13 @@ end)()
 	}
 	pg.base.activity_template[5823] = {
 		mark = 20250227,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5823,
 		page_core = "",
 		config_data = {
@@ -30006,8 +30006,8 @@ end)()
 	}
 	pg.base.activity_template[5824] = {
 		mark = 20250227,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 476,
@@ -30020,14 +30020,14 @@ end)()
 	}
 	pg.base.activity_template[5825] = {
 		mark = 20250227,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5825,
 		page_core = "",
 		config_data = {
@@ -30041,13 +30041,13 @@ end)()
 	}
 	pg.base.activity_template[5826] = {
 		mark = 20250227,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5826,
 		page_core = "",
 		config_data = {
@@ -30083,13 +30083,13 @@ end)()
 	}
 	pg.base.activity_template[5827] = {
 		mark = 20250227,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5827,
 		page_core = "",
 		config_data = {
@@ -30128,12 +30128,12 @@ end)()
 	}
 	pg.base.activity_template[5828] = {
 		mark = 20250227,
-		title_res_tag = "raffaello_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5828,
 		is_show = 49,
+		title_res_tag = "raffaello_pt",
 		id = 5828,
 		page_core = "",
 		config_data = {},
@@ -30155,8 +30155,8 @@ end)()
 	}
 	pg.base.activity_template[5829] = {
 		mark = 20250227,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -30201,19 +30201,19 @@ end)()
 				1,
 				1
 			},
+			pt_id = 476,
 			use_secretary = false,
-			painting = "andelieyam_pt",
-			pt_id = 476
+			painting = "andelieyam_pt"
 		}
 	}
 	pg.base.activity_template[5830] = {
 		mark = 20250227,
-		id = 5830,
-		title_res_tag = "theNileRiverSkin",
 		type = 86,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 48,
+		title_res_tag = "theNileRiverSkin",
+		id = 5830,
 		page_core = "",
 		config_data = {
 			21287,
@@ -30271,13 +30271,13 @@ end)()
 	}
 	pg.base.activity_template[5845] = {
 		mark = 20250227,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5845,
 		page_core = "",
 		config_data = {
@@ -30318,13 +30318,13 @@ end)()
 	}
 	pg.base.activity_template[5846] = {
 		mark = 20250227,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5846,
 		page_core = "",
 		config_data = {},
@@ -30358,28 +30358,28 @@ end)()
 	}
 	pg.base.activity_template[5847] = {
 		mark = 20250227,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 5846,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5847,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5848] = {
 		mark = 20250313,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5848,
 		page_core = "",
 		config_data = {
@@ -30392,26 +30392,26 @@ end)()
 	}
 	pg.base.activity_template[5850] = {
 		mark = 20250320,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 68,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5850,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5852] = {
 		mark = 20250320,
-		title_res_tag = "SkinDiscount_School",
 		time = "stop",
 		type = 124,
 		login_pop = 0,
 		config_id = 998555,
 		is_show = 49,
+		title_res_tag = "SkinDiscount_School",
 		id = 5852,
 		page_core = "",
 		config_data = {
@@ -30503,14 +30503,14 @@ end)()
 			ui_name = "SkinEncoreLoginPage"
 		},
 		config_client = {
-			sub_act_id = 5870,
-			item_id = 65550
+			item_id = 65550,
+			sub_act_id = 5870
 		}
 	}
 	pg.base.activity_template[5853] = {
 		mark = 20250320,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
@@ -30525,27 +30525,27 @@ end)()
 	}
 	pg.base.activity_template[5854] = {
 		mark = 20250320,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 5853,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5854,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5855] = {
 		mark = 20250320,
-		title_res_tag = "yingxiV4_frame",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 28,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "yingxiV4_frame",
 		id = 5855,
 		page_core = "",
 		config_data = {},
@@ -30556,26 +30556,26 @@ end)()
 	}
 	pg.base.activity_template[5856] = {
 		mark = 20250320,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 23,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5856,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5857] = {
 		mark = 20250320,
-		title_res_tag = "yingxiV4_skirmish",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 45,
+		title_res_tag = "yingxiV4_skirmish",
 		id = 5857,
 		page_core = "",
 		config_data = {
@@ -30640,8 +30640,8 @@ end)()
 	}
 	pg.base.activity_template[5858] = {
 		mark = 20250320,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -30658,13 +30658,13 @@ end)()
 	}
 	pg.base.activity_template[5859] = {
 		mark = 20250320,
-		title_res_tag = "YidaliV2_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 70,
 		is_show = 44,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 5859,
 		page_core = "",
 		config_data = {},
@@ -30675,12 +30675,12 @@ end)()
 	}
 	pg.base.activity_template[5860] = {
 		mark = 20250320,
-		title_res_tag = "yingxiV4_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 48,
+		title_res_tag = "yingxiV4_main",
 		id = 5860,
 		page_core = "",
 		config_data = {
@@ -30701,8 +30701,8 @@ end)()
 	}
 	pg.base.activity_template[5861] = {
 		mark = 20250320,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -30726,14 +30726,14 @@ end)()
 	}
 	pg.base.activity_template[5862] = {
 		mark = 20250320,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5862,
 		page_core = "",
 		config_data = {
@@ -30761,12 +30761,12 @@ end)()
 	}
 	pg.base.activity_template[5864] = {
 		mark = 20250320,
-		title_res_tag = "yingxiV4_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5864,
 		is_show = 47,
+		title_res_tag = "yingxiV4_pt",
 		id = 5864,
 		page_core = "",
 		config_data = {},
@@ -30787,8 +30787,8 @@ end)()
 	}
 	pg.base.activity_template[5865] = {
 		mark = 20250320,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -30833,21 +30833,21 @@ end)()
 				1,
 				1
 			},
+			pt_id = 478,
 			use_secretary = false,
-			painting = "huangjiaxiangshu_pt",
-			pt_id = 478
+			painting = "huangjiaxiangshu_pt"
 		}
 	}
 	pg.base.activity_template[5866] = {
 		mark = 20250320,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5866,
 		page_core = "",
 		config_data = {
@@ -30861,8 +30861,8 @@ end)()
 	}
 	pg.base.activity_template[5867] = {
 		mark = 20250320,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 478,
@@ -30875,14 +30875,14 @@ end)()
 	}
 	pg.base.activity_template[5868] = {
 		mark = 20250320,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5868,
 		page_core = "",
 		config_data = {
@@ -30894,14 +30894,14 @@ end)()
 	}
 	pg.base.activity_template[5869] = {
 		mark = 20250320,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5869,
 		page_core = "",
 		config_data = {
@@ -30910,13 +30910,13 @@ end)()
 	}
 	pg.base.activity_template[5870] = {
 		mark = 20250320,
-		title_res_tag = "",
 		page_info = "",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5870,
 		page_core = "",
 		config_data = {
@@ -30960,12 +30960,12 @@ end)()
 	}
 	pg.base.activity_template[5871] = {
 		mark = 20250327,
-		id = 5871,
-		title_res_tag = "20250327main",
 		type = 123,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "20250327main",
+		id = 5871,
 		page_core = "",
 		config_data = {
 			2001,
@@ -31014,12 +31014,12 @@ end)()
 			ui_name = "FulankelinMainPage"
 		},
 		config_client = {
-			scene = "clue map",
-			bgm2 = "theme-room-rosy",
-			storyTaskId = 21650,
-			afterStory = "SHENGULAIXIN11",
-			entrance_bg = "activitybanner/temp10",
 			enterStory = "SHENGULAIXIN1",
+			afterStory = "SHENGULAIXIN11",
+			scene = "clue map",
+			storyTaskId = 21650,
+			bgm2 = "theme-room-rosy",
+			entrance_bg = "activitybanner/temp10",
 			clue_site = {
 				{
 					6,
@@ -31200,13 +31200,13 @@ end)()
 	}
 	pg.base.activity_template[5872] = {
 		mark = 20250327,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5872,
 		page_core = "",
 		config_data = {
@@ -31244,12 +31244,12 @@ end)()
 	}
 	pg.base.activity_template[5873] = {
 		mark = 20250227,
-		title_res_tag = "20250327pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5873,
 		is_show = 47,
+		title_res_tag = "20250327pt",
 		id = 5873,
 		page_core = "",
 		config_data = {},
@@ -31269,13 +31269,13 @@ end)()
 	}
 	pg.base.activity_template[5874] = {
 		mark = 20250327,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5874,
 		page_core = "",
 		config_data = {
@@ -31314,13 +31314,13 @@ end)()
 	}
 	pg.base.activity_template[5875] = {
 		mark = 20250327,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5875,
 		page_core = "",
 		config_data = {
@@ -31364,13 +31364,13 @@ end)()
 	}
 	pg.base.activity_template[5876] = {
 		mark = 20250327,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5876,
 		page_core = "",
 		config_data = {
@@ -31410,13 +31410,13 @@ end)()
 	}
 	pg.base.activity_template[5877] = {
 		mark = 20250327,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5877,
 		page_core = "",
 		config_data = {
@@ -31605,13 +31605,13 @@ end)()
 	}
 	pg.base.activity_template[5878] = {
 		mark = 20250327,
-		title_res_tag = "",
 		page_info = "",
 		type = 23,
 		login_pop = 0,
 		config_id = 5879,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5878,
 		page_core = "",
 		config_data = {},
@@ -31645,12 +31645,12 @@ end)()
 	}
 	pg.base.activity_template[5879] = {
 		mark = 20250327,
-		id = 5879,
-		title_res_tag = "2025aprilfool",
 		type = 21,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "2025aprilfool",
+		id = 5879,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -31685,9 +31685,9 @@ end)()
 			ui_name = "AprilFoolDiscovery2025Page"
 		},
 		config_client = {
-			comStory = "BULIZHANDUIDAPOGANGQUWEIJI2",
 			subView = "AprilFoolSuperBurinSubView2",
 			lastChapter = 1360006,
+			comStory = "BULIZHANDUIDAPOGANGQUWEIJI2",
 			guideName = {
 				"BULIZHANDUIDAPOGANGQUWEIJI1"
 			}
@@ -31695,12 +31695,12 @@ end)()
 	}
 	pg.base.activity_template[5880] = {
 		mark = 20250327,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5880,
 		page_core = "",
 		config_data = {},
@@ -31750,13 +31750,13 @@ end)()
 	}
 	pg.base.activity_template[5881] = {
 		mark = 20250327,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5881,
 		page_core = "",
 		config_data = {
@@ -31792,8 +31792,8 @@ end)()
 	}
 	pg.base.activity_template[5882] = {
 		mark = 20250327,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 481,
@@ -31806,13 +31806,13 @@ end)()
 	}
 	pg.base.activity_template[5883] = {
 		mark = 20250327,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5883,
 		page_core = "",
 		config_data = {
@@ -31848,13 +31848,13 @@ end)()
 	}
 	pg.base.activity_template[5884] = {
 		mark = 20250327,
-		title_res_tag = "",
 		page_info = "",
 		type = 41,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5884,
 		page_core = "",
 		config_data = {
@@ -31890,12 +31890,12 @@ end)()
 	}
 	pg.base.activity_template[5885] = {
 		mark = 20250410,
-		title_res_tag = "xiaokewei_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 5885,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "xiaokewei_pt",
 		id = 5885,
 		page_core = "",
 		config_data = {},
@@ -31933,12 +31933,12 @@ end)()
 	}
 	pg.base.activity_template[5886] = {
 		mark = 20250410,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5886,
 		page_core = "",
 		config_data = {
@@ -31980,12 +31980,12 @@ end)()
 	}
 	pg.base.activity_template[5887] = {
 		mark = 20250417,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5887,
 		page_core = "",
 		config_data = {},
@@ -32035,12 +32035,12 @@ end)()
 	}
 	pg.base.activity_template[5888] = {
 		mark = 20250417,
-		title_res_tag = "",
 		page_info = "",
 		type = 93,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5888,
 		page_core = "",
 		config_data = {
@@ -32079,8 +32079,8 @@ end)()
 		},
 		config_client = {
 			scene = "BossRushKurskScene",
-			openActivityStory = "JIDIFENGBAO1",
 			openStory = "JIDIFENGBAO2",
+			openActivityStory = "JIDIFENGBAO1",
 			endStory = "JIDIFENGBAO19",
 			entrance_bg = "activitybanner/temp10",
 			tasks = {
@@ -32113,7 +32113,6 @@ end)()
 	}
 	pg.base.activity_template[5889] = {
 		mark = 20250417,
-		title_res_tag = "",
 		page_info = "",
 		type = 94,
 		login_pop = 0,
@@ -32121,6 +32120,7 @@ end)()
 		is_show = 0,
 		config_data = "0",
 		config_client = "",
+		title_res_tag = "",
 		id = 5889,
 		page_core = "",
 		time = {
@@ -32153,12 +32153,12 @@ end)()
 	}
 	pg.base.activity_template[5890] = {
 		mark = 20250417,
-		title_res_tag = "KurskSP_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5890,
 		is_show = 46,
+		title_res_tag = "KurskSP_pt",
 		id = 5890,
 		page_core = "",
 		config_data = {},
@@ -32172,13 +32172,13 @@ end)()
 	}
 	pg.base.activity_template[5892] = {
 		mark = 20250417,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5892,
 		page_core = "",
 		config_data = {
@@ -32224,13 +32224,13 @@ end)()
 	}
 	pg.base.activity_template[5893] = {
 		mark = 20250417,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5893,
 		page_core = "",
 		config_data = {
@@ -32266,7 +32266,6 @@ end)()
 	}
 	pg.base.activity_template[5894] = {
 		mark = 20250417,
-		title_res_tag = "",
 		page_info = "",
 		type = 16,
 		login_pop = 0,
@@ -32274,6 +32273,7 @@ end)()
 		is_show = 0,
 		config_data = "100",
 		config_client = "",
+		title_res_tag = "",
 		id = 5894,
 		page_core = "",
 		time = {
@@ -32306,12 +32306,12 @@ end)()
 	}
 	pg.base.activity_template[5895] = {
 		mark = 20250417,
-		title_res_tag = "YidaliV2_login",
 		type = 3,
 		login_pop = 0,
 		config_id = 71,
 		is_show = 47,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 5895,
 		page_core = "",
 		config_data = {},
@@ -32349,12 +32349,12 @@ end)()
 	}
 	pg.base.activity_template[5896] = {
 		mark = 20250417,
-		title_res_tag = "",
 		page_info = "",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5896,
 		page_core = "",
 		config_data = {
@@ -32393,12 +32393,12 @@ end)()
 	}
 	pg.base.activity_template[5901] = {
 		mark = 20250424,
-		id = 5901,
-		title_res_tag = "HeLanSP_main",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "HeLanSP_main",
+		id = 5901,
 		page_core = "",
 		config_data = {
 			1910001,
@@ -32447,13 +32447,13 @@ end)()
 	}
 	pg.base.activity_template[5902] = {
 		mark = 20250424,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5902,
 		page_core = "",
 		config_data = {
@@ -32503,12 +32503,12 @@ end)()
 	}
 	pg.base.activity_template[5903] = {
 		mark = 20250424,
-		title_res_tag = "HeLanSP_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5903,
 		is_show = 49,
+		title_res_tag = "HeLanSP_pt",
 		id = 5903,
 		page_core = "",
 		config_data = {},
@@ -32530,8 +32530,8 @@ end)()
 	}
 	pg.base.activity_template[5904] = {
 		mark = 20250424,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 490,
@@ -32544,12 +32544,12 @@ end)()
 	}
 	pg.base.activity_template[5905] = {
 		mark = 20250424,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 5,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5905,
 		page_core = "",
 		config_data = {},
@@ -32587,8 +32587,8 @@ end)()
 	}
 	pg.base.activity_template[5906] = {
 		mark = 20250424,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -32633,20 +32633,20 @@ end)()
 				1,
 				1
 			},
+			pt_id = 490,
 			use_secretary = false,
-			painting = "kashan_pt",
-			pt_id = 490
+			painting = "kashan_pt"
 		}
 	}
 	pg.base.activity_template[5907] = {
 		mark = 20250424,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5907,
 		page_core = "",
 		config_data = {
@@ -32682,13 +32682,13 @@ end)()
 	}
 	pg.base.activity_template[5908] = {
 		mark = 20250424,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5908,
 		page_core = "",
 		config_data = {
@@ -32729,12 +32729,12 @@ end)()
 ;(function()
 	pg.base.activity_template[5909] = {
 		mark = 20250424,
-		title_res_tag = "xiaoankeleiqi_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 5909,
 		is_show = 48,
 		config_client = "",
+		title_res_tag = "xiaoankeleiqi_pt",
 		id = 5909,
 		page_core = "",
 		config_data = {},
@@ -32772,12 +32772,12 @@ end)()
 	}
 	pg.base.activity_template[5910] = {
 		mark = 20250424,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5910,
 		page_core = "",
 		config_data = {
@@ -32819,12 +32819,12 @@ end)()
 	}
 	pg.base.activity_template[5911] = {
 		mark = 20250424,
-		title_res_tag = "SpringMagazine",
 		time = "stop",
 		type = 86,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 47,
+		title_res_tag = "SpringMagazine",
 		id = 5911,
 		page_core = "",
 		config_data = {
@@ -32856,13 +32856,13 @@ end)()
 	}
 	pg.base.activity_template[5912] = {
 		mark = 20250424,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5912,
 		page_core = "",
 		config_data = {
@@ -32901,13 +32901,13 @@ end)()
 	}
 	pg.base.activity_template[5913] = {
 		mark = 20250327,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5913,
 		page_core = "",
 		config_data = {
@@ -32951,12 +32951,12 @@ end)()
 	}
 	pg.base.activity_template[5921] = {
 		mark = 20250514,
-		id = 5921,
-		title_res_tag = "Georgia_catchup",
 		type = 69,
 		login_pop = 0,
 		config_id = 31,
 		is_show = 42,
+		title_res_tag = "Georgia_catchup",
+		id = 5921,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -32996,12 +32996,12 @@ end)()
 	}
 	pg.base.activity_template[5922] = {
 		mark = 20250514,
-		id = 5922,
-		title_res_tag = "HolidayVilla",
 		type = 18,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 44,
+		title_res_tag = "HolidayVilla",
+		id = 5922,
 		page_core = "",
 		config_data = {
 			{
@@ -33073,12 +33073,12 @@ end)()
 	}
 	pg.base.activity_template[5923] = {
 		mark = 20250514,
-		title_res_tag = "activity",
 		type = 87,
 		login_pop = 0,
 		config_id = 29,
 		is_show = 42,
 		config_client = "",
+		title_res_tag = "activity",
 		id = 5923,
 		page_core = "",
 		config_data = {},
@@ -33116,12 +33116,12 @@ end)()
 	}
 	pg.base.activity_template[5924] = {
 		mark = 20250514,
-		id = 5924,
-		title_res_tag = "ExpeditionSkin",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 42,
+		title_res_tag = "ExpeditionSkin",
+		id = 5924,
 		page_core = "",
 		config_data = {
 			{
@@ -33210,13 +33210,13 @@ end)()
 	}
 	pg.base.activity_template[5925] = {
 		mark = 20250514,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 36,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5925,
 		page_core = "",
 		config_data = {},
@@ -33250,13 +33250,13 @@ end)()
 	}
 	pg.base.activity_template[5926] = {
 		mark = 20250514,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5926,
 		page_core = "",
 		config_data = {
@@ -33292,13 +33292,13 @@ end)()
 	}
 	pg.base.activity_template[5927] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5927,
 		page_core = "",
 		config_data = {
@@ -33339,12 +33339,12 @@ end)()
 	}
 	pg.base.activity_template[5941] = {
 		mark = 20250520,
-		id = 5941,
-		title_res_tag = "TrinidadMain",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 49,
+		title_res_tag = "TrinidadMain",
+		id = 5941,
 		page_core = "",
 		config_data = {
 			1920001,
@@ -33392,12 +33392,12 @@ end)()
 	}
 	pg.base.activity_template[5942] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5942,
 		page_core = "",
 		config_data = {
@@ -33445,12 +33445,12 @@ end)()
 	}
 	pg.base.activity_template[5951] = {
 		mark = 20250520,
-		id = 5951,
-		title_res_tag = "xiarichongjian",
 		type = 125,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 43,
+		title_res_tag = "xiarichongjian",
+		id = 5951,
 		page_core = "",
 		config_data = {
 			{
@@ -33724,13 +33724,13 @@ end)()
 	}
 	pg.base.activity_template[5952] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5952,
 		page_core = "",
 		config_data = {
@@ -33801,8 +33801,8 @@ end)()
 	}
 	pg.base.activity_template[5953] = {
 		mark = 20250520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 498,
@@ -33815,14 +33815,14 @@ end)()
 	}
 	pg.base.activity_template[5954] = {
 		mark = 20250520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5954,
 		page_core = "",
 		config_data = {
@@ -33836,13 +33836,13 @@ end)()
 	}
 	pg.base.activity_template[5955] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 110,
 		login_pop = 0,
 		config_id = 6,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5955,
 		page_core = "",
 		config_data = {},
@@ -33876,13 +33876,13 @@ end)()
 	}
 	pg.base.activity_template[5956] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5956,
 		page_core = "",
 		config_data = {
@@ -33922,13 +33922,13 @@ end)()
 	}
 	pg.base.activity_template[5957] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 55,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5957,
 		page_core = "",
 		config_data = {
@@ -33966,12 +33966,12 @@ end)()
 	}
 	pg.base.activity_template[5958] = {
 		mark = 20250520,
-		id = 5958,
-		title_res_tag = "RosePt",
 		type = 74,
 		login_pop = 0,
 		config_id = 5958,
 		is_show = 45,
+		title_res_tag = "RosePt",
+		id = 5958,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -34019,26 +34019,26 @@ end)()
 	}
 	pg.base.activity_template[5959] = {
 		mark = 20250520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 30,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5959,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5960] = {
 		mark = 20250520,
-		title_res_tag = "bazhounianqiandao",
 		type = 3,
 		login_pop = 0,
 		config_id = 73,
 		is_show = 41,
 		config_client = "",
+		title_res_tag = "bazhounianqiandao",
 		id = 5960,
 		page_core = "",
 		config_data = {},
@@ -34076,12 +34076,12 @@ end)()
 	}
 	pg.base.activity_template[5962] = {
 		mark = 20250520,
-		title_res_tag = "zhaodaizhuang",
 		type = 74,
 		login_pop = 0,
 		config_id = 5962,
 		is_show = 44,
 		config_client = "",
+		title_res_tag = "zhaodaizhuang",
 		id = 5962,
 		page_core = "",
 		config_data = {},
@@ -34119,12 +34119,12 @@ end)()
 	}
 	pg.base.activity_template[5963] = {
 		mark = 20250520,
-		id = 5963,
-		title_res_tag = "urexchange",
 		type = 115,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 46,
+		title_res_tag = "urexchange",
+		id = 5963,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -34159,11 +34159,11 @@ end)()
 			ui_name = "UrExTrafalgarPage"
 		},
 		config_client = {
-			shopId = 5964,
 			uPtId = 499,
 			activitytime = 5970,
-			expedition = 9804,
+			shopId = 5964,
 			ptId = 498,
+			expedition = 9804,
 			taskConfig = {
 				{
 					1,
@@ -34234,12 +34234,12 @@ end)()
 	}
 	pg.base.activity_template[5964] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5964,
 		page_core = "",
 		config_data = {
@@ -34310,20 +34310,20 @@ end)()
 				1,
 				1
 			},
+			pt_id = 498,
 			use_secretary = false,
-			painting = "guangrong_meta_pt",
-			pt_id = 498
+			painting = "guangrong_meta_pt"
 		}
 	}
 	pg.base.activity_template[5965] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5965,
 		page_core = "",
 		config_data = {},
@@ -34357,27 +34357,27 @@ end)()
 	}
 	pg.base.activity_template[5966] = {
 		mark = 20250520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 5965,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5966,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5967] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5967,
 		page_core = "",
 		config_data = {
@@ -34425,12 +34425,12 @@ end)()
 	}
 	pg.base.activity_template[5968] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5968,
 		page_core = "",
 		config_data = {
@@ -34561,13 +34561,13 @@ end)()
 	}
 	pg.base.activity_template[5969] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 57,
 		login_pop = 0,
 		config_id = 64,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5969,
 		page_core = "",
 		config_data = {},
@@ -34601,13 +34601,13 @@ end)()
 	}
 	pg.base.activity_template[5970] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5970,
 		page_core = "",
 		config_data = {
@@ -34651,13 +34651,13 @@ end)()
 	}
 	pg.base.activity_template[5971] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5971,
 		page_core = "",
 		config_data = {
@@ -34700,13 +34700,13 @@ end)()
 	}
 	pg.base.activity_template[5972] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5972,
 		page_core = "",
 		config_data = {
@@ -34763,13 +34763,13 @@ end)()
 	}
 	pg.base.activity_template[5973] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5973,
 		page_core = "",
 		config_data = {
@@ -34805,13 +34805,13 @@ end)()
 	}
 	pg.base.activity_template[5974] = {
 		mark = 20240627,
-		title_res_tag = "",
 		page_info = "",
 		type = 91,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5974,
 		page_core = "",
 		config_data = {
@@ -34857,13 +34857,13 @@ end)()
 	}
 	pg.base.activity_template[5975] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5975,
 		page_core = "",
 		config_data = {
@@ -34902,13 +34902,13 @@ end)()
 	}
 	pg.base.activity_template[5976] = {
 		mark = 20250520,
-		title_res_tag = "",
 		page_info = "",
 		type = 57,
 		login_pop = 0,
 		config_id = 65,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5976,
 		page_core = "",
 		config_data = {},
@@ -34942,13 +34942,13 @@ end)()
 	}
 	pg.base.activity_template[5977] = {
 		mark = 20250529,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5977,
 		page_core = "",
 		config_data = {
@@ -34988,13 +34988,13 @@ end)()
 	}
 	pg.base.activity_template[5978] = {
 		mark = 20250529,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5978,
 		page_core = "",
 		config_data = {
@@ -35030,12 +35030,12 @@ end)()
 	}
 	pg.base.activity_template[5979] = {
 		mark = 20250529,
-		id = 5979,
-		title_res_tag = "changfengskin",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 46,
+		title_res_tag = "changfengskin",
+		id = 5979,
 		page_core = "",
 		config_data = {
 			{
@@ -35114,12 +35114,12 @@ end)()
 	}
 	pg.base.activity_template[5980] = {
 		mark = 20250529,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5980,
 		page_core = "",
 		config_data = {
@@ -35161,12 +35161,12 @@ end)()
 	}
 	pg.base.activity_template[5981] = {
 		mark = 20250529,
-		id = 5981,
-		title_res_tag = "little_aijier",
 		type = 74,
 		login_pop = 0,
 		config_id = 5981,
 		is_show = 45,
+		title_res_tag = "little_aijier",
+		id = 5981,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -35206,12 +35206,12 @@ end)()
 	}
 	pg.base.activity_template[5982] = {
 		mark = 20250529,
-		title_res_tag = "",
 		page_info = "",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5982,
 		page_core = "",
 		config_data = {
@@ -35284,13 +35284,13 @@ end)()
 	}
 	pg.base.activity_template[5983] = {
 		mark = 20250529,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5983,
 		page_core = "",
 		config_data = {
@@ -35327,12 +35327,12 @@ end)()
 	}
 	pg.base.activity_template[5984] = {
 		mark = 20250605,
-		id = 5984,
-		title_res_tag = "HeLanSP_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 5984,
 		is_show = 3,
+		title_res_tag = "HeLanSP_pt",
+		id = 5984,
 		page_core = "BRSCoreActivityUI",
 		config_data = {},
 		time = {
@@ -35382,12 +35382,12 @@ end)()
 	}
 	pg.base.activity_template[5985] = {
 		mark = 20250605,
-		title_res_tag = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
 		config_client = "",
+		title_res_tag = "",
 		id = 5985,
 		page_core = "BRSCoreActivityUI",
 		config_data = {},
@@ -35425,12 +35425,12 @@ end)()
 	}
 	pg.base.activity_template[5986] = {
 		mark = 20250605,
-		id = 5986,
-		title_res_tag = "xiaoankeleiqi_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 5986,
 		is_show = 2,
+		title_res_tag = "xiaoankeleiqi_pt",
+		id = 5986,
 		page_core = "BRSCoreActivityUI",
 		config_data = {},
 		time = {
@@ -35480,12 +35480,12 @@ end)()
 	}
 	pg.base.activity_template[5987] = {
 		mark = 20250605,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 5987,
 		page_core = "",
 		config_data = {
@@ -35527,12 +35527,12 @@ end)()
 	}
 	pg.base.activity_template[5988] = {
 		mark = 20250605,
-		title_res_tag = "tolovecollect",
 		type = 103,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 5,
 		config_client = "w{furniture_theme_link={2,{\"scene court yard\",{}}}, medal_link={2,{'TOLOVE_COLLAB_BACKHILL'}}, equipskin_box_link={drop_type=2, drop_id=30362, list={{2,{\"scene shop\",{warp=\"shopstreet\"}}, \"Merit Shop\"}, {2,{\"scene level\",{}}, \"Event Stages\"}}}}",
+		title_res_tag = "tolovecollect",
 		id = 5988,
 		page_core = "BRSCoreActivityUI",
 		config_data = {},
@@ -35570,12 +35570,12 @@ end)()
 	}
 	pg.base.activity_template[5989] = {
 		mark = 20250605,
-		id = 5989,
-		title_res_tag = "",
 		type = 111,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 4,
+		title_res_tag = "",
+		id = 5989,
 		page_core = "BRSCoreActivityUI",
 		config_data = {
 			3001,
@@ -35634,12 +35634,12 @@ end)()
 	}
 	pg.base.activity_template[5990] = {
 		mark = 20250605,
-		id = 5990,
-		title_res_tag = "PlantNaximofu_main",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 44,
+		title_res_tag = "PlantNaximofu_main",
+		id = 5990,
 		page_core = "",
 		config_data = {
 			{
@@ -35716,13 +35716,13 @@ end)()
 	}
 	pg.base.activity_template[5991] = {
 		mark = 20250605,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5991,
 		page_core = "",
 		config_data = {
@@ -35760,13 +35760,13 @@ end)()
 	}
 	pg.base.activity_template[5992] = {
 		mark = 20250605,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5992,
 		page_core = "",
 		config_data = {
@@ -35803,13 +35803,13 @@ end)()
 	}
 	pg.base.activity_template[5993] = {
 		mark = 20250612,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 5993,
 		page_core = "",
 		config_data = {
@@ -35849,13 +35849,13 @@ end)()
 	}
 	pg.base.activity_template[5994] = {
 		mark = 20250612,
-		title_res_tag = "xiaodafeng_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 5994,
 		is_show = 42,
 		config_client = "",
+		title_res_tag = "xiaodafeng_pt",
 		id = 5994,
 		page_core = "",
 		config_data = {},
@@ -35866,8 +35866,8 @@ end)()
 	}
 	pg.base.activity_template[5995] = {
 		mark = 20250612,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -35887,41 +35887,41 @@ end)()
 	}
 	pg.base.activity_template[5996] = {
 		mark = 20250619,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5996,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5997] = {
 		mark = 20250619,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 5996,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5997,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[5998] = {
 		mark = 20250619,
-		title_res_tag = "dexiV3_frame",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 30,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "dexiV3_frame",
 		id = 5998,
 		page_core = "",
 		config_data = {},
@@ -35932,28 +35932,28 @@ end)()
 	}
 	pg.base.activity_template[5999] = {
 		mark = 20250619,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 24,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 5999,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[6024] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 134,
 		login_pop = 0,
 		config_id = 15,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 6024,
 		page_core = "",
 		config_data = {
@@ -35969,12 +35969,12 @@ end)()
 	}
 	pg.base.activity_template[6025] = {
 		mark = 20260417,
-		title_res_tag = "",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "",
 		id = 6025,
 		page_core = "DOACoreActivityUI",
 		config_data = {},
@@ -35988,12 +35988,12 @@ end)()
 	}
 	pg.base.activity_template[6026] = {
 		mark = 20260417,
-		title_res_tag = "xiaoankeleiqi_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 6026,
 		is_show = 2,
+		title_res_tag = "xiaoankeleiqi_pt",
 		id = 6026,
 		page_core = "DOACoreActivityUI",
 		config_data = {},
@@ -36015,8 +36015,8 @@ end)()
 	}
 	pg.base.activity_template[6027] = {
 		mark = 20260417,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 15,
 		login_pop = 0,
 		config_id = 10600111,
@@ -36034,12 +36034,12 @@ end)()
 	}
 	pg.base.activity_template[6028] = {
 		mark = 20260417,
-		title_res_tag = "",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 4,
+		title_res_tag = "",
 		id = 6028,
 		page_core = "DOACoreActivityUI",
 		config_data = {
@@ -36083,13 +36083,13 @@ end)()
 	}
 	pg.base.activity_template[6029] = {
 		mark = 20260417,
-		title_res_tag = "",
 		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 70,
 		is_show = 5,
 		config_client = "",
+		title_res_tag = "",
 		id = 6029,
 		page_core = "DOACoreActivityUI",
 		config_data = {},
@@ -36100,13 +36100,13 @@ end)()
 	}
 	pg.base.activity_template[6030] = {
 		mark = 20260417,
-		title_res_tag = "",
 		time = "stop",
 		type = 91,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 6030,
 		page_core = "DOACoreActivityUI",
 		config_data = {
@@ -36129,12 +36129,12 @@ end)()
 	}
 	pg.base.activity_template[6031] = {
 		mark = 20260417,
-		title_res_tag = "ryza_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 6031,
 		is_show = 3,
+		title_res_tag = "ryza_pt",
 		id = 6031,
 		page_core = "DOACoreActivityUI",
 		config_data = {},
@@ -36155,12 +36155,12 @@ end)()
 	}
 	pg.base.activity_template[6032] = {
 		mark = 20260417,
-		title_res_tag = "",
 		time = "stop",
 		type = 103,
 		login_pop = 0,
 		config_id = 6032,
 		is_show = 6,
+		title_res_tag = "",
 		id = 6032,
 		page_core = "DOACoreActivityUI",
 		config_data = {},
@@ -36213,14 +36213,14 @@ end)()
 	}
 	pg.base.activity_template[6033] = {
 		mark = 20260417,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 6033,
 		page_core = "",
 		config_data = {
@@ -36234,8 +36234,8 @@ end)()
 	}
 	pg.base.activity_template[6034] = {
 		mark = 20260417,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 653,
@@ -36250,8 +36250,8 @@ end)()
 	}
 	pg.base.activity_template[6035] = {
 		mark = 20260417,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -36295,15 +36295,15 @@ end)()
 				1,
 				1
 			},
+			pt_id = 653,
 			use_secretary = false,
-			painting = "zhuzi_DOA_pt",
-			pt_id = 653
+			painting = "zhuzi_DOA_pt"
 		}
 	}
 	pg.base.activity_template[6036] = {
 		mark = 20260417,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -36321,23 +36321,23 @@ end)()
 			2020052
 		},
 		config_client = {
-			entrance_bg = "activitybanner/temp10",
-			PTID = 653,
-			task_id = 25426,
+			order = 1,
 			fightLinkActID = 6036,
-			order = 1
+			task_id = 25426,
+			entrance_bg = "activitybanner/temp10",
+			PTID = 653
 		}
 	}
 	pg.base.activity_template[6037] = {
 		mark = 20260417,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 6037,
 		page_core = "",
 		config_data = {
@@ -36368,14 +36368,14 @@ end)()
 	}
 	pg.base.activity_template[6038] = {
 		mark = 20260417,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 6038,
 		page_core = "",
 		config_data = {
@@ -36387,12 +36387,12 @@ end)()
 	}
 	pg.base.activity_template[6040] = {
 		mark = 20260409,
-		title_res_tag = "votingaward",
 		time = "stop",
 		type = 86,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 39,
+		title_res_tag = "votingaward",
 		id = 6040,
 		page_core = "",
 		config_data = {
@@ -36408,26 +36408,26 @@ end)()
 	}
 	pg.base.activity_template[6041] = {
 		mark = 20260417,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 6041,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50000] = {
 		mark = 20250619,
-		title_res_tag = "bisimai_story",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 46,
+		title_res_tag = "bisimai_story",
 		id = 50000,
 		page_core = "",
 		config_data = {
@@ -36492,8 +36492,8 @@ end)()
 	}
 	pg.base.activity_template[50001] = {
 		mark = 20250619,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -36510,13 +36510,13 @@ end)()
 	}
 	pg.base.activity_template[50002] = {
 		mark = 20250619,
-		title_res_tag = "YidaliV2_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 74,
 		is_show = 43,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 50002,
 		page_core = "",
 		config_data = {},
@@ -36527,12 +36527,12 @@ end)()
 	}
 	pg.base.activity_template[50003] = {
 		mark = 20250619,
-		title_res_tag = "dexiV5_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 48,
+		title_res_tag = "dexiV5_main",
 		id = 50003,
 		page_core = "",
 		config_data = {
@@ -36555,8 +36555,8 @@ end)()
 	}
 	pg.base.activity_template[50004] = {
 		mark = 20250619,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -36582,14 +36582,14 @@ end)()
 	}
 	pg.base.activity_template[50005] = {
 		mark = 20250619,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50005,
 		page_core = "",
 		config_data = {
@@ -36617,12 +36617,12 @@ end)()
 	}
 	pg.base.activity_template[50006] = {
 		mark = 20250619,
-		title_res_tag = "dexiV5_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50006,
 		is_show = 47,
+		title_res_tag = "dexiV5_pt",
 		id = 50006,
 		page_core = "",
 		config_data = {},
@@ -36643,8 +36643,8 @@ end)()
 	}
 	pg.base.activity_template[50007] = {
 		mark = 20250619,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -36689,21 +36689,21 @@ end)()
 				1,
 				1
 			},
+			pt_id = 514,
 			use_secretary = false,
-			painting = "u556_alter_pt",
-			pt_id = 514
+			painting = "u556_alter_pt"
 		}
 	}
 	pg.base.activity_template[50008] = {
 		mark = 20250619,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50008,
 		page_core = "",
 		config_data = {
@@ -36717,8 +36717,8 @@ end)()
 	}
 	pg.base.activity_template[50009] = {
 		mark = 20250619,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 514,
@@ -36731,14 +36731,14 @@ end)()
 	}
 	pg.base.activity_template[50010] = {
 		mark = 20250619,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50010,
 		page_core = "",
 		config_data = {
@@ -36750,14 +36750,14 @@ end)()
 	}
 	pg.base.activity_template[50011] = {
 		mark = 20250619,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50011,
 		page_core = "",
 		config_data = {
@@ -36766,13 +36766,13 @@ end)()
 	}
 	pg.base.activity_template[50012] = {
 		mark = 20250626,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50012,
 		page_core = "",
 		config_data = {},
@@ -36806,12 +36806,12 @@ end)()
 	}
 	pg.base.activity_template[50013] = {
 		mark = 20250626,
-		id = 50013,
-		title_res_tag = "zengke",
 		type = 93,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 48,
+		title_res_tag = "zengke",
+		id = 50013,
 		page_core = "",
 		config_data = {
 			3001,
@@ -36852,10 +36852,10 @@ end)()
 			ui_name = "ZengKeMainPage"
 		},
 		config_client = {
-			scene = "BossRushVerZenkerScene",
-			entrance_bg = "activitybanner/temp10",
 			mediator = "BossRushVerZenkerMediator",
+			scene = "BossRushVerZenkerScene",
 			openStory = "MICAIDUSHIDEXUNZONGZHE1",
+			entrance_bg = "activitybanner/temp10",
 			tasks = {
 				23889
 			},
@@ -36936,8 +36936,8 @@ end)()
 	}
 	pg.base.activity_template[50014] = {
 		mark = 20250626,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 94,
 		login_pop = 0,
 		config_id = 0,
@@ -36950,12 +36950,12 @@ end)()
 	}
 	pg.base.activity_template[50015] = {
 		mark = 20250626,
-		title_res_tag = "zengkept",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50015,
 		is_show = 47,
+		title_res_tag = "zengkept",
 		id = 50015,
 		page_core = "",
 		config_data = {},
@@ -36975,13 +36975,13 @@ end)()
 	}
 	pg.base.activity_template[50016] = {
 		mark = 20250626,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50016,
 		page_core = "",
 		config_data = {
@@ -37020,13 +37020,13 @@ end)()
 	}
 	pg.base.activity_template[50017] = {
 		mark = 20250626,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50017,
 		page_core = "",
 		config_data = {
@@ -37072,13 +37072,13 @@ end)()
 	}
 	pg.base.activity_template[50018] = {
 		mark = 20250626,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50018,
 		page_core = "",
 		config_data = {
@@ -37114,8 +37114,8 @@ end)()
 	}
 	pg.base.activity_template[50019] = {
 		mark = 20250626,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 516,
@@ -37128,13 +37128,13 @@ end)()
 	}
 	pg.base.activity_template[50020] = {
 		mark = 20250626,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50020,
 		page_core = "",
 		config_data = {
@@ -37175,14 +37175,14 @@ end)()
 ;(function()
 	pg.base.activity_template[50021] = {
 		mark = 20250626,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50021,
 		page_core = "",
 		config_data = {
@@ -37199,13 +37199,13 @@ end)()
 	}
 	pg.base.activity_template[50030] = {
 		mark = 20250717,
-		title_res_tag = "daily_challenge_up_activity",
 		time = "stop",
 		type = 126,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 15,
 		config_client = "",
+		title_res_tag = "daily_challenge_up_activity",
 		id = 50030,
 		page_core = "",
 		config_data = {
@@ -37249,12 +37249,12 @@ end)()
 	}
 	pg.base.activity_template[50031] = {
 		mark = 20250717,
-		title_res_tag = "SkinDiscount_School",
 		time = "stop",
 		type = 124,
 		login_pop = 0,
 		config_id = 998555,
 		is_show = 49,
+		title_res_tag = "SkinDiscount_School",
 		id = 50031,
 		page_core = "",
 		config_data = {
@@ -37297,20 +37297,20 @@ end)()
 			ui_name = "SkinEncoreLoginRePage"
 		},
 		config_client = {
-			sub_act_id = 50032,
-			item_id = 65551
+			item_id = 65551,
+			sub_act_id = 50032
 		}
 	}
 	pg.base.activity_template[50032] = {
 		mark = 20250717,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50032,
 		page_core = "",
 		config_data = {
@@ -37327,13 +37327,13 @@ end)()
 	}
 	pg.base.activity_template[50033] = {
 		mark = 20250717,
-		title_res_tag = "LuXieErSkin",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "LuXieErSkin",
 		id = 50033,
 		page_core = "",
 		config_data = {
@@ -37373,26 +37373,26 @@ end)()
 	}
 	pg.base.activity_template[50034] = {
 		mark = 20250717,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 68,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50034,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50042] = {
 		mark = 20250724,
-		title_res_tag = "ryza_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "ryza_main",
 		id = 50042,
 		page_core = "RyzaCoreActivityUI",
 		config_data = {
@@ -37414,19 +37414,19 @@ end)()
 			ui_name = "RyzaMainRePage"
 		},
 		config_client = {
-			order = 2,
+			PTID = 523,
 			entrance_bg = "activitybanner/temp10",
-			PTID = 523
+			order = 2
 		}
 	}
 	pg.base.activity_template[50043] = {
 		mark = 20250724,
-		title_res_tag = "",
 		time = "stop",
 		type = 88,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 3,
+		title_res_tag = "",
 		id = 50043,
 		page_core = "ALYCoreActivityUI",
 		config_data = {},
@@ -37449,12 +37449,12 @@ end)()
 	}
 	pg.base.activity_template[50044] = {
 		mark = 20250724,
-		title_res_tag = "",
 		time = "stop",
 		type = 89,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 4,
+		title_res_tag = "",
 		id = 50044,
 		page_core = "RyzaCoreActivityUI",
 		config_data = {
@@ -37592,14 +37592,14 @@ end)()
 	}
 	pg.base.activity_template[50045] = {
 		mark = 20250724,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50045,
 		page_core = "",
 		config_data = {
@@ -37628,13 +37628,13 @@ end)()
 	}
 	pg.base.activity_template[50046] = {
 		mark = 20250724,
-		title_res_tag = "",
 		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 36,
 		is_show = 3,
 		config_data = "0",
+		title_res_tag = "",
 		id = 50046,
 		page_core = "RyzaCoreActivityUI",
 		page_info = {
@@ -37663,14 +37663,14 @@ end)()
 	}
 	pg.base.activity_template[50047] = {
 		mark = 20250724,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50047,
 		page_core = "",
 		config_data = {
@@ -37682,14 +37682,14 @@ end)()
 	}
 	pg.base.activity_template[50048] = {
 		mark = 20250724,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50048,
 		page_core = "",
 		config_data = {
@@ -37714,12 +37714,12 @@ end)()
 	}
 	pg.base.activity_template[50049] = {
 		mark = 20250724,
-		title_res_tag = "ryza_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50049,
 		is_show = 2,
+		title_res_tag = "ryza_pt",
 		id = 50049,
 		page_core = "RyzaCoreActivityUI",
 		config_data = {},
@@ -37742,8 +37742,8 @@ end)()
 	}
 	pg.base.activity_template[50051] = {
 		mark = 20250724,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 523,
@@ -37756,8 +37756,8 @@ end)()
 	}
 	pg.base.activity_template[50052] = {
 		mark = 20250724,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -37836,8 +37836,8 @@ end)()
 	}
 	pg.base.activity_template[50053] = {
 		mark = 20250724,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 5,
@@ -37869,12 +37869,12 @@ end)()
 	}
 	pg.base.activity_template[50054] = {
 		mark = 20250724,
-		title_res_tag = "",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "",
 		id = 50054,
 		page_core = "ALYCoreActivityUI",
 		config_data = {
@@ -37897,10 +37897,10 @@ end)()
 			ui_name = "ALYMainPage"
 		},
 		config_client = {
-			order = 1,
+			PTID = 528,
 			task_id = 24235,
 			entrance_bg = "activitybanner/temp10",
-			PTID = 528,
+			order = 1,
 			storys = {
 				48,
 				49,
@@ -37980,13 +37980,13 @@ end)()
 	}
 	pg.base.activity_template[50055] = {
 		mark = 20250724,
-		title_res_tag = "",
 		time = "stop",
 		type = 70,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 5,
 		config_client = "",
+		title_res_tag = "",
 		id = 50055,
 		page_core = "RyzaCoreActivityUI",
 		config_data = {},
@@ -37997,14 +37997,14 @@ end)()
 	}
 	pg.base.activity_template[50056] = {
 		mark = 20250724,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50056,
 		page_core = "",
 		config_data = {
@@ -38016,14 +38016,14 @@ end)()
 	}
 	pg.base.activity_template[50057] = {
 		mark = 20250724,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50057,
 		page_core = "",
 		config_data = {
@@ -38094,12 +38094,12 @@ end)()
 	}
 	pg.base.activity_template[50058] = {
 		mark = 20250724,
-		title_res_tag = "",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50058,
 		is_show = 4,
+		title_res_tag = "",
 		id = 50058,
 		page_core = "ALYCoreActivityUI",
 		config_data = {},
@@ -38120,14 +38120,14 @@ end)()
 	}
 	pg.base.activity_template[50059] = {
 		mark = 20250724,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50059,
 		page_core = "",
 		config_data = {
@@ -38141,8 +38141,8 @@ end)()
 	}
 	pg.base.activity_template[50060] = {
 		mark = 20250724,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 528,
@@ -38155,8 +38155,8 @@ end)()
 	}
 	pg.base.activity_template[50061] = {
 		mark = 20250724,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -38235,26 +38235,26 @@ end)()
 	}
 	pg.base.activity_template[50062] = {
 		mark = 20250724,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50062,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50063] = {
 		mark = 20250724,
-		title_res_tag = "",
 		time = "stop",
 		type = 127,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 2,
+		title_res_tag = "",
 		id = 50063,
 		page_core = "ALYCoreActivityUI",
 		config_data = {
@@ -38435,12 +38435,12 @@ end)()
 	}
 	pg.base.activity_template[50064] = {
 		mark = 20250724,
-		title_res_tag = "tolovecollect",
 		time = "stop",
 		type = 103,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 6,
+		title_res_tag = "tolovecollect",
 		id = 50064,
 		page_core = "RyzaCoreActivityUI",
 		config_data = {},
@@ -38490,8 +38490,8 @@ end)()
 	}
 	pg.base.activity_template[50065] = {
 		mark = 20250724,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 128,
 		login_pop = 0,
 		config_id = 0,
@@ -38537,12 +38537,12 @@ end)()
 	}
 	pg.base.activity_template[50066] = {
 		mark = 20250724,
-		title_res_tag = "",
 		time = "stop",
 		type = 103,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 5,
+		title_res_tag = "",
 		id = 50066,
 		page_core = "ALYCoreActivityUI",
 		config_data = {},
@@ -38589,14 +38589,14 @@ end)()
 	}
 	pg.base.activity_template[50067] = {
 		mark = 20250724,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50067,
 		page_core = "",
 		config_data = {
@@ -38605,12 +38605,12 @@ end)()
 	}
 	pg.base.activity_template[50068] = {
 		mark = 20250807,
-		title_res_tag = "forestframe",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "forestframe",
 		id = 50068,
 		page_core = "",
 		config_data = {
@@ -38677,12 +38677,12 @@ end)()
 	}
 	pg.base.activity_template[50069] = {
 		mark = 20250807,
-		id = 50069,
-		title_res_tag = "Georgia_catchup",
 		type = 69,
 		login_pop = 0,
 		config_id = 32,
 		is_show = 42,
+		title_res_tag = "Georgia_catchup",
+		id = 50069,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -38722,12 +38722,12 @@ end)()
 	}
 	pg.base.activity_template[50070] = {
 		mark = 20250807,
-		id = 50070,
-		title_res_tag = "z46skin",
 		type = 3,
 		login_pop = 0,
 		config_id = 75,
 		is_show = 40,
+		title_res_tag = "z46skin",
+		id = 50070,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -38783,12 +38783,12 @@ end)()
 	}
 	pg.base.activity_template[50081] = {
 		mark = 20250814,
-		id = 50081,
-		title_res_tag = "TrinidadMain",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "TrinidadMain",
+		id = 50081,
 		page_core = "SecretsAbyssCoreActivityUI",
 		config_data = {
 			1950001,
@@ -38830,12 +38830,12 @@ end)()
 			ui_name = "SecretsAbyssMainPage"
 		},
 		config_client = {
+			first_story = "QIYUANXIADEMIMI1",
 			order = 1,
 			PTID = 534,
-			roll_task = 21819,
 			task_id = 21818,
 			entrance_bg = "activitybanner/temp10",
-			first_story = "QIYUANXIADEMIMI1",
+			roll_task = 21819,
 			storys = {
 				121,
 				122,
@@ -38888,12 +38888,12 @@ end)()
 	}
 	pg.base.activity_template[50082] = {
 		mark = 20250814,
-		title_res_tag = "",
 		page_info = "",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50082,
 		page_core = "",
 		config_data = {
@@ -38941,12 +38941,12 @@ end)()
 	}
 	pg.base.activity_template[50083] = {
 		mark = 20250814,
-		title_res_tag = "",
 		type = 57,
 		login_pop = 0,
 		config_id = 66,
 		is_show = 4,
 		config_data = "0",
+		title_res_tag = "",
 		id = 50083,
 		page_core = "SecretsAbyssCoreActivityUI",
 		time = {
@@ -38986,12 +38986,12 @@ end)()
 	}
 	pg.base.activity_template[50084] = {
 		mark = 20250814,
-		id = 50084,
-		title_res_tag = "skin_spring3",
 		type = 86,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 3,
+		title_res_tag = "skin_spring3",
+		id = 50084,
 		page_core = "SecretsAbyssCoreActivityUI",
 		config_data = {
 			21811,
@@ -39061,12 +39061,12 @@ end)()
 	}
 	pg.base.activity_template[50085] = {
 		mark = 20250814,
-		id = 50085,
-		title_res_tag = "",
 		type = 74,
 		login_pop = 0,
 		config_id = 50085,
 		is_show = 2,
+		title_res_tag = "",
+		id = 50085,
 		page_core = "SecretsAbyssCoreActivityUI",
 		config_data = {},
 		time = {
@@ -39112,13 +39112,13 @@ end)()
 	}
 	pg.base.activity_template[50086] = {
 		mark = 20250814,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50086,
 		page_core = "",
 		config_data = {
@@ -39154,13 +39154,13 @@ end)()
 	}
 	pg.base.activity_template[50087] = {
 		mark = 20250814,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50087,
 		page_core = "",
 		config_data = {
@@ -39204,12 +39204,12 @@ end)()
 	}
 	pg.base.activity_template[50088] = {
 		mark = 20250814,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50088,
 		page_core = "",
 		config_data = {
@@ -39278,20 +39278,20 @@ end)()
 				1,
 				1
 			},
+			pt_id = 534,
 			use_secretary = false,
-			painting = "dadan_pt",
-			pt_id = 534
+			painting = "dadan_pt"
 		}
 	}
 	pg.base.activity_template[50089] = {
 		mark = 20250814,
-		title_res_tag = "",
 		page_info = "",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50089,
 		page_core = "",
 		config_data = {
@@ -39332,7 +39332,6 @@ end)()
 	}
 	pg.base.activity_template[50090] = {
 		mark = 20250814,
-		title_res_tag = "",
 		page_info = "",
 		type = 16,
 		login_pop = 0,
@@ -39340,6 +39339,7 @@ end)()
 		is_show = 0,
 		config_data = "100",
 		config_client = "",
+		title_res_tag = "",
 		id = 50090,
 		page_core = "",
 		time = {
@@ -39372,13 +39372,13 @@ end)()
 	}
 	pg.base.activity_template[50091] = {
 		mark = 20250814,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50091,
 		page_core = "",
 		config_data = {
@@ -39436,13 +39436,13 @@ end)()
 	}
 	pg.base.activity_template[50092] = {
 		mark = 20250814,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50092,
 		page_core = "",
 		config_data = {
@@ -39481,13 +39481,13 @@ end)()
 	}
 	pg.base.activity_template[50093] = {
 		mark = 20250814,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50093,
 		page_core = "",
 		config_data = {},
@@ -39521,13 +39521,13 @@ end)()
 	}
 	pg.base.activity_template[50094] = {
 		mark = 20250814,
-		title_res_tag = "",
 		page_info = "",
 		type = 112,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50094,
 		page_core = "",
 		config_data = {
@@ -39590,14 +39590,14 @@ end)()
 	}
 	pg.base.activity_template[50095] = {
 		mark = 20250814,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50095,
 		page_core = "",
 		config_data = {
@@ -39606,12 +39606,12 @@ end)()
 	}
 	pg.base.activity_template[50099] = {
 		mark = 20250828,
-		title_res_tag = "dianqi",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 49,
 		config_client = "",
+		title_res_tag = "dianqi",
 		id = 50099,
 		page_core = "",
 		config_data = {
@@ -39678,13 +39678,13 @@ end)()
 	}
 	pg.base.activity_template[50100] = {
 		mark = 20250904,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50100,
 		page_core = "",
 		config_data = {
@@ -39724,12 +39724,12 @@ end)()
 	}
 	pg.base.activity_template[50101] = {
 		mark = 20250904,
-		title_res_tag = "Georgia_catchup",
 		time = "stop",
 		type = 69,
 		login_pop = 0,
 		config_id = 33,
 		is_show = 42,
+		title_res_tag = "Georgia_catchup",
 		id = 50101,
 		page_core = "",
 		config_data = {},
@@ -39743,13 +39743,13 @@ end)()
 	}
 	pg.base.activity_template[50102] = {
 		mark = 20250904,
-		title_res_tag = "activity",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 31,
 		is_show = 4,
 		config_client = "",
+		title_res_tag = "activity",
 		id = 50102,
 		page_core = "TianYuTianYuanCoreActivityUI",
 		config_data = {},
@@ -39760,13 +39760,13 @@ end)()
 	}
 	pg.base.activity_template[50103] = {
 		mark = 20250904,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 37,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50103,
 		page_core = "",
 		config_data = {},
@@ -39800,12 +39800,12 @@ end)()
 	}
 	pg.base.activity_template[50104] = {
 		mark = 20250904,
-		title_res_tag = "ExpeditionSkin",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 5,
+		title_res_tag = "ExpeditionSkin",
 		id = 50104,
 		page_core = "TianYuTianYuanCoreActivityUI",
 		config_data = {
@@ -39870,12 +39870,12 @@ end)()
 	}
 	pg.base.activity_template[50111] = {
 		mark = 20250912,
-		title_res_tag = "urexchange",
 		time = "stop",
 		type = 115,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 3,
+		title_res_tag = "urexchange",
 		id = 50111,
 		page_core = "TianYuTianYuanCoreActivityUI",
 		config_data = {},
@@ -39884,11 +39884,11 @@ end)()
 			ui_name = "TianYuTianYuanUrExchangePage"
 		},
 		config_client = {
-			shopId = 50129,
 			uPtId = 542,
 			activitytime = 50112,
-			expedition = 9805,
+			shopId = 50129,
 			ptId = 543,
+			expedition = 9805,
 			taskConfig = {
 				{
 					1,
@@ -39966,13 +39966,13 @@ end)()
 	}
 	pg.base.activity_template[50112] = {
 		mark = 20250912,
-		title_res_tag = "",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
 		config_client = "",
+		title_res_tag = "",
 		id = 50112,
 		page_core = "EighthAnniversaryJpCoreActivityUI",
 		config_data = {
@@ -40007,12 +40007,12 @@ end)()
 	}
 	pg.base.activity_template[50114] = {
 		mark = 20250912,
-		title_res_tag = "TrinidadMain",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "TrinidadMain",
 		id = 50114,
 		page_core = "TianYuTianYuanCoreActivityUI",
 		config_data = {
@@ -40035,8 +40035,8 @@ end)()
 	}
 	pg.base.activity_template[50115] = {
 		mark = 20250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -40062,12 +40062,12 @@ end)()
 	}
 	pg.base.activity_template[50116] = {
 		mark = 20250912,
-		title_res_tag = "urexchange",
 		time = "stop",
 		type = 129,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "urexchange",
 		id = 50116,
 		page_core = "",
 		config_data = {},
@@ -40081,12 +40081,12 @@ end)()
 	}
 	pg.base.activity_template[50117] = {
 		mark = 20250912,
-		title_res_tag = "",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 77,
 		is_show = 2,
+		title_res_tag = "",
 		id = 50117,
 		page_core = "EighthAnniversaryJpCoreActivityUI",
 		config_data = {},
@@ -40100,14 +40100,14 @@ end)()
 	}
 	pg.base.activity_template[50119] = {
 		mark = 20250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50119,
 		page_core = "",
 		config_data = {
@@ -40121,28 +40121,28 @@ end)()
 	}
 	pg.base.activity_template[50120] = {
 		mark = 20250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 110,
 		login_pop = 0,
 		config_id = 7,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50120,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50121] = {
 		mark = 20250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50121,
 		page_core = "",
 		config_data = {
@@ -40155,22 +40155,22 @@ end)()
 	}
 	pg.base.activity_template[50122] = {
 		mark = 20250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 30,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50122,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50127] = {
 		mark = 20250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
@@ -40186,22 +40186,22 @@ end)()
 	}
 	pg.base.activity_template[50128] = {
 		mark = 20250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 50127,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50128,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50129] = {
 		mark = 20250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -40249,19 +40249,19 @@ end)()
 				1,
 				1
 			},
+			pt_id = 543,
 			use_secretary = false,
-			painting = "qianjian_pt",
-			pt_id = 543
+			painting = "qianjian_pt"
 		}
 	}
 	pg.base.activity_template[50130] = {
 		mark = 20250912,
-		title_res_tag = "",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50130,
 		is_show = 2,
+		title_res_tag = "",
 		id = 50130,
 		page_core = "TianYuTianYuanCoreActivityUI",
 		config_data = {},
@@ -40281,8 +40281,8 @@ end)()
 	}
 	pg.base.activity_template[50131] = {
 		mark = 20250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 543,
@@ -40295,14 +40295,14 @@ end)()
 	}
 	pg.base.activity_template[50132] = {
 		mark = 20250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 91,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50132,
 		page_core = "",
 		config_data = {
@@ -40321,14 +40321,14 @@ end)()
 	}
 	pg.base.activity_template[50133] = {
 		mark = 20250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50133,
 		page_core = "",
 		config_data = {
@@ -40364,14 +40364,14 @@ end)()
 	}
 	pg.base.activity_template[50134] = {
 		mark = 20250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50134,
 		page_core = "",
 		config_data = {
@@ -40400,14 +40400,14 @@ end)()
 	}
 	pg.base.activity_template[50135] = {
 		mark = 20250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50135,
 		page_core = "",
 		config_data = {
@@ -40419,14 +40419,14 @@ end)()
 	}
 	pg.base.activity_template[50136] = {
 		mark = 20250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50136,
 		page_core = "",
 		config_data = {
@@ -40444,14 +40444,14 @@ end)()
 	}
 	pg.base.activity_template[50137] = {
 		mark = 250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50137,
 		page_core = "",
 		config_data = {
@@ -40460,14 +40460,14 @@ end)()
 	}
 	pg.base.activity_template[50139] = {
 		mark = 20250529,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50139,
 		page_core = "",
 		config_data = {
@@ -40476,12 +40476,12 @@ end)()
 	}
 	pg.base.activity_template[50140] = {
 		mark = 20250925,
-		title_res_tag = "SkinDiscount_School",
 		time = "stop",
 		type = 124,
 		login_pop = 0,
 		config_id = 998560,
 		is_show = 42,
+		title_res_tag = "SkinDiscount_School",
 		id = 50140,
 		page_core = "",
 		config_data = {
@@ -40531,20 +40531,20 @@ end)()
 			ui_name = "SportAndRacingSkinEncoreLoginPage"
 		},
 		config_client = {
-			sub_act_id = 50141,
-			item_id = 65552
+			item_id = 65552,
+			sub_act_id = 50141
 		}
 	}
 	pg.base.activity_template[50141] = {
 		mark = 20250925,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50141,
 		page_core = "",
 		config_data = {
@@ -40561,26 +40561,26 @@ end)()
 	}
 	pg.base.activity_template[50142] = {
 		mark = 20250925,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 68,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50142,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50151] = {
 		mark = 20251009,
-		id = 50151,
-		title_res_tag = "HeLanSP_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 50151,
 		is_show = 3,
+		title_res_tag = "HeLanSP_pt",
+		id = 50151,
 		page_core = "AEBCSCoreActivityUI",
 		config_data = {},
 		time = {
@@ -40630,12 +40630,12 @@ end)()
 	}
 	pg.base.activity_template[50152] = {
 		mark = 20251009,
-		title_res_tag = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
 		config_client = "",
+		title_res_tag = "",
 		id = 50152,
 		page_core = "AEBCSCoreActivityUI",
 		config_data = {},
@@ -40673,12 +40673,12 @@ end)()
 	}
 	pg.base.activity_template[50153] = {
 		mark = 20251009,
-		id = 50153,
-		title_res_tag = "xiaoankeleiqi_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 50153,
 		is_show = 2,
+		title_res_tag = "xiaoankeleiqi_pt",
+		id = 50153,
 		page_core = "AEBCSCoreActivityUI",
 		config_data = {},
 		time = {
@@ -40728,12 +40728,12 @@ end)()
 	}
 	pg.base.activity_template[50154] = {
 		mark = 20251009,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50154,
 		page_core = "",
 		config_data = {
@@ -40775,12 +40775,12 @@ end)()
 	}
 	pg.base.activity_template[50155] = {
 		mark = 20251009,
-		id = 50155,
-		title_res_tag = "tolovecollect",
 		type = 103,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 5,
+		title_res_tag = "tolovecollect",
+		id = 50155,
 		page_core = "AEBCSCoreActivityUI",
 		config_data = {},
 		time = {
@@ -40856,12 +40856,12 @@ end)()
 	}
 	pg.base.activity_template[50156] = {
 		mark = 20251009,
-		id = 50156,
-		title_res_tag = "",
 		type = 70,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 4,
+		title_res_tag = "",
+		id = 50156,
 		page_core = "AEBCSCoreActivityUI",
 		config_data = {},
 		time = {
@@ -40896,8 +40896,8 @@ end)()
 			ui_name = "AEBCSStoryPage"
 		},
 		config_client = {
-			task_id = 21848,
 			default_background = "star_level_bg_9999",
+			task_id = 21848,
 			storys = {
 				271,
 				272,
@@ -40919,13 +40919,13 @@ end)()
 	}
 	pg.base.activity_template[50159] = {
 		mark = 20251009,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50159,
 		page_core = "",
 		config_data = {
@@ -40961,13 +40961,13 @@ end)()
 	}
 	pg.base.activity_template[50161] = {
 		mark = 20251009,
-		title_res_tag = "sading_frame",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 32,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "sading_frame",
 		id = 50161,
 		page_core = "",
 		config_data = {},
@@ -40978,13 +40978,13 @@ end)()
 	}
 	pg.base.activity_template[50162] = {
 		mark = 20251009,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 25,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50162,
 		page_core = "",
 		config_data = {},
@@ -41018,12 +41018,12 @@ end)()
 	}
 	pg.base.activity_template[50163] = {
 		mark = 20251009,
-		id = 50163,
-		title_res_tag = "expo_ticket",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 46,
+		title_res_tag = "expo_ticket",
+		id = 50163,
 		page_core = "",
 		config_data = {
 			{
@@ -41114,12 +41114,12 @@ end)()
 	}
 	pg.base.activity_template[50164] = {
 		mark = 20251009,
-		title_res_tag = "",
 		page_info = "",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50164,
 		page_core = "",
 		config_data = {
@@ -41158,12 +41158,12 @@ end)()
 	}
 	pg.base.activity_template[50165] = {
 		mark = 20251009,
-		title_res_tag = "YidaliV2_login",
 		type = 3,
 		login_pop = 0,
 		config_id = 78,
 		is_show = 43,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 50165,
 		page_core = "",
 		config_data = {},
@@ -41201,12 +41201,12 @@ end)()
 	}
 	pg.base.activity_template[50166] = {
 		mark = 20251009,
-		id = 50166,
-		title_res_tag = "dexiV5_main",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 48,
+		title_res_tag = "dexiV5_main",
+		id = 50166,
 		page_core = "",
 		config_data = {
 			1740001,
@@ -41253,12 +41253,12 @@ end)()
 	}
 	pg.base.activity_template[50167] = {
 		mark = 20251009,
-		title_res_tag = "",
 		page_info = "",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50167,
 		page_core = "",
 		config_data = {
@@ -41304,13 +41304,13 @@ end)()
 	}
 	pg.base.activity_template[50168] = {
 		mark = 20251009,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50168,
 		page_core = "",
 		config_data = {
@@ -41365,12 +41365,12 @@ end)()
 	}
 	pg.base.activity_template[50169] = {
 		mark = 20251009,
-		title_res_tag = "clemenceau_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50169,
 		is_show = 47,
+		title_res_tag = "clemenceau_pt",
 		id = 50169,
 		page_core = "",
 		config_data = {},
@@ -41391,8 +41391,8 @@ end)()
 	}
 	pg.base.activity_template[50170] = {
 		mark = 20251009,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -41437,20 +41437,20 @@ end)()
 				1,
 				1
 			},
+			pt_id = 572,
 			use_secretary = false,
-			painting = "banerwei_pt",
-			pt_id = 572
+			painting = "banerwei_pt"
 		}
 	}
 	pg.base.activity_template[50171] = {
 		mark = 20251009,
-		title_res_tag = "",
 		page_info = "",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50171,
 		page_core = "",
 		config_data = {
@@ -41491,8 +41491,8 @@ end)()
 	}
 	pg.base.activity_template[50172] = {
 		mark = 20251009,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 572,
@@ -41505,13 +41505,13 @@ end)()
 	}
 	pg.base.activity_template[50173] = {
 		mark = 20251009,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50173,
 		page_core = "",
 		config_data = {
@@ -41552,13 +41552,13 @@ end)()
 ;(function()
 	pg.base.activity_template[50175] = {
 		mark = 20251016,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50175,
 		page_core = "",
 		config_data = {},
@@ -41592,12 +41592,12 @@ end)()
 	}
 	pg.base.activity_template[50181] = {
 		mark = 20251023,
-		id = 50181,
-		title_res_tag = "StormSeaMainPage",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "StormSeaMainPage",
+		id = 50181,
 		page_core = "SailingShip3CoreActivityUI",
 		config_data = {
 			1970001,
@@ -41649,13 +41649,13 @@ end)()
 	}
 	pg.base.activity_template[50182] = {
 		mark = 20251023,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50182,
 		page_core = "",
 		config_data = {
@@ -41713,8 +41713,8 @@ end)()
 	}
 	pg.base.activity_template[50183] = {
 		mark = 20251023,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 577,
@@ -41727,14 +41727,14 @@ end)()
 	}
 	pg.base.activity_template[50184] = {
 		mark = 20251023,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50184,
 		page_core = "",
 		config_data = {
@@ -41748,12 +41748,12 @@ end)()
 	}
 	pg.base.activity_template[50202] = {
 		mark = 20251023,
-		id = 50202,
-		title_res_tag = "GhostSkinStory",
 		type = 117,
 		login_pop = 0,
 		config_id = 65720,
 		is_show = 3,
+		title_res_tag = "GhostSkinStory",
+		id = 50202,
 		page_core = "SailingShip3CoreActivityUI",
 		config_data = {},
 		time = {
@@ -41841,13 +41841,13 @@ end)()
 	}
 	pg.base.activity_template[50203] = {
 		mark = 20251023,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50203,
 		page_core = "",
 		config_data = {
@@ -41899,13 +41899,13 @@ end)()
 	}
 	pg.base.activity_template[50204] = {
 		mark = 20251023,
-		title_res_tag = "",
 		page_info = "",
 		type = 57,
 		login_pop = 0,
 		config_id = 58,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50204,
 		page_core = "",
 		config_data = {},
@@ -41939,12 +41939,12 @@ end)()
 	}
 	pg.base.activity_template[50205] = {
 		mark = 20251023,
-		title_res_tag = "StormSeaPtPage",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50205,
 		is_show = 2,
+		title_res_tag = "StormSeaPtPage",
 		id = 50205,
 		page_core = "SailingShip3CoreActivityUI",
 		config_data = {},
@@ -41964,8 +41964,8 @@ end)()
 	}
 	pg.base.activity_template[50206] = {
 		mark = 20251023,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -42015,20 +42015,20 @@ end)()
 				1,
 				1
 			},
+			pt_id = 577,
 			use_secretary = false,
-			painting = "zhenzhuhao_pt",
-			pt_id = 577
+			painting = "zhenzhuhao_pt"
 		}
 	}
 	pg.base.activity_template[50207] = {
 		mark = 20251023,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50207,
 		page_core = "",
 		config_data = {
@@ -42064,13 +42064,13 @@ end)()
 	}
 	pg.base.activity_template[50208] = {
 		mark = 20251023,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50208,
 		page_core = "",
 		config_data = {
@@ -42109,14 +42109,14 @@ end)()
 	}
 	pg.base.activity_template[50209] = {
 		mark = 20251023,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50209,
 		page_core = "",
 		config_data = {
@@ -42134,12 +42134,12 @@ end)()
 	}
 	pg.base.activity_template[50210] = {
 		mark = 20251023,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50210,
 		page_core = "",
 		config_data = {},
@@ -42199,12 +42199,12 @@ end)()
 	}
 	pg.base.activity_template[50211] = {
 		mark = 20251023,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 5,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50211,
 		page_core = "",
 		config_data = {},
@@ -42256,13 +42256,13 @@ end)()
 	}
 	pg.base.activity_template[50212] = {
 		mark = 20251023,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50212,
 		page_core = "",
 		config_data = {
@@ -42301,8 +42301,8 @@ end)()
 	}
 	pg.base.activity_template[50213] = {
 		mark = 20251106,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -42321,12 +42321,12 @@ end)()
 	}
 	pg.base.activity_template[50214] = {
 		mark = 20251106,
-		title_res_tag = "Marseillaise_sp",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50214,
 		is_show = 45,
+		title_res_tag = "Marseillaise_sp",
 		id = 50214,
 		page_core = "",
 		config_data = {},
@@ -42341,8 +42341,8 @@ end)()
 	}
 	pg.base.activity_template[50215] = {
 		mark = 20251106,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 581,
@@ -42355,14 +42355,14 @@ end)()
 	}
 	pg.base.activity_template[50216] = {
 		mark = 20251106,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50216,
 		page_core = "",
 		config_data = {
@@ -42376,8 +42376,8 @@ end)()
 	}
 	pg.base.activity_template[50217] = {
 		mark = 20251106,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -42401,26 +42401,26 @@ end)()
 	}
 	pg.base.activity_template[50218] = {
 		mark = 20251106,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 30,
 		login_pop = 0,
 		config_id = 73,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50218,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50220] = {
 		mark = 20251113,
-		title_res_tag = "yunxian_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50220,
 		is_show = 49,
+		title_res_tag = "yunxian_pt",
 		id = 50220,
 		page_core = "",
 		config_data = {},
@@ -42441,8 +42441,8 @@ end)()
 	}
 	pg.base.activity_template[50221] = {
 		mark = 20251113,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -42487,19 +42487,19 @@ end)()
 				1,
 				1
 			},
+			pt_id = 582,
 			use_secretary = false,
-			painting = "chuyue_pt",
-			pt_id = 582
+			painting = "chuyue_pt"
 		}
 	}
 	pg.base.activity_template[50222] = {
 		mark = 20251113,
-		title_res_tag = "yunxian_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "yunxian_main",
 		id = 50222,
 		page_core = "",
 		config_data = {
@@ -42520,8 +42520,8 @@ end)()
 	}
 	pg.base.activity_template[50223] = {
 		mark = 20251113,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -42545,14 +42545,14 @@ end)()
 	}
 	pg.base.activity_template[50224] = {
 		mark = 20251113,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50224,
 		page_core = "",
 		config_data = {
@@ -42580,14 +42580,14 @@ end)()
 	}
 	pg.base.activity_template[50225] = {
 		mark = 20251113,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50225,
 		page_core = "",
 		config_data = {
@@ -42599,8 +42599,8 @@ end)()
 	}
 	pg.base.activity_template[50226] = {
 		mark = 20251113,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
@@ -42615,14 +42615,14 @@ end)()
 	}
 	pg.base.activity_template[50227] = {
 		mark = 20251113,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50227,
 		page_core = "",
 		config_data = {
@@ -42636,8 +42636,8 @@ end)()
 	}
 	pg.base.activity_template[50228] = {
 		mark = 20251113,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 582,
@@ -42650,13 +42650,13 @@ end)()
 	}
 	pg.base.activity_template[50230] = {
 		mark = 20251113,
-		title_res_tag = "activity",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 33,
 		is_show = 48,
 		config_client = "",
+		title_res_tag = "activity",
 		id = 50230,
 		page_core = "",
 		config_data = {},
@@ -42667,12 +42667,12 @@ end)()
 	}
 	pg.base.activity_template[50231] = {
 		mark = 20251113,
-		title_res_tag = "yueyeweiyang",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 47,
+		title_res_tag = "yueyeweiyang",
 		id = 50231,
 		page_core = "",
 		config_data = {
@@ -42737,27 +42737,27 @@ end)()
 	}
 	pg.base.activity_template[50232] = {
 		mark = 20251113,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 26,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50232,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50233] = {
 		mark = 20251113,
-		title_res_tag = "YidaliV2_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 79,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 50233,
 		page_core = "",
 		config_data = {},
@@ -42768,12 +42768,12 @@ end)()
 	}
 	pg.base.activity_template[50234] = {
 		mark = 20251113,
-		title_res_tag = "",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 1,
 		config_client = "",
+		title_res_tag = "",
 		id = 50234,
 		page_core = "PSSCoreActivityUI",
 		config_data = {
@@ -42840,12 +42840,12 @@ end)()
 	}
 	pg.base.activity_template[50235] = {
 		mark = 20251113,
-		id = 50235,
-		title_res_tag = "",
 		type = 86,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 2,
+		title_res_tag = "",
+		id = 50235,
 		page_core = "PSSCoreActivityUI",
 		config_data = {
 			24659,
@@ -42900,8 +42900,8 @@ end)()
 	}
 	pg.base.activity_template[50236] = {
 		mark = 20251113,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -42918,13 +42918,13 @@ end)()
 	}
 	pg.base.activity_template[50237] = {
 		mark = 20251113,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50237,
 		page_core = "",
 		config_data = {
@@ -42960,26 +42960,26 @@ end)()
 	}
 	pg.base.activity_template[50238] = {
 		mark = 20251113,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 50226,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50238,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50239] = {
 		mark = 20251113,
-		id = 50239,
-		title_res_tag = "",
 		type = 124,
 		login_pop = 0,
 		config_id = 998563,
 		is_show = 4,
+		title_res_tag = "",
+		id = 50239,
 		page_core = "PSSCoreActivityUI",
 		config_data = {
 			{
@@ -43343,8 +43343,8 @@ end)()
 			ui_name = "PSSHei5DiscountPage"
 		},
 		config_client = {
-			sub_act_id = 50240,
 			item_id = 65553,
+			sub_act_id = 50240,
 			gift_tip = {
 				[164] = "blackfriday_luckybag_164",
 				[165] = "blackfriday_luckybag_165"
@@ -43353,13 +43353,13 @@ end)()
 	}
 	pg.base.activity_template[50240] = {
 		mark = 20251113,
-		title_res_tag = "",
 		page_info = "",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50240,
 		page_core = "",
 		config_data = {
@@ -43403,13 +43403,13 @@ end)()
 	}
 	pg.base.activity_template[50241] = {
 		mark = 20251113,
-		title_res_tag = "",
 		page_info = "",
 		type = 68,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50241,
 		page_core = "",
 		config_data = {},
@@ -43443,12 +43443,12 @@ end)()
 	}
 	pg.base.activity_template[50242] = {
 		mark = 20251113,
-		title_res_tag = "",
 		page_info = "",
 		type = 131,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50242,
 		page_core = "",
 		config_data = {
@@ -43497,13 +43497,13 @@ end)()
 	}
 	pg.base.activity_template[50243] = {
 		mark = 20251113,
-		title_res_tag = "",
 		page_info = "",
 		type = 68,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50243,
 		page_core = "",
 		config_data = {},
@@ -43537,12 +43537,12 @@ end)()
 	}
 	pg.base.activity_template[50245] = {
 		mark = 20251120,
-		title_res_tag = "StormSeaPtPage",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50245,
 		is_show = 2,
+		title_res_tag = "StormSeaPtPage",
 		id = 50245,
 		page_core = "DALCoreActivityUI",
 		config_data = {},
@@ -43562,8 +43562,8 @@ end)()
 	}
 	pg.base.activity_template[50246] = {
 		mark = 20251120,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -43608,9 +43608,9 @@ end)()
 				1,
 				1
 			},
+			use_secretary = false,
 			pt_id = 588,
 			painting = "bawu_pt",
-			use_secretary = false,
 			enter = {
 				{
 					"dal_shop1",
@@ -43639,13 +43639,13 @@ end)()
 	}
 	pg.base.activity_template[50247] = {
 		mark = 20251120,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50247,
 		page_core = "",
 		config_data = {
@@ -43684,13 +43684,13 @@ end)()
 	}
 	pg.base.activity_template[50248] = {
 		mark = 20251120,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50248,
 		page_core = "",
 		config_data = {},
@@ -43724,12 +43724,12 @@ end)()
 	}
 	pg.base.activity_template[50249] = {
 		mark = 20251120,
-		id = 50249,
-		title_res_tag = "tolovecollect",
 		type = 103,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 5,
+		title_res_tag = "tolovecollect",
+		id = 50249,
 		page_core = "DALCoreActivityUI",
 		config_data = {},
 		time = {
@@ -43805,13 +43805,13 @@ end)()
 	}
 	pg.base.activity_template[50250] = {
 		mark = 20251120,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50250,
 		page_core = "",
 		config_data = {},
@@ -43845,13 +43845,13 @@ end)()
 	}
 	pg.base.activity_template[50251] = {
 		mark = 20251120,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50251,
 		page_core = "",
 		config_data = {},
@@ -43885,12 +43885,12 @@ end)()
 	}
 	pg.base.activity_template[50252] = {
 		mark = 20251120,
-		id = 50252,
-		title_res_tag = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 4,
+		title_res_tag = "",
+		id = 50252,
 		page_core = "DALCoreActivityUI",
 		config_data = {
 			24702,
@@ -43956,12 +43956,12 @@ end)()
 	}
 	pg.base.activity_template[50253] = {
 		mark = 20251120,
-		title_res_tag = "xiaoankeleiqi_pt",
 		type = 74,
 		login_pop = 0,
 		config_id = 50253,
 		is_show = 3,
 		config_client = "",
+		title_res_tag = "xiaoankeleiqi_pt",
 		id = 50253,
 		page_core = "DALCoreActivityUI",
 		config_data = {},
@@ -43999,12 +43999,12 @@ end)()
 	}
 	pg.base.activity_template[50254] = {
 		mark = 20251120,
-		title_res_tag = "",
 		page_info = "",
 		type = 15,
 		login_pop = 0,
 		config_id = 11500051,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50254,
 		page_core = "",
 		config_data = {},
@@ -44044,12 +44044,12 @@ end)()
 	}
 	pg.base.activity_template[50255] = {
 		mark = 20251120,
-		title_res_tag = "",
 		page_info = "",
 		type = 67,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50255,
 		page_core = "",
 		config_data = {
@@ -44096,12 +44096,12 @@ end)()
 	}
 	pg.base.activity_template[50256] = {
 		mark = 20251120,
-		title_res_tag = "StormSeaMainPage",
 		time = "stop",
 		type = 132,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "StormSeaMainPage",
 		id = 50256,
 		page_core = "DALCoreActivityUI",
 		config_data = {
@@ -44117,11 +44117,11 @@ end)()
 			ui_name = "DALMainPage"
 		},
 		config_client = {
-			PTID = 588,
+			first_story = "DATEALANEGUANQIA1",
 			shopID = 50246,
 			shopItemID = 71237,
 			entrance_bg = "activitybanner/temp10",
-			first_story = "DATEALANEGUANQIA1",
+			PTID = 588,
 			storys_unlock_story = {
 				"DATEALANEGUANQIA21",
 				{
@@ -44135,13 +44135,13 @@ end)()
 	}
 	pg.base.activity_template[50257] = {
 		mark = 20251120,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50257,
 		page_core = "",
 		config_data = {
@@ -44203,8 +44203,8 @@ end)()
 	}
 	pg.base.activity_template[50258] = {
 		mark = 20251120,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 588,
@@ -44217,13 +44217,13 @@ end)()
 	}
 	pg.base.activity_template[50259] = {
 		mark = 20251120,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50259,
 		page_core = "",
 		config_data = {
@@ -44259,13 +44259,13 @@ end)()
 	}
 	pg.base.activity_template[50260] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50260,
 		page_core = "",
 		config_data = {
@@ -44305,12 +44305,12 @@ end)()
 	}
 	pg.base.activity_template[50261] = {
 		mark = 20251204,
-		title_res_tag = "HelenaCoreActivity_subtitle_1",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50261,
 		is_show = 6,
+		title_res_tag = "HelenaCoreActivity_subtitle_1",
 		id = 50261,
 		page_core = "HelenaCoreActivityUI",
 		config_data = {},
@@ -44347,14 +44347,14 @@ end)()
 	}
 	pg.base.activity_template[50262] = {
 		mark = 20251204,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50262,
 		page_core = "",
 		config_data = {
@@ -44363,12 +44363,12 @@ end)()
 	}
 	pg.base.activity_template[50263] = {
 		mark = 20251211,
-		title_res_tag = "Georgia_catchup",
 		time = "stop",
 		type = 69,
 		login_pop = 0,
 		config_id = 34,
 		is_show = 45,
+		title_res_tag = "Georgia_catchup",
 		id = 50263,
 		page_core = "",
 		config_data = {},
@@ -44382,13 +44382,13 @@ end)()
 	}
 	pg.base.activity_template[50264] = {
 		mark = 20251211,
-		title_res_tag = "HelenaCoreActivity_subtitle_2",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 34,
 		is_show = 4,
 		config_client = "",
+		title_res_tag = "HelenaCoreActivity_subtitle_2",
 		id = 50264,
 		page_core = "HelenaCoreActivityUI",
 		config_data = {},
@@ -44399,13 +44399,13 @@ end)()
 	}
 	pg.base.activity_template[50265] = {
 		mark = 20251211,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 38,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50265,
 		page_core = "",
 		config_data = {},
@@ -44439,12 +44439,12 @@ end)()
 	}
 	pg.base.activity_template[50266] = {
 		mark = 20251211,
-		title_res_tag = "HelenaCoreActivity_subtitle_3",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 5,
+		title_res_tag = "HelenaCoreActivity_subtitle_3",
 		id = 50266,
 		page_core = "HelenaCoreActivityUI",
 		config_data = {
@@ -44510,14 +44510,14 @@ end)()
 	}
 	pg.base.activity_template[50280] = {
 		mark = 20251218,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50280,
 		page_core = "",
 		config_data = {
@@ -44531,12 +44531,12 @@ end)()
 	}
 	pg.base.activity_template[50281] = {
 		mark = 20251218,
-		title_res_tag = "HelenaCoreActivity_subtitle_4",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "HelenaCoreActivity_subtitle_4",
 		id = 50281,
 		page_core = "HelenaCoreActivityUI",
 		config_data = {
@@ -44552,16 +44552,16 @@ end)()
 			ui_name = "HelenaMainPage"
 		},
 		config_client = {
-			PTID = 596,
+			shopItemID = 71243,
 			task_id = 24824,
 			entrance_bg = "activitybanner/temp10",
-			shopItemID = 71243
+			PTID = 596
 		}
 	}
 	pg.base.activity_template[50282] = {
 		mark = 20251218,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -44587,14 +44587,14 @@ end)()
 	}
 	pg.base.activity_template[50283] = {
 		mark = 20251218,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50283,
 		page_core = "",
 		config_data = {
@@ -44606,12 +44606,12 @@ end)()
 	}
 	pg.base.activity_template[50284] = {
 		mark = 20251218,
-		id = 50284,
-		title_res_tag = "HelenaCoreActivity_subtitle_6",
 		type = 115,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 3,
+		title_res_tag = "HelenaCoreActivity_subtitle_6",
+		id = 50284,
 		page_core = "HelenaCoreActivityUI",
 		config_data = {},
 		time = {
@@ -44646,11 +44646,11 @@ end)()
 			ui_name = "HelenaUrExchangePage"
 		},
 		config_client = {
-			shopId = 50287,
 			uPtId = 597,
 			activitytime = 50285,
-			expedition = 9806,
+			shopId = 50287,
 			ptId = 596,
+			expedition = 9806,
 			taskConfig = {
 				{
 					1,
@@ -44719,13 +44719,13 @@ end)()
 	}
 	pg.base.activity_template[50285] = {
 		mark = 20251218,
-		title_res_tag = "",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50285,
 		page_core = "",
 		config_data = {
@@ -44759,13 +44759,13 @@ end)()
 	}
 	pg.base.activity_template[50286] = {
 		mark = 20251218,
-		title_res_tag = "",
 		page_info = "",
 		type = 10,
 		login_pop = 0,
 		config_id = 50294,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50286,
 		page_core = "",
 		config_data = {},
@@ -44799,12 +44799,12 @@ end)()
 	}
 	pg.base.activity_template[50287] = {
 		mark = 20251218,
-		title_res_tag = "",
 		page_info = "",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50287,
 		page_core = "",
 		config_data = {
@@ -44880,19 +44880,19 @@ end)()
 				1,
 				1
 			},
+			pt_id = 596,
 			use_secretary = false,
-			painting = "kelifulan_alter_pt",
-			pt_id = 596
+			painting = "kelifulan_alter_pt"
 		}
 	}
 	pg.base.activity_template[50288] = {
 		mark = 20251218,
-		id = 50288,
-		title_res_tag = "HelenaCoreActivity_subtitle_5",
 		type = 74,
 		login_pop = 0,
 		config_id = 50288,
 		is_show = 2,
+		title_res_tag = "HelenaCoreActivity_subtitle_5",
+		id = 50288,
 		page_core = "HelenaCoreActivityUI",
 		config_data = {},
 		time = {
@@ -44938,7 +44938,6 @@ end)()
 	}
 	pg.base.activity_template[50289] = {
 		mark = 20251218,
-		title_res_tag = "",
 		page_info = "",
 		type = 16,
 		login_pop = 0,
@@ -44946,6 +44945,7 @@ end)()
 		is_show = 0,
 		config_data = "100",
 		config_client = "",
+		title_res_tag = "",
 		id = 50289,
 		page_core = "",
 		time = {
@@ -44978,12 +44978,12 @@ end)()
 	}
 	pg.base.activity_template[50290] = {
 		mark = 20251218,
-		id = 50290,
-		title_res_tag = "skinstory_20251218",
 		type = 86,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 3,
+		title_res_tag = "skinstory_20251218",
+		id = 50290,
 		page_core = "WinterFestival2025CoreActivityUI",
 		config_data = {
 			24801,
@@ -45045,28 +45045,28 @@ end)()
 	}
 	pg.base.activity_template[50291] = {
 		mark = 20251218,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 110,
 		login_pop = 0,
 		config_id = 8,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50291,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50292] = {
 		mark = 20251218,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50292,
 		page_core = "",
 		config_data = {
@@ -45084,14 +45084,14 @@ end)()
 	}
 	pg.base.activity_template[50293] = {
 		mark = 20251218,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50293,
 		page_core = "",
 		config_data = {
@@ -45100,8 +45100,8 @@ end)()
 	}
 	pg.base.activity_template[50294] = {
 		mark = 20250912,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
@@ -45117,13 +45117,13 @@ end)()
 	}
 	pg.base.activity_template[50295] = {
 		mark = 20251218,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50295,
 		page_core = "",
 		config_data = {
@@ -45168,13 +45168,13 @@ end)()
 	}
 	pg.base.activity_template[50296] = {
 		mark = 20251218,
-		title_res_tag = "haman_skin",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 44,
 		config_client = "",
+		title_res_tag = "haman_skin",
 		id = 50296,
 		page_core = "",
 		config_data = {
@@ -45214,27 +45214,27 @@ end)()
 	}
 	pg.base.activity_template[50297] = {
 		mark = 20251218,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50297,
 		page_core = "WinterFestival2025CoreActivityUI",
 		config_data = {}
 	}
 	pg.base.activity_template[50298] = {
 		mark = 20251225,
-		title_res_tag = "winterwish_20251225",
 		time = "stop",
 		type = 63,
 		login_pop = 0,
 		config_id = 7,
 		is_show = 3,
 		config_client = "",
+		title_res_tag = "winterwish_20251225",
 		id = 50298,
 		page_core = "WinterFestival2025CoreActivityUI",
 		config_data = {},
@@ -45245,14 +45245,14 @@ end)()
 	}
 	pg.base.activity_template[50299] = {
 		mark = 20251225,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50299,
 		page_core = "",
 		config_data = {
@@ -45261,26 +45261,26 @@ end)()
 	}
 	pg.base.activity_template[50300] = {
 		mark = 20251225,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 67,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50300,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50301] = {
 		mark = 20251225,
-		title_res_tag = "skinstory_20251225",
 		time = "stop",
 		type = 86,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 1,
+		title_res_tag = "skinstory_20251225",
 		id = 50301,
 		page_core = "WinterFestival2025CoreActivityUI",
 		config_data = {
@@ -45320,13 +45320,13 @@ end)()
 	}
 	pg.base.activity_template[50321] = {
 		mark = 20260115,
-		title_res_tag = "activity",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 35,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "activity",
 		id = 50321,
 		page_core = "",
 		config_data = {},
@@ -45337,26 +45337,26 @@ end)()
 	}
 	pg.base.activity_template[50322] = {
 		mark = 20260115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 27,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50322,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50323] = {
 		mark = 20260115,
-		title_res_tag = "qingkongzhixia",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 46,
+		title_res_tag = "qingkongzhixia",
 		id = 50323,
 		page_core = "",
 		config_data = {
@@ -45421,8 +45421,8 @@ end)()
 	}
 	pg.base.activity_template[50324] = {
 		mark = 20260115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -45439,13 +45439,13 @@ end)()
 	}
 	pg.base.activity_template[50325] = {
 		mark = 20260115,
-		title_res_tag = "YidaliV2_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 81,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 50325,
 		page_core = "",
 		config_data = {},
@@ -45456,12 +45456,12 @@ end)()
 	}
 	pg.base.activity_template[50326] = {
 		mark = 20260115,
-		title_res_tag = "xinghaizhuguang_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 48,
+		title_res_tag = "xinghaizhuguang_main",
 		id = 50326,
 		page_core = "",
 		config_data = {
@@ -45485,8 +45485,8 @@ end)()
 	}
 	pg.base.activity_template[50327] = {
 		mark = 20260115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -45512,14 +45512,14 @@ end)()
 	}
 	pg.base.activity_template[50328] = {
 		mark = 20260115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50328,
 		page_core = "",
 		config_data = {
@@ -45547,12 +45547,12 @@ end)()
 	}
 	pg.base.activity_template[50329] = {
 		mark = 20260115,
-		title_res_tag = "xinghaizhuguang_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50329,
 		is_show = 46,
+		title_res_tag = "xinghaizhuguang_pt",
 		id = 50329,
 		page_core = "",
 		config_data = {},
@@ -45573,8 +45573,8 @@ end)()
 	}
 	pg.base.activity_template[50330] = {
 		mark = 20260115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -45624,21 +45624,21 @@ end)()
 				1,
 				1
 			},
+			pt_id = 607,
 			use_secretary = false,
-			painting = "lafeiii_pt",
-			pt_id = 607
+			painting = "lafeiii_pt"
 		}
 	}
 	pg.base.activity_template[50331] = {
 		mark = 20260115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50331,
 		page_core = "",
 		config_data = {
@@ -45654,8 +45654,8 @@ end)()
 ;(function()
 	pg.base.activity_template[50332] = {
 		mark = 20260115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 607,
@@ -45668,14 +45668,14 @@ end)()
 	}
 	pg.base.activity_template[50333] = {
 		mark = 20260115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50333,
 		page_core = "",
 		config_data = {
@@ -45687,40 +45687,40 @@ end)()
 	}
 	pg.base.activity_template[50335] = {
 		mark = 20260115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50335,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50336] = {
 		mark = 20260115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 50335,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50336,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50337] = {
 		mark = 20260115,
-		title_res_tag = "urexchange",
 		time = "stop",
 		type = 115,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 47,
+		title_res_tag = "urexchange",
 		id = 50337,
 		page_core = "",
 		config_data = {},
@@ -45729,11 +45729,11 @@ end)()
 			ui_name = "LaFeiUrExchangeTemplatePage"
 		},
 		config_client = {
-			shopId = 50330,
 			uPtId = 608,
 			activitytime = 50328,
-			expedition = 9807,
+			shopId = 50330,
 			ptId = 607,
+			expedition = 9807,
 			taskConfig = {
 				{
 					1,
@@ -45797,12 +45797,12 @@ end)()
 	}
 	pg.base.activity_template[50341] = {
 		mark = 20260115,
-		title_res_tag = "ANTTFFCoreActivity_subtitle_1",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50341,
 		is_show = 6,
+		title_res_tag = "ANTTFFCoreActivity_subtitle_1",
 		id = 50341,
 		page_core = "ANTTFFCoreActivityUI",
 		config_data = {},
@@ -45839,14 +45839,14 @@ end)()
 	}
 	pg.base.activity_template[50342] = {
 		mark = 20260115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50342,
 		page_core = "",
 		config_data = {
@@ -45855,14 +45855,14 @@ end)()
 	}
 	pg.base.activity_template[50343] = {
 		mark = 20260115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50343,
 		page_core = "",
 		config_data = {
@@ -45871,28 +45871,28 @@ end)()
 	}
 	pg.base.activity_template[50344] = {
 		mark = 20260115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 110,
 		login_pop = 0,
 		config_id = 9,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50344,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50345] = {
 		mark = 20260115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50345,
 		page_core = "",
 		config_data = {
@@ -45905,13 +45905,13 @@ end)()
 	}
 	pg.base.activity_template[50350] = {
 		mark = 20260122,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50350,
 		page_core = "",
 		config_data = {},
@@ -45945,12 +45945,12 @@ end)()
 	}
 	pg.base.activity_template[50351] = {
 		mark = 20260122,
-		id = 50351,
-		title_res_tag = "SardiniaSPCoreActivityUI_subtitle_1",
 		type = 93,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "SardiniaSPCoreActivityUI_subtitle_1",
+		id = 50351,
 		page_core = "SardiniaSPCoreActivityUI",
 		config_data = {
 			5001,
@@ -45991,27 +45991,26 @@ end)()
 			ui_name = "SardiniaSPMainPage"
 		},
 		config_client = {
+			openStory = "GUANGYINGFENGSHANG1",
+			shopItemID = 71289,
+			mediator = "BossRushVerSardiniaSPMediator",
 			scene = "BossRushVerSardiniaSPScene",
 			passed = "BossRushSardiniaPassedLayer",
-			shopItemID = 71289,
-			openStory = "GUANGYINGFENGSHANG1",
 			result = "BossRushSardiniaEXBattleResultLayer",
 			endStory = "GUANGYINGFENGSHANG10",
-			mediator = "BossRushVerSardiniaSPMediator",
 			entrance_bg = "activitybanner/temp10",
 			tasks = {
 				24963
 			},
 			activity_ids = {
-				story = 50360,
+				tasks = 50355,
 				pt = 50353,
-				tasks = 50355
+				story = 50360
 			}
 		}
 	}
 	pg.base.activity_template[50352] = {
 		mark = 20260122,
-		title_res_tag = "",
 		page_info = "",
 		type = 94,
 		login_pop = 0,
@@ -46019,6 +46018,7 @@ end)()
 		is_show = 0,
 		config_data = "0",
 		config_client = "",
+		title_res_tag = "",
 		id = 50352,
 		page_core = "",
 		time = {
@@ -46051,12 +46051,12 @@ end)()
 	}
 	pg.base.activity_template[50353] = {
 		mark = 20260122,
-		title_res_tag = "SardiniaSPCoreActivityUI_subtitle_2",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50353,
 		is_show = 2,
+		title_res_tag = "SardiniaSPCoreActivityUI_subtitle_2",
 		id = 50353,
 		page_core = "SardiniaSPCoreActivityUI",
 		config_data = {},
@@ -46076,13 +46076,13 @@ end)()
 	}
 	pg.base.activity_template[50355] = {
 		mark = 20260122,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50355,
 		page_core = "",
 		config_data = {
@@ -46136,8 +46136,8 @@ end)()
 	}
 	pg.base.activity_template[50357] = {
 		mark = 20260122,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 616,
@@ -46150,13 +46150,13 @@ end)()
 	}
 	pg.base.activity_template[50358] = {
 		mark = 20260122,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50358,
 		page_core = "",
 		config_data = {
@@ -46195,14 +46195,14 @@ end)()
 	}
 	pg.base.activity_template[50359] = {
 		mark = 20260122,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50359,
 		page_core = "",
 		config_data = {
@@ -46219,12 +46219,12 @@ end)()
 	}
 	pg.base.activity_template[50360] = {
 		mark = 20260122,
-		title_res_tag = "",
 		page_info = "",
 		type = 117,
 		login_pop = 0,
 		config_id = 65812,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50360,
 		page_core = "",
 		config_data = {},
@@ -46286,13 +46286,13 @@ end)()
 	}
 	pg.base.activity_template[50361] = {
 		mark = 20260122,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50361,
 		page_core = "",
 		config_data = {
@@ -46328,8 +46328,8 @@ end)()
 	}
 	pg.base.activity_template[50362] = {
 		mark = 20260129,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -46359,9 +46359,9 @@ end)()
 				0.925,
 				1
 			},
+			painting = "mengfeisi_pt",
 			pt_id = 621,
 			use_secretary = false,
-			painting = "mengfeisi_pt",
 			event_shop = true,
 			outline = {
 				0,
@@ -46373,12 +46373,12 @@ end)()
 	}
 	pg.base.activity_template[50363] = {
 		mark = 20260129,
-		title_res_tag = "collection_event_pt",
 		time = "stop",
 		type = 11,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 46,
+		title_res_tag = "collection_event_pt",
 		id = 50363,
 		page_core = "",
 		config_data = {},
@@ -46392,14 +46392,14 @@ end)()
 	}
 	pg.base.activity_template[50370] = {
 		mark = 20260205,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50370,
 		page_core = "",
 		config_data = {
@@ -46408,12 +46408,12 @@ end)()
 	}
 	pg.base.activity_template[50371] = {
 		mark = 20260205,
-		title_res_tag = "yishijie_pt",
 		time = "stop",
 		type = 111,
 		login_pop = 0,
 		config_id = 50374,
 		is_show = 0,
+		title_res_tag = "yishijie_pt",
 		id = 50371,
 		page_core = "",
 		config_data = {
@@ -46434,8 +46434,8 @@ end)()
 	}
 	pg.base.activity_template[50372] = {
 		mark = 20260205,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 89,
 		login_pop = 0,
 		config_id = 0,
@@ -46476,8 +46476,8 @@ end)()
 	}
 	pg.base.activity_template[50374] = {
 		mark = 20260205,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 22,
 		login_pop = 0,
 		config_id = 3,
@@ -46504,8 +46504,8 @@ end)()
 	}
 	pg.base.activity_template[50375] = {
 		mark = 20260205,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 112,
 		login_pop = 0,
 		config_id = 0,
@@ -46561,8 +46561,8 @@ end)()
 	}
 	pg.base.activity_template[50376] = {
 		mark = 20260205,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 626,
@@ -46575,8 +46575,8 @@ end)()
 	}
 	pg.base.activity_template[50377] = {
 		mark = 20260205,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -46664,28 +46664,28 @@ end)()
 	}
 	pg.base.activity_template[50378] = {
 		mark = 20260205,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50378,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50378,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50379] = {
 		mark = 20260205,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50379,
 		page_core = "",
 		config_data = {
@@ -46697,14 +46697,14 @@ end)()
 	}
 	pg.base.activity_template[50380] = {
 		mark = 20260205,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50380,
 		page_core = "",
 		config_data = {
@@ -46713,8 +46713,8 @@ end)()
 	}
 	pg.base.activity_template[50381] = {
 		mark = 20260205,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
@@ -46742,27 +46742,27 @@ end)()
 	}
 	pg.base.activity_template[50382] = {
 		mark = 20260205,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50382,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50382,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50383] = {
 		mark = 20260205,
-		title_res_tag = "YidaliV2_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 82,
 		is_show = 47,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 50383,
 		page_core = "",
 		config_data = {},
@@ -46773,8 +46773,8 @@ end)()
 	}
 	pg.base.activity_template[50384] = {
 		mark = 20260205,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -46791,14 +46791,14 @@ end)()
 	}
 	pg.base.activity_template[50385] = {
 		mark = 20260205,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50385,
 		page_core = "",
 		config_data = {
@@ -46811,8 +46811,8 @@ end)()
 	}
 	pg.base.activity_template[50400] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 133,
 		login_pop = 0,
 		config_id = 0,
@@ -46842,8 +46842,8 @@ end)()
 	}
 	pg.base.activity_template[50401] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -46862,8 +46862,8 @@ end)()
 	}
 	pg.base.activity_template[50402] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 4,
@@ -46889,13 +46889,13 @@ end)()
 	}
 	pg.base.activity_template[50403] = {
 		mark = 20260212,
-		title_res_tag = "",
 		page_info = "",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50403,
 		page_core = "",
 		config_data = {
@@ -46935,12 +46935,12 @@ end)()
 	}
 	pg.base.activity_template[50404] = {
 		mark = 20260212,
-		title_res_tag = "SpringFestival2026CoreActivity_subtitle_1",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "SpringFestival2026CoreActivity_subtitle_1",
 		id = 50404,
 		page_core = "SpringFestival2026CoreActivityUI",
 		config_data = {},
@@ -46954,14 +46954,14 @@ end)()
 	}
 	pg.base.activity_template[50405] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50405,
 		page_core = "",
 		config_data = {
@@ -46978,14 +46978,14 @@ end)()
 	}
 	pg.base.activity_template[50406] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50406,
 		page_core = "",
 		config_data = {
@@ -46997,14 +46997,14 @@ end)()
 	}
 	pg.base.activity_template[50407] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50407,
 		page_core = "",
 		config_data = {
@@ -47016,8 +47016,8 @@ end)()
 	}
 	pg.base.activity_template[50408] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 52,
 		login_pop = 0,
 		config_id = 14,
@@ -47028,8 +47028,8 @@ end)()
 		config_data = {},
 		config_client = {
 			scene = "ActivityBossZhangwuScene",
-			buff_scene = "ActivityBossZhangwuBuffSelectLayer",
 			entrance_bg = "activitybanner/temp10",
+			buff_scene = "ActivityBossZhangwuBuffSelectLayer",
 			story = {
 				{
 					10000,
@@ -47064,28 +47064,28 @@ end)()
 	}
 	pg.base.activity_template[50409] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50409,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50409,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50410] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50410,
 		page_core = "",
 		config_data = {
@@ -47095,8 +47095,8 @@ end)()
 	}
 	pg.base.activity_template[50411] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 46,
 		login_pop = 0,
 		config_id = 2024,
@@ -47109,12 +47109,12 @@ end)()
 	}
 	pg.base.activity_template[50412] = {
 		mark = 20260212,
-		title_res_tag = "SpringFestival2026CoreActivity_subtitle_7",
 		time = "stop",
 		type = 86,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 3,
+		title_res_tag = "SpringFestival2026CoreActivity_subtitle_7",
 		id = 50412,
 		page_core = "SpringFestival2026CoreActivityUI",
 		config_data = {
@@ -47146,13 +47146,13 @@ end)()
 	}
 	pg.base.activity_template[50413] = {
 		mark = 20260212,
-		title_res_tag = "SpringFestival2026CoreActivity_subtitle_2",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 84,
 		is_show = 2,
 		config_client = "",
+		title_res_tag = "SpringFestival2026CoreActivity_subtitle_2",
 		id = 50413,
 		page_core = "SpringFestival2026CoreActivityUI",
 		config_data = {},
@@ -47163,8 +47163,8 @@ end)()
 	}
 	pg.base.activity_template[50414] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 43,
 		login_pop = 0,
 		config_id = 0,
@@ -47208,14 +47208,14 @@ end)()
 	}
 	pg.base.activity_template[50415] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50415,
 		page_core = "",
 		config_data = {
@@ -47241,12 +47241,12 @@ end)()
 	}
 	pg.base.activity_template[50416] = {
 		mark = 20260212,
-		title_res_tag = "SpringFestival2026CoreActivity_subtitle_3",
 		time = "stop",
 		type = 64,
 		login_pop = 0,
 		config_id = 7,
 		is_show = 4,
+		title_res_tag = "SpringFestival2026CoreActivity_subtitle_3",
 		id = 50416,
 		page_core = "SpringFestival2026CoreActivityUI",
 		config_data = {},
@@ -47277,12 +47277,12 @@ end)()
 	}
 	pg.base.activity_template[50417] = {
 		mark = 20260212,
-		title_res_tag = "SpringFestival2026CoreActivity_subtitle_4",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50417,
 		is_show = 5,
+		title_res_tag = "SpringFestival2026CoreActivity_subtitle_4",
 		id = 50417,
 		page_core = "SpringFestival2026CoreActivityUI",
 		config_data = {},
@@ -47298,14 +47298,14 @@ end)()
 	}
 	pg.base.activity_template[50418] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50418,
 		page_core = "",
 		config_data = {
@@ -47339,12 +47339,12 @@ end)()
 	}
 	pg.base.activity_template[50419] = {
 		mark = 20260212,
-		title_res_tag = "SpringFestival2026CoreActivity_subtitle_5",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50419,
 		is_show = 6,
+		title_res_tag = "SpringFestival2026CoreActivity_subtitle_5",
 		id = 50419,
 		page_core = "SpringFestival2026CoreActivityUI",
 		config_data = {},
@@ -47364,14 +47364,14 @@ end)()
 	}
 	pg.base.activity_template[50420] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50420,
 		page_core = "",
 		config_data = {
@@ -47395,8 +47395,8 @@ end)()
 	}
 	pg.base.activity_template[50421] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 100,
 		login_pop = 0,
 		config_id = 0,
@@ -47423,14 +47423,14 @@ end)()
 	}
 	pg.base.activity_template[50422] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 21,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50422,
 		page_core = "",
 		config_data = {
@@ -47450,13 +47450,13 @@ end)()
 	}
 	pg.base.activity_template[50423] = {
 		mark = 20260212,
-		title_res_tag = "SpringFestival2026CoreActivity_subtitle_6",
 		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 68,
 		is_show = 7,
 		config_client = "",
+		title_res_tag = "SpringFestival2026CoreActivity_subtitle_6",
 		id = 50423,
 		page_core = "SpringFestival2026CoreActivityUI",
 		config_data = {},
@@ -47467,14 +47467,14 @@ end)()
 	}
 	pg.base.activity_template[50424] = {
 		mark = 20260212,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50424,
 		page_core = "",
 		config_data = {
@@ -47483,13 +47483,13 @@ end)()
 	}
 	pg.base.activity_template[50425] = {
 		mark = 20260226,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50425,
 		page_core = "",
 		config_data = {
@@ -47548,12 +47548,12 @@ end)()
 	}
 	pg.base.activity_template[50426] = {
 		mark = 20260226,
-		id = 50426,
-		title_res_tag = "MoscowURCoreActivity_subtitle_1",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "MoscowURCoreActivity_subtitle_1",
+		id = 50426,
 		page_core = "MoscowURCoreActivityUI",
 		config_data = {
 			2000001,
@@ -47595,19 +47595,19 @@ end)()
 			ui_name = "MoscowURMainPage"
 		},
 		config_client = {
-			PTID = 632,
+			shopItemID = 71307,
 			entrance_bg = "activitybanner/temp10",
-			shopItemID = 71307
+			PTID = 632
 		}
 	}
 	pg.base.activity_template[50427] = {
 		mark = 20260226,
-		title_res_tag = "",
 		page_info = "",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50427,
 		page_core = "",
 		config_data = {
@@ -47655,13 +47655,13 @@ end)()
 	}
 	pg.base.activity_template[50428] = {
 		mark = 20260226,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50428,
 		page_core = "",
 		config_data = {
@@ -47700,12 +47700,12 @@ end)()
 	}
 	pg.base.activity_template[50429] = {
 		mark = 20260226,
-		title_res_tag = "MoscowURCoreActivity_subtitle_2",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50429,
 		is_show = 2,
+		title_res_tag = "MoscowURCoreActivity_subtitle_2",
 		id = 50429,
 		page_core = "MoscowURCoreActivityUI",
 		config_data = {},
@@ -47725,8 +47725,8 @@ end)()
 	}
 	pg.base.activity_template[50430] = {
 		mark = 20260226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -47771,15 +47771,15 @@ end)()
 				1,
 				1
 			},
+			pt_id = 632,
 			use_secretary = false,
-			painting = "gangute_alter_pt",
-			pt_id = 632
+			painting = "gangute_alter_pt"
 		}
 	}
 	pg.base.activity_template[50431] = {
 		mark = 20260226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 632,
@@ -47792,14 +47792,14 @@ end)()
 	}
 	pg.base.activity_template[50432] = {
 		mark = 20260226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50432,
 		page_core = "",
 		config_data = {
@@ -47813,12 +47813,12 @@ end)()
 	}
 	pg.base.activity_template[50433] = {
 		mark = 20260226,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50433,
 		page_core = "",
 		config_data = {},
@@ -47856,12 +47856,12 @@ end)()
 	}
 	pg.base.activity_template[50434] = {
 		mark = 20260226,
-		title_res_tag = "",
 		page_info = "",
 		type = 135,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50434,
 		page_core = "",
 		config_data = {},
@@ -47980,27 +47980,27 @@ end)()
 	}
 	pg.base.activity_template[50436] = {
 		mark = 20260226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 50433,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50436,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50447] = {
 		mark = 20260226,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50447,
 		page_core = "",
 		config_data = {
@@ -48036,14 +48036,14 @@ end)()
 	}
 	pg.base.activity_template[50441] = {
 		mark = 20260226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50441,
 		page_core = "",
 		config_data = {
@@ -48061,14 +48061,14 @@ end)()
 	}
 	pg.base.activity_template[50442] = {
 		mark = 20260226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50442,
 		page_core = "",
 		config_data = {
@@ -48120,8 +48120,8 @@ end)()
 	}
 	pg.base.activity_template[50443] = {
 		mark = 20260226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 69,
@@ -48136,14 +48136,14 @@ end)()
 	}
 	pg.base.activity_template[50448] = {
 		mark = 20260312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50448,
 		page_core = "",
 		config_data = {
@@ -48156,12 +48156,12 @@ end)()
 	}
 	pg.base.activity_template[50461] = {
 		mark = 20260312,
-		title_res_tag = "MaoxiV4_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 51,
+		title_res_tag = "MaoxiV4_main",
 		id = 50461,
 		page_core = "",
 		config_data = {
@@ -48183,8 +48183,8 @@ end)()
 	}
 	pg.base.activity_template[50462] = {
 		mark = 20260312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -48208,12 +48208,12 @@ end)()
 	}
 	pg.base.activity_template[50463] = {
 		mark = 20260312,
-		title_res_tag = "MaoxiV4_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50463,
 		is_show = 50,
+		title_res_tag = "MaoxiV4_pt",
 		id = 50463,
 		page_core = "",
 		config_data = {},
@@ -48234,8 +48234,8 @@ end)()
 	}
 	pg.base.activity_template[50464] = {
 		mark = 20260312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -48281,21 +48281,21 @@ end)()
 				1,
 				1
 			},
+			pt_id = 638,
 			use_secretary = false,
-			painting = "shuixingjinian_alter_pt",
-			pt_id = 638
+			painting = "shuixingjinian_alter_pt"
 		}
 	}
 	pg.base.activity_template[50465] = {
 		mark = 20260312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50465,
 		page_core = "",
 		config_data = {
@@ -48323,14 +48323,14 @@ end)()
 	}
 	pg.base.activity_template[50466] = {
 		mark = 20260312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50466,
 		page_core = "",
 		config_data = {
@@ -48342,8 +48342,8 @@ end)()
 	}
 	pg.base.activity_template[50467] = {
 		mark = 20260312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
@@ -48359,14 +48359,14 @@ end)()
 	}
 	pg.base.activity_template[50468] = {
 		mark = 20260312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50468,
 		page_core = "",
 		config_data = {
@@ -48380,8 +48380,8 @@ end)()
 	}
 	pg.base.activity_template[50469] = {
 		mark = 20260312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 638,
@@ -48394,13 +48394,13 @@ end)()
 	}
 	pg.base.activity_template[50470] = {
 		mark = 20260312,
-		title_res_tag = "activity",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 36,
 		is_show = 49,
 		config_client = "",
+		title_res_tag = "activity",
 		id = 50470,
 		page_core = "",
 		config_data = {},
@@ -48411,12 +48411,12 @@ end)()
 	}
 	pg.base.activity_template[50471] = {
 		mark = 20260312,
-		title_res_tag = "xiangshanerxing",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 48,
+		title_res_tag = "xiangshanerxing",
 		id = 50471,
 		page_core = "",
 		config_data = {
@@ -48482,27 +48482,27 @@ end)()
 	}
 	pg.base.activity_template[50472] = {
 		mark = 20260312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 28,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50472,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50473] = {
 		mark = 20260312,
-		title_res_tag = "YidaliV2_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 85,
 		is_show = 47,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 50473,
 		page_core = "",
 		config_data = {},
@@ -48513,8 +48513,8 @@ end)()
 	}
 	pg.base.activity_template[50474] = {
 		mark = 20260312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -48531,26 +48531,26 @@ end)()
 	}
 	pg.base.activity_template[50476] = {
 		mark = 20260312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 50467,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50476,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50477] = {
 		mark = 20260312,
-		title_res_tag = "sleeplesscity",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50477,
 		is_show = 46,
+		title_res_tag = "sleeplesscity",
 		id = 50477,
 		page_core = "",
 		config_data = {},
@@ -48589,14 +48589,14 @@ end)()
 	}
 	pg.base.activity_template[50478] = {
 		mark = 20260312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50478,
 		page_core = "",
 		config_data = {
@@ -48605,12 +48605,12 @@ end)()
 	}
 	pg.base.activity_template[50479] = {
 		mark = 20260319,
-		title_res_tag = "SkinDiscount_School",
 		time = "stop",
 		type = 124,
 		login_pop = 0,
 		config_id = 909428,
 		is_show = 50,
+		title_res_tag = "SkinDiscount_School",
 		id = 50479,
 		page_core = "",
 		config_data = {
@@ -48655,8 +48655,8 @@ end)()
 			ui_name = "DressSkinEncoreLoginPage"
 		},
 		config_client = {
-			sub_act_id = 50480,
 			item_id = 65557,
+			sub_act_id = 50480,
 			gift_tip = {
 				[9015] = {
 					"SkinDiscount_Owned_Tips"
@@ -48666,14 +48666,14 @@ end)()
 	}
 	pg.base.activity_template[50480] = {
 		mark = 20260319,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50480,
 		page_core = "",
 		config_data = {
@@ -48690,27 +48690,27 @@ end)()
 	}
 	pg.base.activity_template[50501] = {
 		mark = 20260319,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 15,
 		login_pop = 0,
 		config_id = 405061,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50501,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50502] = {
 		mark = 20260319,
-		title_res_tag = "xiaodadi_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50502,
 		is_show = 52,
 		config_client = "",
+		title_res_tag = "xiaodadi_pt",
 		id = 50502,
 		page_core = "",
 		config_data = {},
@@ -48721,14 +48721,14 @@ end)()
 	}
 	pg.base.activity_template[50503] = {
 		mark = 20260417,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50503,
 		page_core = "",
 		config_data = {
@@ -48739,12 +48739,12 @@ end)()
 ;(function()
 	pg.base.activity_template[50481] = {
 		mark = 20260326,
-		title_res_tag = "YunLongSPCoreActivity_subtitle_1",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "YunLongSPCoreActivity_subtitle_1",
 		id = 50481,
 		page_core = "YunLongSPCoreActivityUI",
 		config_data = {
@@ -48761,11 +48761,11 @@ end)()
 			ui_name = "YunLongSPMainPage"
 		},
 		config_client = {
-			order = 1,
+			PTID = 643,
 			shopItemID = 71317,
 			task_id = 25333,
 			entrance_bg = "activitybanner/temp10",
-			PTID = 643,
+			order = 1,
 			storys = {
 				167,
 				168,
@@ -48782,14 +48782,14 @@ end)()
 	}
 	pg.base.activity_template[50482] = {
 		mark = 20260326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50482,
 		page_core = "",
 		config_data = {
@@ -48807,12 +48807,12 @@ end)()
 	}
 	pg.base.activity_template[50483] = {
 		mark = 20260326,
-		title_res_tag = "YunLongSPCoreActivity_subtitle_2",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50483,
 		is_show = 2,
+		title_res_tag = "YunLongSPCoreActivity_subtitle_2",
 		id = 50483,
 		page_core = "YunLongSPCoreActivityUI",
 		config_data = {},
@@ -48833,14 +48833,14 @@ end)()
 	}
 	pg.base.activity_template[50484] = {
 		mark = 20260326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50484,
 		page_core = "",
 		config_data = {
@@ -48852,8 +48852,8 @@ end)()
 	}
 	pg.base.activity_template[50485] = {
 		mark = 20260326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 643,
@@ -48866,8 +48866,8 @@ end)()
 	}
 	pg.base.activity_template[50486] = {
 		mark = 20260326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -48912,21 +48912,21 @@ end)()
 				1,
 				1
 			},
+			pt_id = 643,
 			use_secretary = false,
-			painting = "yunlong_pt",
-			pt_id = 643
+			painting = "yunlong_pt"
 		}
 	}
 	pg.base.activity_template[50487] = {
 		mark = 20250424,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50487,
 		page_core = "",
 		config_data = {
@@ -48949,14 +48949,14 @@ end)()
 	}
 	pg.base.activity_template[50489] = {
 		mark = 20260326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50489,
 		page_core = "",
 		config_data = {
@@ -48965,8 +48965,8 @@ end)()
 	}
 	pg.base.activity_template[50491] = {
 		mark = 20260326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
@@ -48994,26 +48994,26 @@ end)()
 	}
 	pg.base.activity_template[50492] = {
 		mark = 20260326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 23,
 		login_pop = 0,
 		config_id = 50493,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50492,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50493] = {
 		mark = 20260326,
-		title_res_tag = "",
 		time = "stop",
 		type = 21,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "",
 		id = 50493,
 		page_core = "AprilFoolDiscovery2026UI",
 		config_data = {},
@@ -49022,9 +49022,9 @@ end)()
 			ui_name = "AprilFoolDiscovery2026Page"
 		},
 		config_client = {
-			comStory = "SHANYAOBULIDAZUOZHAN2",
 			subView = "AprilFoolBulinSubView1",
 			lastChapter = 1360007,
+			comStory = "SHANYAOBULIDAZUOZHAN2",
 			guideName = {
 				"SHANYAOBULIDAZUOZHAN1"
 			}
@@ -49032,22 +49032,22 @@ end)()
 	}
 	pg.base.activity_template[50500] = {
 		mark = 20260319,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 68,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50500,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50521] = {
 		mark = 20260709,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 93,
 		login_pop = 0,
 		config_id = 0,
@@ -49066,8 +49066,8 @@ end)()
 	}
 	pg.base.activity_template[50522] = {
 		mark = 20260827,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 93,
 		login_pop = 0,
 		config_id = 0,
@@ -49087,12 +49087,12 @@ end)()
 	}
 	pg.base.activity_template[51201] = {
 		mark = 20261015,
-		title_res_tag = "WindFogCorridorCoreActivityUI_subtitle_1",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 5,
+		title_res_tag = "WindFogCorridorCoreActivityUI_subtitle_1",
 		id = 51201,
 		page_core = "WindFogCorridorCoreActivityUI",
 		config_data = {
@@ -49158,14 +49158,14 @@ end)()
 	}
 	pg.base.activity_template[51202] = {
 		mark = 20261015,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51202,
 		page_core = "",
 		config_data = {
@@ -49174,28 +49174,28 @@ end)()
 	}
 	pg.base.activity_template[51203] = {
 		mark = 20261015,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 51203,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51203,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50801] = {
 		mark = 20260423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 76,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50801,
 		page_core = "",
 		config_data = {
@@ -49217,14 +49217,14 @@ end)()
 	}
 	pg.base.activity_template[50803] = {
 		mark = 20260423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50803,
 		page_core = "",
 		config_data = {
@@ -49236,12 +49236,12 @@ end)()
 	}
 	pg.base.activity_template[50804] = {
 		mark = 20260423,
-		title_res_tag = "doa_preview",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 48,
+		title_res_tag = "doa_preview",
 		id = 50804,
 		page_core = "",
 		config_data = {
@@ -49258,23 +49258,23 @@ end)()
 			ui_name = "DoaMainRePage"
 		},
 		config_client = {
+			fightLinkActID = 50804,
+			PTID = 661,
 			story = "JIARIHANGXIAN1",
 			entrance_bg = "activitybanner/temp10",
-			order = 2,
-			fightLinkActID = 50804,
-			PTID = 661
+			order = 2
 		}
 	}
 	pg.base.activity_template[50805] = {
 		mark = 20260423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50805,
 		page_core = "",
 		config_data = {
@@ -49307,12 +49307,12 @@ end)()
 	}
 	pg.base.activity_template[50806] = {
 		mark = 20260423,
-		title_res_tag = "DOA_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50806,
 		is_show = 47,
+		title_res_tag = "DOA_pt",
 		id = 50806,
 		page_core = "",
 		config_data = {},
@@ -49326,8 +49326,8 @@ end)()
 	}
 	pg.base.activity_template[50807] = {
 		mark = 20260423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -49381,8 +49381,8 @@ end)()
 	}
 	pg.base.activity_template[50809] = {
 		mark = 20260423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 661,
@@ -49397,14 +49397,14 @@ end)()
 	}
 	pg.base.activity_template[50810] = {
 		mark = 20260423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 21,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50810,
 		page_core = "",
 		config_data = {
@@ -49430,8 +49430,8 @@ end)()
 	}
 	pg.base.activity_template[50811] = {
 		mark = 20260423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 76,
@@ -49457,22 +49457,22 @@ end)()
 	}
 	pg.base.activity_template[50812] = {
 		mark = 20260423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 75,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50812,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50813] = {
 		mark = 20260423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -49491,13 +49491,13 @@ end)()
 	}
 	pg.base.activity_template[50814] = {
 		mark = 20260423,
-		title_res_tag = "YidaliV2_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 92,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 50814,
 		page_core = "",
 		config_data = {},
@@ -49508,8 +49508,8 @@ end)()
 	}
 	pg.base.activity_template[50815] = {
 		mark = 20260423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 5,
@@ -49547,8 +49547,8 @@ end)()
 	}
 	pg.base.activity_template[50816] = {
 		mark = 20260423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 12,
@@ -49582,14 +49582,14 @@ end)()
 	}
 	pg.base.activity_template[50817] = {
 		mark = 20260423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50817,
 		page_core = "",
 		config_data = {
@@ -49598,12 +49598,12 @@ end)()
 	}
 	pg.base.activity_template[50821] = {
 		mark = 20260430,
-		title_res_tag = "HeLanSP_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50821,
 		is_show = 50,
+		title_res_tag = "HeLanSP_pt",
 		id = 50821,
 		page_core = "",
 		config_data = {},
@@ -49624,13 +49624,13 @@ end)()
 	}
 	pg.base.activity_template[50822] = {
 		mark = 20260430,
-		title_res_tag = "YidaliV2_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 93,
 		is_show = 47,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 50822,
 		page_core = "",
 		config_data = {},
@@ -49641,8 +49641,8 @@ end)()
 	}
 	pg.base.activity_template[50823] = {
 		mark = 20260430,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -49659,14 +49659,14 @@ end)()
 	}
 	pg.base.activity_template[50824] = {
 		mark = 20260430,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50824,
 		page_core = "",
 		config_data = {
@@ -49678,12 +49678,12 @@ end)()
 	}
 	pg.base.activity_template[50825] = {
 		mark = 20260430,
-		title_res_tag = "HeLanSP_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "HeLanSP_main",
 		id = 50825,
 		page_core = "",
 		config_data = {
@@ -49700,22 +49700,22 @@ end)()
 			ui_name = "HeLanMainRePage"
 		},
 		config_client = {
-			PTID = 691,
+			shopItemID = 71128,
 			task_id = 25557,
 			entrance_bg = "activitybanner/temp10",
-			shopItemID = 71128
+			PTID = 691
 		}
 	}
 	pg.base.activity_template[50826] = {
 		mark = 20260430,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50826,
 		page_core = "",
 		config_data = {
@@ -49739,8 +49739,8 @@ end)()
 	}
 	pg.base.activity_template[50827] = {
 		mark = 20260430,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 691,
@@ -49753,8 +49753,8 @@ end)()
 	}
 	pg.base.activity_template[50828] = {
 		mark = 20260430,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 13,
@@ -49782,8 +49782,8 @@ end)()
 	}
 	pg.base.activity_template[50829] = {
 		mark = 20260430,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -49829,21 +49829,21 @@ end)()
 				1,
 				1
 			},
+			pt_id = 691,
 			use_secretary = false,
-			painting = "kashan_pt",
-			pt_id = 691
+			painting = "kashan_pt"
 		}
 	}
 	pg.base.activity_template[50831] = {
 		mark = 20260430,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50831,
 		page_core = "",
 		config_data = {
@@ -49852,26 +49852,26 @@ end)()
 	}
 	pg.base.activity_template[50832] = {
 		mark = 20260430,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 15,
 		login_pop = 0,
 		config_id = 305171,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50832,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50833] = {
 		mark = 20260430,
-		title_res_tag = "little_musashi",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50833,
 		is_show = 52,
+		title_res_tag = "little_musashi",
 		id = 50833,
 		page_core = "",
 		config_data = {},
@@ -49885,8 +49885,8 @@ end)()
 	}
 	pg.base.activity_template[50834] = {
 		mark = 20260430,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 3,
@@ -49935,14 +49935,14 @@ end)()
 	}
 	pg.base.activity_template[50835] = {
 		mark = 20260430,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50835,
 		page_core = "",
 		config_data = {
@@ -49952,12 +49952,12 @@ end)()
 	}
 	pg.base.activity_template[50840] = {
 		mark = 20260716,
-		title_res_tag = "NieRAutomataCoreActivityUI_subtitle_3",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50840,
 		is_show = 3,
+		title_res_tag = "NieRAutomataCoreActivityUI_subtitle_3",
 		id = 50840,
 		page_core = "NieRAutomataCoreActivityUI",
 		config_data = {},
@@ -50008,12 +50008,12 @@ end)()
 	}
 	pg.base.activity_template[50841] = {
 		mark = 20260716,
-		title_res_tag = "NieRAutomataCoreActivityUI_subtitle_1",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "NieRAutomataCoreActivityUI_subtitle_1",
 		id = 50841,
 		page_core = "NieRAutomataCoreActivityUI",
 		config_data = {},
@@ -50029,12 +50029,12 @@ end)()
 	}
 	pg.base.activity_template[50844] = {
 		mark = 20260716,
-		title_res_tag = "NieRAutomataCoreActivityUI_subtitle_5",
 		time = "stop",
 		type = 103,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 5,
+		title_res_tag = "NieRAutomataCoreActivityUI_subtitle_5",
 		id = 50844,
 		page_core = "NieRAutomataCoreActivityUI",
 		config_data = {},
@@ -50084,12 +50084,12 @@ end)()
 	}
 	pg.base.activity_template[50845] = {
 		mark = 20260716,
-		title_res_tag = "NieRAutomataCoreActivityUI_subtitle_4",
 		time = "stop",
 		type = 111,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 4,
+		title_res_tag = "NieRAutomataCoreActivityUI_subtitle_4",
 		id = 50845,
 		page_core = "NieRAutomataCoreActivityUI",
 		config_data = {
@@ -50111,12 +50111,12 @@ end)()
 	}
 	pg.base.activity_template[50846] = {
 		mark = 20260716,
-		title_res_tag = "NieRAutomataCoreActivityUI_subtitle_2",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 2,
+		title_res_tag = "NieRAutomataCoreActivityUI_subtitle_2",
 		id = 50846,
 		page_core = "NieRAutomataCoreActivityUI",
 		config_data = {
@@ -50142,8 +50142,8 @@ end)()
 			ui_name = "NieRAutomataOmenPage"
 		},
 		config_client = {
-			typewriterSpeed = 0.03,
 			subType = 1,
+			typewriterSpeed = 0.03,
 			unlock_task = {
 				{
 					27306,
@@ -50215,14 +50215,14 @@ end)()
 	}
 	pg.base.activity_template[50847] = {
 		mark = 20260716,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50847,
 		page_core = "",
 		config_data = {
@@ -50233,14 +50233,14 @@ end)()
 	}
 	pg.base.activity_template[50838] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50838,
 		page_core = "",
 		config_data = {
@@ -50249,14 +50249,14 @@ end)()
 	}
 	pg.base.activity_template[50598] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50598,
 		page_core = "",
 		config_data = {
@@ -50286,8 +50286,8 @@ end)()
 	}
 	pg.base.activity_template[50599] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 701,
@@ -50300,14 +50300,14 @@ end)()
 	}
 	pg.base.activity_template[50600] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50600,
 		page_core = "",
 		config_data = {
@@ -50321,14 +50321,14 @@ end)()
 	}
 	pg.base.activity_template[50601] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50601,
 		page_core = "",
 		config_data = {
@@ -50340,8 +50340,8 @@ end)()
 	}
 	pg.base.activity_template[50602] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 140,
 		login_pop = 0,
 		config_id = 50604,
@@ -50396,14 +50396,14 @@ end)()
 	}
 	pg.base.activity_template[50603] = {
 		mark = 20260226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50603,
 		page_core = "",
 		config_data = {
@@ -50431,26 +50431,26 @@ end)()
 	}
 	pg.base.activity_template[50604] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50604,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50604,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50605] = {
 		mark = 20260520,
-		title_res_tag = "GeZiURCoreActivityUI_subtitle_1",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "GeZiURCoreActivityUI_subtitle_1",
 		id = 50605,
 		page_core = "GeZiURCoreActivityUI",
 		config_data = {
@@ -50466,16 +50466,16 @@ end)()
 			ui_name = "GeZiURMainPage"
 		},
 		config_client = {
-			PTID = 701,
+			shopItemID = 71342,
 			task_id = 25611,
 			entrance_bg = "activitybanner/temp10",
-			shopItemID = 71342
+			PTID = 701
 		}
 	}
 	pg.base.activity_template[50606] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -50501,14 +50501,14 @@ end)()
 	}
 	pg.base.activity_template[50607] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50607,
 		page_core = "",
 		config_data = {
@@ -50526,12 +50526,12 @@ end)()
 	}
 	pg.base.activity_template[50608] = {
 		mark = 20260520,
-		title_res_tag = "GeZiURCoreActivityUI_subtitle_3",
 		time = "stop",
 		type = 115,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 3,
+		title_res_tag = "GeZiURCoreActivityUI_subtitle_3",
 		id = 50608,
 		page_core = "GeZiURCoreActivityUI",
 		config_data = {},
@@ -50540,11 +50540,11 @@ end)()
 			ui_name = "GeZiURExchangePage"
 		},
 		config_client = {
-			shopId = 50611,
 			uPtId = 702,
 			activitytime = 50611,
-			expedition = 9808,
+			shopId = 50611,
 			ptId = 701,
+			expedition = 9808,
 			taskConfig = {
 				{
 					1,
@@ -50616,12 +50616,12 @@ end)()
 	}
 	pg.base.activity_template[50609] = {
 		mark = 20260520,
-		title_res_tag = "AnniversaryNineCoreActivityUI_subtitle_1",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 101,
 		is_show = 3,
+		title_res_tag = "AnniversaryNineCoreActivityUI_subtitle_1",
 		id = 50609,
 		page_core = "AnniversaryNineCoreActivityUI",
 		config_data = {},
@@ -50635,12 +50635,12 @@ end)()
 	}
 	pg.base.activity_template[50610] = {
 		mark = 20260520,
-		title_res_tag = "AnniversaryNineCoreActivityUI_subtitle_2",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 4,
+		title_res_tag = "AnniversaryNineCoreActivityUI_subtitle_2",
 		id = 50610,
 		page_core = "AnniversaryNineCoreActivityUI",
 		config_data = {
@@ -50677,8 +50677,8 @@ end)()
 	}
 	pg.base.activity_template[50611] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -50731,33 +50731,33 @@ end)()
 				1,
 				1
 			},
+			pt_id = 701,
 			use_secretary = false,
-			painting = "yibei_alter_pt",
-			pt_id = 701
+			painting = "yibei_alter_pt"
 		}
 	}
 	pg.base.activity_template[50612] = {
 		mark = 20250520,
-		title_res_tag = "AnniversaryNineCoreActivityUI_subtitle_3",
 		time = "stop",
 		type = 56,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 8,
 		config_client = "",
+		title_res_tag = "AnniversaryNineCoreActivityUI_subtitle_3",
 		id = 50612,
 		page_core = "AnniversaryNineCoreActivityUI",
 		config_data = {},
 		page_info = {
-			ui_name = "AnniversaryNinthReturnAwardPage",
+			class_name = "AnniversaryNinthReturnAwardPage",
 			ui_name2 = "AnniversaryNinthReturnAward4RetrunerPage",
-			class_name = "AnniversaryNinthReturnAwardPage"
+			ui_name = "AnniversaryNinthReturnAwardPage"
 		}
 	}
 	pg.base.activity_template[50614] = {
 		mark = 20250520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
@@ -50773,28 +50773,28 @@ end)()
 	}
 	pg.base.activity_template[50615] = {
 		mark = 20250520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 50614,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50615,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50616] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50616,
 		page_core = "",
 		config_data = {
@@ -50811,7 +50811,6 @@ end)()
 	}
 	pg.base.activity_template[50617] = {
 		mark = 20260520,
-		title_res_tag = "AnniversaryNineCoreActivity_subtitle_2",
 		time = "stop",
 		type = 57,
 		login_pop = 0,
@@ -50819,6 +50818,7 @@ end)()
 		is_show = 2,
 		config_data = "",
 		config_client = "",
+		title_res_tag = "AnniversaryNineCoreActivity_subtitle_2",
 		id = 50617,
 		page_core = "AnniversaryNineCoreActivityUI",
 		page_info = {
@@ -50828,14 +50828,14 @@ end)()
 	}
 	pg.base.activity_template[50618] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 55,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50618,
 		page_core = "",
 		config_data = {
@@ -50846,13 +50846,13 @@ end)()
 	}
 	pg.base.activity_template[50619] = {
 		mark = 20260520,
-		title_res_tag = "AnniversaryNineCoreActivity_subtitle_1",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
 		config_client = "",
+		title_res_tag = "AnniversaryNineCoreActivity_subtitle_1",
 		id = 50619,
 		page_core = "AnniversaryNineCoreActivityUI",
 		config_data = {},
@@ -50863,12 +50863,12 @@ end)()
 	}
 	pg.base.activity_template[50621] = {
 		mark = 20260520,
-		title_res_tag = "GeZiURCoreActivityUI_subtitle_2",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50621,
 		is_show = 2,
+		title_res_tag = "GeZiURCoreActivityUI_subtitle_2",
 		id = 50621,
 		page_core = "GeZiURCoreActivityUI",
 		config_data = {},
@@ -50888,42 +50888,42 @@ end)()
 	}
 	pg.base.activity_template[50622] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 30,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50622,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50623] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 110,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50623,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[50624] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50624,
 		page_core = "",
 		config_data = {
@@ -50936,8 +50936,8 @@ end)()
 	}
 	pg.base.activity_template[50625] = {
 		mark = 20260520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 680,
@@ -50950,12 +50950,12 @@ end)()
 	}
 	pg.base.activity_template[50630] = {
 		mark = 20260605,
-		title_res_tag = "OutPostCoreActivityUI_subtitle_4",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 6,
+		title_res_tag = "OutPostCoreActivityUI_subtitle_4",
 		id = 50630,
 		page_core = "AnniversaryNineCoreActivityUI",
 		config_data = {
@@ -51024,12 +51024,12 @@ end)()
 	}
 	pg.base.activity_template[50651] = {
 		mark = 20260625,
-		title_res_tag = "DreamTourCoreActivity_subtitle_1",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "DreamTourCoreActivity_subtitle_1",
 		id = 50651,
 		page_core = "DreamTourCoreActivityUI",
 		config_data = {
@@ -51046,20 +51046,20 @@ end)()
 			ui_name = "DreamTourMainPage"
 		},
 		config_client = {
-			PTID = 726,
+			shopItemID = 71378,
 			task_id = 27265,
 			entrance_bg = "activitybanner/temp10",
-			shopItemID = 71378
+			PTID = 726
 		}
 	}
 	pg.base.activity_template[50652] = {
 		mark = 20260625,
-		title_res_tag = "DreamTourCoreActivity_subtitle_2",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 50652,
 		is_show = 2,
+		title_res_tag = "DreamTourCoreActivity_subtitle_2",
 		id = 50652,
 		page_core = "DreamTourCoreActivityUI",
 		config_data = {},
@@ -51080,14 +51080,14 @@ end)()
 	}
 	pg.base.activity_template[50653] = {
 		mark = 20260625,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50653,
 		page_core = "",
 		config_data = {
@@ -51099,8 +51099,8 @@ end)()
 	}
 	pg.base.activity_template[50654] = {
 		mark = 20260625,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 726,
@@ -51113,8 +51113,8 @@ end)()
 	}
 	pg.base.activity_template[50655] = {
 		mark = 20260625,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -51157,21 +51157,21 @@ end)()
 				1,
 				1
 			},
+			pt_id = 726,
 			use_secretary = false,
-			painting = "aluomangshi_pt",
-			pt_id = 726
+			painting = "aluomangshi_pt"
 		}
 	}
 	pg.base.activity_template[50656] = {
 		mark = 20260625,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50656,
 		page_core = "",
 		config_data = {
@@ -51194,14 +51194,14 @@ end)()
 	}
 	pg.base.activity_template[50657] = {
 		mark = 20260625,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50657,
 		page_core = "",
 		config_data = {
@@ -51210,8 +51210,8 @@ end)()
 	}
 	pg.base.activity_template[50658] = {
 		mark = 20260625,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
@@ -51239,14 +51239,14 @@ end)()
 	}
 	pg.base.activity_template[50659] = {
 		mark = 20260625,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50659,
 		page_core = "",
 		config_data = {
@@ -51264,12 +51264,12 @@ end)()
 	}
 	pg.base.activity_template[50661] = {
 		mark = 20261119,
-		title_res_tag = "",
 		page_info = "",
 		type = 131,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 50661,
 		page_core = "",
 		config_data = {
@@ -51318,12 +51318,12 @@ end)()
 	}
 	pg.base.activity_template[50662] = {
 		mark = 20261119,
-		id = 50662,
-		title_res_tag = "BlackFriday2026CoreActivityUI_subtitle_3",
 		type = 86,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 3,
+		title_res_tag = "BlackFriday2026CoreActivityUI_subtitle_3",
+		id = 50662,
 		page_core = "BlackFriday2026CoreActivityUI",
 		config_data = {
 			27817,
@@ -51377,12 +51377,12 @@ end)()
 	}
 	pg.base.activity_template[50663] = {
 		mark = 20261119,
-		id = 50663,
-		title_res_tag = "BlackFriday2026CoreActivityUI_subtitle_4",
 		type = 13,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 4,
+		title_res_tag = "BlackFriday2026CoreActivityUI_subtitle_4",
+		id = 50663,
 		page_core = "BlackFriday2026CoreActivityUI",
 		config_data = {
 			29047,
@@ -51429,8 +51429,8 @@ end)()
 			}
 		},
 		config_client = {
-			subType = 1,
 			extra_task = 29054,
+			subType = 1,
 			unlock_task = {
 				{
 					29047
@@ -51458,12 +51458,12 @@ end)()
 	}
 	pg.base.activity_template[50664] = {
 		mark = 20261119,
-		id = 50664,
-		title_res_tag = "BlackFriday2026CoreActivityUI_subtitle_1",
 		type = 124,
 		login_pop = 0,
 		config_id = 998593,
 		is_show = 1,
+		title_res_tag = "BlackFriday2026CoreActivityUI_subtitle_1",
+		id = 50664,
 		page_core = "BlackFriday2026CoreActivityUI",
 		config_data = {
 			{
@@ -51813,8 +51813,8 @@ end)()
 			ui_name = "BlackFriday2026DiscountPage"
 		},
 		config_client = {
-			sub_act_id = 50665,
 			item_id = 65558,
+			sub_act_id = 50665,
 			gift_tip = {
 				[172] = {
 					"blackfriday_luckybag_172"
@@ -51827,13 +51827,13 @@ end)()
 	}
 	pg.base.activity_template[50665] = {
 		mark = 20261119,
-		title_res_tag = "",
 		page_info = "",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50665,
 		page_core = "",
 		config_data = {
@@ -51877,13 +51877,13 @@ end)()
 	}
 	pg.base.activity_template[50666] = {
 		mark = 20261119,
-		title_res_tag = "",
 		page_info = "",
 		type = 68,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50666,
 		page_core = "",
 		config_data = {},
@@ -51917,13 +51917,13 @@ end)()
 	}
 	pg.base.activity_template[50667] = {
 		mark = 20261119,
-		title_res_tag = "",
 		page_info = "",
 		type = 68,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50667,
 		page_core = "",
 		config_data = {},
@@ -51957,13 +51957,13 @@ end)()
 	}
 	pg.base.activity_template[50668] = {
 		mark = 20261119,
-		title_res_tag = "",
 		page_info = "",
 		type = 68,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50668,
 		page_core = "",
 		config_data = {},
@@ -51997,13 +51997,13 @@ end)()
 	}
 	pg.base.activity_template[50669] = {
 		mark = 20261119,
-		title_res_tag = "",
 		page_info = "",
 		type = 0,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50669,
 		page_core = "",
 		config_data = {},
@@ -52037,13 +52037,13 @@ end)()
 	}
 	pg.base.activity_template[50670] = {
 		mark = 20261119,
-		title_res_tag = "",
 		page_info = "",
 		type = 0,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 50670,
 		page_core = "",
 		config_data = {},
@@ -52077,14 +52077,14 @@ end)()
 	}
 	pg.base.activity_template[50837] = {
 		mark = 20260326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 50837,
 		page_core = "",
 		config_data = {
@@ -52103,12 +52103,12 @@ end)()
 ;(function()
 	pg.base.activity_template[51001] = {
 		mark = 20260514,
-		title_res_tag = "AnniversaryNineCoreActivityUI_subtitle_6",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 7,
+		title_res_tag = "AnniversaryNineCoreActivityUI_subtitle_6",
 		id = 51001,
 		page_core = "AnniversaryNineCoreActivityUI",
 		config_data = {
@@ -52154,12 +52154,12 @@ end)()
 	}
 	pg.base.activity_template[51002] = {
 		mark = 20260514,
-		title_res_tag = "Georgia_catchup",
 		time = "stop",
 		type = 69,
 		login_pop = 0,
 		config_id = 35,
 		is_show = 45,
+		title_res_tag = "Georgia_catchup",
 		id = 51002,
 		page_core = "",
 		config_data = {},
@@ -52173,13 +52173,13 @@ end)()
 	}
 	pg.base.activity_template[51003] = {
 		mark = 20260514,
-		title_res_tag = "OutPostCoreActivityUI_subtitle_1",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 37,
 		is_show = 4,
 		config_client = "",
+		title_res_tag = "OutPostCoreActivityUI_subtitle_1",
 		id = 51003,
 		page_core = "GeZiURCoreActivityUI",
 		config_data = {},
@@ -52190,26 +52190,26 @@ end)()
 	}
 	pg.base.activity_template[51004] = {
 		mark = 20260514,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 41,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51004,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[51005] = {
 		mark = 20260514,
-		title_res_tag = "OutPostCoreActivityUI_subtitle_2",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 5,
+		title_res_tag = "OutPostCoreActivityUI_subtitle_2",
 		id = 51005,
 		page_core = "GeZiURCoreActivityUI",
 		config_data = {
@@ -52238,8 +52238,8 @@ end)()
 			}
 		},
 		config_client = {
-			subType = 1,
 			task_id = 27025,
+			subType = 1,
 			default_background = "star_level_bg_533",
 			storys = {
 				411,
@@ -52284,14 +52284,14 @@ end)()
 	}
 	pg.base.activity_template[51006] = {
 		mark = 20260514,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51006,
 		page_core = "",
 		config_data = {
@@ -52300,13 +52300,13 @@ end)()
 	}
 	pg.base.activity_template[51021] = {
 		mark = 20260612,
-		title_res_tag = "xiaoxinnong",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 51021,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "xiaoxinnong",
 		id = 51021,
 		page_core = "",
 		config_data = {},
@@ -52317,26 +52317,26 @@ end)()
 	}
 	pg.base.activity_template[51022] = {
 		mark = 20260612,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 15,
 		login_pop = 0,
 		config_id = 307141,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51022,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[51011] = {
 		mark = 20260528,
-		title_res_tag = "OutPostCoreActivityUI_subtitle_3",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 5,
+		title_res_tag = "OutPostCoreActivityUI_subtitle_3",
 		id = 51011,
 		page_core = "AnniversaryNineCoreActivityUI",
 		config_data = {
@@ -52405,26 +52405,26 @@ end)()
 	}
 	pg.base.activity_template[51012] = {
 		mark = 20260528,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 15,
 		login_pop = 0,
 		config_id = 303211,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51012,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[51013] = {
 		mark = 20260528,
-		title_res_tag = "xiaoyunxian",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 51013,
 		is_show = 52,
+		title_res_tag = "xiaoyunxian",
 		id = 51013,
 		page_core = "",
 		config_data = {},
@@ -52438,8 +52438,8 @@ end)()
 	}
 	pg.base.activity_template[51014] = {
 		mark = 20260528,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 3,
@@ -52488,14 +52488,14 @@ end)()
 	}
 	pg.base.activity_template[51015] = {
 		mark = 20260528,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51015,
 		page_core = "",
 		config_data = {
@@ -52505,14 +52505,14 @@ end)()
 	}
 	pg.base.activity_template[51007] = {
 		mark = 20260528,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51007,
 		page_core = "",
 		config_data = {
@@ -52521,12 +52521,12 @@ end)()
 	}
 	pg.base.activity_template[51031] = {
 		mark = 20260618,
-		title_res_tag = "aersasi_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 51031,
 		is_show = 49,
+		title_res_tag = "aersasi_pt",
 		id = 51031,
 		page_core = "",
 		config_data = {},
@@ -52547,8 +52547,8 @@ end)()
 	}
 	pg.base.activity_template[51032] = {
 		mark = 20260618,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -52599,19 +52599,19 @@ end)()
 				1,
 				1
 			},
+			pt_id = 717,
 			use_secretary = false,
-			painting = "beiyaenalter_pt",
-			pt_id = 717
+			painting = "beiyaenalter_pt"
 		}
 	}
 	pg.base.activity_template[51033] = {
 		mark = 20260618,
-		title_res_tag = "aersasi_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 50,
+		title_res_tag = "aersasi_main",
 		id = 51033,
 		page_core = "",
 		config_data = {
@@ -52633,8 +52633,8 @@ end)()
 	}
 	pg.base.activity_template[51034] = {
 		mark = 20260618,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -52659,14 +52659,14 @@ end)()
 	}
 	pg.base.activity_template[51035] = {
 		mark = 20260618,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51035,
 		page_core = "",
 		config_data = {
@@ -52697,14 +52697,14 @@ end)()
 	}
 	pg.base.activity_template[51036] = {
 		mark = 20260618,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51036,
 		page_core = "",
 		config_data = {
@@ -52716,8 +52716,8 @@ end)()
 	}
 	pg.base.activity_template[51037] = {
 		mark = 20260618,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
@@ -52733,14 +52733,14 @@ end)()
 	}
 	pg.base.activity_template[51038] = {
 		mark = 20260618,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51038,
 		page_core = "",
 		config_data = {
@@ -52754,8 +52754,8 @@ end)()
 	}
 	pg.base.activity_template[51039] = {
 		mark = 20260618,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 717,
@@ -52768,13 +52768,13 @@ end)()
 	}
 	pg.base.activity_template[51040] = {
 		mark = 20260618,
-		title_res_tag = "activity",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 39,
 		is_show = 48,
 		config_client = "",
+		title_res_tag = "activity",
 		id = 51040,
 		page_core = "",
 		config_data = {},
@@ -52785,12 +52785,12 @@ end)()
 	}
 	pg.base.activity_template[51041] = {
 		mark = 20260618,
-		title_res_tag = "bifangzhiyin",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 48,
+		title_res_tag = "bifangzhiyin",
 		id = 51041,
 		page_core = "",
 		config_data = {
@@ -52845,27 +52845,27 @@ end)()
 	}
 	pg.base.activity_template[51042] = {
 		mark = 20260618,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 29,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51042,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[51043] = {
 		mark = 20260618,
-		title_res_tag = "YidaliV2_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 95,
 		is_show = 46,
 		config_client = "",
+		title_res_tag = "YidaliV2_login",
 		id = 51043,
 		page_core = "",
 		config_data = {},
@@ -52876,8 +52876,8 @@ end)()
 	}
 	pg.base.activity_template[51044] = {
 		mark = 20260618,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -52894,28 +52894,28 @@ end)()
 	}
 	pg.base.activity_template[51045] = {
 		mark = 20260618,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 110,
 		login_pop = 0,
 		config_id = 11,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51045,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[51046] = {
 		mark = 20260618,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51046,
 		page_core = "",
 		config_data = {
@@ -52928,28 +52928,28 @@ end)()
 	}
 	pg.base.activity_template[51047] = {
 		mark = 20260618,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 51037,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51047,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[51048] = {
 		mark = 20260618,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51048,
 		page_core = "",
 		config_data = {
@@ -52958,14 +52958,14 @@ end)()
 	}
 	pg.base.activity_template[51049] = {
 		mark = 260625,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51049,
 		page_core = "",
 		config_data = {
@@ -52974,12 +52974,12 @@ end)()
 	}
 	pg.base.activity_template[51050] = {
 		mark = 20260618,
-		title_res_tag = "urexchange",
 		time = "stop",
 		type = 115,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 47,
+		title_res_tag = "urexchange",
 		id = 51050,
 		page_core = "",
 		config_data = {},
@@ -52988,11 +52988,11 @@ end)()
 			ui_name = "LuminousUrExPage"
 		},
 		config_client = {
-			shopId = 51032,
 			uPtId = 718,
 			activitytime = 51035,
-			expedition = 9802,
+			shopId = 51032,
 			ptId = 717,
+			expedition = 9802,
 			taskConfig = {
 				{
 					1,
@@ -53056,12 +53056,12 @@ end)()
 	}
 	pg.base.activity_template[51085] = {
 		mark = 20260806,
-		title_res_tag = "Georgia_catchup",
 		time = "stop",
 		type = 69,
 		login_pop = 0,
 		config_id = 36,
 		is_show = 45,
+		title_res_tag = "Georgia_catchup",
 		id = 51085,
 		page_core = "",
 		config_data = {},
@@ -53075,13 +53075,13 @@ end)()
 	}
 	pg.base.activity_template[51086] = {
 		mark = 20260806,
-		title_res_tag = "StarsCityCoreActivityUI_subtitle_1",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 40,
 		is_show = 4,
 		config_client = "",
+		title_res_tag = "StarsCityCoreActivityUI_subtitle_1",
 		id = 51086,
 		page_core = "StarsCityCoreActivityUI",
 		config_data = {},
@@ -53092,26 +53092,26 @@ end)()
 	}
 	pg.base.activity_template[51087] = {
 		mark = 20260806,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 42,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51087,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[51088] = {
 		mark = 20260806,
-		title_res_tag = "StarsCityCoreActivityUI_subtitle_2",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 5,
+		title_res_tag = "StarsCityCoreActivityUI_subtitle_2",
 		id = 51088,
 		page_core = "StarsCityCoreActivityUI",
 		config_data = {
@@ -53140,11 +53140,11 @@ end)()
 			}
 		},
 		config_client = {
-			task_id = 27365,
+			default_background = "star_level_bg_581",
 			subType = 1,
 			is_clickOnce = true,
 			default_bgm = "battle-deepecho",
-			default_background = "star_level_bg_581",
+			task_id = 27365,
 			storys = {
 				471,
 				472,
@@ -53188,14 +53188,14 @@ end)()
 	}
 	pg.base.activity_template[51089] = {
 		mark = 20260806,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51089,
 		page_core = "",
 		config_data = {
@@ -53204,13 +53204,13 @@ end)()
 	}
 	pg.base.activity_template[51090] = {
 		mark = 20260806,
-		title_res_tag = "RapidSeasideCoreActivityUI_subtitle_1",
 		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 77,
 		is_show = 6,
 		config_data = "0",
+		title_res_tag = "RapidSeasideCoreActivityUI_subtitle_1",
 		id = 51090,
 		page_core = "RapidSeasideCoreActivityUI",
 		page_info = {
@@ -53223,26 +53223,26 @@ end)()
 	}
 	pg.base.activity_template[51070] = {
 		mark = 20260723,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51070,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[51071] = {
 		mark = 20260723,
-		title_res_tag = "EscapeManorCoreActivity_subtitle_1",
 		time = "stop",
 		type = 93,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "EscapeManorCoreActivity_subtitle_1",
 		id = 51071,
 		page_core = "EscapeManorCoreActivityUI",
 		config_data = {
@@ -53257,13 +53257,13 @@ end)()
 			ui_name = "EscapeManorMainPage"
 		},
 		config_client = {
-			scene = "BossRushEscapeManorScene",
-			shopItemID = 71384,
-			entrance_bg = "activitybanner/temp10",
 			openStory = "GUAITANJISHI1",
-			task_id = 27329,
+			shopItemID = 71384,
 			mediator = "BossRushEscapeManorMediator",
 			PTID = 736,
+			scene = "BossRushEscapeManorScene",
+			task_id = 27329,
+			entrance_bg = "activitybanner/temp10",
 			tasks = {
 				27329
 			},
@@ -53292,8 +53292,8 @@ end)()
 	}
 	pg.base.activity_template[51072] = {
 		mark = 20260723,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 94,
 		login_pop = 0,
 		config_id = 0,
@@ -53306,12 +53306,12 @@ end)()
 	}
 	pg.base.activity_template[51073] = {
 		mark = 20260723,
-		title_res_tag = "EscapeManorCoreActivity_subtitle_2",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 51073,
 		is_show = 2,
+		title_res_tag = "EscapeManorCoreActivity_subtitle_2",
 		id = 51073,
 		page_core = "EscapeManorCoreActivityUI",
 		config_data = {},
@@ -53332,14 +53332,14 @@ end)()
 	}
 	pg.base.activity_template[51074] = {
 		mark = 20260723,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51074,
 		page_core = "",
 		config_data = {
@@ -53358,14 +53358,14 @@ end)()
 	}
 	pg.base.activity_template[51075] = {
 		mark = 20260723,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51075,
 		page_core = "",
 		config_data = {
@@ -53374,8 +53374,8 @@ end)()
 	}
 	pg.base.activity_template[51076] = {
 		mark = 20260723,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 736,
@@ -53388,14 +53388,14 @@ end)()
 	}
 	pg.base.activity_template[51077] = {
 		mark = 20260723,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51077,
 		page_core = "",
 		config_data = {
@@ -53407,14 +53407,14 @@ end)()
 	}
 	pg.base.activity_template[51078] = {
 		mark = 20260723,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51078,
 		page_core = "",
 		config_data = {
@@ -53431,12 +53431,12 @@ end)()
 	}
 	pg.base.activity_template[51079] = {
 		mark = 20260723,
-		title_res_tag = "EscapeManorCoreActivity_subtitle_3",
 		time = "stop",
 		type = 103,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 3,
+		title_res_tag = "EscapeManorCoreActivity_subtitle_3",
 		id = 51079,
 		page_core = "EscapeManorCoreActivityUI",
 		config_data = {},
@@ -53475,14 +53475,14 @@ end)()
 	}
 	pg.base.activity_template[51080] = {
 		mark = 20260723,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51080,
 		page_core = "",
 		config_data = {
@@ -53491,12 +53491,12 @@ end)()
 	}
 	pg.base.activity_template[51101] = {
 		mark = 20260813,
-		id = 51101,
-		title_res_tag = "StarsCityCoreActivityUI_subtitle_4",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "StarsCityCoreActivityUI_subtitle_4",
+		id = 51101,
 		page_core = "StarsCityCoreActivityUI",
 		config_data = {
 			2050001,
@@ -53540,22 +53540,22 @@ end)()
 		config_client = {
 			is_showMedal = true,
 			medal_group_id = 51110,
-			fightLinkActID = 51101,
-			shopItemID = 71387,
-			entrance_bg = "activitybanner/temp10",
-			task_id = 27392,
 			buildLinkActID = 51103,
+			shopItemID = 71387,
+			fightLinkActID = 51101,
+			task_id = 27392,
+			entrance_bg = "activitybanner/temp10",
 			PTID = 741
 		}
 	}
 	pg.base.activity_template[51102] = {
 		mark = 20260813,
-		title_res_tag = "",
 		page_info = "",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 51102,
 		page_core = "",
 		config_data = {
@@ -53603,13 +53603,13 @@ end)()
 	}
 	pg.base.activity_template[51103] = {
 		mark = 20260813,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51103,
 		page_core = "",
 		config_data = {},
@@ -53643,8 +53643,8 @@ end)()
 	}
 	pg.base.activity_template[51104] = {
 		mark = 20260813,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -53689,20 +53689,20 @@ end)()
 				1
 			},
 			shop_title = "StarsCityCoreActivityUI_subtitle_4",
-			painting = "kelaite_pt",
 			use_secretary = false,
+			painting = "kelaite_pt",
 			pt_id = 741
 		}
 	}
 	pg.base.activity_template[51105] = {
 		mark = 20260813,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51105,
 		page_core = "",
 		config_data = {
@@ -53759,8 +53759,8 @@ end)()
 	}
 	pg.base.activity_template[51106] = {
 		mark = 20260813,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 741,
@@ -53773,14 +53773,14 @@ end)()
 	}
 	pg.base.activity_template[51107] = {
 		mark = 20260813,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51107,
 		page_core = "",
 		config_data = {
@@ -53794,13 +53794,13 @@ end)()
 	}
 	pg.base.activity_template[51108] = {
 		mark = 20260813,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51108,
 		page_core = "",
 		config_data = {
@@ -53839,12 +53839,12 @@ end)()
 	}
 	pg.base.activity_template[51109] = {
 		mark = 20260813,
-		title_res_tag = "StarsCityCoreActivityUI_subtitle_5",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 51109,
 		is_show = 2,
+		title_res_tag = "StarsCityCoreActivityUI_subtitle_5",
 		id = 51109,
 		page_core = "StarsCityCoreActivityUI",
 		config_data = {},
@@ -53864,14 +53864,14 @@ end)()
 	}
 	pg.base.activity_template[51110] = {
 		mark = 20260813,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51110,
 		page_core = "",
 		config_data = {
@@ -53889,12 +53889,12 @@ end)()
 	}
 	pg.base.activity_template[51111] = {
 		mark = 20260813,
-		id = 51111,
-		title_res_tag = "RapidSeasideCoreActivityUI_subtitle_2",
 		type = 51,
 		login_pop = 0,
 		config_id = 9,
 		is_show = 2,
+		title_res_tag = "RapidSeasideCoreActivityUI_subtitle_2",
+		id = 51111,
 		page_core = "RapidSeasideCoreActivityUI",
 		config_data = {
 			51112
@@ -53938,13 +53938,13 @@ end)()
 	}
 	pg.base.activity_template[51112] = {
 		mark = 20260813,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51112,
 		page_core = "",
 		config_data = {
@@ -53980,14 +53980,14 @@ end)()
 	}
 	pg.base.activity_template[51113] = {
 		mark = 20260813,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51113,
 		page_core = "",
 		config_data = {
@@ -54003,26 +54003,26 @@ end)()
 	}
 	pg.base.activity_template[51114] = {
 		mark = 20260813,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 113,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51114,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[51115] = {
 		mark = 20260813,
-		title_res_tag = "RapidSeasideCoreActivityUI_subtitle_3",
 		type = 57,
 		login_pop = 0,
 		config_id = 78,
 		is_show = 3,
 		config_client = "",
+		title_res_tag = "RapidSeasideCoreActivityUI_subtitle_3",
 		id = 51115,
 		page_core = "RapidSeasideCoreActivityUI",
 		config_data = {},
@@ -54060,13 +54060,13 @@ end)()
 	}
 	pg.base.activity_template[51116] = {
 		mark = 20260813,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51116,
 		page_core = "",
 		config_data = {
@@ -54102,12 +54102,12 @@ end)()
 	}
 	pg.base.activity_template[51117] = {
 		mark = 20260813,
-		id = 51117,
-		title_res_tag = "StarsCityCoreActivityUI_subtitle_6",
 		type = 103,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 6,
+		title_res_tag = "StarsCityCoreActivityUI_subtitle_6",
+		id = 51117,
 		page_core = "StarsCityCoreActivityUI",
 		config_data = {},
 		time = {
@@ -54178,14 +54178,14 @@ end)()
 	}
 	pg.base.activity_template[51121] = {
 		mark = 20260827,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51121,
 		page_core = "",
 		config_data = {
@@ -54199,8 +54199,8 @@ end)()
 	}
 	pg.base.activity_template[51122] = {
 		mark = 20260827,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -54224,8 +54224,8 @@ end)()
 	}
 	pg.base.activity_template[51123] = {
 		mark = 20260827,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 52,
 		login_pop = 0,
 		config_id = 15,
@@ -54236,8 +54236,8 @@ end)()
 		config_data = {},
 		config_client = {
 			scene = "ActivityBossAmatsukazeScene",
-			buff_scene = "ActivityBossAmatsukazeBuffSelectLayer",
 			entrance_bg = "activitybanner/temp10",
+			buff_scene = "ActivityBossAmatsukazeBuffSelectLayer",
 			story = {
 				{
 					10000,
@@ -54264,28 +54264,28 @@ end)()
 	}
 	pg.base.activity_template[51124] = {
 		mark = 20260827,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 51124,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51124,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[51125] = {
 		mark = 20260827,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51125,
 		page_core = "",
 		config_data = {
@@ -54294,14 +54294,14 @@ end)()
 	}
 	pg.base.activity_template[51118] = {
 		mark = 20260904,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51118,
 		page_core = "",
 		config_data = {
@@ -54314,12 +54314,12 @@ end)()
 	}
 	pg.base.activity_template[51119] = {
 		mark = 20260904,
-		title_res_tag = "Georgia_catchup",
 		time = "stop",
 		type = 69,
 		login_pop = 0,
 		config_id = 37,
 		is_show = 48,
+		title_res_tag = "Georgia_catchup",
 		id = 51119,
 		page_core = "",
 		config_data = {},
@@ -54333,13 +54333,13 @@ end)()
 	}
 	pg.base.activity_template[51126] = {
 		mark = 20260904,
-		title_res_tag = "ShadowCityCoreActivityUI_subtitle_5",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 41,
 		is_show = 5,
 		config_client = "",
+		title_res_tag = "ShadowCityCoreActivityUI_subtitle_5",
 		id = 51126,
 		page_core = "ShadowCityCoreActivityUI",
 		config_data = {},
@@ -54350,12 +54350,12 @@ end)()
 	}
 	pg.base.activity_template[51127] = {
 		mark = 20260904,
-		title_res_tag = "ShadowCityCoreActivityUI_subtitle_6",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 6,
+		title_res_tag = "ShadowCityCoreActivityUI_subtitle_6",
 		id = 51127,
 		page_core = "ShadowCityCoreActivityUI",
 		config_data = {
@@ -54380,8 +54380,8 @@ end)()
 			}
 		},
 		config_client = {
-			subType = 1,
 			task_id = 27025,
+			subType = 1,
 			default_background = "star_level_bg_533",
 			story = {
 				{
@@ -54428,27 +54428,27 @@ end)()
 	}
 	pg.base.activity_template[51128] = {
 		mark = 20260904,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 43,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51128,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[51129] = {
 		mark = 20260904,
-		title_res_tag = "ShiningMagicCoreActivityUI_subtitle_4",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 4,
 		config_client = "",
+		title_res_tag = "ShiningMagicCoreActivityUI_subtitle_4",
 		id = 51129,
 		page_core = "ShiningMagicCoreActivityUI",
 		config_data = {
@@ -54475,12 +54475,12 @@ end)()
 	}
 	pg.base.activity_template[51130] = {
 		mark = 20260908,
-		title_res_tag = "ShiningMagicCoreActivityUI_subtitle_1",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "ShiningMagicCoreActivityUI_subtitle_1",
 		id = 51130,
 		page_core = "ShiningMagicCoreActivityUI",
 		config_data = {},
@@ -54489,8 +54489,8 @@ end)()
 			ui_name = "ShiningMagicPacmanPage"
 		},
 		config_client = {
-			is_showMedal = true,
 			medal_group_id = 51154,
+			is_showMedal = true,
 			sub_act_id = 51131,
 			intro_story = {
 				"ZIDONGBUBINGRENXINGZHILV1"
@@ -54499,8 +54499,8 @@ end)()
 	}
 	pg.base.activity_template[51131] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 137,
 		login_pop = 0,
 		config_id = 68091,
@@ -54510,10 +54510,10 @@ end)()
 		page_core = "",
 		config_data = {},
 		config_client = {
-			giftItemID = 68695,
-			interviewItemID = 68694,
-			shopActivityID = 51132,
 			taskActivityID = 51133,
+			interviewItemID = 68694,
+			giftItemID = 68695,
+			shopActivityID = 51132,
 			story = {
 				"YICHANGDERICHANGJINXINGZHONG1"
 			},
@@ -54545,8 +54545,8 @@ end)()
 	}
 	pg.base.activity_template[51132] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -54567,14 +54567,14 @@ end)()
 	}
 	pg.base.activity_template[51133] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51133,
 		page_core = "",
 		config_data = {
@@ -54620,12 +54620,12 @@ end)()
 	}
 	pg.base.activity_template[51134] = {
 		mark = 20260908,
-		title_res_tag = "ShadowCityCoreActivityUI_subtitle_3",
 		time = "stop",
 		type = 115,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 3,
+		title_res_tag = "ShadowCityCoreActivityUI_subtitle_3",
 		id = 51134,
 		page_core = "ShadowCityCoreActivityUI",
 		config_data = {},
@@ -54634,11 +54634,11 @@ end)()
 			ui_name = "ShadowCityURExchangePage"
 		},
 		config_client = {
-			shopId = 51136,
 			uPtId = 752,
 			activitytime = 51134,
-			expedition = 9809,
+			shopId = 51136,
 			ptId = 751,
+			expedition = 9809,
 			taskConfig = {
 				{
 					1,
@@ -54715,13 +54715,13 @@ end)()
 	}
 	pg.base.activity_template[51135] = {
 		mark = 20260908,
-		title_res_tag = "ShiningMagicCoreActivityUI_subtitle_2",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 51135,
 		is_show = 2,
 		config_client = "",
+		title_res_tag = "ShiningMagicCoreActivityUI_subtitle_2",
 		id = 51135,
 		page_core = "ShiningMagicCoreActivityUI",
 		config_data = {},
@@ -54732,8 +54732,8 @@ end)()
 	}
 	pg.base.activity_template[51136] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -54784,21 +54784,21 @@ end)()
 				1
 			},
 			shop_title = "260908activity_shop_title",
-			painting = "shengli_alter_pt",
 			use_secretary = false,
+			painting = "shengli_alter_pt",
 			pt_id = 751
 		}
 	}
 	pg.base.activity_template[51137] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51137,
 		page_core = "",
 		config_data = {
@@ -54828,8 +54828,8 @@ end)()
 	}
 	pg.base.activity_template[51138] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 751,
@@ -54842,14 +54842,14 @@ end)()
 	}
 	pg.base.activity_template[51139] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51139,
 		page_core = "",
 		config_data = {
@@ -54863,14 +54863,14 @@ end)()
 	}
 	pg.base.activity_template[51140] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51140,
 		page_core = "",
 		config_data = {
@@ -54882,12 +54882,12 @@ end)()
 	}
 	pg.base.activity_template[51141] = {
 		mark = 20260908,
-		title_res_tag = "ShadowCityCoreActivityUI_subtitle_1",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "ShadowCityCoreActivityUI_subtitle_1",
 		id = 51141,
 		page_core = "ShadowCityCoreActivityUI",
 		config_data = {
@@ -54903,19 +54903,19 @@ end)()
 			ui_name = "ShadowCityMainPage"
 		},
 		config_client = {
+			buildLinkActID = 51147,
 			fightLinkActID = 51141,
-			entrance_bg = "activitybanner/temp10",
-			PTID = 751,
+			medalGroupId = 51143,
 			shopItemID = 71397,
 			task_id = 27542,
-			buildLinkActID = 51147,
-			medalGroupId = 51143
+			entrance_bg = "activitybanner/temp10",
+			PTID = 751
 		}
 	}
 	pg.base.activity_template[51142] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -54941,14 +54941,14 @@ end)()
 	}
 	pg.base.activity_template[51143] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51143,
 		page_core = "",
 		config_data = {
@@ -54966,12 +54966,12 @@ end)()
 	}
 	pg.base.activity_template[51144] = {
 		mark = 20260908,
-		title_res_tag = "ShadowCityCoreActivityUI_subtitle_2",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 51144,
 		is_show = 2,
+		title_res_tag = "ShadowCityCoreActivityUI_subtitle_2",
 		id = 51144,
 		page_core = "ShadowCityCoreActivityUI",
 		config_data = {},
@@ -55003,14 +55003,14 @@ end)()
 	}
 	pg.base.activity_template[51145] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51145,
 		page_core = "",
 		config_data = {
@@ -55019,12 +55019,12 @@ end)()
 	}
 	pg.base.activity_template[51146] = {
 		mark = 20260908,
-		title_res_tag = "ShiningMagicCoreActivityUI_subtitle_5",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 97,
 		is_show = 5,
+		title_res_tag = "ShiningMagicCoreActivityUI_subtitle_5",
 		id = 51146,
 		page_core = "ShiningMagicCoreActivityUI",
 		config_data = {},
@@ -55038,8 +55038,8 @@ end)()
 	}
 	pg.base.activity_template[51147] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
@@ -55055,26 +55055,26 @@ end)()
 	}
 	pg.base.activity_template[51148] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 51147,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51148,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[51152] = {
 		mark = 20260908,
-		title_res_tag = "ShadowCityCoreActivityUI_subtitle_4",
 		time = "stop",
 		type = 103,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 4,
+		title_res_tag = "ShadowCityCoreActivityUI_subtitle_4",
 		id = 51152,
 		page_core = "ShadowCityCoreActivityUI",
 		config_data = {},
@@ -55119,14 +55119,14 @@ end)()
 	}
 	pg.base.activity_template[51154] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51154,
 		page_core = "",
 		config_data = {
@@ -55145,28 +55145,28 @@ end)()
 ;(function()
 	pg.base.activity_template[51155] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 110,
 		login_pop = 0,
 		config_id = 15,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51155,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[51156] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51156,
 		page_core = "",
 		config_data = {
@@ -55179,8 +55179,8 @@ end)()
 	}
 	pg.base.activity_template[51157] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 750,
@@ -55193,22 +55193,22 @@ end)()
 	}
 	pg.base.activity_template[51161] = {
 		mark = 20260908,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 30,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51161,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[51160] = {
 		mark = 20260827,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 46,
 		login_pop = 0,
 		config_id = 2026,
@@ -55221,14 +55221,14 @@ end)()
 	}
 	pg.base.activity_template[51162] = {
 		mark = 20260917,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51162,
 		page_core = "",
 		config_data = {
@@ -55237,14 +55237,14 @@ end)()
 	}
 	pg.base.activity_template[51164] = {
 		mark = 20261022,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51164,
 		page_core = "",
 		config_data = {
@@ -55253,12 +55253,12 @@ end)()
 	}
 	pg.base.activity_template[51601] = {
 		mark = 20261022,
-		title_res_tag = "WindFogCorridorCoreActivityUI_subtitle_3",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "WindFogCorridorCoreActivityUI_subtitle_3",
 		id = 51601,
 		page_core = "WindFogCorridorCoreActivityUI",
 		config_data = {
@@ -55287,14 +55287,14 @@ end)()
 	}
 	pg.base.activity_template[51602] = {
 		mark = 20261022,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51602,
 		page_core = "",
 		config_data = {
@@ -55325,14 +55325,14 @@ end)()
 	}
 	pg.base.activity_template[51603] = {
 		mark = 20261022,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 66111,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51603,
 		page_core = "",
 		config_data = {
@@ -55342,14 +55342,14 @@ end)()
 	}
 	pg.base.activity_template[51604] = {
 		mark = 20261022,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51604,
 		page_core = "",
 		config_data = {
@@ -55363,12 +55363,12 @@ end)()
 	}
 	pg.base.activity_template[51605] = {
 		mark = 20261022,
-		title_res_tag = "WindFogCorridorCoreActivityUI_subtitle_5",
 		time = "stop",
 		type = 117,
 		login_pop = 0,
 		config_id = 66112,
 		is_show = 3,
+		title_res_tag = "WindFogCorridorCoreActivityUI_subtitle_5",
 		id = 51605,
 		page_core = "WindFogCorridorCoreActivityUI",
 		config_data = {},
@@ -55421,14 +55421,14 @@ end)()
 	}
 	pg.base.activity_template[51606] = {
 		mark = 20261022,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51606,
 		page_core = "",
 		config_data = {
@@ -55449,12 +55449,12 @@ end)()
 	}
 	pg.base.activity_template[51607] = {
 		mark = 20261022,
-		title_res_tag = "WindFogCorridorCoreActivityUI_subtitle_4",
 		time = "stop",
 		type = 174,
 		login_pop = 0,
 		config_id = 51607,
 		is_show = 2,
+		title_res_tag = "WindFogCorridorCoreActivityUI_subtitle_4",
 		id = 51607,
 		page_core = "WindFogCorridorCoreActivityUI",
 		config_data = {},
@@ -55474,8 +55474,8 @@ end)()
 	}
 	pg.base.activity_template[51608] = {
 		mark = 20261022,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -55525,20 +55525,20 @@ end)()
 				1
 			},
 			PT_ACT = 51607,
-			painting = "tiejiaohao_pt",
-			use_secretary = false
+			use_secretary = false,
+			painting = "tiejiaohao_pt"
 		}
 	}
 	pg.base.activity_template[51610] = {
 		mark = 20261022,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51610,
 		page_core = "",
 		config_data = {
@@ -55550,14 +55550,14 @@ end)()
 	}
 	pg.base.activity_template[51611] = {
 		mark = 20261022,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51611,
 		page_core = "",
 		config_data = {
@@ -55575,8 +55575,8 @@ end)()
 	}
 	pg.base.activity_template[51612] = {
 		mark = 20261022,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
@@ -55586,10 +55586,10 @@ end)()
 		page_core = "",
 		config_data = {},
 		config_client = {
+			natural_expire = 1,
 			id = 4,
 			bg = "loadingbg/bg_build_4_act",
 			buildship_tip = "Rate UP for Merkuriy, Selimiye, and more!",
-			natural_expire = 1,
 			rate_tip = {
 				"<color=#ffde38>Super Rare</color>: 7%",
 				"<color=#d797ff>Elite</color>: 12%",
@@ -55607,14 +55607,14 @@ end)()
 	}
 	pg.base.activity_template[51614] = {
 		mark = 20261022,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51614,
 		page_core = "",
 		config_data = {
@@ -55626,12 +55626,12 @@ end)()
 	}
 	pg.base.activity_template[51615] = {
 		mark = 20261022,
-		title_res_tag = "WindFogCorridorCoreActivityUI_subtitle_6",
 		time = "stop",
 		type = 103,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 4,
+		title_res_tag = "WindFogCorridorCoreActivityUI_subtitle_6",
 		id = 51615,
 		page_core = "WindFogCorridorCoreActivityUI",
 		config_data = {},
@@ -55676,12 +55676,12 @@ end)()
 	}
 	pg.base.activity_template[51616] = {
 		mark = 20261022,
-		title_res_tag = "HurricaneTreasureCoreActivityUI_subtitle_1",
 		time = "stop",
 		type = 108,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "HurricaneTreasureCoreActivityUI_subtitle_1",
 		id = 51616,
 		page_core = "HurricaneTreasureCoreActivityUI",
 		config_data = {},
@@ -55714,13 +55714,13 @@ end)()
 	}
 	pg.base.activity_template[51691] = {
 		mark = 20261203,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51691,
 		page_core = "",
 		config_data = {
@@ -55756,14 +55756,14 @@ end)()
 	}
 	pg.base.activity_template[51163] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51163,
 		page_core = "",
 		config_data = {
@@ -55772,13 +55772,13 @@ end)()
 	}
 	pg.base.activity_template[51165] = {
 		mark = 20261203,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51165,
 		page_core = "",
 		config_data = {
@@ -55818,12 +55818,12 @@ end)()
 	}
 	pg.base.activity_template[51301] = {
 		mark = 20261112,
-		id = 51301,
-		title_res_tag = "TwoPointFiveCoreActivityUI_subtitle_1",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "TwoPointFiveCoreActivityUI_subtitle_1",
+		id = 51301,
 		page_core = "TwoPointFiveCoreActivityUI",
 		config_data = {},
 		time = {
@@ -55861,9 +55861,9 @@ end)()
 			}
 		},
 		config_client = {
-			default_bgm = "story-richang-lightsweet",
 			task_id = 29068,
 			is_clickOnce = true,
+			default_bgm = "story-richang-lightsweet",
 			default_background = "star_level_bg_9999",
 			storys = {
 				581,
@@ -55876,12 +55876,12 @@ end)()
 	}
 	pg.base.activity_template[51302] = {
 		mark = 20261112,
-		id = 51302,
-		title_res_tag = "TwoPointFiveCoreActivityUI_subtitle_2",
 		type = 103,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 5,
+		title_res_tag = "TwoPointFiveCoreActivityUI_subtitle_2",
+		id = 51302,
 		page_core = "TwoPointFiveCoreActivityUI",
 		config_data = {},
 		time = {
@@ -55952,12 +55952,12 @@ end)()
 	}
 	pg.base.activity_template[51303] = {
 		mark = 20261112,
-		id = 51303,
-		title_res_tag = "TwoPointFiveCoreActivityUI_subtitle_3",
 		type = 74,
 		login_pop = 0,
 		config_id = 51303,
 		is_show = 2,
+		title_res_tag = "TwoPointFiveCoreActivityUI_subtitle_3",
+		id = 51303,
 		page_core = "TwoPointFiveCoreActivityUI",
 		config_data = {},
 		time = {
@@ -56007,12 +56007,12 @@ end)()
 	}
 	pg.base.activity_template[51304] = {
 		mark = 20261112,
-		id = 51304,
-		title_res_tag = "TwoPointFiveCoreActivityUI_subtitle_4",
 		type = 111,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 4,
+		title_res_tag = "TwoPointFiveCoreActivityUI_subtitle_4",
+		id = 51304,
 		page_core = "TwoPointFiveCoreActivityUI",
 		config_data = {
 			5001,
@@ -56060,12 +56060,12 @@ end)()
 	}
 	pg.base.activity_template[51305] = {
 		mark = 20261112,
-		id = 51305,
-		title_res_tag = "TwoPointFiveCoreActivityUI_subtitle_5",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 3,
+		title_res_tag = "TwoPointFiveCoreActivityUI_subtitle_5",
+		id = 51305,
 		page_core = "TwoPointFiveCoreActivityUI",
 		config_data = {
 			{
@@ -56163,13 +56163,13 @@ end)()
 	}
 	pg.base.activity_template[51306] = {
 		mark = 20261112,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51306,
 		page_core = "",
 		config_data = {
@@ -56207,13 +56207,13 @@ end)()
 	}
 	pg.base.activity_template[51307] = {
 		mark = 20261112,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51307,
 		page_core = "",
 		config_data = {
@@ -56249,12 +56249,12 @@ end)()
 	}
 	pg.base.activity_template[51401] = {
 		mark = 20261124,
-		title_res_tag = "",
 		page_info = "",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
+		title_res_tag = "",
 		id = 51401,
 		page_core = "",
 		config_data = {
@@ -56311,12 +56311,12 @@ end)()
 	}
 	pg.base.activity_template[51402] = {
 		mark = 20261124,
-		id = 51402,
-		title_res_tag = "VeritasAcademyCoreActivity_subtitle_1",
 		type = 93,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "VeritasAcademyCoreActivity_subtitle_1",
+		id = 51402,
 		page_core = "VeritasAcademyCoreActivityUI",
 		config_data = {
 			7001,
@@ -56358,13 +56358,13 @@ end)()
 		},
 		config_client = {
 			is_showMedal = true,
-			medal_group_id = 51409,
-			scene = "BossRushVeritasAcademyScene",
 			shopItemID = 71427,
-			entrance_bg = "activitybanner/temp10",
-			task_id = 29207,
+			medal_group_id = 51409,
 			mediator = "BossRushVeritasAcademyMediator",
 			PTID = 66133,
+			scene = "BossRushVeritasAcademyScene",
+			task_id = 29207,
+			entrance_bg = "activitybanner/temp10",
 			tasks = {
 				29207
 			},
@@ -56399,7 +56399,6 @@ end)()
 	}
 	pg.base.activity_template[51403] = {
 		mark = 20261124,
-		title_res_tag = "",
 		page_info = "",
 		type = 94,
 		login_pop = 0,
@@ -56407,6 +56406,7 @@ end)()
 		is_show = 0,
 		config_data = "0",
 		config_client = "",
+		title_res_tag = "",
 		id = 51403,
 		page_core = "",
 		time = {
@@ -56439,12 +56439,12 @@ end)()
 	}
 	pg.base.activity_template[51404] = {
 		mark = 20261124,
-		id = 51404,
-		title_res_tag = "VeritasAcademyCoreActivity_subtitle_2",
 		type = 174,
 		login_pop = 0,
 		config_id = 51404,
 		is_show = 2,
+		title_res_tag = "VeritasAcademyCoreActivity_subtitle_2",
+		id = 51404,
 		page_core = "VeritasAcademyCoreActivityUI",
 		config_data = {},
 		time = {
@@ -56491,13 +56491,13 @@ end)()
 	}
 	pg.base.activity_template[51405] = {
 		mark = 20261124,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51405,
 		page_core = "",
 		config_data = {
@@ -56543,14 +56543,14 @@ end)()
 	}
 	pg.base.activity_template[51406] = {
 		mark = 20261124,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 51406,
 		page_core = "",
 		config_data = {
@@ -56559,13 +56559,13 @@ end)()
 	}
 	pg.base.activity_template[51407] = {
 		mark = 20261124,
-		title_res_tag = "",
 		page_info = "",
 		type = 16,
 		login_pop = 0,
 		config_id = 66133,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51407,
 		page_core = "",
 		config_data = {
@@ -56602,13 +56602,13 @@ end)()
 	}
 	pg.base.activity_template[51408] = {
 		mark = 20261124,
-		title_res_tag = "",
 		page_info = "",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51408,
 		page_core = "",
 		config_data = {
@@ -56647,13 +56647,13 @@ end)()
 	}
 	pg.base.activity_template[51409] = {
 		mark = 20261124,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51409,
 		page_core = "",
 		config_data = {
@@ -56697,12 +56697,12 @@ end)()
 	}
 	pg.base.activity_template[51410] = {
 		mark = 20261124,
-		id = 51410,
-		title_res_tag = "VeritasAcademyCoreActivity_subtitle_4",
 		type = 103,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 3,
+		title_res_tag = "VeritasAcademyCoreActivity_subtitle_4",
+		id = 51410,
 		page_core = "VeritasAcademyCoreActivityUI",
 		config_data = {},
 		time = {
@@ -56767,12 +56767,12 @@ end)()
 	}
 	pg.base.activity_template[51412] = {
 		mark = 20261124,
-		id = 51412,
-		title_res_tag = "VeritasAcademyCoreActivity_subtitle_3",
 		type = 86,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 4,
+		title_res_tag = "VeritasAcademyCoreActivity_subtitle_3",
+		id = 51412,
 		page_core = "VeritasAcademyCoreActivityUI",
 		config_data = {
 			27820,
@@ -56826,13 +56826,13 @@ end)()
 	}
 	pg.base.activity_template[51413] = {
 		mark = 20261124,
-		title_res_tag = "",
 		page_info = "",
 		type = 21,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51413,
 		page_core = "",
 		config_data = {
@@ -56871,12 +56871,12 @@ end)()
 	}
 	pg.base.activity_template[51688] = {
 		mark = 20261105,
-		id = 51688,
-		title_res_tag = "Georgia_catchup",
 		type = 69,
 		login_pop = 0,
 		config_id = 38,
 		is_show = 48,
+		title_res_tag = "Georgia_catchup",
+		id = 51688,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -56916,13 +56916,13 @@ end)()
 	}
 	pg.base.activity_template[51689] = {
 		mark = 20261124,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51689,
 		page_core = "",
 		config_data = {
@@ -56958,13 +56958,13 @@ end)()
 	}
 	pg.base.activity_template[51690] = {
 		mark = 20261119,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51690,
 		page_core = "",
 		config_data = {
@@ -57000,12 +57000,12 @@ end)()
 	}
 	pg.base.activity_template[51695] = {
 		mark = 20261210,
-		id = 51695,
-		title_res_tag = "BlackSunCoreActivityUI_subtitle_3",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 3,
+		title_res_tag = "BlackSunCoreActivityUI_subtitle_3",
+		id = 51695,
 		page_core = "BlackSunCoreActivityUI",
 		config_data = {
 			{
@@ -57060,9 +57060,9 @@ end)()
 			}
 		},
 		config_client = {
-			default_bgm = "blueocean-image",
 			task_id = 28015,
 			subType = 1,
+			default_bgm = "blueocean-image",
 			default_background = "star_level_bg_322",
 			storys = {
 				591,
@@ -57107,13 +57107,13 @@ end)()
 	}
 	pg.base.activity_template[51696] = {
 		mark = 20261210,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51696,
 		page_core = "",
 		config_data = {
@@ -57149,12 +57149,12 @@ end)()
 	}
 	pg.base.activity_template[51698] = {
 		mark = 20261210,
-		title_res_tag = "BlackSunCoreActivityUI_subtitle_4",
 		type = 87,
 		login_pop = 0,
 		config_id = 42,
 		is_show = 4,
 		config_client = "",
+		title_res_tag = "BlackSunCoreActivityUI_subtitle_4",
 		id = 51698,
 		page_core = "BlackSunCoreActivityUI",
 		config_data = {},
@@ -57192,13 +57192,13 @@ end)()
 	}
 	pg.base.activity_template[51699] = {
 		mark = 20261210,
-		title_res_tag = "",
 		page_info = "",
 		type = 58,
 		login_pop = 0,
 		config_id = 44,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 51699,
 		page_core = "",
 		config_data = {},
@@ -57232,12 +57232,12 @@ end)()
 	}
 	pg.base.activity_template[51702] = {
 		mark = 20261210,
-		id = 51702,
-		title_res_tag = "Georgia_catchup",
 		type = 69,
 		login_pop = 0,
 		config_id = 39,
 		is_show = 48,
+		title_res_tag = "Georgia_catchup",
+		id = 51702,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -57277,12 +57277,12 @@ end)()
 	}
 	pg.base.activity_template[7000] = {
 		mark = 20261119,
-		title_res_tag = "VeritasAcademyCoreActivity_subtitle_4",
 		type = 0,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
 		config_client = "",
+		title_res_tag = "VeritasAcademyCoreActivity_subtitle_4",
 		id = 7000,
 		page_core = "",
 		config_data = {},
@@ -57320,12 +57320,12 @@ end)()
 	}
 	pg.base.activity_template[7001] = {
 		mark = 20210930,
-		title_res_tag = "CrusingDisplayAct",
 		time = "stop",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "CrusingDisplayAct",
 		id = 7001,
 		page_core = "",
 		config_data = {
@@ -57344,8 +57344,8 @@ end)()
 			ui_name = "CrusingDisplayActPage"
 		},
 		config_client = {
-			map_name = "map_202110",
 			spine_name = "chess_hude",
+			map_name = "map_202110",
 			tips = {
 				"battlepass_main_tip_2110",
 				"battlepass_main_help_2110",
@@ -57355,12 +57355,12 @@ end)()
 	}
 	pg.base.activity_template[7011] = {
 		mark = 20230525,
-		id = 7011,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
+		title_res_tag = "CrusingDisplayAct",
+		id = 7011,
 		page_core = "",
 		config_data = {
 			101,
@@ -57405,8 +57405,8 @@ end)()
 			ui_name = "CrusingDisplayActPage11"
 		},
 		config_client = {
-			map_name = "map_202306",
 			spine_name = "chess_jiahe",
+			map_name = "map_202306",
 			tips = {
 				"battlepass_main_tip_2306",
 				"battlepass_main_help_2306",
@@ -57438,12 +57438,12 @@ end)()
 	}
 	pg.base.activity_template[7012] = {
 		mark = 20230720,
-		id = 7012,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
+		title_res_tag = "CrusingDisplayAct",
+		id = 7012,
 		page_core = "",
 		config_data = {
 			111,
@@ -57488,8 +57488,8 @@ end)()
 			ui_name = "CrusingDisplayActPage12"
 		},
 		config_client = {
-			map_name = "map_202308",
 			spine_name = "chess_fuxu",
+			map_name = "map_202308",
 			tips = {
 				"battlepass_main_tip_2308",
 				"battlepass_main_help_2308",
@@ -57521,12 +57521,12 @@ end)()
 	}
 	pg.base.activity_template[7013] = {
 		mark = 20230928,
-		id = 7013,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
+		title_res_tag = "CrusingDisplayAct",
+		id = 7013,
 		page_core = "",
 		config_data = {
 			121,
@@ -57571,8 +57571,8 @@ end)()
 			ui_name = "CrusingDisplayActPage13"
 		},
 		config_client = {
-			map_name = "map_202310",
 			spine_name = "chess_u410",
+			map_name = "map_202310",
 			tips = {
 				"battlepass_main_tip_2310",
 				"battlepass_main_help_2310",
@@ -57604,12 +57604,12 @@ end)()
 	}
 	pg.base.activity_template[7014] = {
 		mark = 20231123,
-		id = 7014,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
+		title_res_tag = "CrusingDisplayAct",
+		id = 7014,
 		page_core = "",
 		config_data = {
 			131,
@@ -57654,8 +57654,8 @@ end)()
 			ui_name = "CrusingDisplayActPage14"
 		},
 		config_client = {
-			map_name = "map_202312",
 			spine_name = "chess_chuchun",
+			map_name = "map_202312",
 			tips = {
 				"battlepass_main_tip_2312",
 				"battlepass_main_help_2312",
@@ -57687,12 +57687,12 @@ end)()
 	}
 	pg.base.activity_template[7015] = {
 		mark = 20240130,
-		id = 7015,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
+		title_res_tag = "CrusingDisplayAct",
+		id = 7015,
 		page_core = "",
 		config_data = {
 			141,
@@ -57737,8 +57737,8 @@ end)()
 			ui_name = "CrusingDisplayActPage15"
 		},
 		config_client = {
-			map_name = "map_202402",
 			spine_name = "chess_shenxue",
+			map_name = "map_202402",
 			tips = {
 				"battlepass_main_tip_2402",
 				"battlepass_main_help_2402",
@@ -57770,12 +57770,12 @@ end)()
 	}
 	pg.base.activity_template[7016] = {
 		mark = 20240328,
-		id = 7016,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
+		title_res_tag = "CrusingDisplayAct",
+		id = 7016,
 		page_core = "",
 		config_data = {
 			151,
@@ -57820,8 +57820,8 @@ end)()
 			ui_name = "CrusingDisplayActPage16"
 		},
 		config_client = {
-			map_name = "map_202404",
 			spine_name = "chess_dian",
+			map_name = "map_202404",
 			tips = {
 				"battlepass_main_tip_2404",
 				"battlepass_main_help_2404",
@@ -57853,12 +57853,12 @@ end)()
 	}
 	pg.base.activity_template[7017] = {
 		mark = 20240530,
-		id = 7017,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
+		title_res_tag = "CrusingDisplayAct",
+		id = 7017,
 		page_core = "",
 		config_data = {
 			160,
@@ -57903,8 +57903,8 @@ end)()
 			ui_name = "CrusingDisplayActPage17"
 		},
 		config_client = {
-			map_name = "map_202406",
 			spine_name = "chess_adiliao",
+			map_name = "map_202406",
 			tips = {
 				"battlepass_main_tip_2406",
 				"battlepass_main_help_2406",
@@ -57936,12 +57936,12 @@ end)()
 	}
 	pg.base.activity_template[7018] = {
 		mark = 20240730,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
 		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
 		id = 7018,
 		page_core = "",
 		config_data = {
@@ -57989,12 +57989,12 @@ end)()
 	}
 	pg.base.activity_template[7019] = {
 		mark = 20240926,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
 		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
 		id = 7019,
 		page_core = "",
 		config_data = {
@@ -58042,13 +58042,13 @@ end)()
 	}
 	pg.base.activity_template[7020] = {
 		mark = 20241121,
-		title_res_tag = "CrusingDisplayAct",
 		time = "stop",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
 		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
 		id = 7020,
 		page_core = "",
 		config_data = {
@@ -58069,12 +58069,12 @@ end)()
 	}
 	pg.base.activity_template[7021] = {
 		mark = 20250123,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
 		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
 		id = 7021,
 		page_core = "",
 		config_data = {
@@ -58122,12 +58122,12 @@ end)()
 	}
 	pg.base.activity_template[7022] = {
 		mark = 20250327,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
 		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
 		id = 7022,
 		page_core = "",
 		config_data = {
@@ -58175,12 +58175,12 @@ end)()
 	}
 	pg.base.activity_template[7023] = {
 		mark = 20250529,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
 		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
 		id = 7023,
 		page_core = "",
 		config_data = {
@@ -58228,12 +58228,12 @@ end)()
 	}
 	pg.base.activity_template[7024] = {
 		mark = 20250724,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
 		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
 		id = 7024,
 		page_core = "",
 		config_data = {
@@ -58281,12 +58281,12 @@ end)()
 	}
 	pg.base.activity_template[7025] = {
 		mark = 20250925,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
 		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
 		id = 7025,
 		page_core = "",
 		config_data = {
@@ -58334,12 +58334,12 @@ end)()
 	}
 	pg.base.activity_template[7026] = {
 		mark = 20251120,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
 		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
 		id = 7026,
 		page_core = "",
 		config_data = {
@@ -58387,12 +58387,12 @@ end)()
 	}
 	pg.base.activity_template[7027] = {
 		mark = 20260129,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
 		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
 		id = 7027,
 		page_core = "",
 		config_data = {
@@ -58440,12 +58440,12 @@ end)()
 	}
 	pg.base.activity_template[7028] = {
 		mark = 20260326,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
 		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
 		id = 7028,
 		page_core = "",
 		config_data = {
@@ -58493,12 +58493,12 @@ end)()
 	}
 	pg.base.activity_template[7029] = {
 		mark = 20260528,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
 		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
 		id = 7029,
 		page_core = "",
 		config_data = {
@@ -58546,12 +58546,12 @@ end)()
 	}
 	pg.base.activity_template[7030] = {
 		mark = 20260730,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
 		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
 		id = 7030,
 		page_core = "",
 		config_data = {
@@ -58599,12 +58599,12 @@ end)()
 	}
 	pg.base.activity_template[7031] = {
 		mark = 20260924,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
 		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
 		id = 7031,
 		page_core = "",
 		config_data = {
@@ -58652,12 +58652,12 @@ end)()
 	}
 	pg.base.activity_template[7032] = {
 		mark = 20261124,
-		title_res_tag = "CrusingDisplayAct",
 		type = 54,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 14,
 		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
 		id = 7032,
 		page_core = "",
 		config_data = {
@@ -58705,12 +58705,12 @@ end)()
 	}
 	pg.base.activity_template[7101] = {
 		mark = 20230511,
-		title_res_tag = "survey",
 		type = 101,
 		login_pop = 0,
 		config_id = 1001,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "survey",
 		id = 7101,
 		page_core = "",
 		config_data = {
@@ -58751,12 +58751,12 @@ end)()
 	}
 	pg.base.activity_template[7103] = {
 		mark = 20240815,
-		title_res_tag = "survey",
 		type = 101,
 		login_pop = 0,
 		config_id = 1003,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "survey",
 		id = 7103,
 		page_core = "",
 		config_data = {
@@ -58797,8 +58797,8 @@ end)()
 	}
 	pg.base.activity_template[7104] = {
 		mark = 20240926,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 119,
 		login_pop = 0,
 		config_id = 1,
@@ -58870,12 +58870,12 @@ end)()
 	}
 	pg.base.activity_template[7106] = {
 		mark = 20241205,
-		title_res_tag = "survey",
 		type = 101,
 		login_pop = 0,
 		config_id = 1005,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "survey",
 		id = 7106,
 		page_core = "",
 		config_data = {
@@ -58916,12 +58916,12 @@ end)()
 	}
 	pg.base.activity_template[7107] = {
 		mark = 20250109,
-		title_res_tag = "survey",
 		type = 101,
 		login_pop = 0,
 		config_id = 1006,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "survey",
 		id = 7107,
 		page_core = "",
 		config_data = {
@@ -58962,12 +58962,12 @@ end)()
 	}
 	pg.base.activity_template[7108] = {
 		mark = 20250612,
-		title_res_tag = "survey",
 		type = 101,
 		login_pop = 0,
 		config_id = 1007,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "survey",
 		id = 7108,
 		page_core = "",
 		config_data = {
@@ -59008,12 +59008,12 @@ end)()
 	}
 	pg.base.activity_template[7109] = {
 		mark = 20250828,
-		title_res_tag = "survey",
 		type = 101,
 		login_pop = 0,
 		config_id = 1008,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "survey",
 		id = 7109,
 		page_core = "",
 		config_data = {
@@ -59054,12 +59054,12 @@ end)()
 	}
 	pg.base.activity_template[7112] = {
 		mark = 20260226,
-		title_res_tag = "survey",
 		type = 101,
 		login_pop = 0,
 		config_id = 1011,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "survey",
 		id = 7112,
 		page_core = "",
 		config_data = {
@@ -59100,12 +59100,12 @@ end)()
 	}
 	pg.base.activity_template[7114] = {
 		mark = 20260605,
-		title_res_tag = "survey",
 		type = 101,
 		login_pop = 0,
 		config_id = 1013,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "survey",
 		id = 7114,
 		page_core = "",
 		config_data = {
@@ -59146,12 +59146,12 @@ end)()
 	}
 	pg.base.activity_template[7116] = {
 		mark = 20260813,
-		title_res_tag = "survey",
 		type = 101,
 		login_pop = 0,
 		config_id = 1015,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "survey",
 		id = 7116,
 		page_core = "",
 		config_data = {
@@ -59192,12 +59192,12 @@ end)()
 	}
 	pg.base.activity_template[7117] = {
 		mark = 20260827,
-		title_res_tag = "survey",
 		type = 101,
 		login_pop = 0,
 		config_id = 1016,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "survey",
 		id = 7117,
 		page_core = "",
 		config_data = {
@@ -59238,12 +59238,12 @@ end)()
 	}
 	pg.base.activity_template[7301] = {
 		mark = 20251113,
-		id = 7301,
-		title_res_tag = "",
 		type = 130,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 3,
+		title_res_tag = "",
+		id = 7301,
 		page_core = "PSSCoreActivityUI",
 		config_data = {
 			1,
@@ -59330,12 +59330,12 @@ end)()
 	}
 	pg.base.activity_template[7306] = {
 		mark = 20261119,
-		id = 7306,
-		title_res_tag = "BlackFriday2026CoreActivityUI_subtitle_2",
 		type = 130,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 2,
+		title_res_tag = "BlackFriday2026CoreActivityUI_subtitle_2",
+		id = 7306,
 		page_core = "BlackFriday2026CoreActivityUI",
 		config_data = {
 			41,
@@ -59422,12 +59422,12 @@ end)()
 	}
 	pg.base.activity_template[7501] = {
 		mark = 20240926,
-		title_res_tag = "dorm3D_Sign-in1",
 		type = 89,
 		login_pop = 99,
 		config_id = 0,
 		is_show = 37,
 		config_client = "",
+		title_res_tag = "dorm3D_Sign-in1",
 		id = 7501,
 		page_core = "",
 		config_data = {
@@ -59487,12 +59487,12 @@ end)()
 	}
 	pg.base.activity_template[7502] = {
 		mark = 20250612,
-		title_res_tag = "DormSignTwo",
 		type = 89,
 		login_pop = 99,
 		config_id = 0,
 		is_show = 44,
 		config_client = "",
+		title_res_tag = "DormSignTwo",
 		id = 7502,
 		page_core = "",
 		config_data = {
@@ -59552,12 +59552,12 @@ end)()
 	}
 	pg.base.activity_template[7503] = {
 		mark = 20250929,
-		title_res_tag = "Island_Sign",
 		type = 89,
 		login_pop = 99,
 		config_id = 0,
 		is_show = 44,
 		config_client = "",
+		title_res_tag = "Island_Sign",
 		id = 7503,
 		page_core = "",
 		config_data = {
@@ -59617,12 +59617,12 @@ end)()
 	}
 	pg.base.activity_template[7505] = {
 		mark = 20260625,
-		title_res_tag = "DormSignThree",
 		type = 89,
 		login_pop = 99,
 		config_id = 0,
 		is_show = 44,
 		config_client = "",
+		title_res_tag = "DormSignThree",
 		id = 7505,
 		page_core = "",
 		config_data = {
@@ -59682,12 +59682,12 @@ end)()
 	}
 	pg.base.activity_template[7506] = {
 		mark = 20260625,
-		id = 7506,
-		title_res_tag = "DormTask",
 		type = 18,
 		login_pop = 99,
 		config_id = 3,
 		is_show = 44,
+		title_res_tag = "DormTask",
+		id = 7506,
 		page_core = "",
 		config_data = {
 			{
@@ -59760,12 +59760,12 @@ end)()
 	}
 	pg.base.activity_template[7507] = {
 		mark = 20260924,
-		id = 7507,
-		title_res_tag = "DormTaskTwo",
 		type = 18,
 		login_pop = 99,
 		config_id = 3,
 		is_show = 44,
+		title_res_tag = "DormTaskTwo",
+		id = 7507,
 		page_core = "",
 		config_data = {
 			{
@@ -59838,12 +59838,12 @@ end)()
 	}
 	pg.base.activity_template[8009] = {
 		mark = 20220414,
-		title_res_tag = "newserver_main",
 		type = 3,
 		login_pop = 0,
 		config_id = 24,
 		is_show = 15,
 		config_client = "",
+		title_res_tag = "newserver_main",
 		id = 8009,
 		page_core = "",
 		config_data = {},
@@ -59898,13 +59898,13 @@ end)()
 	}
 	pg.base.activity_template[8010] = {
 		mark = 20220414,
-		title_res_tag = "",
 		page_info = "",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 8010,
 		page_core = "",
 		config_data = {
@@ -59957,12 +59957,12 @@ end)()
 	}
 	pg.base.activity_template[8050] = {
 		mark = 20231123,
-		title_res_tag = "newserver_main",
 		type = 3,
 		login_pop = 0,
 		config_id = 49,
 		is_show = 49,
 		config_client = "",
+		title_res_tag = "newserver_main",
 		id = 8050,
 		page_core = "",
 		config_data = {},
@@ -60017,13 +60017,13 @@ end)()
 	}
 	pg.base.activity_template[8051] = {
 		mark = 20231123,
-		title_res_tag = "",
 		page_info = "",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 8051,
 		page_core = "",
 		config_data = {
@@ -60076,13 +60076,13 @@ end)()
 	}
 	pg.base.activity_template[8052] = {
 		mark = 20231123,
-		title_res_tag = "",
 		page_info = "",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 8052,
 		page_core = "",
 		config_data = {
@@ -60135,12 +60135,12 @@ end)()
 	}
 	pg.base.activity_template[8053] = {
 		mark = 20231123,
-		title_res_tag = "newserver_main",
 		type = 3,
 		login_pop = 0,
 		config_id = 49,
 		is_show = 49,
 		config_client = "",
+		title_res_tag = "newserver_main",
 		id = 8053,
 		page_core = "",
 		config_data = {},
@@ -60197,12 +60197,12 @@ end)()
 ;(function()
 	pg.base.activity_template[8062] = {
 		mark = 20240425,
-		title_res_tag = "newserver_main",
 		type = 3,
 		login_pop = 0,
 		config_id = 57,
 		is_show = 51,
 		config_client = "",
+		title_res_tag = "newserver_main",
 		id = 8062,
 		page_core = "",
 		config_data = {},
@@ -60257,13 +60257,13 @@ end)()
 	}
 	pg.base.activity_template[8063] = {
 		mark = 20240425,
-		title_res_tag = "",
 		page_info = "",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 8063,
 		page_core = "",
 		config_data = {
@@ -60316,12 +60316,12 @@ end)()
 	}
 	pg.base.activity_template[8089] = {
 		mark = 20241121,
-		title_res_tag = "newserver_main",
 		type = 3,
 		login_pop = 0,
 		config_id = 65,
 		is_show = 51,
 		config_client = "",
+		title_res_tag = "newserver_main",
 		id = 8089,
 		page_core = "",
 		config_data = {},
@@ -60359,13 +60359,13 @@ end)()
 	}
 	pg.base.activity_template[8090] = {
 		mark = 20241121,
-		title_res_tag = "",
 		page_info = "",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 8090,
 		page_core = "",
 		config_data = {
@@ -60401,12 +60401,12 @@ end)()
 	}
 	pg.base.activity_template[8100] = {
 		mark = 20250424,
-		title_res_tag = "newserver_main",
 		type = 3,
 		login_pop = 0,
 		config_id = 65,
 		is_show = 51,
 		config_client = "",
+		title_res_tag = "newserver_main",
 		id = 8100,
 		page_core = "",
 		config_data = {},
@@ -60444,13 +60444,13 @@ end)()
 	}
 	pg.base.activity_template[8101] = {
 		mark = 20250424,
-		title_res_tag = "",
 		page_info = "",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 8101,
 		page_core = "",
 		config_data = {
@@ -60486,12 +60486,12 @@ end)()
 	}
 	pg.base.activity_template[8111] = {
 		mark = 20251120,
-		title_res_tag = "newserver_main",
 		type = 3,
 		login_pop = 0,
 		config_id = 80,
 		is_show = 51,
 		config_client = "",
+		title_res_tag = "newserver_main",
 		id = 8111,
 		page_core = "",
 		config_data = {},
@@ -60529,13 +60529,13 @@ end)()
 	}
 	pg.base.activity_template[8112] = {
 		mark = 20251120,
-		title_res_tag = "",
 		page_info = "",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 8112,
 		page_core = "",
 		config_data = {
@@ -60571,12 +60571,12 @@ end)()
 	}
 	pg.base.activity_template[8125] = {
 		mark = 20260417,
-		title_res_tag = "newserver_main",
 		type = 3,
 		login_pop = 0,
 		config_id = 91,
 		is_show = 51,
 		config_client = "",
+		title_res_tag = "newserver_main",
 		id = 8125,
 		page_core = "",
 		config_data = {},
@@ -60614,13 +60614,13 @@ end)()
 	}
 	pg.base.activity_template[8126] = {
 		mark = 20260417,
-		title_res_tag = "",
 		page_info = "",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 8126,
 		page_core = "",
 		config_data = {
@@ -60656,12 +60656,12 @@ end)()
 	}
 	pg.base.activity_template[8140] = {
 		mark = 20261124,
-		title_res_tag = "newserver_main",
 		type = 3,
 		login_pop = 0,
 		config_id = 111,
 		is_show = 51,
 		config_client = "",
+		title_res_tag = "newserver_main",
 		id = 8140,
 		page_core = "",
 		config_data = {},
@@ -60699,13 +60699,13 @@ end)()
 	}
 	pg.base.activity_template[8141] = {
 		mark = 20261124,
-		title_res_tag = "",
 		page_info = "",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 8141,
 		page_core = "",
 		config_data = {
@@ -60741,12 +60741,12 @@ end)()
 	}
 	pg.base.activity_template[1092] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 70,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 1092,
 		page_core = "",
 		config_data = {},
@@ -60791,12 +60791,12 @@ end)()
 	}
 	pg.base.activity_template[1093] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 19,
 		login_pop = 0,
 		config_id = 40,
 		is_show = 0,
+		title_res_tag = "",
 		id = 1093,
 		page_core = "",
 		config_data = {},
@@ -60833,12 +60833,12 @@ end)()
 	}
 	pg.base.activity_template[1094] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 19,
 		login_pop = 0,
 		config_id = 41,
 		is_show = 0,
+		title_res_tag = "",
 		id = 1094,
 		page_core = "",
 		config_data = {},
@@ -60875,12 +60875,12 @@ end)()
 	}
 	pg.base.activity_template[1095] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 19,
 		login_pop = 0,
 		config_id = 47,
 		is_show = 0,
+		title_res_tag = "",
 		id = 1095,
 		page_core = "",
 		config_data = {},
@@ -60917,12 +60917,12 @@ end)()
 	}
 	pg.base.activity_template[1096] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 19,
 		login_pop = 0,
 		config_id = 42,
 		is_show = 0,
+		title_res_tag = "",
 		id = 1096,
 		page_core = "",
 		config_data = {},
@@ -60959,12 +60959,12 @@ end)()
 	}
 	pg.base.activity_template[1097] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 19,
 		login_pop = 0,
 		config_id = 48,
 		is_show = 0,
+		title_res_tag = "",
 		id = 1097,
 		page_core = "",
 		config_data = {},
@@ -61001,12 +61001,12 @@ end)()
 	}
 	pg.base.activity_template[1098] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 19,
 		login_pop = 0,
 		config_id = 43,
 		is_show = 0,
+		title_res_tag = "",
 		id = 1098,
 		page_core = "",
 		config_data = {},
@@ -61043,12 +61043,12 @@ end)()
 	}
 	pg.base.activity_template[1099] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 19,
 		login_pop = 0,
 		config_id = 49,
 		is_show = 0,
+		title_res_tag = "",
 		id = 1099,
 		page_core = "",
 		config_data = {},
@@ -61085,12 +61085,12 @@ end)()
 	}
 	pg.base.activity_template[1100] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 19,
 		login_pop = 0,
 		config_id = 44,
 		is_show = 0,
+		title_res_tag = "",
 		id = 1100,
 		page_core = "",
 		config_data = {},
@@ -61127,12 +61127,12 @@ end)()
 	}
 	pg.base.activity_template[1101] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 19,
 		login_pop = 0,
 		config_id = 45,
 		is_show = 0,
+		title_res_tag = "",
 		id = 1101,
 		page_core = "",
 		config_data = {},
@@ -61169,12 +61169,12 @@ end)()
 	}
 	pg.base.activity_template[1102] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 19,
 		login_pop = 0,
 		config_id = 46,
 		is_show = 0,
+		title_res_tag = "",
 		id = 1102,
 		page_core = "",
 		config_data = {},
@@ -61211,13 +61211,13 @@ end)()
 	}
 	pg.base.activity_template[1103] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 1103,
 		page_core = "",
 		config_data = {
@@ -61327,13 +61327,13 @@ end)()
 	}
 	pg.base.activity_template[1104] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 1104,
 		page_core = "",
 		config_data = {
@@ -61443,13 +61443,13 @@ end)()
 	}
 	pg.base.activity_template[1105] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 1105,
 		page_core = "",
 		config_data = {
@@ -61559,13 +61559,13 @@ end)()
 	}
 	pg.base.activity_template[1106] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 1106,
 		page_core = "",
 		config_data = {
@@ -61675,13 +61675,13 @@ end)()
 	}
 	pg.base.activity_template[1107] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 1107,
 		page_core = "",
 		config_data = {
@@ -61791,13 +61791,13 @@ end)()
 	}
 	pg.base.activity_template[1108] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 1108,
 		page_core = "",
 		config_data = {
@@ -61907,13 +61907,13 @@ end)()
 	}
 	pg.base.activity_template[1109] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 1109,
 		page_core = "",
 		config_data = {
@@ -62023,13 +62023,13 @@ end)()
 	}
 	pg.base.activity_template[1110] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 74,
 		login_pop = 0,
 		config_id = 1110,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 1110,
 		page_core = "",
 		config_data = {},
@@ -62063,13 +62063,13 @@ end)()
 	}
 	pg.base.activity_template[1111] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 1111,
 		page_core = "",
 		config_data = {
@@ -62105,13 +62105,13 @@ end)()
 	}
 	pg.base.activity_template[1112] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 1112,
 		page_core = "",
 		config_data = {
@@ -62147,13 +62147,13 @@ end)()
 	}
 	pg.base.activity_template[1113] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 1113,
 		page_core = "",
 		config_data = {
@@ -62189,13 +62189,13 @@ end)()
 	}
 	pg.base.activity_template[1114] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 1114,
 		page_core = "",
 		config_data = {
@@ -62231,13 +62231,13 @@ end)()
 	}
 	pg.base.activity_template[1115] = {
 		mark = 20251204,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 1115,
 		page_core = "",
 		config_data = {
@@ -62284,14 +62284,14 @@ end)()
 	}
 	pg.base.activity_template[2051] = {
 		mark = 20201229,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 17,
 		login_pop = 0,
 		config_id = 5551,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2051,
 		page_core = "",
 		config_data = {
@@ -62301,14 +62301,14 @@ end)()
 	}
 	pg.base.activity_template[2052] = {
 		mark = 20210121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 17,
 		login_pop = 0,
 		config_id = 5561,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2052,
 		page_core = "",
 		config_data = {
@@ -62318,14 +62318,14 @@ end)()
 	}
 	pg.base.activity_template[2053] = {
 		mark = 20210225,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 17,
 		login_pop = 0,
 		config_id = 5571,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2053,
 		page_core = "",
 		config_data = {
@@ -62335,14 +62335,14 @@ end)()
 	}
 	pg.base.activity_template[2054] = {
 		mark = 20210318,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 17,
 		login_pop = 0,
 		config_id = 5581,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2054,
 		page_core = "",
 		config_data = {
@@ -62352,14 +62352,14 @@ end)()
 	}
 	pg.base.activity_template[2055] = {
 		mark = 20210325,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 17,
 		login_pop = 0,
 		config_id = 5591,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2055,
 		page_core = "",
 		config_data = {
@@ -62369,14 +62369,14 @@ end)()
 	}
 	pg.base.activity_template[2056] = {
 		mark = 20210415,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 17,
 		login_pop = 0,
 		config_id = 5601,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2056,
 		page_core = "",
 		config_data = {
@@ -62386,14 +62386,14 @@ end)()
 	}
 	pg.base.activity_template[2057] = {
 		mark = 20210422,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 17,
 		login_pop = 0,
 		config_id = 5611,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2057,
 		page_core = "",
 		config_data = {
@@ -62403,14 +62403,14 @@ end)()
 	}
 	pg.base.activity_template[2058] = {
 		mark = 20210422,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 17,
 		login_pop = 0,
 		config_id = 5621,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2058,
 		page_core = "",
 		config_data = {
@@ -62420,14 +62420,14 @@ end)()
 	}
 	pg.base.activity_template[2059] = {
 		mark = 20210520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 17,
 		login_pop = 0,
 		config_id = 5631,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2059,
 		page_core = "",
 		config_data = {
@@ -62437,14 +62437,14 @@ end)()
 	}
 	pg.base.activity_template[2060] = {
 		mark = 20210527,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 17,
 		login_pop = 0,
 		config_id = 5641,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2060,
 		page_core = "",
 		config_data = {
@@ -62454,14 +62454,14 @@ end)()
 	}
 	pg.base.activity_template[2061] = {
 		mark = 20210603,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 17,
 		login_pop = 0,
 		config_id = 5651,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2061,
 		page_core = "",
 		config_data = {
@@ -62471,14 +62471,14 @@ end)()
 	}
 	pg.base.activity_template[2062] = {
 		mark = 20210715,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 17,
 		login_pop = 0,
 		config_id = 5661,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2062,
 		page_core = "",
 		config_data = {
@@ -62488,14 +62488,14 @@ end)()
 	}
 	pg.base.activity_template[2063] = {
 		mark = 20210805,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 17,
 		login_pop = 0,
 		config_id = 5671,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2063,
 		page_core = "",
 		config_data = {
@@ -62505,14 +62505,14 @@ end)()
 	}
 	pg.base.activity_template[2064] = {
 		mark = 20210812,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 17,
 		login_pop = 0,
 		config_id = 5681,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2064,
 		page_core = "",
 		config_data = {
@@ -62522,14 +62522,14 @@ end)()
 	}
 	pg.base.activity_template[2065] = {
 		mark = 20210902,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 17,
 		login_pop = 0,
 		config_id = 5691,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 2065,
 		page_core = "",
 		config_data = {
@@ -62539,12 +62539,12 @@ end)()
 	}
 	pg.base.activity_template[6000] = {
 		mark = 20210610,
-		title_res_tag = "yamashiro_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
+		title_res_tag = "yamashiro_permanent",
 		id = 6000,
 		page_core = "",
 		config_data = {
@@ -62602,12 +62602,12 @@ end)()
 	}
 	pg.base.activity_template[6001] = {
 		mark = 20210610,
-		title_res_tag = "craven_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
+		title_res_tag = "craven_permanent",
 		id = 6001,
 		page_core = "",
 		config_data = {
@@ -62687,12 +62687,12 @@ end)()
 	}
 	pg.base.activity_template[6002] = {
 		mark = 20210708,
-		title_res_tag = "xixuegui_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
+		title_res_tag = "xixuegui_permanent",
 		id = 6002,
 		page_core = "",
 		config_data = {
@@ -62746,12 +62746,12 @@ end)()
 	}
 	pg.base.activity_template[6003] = {
 		mark = 20210708,
-		title_res_tag = "xiaotiane_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
+		title_res_tag = "xiaotiane_permanent",
 		id = 6003,
 		page_core = "",
 		config_data = {
@@ -62831,12 +62831,12 @@ end)()
 	}
 	pg.base.activity_template[6004] = {
 		mark = 20210923,
-		title_res_tag = "dachaolifu_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
+		title_res_tag = "dachaolifu_permanent",
 		id = 6004,
 		page_core = "",
 		config_data = {
@@ -62895,12 +62895,12 @@ end)()
 	}
 	pg.base.activity_template[6005] = {
 		mark = 20210923,
-		title_res_tag = "shanchenglifu_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
+		title_res_tag = "shanchenglifu_permanent",
 		id = 6005,
 		page_core = "",
 		config_data = {
@@ -62963,12 +62963,12 @@ end)()
 	}
 	pg.base.activity_template[6006] = {
 		mark = 20211028,
-		title_res_tag = "mengfeisipifu_permanent",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 6006,
 		is_show = 10,
+		title_res_tag = "mengfeisipifu_permanent",
 		id = 6006,
 		page_core = "",
 		config_data = {},
@@ -63000,12 +63000,12 @@ end)()
 	}
 	pg.base.activity_template[6007] = {
 		mark = 20211223,
-		title_res_tag = "ruoyeshengdan_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
+		title_res_tag = "ruoyeshengdan_permanent",
 		id = 6007,
 		page_core = "",
 		config_data = {
@@ -63066,12 +63066,12 @@ end)()
 	}
 	pg.base.activity_template[6008] = {
 		mark = 20211223,
-		title_res_tag = "dachaosd_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
+		title_res_tag = "dachaosd_permanent",
 		id = 6008,
 		page_core = "",
 		config_data = {
@@ -63136,12 +63136,12 @@ end)()
 	}
 	pg.base.activity_template[6009] = {
 		mark = 20211223,
-		title_res_tag = "gelidelishengdan_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
+		title_res_tag = "gelidelishengdan_permanent",
 		id = 6009,
 		page_core = "",
 		config_data = {
@@ -63205,13 +63205,13 @@ end)()
 	}
 	pg.base.activity_template[6010] = {
 		mark = 20220421,
-		title_res_tag = "salatuojiahanfu_permanent",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 6010,
 		is_show = 10,
 		config_client = "",
+		title_res_tag = "salatuojiahanfu_permanent",
 		id = 6010,
 		page_core = "",
 		config_data = {},
@@ -63222,12 +63222,12 @@ end)()
 	}
 	pg.base.activity_template[6011] = {
 		mark = 20220513,
-		title_res_tag = "biaoqiang_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
+		title_res_tag = "biaoqiang_permanent",
 		id = 6011,
 		page_core = "",
 		config_data = {
@@ -63298,12 +63298,12 @@ end)()
 	}
 	pg.base.activity_template[6012] = {
 		mark = 20220513,
-		title_res_tag = "u73_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
+		title_res_tag = "u73_permanent",
 		id = 6012,
 		page_core = "",
 		config_data = {
@@ -63374,13 +63374,13 @@ end)()
 	}
 	pg.base.activity_template[6013] = {
 		mark = 20220609,
-		title_res_tag = "jiqilifu_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
 		config_client = "",
+		title_res_tag = "jiqilifu_permanent",
 		id = 6013,
 		page_core = "",
 		config_data = {
@@ -63420,12 +63420,12 @@ end)()
 	}
 	pg.base.activity_template[6014] = {
 		mark = 20220811,
-		title_res_tag = "chuixue_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
+		title_res_tag = "chuixue_permanent",
 		id = 6014,
 		page_core = "",
 		config_data = {
@@ -63478,12 +63478,12 @@ end)()
 	}
 	pg.base.activity_template[6015] = {
 		mark = 20221027,
-		title_res_tag = "beiliwanshengjie_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
+		title_res_tag = "beiliwanshengjie_permanent",
 		id = 6015,
 		page_core = "",
 		config_data = {
@@ -63548,12 +63548,12 @@ end)()
 	}
 	pg.base.activity_template[6016] = {
 		mark = 20221117,
-		title_res_tag = "z23teacher_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
+		title_res_tag = "z23teacher_permanent",
 		id = 6016,
 		page_core = "",
 		config_data = {
@@ -63633,13 +63633,13 @@ end)()
 	}
 	pg.base.activity_template[6017] = {
 		mark = 20221215,
-		title_res_tag = "mabuerheidepifu_permanent",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 6017,
 		is_show = 10,
 		config_client = "",
+		title_res_tag = "mabuerheidepifu_permanent",
 		id = 6017,
 		page_core = "",
 		config_data = {},
@@ -63650,13 +63650,13 @@ end)()
 	}
 	pg.base.activity_template[6018] = {
 		mark = 20230209,
-		title_res_tag = "ChocolateWorkshop",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
 		config_client = "",
+		title_res_tag = "ChocolateWorkshop",
 		id = 6018,
 		page_core = "",
 		config_data = {
@@ -63689,12 +63689,12 @@ end)()
 	}
 	pg.base.activity_template[6019] = {
 		mark = 20230406,
-		title_res_tag = "i56_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
+		title_res_tag = "i56_permanent",
 		id = 6019,
 		page_core = "",
 		config_data = {
@@ -63753,13 +63753,13 @@ end)()
 	}
 	pg.base.activity_template[6020] = {
 		mark = 20221019,
-		title_res_tag = "manchao_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
 		config_client = "",
+		title_res_tag = "manchao_permanent",
 		id = 6020,
 		page_core = "",
 		config_data = {
@@ -63799,13 +63799,13 @@ end)()
 	}
 	pg.base.activity_template[6021] = {
 		mark = 20240222,
-		title_res_tag = "changliang_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
 		config_client = "",
+		title_res_tag = "changliang_permanent",
 		id = 6021,
 		page_core = "",
 		config_data = {
@@ -63845,13 +63845,13 @@ end)()
 	}
 	pg.base.activity_template[6022] = {
 		mark = 20240418,
-		title_res_tag = "u410victory_permanent",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 6022,
 		is_show = 10,
 		config_client = "",
+		title_res_tag = "u410victory_permanent",
 		id = 6022,
 		page_core = "",
 		config_data = {},
@@ -63862,13 +63862,13 @@ end)()
 	}
 	pg.base.activity_template[6023] = {
 		mark = 20240613,
-		title_res_tag = "chuchunskin_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
 		config_client = "",
+		title_res_tag = "chuchunskin_permanent",
 		id = 6023,
 		page_core = "",
 		config_data = {
@@ -63908,13 +63908,13 @@ end)()
 	}
 	pg.base.activity_template[6042] = {
 		mark = 20260813,
-		title_res_tag = "LeMarsReSkin_permanent",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 10,
 		config_client = "",
+		title_res_tag = "LeMarsReSkin_permanent",
 		id = 6042,
 		page_core = "",
 		config_data = {
@@ -63956,28 +63956,28 @@ end)()
 	}
 	pg.base.activity_template[100001] = {
 		mark = 20190530,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 5461,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 100001,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[100003] = {
 		mark = 20220113,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 2,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 100003,
 		page_core = "",
 		config_data = {
@@ -63997,12 +63997,12 @@ end)()
 	}
 	pg.base.activity_template[100004] = {
 		mark = 20211111,
-		id = 100004,
-		title_res_tag = "blackfriday",
 		type = 74,
 		login_pop = 0,
 		config_id = 100004,
 		is_show = 99,
+		title_res_tag = "blackfriday",
+		id = 100004,
 		page_core = "",
 		config_data = {
 			70553,
@@ -64379,14 +64379,14 @@ end)()
 	}
 	pg.base.activity_template[980001] = {
 		mark = 20260312,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 980001,
 		page_core = "",
 		config_data = {
@@ -64397,14 +64397,14 @@ end)()
 	}
 	pg.base.activity_template[30001] = {
 		mark = 20180816,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30001,
 		page_core = "",
 		config_data = {
@@ -64414,8 +64414,8 @@ end)()
 	}
 	pg.base.activity_template[30002] = {
 		mark = 20180830,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 0,
@@ -64443,14 +64443,14 @@ end)()
 	}
 	pg.base.activity_template[30003] = {
 		mark = 20180830,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30003,
 		page_core = "",
 		config_data = {
@@ -64462,8 +64462,8 @@ end)()
 	}
 	pg.base.activity_template[30004] = {
 		mark = 20180913,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 2,
@@ -64517,17 +64517,17 @@ end)()
 			{
 				param = 30004,
 				configId = 101061,
-				id = 10000010106,
-				type = 3,
 				groupId = 10106,
+				type = 3,
+				id = 10000010106,
 				skin_id = 101061
 			}
 		}
 	}
 	pg.base.activity_template[30005] = {
 		mark = 20180920,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 2,
@@ -64581,37 +64581,37 @@ end)()
 			{
 				param = 30005,
 				configId = 201101,
-				id = 10000020110,
-				type = 3,
 				groupId = 20110,
+				type = 3,
+				id = 10000020110,
 				skin_id = 201101
 			}
 		}
 	}
 	pg.base.activity_template[30006] = {
 		mark = 20180913,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 5,
 		is_show = 1,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30006,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30009] = {
 		mark = 20180920,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 44,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 1,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30009,
 		page_core = "",
 		config_data = {
@@ -64705,14 +64705,14 @@ end)()
 	}
 	pg.base.activity_template[30010] = {
 		mark = 20180920,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 20,
 		login_pop = 0,
 		config_id = 8,
 		is_show = 1,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30010,
 		page_core = "",
 		config_data = {
@@ -64749,14 +64749,14 @@ end)()
 	}
 	pg.base.activity_template[30011] = {
 		mark = 20180930,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5031,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30011,
 		page_core = "",
 		config_data = {
@@ -64766,14 +64766,14 @@ end)()
 	}
 	pg.base.activity_template[30012] = {
 		mark = 20180930,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30012,
 		page_core = "",
 		config_data = {
@@ -64795,8 +64795,8 @@ end)()
 	}
 	pg.base.activity_template[30013] = {
 		mark = 20180930,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -64829,22 +64829,22 @@ end)()
 	}
 	pg.base.activity_template[30014] = {
 		mark = 20180930,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 1,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30014,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30015] = {
 		mark = 20180930,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 106,
@@ -64857,14 +64857,14 @@ end)()
 	}
 	pg.base.activity_template[30017] = {
 		mark = 20181008,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5001,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30017,
 		page_core = "",
 		config_data = {
@@ -64886,8 +64886,8 @@ end)()
 	}
 	pg.base.activity_template[30018] = {
 		mark = 20181019,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 0,
@@ -64914,14 +64914,14 @@ end)()
 	}
 	pg.base.activity_template[30019] = {
 		mark = 20181025,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30019,
 		page_core = "",
 		config_data = {
@@ -64935,14 +64935,14 @@ end)()
 	}
 	pg.base.activity_template[30020] = {
 		mark = 20181025,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30020,
 		page_core = "",
 		config_data = {
@@ -64956,14 +64956,14 @@ end)()
 	}
 	pg.base.activity_template[30021] = {
 		mark = 20181025,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30021,
 		page_core = "",
 		config_data = {
@@ -64978,8 +64978,8 @@ end)()
 	}
 	pg.base.activity_template[30022] = {
 		mark = 20181025,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 22,
 		login_pop = 0,
 		config_id = 1,
@@ -64999,8 +64999,8 @@ end)()
 	}
 	pg.base.activity_template[30023] = {
 		mark = 20181025,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 114,
@@ -65015,22 +65015,22 @@ end)()
 ;(function()
 	pg.base.activity_template[30024] = {
 		mark = 20181025,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 1,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30024,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30026] = {
 		mark = 20181030,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
@@ -65096,8 +65096,8 @@ end)()
 	}
 	pg.base.activity_template[30027] = {
 		mark = 20181115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 21,
 		login_pop = 0,
 		config_id = 8122,
@@ -65128,8 +65128,8 @@ end)()
 	}
 	pg.base.activity_template[30028] = {
 		mark = 20181115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 0,
@@ -65175,8 +65175,8 @@ end)()
 	}
 	pg.base.activity_template[30030] = {
 		mark = 20181115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 23,
 		login_pop = 0,
 		config_id = 0,
@@ -65189,8 +65189,8 @@ end)()
 	}
 	pg.base.activity_template[30031] = {
 		mark = 20181115,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 0,
@@ -65242,8 +65242,8 @@ end)()
 	}
 	pg.base.activity_template[30032] = {
 		mark = 20181122,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 0,
@@ -65289,14 +65289,14 @@ end)()
 	}
 	pg.base.activity_template[30033] = {
 		mark = 20181122,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30033,
 		page_core = "",
 		config_data = {
@@ -65308,42 +65308,42 @@ end)()
 	}
 	pg.base.activity_template[30034] = {
 		mark = 20181122,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 1,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30034,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30035] = {
 		mark = 20181122,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 5,
 		is_show = 1,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30035,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30036] = {
 		mark = 20181122,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30036,
 		page_core = "",
 		config_data = {
@@ -65361,8 +65361,8 @@ end)()
 	}
 	pg.base.activity_template[30037] = {
 		mark = 20181122,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -65391,8 +65391,8 @@ end)()
 	}
 	pg.base.activity_template[30038] = {
 		mark = 20181205,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 2,
@@ -65446,17 +65446,17 @@ end)()
 			{
 				param = 30038,
 				configId = 401231,
-				id = 10000040123,
-				type = 3,
 				groupId = 40123,
+				type = 3,
+				id = 10000040123,
 				skin_id = 401231
 			}
 		}
 	}
 	pg.base.activity_template[30039] = {
 		mark = 20181213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 0,
@@ -65540,8 +65540,8 @@ end)()
 	}
 	pg.base.activity_template[30040] = {
 		mark = 20181213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -65577,14 +65577,14 @@ end)()
 	}
 	pg.base.activity_template[30041] = {
 		mark = 20181213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30041,
 		page_core = "",
 		config_data = {
@@ -65611,8 +65611,8 @@ end)()
 	}
 	pg.base.activity_template[30042] = {
 		mark = 20181213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -65652,22 +65652,22 @@ end)()
 	}
 	pg.base.activity_template[30043] = {
 		mark = 20181213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 1,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30043,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30044] = {
 		mark = 20181213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 110,
@@ -65680,14 +65680,14 @@ end)()
 	}
 	pg.base.activity_template[30045] = {
 		mark = 20181213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30045,
 		page_core = "",
 		config_data = {
@@ -65699,14 +65699,14 @@ end)()
 	}
 	pg.base.activity_template[30046] = {
 		mark = 20181213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30046,
 		page_core = "",
 		config_data = {
@@ -65720,28 +65720,28 @@ end)()
 	}
 	pg.base.activity_template[30047] = {
 		mark = 20181228,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 6,
 		is_show = 1,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30047,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30048] = {
 		mark = 20181228,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 48,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30048,
 		page_core = "",
 		config_data = {
@@ -65752,8 +65752,8 @@ end)()
 	}
 	pg.base.activity_template[30049] = {
 		mark = 20181228,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 49,
 		login_pop = 0,
 		config_id = 0,
@@ -65814,14 +65814,14 @@ end)()
 	}
 	pg.base.activity_template[30050] = {
 		mark = 20190110,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30050,
 		page_core = "",
 		config_data = {
@@ -65835,14 +65835,14 @@ end)()
 	}
 	pg.base.activity_template[30051] = {
 		mark = 20190110,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30051,
 		page_core = "",
 		config_data = {
@@ -65857,14 +65857,14 @@ end)()
 	}
 	pg.base.activity_template[30052] = {
 		mark = 20190110,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30052,
 		page_core = "",
 		config_data = {
@@ -65888,14 +65888,14 @@ end)()
 	}
 	pg.base.activity_template[30053] = {
 		mark = 20190110,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30053,
 		page_core = "",
 		config_data = {
@@ -65909,8 +65909,8 @@ end)()
 	}
 	pg.base.activity_template[30054] = {
 		mark = 20190110,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 118,
@@ -65923,8 +65923,8 @@ end)()
 	}
 	pg.base.activity_template[30055] = {
 		mark = 20190110,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -65980,8 +65980,8 @@ end)()
 	}
 	pg.base.activity_template[30056] = {
 		mark = 20190110,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -66031,28 +66031,28 @@ end)()
 	}
 	pg.base.activity_template[30057] = {
 		mark = 20190110,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30057,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30058] = {
 		mark = 20190110,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30058,
 		page_core = "",
 		config_data = {
@@ -66064,8 +66064,8 @@ end)()
 	}
 	pg.base.activity_template[30059] = {
 		mark = 20190121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 0,
@@ -66178,14 +66178,14 @@ end)()
 	}
 	pg.base.activity_template[30060] = {
 		mark = 20190131,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30060,
 		page_core = "",
 		config_data = {
@@ -66196,14 +66196,14 @@ end)()
 	}
 	pg.base.activity_template[30061] = {
 		mark = 20190131,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30061,
 		page_core = "",
 		config_data = {
@@ -66217,14 +66217,14 @@ end)()
 	}
 	pg.base.activity_template[30062] = {
 		mark = 20190131,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30062,
 		page_core = "",
 		config_data = {
@@ -66236,8 +66236,8 @@ end)()
 	}
 	pg.base.activity_template[30063] = {
 		mark = 20190131,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -66253,8 +66253,8 @@ end)()
 	}
 	pg.base.activity_template[30064] = {
 		mark = 20190131,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -66270,8 +66270,8 @@ end)()
 	}
 	pg.base.activity_template[30065] = {
 		mark = 20190131,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 32,
 		login_pop = 0,
 		config_id = 1,
@@ -66284,8 +66284,8 @@ end)()
 	}
 	pg.base.activity_template[30067] = {
 		mark = 20190131,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 43,
 		login_pop = 0,
 		config_id = 0,
@@ -66337,14 +66337,14 @@ end)()
 	}
 	pg.base.activity_template[30068] = {
 		mark = 20190131,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30068,
 		page_core = "",
 		config_data = {
@@ -66370,14 +66370,14 @@ end)()
 	}
 	pg.base.activity_template[30069] = {
 		mark = 20190131,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30069,
 		page_core = "",
 		config_data = {
@@ -66389,14 +66389,14 @@ end)()
 	}
 	pg.base.activity_template[30070] = {
 		mark = 20190131,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 48,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30070,
 		page_core = "",
 		config_data = {
@@ -66407,22 +66407,22 @@ end)()
 	}
 	pg.base.activity_template[30071] = {
 		mark = 20190131,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 51,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30071,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30072] = {
 		mark = 20190214,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -66443,8 +66443,8 @@ end)()
 	}
 	pg.base.activity_template[30073] = {
 		mark = 20190214,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -66460,8 +66460,8 @@ end)()
 	}
 	pg.base.activity_template[30074] = {
 		mark = 20190214,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -66492,8 +66492,8 @@ end)()
 	}
 	pg.base.activity_template[30075] = {
 		mark = 20190214,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 117,
@@ -66506,14 +66506,14 @@ end)()
 	}
 	pg.base.activity_template[30076] = {
 		mark = 20190214,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30076,
 		page_core = "",
 		config_data = {
@@ -66527,8 +66527,8 @@ end)()
 	}
 	pg.base.activity_template[30077] = {
 		mark = 20190214,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 33,
 		login_pop = 0,
 		config_id = 0,
@@ -66578,8 +66578,8 @@ end)()
 	}
 	pg.base.activity_template[30078] = {
 		mark = 20190214,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -66595,14 +66595,14 @@ end)()
 	}
 	pg.base.activity_template[30079] = {
 		mark = 20190214,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 29,
 		login_pop = 0,
 		config_id = 15,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30079,
 		page_core = "",
 		config_data = {
@@ -66611,8 +66611,8 @@ end)()
 	}
 	pg.base.activity_template[30080] = {
 		mark = 20190221,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 2,
@@ -66666,23 +66666,23 @@ end)()
 			{
 				param = 30080,
 				configId = 201101,
-				id = 10000020110,
-				type = 3,
 				groupId = 20110,
+				type = 3,
+				id = 10000020110,
 				skin_id = 201101
 			}
 		}
 	}
 	pg.base.activity_template[30081] = {
 		mark = 20190221,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30081,
 		page_core = "",
 		config_data = {
@@ -66696,14 +66696,14 @@ end)()
 	}
 	pg.base.activity_template[30082] = {
 		mark = 20190221,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30082,
 		page_core = "",
 		config_data = {
@@ -66718,14 +66718,14 @@ end)()
 	}
 	pg.base.activity_template[30083] = {
 		mark = 20190221,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30083,
 		page_core = "",
 		config_data = {
@@ -66749,14 +66749,14 @@ end)()
 	}
 	pg.base.activity_template[30084] = {
 		mark = 20190221,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30084,
 		page_core = "",
 		config_data = {
@@ -66770,8 +66770,8 @@ end)()
 	}
 	pg.base.activity_template[30085] = {
 		mark = 20190221,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 119,
@@ -66784,22 +66784,22 @@ end)()
 	}
 	pg.base.activity_template[30086] = {
 		mark = 20190221,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30086,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30087] = {
 		mark = 20190221,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 22,
 		login_pop = 0,
 		config_id = 1,
@@ -66819,14 +66819,14 @@ end)()
 	}
 	pg.base.activity_template[30088] = {
 		mark = 20190221,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30088,
 		page_core = "",
 		config_data = {
@@ -66838,14 +66838,14 @@ end)()
 	}
 	pg.base.activity_template[30089] = {
 		mark = 20190314,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30089,
 		page_core = "",
 		config_data = {
@@ -66854,8 +66854,8 @@ end)()
 	}
 	pg.base.activity_template[30090] = {
 		mark = 20190314,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -66877,14 +66877,14 @@ end)()
 	}
 	pg.base.activity_template[30091] = {
 		mark = 20190314,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30091,
 		page_core = "",
 		config_data = {
@@ -66898,14 +66898,14 @@ end)()
 	}
 	pg.base.activity_template[30092] = {
 		mark = 20190314,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30092,
 		page_core = "",
 		config_data = {
@@ -66922,8 +66922,8 @@ end)()
 	}
 	pg.base.activity_template[30093] = {
 		mark = 20190314,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 3,
@@ -66938,14 +66938,14 @@ end)()
 	}
 	pg.base.activity_template[30094] = {
 		mark = 20190314,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 42,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30094,
 		page_core = "",
 		config_data = {
@@ -67062,8 +67062,8 @@ end)()
 	}
 	pg.base.activity_template[30095] = {
 		mark = 20190321,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 2,
@@ -67117,22 +67117,22 @@ end)()
 			{
 				param = 30095,
 				configId = 101061,
-				id = 10000010106,
-				type = 3,
 				groupId = 10106,
+				type = 3,
+				id = 10000010106,
 				skin_id = 101061
 			}
 		}
 	}
 	pg.base.activity_template[30096] = {
 		mark = 20190321,
-		title_res_tag = "",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30096,
 		page_core = "",
 		config_data = {
@@ -67157,14 +67157,14 @@ end)()
 	}
 	pg.base.activity_template[30097] = {
 		mark = 20190321,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30097,
 		page_core = "",
 		config_data = {
@@ -67187,8 +67187,8 @@ end)()
 	}
 	pg.base.activity_template[30098] = {
 		mark = 20190321,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -67222,8 +67222,8 @@ end)()
 	}
 	pg.base.activity_template[30099] = {
 		mark = 20190321,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 103,
@@ -67236,14 +67236,14 @@ end)()
 	}
 	pg.base.activity_template[30100] = {
 		mark = 20190321,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30100,
 		page_core = "",
 		config_data = {
@@ -67257,12 +67257,12 @@ end)()
 	}
 	pg.base.activity_template[30101] = {
 		mark = 20190321,
-		title_res_tag = "",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 30101,
 		page_core = "",
 		config_data = {
@@ -67308,22 +67308,22 @@ end)()
 	}
 	pg.base.activity_template[30102] = {
 		mark = 20190321,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30102,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30103] = {
 		mark = 20190328,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -67371,14 +67371,14 @@ end)()
 	}
 	pg.base.activity_template[30104] = {
 		mark = 20190328,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30104,
 		page_core = "",
 		config_data = {
@@ -67414,14 +67414,14 @@ end)()
 	}
 	pg.base.activity_template[30105] = {
 		mark = 20180920,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 44,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30105,
 		page_core = "",
 		config_data = {
@@ -67515,8 +67515,8 @@ end)()
 	}
 	pg.base.activity_template[30106] = {
 		mark = 20190411,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 108,
@@ -67529,14 +67529,14 @@ end)()
 	}
 	pg.base.activity_template[30107] = {
 		mark = 20190411,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30107,
 		page_core = "",
 		config_data = {
@@ -67559,8 +67559,8 @@ end)()
 	}
 	pg.base.activity_template[30108] = {
 		mark = 20190411,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -67598,14 +67598,14 @@ end)()
 	}
 	pg.base.activity_template[30109] = {
 		mark = 20190411,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30109,
 		page_core = "",
 		config_data = {
@@ -67621,14 +67621,14 @@ end)()
 	}
 	pg.base.activity_template[30110] = {
 		mark = 20190411,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30110,
 		page_core = "",
 		config_data = {
@@ -67641,8 +67641,8 @@ end)()
 	}
 	pg.base.activity_template[30111] = {
 		mark = 20190411,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -67698,28 +67698,28 @@ end)()
 	}
 	pg.base.activity_template[30112] = {
 		mark = 20190411,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30112,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30113] = {
 		mark = 20190411,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30113,
 		page_core = "",
 		config_data = {
@@ -67733,8 +67733,8 @@ end)()
 	}
 	pg.base.activity_template[30114] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 2,
@@ -67788,17 +67788,17 @@ end)()
 			{
 				param = 30114,
 				configId = 401231,
-				id = 10000040123,
-				type = 3,
 				groupId = 40123,
+				type = 3,
+				id = 10000040123,
 				skin_id = 401231
 			}
 		}
 	}
 	pg.base.activity_template[30115] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -67840,8 +67840,8 @@ end)()
 	}
 	pg.base.activity_template[30116] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 112,
@@ -67854,7 +67854,6 @@ end)()
 	}
 	pg.base.activity_template[30117] = {
 		mark = 20241010,
-		title_res_tag = "",
 		page_info = "",
 		type = 0,
 		login_pop = 0,
@@ -67862,6 +67861,7 @@ end)()
 		is_show = 0,
 		config_data = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30117,
 		page_core = "",
 		time = {
@@ -67894,8 +67894,8 @@ end)()
 	}
 	pg.base.activity_template[30118] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -67919,14 +67919,14 @@ end)()
 	}
 	pg.base.activity_template[30119] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30119,
 		page_core = "",
 		config_data = {
@@ -67940,8 +67940,8 @@ end)()
 	}
 	pg.base.activity_template[30120] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 123,
@@ -67954,14 +67954,14 @@ end)()
 	}
 	pg.base.activity_template[30121] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30121,
 		page_core = "",
 		config_data = {
@@ -67973,22 +67973,22 @@ end)()
 	}
 	pg.base.activity_template[30122] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30122,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30122,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30123] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -68032,8 +68032,8 @@ end)()
 	}
 	pg.base.activity_template[30124] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 8,
@@ -68064,14 +68064,14 @@ end)()
 	}
 	pg.base.activity_template[30125] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 53,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30125,
 		page_core = "",
 		config_data = {
@@ -68084,8 +68084,8 @@ end)()
 	}
 	pg.base.activity_template[30126] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
@@ -68153,8 +68153,8 @@ end)()
 ;(function()
 	pg.base.activity_template[30127] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 21,
 		login_pop = 0,
 		config_id = 90799,
@@ -68199,14 +68199,14 @@ end)()
 	}
 	pg.base.activity_template[30128] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30128,
 		page_core = "",
 		config_data = {
@@ -68228,8 +68228,8 @@ end)()
 	}
 	pg.base.activity_template[30129] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -68245,36 +68245,36 @@ end)()
 	}
 	pg.base.activity_template[30130] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30130,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30131] = {
 		mark = 20190426,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 23,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30131,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30133] = {
 		mark = 20190520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 43,
 		login_pop = 0,
 		config_id = 0,
@@ -68306,14 +68306,14 @@ end)()
 	}
 	pg.base.activity_template[30134] = {
 		mark = 20190520,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30134,
 		page_core = "",
 		config_data = {
@@ -68330,8 +68330,8 @@ end)()
 	}
 	pg.base.activity_template[30135] = {
 		mark = 20190523,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 2,
@@ -68385,23 +68385,23 @@ end)()
 			{
 				param = 30114,
 				configId = 401231,
-				id = 10000040123,
-				type = 3,
 				groupId = 40123,
+				type = 3,
+				id = 10000040123,
 				skin_id = 401231
 			}
 		}
 	}
 	pg.base.activity_template[30136] = {
 		mark = 20190523,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30136,
 		page_core = "",
 		config_data = {
@@ -68415,14 +68415,14 @@ end)()
 	}
 	pg.base.activity_template[30137] = {
 		mark = 20190523,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30137,
 		page_core = "",
 		config_data = {
@@ -68438,14 +68438,14 @@ end)()
 	}
 	pg.base.activity_template[30138] = {
 		mark = 20190523,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30138,
 		page_core = "",
 		config_data = {
@@ -68470,12 +68470,12 @@ end)()
 	}
 	pg.base.activity_template[30139] = {
 		mark = 20190523,
-		title_res_tag = "u73",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 4,
+		title_res_tag = "u73",
 		id = 30139,
 		page_core = "",
 		config_data = {
@@ -68546,8 +68546,8 @@ end)()
 	}
 	pg.base.activity_template[30140] = {
 		mark = 20190523,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -68585,14 +68585,14 @@ end)()
 	}
 	pg.base.activity_template[30141] = {
 		mark = 20190523,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30141,
 		page_core = "",
 		config_data = {
@@ -68606,8 +68606,8 @@ end)()
 	}
 	pg.base.activity_template[30142] = {
 		mark = 20190523,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 126,
@@ -68620,13 +68620,13 @@ end)()
 	}
 	pg.base.activity_template[30143] = {
 		mark = 20190523,
-		title_res_tag = "leijipt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30143,
 		is_show = 6,
 		config_client = "",
+		title_res_tag = "leijipt",
 		id = 30143,
 		page_core = "",
 		config_data = {},
@@ -68637,28 +68637,28 @@ end)()
 	}
 	pg.base.activity_template[30144] = {
 		mark = 20190523,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30144,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30145] = {
 		mark = 20190523,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 55,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30145,
 		page_core = "",
 		config_data = {
@@ -68669,12 +68669,12 @@ end)()
 	}
 	pg.base.activity_template[30146] = {
 		mark = 20190523,
-		title_res_tag = "bsm",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 7,
+		title_res_tag = "bsm",
 		id = 30146,
 		page_core = "",
 		config_data = {
@@ -68745,12 +68745,12 @@ end)()
 	}
 	pg.base.activity_template[30147] = {
 		mark = 20190530,
-		title_res_tag = "login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 9,
 		is_show = 1,
+		title_res_tag = "login",
 		id = 30147,
 		page_core = "",
 		config_data = {},
@@ -68786,22 +68786,22 @@ end)()
 	}
 	pg.base.activity_template[30148] = {
 		mark = 20190530,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30148,
 		is_show = 5,
-		title_res_tag = "shengdiyage",
 		config_client = "",
+		title_res_tag = "shengdiyage",
 		id = 30148,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30149] = {
 		mark = 20190530,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -68821,13 +68821,13 @@ end)()
 	}
 	pg.base.activity_template[30150] = {
 		mark = 20190530,
-		title_res_tag = "",
 		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30150",
+		title_res_tag = "",
 		id = 30150,
 		page_core = "",
 		page_info = {
@@ -68841,8 +68841,8 @@ end)()
 	}
 	pg.base.activity_template[30151] = {
 		mark = 20190530,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 127,
@@ -68855,14 +68855,14 @@ end)()
 	}
 	pg.base.activity_template[30152] = {
 		mark = 20190620,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30152,
 		page_core = "",
 		config_data = {
@@ -68873,14 +68873,14 @@ end)()
 	}
 	pg.base.activity_template[30153] = {
 		mark = 20190620,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30153,
 		page_core = "",
 		config_data = {
@@ -68894,14 +68894,14 @@ end)()
 	}
 	pg.base.activity_template[30154] = {
 		mark = 20190620,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30154,
 		page_core = "",
 		config_data = {
@@ -68921,8 +68921,8 @@ end)()
 	}
 	pg.base.activity_template[30155] = {
 		mark = 20190620,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -68938,8 +68938,8 @@ end)()
 	}
 	pg.base.activity_template[30156] = {
 		mark = 20190627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -68964,8 +68964,8 @@ end)()
 	}
 	pg.base.activity_template[30157] = {
 		mark = 20190627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -68991,14 +68991,14 @@ end)()
 	}
 	pg.base.activity_template[30158] = {
 		mark = 20190627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30158,
 		page_core = "",
 		config_data = {
@@ -69012,8 +69012,8 @@ end)()
 	}
 	pg.base.activity_template[30159] = {
 		mark = 20190627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 111,
@@ -69026,22 +69026,22 @@ end)()
 	}
 	pg.base.activity_template[30160] = {
 		mark = 20190627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30160,
 		is_show = 0,
-		title_res_tag = "france_re_pt",
 		config_client = "",
+		title_res_tag = "france_re_pt",
 		id = 30160,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30161] = {
 		mark = 20190627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -69083,28 +69083,28 @@ end)()
 	}
 	pg.base.activity_template[30162] = {
 		mark = 20190627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30162,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30163] = {
 		mark = 20190627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30163,
 		page_core = "",
 		config_data = {
@@ -69128,26 +69128,26 @@ end)()
 	}
 	pg.base.activity_template[30164] = {
 		mark = 20190627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30164,
 		is_show = 0,
-		title_res_tag = "france_re_oil",
 		config_client = "",
+		title_res_tag = "france_re_oil",
 		id = 30164,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30165] = {
 		mark = 20190627,
-		title_res_tag = "javelin_comic",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
+		title_res_tag = "javelin_comic",
 		id = 30165,
 		page_core = "",
 		config_data = {
@@ -69218,14 +69218,14 @@ end)()
 	}
 	pg.base.activity_template[30166] = {
 		mark = 20190627,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 21,
 		login_pop = 0,
 		config_id = 91334,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30166,
 		page_core = "",
 		config_data = {
@@ -69242,26 +69242,26 @@ end)()
 	}
 	pg.base.activity_template[30167] = {
 		mark = 20190711,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30167,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30168] = {
 		mark = 20190718,
-		title_res_tag = "i56",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
+		title_res_tag = "i56",
 		id = 30168,
 		page_core = "",
 		config_data = {
@@ -69320,13 +69320,13 @@ end)()
 	}
 	pg.base.activity_template[30169] = {
 		mark = 20190724,
-		title_res_tag = "Midsummer",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 1,
 		config_client = "",
+		title_res_tag = "Midsummer",
 		id = 30169,
 		page_core = "",
 		config_data = {
@@ -69356,8 +69356,8 @@ end)()
 	}
 	pg.base.activity_template[30170] = {
 		mark = 20190724,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -69373,13 +69373,13 @@ end)()
 	}
 	pg.base.activity_template[30171] = {
 		mark = 20190724,
-		title_res_tag = "us_skirmish",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 2,
 		config_client = "",
+		title_res_tag = "us_skirmish",
 		id = 30171,
 		page_core = "",
 		config_data = {
@@ -69413,14 +69413,14 @@ end)()
 	}
 	pg.base.activity_template[30172] = {
 		mark = 20190731,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30172,
 		page_core = "",
 		config_data = {
@@ -69438,14 +69438,14 @@ end)()
 	}
 	pg.base.activity_template[30173] = {
 		mark = 20190731,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30173,
 		page_core = "",
 		config_data = {
@@ -69465,14 +69465,14 @@ end)()
 	}
 	pg.base.activity_template[30174] = {
 		mark = 20190731,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30174,
 		page_core = "",
 		config_data = {
@@ -69497,14 +69497,14 @@ end)()
 	}
 	pg.base.activity_template[30175] = {
 		mark = 20190731,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30175,
 		page_core = "",
 		config_data = {
@@ -69518,8 +69518,8 @@ end)()
 	}
 	pg.base.activity_template[30176] = {
 		mark = 20190731,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 131,
@@ -69532,13 +69532,13 @@ end)()
 	}
 	pg.base.activity_template[30177] = {
 		mark = 20190731,
-		title_res_tag = "newmeixi_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30177,
 		is_show = 8,
 		config_client = "",
+		title_res_tag = "newmeixi_pt",
 		id = 30177,
 		page_core = "",
 		config_data = {},
@@ -69549,8 +69549,8 @@ end)()
 	}
 	pg.base.activity_template[30178] = {
 		mark = 20190731,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -69589,12 +69589,12 @@ end)()
 	}
 	pg.base.activity_template[30179] = {
 		mark = 20190731,
-		title_res_tag = "newmeixi_pt",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 9,
+		title_res_tag = "newmeixi_pt",
 		id = 30179,
 		page_core = "",
 		config_data = {
@@ -69617,13 +69617,13 @@ end)()
 	}
 	pg.base.activity_template[30180] = {
 		mark = 20190731,
-		title_res_tag = "newmeixi_oil",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30180,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "newmeixi_oil",
 		id = 30180,
 		page_core = "",
 		config_data = {},
@@ -69634,28 +69634,28 @@ end)()
 	}
 	pg.base.activity_template[30181] = {
 		mark = 20190731,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30181,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30182] = {
 		mark = 20190807,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30182,
 		page_core = "",
 		config_data = {
@@ -69664,14 +69664,14 @@ end)()
 	}
 	pg.base.activity_template[30183] = {
 		mark = 20190807,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 24,
 		login_pop = 0,
 		config_id = 30184,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30183,
 		page_core = "",
 		config_data = {
@@ -69680,14 +69680,14 @@ end)()
 	}
 	pg.base.activity_template[30184] = {
 		mark = 20190807,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 37,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30184,
 		page_core = "",
 		config_data = {
@@ -69696,12 +69696,12 @@ end)()
 	}
 	pg.base.activity_template[30185] = {
 		mark = 20190807,
-		title_res_tag = "xixuegui",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 6,
+		title_res_tag = "xixuegui",
 		id = 30185,
 		page_core = "",
 		config_data = {
@@ -69755,12 +69755,12 @@ end)()
 	}
 	pg.base.activity_template[30186] = {
 		mark = 20190807,
-		title_res_tag = "qixihaibao_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30186,
 		is_show = 7,
+		title_res_tag = "qixihaibao_pt",
 		id = 30186,
 		page_core = "",
 		config_data = {},
@@ -69796,28 +69796,28 @@ end)()
 	}
 	pg.base.activity_template[30187] = {
 		mark = 20190807,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30187,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30188] = {
 		mark = 20190815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30188,
 		page_core = "",
 		config_data = {
@@ -69881,28 +69881,28 @@ end)()
 	}
 	pg.base.activity_template[30189] = {
 		mark = 20190815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 38,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30189,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30190] = {
 		mark = 20190815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 43,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30190,
 		page_core = "",
 		config_data = {
@@ -69942,14 +69942,14 @@ end)()
 	}
 	pg.base.activity_template[30191] = {
 		mark = 20190815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30191,
 		page_core = "",
 		config_data = {
@@ -69975,12 +69975,12 @@ end)()
 	}
 	pg.base.activity_template[30192] = {
 		mark = 20190815,
-		title_res_tag = "",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 5,
 		is_show = 10,
+		title_res_tag = "",
 		id = 30192,
 		page_core = "",
 		config_data = {},
@@ -70013,22 +70013,22 @@ end)()
 	}
 	pg.base.activity_template[30193] = {
 		mark = 20190815,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 11,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30193,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30194] = {
 		mark = 20190822,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 1,
@@ -70058,14 +70058,14 @@ end)()
 	}
 	pg.base.activity_template[30195] = {
 		mark = 20190822,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30195,
 		page_core = "",
 		config_data = {
@@ -70077,8 +70077,8 @@ end)()
 	}
 	pg.base.activity_template[30196] = {
 		mark = 20190829,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -70094,13 +70094,13 @@ end)()
 	}
 	pg.base.activity_template[30197] = {
 		mark = 20190829,
-		title_res_tag = "py",
 		time = "stop",
 		type = 13,
 		login_pop = 1,
 		config_id = 0,
 		is_show = 13,
 		config_client = "https://en.wikipedia.org/wiki/Shadow_play",
+		title_res_tag = "py",
 		id = 30197,
 		page_core = "",
 		config_data = {
@@ -70113,8 +70113,8 @@ end)()
 	}
 	pg.base.activity_template[30198] = {
 		mark = 20190829,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 45,
 		login_pop = 0,
 		config_id = 0,
@@ -70167,12 +70167,12 @@ end)()
 	}
 	pg.base.activity_template[30199] = {
 		mark = 20190829,
-		title_res_tag = "sclf",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 11,
+		title_res_tag = "sclf",
 		id = 30199,
 		page_core = "",
 		config_data = {
@@ -70235,13 +70235,13 @@ end)()
 	}
 	pg.base.activity_template[30200] = {
 		mark = 20190905,
-		title_res_tag = "sitanli",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 16,
 		config_client = "",
+		title_res_tag = "sitanli",
 		id = 30200,
 		page_core = "",
 		config_data = {},
@@ -70252,8 +70252,8 @@ end)()
 	}
 	pg.base.activity_template[30201] = {
 		mark = 20190905,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 1,
@@ -70266,13 +70266,13 @@ end)()
 	}
 	pg.base.activity_template[30202] = {
 		mark = 20190905,
-		title_res_tag = "xunliandianshu",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30202,
 		is_show = 15,
 		config_client = "",
+		title_res_tag = "xunliandianshu",
 		id = 30202,
 		page_core = "",
 		config_data = {},
@@ -70283,14 +70283,14 @@ end)()
 	}
 	pg.base.activity_template[30203] = {
 		mark = 20190911,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30203,
 		page_core = "",
 		config_data = {
@@ -70308,14 +70308,14 @@ end)()
 	}
 	pg.base.activity_template[30204] = {
 		mark = 20190911,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30204,
 		page_core = "",
 		config_data = {
@@ -70331,14 +70331,14 @@ end)()
 	}
 	pg.base.activity_template[30205] = {
 		mark = 20190911,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30205,
 		page_core = "",
 		config_data = {
@@ -70363,14 +70363,14 @@ end)()
 	}
 	pg.base.activity_template[30206] = {
 		mark = 20190911,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30206,
 		page_core = "",
 		config_data = {
@@ -70384,8 +70384,8 @@ end)()
 	}
 	pg.base.activity_template[30207] = {
 		mark = 20190911,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 133,
@@ -70398,14 +70398,14 @@ end)()
 	}
 	pg.base.activity_template[30208] = {
 		mark = 20190911,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30208,
 		page_core = "",
 		config_data = {
@@ -70424,13 +70424,13 @@ end)()
 	}
 	pg.base.activity_template[30209] = {
 		mark = 20190911,
-		title_res_tag = "story_award",
 		time = "always",
 		type = 59,
 		login_pop = 0,
 		config_id = 30209,
 		is_show = 1,
 		config_client = "",
+		title_res_tag = "story_award",
 		id = 30209,
 		page_core = "",
 		config_data = {},
@@ -70441,22 +70441,22 @@ end)()
 	}
 	pg.base.activity_template[30210] = {
 		mark = 20190911,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 56,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 16,
-		title_res_tag = "huiliu",
 		config_client = "",
+		title_res_tag = "huiliu",
 		id = 30210,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30213] = {
 		mark = 20190911,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -70501,13 +70501,13 @@ end)()
 	}
 	pg.base.activity_template[30214] = {
 		mark = 20190911,
-		title_res_tag = "yidali_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30214,
 		is_show = 17,
 		config_client = "",
+		title_res_tag = "yidali_pt",
 		id = 30214,
 		page_core = "",
 		config_data = {},
@@ -70518,12 +70518,12 @@ end)()
 	}
 	pg.base.activity_template[30215] = {
 		mark = 20190911,
-		title_res_tag = "yidali",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 18,
+		title_res_tag = "yidali",
 		id = 30215,
 		page_core = "",
 		config_data = {
@@ -70545,13 +70545,13 @@ end)()
 	}
 	pg.base.activity_template[30216] = {
 		mark = 20190911,
-		title_res_tag = "",
 		time = "stop",
 		type = 33,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 16,
 		config_client = "",
+		title_res_tag = "",
 		id = 30216,
 		page_core = "",
 		config_data = {
@@ -70580,28 +70580,28 @@ end)()
 	}
 	pg.base.activity_template[30217] = {
 		mark = 20190911,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30217,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30218] = {
 		mark = 20190911,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30218,
 		page_core = "",
 		config_data = {
@@ -70613,12 +70613,12 @@ end)()
 	}
 	pg.base.activity_template[30219] = {
 		mark = 20190919,
-		title_res_tag = "dachaolifu",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 19,
+		title_res_tag = "dachaolifu",
 		id = 30219,
 		page_core = "",
 		config_data = {
@@ -70677,13 +70677,13 @@ end)()
 	}
 	pg.base.activity_template[30220] = {
 		mark = 20190919,
-		title_res_tag = "erzhounianhuizong",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 20,
 		config_client = "",
+		title_res_tag = "erzhounianhuizong",
 		id = 30220,
 		page_core = "",
 		config_data = {},
@@ -70694,14 +70694,14 @@ end)()
 	}
 	pg.base.activity_template[30221] = {
 		mark = 20190926,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 55,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30221,
 		page_core = "",
 		config_data = {
@@ -70712,8 +70712,8 @@ end)()
 	}
 	pg.base.activity_template[30222] = {
 		mark = 20190926,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 52,
 		login_pop = 0,
 		config_id = 2,
@@ -70749,8 +70749,8 @@ end)()
 	}
 	pg.base.activity_template[30223] = {
 		mark = 20190926,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 46,
 		login_pop = 0,
 		config_id = 2002,
@@ -70763,22 +70763,22 @@ end)()
 	}
 	pg.base.activity_template[30224] = {
 		mark = 20190926,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30224,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30224,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30225] = {
 		mark = 20190926,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 43,
 		login_pop = 0,
 		config_id = 0,
@@ -70826,14 +70826,14 @@ end)()
 	}
 	pg.base.activity_template[30226] = {
 		mark = 20190926,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30226,
 		page_core = "",
 		config_data = {
@@ -70859,14 +70859,14 @@ end)()
 	}
 	pg.base.activity_template[30227] = {
 		mark = 20190926,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30227,
 		page_core = "",
 		config_data = {
@@ -70879,13 +70879,13 @@ end)()
 	}
 	pg.base.activity_template[30228] = {
 		mark = 20190926,
-		title_res_tag = "yamaijia",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 21,
 		config_client = "",
+		title_res_tag = "yamaijia",
 		id = 30228,
 		page_core = "",
 		config_data = {
@@ -70918,14 +70918,14 @@ end)()
 	}
 	pg.base.activity_template[30230] = {
 		mark = 20191010,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30230,
 		page_core = "",
 		config_data = {
@@ -70938,14 +70938,14 @@ end)()
 ;(function()
 	pg.base.activity_template[30231] = {
 		mark = 20191010,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30231,
 		page_core = "",
 		config_data = {
@@ -70959,13 +70959,13 @@ end)()
 	}
 	pg.base.activity_template[30232] = {
 		mark = 20191010,
-		title_res_tag = "",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 22,
 		config_client = "",
+		title_res_tag = "",
 		id = 30232,
 		page_core = "",
 		config_data = {
@@ -70981,8 +70981,8 @@ end)()
 	}
 	pg.base.activity_template[30233] = {
 		mark = 20191010,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -70998,14 +70998,14 @@ end)()
 	}
 	pg.base.activity_template[30234] = {
 		mark = 20191010,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30234,
 		page_core = "",
 		config_data = {
@@ -71014,14 +71014,14 @@ end)()
 	}
 	pg.base.activity_template[30235] = {
 		mark = 20191010,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 24,
 		login_pop = 0,
 		config_id = 30236,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30235,
 		page_core = "",
 		config_data = {
@@ -71030,14 +71030,14 @@ end)()
 	}
 	pg.base.activity_template[30236] = {
 		mark = 20191010,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 37,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30236,
 		page_core = "",
 		config_data = {
@@ -71046,26 +71046,26 @@ end)()
 	}
 	pg.base.activity_template[30237] = {
 		mark = 20191017,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30237,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30238] = {
 		mark = 20191017,
-		title_res_tag = "",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 27,
+		title_res_tag = "",
 		id = 30238,
 		page_core = "",
 		config_data = {
@@ -71088,14 +71088,14 @@ end)()
 	}
 	pg.base.activity_template[30239] = {
 		mark = 20191017,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30239,
 		page_core = "",
 		config_data = {
@@ -71138,26 +71138,26 @@ end)()
 	}
 	pg.base.activity_template[30240] = {
 		mark = 20191017,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 41,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30240,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30241] = {
 		mark = 20191017,
-		title_res_tag = "",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 26,
+		title_res_tag = "",
 		id = 30241,
 		page_core = "",
 		config_data = {
@@ -71210,13 +71210,13 @@ end)()
 	}
 	pg.base.activity_template[30242] = {
 		mark = 20191017,
-		title_res_tag = "chuixue_wuzi",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30242,
 		is_show = 25,
 		config_client = "",
+		title_res_tag = "chuixue_wuzi",
 		id = 30242,
 		page_core = "",
 		config_data = {},
@@ -71227,13 +71227,13 @@ end)()
 	}
 	pg.base.activity_template[30243] = {
 		mark = 20191017,
-		title_res_tag = "shancheng_oil",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30243,
 		is_show = 24,
 		config_client = "",
+		title_res_tag = "shancheng_oil",
 		id = 30243,
 		page_core = "",
 		config_data = {},
@@ -71244,13 +71244,13 @@ end)()
 	}
 	pg.base.activity_template[30244] = {
 		mark = 20191017,
-		title_res_tag = "atrejiaju",
 		time = "stop",
 		type = 3,
 		login_pop = 3,
 		config_id = 12,
 		is_show = 23,
 		config_client = "",
+		title_res_tag = "atrejiaju",
 		id = 30244,
 		page_core = "",
 		config_data = {},
@@ -71261,12 +71261,12 @@ end)()
 	}
 	pg.base.activity_template[30245] = {
 		mark = 20191023,
-		title_res_tag = "beiliwanshengjie",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 28,
+		title_res_tag = "beiliwanshengjie",
 		id = 30245,
 		page_core = "",
 		config_data = {
@@ -71331,14 +71331,14 @@ end)()
 	}
 	pg.base.activity_template[30246] = {
 		mark = 20191023,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30246,
 		page_core = "",
 		config_data = {
@@ -71349,14 +71349,14 @@ end)()
 	}
 	pg.base.activity_template[30247] = {
 		mark = 20191023,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30247,
 		page_core = "",
 		config_data = {
@@ -71370,13 +71370,13 @@ end)()
 	}
 	pg.base.activity_template[30248] = {
 		mark = 20191023,
-		title_res_tag = "activity2_text",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 29,
 		config_client = "",
+		title_res_tag = "activity2_text",
 		id = 30248,
 		page_core = "",
 		config_data = {
@@ -71392,8 +71392,8 @@ end)()
 	}
 	pg.base.activity_template[30249] = {
 		mark = 20191023,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -71417,8 +71417,8 @@ end)()
 	}
 	pg.base.activity_template[30250] = {
 		mark = 20191023,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -71442,14 +71442,14 @@ end)()
 	}
 	pg.base.activity_template[30251] = {
 		mark = 20191031,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30251,
 		page_core = "",
 		config_data = {
@@ -71476,8 +71476,8 @@ end)()
 	}
 	pg.base.activity_template[30252] = {
 		mark = 20191031,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -71518,12 +71518,12 @@ end)()
 	}
 	pg.base.activity_template[30253] = {
 		mark = 20191031,
-		title_res_tag = "summer_remake",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 32,
+		title_res_tag = "summer_remake",
 		id = 30253,
 		page_core = "",
 		config_data = {
@@ -71558,13 +71558,13 @@ end)()
 	}
 	pg.base.activity_template[30254] = {
 		mark = 20191031,
-		title_res_tag = "summer_remake",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30254,
 		is_show = 31,
 		config_client = "",
+		title_res_tag = "summer_remake",
 		id = 30254,
 		page_core = "",
 		config_data = {},
@@ -71575,8 +71575,8 @@ end)()
 	}
 	pg.base.activity_template[30255] = {
 		mark = 20191031,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 950,
@@ -71589,28 +71589,28 @@ end)()
 	}
 	pg.base.activity_template[30256] = {
 		mark = 20191031,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30256,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30257] = {
 		mark = 20191031,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30257,
 		page_core = "",
 		config_data = {
@@ -71624,13 +71624,13 @@ end)()
 	}
 	pg.base.activity_template[30258] = {
 		mark = 20191031,
-		title_res_tag = "donghuadenglu",
 		time = "stop",
 		type = 3,
 		login_pop = 3,
 		config_id = 13,
 		is_show = 30,
 		config_client = "",
+		title_res_tag = "donghuadenglu",
 		id = 30258,
 		page_core = "",
 		config_data = {},
@@ -71641,13 +71641,13 @@ end)()
 	}
 	pg.base.activity_template[30259] = {
 		mark = 20191211,
-		title_res_tag = "tebiexunlian",
 		time = "stop",
 		type = 50,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 38,
 		config_data = "",
+		title_res_tag = "tebiexunlian",
 		id = 30259,
 		page_core = "",
 		page_info = {
@@ -71669,12 +71669,12 @@ end)()
 	}
 	pg.base.activity_template[30264] = {
 		mark = 20191128,
-		title_res_tag = "mengfeisipifu",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30264,
 		is_show = 37,
+		title_res_tag = "mengfeisipifu",
 		id = 30264,
 		page_core = "",
 		config_data = {},
@@ -71706,13 +71706,13 @@ end)()
 	}
 	pg.base.activity_template[30265] = {
 		mark = 20191114,
-		title_res_tag = "pocky_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 14,
 		is_show = 34,
 		config_client = "",
+		title_res_tag = "pocky_login",
 		id = 30265,
 		page_core = "",
 		config_data = {},
@@ -71723,8 +71723,8 @@ end)()
 	}
 	pg.base.activity_template[30266] = {
 		mark = 20191114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -71748,26 +71748,26 @@ end)()
 	}
 	pg.base.activity_template[30267] = {
 		mark = 20191114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30267,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30267,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30268] = {
 		mark = 20191114,
-		title_res_tag = "beierfasite_login",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 35,
+		title_res_tag = "beierfasite_login",
 		id = 30268,
 		page_core = "",
 		config_data = {
@@ -71828,14 +71828,14 @@ end)()
 	}
 	pg.base.activity_template[30269] = {
 		mark = 20191114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30269,
 		page_core = "",
 		config_data = {
@@ -71885,14 +71885,14 @@ end)()
 	}
 	pg.base.activity_template[30270] = {
 		mark = 20191114,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30270,
 		page_core = "",
 		config_data = {
@@ -71903,14 +71903,14 @@ end)()
 	}
 	pg.base.activity_template[30271] = {
 		mark = 20191121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30271,
 		page_core = "",
 		config_data = {
@@ -71934,14 +71934,14 @@ end)()
 	}
 	pg.base.activity_template[30272] = {
 		mark = 20191121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30272,
 		page_core = "",
 		config_data = {
@@ -71955,8 +71955,8 @@ end)()
 	}
 	pg.base.activity_template[30273] = {
 		mark = 20191121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 138,
@@ -71969,13 +71969,13 @@ end)()
 	}
 	pg.base.activity_template[30274] = {
 		mark = 20191121,
-		title_res_tag = "hololive_llk",
 		time = "stop",
 		type = 61,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 40,
 		config_client = "",
+		title_res_tag = "hololive_llk",
 		id = 30274,
 		page_core = "",
 		config_data = {},
@@ -71986,12 +71986,12 @@ end)()
 	}
 	pg.base.activity_template[30275] = {
 		mark = 20191121,
-		title_res_tag = "hololive_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30275,
 		is_show = 38,
+		title_res_tag = "hololive_pt",
 		id = 30275,
 		page_core = "",
 		config_data = {},
@@ -72005,22 +72005,22 @@ end)()
 	}
 	pg.base.activity_template[30276] = {
 		mark = 20191121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "hololive_llk",
 		config_client = "",
+		title_res_tag = "hololive_llk",
 		id = 30276,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30277] = {
 		mark = 20191121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 21,
 		login_pop = 0,
 		config_id = 92132,
@@ -72045,14 +72045,14 @@ end)()
 	}
 	pg.base.activity_template[30278] = {
 		mark = 20191121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30278,
 		page_core = "",
 		config_data = {
@@ -72069,8 +72069,8 @@ end)()
 	}
 	pg.base.activity_template[30279] = {
 		mark = 20191121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -72124,14 +72124,14 @@ end)()
 	}
 	pg.base.activity_template[30280] = {
 		mark = 20191121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30280,
 		page_core = "",
 		config_data = {
@@ -72143,8 +72143,8 @@ end)()
 	}
 	pg.base.activity_template[30281] = {
 		mark = 20191121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -72164,12 +72164,12 @@ end)()
 	}
 	pg.base.activity_template[30282] = {
 		mark = 20191121,
-		title_res_tag = "dashenling_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30282,
 		is_show = 39,
+		title_res_tag = "dashenling_pt",
 		id = 30282,
 		page_core = "",
 		config_data = {},
@@ -72197,8 +72197,8 @@ end)()
 	}
 	pg.base.activity_template[30283] = {
 		mark = 20191121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
@@ -72213,13 +72213,13 @@ end)()
 	}
 	pg.base.activity_template[30284] = {
 		mark = 20191121,
-		title_res_tag = "zhuyemian",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 41,
 		config_client = "",
+		title_res_tag = "zhuyemian",
 		id = 30284,
 		page_core = "",
 		config_data = {
@@ -72244,12 +72244,12 @@ end)()
 	}
 	pg.base.activity_template[30285] = {
 		mark = 20191211,
-		title_res_tag = "dachaosd_fk",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 42,
+		title_res_tag = "dachaosd_fk",
 		id = 30285,
 		page_core = "",
 		config_data = {
@@ -72314,13 +72314,13 @@ end)()
 	}
 	pg.base.activity_template[30286] = {
 		mark = 20191219,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30286,
 		page_core = "",
 		config_data = {
@@ -72356,13 +72356,13 @@ end)()
 	}
 	pg.base.activity_template[30287] = {
 		mark = 20191219,
-		title_res_tag = "",
 		page_info = "",
 		type = 24,
 		login_pop = 0,
 		config_id = 30287,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30287,
 		page_core = "",
 		config_data = {
@@ -72404,13 +72404,13 @@ end)()
 	}
 	pg.base.activity_template[30288] = {
 		mark = 20191219,
-		title_res_tag = "",
 		page_info = "",
 		type = 37,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30288,
 		page_core = "",
 		config_data = {
@@ -72446,8 +72446,8 @@ end)()
 	}
 	pg.base.activity_template[30289] = {
 		mark = 20191219,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 2,
@@ -72460,13 +72460,13 @@ end)()
 	}
 	pg.base.activity_template[30290] = {
 		mark = 20191219,
-		title_res_tag = "xunliandianshu_r",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30290,
 		is_show = 44,
 		config_client = "",
+		title_res_tag = "xunliandianshu_r",
 		id = 30290,
 		page_core = "",
 		config_data = {},
@@ -72477,12 +72477,12 @@ end)()
 	}
 	pg.base.activity_template[30291] = {
 		mark = 20191219,
-		title_res_tag = "ruoyeshengdan",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 43,
+		title_res_tag = "ruoyeshengdan",
 		id = 30291,
 		page_core = "",
 		config_data = {
@@ -72543,13 +72543,13 @@ end)()
 	}
 	pg.base.activity_template[30292] = {
 		mark = 20191226,
-		title_res_tag = "xinrixizongye",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 49,
 		config_client = "",
+		title_res_tag = "xinrixizongye",
 		id = 30292,
 		page_core = "",
 		config_data = {
@@ -72567,14 +72567,14 @@ end)()
 	}
 	pg.base.activity_template[30293] = {
 		mark = 20191226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30293,
 		page_core = "",
 		config_data = {
@@ -72590,14 +72590,14 @@ end)()
 	}
 	pg.base.activity_template[30294] = {
 		mark = 20191226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30294,
 		page_core = "",
 		config_data = {
@@ -72622,14 +72622,14 @@ end)()
 	}
 	pg.base.activity_template[30295] = {
 		mark = 20191226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30295,
 		page_core = "",
 		config_data = {
@@ -72643,8 +72643,8 @@ end)()
 	}
 	pg.base.activity_template[30296] = {
 		mark = 20191226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 141,
@@ -72657,14 +72657,14 @@ end)()
 	}
 	pg.base.activity_template[30297] = {
 		mark = 20191226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30297,
 		page_core = "",
 		config_data = {
@@ -72682,13 +72682,13 @@ end)()
 	}
 	pg.base.activity_template[30298] = {
 		mark = 20191226,
-		title_res_tag = "donghuadenglu",
 		time = "stop",
 		type = 3,
 		login_pop = 3,
 		config_id = 15,
 		is_show = 45,
 		config_client = "",
+		title_res_tag = "donghuadenglu",
 		id = 30298,
 		page_core = "",
 		config_data = {},
@@ -72699,12 +72699,12 @@ end)()
 	}
 	pg.base.activity_template[30299] = {
 		mark = 20191226,
-		title_res_tag = "chouqian_xiaotianefk",
 		time = "stop",
 		type = 49,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 47,
+		title_res_tag = "chouqian_xiaotianefk",
 		id = 30299,
 		page_core = "",
 		config_data = {
@@ -72764,12 +72764,12 @@ end)()
 	}
 	pg.base.activity_template[30300] = {
 		mark = 20191226,
-		title_res_tag = "hsxuyuan",
 		time = "stop",
 		type = 63,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 46,
+		title_res_tag = "hsxuyuan",
 		id = 30300,
 		page_core = "",
 		config_data = {},
@@ -72801,8 +72801,8 @@ end)()
 	}
 	pg.base.activity_template[30301] = {
 		mark = 20191226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 4,
@@ -72829,13 +72829,13 @@ end)()
 	}
 	pg.base.activity_template[30302] = {
 		mark = 20191226,
-		title_res_tag = "xinrixi_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30302,
 		is_show = 48,
 		config_client = "",
+		title_res_tag = "xinrixi_pt",
 		id = 30302,
 		page_core = "",
 		config_data = {},
@@ -72846,8 +72846,8 @@ end)()
 	}
 	pg.base.activity_template[30303] = {
 		mark = 20191226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -72891,14 +72891,14 @@ end)()
 	}
 	pg.base.activity_template[30304] = {
 		mark = 20191226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30304,
 		page_core = "",
 		config_data = {
@@ -72910,21 +72910,20 @@ end)()
 	}
 	pg.base.activity_template[30305] = {
 		mark = 20191226,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30305,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30306] = {
 		mark = 20190121,
-		title_res_tag = "beatmonster",
 		time = "stop",
 		type = 32,
 		login_pop = 0,
@@ -72932,6 +72931,7 @@ end)()
 		is_show = 50,
 		config_data = "",
 		config_client = "",
+		title_res_tag = "beatmonster",
 		id = 30306,
 		page_core = "",
 		page_info = {
@@ -72941,8 +72941,8 @@ end)()
 	}
 	pg.base.activity_template[30307] = {
 		mark = 20190121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 43,
 		login_pop = 0,
 		config_id = 0,
@@ -72990,14 +72990,14 @@ end)()
 	}
 	pg.base.activity_template[30308] = {
 		mark = 20190121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30308,
 		page_core = "",
 		config_data = {
@@ -73023,13 +73023,13 @@ end)()
 	}
 	pg.base.activity_template[30309] = {
 		mark = 20190121,
-		title_res_tag = "monopoly",
 		time = "stop",
 		type = 51,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 49,
 		config_client = "",
+		title_res_tag = "monopoly",
 		id = 30309,
 		page_core = "",
 		config_data = {},
@@ -73040,13 +73040,13 @@ end)()
 	}
 	pg.base.activity_template[30310] = {
 		mark = 20190121,
-		title_res_tag = "ruoyeshengdan",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 51,
 		config_client = "",
+		title_res_tag = "ruoyeshengdan",
 		id = 30310,
 		page_core = "",
 		config_data = {
@@ -73086,8 +73086,8 @@ end)()
 	}
 	pg.base.activity_template[30311] = {
 		mark = 20190121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 52,
 		login_pop = 0,
 		config_id = 3,
@@ -73124,8 +73124,8 @@ end)()
 	}
 	pg.base.activity_template[30312] = {
 		mark = 20190121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 46,
 		login_pop = 0,
 		config_id = 2004,
@@ -73138,22 +73138,22 @@ end)()
 	}
 	pg.base.activity_template[30313] = {
 		mark = 20190121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30313,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30313,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30314] = {
 		mark = 20190121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 5,
@@ -73175,8 +73175,8 @@ end)()
 	}
 	pg.base.activity_template[30315] = {
 		mark = 20190121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 64,
 		login_pop = 0,
 		config_id = 1,
@@ -73208,14 +73208,14 @@ end)()
 	}
 	pg.base.activity_template[30316] = {
 		mark = 20190121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30316,
 		page_core = "",
 		config_data = {
@@ -73228,8 +73228,8 @@ end)()
 	}
 	pg.base.activity_template[30317] = {
 		mark = 20190121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -73256,14 +73256,14 @@ end)()
 	}
 	pg.base.activity_template[30318] = {
 		mark = 20190121,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30318,
 		page_core = "",
 		config_data = {
@@ -73294,13 +73294,13 @@ end)()
 	}
 	pg.base.activity_template[30319] = {
 		mark = 20200213,
-		title_res_tag = "chuanjudenglu",
 		time = "stop",
 		type = 3,
 		login_pop = 3,
 		config_id = 16,
 		is_show = 52,
 		config_client = "https://www.bilibili.com/video/av85908704",
+		title_res_tag = "chuanjudenglu",
 		id = 30319,
 		page_core = "",
 		config_data = {},
@@ -73311,28 +73311,28 @@ end)()
 	}
 	pg.base.activity_template[30320] = {
 		mark = 20200206,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 6,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30320,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30321] = {
 		mark = 20200214,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 29,
 		login_pop = 0,
 		config_id = 15,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30321,
 		page_core = "",
 		config_data = {
@@ -73341,13 +73341,13 @@ end)()
 	}
 	pg.base.activity_template[30322] = {
 		mark = 20200213,
-		title_res_tag = "valentine_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 17,
 		is_show = 53,
 		config_client = "",
+		title_res_tag = "valentine_login",
 		id = 30322,
 		page_core = "",
 		config_data = {},
@@ -73358,14 +73358,14 @@ end)()
 	}
 	pg.base.activity_template[30323] = {
 		mark = 20200213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30323,
 		page_core = "",
 		config_data = {
@@ -73380,14 +73380,14 @@ end)()
 	}
 	pg.base.activity_template[30324] = {
 		mark = 20200213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30324,
 		page_core = "",
 		config_data = {
@@ -73412,14 +73412,14 @@ end)()
 	}
 	pg.base.activity_template[30325] = {
 		mark = 20200213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30325,
 		page_core = "",
 		config_data = {
@@ -73431,13 +73431,13 @@ end)()
 	}
 	pg.base.activity_template[30326] = {
 		mark = 20200213,
-		title_res_tag = "ouxiangleiji_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30326,
 		is_show = 56,
 		config_client = "",
+		title_res_tag = "ouxiangleiji_pt",
 		id = 30326,
 		page_core = "",
 		config_data = {},
@@ -73448,8 +73448,8 @@ end)()
 	}
 	pg.base.activity_template[30327] = {
 		mark = 20200213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -73494,14 +73494,14 @@ end)()
 	}
 	pg.base.activity_template[30328] = {
 		mark = 20200213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30328,
 		page_core = "",
 		config_data = {
@@ -73515,8 +73515,8 @@ end)()
 	}
 	pg.base.activity_template[30329] = {
 		mark = 20200213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 137,
@@ -73529,8 +73529,8 @@ end)()
 	}
 	pg.base.activity_template[30330] = {
 		mark = 20200213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 21,
 		login_pop = 0,
 		config_id = 91946,
@@ -73577,13 +73577,13 @@ end)()
 	}
 	pg.base.activity_template[30331] = {
 		mark = 20200213,
-		title_res_tag = "jizoupolaris",
 		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 55,
 		config_data = "0",
+		title_res_tag = "jizoupolaris",
 		id = 30331,
 		page_core = "",
 		page_info = {
@@ -73614,14 +73614,14 @@ end)()
 	}
 	pg.base.activity_template[30332] = {
 		mark = 20200213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30332,
 		page_core = "",
 		config_data = {
@@ -73649,12 +73649,12 @@ end)()
 	}
 	pg.base.activity_template[30333] = {
 		mark = 20200213,
-		title_res_tag = "chuixueouxiang",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 54,
+		title_res_tag = "chuixueouxiang",
 		id = 30333,
 		page_core = "",
 		config_data = {
@@ -73707,14 +73707,14 @@ end)()
 	}
 	pg.base.activity_template[30334] = {
 		mark = 20200213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 23,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30334,
 		page_core = "",
 		config_data = {}
@@ -73723,40 +73723,40 @@ end)()
 ;(function()
 	pg.base.activity_template[30335] = {
 		mark = 20200213,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30335,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30336] = {
 		mark = 20200220,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30336,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30337] = {
 		mark = 20200220,
-		title_res_tag = "xunliandianshu_m",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30337,
 		is_show = 57,
+		title_res_tag = "xunliandianshu_m",
 		id = 30337,
 		page_core = "",
 		config_data = {},
@@ -73794,14 +73794,14 @@ end)()
 	}
 	pg.base.activity_template[30338] = {
 		mark = 20200220,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 43,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "z23tianse",
 		config_client = "",
+		title_res_tag = "z23tianse",
 		id = 30338,
 		page_core = "",
 		config_data = {
@@ -73841,14 +73841,14 @@ end)()
 	}
 	pg.base.activity_template[30339] = {
 		mark = 20200220,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30339,
 		page_core = "",
 		config_data = {
@@ -73874,13 +73874,13 @@ end)()
 	}
 	pg.base.activity_template[30340] = {
 		mark = 20200227,
-		title_res_tag = "maoxizongye",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 59,
 		config_client = "",
+		title_res_tag = "maoxizongye",
 		id = 30340,
 		page_core = "",
 		config_data = {
@@ -73898,14 +73898,14 @@ end)()
 	}
 	pg.base.activity_template[30341] = {
 		mark = 20200227,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30341,
 		page_core = "",
 		config_data = {
@@ -73921,42 +73921,42 @@ end)()
 	}
 	pg.base.activity_template[30342] = {
 		mark = 20200227,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30342,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30343] = {
 		mark = 20200227,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 7,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30343,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30344] = {
 		mark = 20200227,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30344,
 		page_core = "",
 		config_data = {
@@ -73975,8 +73975,8 @@ end)()
 	}
 	pg.base.activity_template[30345] = {
 		mark = 20200227,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -74022,13 +74022,13 @@ end)()
 	}
 	pg.base.activity_template[30346] = {
 		mark = 20200227,
-		title_res_tag = "maoxipt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30346,
 		is_show = 58,
 		config_client = "",
+		title_res_tag = "maoxipt",
 		id = 30346,
 		page_core = "",
 		config_data = {},
@@ -74039,14 +74039,14 @@ end)()
 	}
 	pg.base.activity_template[30347] = {
 		mark = 20200227,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30347,
 		page_core = "",
 		config_data = {
@@ -74060,8 +74060,8 @@ end)()
 	}
 	pg.base.activity_template[30348] = {
 		mark = 20200227,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 143,
@@ -74074,14 +74074,14 @@ end)()
 	}
 	pg.base.activity_template[30349] = {
 		mark = 20200227,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30349,
 		page_core = "",
 		config_data = {
@@ -74090,14 +74090,14 @@ end)()
 	}
 	pg.base.activity_template[30350] = {
 		mark = 20200227,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30350,
 		page_core = "",
 		config_data = {
@@ -74109,14 +74109,14 @@ end)()
 	}
 	pg.base.activity_template[30351] = {
 		mark = 20200227,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30351,
 		page_core = "",
 		config_data = {
@@ -74141,8 +74141,8 @@ end)()
 	}
 	pg.base.activity_template[30352] = {
 		mark = 20200312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -74158,8 +74158,8 @@ end)()
 	}
 	pg.base.activity_template[30353] = {
 		mark = 20200312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -74180,12 +74180,12 @@ end)()
 	}
 	pg.base.activity_template[30354] = {
 		mark = 20200312,
-		title_res_tag = "ryujo_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30354,
 		is_show = 61,
+		title_res_tag = "ryujo_pt",
 		id = 30354,
 		page_core = "",
 		config_data = {},
@@ -74199,8 +74199,8 @@ end)()
 	}
 	pg.base.activity_template[30355] = {
 		mark = 20200312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 145,
@@ -74213,14 +74213,14 @@ end)()
 	}
 	pg.base.activity_template[30356] = {
 		mark = 20200312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30356,
 		page_core = "",
 		config_data = {
@@ -74234,12 +74234,12 @@ end)()
 	}
 	pg.base.activity_template[30357] = {
 		mark = 20200312,
-		title_res_tag = "sofmap",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30357,
 		is_show = 61,
+		title_res_tag = "sofmap",
 		id = 30357,
 		page_core = "",
 		config_data = {},
@@ -74253,12 +74253,12 @@ end)()
 	}
 	pg.base.activity_template[30358] = {
 		mark = 20200312,
-		title_res_tag = "3match",
 		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 8,
 		is_show = 60,
+		title_res_tag = "3match",
 		id = 30358,
 		page_core = "",
 		config_data = {},
@@ -74309,8 +74309,8 @@ end)()
 	}
 	pg.base.activity_template[30359] = {
 		mark = 20200312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 146,
@@ -74323,12 +74323,12 @@ end)()
 	}
 	pg.base.activity_template[30360] = {
 		mark = 20200319,
-		title_res_tag = "saratogakr",
 		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 62,
+		title_res_tag = "saratogakr",
 		id = 30360,
 		page_core = "",
 		config_data = {
@@ -74382,14 +74382,14 @@ end)()
 	}
 	pg.base.activity_template[30361] = {
 		mark = 20200319,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30361,
 		page_core = "",
 		config_data = {
@@ -74425,12 +74425,12 @@ end)()
 	}
 	pg.base.activity_template[30362] = {
 		mark = 20200319,
-		title_res_tag = "z23teacher",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 63,
+		title_res_tag = "z23teacher",
 		id = 30362,
 		page_core = "",
 		config_data = {
@@ -74510,26 +74510,26 @@ end)()
 	}
 	pg.base.activity_template[30363] = {
 		mark = 20200319,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30363,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30364] = {
 		mark = 20200319,
-		title_res_tag = "outpost",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30364,
 		is_show = 64,
+		title_res_tag = "outpost",
 		id = 30364,
 		page_core = "",
 		config_data = {},
@@ -74567,14 +74567,14 @@ end)()
 	}
 	pg.base.activity_template[30365] = {
 		mark = 20200326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30365,
 		page_core = "",
 		config_data = {
@@ -74593,8 +74593,8 @@ end)()
 	}
 	pg.base.activity_template[30366] = {
 		mark = 20200319,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 1,
@@ -74635,14 +74635,14 @@ end)()
 	}
 	pg.base.activity_template[30367] = {
 		mark = 20200326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30367,
 		page_core = "",
 		config_data = {
@@ -74656,8 +74656,8 @@ end)()
 	}
 	pg.base.activity_template[30368] = {
 		mark = 20200326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 149,
@@ -74670,14 +74670,14 @@ end)()
 	}
 	pg.base.activity_template[30369] = {
 		mark = 20200326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30369,
 		page_core = "",
 		config_data = {
@@ -74702,13 +74702,13 @@ end)()
 	}
 	pg.base.activity_template[30370] = {
 		mark = 20200326,
-		title_res_tag = "meixiv3zongye",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 66,
 		config_client = "",
+		title_res_tag = "meixiv3zongye",
 		id = 30370,
 		page_core = "",
 		config_data = {
@@ -74726,14 +74726,14 @@ end)()
 	}
 	pg.base.activity_template[30371] = {
 		mark = 20200326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30371,
 		page_core = "",
 		config_data = {
@@ -74749,14 +74749,14 @@ end)()
 	}
 	pg.base.activity_template[30372] = {
 		mark = 20200326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30372,
 		page_core = "",
 		config_data = {
@@ -74768,8 +74768,8 @@ end)()
 	}
 	pg.base.activity_template[30373] = {
 		mark = 20200326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -74822,13 +74822,13 @@ end)()
 	}
 	pg.base.activity_template[30374] = {
 		mark = 20200326,
-		title_res_tag = "meixiv3pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30374,
 		is_show = 65,
 		config_client = "",
+		title_res_tag = "meixiv3pt",
 		id = 30374,
 		page_core = "",
 		config_data = {},
@@ -74839,14 +74839,14 @@ end)()
 	}
 	pg.base.activity_template[30375] = {
 		mark = 20200326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30375,
 		page_core = "",
 		config_data = {
@@ -74855,40 +74855,40 @@ end)()
 	}
 	pg.base.activity_template[30376] = {
 		mark = 20200326,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30376,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30377] = {
 		mark = 20200331,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 23,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30377,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30378] = {
 		mark = 20200331,
-		title_res_tag = "",
 		time = "stop",
 		type = 21,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 67,
+		title_res_tag = "",
 		id = 30378,
 		page_core = "",
 		config_data = {},
@@ -74905,13 +74905,13 @@ end)()
 	}
 	pg.base.activity_template[30379] = {
 		mark = 20200409,
-		title_res_tag = "donghuawanbo",
 		time = "stop",
 		type = 3,
 		login_pop = 3,
 		config_id = 18,
 		is_show = 68,
 		config_client = "",
+		title_res_tag = "donghuawanbo",
 		id = 30379,
 		page_core = "",
 		config_data = {},
@@ -74922,8 +74922,8 @@ end)()
 	}
 	pg.base.activity_template[30380] = {
 		mark = 20200409,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -74953,14 +74953,14 @@ end)()
 	}
 	pg.base.activity_template[30381] = {
 		mark = 20200409,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30381,
 		page_core = "",
 		config_data = {
@@ -74969,14 +74969,14 @@ end)()
 	}
 	pg.base.activity_template[30382] = {
 		mark = 20200409,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 24,
 		login_pop = 0,
 		config_id = 30383,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30382,
 		page_core = "",
 		config_data = {
@@ -74985,14 +74985,14 @@ end)()
 	}
 	pg.base.activity_template[30383] = {
 		mark = 20200409,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 37,
 		login_pop = 0,
 		config_id = 5,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30383,
 		page_core = "",
 		config_data = {
@@ -75001,13 +75001,13 @@ end)()
 	}
 	pg.base.activity_template[30384] = {
 		mark = 20200416,
-		title_res_tag = "yamaijia_fuke",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 69,
 		config_client = "",
+		title_res_tag = "yamaijia_fuke",
 		id = 30384,
 		page_core = "",
 		config_data = {
@@ -75040,14 +75040,14 @@ end)()
 	}
 	pg.base.activity_template[30385] = {
 		mark = 20200423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30385,
 		page_core = "",
 		config_data = {
@@ -75071,14 +75071,14 @@ end)()
 	}
 	pg.base.activity_template[30386] = {
 		mark = 20200423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30386,
 		page_core = "",
 		config_data = {
@@ -75092,8 +75092,8 @@ end)()
 	}
 	pg.base.activity_template[30387] = {
 		mark = 20200423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 151,
@@ -75106,12 +75106,12 @@ end)()
 	}
 	pg.base.activity_template[30388] = {
 		mark = 20200423,
-		title_res_tag = "tianchengptfk",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30388,
 		is_show = 71,
+		title_res_tag = "tianchengptfk",
 		id = 30388,
 		page_core = "",
 		config_data = {},
@@ -75125,8 +75125,8 @@ end)()
 	}
 	pg.base.activity_template[30389] = {
 		mark = 20200423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -75175,22 +75175,22 @@ end)()
 	}
 	pg.base.activity_template[30390] = {
 		mark = 20200423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30390,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30391] = {
 		mark = 20200423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -75210,13 +75210,13 @@ end)()
 	}
 	pg.base.activity_template[30392] = {
 		mark = 20200423,
-		title_res_tag = "xiaoshengwang_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30392,
 		is_show = 73,
 		config_client = "",
+		title_res_tag = "xiaoshengwang_pt",
 		id = 30392,
 		page_core = "",
 		config_data = {},
@@ -75227,13 +75227,13 @@ end)()
 	}
 	pg.base.activity_template[30393] = {
 		mark = 20200423,
-		title_res_tag = "tianchengfk",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 72,
 		config_client = "",
+		title_res_tag = "tianchengfk",
 		id = 30393,
 		page_core = "",
 		config_data = {
@@ -75258,14 +75258,14 @@ end)()
 	}
 	pg.base.activity_template[30394] = {
 		mark = 20200423,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30394,
 		page_core = "",
 		config_data = {
@@ -75274,14 +75274,14 @@ end)()
 	}
 	pg.base.activity_template[30395] = {
 		mark = 20200507,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30395,
 		page_core = "",
 		config_data = {
@@ -75292,14 +75292,14 @@ end)()
 	}
 	pg.base.activity_template[30396] = {
 		mark = 20200507,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30396,
 		page_core = "",
 		config_data = {
@@ -75313,13 +75313,13 @@ end)()
 	}
 	pg.base.activity_template[30397] = {
 		mark = 20200507,
-		title_res_tag = "france_sp",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 74,
 		config_client = "",
+		title_res_tag = "france_sp",
 		id = 30397,
 		page_core = "",
 		config_data = {
@@ -75335,22 +75335,22 @@ end)()
 	}
 	pg.base.activity_template[30398] = {
 		mark = 20200507,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 9,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30398,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30399] = {
 		mark = 20200514,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -75379,27 +75379,27 @@ end)()
 	}
 	pg.base.activity_template[30400] = {
 		mark = 20200521,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 30,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30400,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30401] = {
 		mark = 20200521,
-		title_res_tag = "france_re_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 77,
 		config_client = "",
+		title_res_tag = "france_re_main",
 		id = 30401,
 		page_core = "",
 		config_data = {
@@ -75425,14 +75425,14 @@ end)()
 	}
 	pg.base.activity_template[30402] = {
 		mark = 20200521,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30402,
 		page_core = "",
 		config_data = {
@@ -75446,8 +75446,8 @@ end)()
 	}
 	pg.base.activity_template[30403] = {
 		mark = 20200521,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 130,
@@ -75460,14 +75460,14 @@ end)()
 	}
 	pg.base.activity_template[30404] = {
 		mark = 20200521,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30404,
 		page_core = "",
 		config_data = {
@@ -75492,13 +75492,13 @@ end)()
 	}
 	pg.base.activity_template[30405] = {
 		mark = 20200521,
-		title_res_tag = "france_re_oil",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30405,
 		is_show = 75,
 		config_client = "",
+		title_res_tag = "france_re_oil",
 		id = 30405,
 		page_core = "",
 		config_data = {},
@@ -75509,12 +75509,12 @@ end)()
 	}
 	pg.base.activity_template[30406] = {
 		mark = 20200521,
-		title_res_tag = "france_re_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30406,
 		is_show = 76,
+		title_res_tag = "france_re_pt",
 		id = 30406,
 		page_core = "",
 		config_data = {},
@@ -75528,8 +75528,8 @@ end)()
 	}
 	pg.base.activity_template[30407] = {
 		mark = 20200521,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -75575,28 +75575,28 @@ end)()
 	}
 	pg.base.activity_template[30408] = {
 		mark = 20200521,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30408,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30409] = {
 		mark = 20200521,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 55,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30409,
 		page_core = "",
 		config_data = {
@@ -75607,8 +75607,8 @@ end)()
 	}
 	pg.base.activity_template[30410] = {
 		mark = 20200521,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 9,
@@ -75630,13 +75630,13 @@ end)()
 	}
 	pg.base.activity_template[30411] = {
 		mark = 20200521,
-		title_res_tag = "towerclimbingsign",
 		time = "stop",
 		type = 70,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 78,
 		config_client = "",
+		title_res_tag = "towerclimbingsign",
 		id = 30411,
 		page_core = "",
 		config_data = {},
@@ -75647,14 +75647,14 @@ end)()
 	}
 	pg.base.activity_template[30412] = {
 		mark = 20200521,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 67,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30412,
 		page_core = "",
 		config_data = {
@@ -75666,14 +75666,14 @@ end)()
 	}
 	pg.base.activity_template[30413] = {
 		mark = 20200521,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30413,
 		page_core = "",
 		config_data = {
@@ -75702,13 +75702,13 @@ end)()
 	}
 	pg.base.activity_template[30414] = {
 		mark = 20200528,
-		title_res_tag = "jiqidress",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 79,
 		config_client = "",
+		title_res_tag = "jiqidress",
 		id = 30414,
 		page_core = "",
 		config_data = {
@@ -75748,8 +75748,8 @@ end)()
 	}
 	pg.base.activity_template[30415] = {
 		mark = 20200528,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 43,
 		login_pop = 0,
 		config_id = 0,
@@ -75777,14 +75777,14 @@ end)()
 	}
 	pg.base.activity_template[30416] = {
 		mark = 20200528,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30416,
 		page_core = "",
 		config_data = {
@@ -75801,14 +75801,14 @@ end)()
 	}
 	pg.base.activity_template[30417] = {
 		mark = 20200528,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30417,
 		page_core = "",
 		config_data = {
@@ -75817,8 +75817,8 @@ end)()
 	}
 	pg.base.activity_template[30418] = {
 		mark = 20200603,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -75839,13 +75839,13 @@ end)()
 	}
 	pg.base.activity_template[30419] = {
 		mark = 20200603,
-		title_res_tag = "",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30419,
 		page_core = "",
 		config_data = {
@@ -75863,14 +75863,14 @@ end)()
 	}
 	pg.base.activity_template[30420] = {
 		mark = 20200603,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30420,
 		page_core = "",
 		config_data = {
@@ -75887,12 +75887,12 @@ end)()
 	}
 	pg.base.activity_template[30421] = {
 		mark = 20200603,
-		title_res_tag = "",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 80,
+		title_res_tag = "",
 		id = 30421,
 		page_core = "",
 		config_data = {},
@@ -75906,26 +75906,26 @@ end)()
 	}
 	pg.base.activity_template[30422] = {
 		mark = 20200603,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 5,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30422,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30423] = {
 		mark = 20200603,
-		title_res_tag = "france_framev2",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30423,
 		is_show = 83,
+		title_res_tag = "france_framev2",
 		id = 30423,
 		page_core = "",
 		config_data = {},
@@ -75963,14 +75963,14 @@ end)()
 	}
 	pg.base.activity_template[30424] = {
 		mark = 20200603,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30424,
 		page_core = "",
 		config_data = {
@@ -75988,12 +75988,12 @@ end)()
 	}
 	pg.base.activity_template[30425] = {
 		mark = 20200603,
-		title_res_tag = "shengdiyagefuke",
 		time = "stop",
 		type = 45,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 82,
+		title_res_tag = "shengdiyagefuke",
 		id = 30425,
 		page_core = "",
 		config_data = {
@@ -76045,14 +76045,14 @@ end)()
 	}
 	pg.base.activity_template[30426] = {
 		mark = 20200611,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30426,
 		page_core = "",
 		config_data = {
@@ -76077,13 +76077,13 @@ end)()
 	}
 	pg.base.activity_template[30427] = {
 		mark = 20200611,
-		title_res_tag = "francev2_zongye",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 85,
 		config_client = "",
+		title_res_tag = "francev2_zongye",
 		id = 30427,
 		page_core = "",
 		config_data = {
@@ -76101,14 +76101,14 @@ end)()
 	}
 	pg.base.activity_template[30428] = {
 		mark = 20200611,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30428,
 		page_core = "",
 		config_data = {
@@ -76124,12 +76124,12 @@ end)()
 	}
 	pg.base.activity_template[30429] = {
 		mark = 20200611,
-		title_res_tag = "francev2_zongye",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30429,
 		is_show = 84,
+		title_res_tag = "francev2_zongye",
 		id = 30429,
 		page_core = "",
 		config_data = {},
@@ -76143,14 +76143,14 @@ end)()
 	}
 	pg.base.activity_template[30430] = {
 		mark = 20200611,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30430,
 		page_core = "",
 		config_data = {
@@ -76164,8 +76164,8 @@ end)()
 	}
 	pg.base.activity_template[30431] = {
 		mark = 20200611,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 159,
@@ -76178,8 +76178,8 @@ end)()
 	}
 	pg.base.activity_template[30432] = {
 		mark = 20200611,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -76232,14 +76232,14 @@ end)()
 	}
 	pg.base.activity_template[30433] = {
 		mark = 20200611,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30433,
 		page_core = "",
 		config_data = {
@@ -76251,14 +76251,14 @@ end)()
 	}
 	pg.base.activity_template[30434] = {
 		mark = 20200611,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30434,
 		page_core = "",
 		config_data = {}
@@ -76267,14 +76267,14 @@ end)()
 ;(function()
 	pg.base.activity_template[30435] = {
 		mark = 20200611,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30435,
 		page_core = "",
 		config_data = {
@@ -76283,13 +76283,13 @@ end)()
 	}
 	pg.base.activity_template[30436] = {
 		mark = 20200624,
-		title_res_tag = "monopoly_car",
 		time = "stop",
 		type = 51,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 86,
 		config_client = "",
+		title_res_tag = "monopoly_car",
 		id = 30436,
 		page_core = "",
 		config_data = {},
@@ -76300,8 +76300,8 @@ end)()
 	}
 	pg.base.activity_template[30437] = {
 		mark = 20200624,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 52,
 		login_pop = 0,
 		config_id = 4,
@@ -76338,8 +76338,8 @@ end)()
 	}
 	pg.base.activity_template[30438] = {
 		mark = 20200624,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 46,
 		login_pop = 0,
 		config_id = 2006,
@@ -76352,28 +76352,28 @@ end)()
 	}
 	pg.base.activity_template[30439] = {
 		mark = 20200624,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30439,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30439,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30440] = {
 		mark = 20200624,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30440,
 		page_core = "",
 		config_data = {
@@ -76386,8 +76386,8 @@ end)()
 	}
 	pg.base.activity_template[30441] = {
 		mark = 20200624,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -76417,13 +76417,13 @@ end)()
 	}
 	pg.base.activity_template[30442] = {
 		mark = 20200709,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30442,
 		page_core = "",
 		config_data = {
@@ -76459,13 +76459,13 @@ end)()
 	}
 	pg.base.activity_template[30443] = {
 		mark = 20200709,
-		title_res_tag = "",
 		page_info = "",
 		type = 24,
 		login_pop = 0,
 		config_id = 30444,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30443,
 		page_core = "",
 		config_data = {
@@ -76507,13 +76507,13 @@ end)()
 	}
 	pg.base.activity_template[30444] = {
 		mark = 20200709,
-		title_res_tag = "",
 		page_info = "",
 		type = 37,
 		login_pop = 0,
 		config_id = 5,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30444,
 		page_core = "",
 		config_data = {
@@ -76549,14 +76549,14 @@ end)()
 	}
 	pg.base.activity_template[30445] = {
 		mark = 20200709,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 71,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30445,
 		page_core = "",
 		config_data = {
@@ -76736,8 +76736,8 @@ end)()
 	}
 	pg.base.activity_template[30446] = {
 		mark = 20200716,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 121,
@@ -76750,14 +76750,14 @@ end)()
 	}
 	pg.base.activity_template[30447] = {
 		mark = 20200716,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30447,
 		page_core = "",
 		config_data = {
@@ -76780,8 +76780,8 @@ end)()
 	}
 	pg.base.activity_template[30448] = {
 		mark = 20200716,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -76818,13 +76818,13 @@ end)()
 	}
 	pg.base.activity_template[30449] = {
 		mark = 20200716,
-		title_res_tag = "TWmoran",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 42,
 		config_client = "",
+		title_res_tag = "TWmoran",
 		id = 30449,
 		page_core = "",
 		config_data = {
@@ -76844,14 +76844,14 @@ end)()
 	}
 	pg.base.activity_template[30450] = {
 		mark = 20200716,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30450,
 		page_core = "",
 		config_data = {
@@ -76864,13 +76864,13 @@ end)()
 	}
 	pg.base.activity_template[30451] = {
 		mark = 20200716,
-		title_res_tag = "TWmoranPT",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30451,
 		is_show = 41,
 		config_client = "",
+		title_res_tag = "TWmoranPT",
 		id = 30451,
 		page_core = "",
 		config_data = {},
@@ -76881,28 +76881,28 @@ end)()
 	}
 	pg.base.activity_template[30452] = {
 		mark = 20200716,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30452,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30453] = {
 		mark = 20200716,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30453,
 		page_core = "",
 		config_data = {
@@ -76916,26 +76916,26 @@ end)()
 	}
 	pg.base.activity_template[30454] = {
 		mark = 20200730,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 6,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30454,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30455] = {
 		mark = 20200730,
-		title_res_tag = "Britain_framev2",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30455,
 		is_show = 44,
+		title_res_tag = "Britain_framev2",
 		id = 30455,
 		page_core = "",
 		config_data = {},
@@ -76973,14 +76973,14 @@ end)()
 	}
 	pg.base.activity_template[30456] = {
 		mark = 20200730,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30456,
 		page_core = "",
 		config_data = {
@@ -76998,12 +76998,12 @@ end)()
 	}
 	pg.base.activity_template[30457] = {
 		mark = 20200730,
-		title_res_tag = "Neptune_catchup",
 		time = "stop",
 		type = 69,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 43,
+		title_res_tag = "Neptune_catchup",
 		id = 30457,
 		page_core = "",
 		config_data = {},
@@ -77017,12 +77017,12 @@ end)()
 	}
 	pg.base.activity_template[30458] = {
 		mark = 20200730,
-		title_res_tag = "Cravenskin",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 42,
+		title_res_tag = "Cravenskin",
 		id = 30458,
 		page_core = "",
 		config_data = {
@@ -77102,13 +77102,13 @@ end)()
 	}
 	pg.base.activity_template[30459] = {
 		mark = 20200806,
-		title_res_tag = "royal_zongye",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 47,
 		config_client = "",
+		title_res_tag = "royal_zongye",
 		id = 30459,
 		page_core = "",
 		config_data = {
@@ -77126,14 +77126,14 @@ end)()
 	}
 	pg.base.activity_template[30460] = {
 		mark = 20200806,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30460,
 		page_core = "",
 		config_data = {
@@ -77149,14 +77149,14 @@ end)()
 	}
 	pg.base.activity_template[30461] = {
 		mark = 20200806,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30461,
 		page_core = "",
 		config_data = {
@@ -77181,12 +77181,12 @@ end)()
 	}
 	pg.base.activity_template[30462] = {
 		mark = 20200806,
-		title_res_tag = "royal_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30462,
 		is_show = 46,
+		title_res_tag = "royal_pt",
 		id = 30462,
 		page_core = "",
 		config_data = {},
@@ -77200,14 +77200,14 @@ end)()
 	}
 	pg.base.activity_template[30463] = {
 		mark = 20200806,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30463,
 		page_core = "",
 		config_data = {
@@ -77221,8 +77221,8 @@ end)()
 	}
 	pg.base.activity_template[30464] = {
 		mark = 20200806,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 163,
@@ -77235,8 +77235,8 @@ end)()
 	}
 	pg.base.activity_template[30465] = {
 		mark = 20200806,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -77288,14 +77288,14 @@ end)()
 	}
 	pg.base.activity_template[30466] = {
 		mark = 20200806,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30466,
 		page_core = "",
 		config_data = {
@@ -77307,14 +77307,14 @@ end)()
 	}
 	pg.base.activity_template[30467] = {
 		mark = 20200806,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30467,
 		page_core = "",
 		config_data = {
@@ -77323,28 +77323,28 @@ end)()
 	}
 	pg.base.activity_template[30468] = {
 		mark = 20200806,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30468,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30469] = {
 		mark = 20200806,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30469,
 		page_core = "",
 		config_data = {
@@ -77364,12 +77364,12 @@ end)()
 	}
 	pg.base.activity_template[30470] = {
 		mark = 20200806,
-		title_res_tag = "xixuegui",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 45,
+		title_res_tag = "xixuegui",
 		id = 30470,
 		page_core = "",
 		config_data = {
@@ -77423,13 +77423,13 @@ end)()
 	}
 	pg.base.activity_template[30471] = {
 		mark = 20210813,
-		title_res_tag = "",
 		page_info = "",
 		type = 38,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30471,
 		page_core = "",
 		config_data = {
@@ -77489,32 +77489,32 @@ end)()
 	}
 	pg.base.activity_template[30472] = {
 		mark = 20200813,
-		title_res_tag = "huiliu",
 		time = "stop",
 		type = 56,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 48,
 		config_client = "",
+		title_res_tag = "huiliu",
 		id = 30472,
 		page_core = "",
 		config_data = {},
 		page_info = {
-			ui_name = "returnawardpage",
+			class_name = "ReturnAwardPage",
 			ui_name2 = "ReturnAward4RetrunerPage",
-			class_name = "ReturnAwardPage"
+			ui_name = "returnawardpage"
 		}
 	}
 	pg.base.activity_template[30473] = {
 		mark = 20200813,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 43,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "z23tianse",
 		config_client = "",
+		title_res_tag = "z23tianse",
 		id = 30473,
 		page_core = "",
 		config_data = {
@@ -77554,14 +77554,14 @@ end)()
 	}
 	pg.base.activity_template[30474] = {
 		mark = 20200813,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30474,
 		page_core = "",
 		config_data = {
@@ -77587,13 +77587,13 @@ end)()
 	}
 	pg.base.activity_template[30475] = {
 		mark = 20200813,
-		title_res_tag = "zhaodaizhuang",
 		time = "stop",
 		type = 3,
 		login_pop = 2,
 		config_id = 19,
 		is_show = 50,
 		config_client = "",
+		title_res_tag = "zhaodaizhuang",
 		id = 30475,
 		page_core = "",
 		config_data = {},
@@ -77604,13 +77604,13 @@ end)()
 	}
 	pg.base.activity_template[30476] = {
 		mark = 20200813,
-		title_res_tag = "Warspitereform",
 		time = "stop",
 		type = 50,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 49,
 		config_data = "",
+		title_res_tag = "Warspitereform",
 		id = 30476,
 		page_core = "",
 		page_info = {
@@ -77632,14 +77632,14 @@ end)()
 	}
 	pg.base.activity_template[30477] = {
 		mark = 20200813,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 55,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30477,
 		page_core = "",
 		config_data = {
@@ -77650,14 +77650,14 @@ end)()
 	}
 	pg.base.activity_template[30478] = {
 		mark = 20200813,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30478,
 		page_core = "",
 		config_data = {
@@ -77666,12 +77666,12 @@ end)()
 	}
 	pg.base.activity_template[30479] = {
 		mark = 20200813,
-		title_res_tag = "yindi_main",
 		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 20,
 		is_show = 51,
+		title_res_tag = "yindi_main",
 		id = 30479,
 		page_core = "",
 		config_data = {
@@ -77712,8 +77712,8 @@ end)()
 				0.89,
 				1
 			},
-			painting = "bolisi_pt",
 			pt_id = 165,
+			painting = "bolisi_pt",
 			linkActID = 30480,
 			outline = {
 				0,
@@ -77725,14 +77725,14 @@ end)()
 	}
 	pg.base.activity_template[30480] = {
 		mark = 20200813,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30480,
 		page_core = "",
 		config_data = {
@@ -77754,14 +77754,14 @@ end)()
 	}
 	pg.base.activity_template[30481] = {
 		mark = 20200813,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 60,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30481,
 		page_core = "",
 		config_data = {
@@ -77796,14 +77796,14 @@ end)()
 	}
 	pg.base.activity_template[30482] = {
 		mark = 20200813,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30482,
 		page_core = "",
 		config_data = {
@@ -77817,14 +77817,14 @@ end)()
 	}
 	pg.base.activity_template[30483] = {
 		mark = 20200820,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30483,
 		page_core = "",
 		config_data = {
@@ -77838,14 +77838,14 @@ end)()
 	}
 	pg.base.activity_template[30484] = {
 		mark = 20200820,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30484,
 		page_core = "",
 		config_data = {
@@ -77861,14 +77861,14 @@ end)()
 	}
 	pg.base.activity_template[30485] = {
 		mark = 20200820,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30485,
 		page_core = "",
 		config_data = {
@@ -77893,8 +77893,8 @@ end)()
 	}
 	pg.base.activity_template[30486] = {
 		mark = 20200820,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -77940,14 +77940,14 @@ end)()
 	}
 	pg.base.activity_template[30487] = {
 		mark = 20200820,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 36,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30487,
 		page_core = "",
 		config_data = {
@@ -77961,8 +77961,8 @@ end)()
 	}
 	pg.base.activity_template[30488] = {
 		mark = 20200820,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 166,
@@ -77975,12 +77975,12 @@ end)()
 	}
 	pg.base.activity_template[30489] = {
 		mark = 20200820,
-		title_res_tag = "bsmpt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30489,
 		is_show = 54,
+		title_res_tag = "bsmpt",
 		id = 30489,
 		page_core = "",
 		config_data = {},
@@ -77994,27 +77994,27 @@ end)()
 	}
 	pg.base.activity_template[30490] = {
 		mark = 20200820,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30490,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30491] = {
 		mark = 20200820,
-		title_res_tag = "u556",
 		time = "stop",
 		type = 72,
 		login_pop = 0,
 		config_id = 5,
 		is_show = 52,
 		config_data = "",
+		title_res_tag = "u556",
 		id = 30491,
 		page_core = "",
 		page_info = {
@@ -78045,12 +78045,12 @@ end)()
 	}
 	pg.base.activity_template[30492] = {
 		mark = 20200820,
-		title_res_tag = "u73_re",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 53,
+		title_res_tag = "u73_re",
 		id = 30492,
 		page_core = "",
 		config_data = {
@@ -78121,14 +78121,14 @@ end)()
 	}
 	pg.base.activity_template[30493] = {
 		mark = 20200820,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30493,
 		page_core = "",
 		config_data = {
@@ -78137,12 +78137,12 @@ end)()
 	}
 	pg.base.activity_template[30494] = {
 		mark = 20200820,
-		title_res_tag = "bsm",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 55,
+		title_res_tag = "bsm",
 		id = 30494,
 		page_core = "",
 		config_data = {
@@ -78213,14 +78213,14 @@ end)()
 	}
 	pg.base.activity_template[30495] = {
 		mark = 20200903,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30495,
 		page_core = "",
 		config_data = {
@@ -78232,14 +78232,14 @@ end)()
 	}
 	pg.base.activity_template[30496] = {
 		mark = 20200903,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30496,
 		page_core = "",
 		config_data = {
@@ -78254,8 +78254,8 @@ end)()
 	}
 	pg.base.activity_template[30497] = {
 		mark = 20200903,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 16,
 		login_pop = 0,
 		config_id = 120,
@@ -78268,8 +78268,8 @@ end)()
 	}
 	pg.base.activity_template[30498] = {
 		mark = 20200903,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
@@ -78289,13 +78289,13 @@ end)()
 	}
 	pg.base.activity_template[30499] = {
 		mark = 20200903,
-		title_res_tag = "HMSHARDY",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 57,
 		config_client = "",
+		title_res_tag = "HMSHARDY",
 		id = 30499,
 		page_core = "",
 		config_data = {
@@ -78311,14 +78311,14 @@ end)()
 	}
 	pg.base.activity_template[30500] = {
 		mark = 20181030,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5301,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30500,
 		page_core = "",
 		config_data = {
@@ -78328,14 +78328,14 @@ end)()
 	}
 	pg.base.activity_template[30501] = {
 		mark = 20181122,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5311,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30501,
 		page_core = "",
 		config_data = {
@@ -78345,14 +78345,14 @@ end)()
 	}
 	pg.base.activity_template[30502] = {
 		mark = 20181122,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5321,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30502,
 		page_core = "",
 		config_data = {
@@ -78362,14 +78362,14 @@ end)()
 	}
 	pg.base.activity_template[30503] = {
 		mark = 20181213,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5151,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30503,
 		page_core = "",
 		config_data = {
@@ -78379,14 +78379,14 @@ end)()
 	}
 	pg.base.activity_template[30504] = {
 		mark = 20190214,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5331,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30504,
 		page_core = "",
 		config_data = {
@@ -78396,14 +78396,14 @@ end)()
 	}
 	pg.base.activity_template[30505] = {
 		mark = 20190214,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5341,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30505,
 		page_core = "",
 		config_data = {
@@ -78413,14 +78413,14 @@ end)()
 	}
 	pg.base.activity_template[30506] = {
 		mark = 20190221,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5351,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30506,
 		page_core = "",
 		config_data = {
@@ -78430,14 +78430,14 @@ end)()
 	}
 	pg.base.activity_template[30507] = {
 		mark = 20190221,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5391,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30507,
 		page_core = "",
 		config_data = {
@@ -78447,14 +78447,14 @@ end)()
 	}
 	pg.base.activity_template[30508] = {
 		mark = 20190221,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5401,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30508,
 		page_core = "",
 		config_data = {
@@ -78464,14 +78464,14 @@ end)()
 	}
 	pg.base.activity_template[30509] = {
 		mark = 20190321,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5051,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30509,
 		page_core = "",
 		config_data = {
@@ -78481,14 +78481,14 @@ end)()
 	}
 	pg.base.activity_template[30510] = {
 		mark = 20190321,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5061,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30510,
 		page_core = "",
 		config_data = {
@@ -78498,14 +78498,14 @@ end)()
 	}
 	pg.base.activity_template[30511] = {
 		mark = 20190321,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5371,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30511,
 		page_core = "",
 		config_data = {
@@ -78515,14 +78515,14 @@ end)()
 	}
 	pg.base.activity_template[30512] = {
 		mark = 20190321,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5381,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30512,
 		page_core = "",
 		config_data = {
@@ -78532,14 +78532,14 @@ end)()
 	}
 	pg.base.activity_template[30513] = {
 		mark = 20190321,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5291,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30513,
 		page_core = "",
 		config_data = {
@@ -78549,14 +78549,14 @@ end)()
 	}
 	pg.base.activity_template[30514] = {
 		mark = 20190328,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5131,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30514,
 		page_core = "",
 		config_data = {
@@ -78566,14 +78566,14 @@ end)()
 	}
 	pg.base.activity_template[30515] = {
 		mark = 20190328,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5271,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30515,
 		page_core = "",
 		config_data = {
@@ -78583,14 +78583,14 @@ end)()
 	}
 	pg.base.activity_template[30516] = {
 		mark = 20190404,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5141,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30516,
 		page_core = "",
 		config_data = {
@@ -78600,14 +78600,14 @@ end)()
 	}
 	pg.base.activity_template[30517] = {
 		mark = 20190426,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5091,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30517,
 		page_core = "",
 		config_data = {
@@ -78617,14 +78617,14 @@ end)()
 	}
 	pg.base.activity_template[30518] = {
 		mark = 20190426,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5101,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30518,
 		page_core = "",
 		config_data = {
@@ -78634,14 +78634,14 @@ end)()
 	}
 	pg.base.activity_template[30519] = {
 		mark = 20190520,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5451,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30519,
 		page_core = "",
 		config_data = {
@@ -78651,14 +78651,14 @@ end)()
 	}
 	pg.base.activity_template[30520] = {
 		mark = 20190520,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5461,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30520,
 		page_core = "",
 		config_data = {
@@ -78668,14 +78668,14 @@ end)()
 	}
 	pg.base.activity_template[30521] = {
 		mark = 20190620,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5111,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30521,
 		page_core = "",
 		config_data = {
@@ -78685,14 +78685,14 @@ end)()
 	}
 	pg.base.activity_template[30522] = {
 		mark = 20190620,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5121,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30522,
 		page_core = "",
 		config_data = {
@@ -78702,14 +78702,14 @@ end)()
 	}
 	pg.base.activity_template[30523] = {
 		mark = 20180726,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5171,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30523,
 		page_core = "",
 		config_data = {
@@ -78719,14 +78719,14 @@ end)()
 	}
 	pg.base.activity_template[30524] = {
 		mark = 20180726,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5181,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30524,
 		page_core = "",
 		config_data = {
@@ -78736,14 +78736,14 @@ end)()
 	}
 	pg.base.activity_template[30525] = {
 		mark = 20180726,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5191,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30525,
 		page_core = "",
 		config_data = {
@@ -78753,14 +78753,14 @@ end)()
 	}
 	pg.base.activity_template[30526] = {
 		mark = 20190724,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5211,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30526,
 		page_core = "",
 		config_data = {
@@ -78770,14 +78770,14 @@ end)()
 	}
 	pg.base.activity_template[30527] = {
 		mark = 20190731,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5471,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30527,
 		page_core = "",
 		config_data = {
@@ -78787,14 +78787,14 @@ end)()
 	}
 	pg.base.activity_template[30528] = {
 		mark = 20190815,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5241,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30528,
 		page_core = "",
 		config_data = {
@@ -78804,14 +78804,14 @@ end)()
 	}
 	pg.base.activity_template[30529] = {
 		mark = 20190815,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5251,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30529,
 		page_core = "",
 		config_data = {
@@ -78821,14 +78821,14 @@ end)()
 	}
 	pg.base.activity_template[30530] = {
 		mark = 20190815,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5261,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30530,
 		page_core = "",
 		config_data = {
@@ -78838,14 +78838,14 @@ end)()
 	}
 	pg.base.activity_template[30531] = {
 		mark = 20190911,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5481,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30531,
 		page_core = "",
 		config_data = {
@@ -78855,14 +78855,14 @@ end)()
 	}
 	pg.base.activity_template[30532] = {
 		mark = 20190926,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5361,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30532,
 		page_core = "",
 		config_data = {
@@ -78872,14 +78872,14 @@ end)()
 	}
 	pg.base.activity_template[30533] = {
 		mark = 20191017,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5221,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30533,
 		page_core = "",
 		config_data = {
@@ -78889,14 +78889,14 @@ end)()
 	}
 	pg.base.activity_template[30534] = {
 		mark = 20191121,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5201,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30534,
 		page_core = "",
 		config_data = {
@@ -78908,14 +78908,14 @@ end)()
 ;(function()
 	pg.base.activity_template[30535] = {
 		mark = 20191121,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5231,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30535,
 		page_core = "",
 		config_data = {
@@ -78925,14 +78925,14 @@ end)()
 	}
 	pg.base.activity_template[30536] = {
 		mark = 20191121,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5411,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30536,
 		page_core = "",
 		config_data = {
@@ -78942,14 +78942,14 @@ end)()
 	}
 	pg.base.activity_template[30537] = {
 		mark = 20191211,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5071,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30537,
 		page_core = "",
 		config_data = {
@@ -78959,14 +78959,14 @@ end)()
 	}
 	pg.base.activity_template[30538] = {
 		mark = 20191211,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5081,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30538,
 		page_core = "",
 		config_data = {
@@ -78976,14 +78976,14 @@ end)()
 	}
 	pg.base.activity_template[30539] = {
 		mark = 20200121,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5281,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30539,
 		page_core = "",
 		config_data = {
@@ -78993,14 +78993,14 @@ end)()
 	}
 	pg.base.activity_template[30540] = {
 		mark = 20200312,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5491,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30540,
 		page_core = "",
 		config_data = {
@@ -79010,14 +79010,14 @@ end)()
 	}
 	pg.base.activity_template[30541] = {
 		mark = 20200423,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5501,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30541,
 		page_core = "",
 		config_data = {
@@ -79027,14 +79027,14 @@ end)()
 	}
 	pg.base.activity_template[30542] = {
 		mark = 20200507,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5441,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30542,
 		page_core = "",
 		config_data = {
@@ -79044,14 +79044,14 @@ end)()
 	}
 	pg.base.activity_template[30543] = {
 		mark = 20200624,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5421,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30543,
 		page_core = "",
 		config_data = {
@@ -79061,14 +79061,14 @@ end)()
 	}
 	pg.base.activity_template[30544] = {
 		mark = 20200813,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5511,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30544,
 		page_core = "",
 		config_data = {
@@ -79078,14 +79078,14 @@ end)()
 	}
 	pg.base.activity_template[30545] = {
 		mark = 20200820,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5521,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30545,
 		page_core = "",
 		config_data = {
@@ -79095,14 +79095,14 @@ end)()
 	}
 	pg.base.activity_template[30546] = {
 		mark = 20201012,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5531,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30546,
 		page_core = "",
 		config_data = {
@@ -79112,14 +79112,14 @@ end)()
 	}
 	pg.base.activity_template[30547] = {
 		mark = 20201126,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 17,
 		login_pop = 0,
 		config_id = 5541,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30547,
 		page_core = "",
 		config_data = {
@@ -79129,8 +79129,8 @@ end)()
 	}
 	pg.base.activity_template[30700] = {
 		mark = 20200903,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -79146,12 +79146,12 @@ end)()
 	}
 	pg.base.activity_template[30701] = {
 		mark = 20200903,
-		title_res_tag = "HMSHUNTER",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 56,
+		title_res_tag = "HMSHUNTER",
 		id = 30701,
 		page_core = "",
 		config_data = {
@@ -79188,26 +79188,26 @@ end)()
 	}
 	pg.base.activity_template[30702] = {
 		mark = 20200910,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 7,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30702,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30703] = {
 		mark = 20200910,
-		title_res_tag = "Shinano_frame",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30703,
 		is_show = 58,
+		title_res_tag = "Shinano_frame",
 		id = 30703,
 		page_core = "",
 		config_data = {},
@@ -79245,14 +79245,14 @@ end)()
 	}
 	pg.base.activity_template[30704] = {
 		mark = 20200910,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30704,
 		page_core = "",
 		config_data = {
@@ -79271,12 +79271,12 @@ end)()
 	}
 	pg.base.activity_template[30705] = {
 		mark = 20200910,
-		title_res_tag = "Neptune_catchup",
 		time = "stop",
 		type = 69,
 		login_pop = 0,
 		config_id = 2,
 		is_show = 57,
+		title_res_tag = "Neptune_catchup",
 		id = 30705,
 		page_core = "",
 		config_data = {},
@@ -79290,14 +79290,14 @@ end)()
 	}
 	pg.base.activity_template[30706] = {
 		mark = 20200917,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30706,
 		page_core = "",
 		config_data = {
@@ -79326,14 +79326,14 @@ end)()
 	}
 	pg.base.activity_template[30707] = {
 		mark = 20200917,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 67,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30707,
 		page_core = "",
 		config_data = {
@@ -79345,8 +79345,8 @@ end)()
 	}
 	pg.base.activity_template[30710] = {
 		mark = 20200917,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 57,
 		login_pop = 0,
 		config_id = 10,
@@ -79368,13 +79368,13 @@ end)()
 	}
 	pg.base.activity_template[30711] = {
 		mark = 20200917,
-		title_res_tag = "jiujiu_expedition",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 59,
 		config_client = "",
+		title_res_tag = "jiujiu_expedition",
 		id = 30711,
 		page_core = "",
 		config_data = {
@@ -79407,14 +79407,14 @@ end)()
 	}
 	pg.base.activity_template[30712] = {
 		mark = 20200917,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 73,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30712,
 		page_core = "",
 		config_data = {
@@ -79429,14 +79429,14 @@ end)()
 	}
 	pg.base.activity_template[30713] = {
 		mark = 20200917,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30713,
 		page_core = "",
 		config_data = {
@@ -79461,13 +79461,13 @@ end)()
 	}
 	pg.base.activity_template[30714] = {
 		mark = 20200917,
-		title_res_tag = "Shinano_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 63,
 		config_client = "",
+		title_res_tag = "Shinano_main",
 		id = 30714,
 		page_core = "",
 		config_data = {
@@ -79487,14 +79487,14 @@ end)()
 	}
 	pg.base.activity_template[30715] = {
 		mark = 20200917,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30715,
 		page_core = "",
 		config_data = {
@@ -79512,12 +79512,12 @@ end)()
 	}
 	pg.base.activity_template[30716] = {
 		mark = 20200917,
-		title_res_tag = "Shinano_main",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 30716,
 		is_show = 62,
+		title_res_tag = "Shinano_main",
 		id = 30716,
 		page_core = "",
 		config_data = {},
@@ -79531,8 +79531,8 @@ end)()
 	}
 	pg.base.activity_template[30717] = {
 		mark = 20200917,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -79584,14 +79584,14 @@ end)()
 	}
 	pg.base.activity_template[30718] = {
 		mark = 20200917,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30718,
 		page_core = "",
 		config_data = {
@@ -79600,14 +79600,14 @@ end)()
 	}
 	pg.base.activity_template[30719] = {
 		mark = 20200917,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30719,
 		page_core = "",
 		config_data = {
@@ -79616,41 +79616,41 @@ end)()
 	}
 	pg.base.activity_template[30720] = {
 		mark = 20200917,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 30,
 		login_pop = 0,
 		config_id = 4,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30720,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30722] = {
 		mark = 20200917,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 10,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30722,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[30723] = {
 		mark = 20200917,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30723,
 		page_core = "",
 		config_data = {
@@ -79686,7 +79686,6 @@ end)()
 	}
 	pg.base.activity_template[30724] = {
 		mark = 20200917,
-		title_res_tag = "ur_exchange_item",
 		time = "always",
 		type = 0,
 		login_pop = 0,
@@ -79694,6 +79693,7 @@ end)()
 		is_show = 3,
 		config_data = "",
 		config_client = "",
+		title_res_tag = "ur_exchange_item",
 		id = 30724,
 		page_core = "",
 		page_info = {
@@ -79703,13 +79703,13 @@ end)()
 	}
 	pg.base.activity_template[30726] = {
 		mark = 20200917,
-		title_res_tag = "ur_exchange_task",
 		time = "always",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 4,
 		config_client = "",
+		title_res_tag = "ur_exchange_task",
 		id = 30726,
 		page_core = "",
 		config_data = {
@@ -79739,13 +79739,13 @@ end)()
 	}
 	pg.base.activity_template[30731] = {
 		mark = 20200924,
-		title_res_tag = "sanzhounianhuizong",
 		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 64,
 		config_client = "",
+		title_res_tag = "sanzhounianhuizong",
 		id = 30731,
 		page_core = "",
 		config_data = {},
@@ -79756,13 +79756,13 @@ end)()
 	}
 	pg.base.activity_template[30732] = {
 		mark = 20200930,
-		title_res_tag = "zhongqiuhuodong",
 		time = "stop",
 		type = 33,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 65,
 		config_client = "",
+		title_res_tag = "zhongqiuhuodong",
 		id = 30732,
 		page_core = "",
 		config_data = {
@@ -79791,13 +79791,13 @@ end)()
 	}
 	pg.base.activity_template[30737] = {
 		mark = 20201015,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30737,
 		page_core = "",
 		config_data = {
@@ -79833,13 +79833,13 @@ end)()
 	}
 	pg.base.activity_template[30738] = {
 		mark = 20201015,
-		title_res_tag = "",
 		page_info = "",
 		type = 24,
 		login_pop = 0,
 		config_id = 30739,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30738,
 		page_core = "",
 		config_data = {
@@ -79881,13 +79881,13 @@ end)()
 	}
 	pg.base.activity_template[30739] = {
 		mark = 20201015,
-		title_res_tag = "",
 		page_info = "",
 		type = 37,
 		login_pop = 0,
 		config_id = 6,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30739,
 		page_core = "",
 		config_data = {
@@ -79923,8 +79923,8 @@ end)()
 	}
 	pg.base.activity_template[30801] = {
 		mark = 20201222,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 34,
 		login_pop = 0,
 		config_id = 0,
@@ -79941,13 +79941,13 @@ end)()
 	}
 	pg.base.activity_template[30802] = {
 		mark = 20201222,
-		title_res_tag = "",
 		page_info = "",
 		type = 74,
 		login_pop = 0,
 		config_id = 30802,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30802,
 		page_core = "",
 		config_data = {},
@@ -79981,13 +79981,13 @@ end)()
 	}
 	pg.base.activity_template[30806] = {
 		mark = 20201012,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30806,
 		page_core = "",
 		config_data = {
@@ -80023,13 +80023,13 @@ end)()
 	}
 	pg.base.activity_template[30807] = {
 		mark = 20201012,
-		title_res_tag = "",
 		page_info = "",
 		type = 24,
 		login_pop = 0,
 		config_id = 30808,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30807,
 		page_core = "",
 		config_data = {
@@ -80071,13 +80071,13 @@ end)()
 	}
 	pg.base.activity_template[30808] = {
 		mark = 20201012,
-		title_res_tag = "",
 		page_info = "",
 		type = 37,
 		login_pop = 0,
 		config_id = 7,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30808,
 		page_core = "",
 		config_data = {
@@ -80113,8 +80113,8 @@ end)()
 	}
 	pg.base.activity_template[30809] = {
 		mark = 20210312,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
@@ -80147,12 +80147,12 @@ end)()
 	}
 	pg.base.activity_template[30810] = {
 		mark = 20210318,
-		id = 30810,
-		title_res_tag = "Neptune_catchup",
 		type = 69,
 		login_pop = 0,
 		config_id = 5,
 		is_show = 6,
+		title_res_tag = "Neptune_catchup",
+		id = 30810,
 		page_core = "",
 		config_data = {},
 		time = {
@@ -80192,13 +80192,13 @@ end)()
 	}
 	pg.base.activity_template[30811] = {
 		mark = 20210408,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30811",
+		title_res_tag = "",
 		id = 30811,
 		page_core = "",
 		time = {
@@ -80254,13 +80254,13 @@ end)()
 	}
 	pg.base.activity_template[30812] = {
 		mark = 20210422,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30812,
 		page_core = "",
 		config_data = {
@@ -80296,13 +80296,13 @@ end)()
 	}
 	pg.base.activity_template[30813] = {
 		mark = 20210422,
-		title_res_tag = "",
 		page_info = "",
 		type = 24,
 		login_pop = 0,
 		config_id = 30814,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30813,
 		page_core = "",
 		config_data = {
@@ -80344,13 +80344,13 @@ end)()
 	}
 	pg.base.activity_template[30814] = {
 		mark = 20210422,
-		title_res_tag = "",
 		page_info = "",
 		type = 37,
 		login_pop = 0,
 		config_id = 8,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30814,
 		page_core = "",
 		config_data = {
@@ -80386,13 +80386,13 @@ end)()
 	}
 	pg.base.activity_template[30815] = {
 		mark = 20210506,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30815,
 		page_core = "",
 		config_data = {
@@ -80434,7 +80434,6 @@ end)()
 	}
 	pg.base.activity_template[30816] = {
 		mark = 20210506,
-		title_res_tag = "",
 		page_info = "",
 		type = 16,
 		login_pop = 0,
@@ -80442,6 +80441,7 @@ end)()
 		is_show = 0,
 		config_data = "0",
 		config_client = "",
+		title_res_tag = "",
 		id = 30816,
 		page_core = "",
 		time = {
@@ -80474,12 +80474,12 @@ end)()
 	}
 	pg.base.activity_template[30817] = {
 		mark = 20210506,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 30817,
 		page_core = "",
 		config_data = {
@@ -80521,12 +80521,12 @@ end)()
 	}
 	pg.base.activity_template[30818] = {
 		mark = 20210506,
-		title_res_tag = "HMSHARDY",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 13,
 		config_client = "",
+		title_res_tag = "HMSHARDY",
 		id = 30818,
 		page_core = "",
 		config_data = {
@@ -80569,13 +80569,13 @@ end)()
 	}
 	pg.base.activity_template[30819] = {
 		mark = 20210506,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30819",
+		title_res_tag = "",
 		id = 30819,
 		page_core = "",
 		time = {
@@ -80621,12 +80621,12 @@ end)()
 	}
 	pg.base.activity_template[30820] = {
 		mark = 20210506,
-		title_res_tag = "HMSHunter",
 		type = 74,
 		login_pop = 0,
 		config_id = 30820,
 		is_show = 12,
 		config_client = "",
+		title_res_tag = "HMSHunter",
 		id = 30820,
 		page_core = "",
 		config_data = {},
@@ -80664,12 +80664,12 @@ end)()
 	}
 	pg.base.activity_template[30821] = {
 		mark = 20210506,
-		title_res_tag = "",
 		page_info = "",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 30821,
 		page_core = "",
 		config_data = {
@@ -80711,13 +80711,13 @@ end)()
 	}
 	pg.base.activity_template[30822] = {
 		mark = 20210610,
-		title_res_tag = "",
 		page_info = "",
 		type = 74,
 		login_pop = 0,
 		config_id = 30822,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30822,
 		page_core = "",
 		config_data = {},
@@ -80751,13 +80751,13 @@ end)()
 	}
 	pg.base.activity_template[30823] = {
 		mark = 20210722,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30823,
 		page_core = "",
 		config_data = {
@@ -80793,13 +80793,13 @@ end)()
 	}
 	pg.base.activity_template[30824] = {
 		mark = 20210722,
-		title_res_tag = "",
 		page_info = "",
 		type = 24,
 		login_pop = 0,
 		config_id = 30825,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30824,
 		page_core = "",
 		config_data = {
@@ -80841,13 +80841,13 @@ end)()
 	}
 	pg.base.activity_template[30825] = {
 		mark = 20210722,
-		title_res_tag = "",
 		page_info = "",
 		type = 37,
 		login_pop = 0,
 		config_id = 9,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30825,
 		page_core = "",
 		config_data = {
@@ -80883,12 +80883,12 @@ end)()
 	}
 	pg.base.activity_template[30826] = {
 		mark = 20210812,
-		title_res_tag = "zhaodaizhuang",
 		type = 3,
 		login_pop = 2,
 		config_id = 21,
 		is_show = 20,
 		config_client = "",
+		title_res_tag = "zhaodaizhuang",
 		id = 30826,
 		page_core = "",
 		config_data = {},
@@ -80926,31 +80926,31 @@ end)()
 	}
 	pg.base.activity_template[30827] = {
 		mark = 20210812,
-		title_res_tag = "huiliu",
 		time = "stop",
 		type = 56,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 9,
 		config_client = "",
+		title_res_tag = "huiliu",
 		id = 30827,
 		page_core = "",
 		config_data = {},
 		page_info = {
-			ui_name = "returnawardpage",
+			class_name = "ReturnAwardPage",
 			ui_name2 = "ReturnAward4RetrunerPage",
-			class_name = "ReturnAwardPage"
+			ui_name = "returnawardpage"
 		}
 	}
 	pg.base.activity_template[30828] = {
 		mark = 20210812,
-		title_res_tag = "",
 		page_info = "",
 		type = 55,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30828,
 		page_core = "",
 		config_data = {
@@ -80988,13 +80988,13 @@ end)()
 	}
 	pg.base.activity_template[30829] = {
 		mark = 20211014,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30829",
+		title_res_tag = "",
 		id = 30829,
 		page_core = "",
 		time = {
@@ -81047,13 +81047,13 @@ end)()
 	}
 	pg.base.activity_template[30830] = {
 		mark = 20211021,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30830,
 		page_core = "",
 		config_data = {
@@ -81089,13 +81089,13 @@ end)()
 	}
 	pg.base.activity_template[30831] = {
 		mark = 20211021,
-		title_res_tag = "",
 		page_info = "",
 		type = 24,
 		login_pop = 0,
 		config_id = 30832,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30831,
 		page_core = "",
 		config_data = {
@@ -81137,13 +81137,13 @@ end)()
 	}
 	pg.base.activity_template[30832] = {
 		mark = 20211021,
-		title_res_tag = "",
 		page_info = "",
 		type = 37,
 		login_pop = 0,
 		config_id = 9,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30832,
 		page_core = "",
 		config_data = {
@@ -81179,13 +81179,13 @@ end)()
 	}
 	pg.base.activity_template[30833] = {
 		mark = 20211111,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30833",
+		title_res_tag = "",
 		id = 30833,
 		page_core = "",
 		time = {
@@ -81230,13 +81230,13 @@ end)()
 	}
 	pg.base.activity_template[30834] = {
 		mark = 20211216,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30834",
+		title_res_tag = "",
 		id = 30834,
 		page_core = "",
 		time = {
@@ -81288,12 +81288,12 @@ end)()
 	}
 	pg.base.activity_template[30835] = {
 		mark = 20220113,
-		id = 30835,
-		title_res_tag = "chuixueouxiang",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 23,
+		title_res_tag = "chuixueouxiang",
+		id = 30835,
 		page_core = "",
 		config_data = {
 			{
@@ -81372,13 +81372,13 @@ end)()
 	}
 	pg.base.activity_template[30836] = {
 		mark = 20220113,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30836",
+		title_res_tag = "",
 		id = 30836,
 		page_core = "",
 		time = {
@@ -81422,13 +81422,13 @@ end)()
 	}
 	pg.base.activity_template[30837] = {
 		mark = 20220113,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30837",
+		title_res_tag = "",
 		id = 30837,
 		page_core = "",
 		time = {
@@ -81472,13 +81472,13 @@ end)()
 	}
 	pg.base.activity_template[30838] = {
 		mark = 20220113,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30838",
+		title_res_tag = "",
 		id = 30838,
 		page_core = "",
 		time = {
@@ -81533,13 +81533,13 @@ end)()
 	}
 	pg.base.activity_template[30839] = {
 		mark = 20220127,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30839,
 		page_core = "",
 		config_data = {
@@ -81575,13 +81575,13 @@ end)()
 	}
 	pg.base.activity_template[30840] = {
 		mark = 20220127,
-		title_res_tag = "",
 		page_info = "",
 		type = 24,
 		login_pop = 0,
 		config_id = 30841,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30840,
 		page_core = "",
 		config_data = {
@@ -81623,13 +81623,13 @@ end)()
 	}
 	pg.base.activity_template[30841] = {
 		mark = 20220127,
-		title_res_tag = "",
 		page_info = "",
 		type = 37,
 		login_pop = 0,
 		config_id = 11,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30841,
 		page_core = "",
 		config_data = {
@@ -81665,13 +81665,13 @@ end)()
 	}
 	pg.base.activity_template[30842] = {
 		mark = 20220513,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30842",
+		title_res_tag = "",
 		id = 30842,
 		page_core = "",
 		time = {
@@ -81715,13 +81715,13 @@ end)()
 	}
 	pg.base.activity_template[30843] = {
 		mark = 20220513,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30843",
+		title_res_tag = "",
 		id = 30843,
 		page_core = "",
 		time = {
@@ -81765,13 +81765,13 @@ end)()
 	}
 	pg.base.activity_template[30844] = {
 		mark = 20220513,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30844",
+		title_res_tag = "",
 		id = 30844,
 		page_core = "",
 		time = {
@@ -81830,13 +81830,13 @@ end)()
 	}
 	pg.base.activity_template[30845] = {
 		mark = 20220521,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30845",
+		title_res_tag = "",
 		id = 30845,
 		page_core = "",
 		time = {
@@ -81897,12 +81897,12 @@ end)()
 	}
 	pg.base.activity_template[30846] = {
 		mark = 20220818,
-		title_res_tag = "",
 		page_info = "",
 		type = 38,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 30846,
 		page_core = "",
 		config_data = {
@@ -82053,30 +82053,30 @@ end)()
 	}
 	pg.base.activity_template[30847] = {
 		mark = 20220818,
-		title_res_tag = "huiliu",
 		time = "stop",
 		type = 56,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 24,
 		config_client = "",
+		title_res_tag = "huiliu",
 		id = 30847,
 		page_core = "",
 		config_data = {},
 		page_info = {
-			ui_name = "returnawardpage",
+			class_name = "ReturnAwardPage",
 			ui_name2 = "ReturnAward4RetrunerPage",
-			class_name = "ReturnAwardPage"
+			ui_name = "returnawardpage"
 		}
 	}
 	pg.base.activity_template[30848] = {
 		mark = 20220818,
-		title_res_tag = "zhaodaizhuang",
 		type = 3,
 		login_pop = 2,
 		config_id = 29,
 		is_show = 50,
 		config_client = "",
+		title_res_tag = "zhaodaizhuang",
 		id = 30848,
 		page_core = "",
 		config_data = {},
@@ -82114,13 +82114,13 @@ end)()
 	}
 	pg.base.activity_template[30849] = {
 		mark = 20220818,
-		title_res_tag = "",
 		page_info = "",
 		type = 55,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30849,
 		page_core = "",
 		config_data = {
@@ -82158,13 +82158,13 @@ end)()
 	}
 	pg.base.activity_template[30850] = {
 		mark = 20221012,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30850",
+		title_res_tag = "",
 		id = 30850,
 		page_core = "",
 		time = {
@@ -82219,13 +82219,13 @@ end)()
 	}
 	pg.base.activity_template[30851] = {
 		mark = 20221012,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30851",
+		title_res_tag = "",
 		id = 30851,
 		page_core = "",
 		time = {
@@ -82269,13 +82269,13 @@ end)()
 	}
 	pg.base.activity_template[30852] = {
 		mark = 20221012,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30852",
+		title_res_tag = "",
 		id = 30852,
 		page_core = "",
 		time = {
@@ -82319,12 +82319,12 @@ end)()
 	}
 	pg.base.activity_template[30853] = {
 		mark = 20221117,
-		id = 30853,
-		title_res_tag = "blackfriday",
 		type = 74,
 		login_pop = 0,
 		config_id = 30853,
 		is_show = 99,
+		title_res_tag = "blackfriday",
+		id = 30853,
 		page_core = "",
 		config_data = {
 			70659,
@@ -82732,13 +82732,13 @@ end)()
 	}
 	pg.base.activity_template[30854] = {
 		mark = 20221117,
-		title_res_tag = "",
 		page_info = "",
 		type = 3,
 		login_pop = 0,
 		config_id = 33,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30854,
 		page_core = "",
 		config_data = {},
@@ -82772,13 +82772,13 @@ end)()
 	}
 	pg.base.activity_template[30855] = {
 		mark = 20221117,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30855",
+		title_res_tag = "",
 		id = 30855,
 		page_core = "",
 		time = {
@@ -82822,13 +82822,13 @@ end)()
 	}
 	pg.base.activity_template[30856] = {
 		mark = 20221117,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30856",
+		title_res_tag = "",
 		id = 30856,
 		page_core = "",
 		time = {
@@ -82872,13 +82872,13 @@ end)()
 	}
 	pg.base.activity_template[30857] = {
 		mark = 20221117,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30857",
+		title_res_tag = "",
 		id = 30857,
 		page_core = "",
 		time = {
@@ -82927,13 +82927,13 @@ end)()
 	}
 	pg.base.activity_template[30858] = {
 		mark = 20230316,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30858",
+		title_res_tag = "",
 		id = 30858,
 		page_core = "",
 		time = {
@@ -82977,13 +82977,13 @@ end)()
 	}
 	pg.base.activity_template[30859] = {
 		mark = 20230316,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30859",
+		title_res_tag = "",
 		id = 30859,
 		page_core = "",
 		time = {
@@ -83027,13 +83027,13 @@ end)()
 	}
 	pg.base.activity_template[30860] = {
 		mark = 20230316,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30860",
+		title_res_tag = "",
 		id = 30860,
 		page_core = "",
 		time = {
@@ -83094,12 +83094,12 @@ end)()
 	}
 	pg.base.activity_template[30861] = {
 		mark = 20230406,
-		title_res_tag = "",
 		page_info = "",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 30861,
 		page_core = "",
 		config_data = {
@@ -83157,13 +83157,13 @@ end)()
 	}
 	pg.base.activity_template[30862] = {
 		mark = 20230406,
-		title_res_tag = "",
 		page_info = "",
 		type = 83,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30862,
 		page_core = "",
 		config_data = {
@@ -83291,12 +83291,12 @@ end)()
 ;(function()
 	pg.base.activity_template[30863] = {
 		mark = 20230406,
-		title_res_tag = "",
 		page_info = "",
 		type = 85,
 		login_pop = 0,
 		config_id = 11,
 		is_show = 0,
+		title_res_tag = "",
 		id = 30863,
 		page_core = "",
 		config_data = {},
@@ -83360,12 +83360,12 @@ end)()
 	}
 	pg.base.activity_template[30864] = {
 		mark = 20230406,
-		title_res_tag = "newserver_main",
 		type = 82,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 15,
 		config_client = "",
+		title_res_tag = "newserver_main",
 		id = 30864,
 		page_core = "",
 		config_data = {
@@ -83606,13 +83606,13 @@ end)()
 	}
 	pg.base.activity_template[30865] = {
 		mark = 20230406,
-		title_res_tag = "",
 		page_info = "",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30865,
 		page_core = "",
 		config_data = {
@@ -83670,13 +83670,13 @@ end)()
 	}
 	pg.base.activity_template[30866] = {
 		mark = 20230406,
-		title_res_tag = "",
 		page_info = "",
 		type = 84,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30866,
 		page_core = "",
 		config_data = {
@@ -83735,12 +83735,12 @@ end)()
 	}
 	pg.base.activity_template[30867] = {
 		mark = 20230406,
-		title_res_tag = "newserver_main2",
 		type = 3,
 		login_pop = 0,
 		config_id = 40,
 		is_show = 15,
 		config_client = "",
+		title_res_tag = "newserver_main2",
 		id = 30867,
 		page_core = "",
 		config_data = {},
@@ -83795,13 +83795,13 @@ end)()
 	}
 	pg.base.activity_template[30868] = {
 		mark = 20230406,
-		title_res_tag = "",
 		page_info = "",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30868,
 		page_core = "",
 		config_data = {
@@ -83854,13 +83854,13 @@ end)()
 	}
 	pg.base.activity_template[30869] = {
 		mark = 20230406,
-		title_res_tag = "",
 		page_info = "",
 		type = 2,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30869,
 		page_core = "",
 		config_data = {
@@ -83926,13 +83926,13 @@ end)()
 	}
 	pg.base.activity_template[30870] = {
 		mark = 20230420,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30870",
+		title_res_tag = "",
 		id = 30870,
 		page_core = "",
 		time = {
@@ -83991,13 +83991,13 @@ end)()
 	}
 	pg.base.activity_template[30871] = {
 		mark = 20230420,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30871",
+		title_res_tag = "",
 		id = 30871,
 		page_core = "",
 		time = {
@@ -84041,13 +84041,13 @@ end)()
 	}
 	pg.base.activity_template[30872] = {
 		mark = 20230511,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30872",
+		title_res_tag = "",
 		id = 30872,
 		page_core = "",
 		time = {
@@ -84100,13 +84100,13 @@ end)()
 	}
 	pg.base.activity_template[30873] = {
 		mark = 20230511,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30873",
+		title_res_tag = "",
 		id = 30873,
 		page_core = "",
 		time = {
@@ -84150,12 +84150,12 @@ end)()
 	}
 	pg.base.activity_template[30874] = {
 		mark = 20230817,
-		title_res_tag = "",
 		page_info = "",
 		type = 38,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 30874,
 		page_core = "",
 		config_data = {
@@ -84329,12 +84329,12 @@ end)()
 	}
 	pg.base.activity_template[30875] = {
 		mark = 20230817,
-		title_res_tag = "huiliu",
 		type = 56,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "huiliu",
 		id = 30875,
 		page_core = "",
 		config_data = {},
@@ -84366,19 +84366,19 @@ end)()
 			}
 		},
 		page_info = {
-			ui_name = "returnawardpage",
+			class_name = "ReturnAwardPage",
 			ui_name2 = "ReturnAward4RetrunerPage",
-			class_name = "ReturnAwardPage"
+			ui_name = "returnawardpage"
 		}
 	}
 	pg.base.activity_template[30876] = {
 		mark = 20230817,
-		title_res_tag = "zhaodaizhuang",
 		type = 3,
 		login_pop = 2,
 		config_id = 45,
 		is_show = 50,
 		config_client = "",
+		title_res_tag = "zhaodaizhuang",
 		id = 30876,
 		page_core = "",
 		config_data = {},
@@ -84416,13 +84416,13 @@ end)()
 	}
 	pg.base.activity_template[30877] = {
 		mark = 20230817,
-		title_res_tag = "",
 		page_info = "",
 		type = 55,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30877,
 		page_core = "",
 		config_data = {
@@ -84460,13 +84460,13 @@ end)()
 	}
 	pg.base.activity_template[30878] = {
 		mark = 20230831,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30878",
+		title_res_tag = "",
 		id = 30878,
 		page_core = "",
 		time = {
@@ -84510,13 +84510,13 @@ end)()
 	}
 	pg.base.activity_template[30879] = {
 		mark = 20230831,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30879",
+		title_res_tag = "",
 		id = 30879,
 		page_core = "",
 		time = {
@@ -84560,13 +84560,13 @@ end)()
 	}
 	pg.base.activity_template[30880] = {
 		mark = 20230831,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30880",
+		title_res_tag = "",
 		id = 30880,
 		page_core = "",
 		time = {
@@ -84623,13 +84623,13 @@ end)()
 	}
 	pg.base.activity_template[30881] = {
 		mark = 20231207,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30881",
+		title_res_tag = "",
 		id = 30881,
 		page_core = "",
 		time = {
@@ -84673,13 +84673,13 @@ end)()
 	}
 	pg.base.activity_template[30882] = {
 		mark = 20231207,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30882",
+		title_res_tag = "",
 		id = 30882,
 		page_core = "",
 		time = {
@@ -84723,13 +84723,13 @@ end)()
 	}
 	pg.base.activity_template[30883] = {
 		mark = 20231207,
-		title_res_tag = "",
 		page_info = "",
 		type = 26,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_data = "activity_drop_30883",
+		title_res_tag = "",
 		id = 30883,
 		page_core = "",
 		time = {
@@ -84786,13 +84786,13 @@ end)()
 	}
 	pg.base.activity_template[30884] = {
 		mark = 20240425,
-		title_res_tag = "newserver_main",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 57,
 		is_show = 51,
 		config_client = "",
+		title_res_tag = "newserver_main",
 		id = 30884,
 		page_core = "",
 		config_data = {},
@@ -84803,14 +84803,14 @@ end)()
 	}
 	pg.base.activity_template[30885] = {
 		mark = 20240425,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30885,
 		page_core = "",
 		config_data = {
@@ -84819,12 +84819,12 @@ end)()
 	}
 	pg.base.activity_template[30886] = {
 		mark = 20240815,
-		title_res_tag = "",
 		page_info = "",
 		type = 38,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 30886,
 		page_core = "",
 		config_data = {
@@ -85029,12 +85029,12 @@ end)()
 	}
 	pg.base.activity_template[30887] = {
 		mark = 20240815,
-		title_res_tag = "huiliu",
 		type = 56,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "huiliu",
 		id = 30887,
 		page_core = "",
 		config_data = {},
@@ -85066,19 +85066,19 @@ end)()
 			}
 		},
 		page_info = {
-			ui_name = "returnawardpage",
+			class_name = "ReturnAwardPage",
 			ui_name2 = "ReturnAward4RetrunerPage",
-			class_name = "ReturnAwardPage"
+			ui_name = "returnawardpage"
 		}
 	}
 	pg.base.activity_template[30888] = {
 		mark = 20240815,
-		title_res_tag = "zhaodaizhuang",
 		type = 3,
 		login_pop = 2,
 		config_id = 61,
 		is_show = 50,
 		config_client = "",
+		title_res_tag = "zhaodaizhuang",
 		id = 30888,
 		page_core = "",
 		config_data = {},
@@ -85116,13 +85116,13 @@ end)()
 	}
 	pg.base.activity_template[30889] = {
 		mark = 20240815,
-		title_res_tag = "",
 		page_info = "",
 		type = 55,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30889,
 		page_core = "",
 		config_data = {
@@ -85160,12 +85160,12 @@ end)()
 	}
 	pg.base.activity_template[30890] = {
 		mark = 20241223,
-		id = 30890,
-		title_res_tag = "Christmas_Gachapon",
 		type = 121,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 1,
+		title_res_tag = "Christmas_Gachapon",
+		id = 30890,
 		page_core = "",
 		config_data = {
 			{
@@ -85239,12 +85239,12 @@ end)()
 	}
 	pg.base.activity_template[30892] = {
 		mark = 20250814,
-		title_res_tag = "",
 		page_info = "",
 		type = 38,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 30892,
 		page_core = "",
 		config_data = {
@@ -85533,12 +85533,12 @@ end)()
 	}
 	pg.base.activity_template[30893] = {
 		mark = 20250814,
-		title_res_tag = "huiliu",
 		type = 56,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "huiliu",
 		id = 30893,
 		page_core = "",
 		config_data = {},
@@ -85570,19 +85570,19 @@ end)()
 			}
 		},
 		page_info = {
-			ui_name = "returnawardpage",
+			class_name = "ReturnAwardPage",
 			ui_name2 = "ReturnAward4RetrunerPage",
-			class_name = "ReturnAwardPage"
+			ui_name = "returnawardpage"
 		}
 	}
 	pg.base.activity_template[30894] = {
 		mark = 20250814,
-		title_res_tag = "zhaodaizhuang",
 		type = 3,
 		login_pop = 2,
 		config_id = 76,
 		is_show = 50,
 		config_client = "",
+		title_res_tag = "zhaodaizhuang",
 		id = 30894,
 		page_core = "",
 		config_data = {},
@@ -85620,13 +85620,13 @@ end)()
 	}
 	pg.base.activity_template[30895] = {
 		mark = 20250814,
-		title_res_tag = "",
 		page_info = "",
 		type = 55,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30895,
 		page_core = "",
 		config_data = {
@@ -85664,7 +85664,6 @@ end)()
 	}
 	pg.base.activity_template[30891] = {
 		mark = 20241223,
-		title_res_tag = "",
 		page_info = "",
 		type = 122,
 		login_pop = 0,
@@ -85672,6 +85671,7 @@ end)()
 		is_show = 0,
 		config_data = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 30891,
 		page_core = "",
 		time = {
@@ -85704,13 +85704,13 @@ end)()
 	}
 	pg.base.activity_template[30896] = {
 		mark = 20260701,
-		title_res_tag = "",
 		page_info = "",
 		type = 55,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30896,
 		page_core = "",
 		config_data = {
@@ -85748,13 +85748,13 @@ end)()
 	}
 	pg.base.activity_template[30897] = {
 		mark = 20260417,
-		title_res_tag = "",
 		page_info = "",
 		type = 2,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30897,
 		page_core = "",
 		config_data = {
@@ -85820,12 +85820,12 @@ end)()
 	}
 	pg.base.activity_template[30898] = {
 		mark = 20260417,
-		title_res_tag = "",
 		page_info = "",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 30898,
 		page_core = "",
 		config_data = {
@@ -85883,13 +85883,13 @@ end)()
 	}
 	pg.base.activity_template[30899] = {
 		mark = 20260417,
-		title_res_tag = "",
 		page_info = "",
 		type = 83,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30899,
 		page_core = "",
 		config_data = {
@@ -86015,12 +86015,12 @@ end)()
 	}
 	pg.base.activity_template[30900] = {
 		mark = 20260417,
-		title_res_tag = "",
 		page_info = "",
 		type = 85,
 		login_pop = 0,
 		config_id = 11,
 		is_show = 0,
+		title_res_tag = "",
 		id = 30900,
 		page_core = "",
 		config_data = {},
@@ -86084,12 +86084,12 @@ end)()
 	}
 	pg.base.activity_template[30901] = {
 		mark = 20260417,
-		title_res_tag = "newserver_main",
 		type = 82,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 51,
 		config_client = "",
+		title_res_tag = "newserver_main",
 		id = 30901,
 		page_core = "",
 		config_data = {
@@ -86330,13 +86330,13 @@ end)()
 	}
 	pg.base.activity_template[30902] = {
 		mark = 20260417,
-		title_res_tag = "",
 		page_info = "",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30902,
 		page_core = "",
 		config_data = {
@@ -86394,13 +86394,13 @@ end)()
 	}
 	pg.base.activity_template[30903] = {
 		mark = 20260417,
-		title_res_tag = "",
 		page_info = "",
 		type = 30,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30903,
 		page_core = "",
 		config_data = {
@@ -86453,13 +86453,13 @@ end)()
 	}
 	pg.base.activity_template[30904] = {
 		mark = 20260417,
-		title_res_tag = "",
 		page_info = "",
 		type = 84,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30904,
 		page_core = "",
 		config_data = {
@@ -86518,12 +86518,12 @@ end)()
 	}
 	pg.base.activity_template[30905] = {
 		mark = 20260417,
-		title_res_tag = "newserver_main",
 		type = 3,
 		login_pop = 0,
 		config_id = 91,
 		is_show = 51,
 		config_client = "",
+		title_res_tag = "newserver_main",
 		id = 30905,
 		page_core = "",
 		config_data = {},
@@ -86578,12 +86578,12 @@ end)()
 	}
 	pg.base.activity_template[30906] = {
 		mark = 20260813,
-		title_res_tag = "zhaodaizhuang",
 		type = 3,
 		login_pop = 2,
 		config_id = 96,
 		is_show = 50,
 		config_client = "",
+		title_res_tag = "zhaodaizhuang",
 		id = 30906,
 		page_core = "",
 		config_data = {},
@@ -86621,12 +86621,12 @@ end)()
 	}
 	pg.base.activity_template[30907] = {
 		mark = 20260813,
-		title_res_tag = "",
 		page_info = "",
 		type = 38,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
+		title_res_tag = "",
 		id = 30907,
 		page_core = "",
 		config_data = {
@@ -86985,12 +86985,12 @@ end)()
 	}
 	pg.base.activity_template[30908] = {
 		mark = 20260813,
-		title_res_tag = "huiliu",
 		type = 56,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 35,
 		config_client = "",
+		title_res_tag = "huiliu",
 		id = 30908,
 		page_core = "",
 		config_data = {},
@@ -87022,20 +87022,20 @@ end)()
 			}
 		},
 		page_info = {
-			ui_name = "returnawardpage",
+			class_name = "ReturnAwardPage",
 			ui_name2 = "ReturnAward4RetrunerPage",
-			class_name = "ReturnAwardPage"
+			ui_name = "returnawardpage"
 		}
 	}
 	pg.base.activity_template[30909] = {
 		mark = 20260813,
-		title_res_tag = "",
 		page_info = "",
 		type = 55,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 30909,
 		page_core = "",
 		config_data = {
@@ -87073,13 +87073,13 @@ end)()
 	}
 	pg.base.activity_template[970000] = {
 		mark = 20260716,
-		title_res_tag = "",
 		page_info = "",
 		type = 136,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 4,
 		config_data = "",
+		title_res_tag = "",
 		id = 970000,
 		page_core = "AuctionGameCoreActivityUI",
 		time = {
@@ -87116,13 +87116,13 @@ end)()
 	}
 	pg.base.activity_template[970001] = {
 		mark = 20260716,
-		title_res_tag = "",
 		page_info = "",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 3,
 		config_client = "",
+		title_res_tag = "",
 		id = 970001,
 		page_core = "AuctionGameCoreActivityUI",
 		config_data = {
@@ -87202,12 +87202,12 @@ end)()
 	}
 	pg.base.activity_template[970002] = {
 		mark = 20260716,
-		title_res_tag = "auction_tab_text_1",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 1,
 		config_client = "",
+		title_res_tag = "auction_tab_text_1",
 		id = 970002,
 		page_core = "AuctionGameCoreActivityUI",
 		config_data = {
@@ -87255,12 +87255,12 @@ end)()
 	}
 	pg.base.activity_template[970003] = {
 		mark = 20260716,
-		id = 970003,
-		title_res_tag = "auction_tab_text_2",
 		type = 74,
 		login_pop = 0,
 		config_id = 970003,
 		is_show = 2,
+		title_res_tag = "auction_tab_text_2",
+		id = 970003,
 		page_core = "AuctionGameCoreActivityUI",
 		config_data = {},
 		time = {
@@ -87304,13 +87304,13 @@ end)()
 	}
 	pg.base.activity_template[990001] = {
 		mark = 20250929,
-		title_res_tag = "",
 		page_info = "",
 		type = 5001,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990001,
 		page_core = "",
 		config_data = {
@@ -87346,13 +87346,13 @@ end)()
 	}
 	pg.base.activity_template[990002] = {
 		mark = 20250929,
-		title_res_tag = "",
 		page_info = "",
 		type = 5002,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990002,
 		page_core = "",
 		config_data = {
@@ -87402,13 +87402,13 @@ end)()
 	}
 	pg.base.activity_template[990003] = {
 		mark = 20250929,
-		title_res_tag = "",
 		page_info = "",
 		type = 5003,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990003,
 		page_core = "",
 		config_data = {
@@ -87451,13 +87451,13 @@ end)()
 	}
 	pg.base.activity_template[990004] = {
 		mark = 20250929,
-		title_res_tag = "",
 		page_info = "",
 		type = 5004,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990004,
 		page_core = "",
 		config_data = {
@@ -87500,13 +87500,13 @@ end)()
 	}
 	pg.base.activity_template[990005] = {
 		mark = 20260205,
-		title_res_tag = "",
 		page_info = "",
 		type = 5001,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990005,
 		page_core = "",
 		config_data = {
@@ -87542,13 +87542,13 @@ end)()
 	}
 	pg.base.activity_template[990006] = {
 		mark = 20260205,
-		title_res_tag = "",
 		page_info = "",
 		type = 5002,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990006,
 		page_core = "",
 		config_data = {
@@ -87598,13 +87598,13 @@ end)()
 	}
 	pg.base.activity_template[990007] = {
 		mark = 20260205,
-		title_res_tag = "",
 		page_info = "",
 		type = 5003,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990007,
 		page_core = "",
 		config_data = {
@@ -87647,13 +87647,13 @@ end)()
 	}
 	pg.base.activity_template[990008] = {
 		mark = 20260205,
-		title_res_tag = "",
 		page_info = "",
 		type = 5004,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990008,
 		page_core = "",
 		config_data = {
@@ -87696,13 +87696,13 @@ end)()
 	}
 	pg.base.activity_template[990009] = {
 		mark = 20260205,
-		title_res_tag = "",
 		page_info = "",
 		type = 800,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990009,
 		page_core = "",
 		config_data = {},
@@ -87736,14 +87736,14 @@ end)()
 	}
 	pg.base.activity_template[990011] = {
 		mark = 20250929,
-		time = "always",
 		page_info = "",
+		time = "always",
 		type = 5001,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 990011,
 		page_core = "",
 		config_data = {
@@ -87752,13 +87752,13 @@ end)()
 	}
 	pg.base.activity_template[990013] = {
 		mark = 20260319,
-		title_res_tag = "",
 		page_info = "",
 		type = 801,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990013,
 		page_core = "",
 		config_data = {},
@@ -87792,13 +87792,13 @@ end)()
 	}
 	pg.base.activity_template[990014] = {
 		mark = 20260319,
-		title_res_tag = "",
 		page_info = "",
 		type = 89,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990014,
 		page_core = "",
 		config_data = {
@@ -87848,13 +87848,13 @@ end)()
 	}
 	pg.base.activity_template[990015] = {
 		mark = 20260319,
-		title_res_tag = "",
 		page_info = "",
 		type = 890,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990015,
 		page_core = "",
 		config_data = {},
@@ -87888,13 +87888,13 @@ end)()
 	}
 	pg.base.activity_template[990016] = {
 		mark = 20260507,
-		title_res_tag = "",
 		page_info = "",
 		type = 5001,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990016,
 		page_core = "",
 		config_data = {
@@ -87930,13 +87930,13 @@ end)()
 	}
 	pg.base.activity_template[990017] = {
 		mark = 20260507,
-		title_res_tag = "",
 		page_info = "",
 		type = 5002,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990017,
 		page_core = "",
 		config_data = {
@@ -87986,13 +87986,13 @@ end)()
 	}
 	pg.base.activity_template[990018] = {
 		mark = 20260507,
-		title_res_tag = "",
 		page_info = "",
 		type = 5003,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990018,
 		page_core = "",
 		config_data = {
@@ -88035,13 +88035,13 @@ end)()
 	}
 	pg.base.activity_template[990019] = {
 		mark = 20260507,
-		title_res_tag = "",
 		page_info = "",
 		type = 5004,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990019,
 		page_core = "",
 		config_data = {
@@ -88084,13 +88084,13 @@ end)()
 	}
 	pg.base.activity_template[990020] = {
 		mark = 20260507,
-		title_res_tag = "",
 		page_info = "",
 		type = 800,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990020,
 		page_core = "",
 		config_data = {},
@@ -88124,13 +88124,13 @@ end)()
 	}
 	pg.base.activity_template[990021] = {
 		mark = 20260605,
-		title_res_tag = "",
 		page_info = "",
 		type = 18,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990021,
 		page_core = "",
 		config_data = {},
@@ -88164,13 +88164,13 @@ end)()
 	}
 	pg.base.activity_template[990022] = {
 		mark = 20260806,
-		title_res_tag = "",
 		page_info = "",
 		type = 5001,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990022,
 		page_core = "",
 		config_data = {
@@ -88206,13 +88206,13 @@ end)()
 	}
 	pg.base.activity_template[990023] = {
 		mark = 20260806,
-		title_res_tag = "",
 		page_info = "",
 		type = 5002,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990023,
 		page_core = "",
 		config_data = {
@@ -88262,13 +88262,13 @@ end)()
 	}
 	pg.base.activity_template[990024] = {
 		mark = 20260806,
-		title_res_tag = "",
 		page_info = "",
 		type = 5003,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990024,
 		page_core = "",
 		config_data = {
@@ -88311,13 +88311,13 @@ end)()
 	}
 	pg.base.activity_template[990025] = {
 		mark = 20260806,
-		title_res_tag = "",
 		page_info = "",
 		type = 5004,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990025,
 		page_core = "",
 		config_data = {
@@ -88360,13 +88360,13 @@ end)()
 	}
 	pg.base.activity_template[990026] = {
 		mark = 20260806,
-		title_res_tag = "",
 		page_info = "",
 		type = 800,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990026,
 		page_core = "",
 		config_data = {},
@@ -88400,13 +88400,13 @@ end)()
 	}
 	pg.base.activity_template[990027] = {
 		mark = 20261105,
-		title_res_tag = "",
 		page_info = "",
 		type = 5001,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990027,
 		page_core = "",
 		config_data = {
@@ -88442,13 +88442,13 @@ end)()
 	}
 	pg.base.activity_template[990028] = {
 		mark = 20261105,
-		title_res_tag = "",
 		page_info = "",
 		type = 5002,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990028,
 		page_core = "",
 		config_data = {
@@ -88498,13 +88498,13 @@ end)()
 	}
 	pg.base.activity_template[990029] = {
 		mark = 20261105,
-		title_res_tag = "",
 		page_info = "",
 		type = 5003,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990029,
 		page_core = "",
 		config_data = {
@@ -88547,13 +88547,13 @@ end)()
 	}
 	pg.base.activity_template[990030] = {
 		mark = 20261105,
-		title_res_tag = "",
 		page_info = "",
 		type = 5004,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990030,
 		page_core = "",
 		config_data = {
@@ -88596,13 +88596,13 @@ end)()
 	}
 	pg.base.activity_template[990031] = {
 		mark = 20261105,
-		title_res_tag = "",
 		page_info = "",
 		type = 800,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
 		config_client = "",
+		title_res_tag = "",
 		id = 990031,
 		page_core = "",
 		config_data = {},
@@ -88636,26 +88636,26 @@ end)()
 	}
 	pg.base.activity_template[999901] = {
 		mark = 20250929,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 800,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 999901,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000000] = {
 		mark = 20261008,
-		title_res_tag = "aersasi_pt",
 		time = "stop",
 		type = 74,
 		login_pop = 0,
 		config_id = 51031,
 		is_show = 49,
+		title_res_tag = "aersasi_pt",
 		id = 1000000,
 		page_core = "",
 		config_data = {},
@@ -88676,12 +88676,12 @@ end)()
 	}
 	pg.base.activity_template[1000001] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re2_1",
 		time = "stop",
 		type = 174,
 		login_pop = 0,
 		config_id = 1000001,
 		is_show = 2,
+		title_res_tag = "ActivityRemasterCore_re2_1",
 		id = 1000001,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -88702,8 +88702,8 @@ end)()
 	}
 	pg.base.activity_template[1000002] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -88749,18 +88749,18 @@ end)()
 				1
 			},
 			PT_ACT = 1000001,
-			painting = "fage_pt",
-			use_secretary = false
+			use_secretary = false,
+			painting = "fage_pt"
 		}
 	}
 	pg.base.activity_template[1000003] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re2_2",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "ActivityRemasterCore_re2_2",
 		id = 1000003,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {
@@ -88782,8 +88782,8 @@ end)()
 	}
 	pg.base.activity_template[1000004] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -88808,14 +88808,14 @@ end)()
 	}
 	pg.base.activity_template[1000005] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000005,
 		page_core = "",
 		config_data = {
@@ -88843,14 +88843,14 @@ end)()
 	}
 	pg.base.activity_template[1000006] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000006,
 		page_core = "",
 		config_data = {
@@ -88862,8 +88862,8 @@ end)()
 	}
 	pg.base.activity_template[1000007] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 15,
@@ -88910,13 +88910,13 @@ end)()
 	}
 	pg.base.activity_template[1000008] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re2_3",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 100001,
 		is_show = 3,
 		config_client = "",
+		title_res_tag = "ActivityRemasterCore_re2_3",
 		id = 1000008,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -88927,12 +88927,12 @@ end)()
 	}
 	pg.base.activity_template[1000009] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re2_4",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 4,
+		title_res_tag = "ActivityRemasterCore_re2_4",
 		id = 1000009,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {
@@ -88997,26 +88997,26 @@ end)()
 	}
 	pg.base.activity_template[1000010] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 31,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000010,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000011] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re2_5",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 1001,
 		is_show = 5,
+		title_res_tag = "ActivityRemasterCore_re2_5",
 		id = 1000011,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -89030,8 +89030,8 @@ end)()
 	}
 	pg.base.activity_template[1000012] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -89048,12 +89048,12 @@ end)()
 	}
 	pg.base.activity_template[1000021] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re3_1",
 		time = "stop",
 		type = 174,
 		login_pop = 0,
 		config_id = 1000021,
 		is_show = 2,
+		title_res_tag = "ActivityRemasterCore_re3_1",
 		id = 1000021,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -89074,8 +89074,8 @@ end)()
 	}
 	pg.base.activity_template[1000022] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -89126,18 +89126,18 @@ end)()
 				1
 			},
 			PT_ACT = 1000021,
-			painting = "birui_alter_pt",
-			use_secretary = false
+			use_secretary = false,
+			painting = "birui_alter_pt"
 		}
 	}
 	pg.base.activity_template[1000023] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re3_2",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "ActivityRemasterCore_re3_2",
 		id = 1000023,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {
@@ -89160,8 +89160,8 @@ end)()
 	}
 	pg.base.activity_template[1000024] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -89188,14 +89188,14 @@ end)()
 	}
 	pg.base.activity_template[1000025] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000025,
 		page_core = "",
 		config_data = {
@@ -89224,14 +89224,14 @@ end)()
 	}
 	pg.base.activity_template[1000026] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000026,
 		page_core = "",
 		config_data = {
@@ -89245,8 +89245,8 @@ end)()
 ;(function()
 	pg.base.activity_template[1000027] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 16,
@@ -89295,13 +89295,13 @@ end)()
 	}
 	pg.base.activity_template[1000028] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re3_3",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 100002,
 		is_show = 3,
 		config_client = "",
+		title_res_tag = "ActivityRemasterCore_re3_3",
 		id = 1000028,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -89312,12 +89312,12 @@ end)()
 	}
 	pg.base.activity_template[1000029] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re3_4",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 4,
+		title_res_tag = "ActivityRemasterCore_re3_4",
 		id = 1000029,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {
@@ -89382,26 +89382,26 @@ end)()
 	}
 	pg.base.activity_template[1000030] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 32,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000030,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000031] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re3_5",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 1002,
 		is_show = 5,
+		title_res_tag = "ActivityRemasterCore_re3_5",
 		id = 1000031,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -89415,8 +89415,8 @@ end)()
 	}
 	pg.base.activity_template[1000032] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -89433,26 +89433,26 @@ end)()
 	}
 	pg.base.activity_template[1000035] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 1000027,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000035,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000041] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re4_1",
 		time = "stop",
 		type = 174,
 		login_pop = 0,
 		config_id = 1000041,
 		is_show = 2,
+		title_res_tag = "ActivityRemasterCore_re4_1",
 		id = 1000041,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -89473,8 +89473,8 @@ end)()
 	}
 	pg.base.activity_template[1000042] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -89529,18 +89529,18 @@ end)()
 				1
 			},
 			PT_ACT = 1000041,
-			painting = "xipeier_pt",
-			use_secretary = false
+			use_secretary = false,
+			painting = "xipeier_pt"
 		}
 	}
 	pg.base.activity_template[1000043] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re4_2",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "ActivityRemasterCore_re4_2",
 		id = 1000043,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {
@@ -89563,8 +89563,8 @@ end)()
 	}
 	pg.base.activity_template[1000044] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -89591,14 +89591,14 @@ end)()
 	}
 	pg.base.activity_template[1000045] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000045,
 		page_core = "",
 		config_data = {
@@ -89629,14 +89629,14 @@ end)()
 	}
 	pg.base.activity_template[1000046] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000046,
 		page_core = "",
 		config_data = {
@@ -89648,8 +89648,8 @@ end)()
 	}
 	pg.base.activity_template[1000047] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 16,
@@ -89698,13 +89698,13 @@ end)()
 	}
 	pg.base.activity_template[1000048] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re4_3",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 100003,
 		is_show = 3,
 		config_client = "",
+		title_res_tag = "ActivityRemasterCore_re4_3",
 		id = 1000048,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -89715,12 +89715,12 @@ end)()
 	}
 	pg.base.activity_template[1000049] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re4_4",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 4,
+		title_res_tag = "ActivityRemasterCore_re4_4",
 		id = 1000049,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {
@@ -89775,26 +89775,26 @@ end)()
 	}
 	pg.base.activity_template[1000050] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 34,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000050,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000051] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re4_5",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 1003,
 		is_show = 5,
+		title_res_tag = "ActivityRemasterCore_re4_5",
 		id = 1000051,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -89808,8 +89808,8 @@ end)()
 	}
 	pg.base.activity_template[1000052] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -89826,28 +89826,28 @@ end)()
 	}
 	pg.base.activity_template[1000053] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 110,
 		login_pop = 0,
 		config_id = 12,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000053,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000054] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000054,
 		page_core = "",
 		config_data = {
@@ -89860,26 +89860,26 @@ end)()
 	}
 	pg.base.activity_template[1000055] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 1000047,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000055,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000056] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re4_6",
 		time = "stop",
 		type = 115,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 6,
+		title_res_tag = "ActivityRemasterCore_re4_6",
 		id = 1000056,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -89888,11 +89888,11 @@ end)()
 			ui_name = "UrExchangeZ52RePage"
 		},
 		config_client = {
-			shopId = 1000042,
-			PT_ACT = 1000041,
+			expedition = 9803,
 			activitytime = 1000045,
 			PT_ACT_UR = 1000057,
-			expedition = 9803,
+			PT_ACT = 1000041,
+			shopId = 1000042,
 			taskConfig = {
 				{
 					1,
@@ -89956,28 +89956,28 @@ end)()
 	}
 	pg.base.activity_template[1000057] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 174,
 		login_pop = 0,
 		config_id = 1000057,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000057,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000058] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000058,
 		page_core = "",
 		config_data = {
@@ -89994,12 +89994,12 @@ end)()
 	}
 	pg.base.activity_template[1000061] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re5_2",
 		time = "stop",
 		type = 174,
 		login_pop = 0,
 		config_id = 1000061,
 		is_show = 2,
+		title_res_tag = "ActivityRemasterCore_re5_2",
 		id = 1000061,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -90020,8 +90020,8 @@ end)()
 	}
 	pg.base.activity_template[1000062] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -90068,18 +90068,18 @@ end)()
 				1
 			},
 			PT_ACT = 1000061,
-			painting = "andelieyam_pt",
-			use_secretary = false
+			use_secretary = false,
+			painting = "andelieyam_pt"
 		}
 	}
 	pg.base.activity_template[1000063] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re5_1",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "ActivityRemasterCore_re5_1",
 		id = 1000063,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {
@@ -90102,8 +90102,8 @@ end)()
 	}
 	pg.base.activity_template[1000064] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -90130,14 +90130,14 @@ end)()
 	}
 	pg.base.activity_template[1000065] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000065,
 		page_core = "",
 		config_data = {
@@ -90165,14 +90165,14 @@ end)()
 	}
 	pg.base.activity_template[1000066] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000066,
 		page_core = "",
 		config_data = {
@@ -90184,8 +90184,8 @@ end)()
 	}
 	pg.base.activity_template[1000067] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 17,
@@ -90234,13 +90234,13 @@ end)()
 	}
 	pg.base.activity_template[1000068] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re5_3",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 100004,
 		is_show = 3,
 		config_client = "",
+		title_res_tag = "ActivityRemasterCore_re5_3",
 		id = 1000068,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -90251,12 +90251,12 @@ end)()
 	}
 	pg.base.activity_template[1000069] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re5_4",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 4,
+		title_res_tag = "ActivityRemasterCore_re5_4",
 		id = 1000069,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {
@@ -90321,26 +90321,26 @@ end)()
 	}
 	pg.base.activity_template[1000070] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 35,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000070,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000071] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re5_5",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 1004,
 		is_show = 5,
+		title_res_tag = "ActivityRemasterCore_re5_5",
 		id = 1000071,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -90354,8 +90354,8 @@ end)()
 	}
 	pg.base.activity_template[1000072] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -90372,28 +90372,28 @@ end)()
 	}
 	pg.base.activity_template[1000075] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 1000067,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000075,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000076] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000076,
 		page_core = "",
 		config_data = {
@@ -90410,12 +90410,12 @@ end)()
 	}
 	pg.base.activity_template[1000081] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re6_1",
 		time = "stop",
 		type = 174,
 		login_pop = 0,
 		config_id = 1000081,
 		is_show = 2,
+		title_res_tag = "ActivityRemasterCore_re6_1",
 		id = 1000081,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -90436,8 +90436,8 @@ end)()
 	}
 	pg.base.activity_template[1000082] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -90488,18 +90488,18 @@ end)()
 				1
 			},
 			PT_ACT = 1000081,
-			painting = "guangrong_meta_pt",
-			use_secretary = false
+			use_secretary = false,
+			painting = "guangrong_meta_pt"
 		}
 	}
 	pg.base.activity_template[1000083] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re6_2",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "ActivityRemasterCore_re6_2",
 		id = 1000083,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {
@@ -90522,8 +90522,8 @@ end)()
 	}
 	pg.base.activity_template[1000084] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -90550,14 +90550,14 @@ end)()
 	}
 	pg.base.activity_template[1000085] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000085,
 		page_core = "",
 		config_data = {
@@ -90588,14 +90588,14 @@ end)()
 	}
 	pg.base.activity_template[1000086] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000086,
 		page_core = "",
 		config_data = {
@@ -90607,8 +90607,8 @@ end)()
 	}
 	pg.base.activity_template[1000087] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 17,
@@ -90657,13 +90657,13 @@ end)()
 	}
 	pg.base.activity_template[1000088] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re6_3",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 100005,
 		is_show = 3,
 		config_client = "",
+		title_res_tag = "ActivityRemasterCore_re6_3",
 		id = 1000088,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -90674,12 +90674,12 @@ end)()
 	}
 	pg.base.activity_template[1000089] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re6_4",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 4,
+		title_res_tag = "ActivityRemasterCore_re6_4",
 		id = 1000089,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {
@@ -90742,26 +90742,26 @@ end)()
 	}
 	pg.base.activity_template[1000090] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 36,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000090,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000091] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re6_5",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 1005,
 		is_show = 5,
+		title_res_tag = "ActivityRemasterCore_re6_5",
 		id = 1000091,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -90775,8 +90775,8 @@ end)()
 	}
 	pg.base.activity_template[1000092] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -90793,28 +90793,28 @@ end)()
 	}
 	pg.base.activity_template[1000093] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 110,
 		login_pop = 0,
 		config_id = 13,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000093,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000094] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000094,
 		page_core = "",
 		config_data = {
@@ -90827,26 +90827,26 @@ end)()
 	}
 	pg.base.activity_template[1000095] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 1000087,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000095,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000096] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re6_6",
 		time = "stop",
 		type = 115,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 6,
+		title_res_tag = "ActivityRemasterCore_re6_6",
 		id = 1000096,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -90855,11 +90855,11 @@ end)()
 			ui_name = "UrExTrafalgarRePage"
 		},
 		config_client = {
-			shopId = 1000082,
-			PT_ACT = 1000081,
+			expedition = 9804,
 			activitytime = 1000085,
 			PT_ACT_UR = 1000098,
-			expedition = 9804,
+			PT_ACT = 1000081,
+			shopId = 1000082,
 			taskConfig = {
 				{
 					1,
@@ -90923,14 +90923,14 @@ end)()
 	}
 	pg.base.activity_template[1000097] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000097,
 		page_core = "",
 		config_data = {
@@ -90947,26 +90947,26 @@ end)()
 	}
 	pg.base.activity_template[1000098] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 174,
 		login_pop = 0,
 		config_id = 1000098,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000098,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000101] = {
 		mark = 20261008,
-		title_res_tag = "aersasi_pt",
 		time = "stop",
 		type = 174,
 		login_pop = 0,
 		config_id = 1000101,
 		is_show = 2,
+		title_res_tag = "aersasi_pt",
 		id = 1000101,
 		page_core = "SecretsAbyssCoreActivityReUI",
 		config_data = {},
@@ -90987,8 +90987,8 @@ end)()
 	}
 	pg.base.activity_template[1000102] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -91037,18 +91037,18 @@ end)()
 				1
 			},
 			PT_ACT = 1000101,
-			painting = "dadan_pt",
-			use_secretary = false
+			use_secretary = false,
+			painting = "dadan_pt"
 		}
 	}
 	pg.base.activity_template[1000103] = {
 		mark = 20261008,
-		title_res_tag = "aersasi_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "aersasi_main",
 		id = 1000103,
 		page_core = "SecretsAbyssCoreActivityReUI",
 		config_data = {
@@ -91064,12 +91064,12 @@ end)()
 			ui_name = "SecretsAbyssMainRePage"
 		},
 		config_client = {
+			first_story = "QIYUANXIADEMIMI1",
 			order = 1,
-			roll_task = 21819,
 			PT_ACT = 1000101,
 			task_id = 10000278,
 			entrance_bg = "activitybanner/temp1054",
-			first_story = "QIYUANXIADEMIMI1",
+			roll_task = 21819,
 			AwardPreviewPos = {
 				-500,
 				-68,
@@ -91127,8 +91127,8 @@ end)()
 	}
 	pg.base.activity_template[1000104] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -91154,14 +91154,14 @@ end)()
 	}
 	pg.base.activity_template[1000105] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000105,
 		page_core = "",
 		config_data = {
@@ -91190,14 +91190,14 @@ end)()
 	}
 	pg.base.activity_template[1000106] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000106,
 		page_core = "",
 		config_data = {
@@ -91209,8 +91209,8 @@ end)()
 	}
 	pg.base.activity_template[1000107] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 15,
@@ -91257,13 +91257,13 @@ end)()
 	}
 	pg.base.activity_template[1000108] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re7_1",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 3,
 		config_client = "",
+		title_res_tag = "ActivityRemasterCore_re7_1",
 		id = 1000108,
 		page_core = "SecretsAbyssCoreActivityReUI",
 		config_data = {
@@ -91303,12 +91303,12 @@ end)()
 	}
 	pg.base.activity_template[1000109] = {
 		mark = 20261008,
-		title_res_tag = "ActivityRemasterCore_re7_2",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 1006,
 		is_show = 4,
+		title_res_tag = "ActivityRemasterCore_re7_2",
 		id = 1000109,
 		page_core = "SecretsAbyssCoreActivityReUI",
 		config_data = {},
@@ -91322,8 +91322,8 @@ end)()
 	}
 	pg.base.activity_template[1000110] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -91340,14 +91340,14 @@ end)()
 	}
 	pg.base.activity_template[1000111] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000111,
 		page_core = "",
 		config_data = {
@@ -91364,14 +91364,14 @@ end)()
 	}
 	pg.base.activity_template[1000112] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 112,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000112,
 		page_core = "",
 		config_data = {
@@ -91407,12 +91407,12 @@ end)()
 	}
 	pg.base.activity_template[1000121] = {
 		mark = 20261008,
-		title_res_tag = "aersasi_pt",
 		time = "stop",
 		type = 174,
 		login_pop = 0,
 		config_id = 1000121,
 		is_show = 2,
+		title_res_tag = "aersasi_pt",
 		id = 1000121,
 		page_core = "TianYuTianYuanCoreActivityReUI",
 		config_data = {},
@@ -91433,8 +91433,8 @@ end)()
 	}
 	pg.base.activity_template[1000122] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -91484,18 +91484,18 @@ end)()
 				1
 			},
 			PT_ACT = 1000121,
-			painting = "qianjian_pt",
-			use_secretary = false
+			use_secretary = false,
+			painting = "qianjian_pt"
 		}
 	}
 	pg.base.activity_template[1000123] = {
 		mark = 20261008,
-		title_res_tag = "aersasi_main",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "aersasi_main",
 		id = 1000123,
 		page_core = "TianYuTianYuanCoreActivityReUI",
 		config_data = {
@@ -91511,9 +91511,9 @@ end)()
 			ui_name = "TianYuTianYuanMainRePage"
 		},
 		config_client = {
-			PT_ACT = 1000121,
 			task_id = 10000338,
 			entrance_bg = "activitybanner/temp1064",
+			PT_ACT = 1000121,
 			AwardPreviewPos = {
 				-500,
 				-68,
@@ -91523,8 +91523,8 @@ end)()
 	}
 	pg.base.activity_template[1000124] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -91551,14 +91551,14 @@ end)()
 	}
 	pg.base.activity_template[1000125] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000125,
 		page_core = "",
 		config_data = {
@@ -91589,14 +91589,14 @@ end)()
 	}
 	pg.base.activity_template[1000126] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000126,
 		page_core = "",
 		config_data = {
@@ -91608,8 +91608,8 @@ end)()
 	}
 	pg.base.activity_template[1000127] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 16,
@@ -91658,13 +91658,13 @@ end)()
 	}
 	pg.base.activity_template[1000128] = {
 		mark = 20261008,
-		title_res_tag = "activity",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 100006,
 		is_show = 4,
 		config_client = "",
+		title_res_tag = "activity",
 		id = 1000128,
 		page_core = "TianYuTianYuanCoreActivityReUI",
 		config_data = {},
@@ -91675,12 +91675,12 @@ end)()
 	}
 	pg.base.activity_template[1000129] = {
 		mark = 20261008,
-		title_res_tag = "bifangzhiyin",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 5,
+		title_res_tag = "bifangzhiyin",
 		id = 1000129,
 		page_core = "TianYuTianYuanCoreActivityReUI",
 		config_data = {
@@ -91745,26 +91745,26 @@ end)()
 	}
 	pg.base.activity_template[1000130] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 37,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000130,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000131] = {
 		mark = 20261008,
-		title_res_tag = "YidaliV2_login",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 1007,
 		is_show = 6,
+		title_res_tag = "YidaliV2_login",
 		id = 1000131,
 		page_core = "TianYuTianYuanCoreActivityReUI",
 		config_data = {},
@@ -91778,8 +91778,8 @@ end)()
 	}
 	pg.base.activity_template[1000132] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -91796,28 +91796,28 @@ end)()
 	}
 	pg.base.activity_template[1000133] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 110,
 		login_pop = 0,
 		config_id = 14,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000133,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000134] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000134,
 		page_core = "",
 		config_data = {
@@ -91830,26 +91830,26 @@ end)()
 	}
 	pg.base.activity_template[1000135] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 1000127,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000135,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000136] = {
 		mark = 20261008,
-		title_res_tag = "urexchange",
 		time = "stop",
 		type = 115,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 3,
+		title_res_tag = "urexchange",
 		id = 1000136,
 		page_core = "TianYuTianYuanCoreActivityReUI",
 		config_data = {},
@@ -91858,11 +91858,11 @@ end)()
 			ui_name = "TianYuTianYuanURExchangeRePage"
 		},
 		config_client = {
-			shopId = 1000122,
-			PT_ACT = 1000121,
+			expedition = 9805,
 			activitytime = 1000122,
 			PT_ACT_UR = 1000137,
-			expedition = 9805,
+			PT_ACT = 1000121,
+			shopId = 1000122,
 			taskConfig = {
 				{
 					1,
@@ -91926,28 +91926,28 @@ end)()
 	}
 	pg.base.activity_template[1000137] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 174,
 		login_pop = 0,
 		config_id = 1000137,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000137,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000138] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000138,
 		page_core = "",
 		config_data = {
@@ -91965,26 +91965,26 @@ end)()
 	}
 	pg.base.activity_template[1000140] = {
 		mark = 20261008,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000140,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000141] = {
 		mark = 20261203,
-		title_res_tag = "HelenaCoreActivity_subtitle_5",
 		time = "stop",
 		type = 174,
 		login_pop = 0,
 		config_id = 1000141,
 		is_show = 2,
+		title_res_tag = "HelenaCoreActivity_subtitle_5",
 		id = 1000141,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -92005,8 +92005,8 @@ end)()
 	}
 	pg.base.activity_template[1000142] = {
 		mark = 20261203,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 14,
 		login_pop = 0,
 		config_id = 0,
@@ -92062,18 +92062,18 @@ end)()
 				1
 			},
 			PT_ACT = 1000141,
-			painting = "kelifulan_alter_pt",
-			use_secretary = false
+			use_secretary = false,
+			painting = "kelifulan_alter_pt"
 		}
 	}
 	pg.base.activity_template[1000143] = {
 		mark = 20261203,
-		title_res_tag = "HelenaCoreActivity_subtitle_4",
 		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 1,
+		title_res_tag = "HelenaCoreActivity_subtitle_4",
 		id = 1000143,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {
@@ -92089,9 +92089,9 @@ end)()
 			ui_name = "HelenaMainRePage"
 		},
 		config_client = {
-			PT_ACT = 1000141,
 			task_id = 10000534,
 			entrance_bg = "activitybanner/temp1068",
+			PT_ACT = 1000141,
 			AwardPreviewPos = {
 				-500,
 				-68,
@@ -92101,8 +92101,8 @@ end)()
 	}
 	pg.base.activity_template[1000144] = {
 		mark = 20261203,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 12,
 		login_pop = 0,
 		config_id = 0,
@@ -92129,14 +92129,14 @@ end)()
 	}
 	pg.base.activity_template[1000145] = {
 		mark = 20261203,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000145,
 		page_core = "",
 		config_data = {
@@ -92167,14 +92167,14 @@ end)()
 	}
 	pg.base.activity_template[1000146] = {
 		mark = 20261203,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 27,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000146,
 		page_core = "",
 		config_data = {
@@ -92186,8 +92186,8 @@ end)()
 	}
 	pg.base.activity_template[1000147] = {
 		mark = 20261203,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 1,
 		login_pop = 0,
 		config_id = 16,
@@ -92236,13 +92236,13 @@ end)()
 	}
 	pg.base.activity_template[1000148] = {
 		mark = 20261203,
-		title_res_tag = "HelenaCoreActivity_subtitle_2",
 		time = "stop",
 		type = 87,
 		login_pop = 0,
 		config_id = 100007,
 		is_show = 4,
 		config_client = "",
+		title_res_tag = "HelenaCoreActivity_subtitle_2",
 		id = 1000148,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -92253,12 +92253,12 @@ end)()
 	}
 	pg.base.activity_template[1000149] = {
 		mark = 20261203,
-		title_res_tag = "HelenaCoreActivity_subtitle_3",
 		time = "stop",
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
 		is_show = 5,
+		title_res_tag = "HelenaCoreActivity_subtitle_3",
 		id = 1000149,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {
@@ -92324,26 +92324,26 @@ end)()
 	}
 	pg.base.activity_template[1000150] = {
 		mark = 20261203,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 58,
 		login_pop = 0,
 		config_id = 38,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000150,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000151] = {
 		mark = 20261203,
-		title_res_tag = "ActivityRemasterCore_re7_2",
 		time = "stop",
 		type = 3,
 		login_pop = 0,
 		config_id = 1008,
 		is_show = 6,
+		title_res_tag = "ActivityRemasterCore_re7_2",
 		id = 1000151,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -92357,8 +92357,8 @@ end)()
 	}
 	pg.base.activity_template[1000152] = {
 		mark = 20261203,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 80,
 		login_pop = 0,
 		config_id = 0,
@@ -92377,28 +92377,28 @@ end)()
 ;(function()
 	pg.base.activity_template[1000153] = {
 		mark = 20261203,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 110,
 		login_pop = 0,
 		config_id = 16,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000153,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000154] = {
 		mark = 20261203,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000154,
 		page_core = "",
 		config_data = {
@@ -92411,26 +92411,26 @@ end)()
 	}
 	pg.base.activity_template[1000155] = {
 		mark = 20261203,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 10,
 		login_pop = 0,
 		config_id = 1000147,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000155,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000156] = {
 		mark = 20261203,
-		title_res_tag = "HelenaCoreActivity_subtitle_6",
 		time = "stop",
 		type = 115,
 		login_pop = 0,
 		config_id = 1,
 		is_show = 3,
+		title_res_tag = "HelenaCoreActivity_subtitle_6",
 		id = 1000156,
 		page_core = "ActivityRemasterCoreActivityAdaptUI",
 		config_data = {},
@@ -92439,11 +92439,11 @@ end)()
 			ui_name = "HelenaUrExchangeRePage"
 		},
 		config_client = {
-			shopId = 1000142,
-			PT_ACT = 1000141,
+			expedition = 9806,
 			activitytime = 1000142,
 			PT_ACT_UR = 1000157,
-			expedition = 9806,
+			PT_ACT = 1000141,
+			shopId = 1000142,
 			taskConfig = {
 				{
 					1,
@@ -92507,28 +92507,28 @@ end)()
 	}
 	pg.base.activity_template[1000157] = {
 		mark = 20261203,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 174,
 		login_pop = 0,
 		config_id = 1000157,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000157,
 		page_core = "",
 		config_data = {}
 	}
 	pg.base.activity_template[1000158] = {
 		mark = 20261203,
-		time = "stop",
 		page_info = "",
+		time = "stop",
 		type = 13,
 		login_pop = 0,
 		config_id = 0,
 		is_show = 0,
-		title_res_tag = "",
 		config_client = "",
+		title_res_tag = "",
 		id = 1000158,
 		page_core = "",
 		config_data = {

@@ -300,8 +300,8 @@ end
 
 function var_0_0.Reset(arg_22_0)
 	arg_22_0.data = {
-		sortData = "Level",
 		displayCustomName = true,
+		sortData = "Level",
 		nationData = {},
 		rarityData = {}
 	}

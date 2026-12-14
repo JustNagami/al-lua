@@ -1,15 +1,15 @@
 local var_0_0 = class("IslandIllustration", import("model.vo.BaseVO"))
 
 var_0_0.TYPES = {
+	NPC = 2,
 	ITEM = 3,
-	CHAR = 1,
 	FISH = 4,
-	NPC = 2
+	CHAR = 1
 }
 var_0_0.STATUS = {
-	CAN_UNLOCK = 2,
+	UNLOCK = 3,
 	LOCK = 1,
-	UNLOCK = 3
+	CAN_UNLOCK = 2
 }
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)

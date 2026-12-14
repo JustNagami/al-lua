@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 3,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "概率触发器",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 			},
 			arg_list = {
 				rant = 7000,
-				skill_id = 802340,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				skill_id = 802340
 			}
 		}
 	}

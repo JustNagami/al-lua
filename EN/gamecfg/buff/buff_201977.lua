@@ -1,7 +1,7 @@
 return {
-	time = 8.1,
-	name = "2026信标BOSS 可怖meta 火之奥秘 燃烧",
 	init_effect = "",
+	name = "2026信标BOSS 可怖meta 火之奥秘 燃烧",
+	time = 8.1,
 	stack = 1,
 	id = 201977,
 	picture = "",
@@ -13,13 +13,13 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0.3,
 				attr = "cannonPower",
-				exposeGroup = 1,
 				time = 2,
 				cloakExpose = 36,
-				number = 5,
+				exposeGroup = 1,
 				dotType = 1,
-				k = 0.3
+				number = 5
 			}
 		},
 		{

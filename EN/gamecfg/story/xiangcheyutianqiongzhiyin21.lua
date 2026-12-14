@@ -7,14 +7,14 @@ return {
 	},
 	scripts = {
 		{
-			actor = 900332,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Ah! Assistant. There you are.",
 			bgm = "theme-weimu",
+			actor = 900332,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Ah! Assistant. There you are.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -24,8 +24,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "Anzeel assigns me a task the moment I enter the building, not even giving me the time to ask questions.",
@@ -122,28 +122,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_cccpv2_7",
+			bgm = "theme-uc",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Anzeel pushed a strange button, and her pleasant holiday home instantly transforms into a formal conference hall.",
-			bgm = "theme-uc",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			dir = 1,
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "There are faces I've seen over the past few days as well as complete strangers, with some hazy and black figures thrown in for good measure. That must be what she means by \"voice only.\"",
@@ -291,8 +291,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "Despite this being an unplanned meeting, it moves on to the voting stage smoothly and quickly.",
@@ -302,29 +302,29 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Topic One: Shall the Council's observation activities proceed as scheduled tomorrow?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -332,13 +332,13 @@ return {
 			}
 		},
 		{
-			bgName = "bg_cccpv2_7",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_cccpv2_7",
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -370,20 +370,20 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "22 in favor, 0 against, 0 abstentions. Topic one is approved unanimously.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -391,8 +391,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "Tomorrow is the important date that Helena specifically set. Whatever she's planning, I hope it goes well.",
@@ -415,13 +415,13 @@ return {
 			}
 		},
 		{
-			bgName = "bg_cccpv2_7",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_cccpv2_7",
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -453,20 +453,20 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "15 in favor, 1 against, 6 abstentions. Topic two is approved with a majority.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -474,8 +474,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "For this topic, Aoste, Colette, Eutopia, Ryouko, Li Hua, Steven Jr., and Ludwig, among others, voted in favor.",
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "Meanwhile, Sophia voted against it.",
@@ -496,8 +496,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "Anzeel, Princess Maria, and some others abstained. So did I.",
@@ -533,13 +533,13 @@ return {
 			}
 		},
 		{
-			bgName = "bg_cccpv2_7",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_cccpv2_7",
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -571,20 +571,20 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "11 in favor, 4 against, 7 abstentions. There are more in favor than against, but it's not enough to reach a majority. It seems we've hit an impasse.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -618,13 +618,13 @@ return {
 			}
 		},
 		{
-			actor = 900284,
 			nameColor = "#A9F548FF",
-			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Observer Zero",
 			side = 2,
+			bgName = "bg_cccpv2_7",
+			dir = 1,
+			actor = 900284,
+			actorName = "Observer Zero",
+			hidePaintObj = true,
 			say = "Antiochus system is online. Orders received.",
 			typewriter = {
 				speed = 0.05,
@@ -671,13 +671,13 @@ return {
 			}
 		},
 		{
-			actor = 900284,
 			nameColor = "#A9F548FF",
-			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Observer Zero",
 			side = 2,
+			bgName = "bg_cccpv2_7",
+			dir = 1,
+			actor = 900284,
+			actorName = "Observer Zero",
+			hidePaintObj = true,
 			say = "Chairwoman and members of the committee, the Antiochus system has reached a conclusion.",
 			typewriter = {
 				speed = 0.05,
@@ -698,13 +698,13 @@ return {
 			}
 		},
 		{
-			actor = 900284,
 			nameColor = "#A9F548FF",
-			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Observer Zero",
 			side = 2,
+			bgName = "bg_cccpv2_7",
+			dir = 1,
+			actor = 900284,
+			actorName = "Observer Zero",
+			hidePaintObj = true,
 			say = "\"Should we support {playername}'s future actions?\"",
 			typewriter = {
 				speed = 0.05,
@@ -712,13 +712,13 @@ return {
 			}
 		},
 		{
-			actor = 900284,
 			nameColor = "#A9F548FF",
-			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Observer Zero",
 			side = 2,
+			bgName = "bg_cccpv2_7",
+			dir = 1,
+			actor = 900284,
+			actorName = "Observer Zero",
+			hidePaintObj = true,
 			say = "The Antiochus system's conclusion is: In favor.",
 			typewriter = {
 				speed = 0.05,
@@ -778,8 +778,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "These extremely important questions were voted on in a stunningly short amount of time.",
@@ -789,8 +789,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "There were no introductions, no comments, not even any final words to wrap up with.",
@@ -800,8 +800,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "Despite this possibly being their last meeting, despite it possibly deciding the fate of the world...",
@@ -811,8 +811,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "Meanwhile, I sit here in a daze as the figures and lights in the venue vanish one by one.",
@@ -822,30 +822,30 @@ return {
 			}
 		},
 		{
-			actor = 900333,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Hang on. Just a minute.",
 			bgm = "story-dailyfuture-soft",
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Hang on. Just a minute.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -871,8 +871,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "A familiar voice drags me back to reality, bringing just a hint of warmth to the solemn venue.",
@@ -882,8 +882,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "Aoste approaches me with two dim masses of light and an elegantly-dressed woman. Sophia and Anzeel follow behind them.",
@@ -1126,28 +1126,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_570",
+			bgm = "theme-weimu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After that short encounter, the conference venue finally completely vanishes, and I'm back inside Anzeel's holiday house again.",
-			bgm = "theme-weimu",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1155,8 +1155,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "In the final moments before I leave, I swear that I hear Sophia whisper something next to me.",
@@ -1168,28 +1168,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
 			actor = 900407,
 			actorName = "Sophia",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ladies and gentlemen... I promise I'll be back.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1200,10 +1200,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900407,
 			actorName = "Sophia",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait for me.",
 			typewriter = {
 				speed = 0.05,

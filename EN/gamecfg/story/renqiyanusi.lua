@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"荣耀殿堂\n\n<size=45>再次开始的约会</size>",
@@ -14,12 +14,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
-			say = "港区·商业街",
 			bgm = "story-richang-10",
+			say = "港区·商业街",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "还没等我回应，雅努斯便小跑着来到了我的面前。",
@@ -105,10 +105,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜……指挥官总是这样呢……",
 			typewriter = {
 				speed = 0.05,
@@ -119,10 +119,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "其实今天约您见面，是为了药品采购的事……希望您能指点一下！",
 			typewriter = {
 				speed = 0.05,
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "这番话似乎给了她些许勇气，她轻轻地握住了我的手指，指引我来到了街边的药店。",
@@ -167,27 +167,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_171",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_171",
 			say = "出现在我面前的，是众多排列整齐、种类繁多的药柜。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "雅努斯似乎看出了我的迟疑，立刻将一张详细记录着各种药品名称的便签纸递了过来。",
@@ -235,10 +235,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但光是治疗感冒的药物，就有很多种……我不知道哪个最合适，只好咨询指挥官了……",
 			typewriter = {
 				speed = 0.05,
@@ -262,10 +262,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是、是呢！",
 			typewriter = {
 				speed = 0.05,
@@ -289,10 +289,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……啊！我不是希望指挥官受伤的意思！只、只是担心会出现类似的情况……",
 			typewriter = {
 				speed = 0.05,
@@ -316,10 +316,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "心、心意什么的……我只不过是在做力所能及的事情而已。",
 			typewriter = {
 				speed = 0.05,
@@ -343,10 +343,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "默默站在受伤的大家身旁，关心着每一个人……",
 			typewriter = {
 				speed = 0.05,
@@ -357,10 +357,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如果能做到的话，那么总有一天，我也能够为指挥官……",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊……啊呜……那、那个……请指挥官不要看我……",
 			typewriter = {
 				speed = 0.05,
@@ -382,8 +382,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "雅努斯慌忙蹲下，把发烫的脸埋进膝盖之间。",
@@ -406,10 +406,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "雅努斯，要握住我的手么？",
 			typewriter = {
 				speed = 0.05,
@@ -435,10 +435,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今天的我们，不是在约会么？既然如此，牵着手也挺合适的。",
 			typewriter = {
 				speed = 0.05,
@@ -449,10 +449,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "雅努斯，采购完药品之后，要一起去吃冰淇淋么？",
 			typewriter = {
 				speed = 0.05,
@@ -478,10 +478,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今天的我们，不是在约会么？这样的话，分享冰淇淋也算是固定情节之一了。",
 			typewriter = {
 				speed = 0.05,
@@ -492,10 +492,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指、指挥官是从什么时候注意到的？",
 			typewriter = {
 				speed = 0.05,
@@ -519,10 +519,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "果、果然瞒不过您……",
 			typewriter = {
 				speed = 0.05,
@@ -546,10 +546,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但现在，我似乎能够稍稍理解指挥官的心意了。",
 			typewriter = {
 				speed = 0.05,
@@ -573,10 +573,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那个……偶尔，真的只要偶尔就好。",
 			typewriter = {
 				speed = 0.05,
@@ -587,10 +587,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "能和指挥官这样待在一起……就算什么都不做，我也很满足了。",
 			typewriter = {
 				speed = 0.05,
@@ -614,10 +614,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……指挥官总是这样，温柔地包容着我和我的笨拙。",
 			typewriter = {
 				speed = 0.05,
@@ -628,10 +628,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "正是因为指挥官的陪伴，才会有现在的我。",
 			typewriter = {
 				speed = 0.05,
@@ -642,10 +642,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现在回头看，从我鼓起勇气向指挥官打招呼的那一刻起……您就已经，改变了我。",
 			typewriter = {
 				speed = 0.05,
@@ -653,8 +653,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "尽管此时，雅努斯脸上的红晕尚未褪去，她却已经再次牵住了我的手。",
@@ -664,8 +664,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "她此刻的笑容比平时更加清澈，眼里含着温暖的光。",
@@ -678,10 +678,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "从今往后，也请继续多多指教了，指挥官……！",
 			typewriter = {
 				speed = 0.05,
@@ -692,10 +692,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "首先，那个……可以从现在开始，继续我们的约会了吗？",
 			typewriter = {
 				speed = 0.05,

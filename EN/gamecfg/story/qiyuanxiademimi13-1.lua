@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_187",
-			say = "Layer Two of Aberrinth - Miasmic Swamp",
 			bgm = "theme-fushun-adventure",
+			say = "Layer Two of Aberrinth - Miasmic Swamp",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Swampy Slimejuu",
+			side = 2,
 			bgName = "star_level_bg_187",
 			nameColor = "#FF9B93",
 			say = "CHIRPO CHIRPO!",
@@ -46,8 +46,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "jiulaimu_ruanniguai",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -64,8 +64,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "jiulaimu_ruanniguai",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -82,8 +82,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "jiulaimu_ruanniguai",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -100,8 +100,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "jiulaimu_ruanniguai",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Swampy Slimejuu",
+			side = 2,
 			bgName = "star_level_bg_187",
 			nameColor = "#FF9B93",
 			say = "CHIRPO CHIRPO!",
@@ -144,8 +144,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "jiulaimu_ruanniguai",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -162,8 +162,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "jiulaimu_ruanniguai",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -180,8 +180,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "jiulaimu_ruanniguai",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -198,8 +198,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "jiulaimu_ruanniguai",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_187",
 			say = "At the same time, somewhere else on the battlefield...",
 			typewriter = {
@@ -240,17 +240,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

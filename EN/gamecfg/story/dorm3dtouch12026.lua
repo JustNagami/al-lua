@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DTOUCH12026",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH12026",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 30707,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_Taiho_ik_gfit1_tone8/drom3d_Taiho_ik_gfit1_tone8",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "Stay with me tonight, my love... I need to return the favor...♡",
-			voice = "event:/dorm/drom3d_Taiho_ik_gfit1_tone8/drom3d_Taiho_ik_gfit1_tone8",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

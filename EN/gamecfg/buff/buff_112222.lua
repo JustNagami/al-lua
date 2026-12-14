@@ -7,9 +7,9 @@ return {
 				"onStack"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				maxTargetNumber = 0,
 				skill_id = 112220,
-				target = "TargetSelf",
 				check_target = {
 					"TargetShipTag"
 				},
@@ -26,8 +26,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				skill_id = 112221,
 				target = "TargetSelf",
+				skill_id = 112221,
 				check_target = {
 					"TargetShipTag"
 				},
@@ -47,14 +47,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 1,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 112222,
 	picture = "",
 	desc = "",
 	stack = 4,
-	id = 112222,
+	color = "red",
 	icon = 112220,
 	last_effect = ""
 }

@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 1000
+				number = 1000,
+				attr = "attackRating"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 1000
+				number = 1000,
+				attr = "loadSpeed"
 			}
 		},
 		{
@@ -35,8 +35,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.1
+				number = 0.1,
+				attr = "cri"
 			}
 		},
 		{
@@ -45,8 +45,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "criDamage",
-				number = 0.1
+				number = 0.1,
+				attr = "criDamage"
 			}
 		},
 		{
@@ -56,8 +56,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 100
+				number = 100,
+				attr = "dodgeRate"
 			}
 		},
 		{
@@ -67,8 +67,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.01
+				number = -0.01,
+				attr = "injureRatio"
 			}
 		}
 	},
@@ -81,8 +81,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1000
+					number = 1000,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -92,8 +92,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1000
+					number = 1000,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -102,8 +102,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.1
+					number = 0.1,
+					attr = "cri"
 				}
 			},
 			{
@@ -112,8 +112,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.1
+					number = 0.1,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -123,8 +123,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 100
+					number = 100,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -134,76 +134,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.01
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "attackRating",
-					number = 1110
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 1110
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "cri",
-					number = 0.111
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "criDamage",
-					number = 0.111
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "dodgeRate",
-					number = 200
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "injureRatio",
-					number = -0.02
+					number = -0.01,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -217,8 +149,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1220
+					number = 1110,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -228,8 +160,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1220
+					number = 1110,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -238,8 +170,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.122
+					number = 0.111,
+					attr = "cri"
 				}
 			},
 			{
@@ -248,8 +180,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.122
+					number = 0.111,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -259,8 +191,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 300
+					number = 200,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -270,8 +202,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.03
+					number = -0.02,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -285,8 +217,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1330
+					number = 1220,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -296,8 +228,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1330
+					number = 1220,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -306,8 +238,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.133
+					number = 0.122,
+					attr = "cri"
 				}
 			},
 			{
@@ -316,8 +248,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.133
+					number = 0.122,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -327,8 +259,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 400
+					number = 300,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -338,8 +270,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.04
+					number = -0.03,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -353,8 +285,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1440
+					number = 1330,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -364,8 +296,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1440
+					number = 1330,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -374,8 +306,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.144
+					number = 0.133,
+					attr = "cri"
 				}
 			},
 			{
@@ -384,8 +316,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.144
+					number = 0.133,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -395,8 +327,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 500
+					number = 400,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -406,8 +338,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.05
+					number = -0.04,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -421,8 +353,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1550
+					number = 1440,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -432,8 +364,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1550
+					number = 1440,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -442,8 +374,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.155
+					number = 0.144,
+					attr = "cri"
 				}
 			},
 			{
@@ -452,8 +384,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.155
+					number = 0.144,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -463,8 +395,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 600
+					number = 500,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -474,8 +406,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.06
+					number = -0.05,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -489,8 +421,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1660
+					number = 1550,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -500,8 +432,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1660
+					number = 1550,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -510,8 +442,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.166
+					number = 0.155,
+					attr = "cri"
 				}
 			},
 			{
@@ -520,8 +452,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.166
+					number = 0.155,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -531,8 +463,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 700
+					number = 600,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -542,8 +474,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.07
+					number = -0.06,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -557,8 +489,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1770
+					number = 1660,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -568,8 +500,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1770
+					number = 1660,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -578,8 +510,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.177
+					number = 0.166,
+					attr = "cri"
 				}
 			},
 			{
@@ -588,8 +520,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.177
+					number = 0.166,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -599,8 +531,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 800
+					number = 700,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -610,8 +542,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.08
+					number = -0.07,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -625,8 +557,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1880
+					number = 1770,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -636,8 +568,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1880
+					number = 1770,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -646,8 +578,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.188
+					number = 0.177,
+					attr = "cri"
 				}
 			},
 			{
@@ -656,8 +588,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.188
+					number = 0.177,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -667,8 +599,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 900
+					number = 800,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -678,8 +610,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.09
+					number = -0.08,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -693,8 +625,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 2000
+					number = 1880,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -704,8 +636,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 2000
+					number = 1880,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -714,8 +646,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.2
+					number = 0.188,
+					attr = "cri"
 				}
 			},
 			{
@@ -724,8 +656,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.2
+					number = 0.188,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -735,8 +667,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1000
+					number = 900,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -746,15 +678,83 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.1
+					number = -0.09,
+					attr = "injureRatio"
 				}
 			}
 		}
 	},
-	time = 20,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 2000,
+					attr = "attackRating"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 2000,
+					attr = "loadSpeed"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "cri"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "criDamage"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "dodgeRate"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = -0.1,
+					attr = "injureRatio"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 20,
 	picture = "",
 	desc = "属性提高",
 	stack = 1,

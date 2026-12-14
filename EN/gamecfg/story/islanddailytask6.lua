@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK6",
 	mode = 10,
+	id = "ISLANDDAILYTASK6",
 	map = {
 		{
 			101200,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			say = "Oh, you brought the ingredients I need.",
 			characterId = 101200,
 			subName = "Manager of the Café",
-			say = "Oh, you brought the ingredients I need.",
 			face2Face = {
 				{
 					0,
@@ -34,28 +34,28 @@ return {
 			}
 		},
 		{
+			say = "Yup, they look really good.",
 			animation = "think",
 			characterId = 101200,
 			subName = "Manager of the Café",
-			say = "Yup, they look really good.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			subName = "Manager of the Café",
-			characterId = 101200,
 			say = "Now I can provide tastier food to our customers. Thanks a bunch.",
+			subName = "Manager of the Café",
+			characterId = 101200,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "I'll be sure to pour extra love into the dishes.",
 			subName = "Manager of the Café",
 			characterId = 101200,
-			say = "I'll be sure to pour extra love into the dishes.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

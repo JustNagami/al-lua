@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.05
+				number = 0.05,
+				attr = "damageRatioBullet"
 			}
 		}
 	},
@@ -22,12 +22,12 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
-	name = "春菜增伤害效果",
 	init_effect = "",
+	name = "春菜增伤害效果",
+	time = 0,
+	picture = "",
+	desc = "增伤",
 	stack = 1,
 	id = 111144,
-	picture = "",
-	last_effect = "",
-	desc = "增伤"
+	last_effect = ""
 }

@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "严加管教",
 	cd = 0,
+	picture = "0",
+	desc = "严加管教",
 	painting = 1,
 	id = 150790,
-	picture = "0",
 	castCV = "skill",
-	desc = "严加管教",
 	aniEffect = {
 		effect = "jineng",
 		offset = {
@@ -17,9 +17,9 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
 			target_choise = {
 				"TargetSelf"
 			},
@@ -28,9 +28,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
 			target_choise = {
 				"TargetSelf"
 			},

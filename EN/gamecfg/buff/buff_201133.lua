@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 剧情战 赤城特殊弹幕",
 	time = 10,
-	color = "yellow",
+	name = "2024天城航母活动 剧情战 赤城特殊弹幕",
+	init_effect = "",
+	id = 201133,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201133,
+	color = "yellow",
 	icon = 201133,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 4,
+				target = "TargetSelf",
 				skill_id = 201133
 			}
 		}

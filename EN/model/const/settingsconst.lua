@@ -173,9 +173,9 @@ var_0_0.OtherSettingsDefaultValue = {
 	setFlagRandom = 0,
 	collection_Help = 0,
 	maxLevelHelp = 0,
+	setFlagShip = 0,
 	main_scene_word_toggle = 1,
 	setFlagShipforskinatlas = 0,
-	setFlagShip = 0,
 	ShipSkinBGM = 1
 }
 

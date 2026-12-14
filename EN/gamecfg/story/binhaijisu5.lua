@@ -8,8 +8,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -33,9 +33,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -67,10 +67,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Behold! Thanks to Collett, our car tuning is coming along swimmingly!",
 			typewriter = {
 				speed = 0.05,
@@ -78,12 +78,12 @@ return {
 			}
 		},
 		{
-			actor = 900555,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900555,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "However... While the tuning machine warmed up, a new problem reared its ugly head!",
 			typewriter = {
 				speed = 0.05,
@@ -100,10 +100,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101581,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A problem?",
 			typewriter = {
 				speed = 0.05,
@@ -114,10 +114,10 @@ return {
 			expression = 12,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes! A six-hour endurance rally is not something a single driver can manage! You need a relief driver!",
 			typewriter = {
 				speed = 0.05,
@@ -128,10 +128,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101571,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So we need a racer that can switch with the Commander?",
 			typewriter = {
 				speed = 0.05,
@@ -155,10 +155,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heh, heh, heh! Well, it seems we're in luck! The perfect person for the job showed up just in time!",
 			typewriter = {
 				speed = 0.05,
@@ -166,8 +166,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "Bennington, who had clearly waited for this moment for maximum theatrical effect, quirks up a defiant smile.",
@@ -193,10 +193,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heh! Heh! As it turns out, Essex is currently enjoying her vacation in a hotel nearby.",
 			typewriter = {
 				speed = 0.05,
@@ -220,10 +220,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Maybe she wanted to take a break like you? I'm sure she'd accept an invitation from you, though.",
 			typewriter = {
 				speed = 0.05,
@@ -247,10 +247,10 @@ return {
 			expression = 14,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's go! The next video will be about the sea breeze, vacations, and racers!",
 			typewriter = {
 				speed = 0.05,
@@ -258,27 +258,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_133",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_133",
 			say = "Leaving the pit, I walk along the esplanade surrounding the venue until we come across a fancy seaside hotel.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -286,14 +286,14 @@ return {
 			}
 		},
 		{
-			actor = 137090,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137090,
 			nameColor = "#A9F548FF",
 			say = "As the evening sun sinks down on the horizon, I come across the hotel's outdoor pool, where I find Essex enjoying the water.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -318,10 +318,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 137090,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Oh, Bennington was right about you being here.",
 			typewriter = {
 				speed = 0.05,
@@ -347,10 +347,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 137090,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Oh, not at all. I'm on vacation too. Don't you wanna do something fun to make the most of it?",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 137090,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I'd like you to join our team. It's called {car2026}.",
 			typewriter = {
 				speed = 0.05,
@@ -401,28 +401,28 @@ return {
 			}
 		},
 		{
-			actor = 137090,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137090,
 			nameColor = "#A9F548FF",
 			say = "Seeing the surprise and confusion on her face, I explain the situation.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 137090,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137090,
 			nameColor = "#A9F548FF",
 			say = "Essex listens closely, the gentle breeze passing by us as her expression hardens.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -460,10 +460,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 137090,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "That's right. And I believe you're the last piece of the puzzle for us.",
 			typewriter = {
 				speed = 0.05,
@@ -471,14 +471,14 @@ return {
 			}
 		},
 		{
-			actor = 137090,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137090,
 			nameColor = "#A9F548FF",
 			say = "Essex studies me with her intense gaze, gauging how serious I am about this race.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -555,10 +555,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 137090,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Bring it on.",
 			typewriter = {
 				speed = 0.05,
@@ -579,14 +579,14 @@ return {
 			}
 		},
 		{
-			actor = 137090,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137090,
 			nameColor = "#A9F548FF",
 			say = "She swims over closer, and I take her hand to pull her up to the poolside.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -619,28 +619,28 @@ return {
 			}
 		},
 		{
-			actor = 137090,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137090,
 			nameColor = "#A9F548FF",
 			say = "The sunset light plays about in the water behind her, giving her an almost otherworldly glow.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 137090,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137090,
 			nameColor = "#A9F548FF",
 			say = "And so, {car2026} obtains its last crucial team member.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

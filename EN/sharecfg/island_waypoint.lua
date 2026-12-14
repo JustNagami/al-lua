@@ -307,15 +307,15 @@ pg.base.island_waypoint = {}
 
 ;(function()
 	pg.base.island_waypoint[10020001] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020001,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020001,
 		rotation = 0,
 		position = {
 			-5.04,
@@ -326,15 +326,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020002] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020002,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020002,
 		rotation = 0,
 		position = {
 			-4.85,
@@ -345,15 +345,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020003] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020003,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020003,
 		rotation = 0,
 		position = {
 			5.18,
@@ -364,15 +364,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020004] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020004,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020004,
 		rotation = 0,
 		position = {
 			-66.26,
@@ -383,15 +383,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020005] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020005,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020005,
 		rotation = 0,
 		position = {
 			-26.17,
@@ -402,15 +402,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020006] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020006,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020006,
 		rotation = 0,
 		position = {
 			40.68,
@@ -421,15 +421,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020007] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020007,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020007,
 		rotation = 0,
 		position = {
 			56.29,
@@ -440,15 +440,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020008] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020008,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020008,
 		rotation = 0,
 		position = {
 			26.78,
@@ -459,15 +459,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020009] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020009,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020009,
 		rotation = 0,
 		position = {
 			2.918,
@@ -478,15 +478,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020010] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 3,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020010,
+		turn_to = 0,
+		wait = 3,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020010,
 		rotation = 0,
 		position = {
 			-0.3,
@@ -497,15 +497,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020011] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 5,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020011,
+		turn_to = 0,
+		wait = 5,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020011,
 		rotation = 0,
 		position = {
 			-0.17,
@@ -516,15 +516,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020012] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020012,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020012,
 		rotation = 0,
 		position = {
 			-5.76,
@@ -535,15 +535,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020013] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020013,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020013,
 		rotation = 0,
 		position = {
 			4.76,
@@ -554,15 +554,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020014] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 5,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020014,
+		turn_to = 0,
+		wait = 5,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020014,
 		rotation = 0,
 		position = {
 			-0.1,
@@ -573,15 +573,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020015] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020015,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020015,
 		rotation = 0,
 		position = {
 			4.23,
@@ -592,15 +592,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020016] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020016,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020016,
 		rotation = 0,
 		position = {
 			4.65,
@@ -611,15 +611,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020017] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 3,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020017,
+		turn_to = 0,
+		wait = 0,
+		group = 3,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020017,
 		rotation = 0,
 		position = {
 			-70.03,
@@ -630,15 +630,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020018] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 3,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020018,
+		turn_to = 0,
+		wait = 0,
+		group = 3,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020018,
 		rotation = 0,
 		position = {
 			-38.744,
@@ -649,15 +649,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020019] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 4,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020019,
+		turn_to = 0,
+		wait = 0,
+		group = 4,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020019,
 		rotation = 0,
 		position = {
 			-59.11,
@@ -668,15 +668,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020020] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 4,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020020,
+		turn_to = 0,
+		wait = 0,
+		group = 4,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020020,
 		rotation = 0,
 		position = {
 			56.71,
@@ -687,15 +687,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020021] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 4,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020021,
+		turn_to = 0,
+		wait = 0,
+		group = 4,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020021,
 		rotation = 0,
 		position = {
 			-1.18,
@@ -706,15 +706,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020022] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 5,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020022,
+		turn_to = 0,
+		wait = 0,
+		group = 5,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020022,
 		rotation = 0,
 		position = {
 			7.47,
@@ -725,15 +725,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020023] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 6,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020023,
+		turn_to = 0,
+		wait = 0,
+		group = 6,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020023,
 		rotation = 0,
 		position = {
 			-53.907,
@@ -744,15 +744,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020024] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 7,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020024,
+		turn_to = 0,
+		wait = 0,
+		group = 7,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020024,
 		rotation = 0,
 		position = {
 			25.059,
@@ -763,15 +763,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020025] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 8,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020025,
+		turn_to = 0,
+		wait = 0,
+		group = 8,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020025,
 		rotation = 0,
 		position = {
 			8.739,
@@ -782,15 +782,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020026] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 9,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020026,
+		turn_to = 0,
+		wait = 0,
+		group = 9,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020026,
 		rotation = 0,
 		position = {
 			-4.863,
@@ -801,15 +801,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020027] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 3,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020027,
+		turn_to = 0,
+		wait = 0,
+		group = 3,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020027,
 		rotation = 0,
 		position = {
 			31.99,
@@ -820,15 +820,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020028] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 10,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020028,
+		turn_to = 0,
+		wait = 0,
+		group = 10,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020028,
 		rotation = 0,
 		position = {
 			-3.044,
@@ -839,15 +839,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020029] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 10,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020029,
+		turn_to = 0,
+		wait = 0,
+		group = 10,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020029,
 		rotation = 0,
 		position = {
 			-2.84,
@@ -858,15 +858,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020030] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 11,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020030,
+		turn_to = 0,
+		wait = 0,
+		group = 11,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020030,
 		rotation = 0,
 		position = {
 			-42.44,
@@ -877,15 +877,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020031] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 11,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020031,
+		turn_to = 0,
+		wait = 0,
+		group = 11,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020031,
 		rotation = 0,
 		position = {
 			-38.768,
@@ -896,15 +896,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020032] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 5,
-		process_dialogue = "",
-		group = 11,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020032,
+		turn_to = 0,
+		wait = 5,
+		group = 11,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020032,
 		rotation = 0,
 		position = {
 			-27.66,
@@ -915,15 +915,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020033] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 12,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020033,
+		turn_to = 0,
+		wait = 0,
+		group = 12,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020033,
 		rotation = 0,
 		position = {
 			-68.46,
@@ -934,15 +934,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020034] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 12,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020034,
+		turn_to = 0,
+		wait = 0,
+		group = 12,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020034,
 		rotation = 0,
 		position = {
 			-4.2,
@@ -953,15 +953,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020035] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 12,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020035,
+		turn_to = 0,
+		wait = 0,
+		group = 12,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020035,
 		rotation = 0,
 		position = {
 			2.04,
@@ -972,15 +972,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020036] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 13,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020036,
+		turn_to = 0,
+		wait = 0,
+		group = 13,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020036,
 		rotation = 0,
 		position = {
 			-62.16,
@@ -991,15 +991,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020037] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 13,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020037,
+		turn_to = 0,
+		wait = 0,
+		group = 13,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020037,
 		rotation = 0,
 		position = {
 			1.01,
@@ -1010,15 +1010,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020038] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 13,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020038,
+		turn_to = 0,
+		wait = 0,
+		group = 13,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020038,
 		rotation = 0,
 		position = {
 			18.75,
@@ -1029,15 +1029,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020039] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 14,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020039,
+		turn_to = 0,
+		wait = 0,
+		group = 14,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020039,
 		rotation = 0,
 		position = {
 			64.19,
@@ -1048,15 +1048,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020040] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 14,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020040,
+		turn_to = 0,
+		wait = 0,
+		group = 14,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020040,
 		rotation = 0,
 		position = {
 			0.09,
@@ -1067,15 +1067,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020041] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 15,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020041,
+		turn_to = 0,
+		wait = 0,
+		group = 15,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020041,
 		rotation = 0,
 		position = {
 			-71.64,
@@ -1086,15 +1086,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020042] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 15,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020042,
+		turn_to = 0,
+		wait = 0,
+		group = 15,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020042,
 		rotation = 0,
 		position = {
 			52.67,
@@ -1105,15 +1105,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020043] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 14,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020043,
+		turn_to = 0,
+		wait = 0,
+		group = 14,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020043,
 		rotation = 0,
 		position = {
 			14.22,
@@ -1124,15 +1124,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020044] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 15,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020044,
+		turn_to = 0,
+		wait = 0,
+		group = 15,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020044,
 		rotation = 0,
 		position = {
 			0.02,
@@ -1143,15 +1143,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020045] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 16,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020045,
+		turn_to = 0,
+		wait = 0,
+		group = 16,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020045,
 		rotation = 0,
 		position = {
 			-4.45,
@@ -1162,15 +1162,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020046] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 16,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020046,
+		turn_to = 0,
+		wait = 0,
+		group = 16,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020046,
 		rotation = 0,
 		position = {
 			65.4,
@@ -1181,15 +1181,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020047] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 16,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020047,
+		turn_to = 0,
+		wait = 0,
+		group = 16,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020047,
 		rotation = 0,
 		position = {
 			65,
@@ -1200,15 +1200,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020048] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 17,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020048,
+		turn_to = 0,
+		wait = 0,
+		group = 17,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020048,
 		rotation = 0,
 		position = {
 			-0.25,
@@ -1219,15 +1219,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020049] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 17,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020049,
+		turn_to = 0,
+		wait = 0,
+		group = 17,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020049,
 		rotation = 0,
 		position = {
 			47.5,
@@ -1238,15 +1238,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020050] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 17,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020050,
+		turn_to = 0,
+		wait = 0,
+		group = 17,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020050,
 		rotation = 0,
 		position = {
 			-65.95,
@@ -1257,15 +1257,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020051] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 18,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020051,
+		turn_to = 0,
+		wait = 0,
+		group = 18,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020051,
 		rotation = 0,
 		position = {
 			2.7,
@@ -1276,15 +1276,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020052] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 18,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020052,
+		turn_to = 0,
+		wait = 0,
+		group = 18,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020052,
 		rotation = 0,
 		position = {
 			2.56,
@@ -1295,15 +1295,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020053] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 18,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020053,
+		turn_to = 0,
+		wait = 0,
+		group = 18,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020053,
 		rotation = 0,
 		position = {
 			-28.02,
@@ -1314,15 +1314,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020054] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 19,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020054,
+		turn_to = 0,
+		wait = 0,
+		group = 19,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020054,
 		rotation = 0,
 		position = {
 			0.12,
@@ -1333,15 +1333,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020055] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 19,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020055,
+		turn_to = 0,
+		wait = 0,
+		group = 19,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020055,
 		rotation = 0,
 		position = {
 			-47.89,
@@ -1352,15 +1352,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020056] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 19,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020056,
+		turn_to = 0,
+		wait = 0,
+		group = 19,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020056,
 		rotation = 0,
 		position = {
 			-1.14,
@@ -1371,15 +1371,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020057] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 20,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020057,
+		turn_to = 0,
+		wait = 0,
+		group = 20,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020057,
 		rotation = 0,
 		position = {
 			5.34,
@@ -1390,15 +1390,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020058] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 20,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020058,
+		turn_to = 0,
+		wait = 0,
+		group = 20,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020058,
 		rotation = 0,
 		position = {
 			34.2,
@@ -1409,15 +1409,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020059] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 20,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020059,
+		turn_to = 0,
+		wait = 0,
+		group = 20,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020059,
 		rotation = 0,
 		position = {
 			-63.63,
@@ -1428,15 +1428,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020060] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 21,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020060,
+		turn_to = 0,
+		wait = 0,
+		group = 21,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020060,
 		rotation = 0,
 		position = {
 			3.48,
@@ -1447,15 +1447,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020061] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 21,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020061,
+		turn_to = 0,
+		wait = 0,
+		group = 21,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020061,
 		rotation = 0,
 		position = {
 			-0.76,
@@ -1466,15 +1466,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10020062] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 21,
-		disappear = 0,
 		mapId = 1002,
-		id = 10020062,
+		turn_to = 0,
+		wait = 0,
+		group = 21,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10020062,
 		rotation = 0,
 		position = {
 			-4.68,
@@ -1485,15 +1485,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050001] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050001,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050001,
 		rotation = 0,
 		position = {
 			73.56,
@@ -1504,15 +1504,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050002] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050002,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050002,
 		rotation = 0,
 		position = {
 			74.2,
@@ -1523,15 +1523,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050003] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050003,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050003,
 		rotation = 0,
 		position = {
 			91.44,
@@ -1542,15 +1542,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050004] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050004,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050004,
 		rotation = 0,
 		position = {
 			125.78,
@@ -1561,15 +1561,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050005] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050005,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050005,
 		rotation = 0,
 		position = {
 			79.88,
@@ -1580,15 +1580,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050006] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050006,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050006,
 		rotation = 0,
 		position = {
 			71.82,
@@ -1599,15 +1599,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050007] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050007,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050007,
 		rotation = 0,
 		position = {
 			86.92,
@@ -1618,15 +1618,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050008] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050008,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050008,
 		rotation = 0,
 		position = {
 			131.1,
@@ -1637,15 +1637,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050009] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050009,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050009,
 		rotation = 0,
 		position = {
 			103.5,
@@ -1656,15 +1656,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050010] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050010,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050010,
 		rotation = 0,
 		position = {
 			72.8,
@@ -1675,15 +1675,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050011] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050011,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050011,
 		rotation = 0,
 		position = {
 			104.6,
@@ -1694,15 +1694,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050012] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050012,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050012,
 		rotation = 0,
 		position = {
 			104.47,
@@ -1713,15 +1713,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050013] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050013,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050013,
 		rotation = 0,
 		position = {
 			130.8,
@@ -1732,15 +1732,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050014] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 3,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050014,
+		turn_to = 0,
+		wait = 0,
+		group = 3,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050014,
 		rotation = 0,
 		position = {
 			128.84,
@@ -1751,15 +1751,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050015] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 3,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050015,
+		turn_to = 0,
+		wait = 0,
+		group = 3,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050015,
 		rotation = 0,
 		position = {
 			73.33,
@@ -1770,15 +1770,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050016] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 4,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050016,
+		turn_to = 0,
+		wait = 0,
+		group = 4,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050016,
 		rotation = 0,
 		position = {
 			97.6,
@@ -1789,15 +1789,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050017] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 4,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050017,
+		turn_to = 0,
+		wait = 0,
+		group = 4,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050017,
 		rotation = 0,
 		position = {
 			118.76,
@@ -1808,15 +1808,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050018] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 4,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050018,
+		turn_to = 0,
+		wait = 0,
+		group = 4,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050018,
 		rotation = 0,
 		position = {
 			76.13,
@@ -1827,15 +1827,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050019] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 5,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050019,
+		turn_to = 0,
+		wait = 0,
+		group = 5,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050019,
 		rotation = 0,
 		position = {
 			77.94,
@@ -1846,15 +1846,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050020] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 5,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050020,
+		turn_to = 0,
+		wait = 0,
+		group = 5,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050020,
 		rotation = 0,
 		position = {
 			105.31,
@@ -1865,15 +1865,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050021] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 5,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050021,
+		turn_to = 0,
+		wait = 0,
+		group = 5,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050021,
 		rotation = 0,
 		position = {
 			79.25,
@@ -1884,15 +1884,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050022] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 6,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050022,
+		turn_to = 0,
+		wait = 0,
+		group = 6,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050022,
 		rotation = 0,
 		position = {
 			104.04,
@@ -1903,15 +1903,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10050023] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 6,
-		disappear = 0,
 		mapId = 1005,
-		id = 10050023,
+		turn_to = 0,
+		wait = 0,
+		group = 6,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10050023,
 		rotation = 0,
 		position = {
 			91.2,
@@ -1922,15 +1922,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040001] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040001,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040001,
 		rotation = 0,
 		position = {
 			87.38,
@@ -1941,15 +1941,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040002] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040002,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040002,
 		rotation = 0,
 		position = {
 			66.81,
@@ -1960,15 +1960,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040003] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040003,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040003,
 		rotation = 0,
 		position = {
 			38.55,
@@ -1979,15 +1979,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040004] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040004,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040004,
 		rotation = 0,
 		position = {
 			45.96,
@@ -1998,15 +1998,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040005] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040005,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040005,
 		rotation = 0,
 		position = {
 			70.4,
@@ -2017,15 +2017,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040006] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040006,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040006,
 		rotation = 0,
 		position = {
 			84.58,
@@ -2036,15 +2036,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040007] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040007,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040007,
 		rotation = 0,
 		position = {
 			81.53,
@@ -2055,15 +2055,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040008] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040008,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040008,
 		rotation = 0,
 		position = {
 			46.46,
@@ -2074,15 +2074,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040009] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040009,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040009,
 		rotation = 0,
 		position = {
 			43.308,
@@ -2093,15 +2093,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040010] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040010,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040010,
 		rotation = 0,
 		position = {
 			40.49,
@@ -2112,15 +2112,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040011] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040011,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040011,
 		rotation = 0,
 		position = {
 			73.75,
@@ -2131,15 +2131,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040012] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040012,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040012,
 		rotation = 0,
 		position = {
 			63.4,
@@ -2150,15 +2150,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040013] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040013,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040013,
 		rotation = 0,
 		position = {
 			66.28,
@@ -2169,15 +2169,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040014] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 3,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040014,
+		turn_to = 0,
+		wait = 0,
+		group = 3,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040014,
 		rotation = 0,
 		position = {
 			41.7,
@@ -2188,15 +2188,15 @@ pg.base.island_waypoint = {}
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040015] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 3,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040015,
+		turn_to = 0,
+		wait = 0,
+		group = 3,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040015,
 		rotation = 0,
 		position = {
 			39.3,
@@ -2209,15 +2209,15 @@ pg.base.island_waypoint = {}
 end)()
 ;(function()
 	pg.base.island_waypoint[10040016] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 3,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040016,
+		turn_to = 0,
+		wait = 0,
+		group = 3,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040016,
 		rotation = 0,
 		position = {
 			75.71,
@@ -2228,15 +2228,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040017] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 4,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040017,
+		turn_to = 0,
+		wait = 0,
+		group = 4,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040017,
 		rotation = 0,
 		position = {
 			51.8,
@@ -2247,15 +2247,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040018] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 4,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040018,
+		turn_to = 0,
+		wait = 0,
+		group = 4,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040018,
 		rotation = 0,
 		position = {
 			80.58,
@@ -2266,15 +2266,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040019] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 4,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040019,
+		turn_to = 0,
+		wait = 0,
+		group = 4,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040019,
 		rotation = 0,
 		position = {
 			35.4,
@@ -2285,15 +2285,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040020] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 5,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040020,
+		turn_to = 0,
+		wait = 0,
+		group = 5,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040020,
 		rotation = 0,
 		position = {
 			72.55,
@@ -2304,15 +2304,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040021] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 5,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040021,
+		turn_to = 0,
+		wait = 0,
+		group = 5,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040021,
 		rotation = 0,
 		position = {
 			31.78,
@@ -2323,15 +2323,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040022] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 5,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040022,
+		turn_to = 0,
+		wait = 0,
+		group = 5,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040022,
 		rotation = 0,
 		position = {
 			67.09,
@@ -2342,15 +2342,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040023] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 6,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040023,
+		turn_to = 0,
+		wait = 0,
+		group = 6,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040023,
 		rotation = 0,
 		position = {
 			31.52,
@@ -2361,15 +2361,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040024] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 6,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040024,
+		turn_to = 0,
+		wait = 0,
+		group = 6,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040024,
 		rotation = 0,
 		position = {
 			65.9,
@@ -2380,15 +2380,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040025] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 6,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040025,
+		turn_to = 0,
+		wait = 0,
+		group = 6,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040025,
 		rotation = 0,
 		position = {
 			85.9,
@@ -2399,15 +2399,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040026] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 7,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040026,
+		turn_to = 0,
+		wait = 0,
+		group = 7,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040026,
 		rotation = 0,
 		position = {
 			58.89,
@@ -2418,15 +2418,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040027] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 7,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040027,
+		turn_to = 0,
+		wait = 0,
+		group = 7,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040027,
 		rotation = 0,
 		position = {
 			47.55,
@@ -2437,15 +2437,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10040028] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 7,
-		disappear = 0,
 		mapId = 1004,
-		id = 10040028,
+		turn_to = 0,
+		wait = 0,
+		group = 7,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10040028,
 		rotation = 0,
 		position = {
 			70.82,
@@ -2456,15 +2456,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010001] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010001,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010001,
 		rotation = 0,
 		position = {
 			69.3,
@@ -2475,15 +2475,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010002] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010002,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010002,
 		rotation = 0,
 		position = {
 			75.85,
@@ -2494,15 +2494,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010003] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010003,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010003,
 		rotation = 0,
 		position = {
 			77.15,
@@ -2513,15 +2513,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010004] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010004,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010004,
 		rotation = 0,
 		position = {
 			95.53,
@@ -2532,15 +2532,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010005] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010005,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010005,
 		rotation = 0,
 		position = {
 			119.64,
@@ -2551,15 +2551,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010006] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010006,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010006,
 		rotation = 0,
 		position = {
 			78.78,
@@ -2570,15 +2570,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010007] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010007,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010007,
 		rotation = 0,
 		position = {
 			71.69,
@@ -2589,15 +2589,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010008] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010008,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010008,
 		rotation = 0,
 		position = {
 			76.61,
@@ -2608,15 +2608,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010009] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 0,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010009,
+		turn_to = 0,
+		wait = 0,
+		group = 0,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010009,
 		rotation = 0,
 		position = {
 			75.32,
@@ -2627,15 +2627,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010010] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010010,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010010,
 		rotation = 0,
 		position = {
 			118.64,
@@ -2646,15 +2646,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010011] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010011,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010011,
 		rotation = 0,
 		position = {
 			80.22,
@@ -2665,15 +2665,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010012] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010012,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010012,
 		rotation = 0,
 		position = {
 			68.14,
@@ -2684,15 +2684,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010013] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 1,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010013,
+		turn_to = 0,
+		wait = 0,
+		group = 1,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010013,
 		rotation = 0,
 		position = {
 			74.84,
@@ -2703,15 +2703,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010014] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010014,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010014,
 		rotation = 0,
 		position = {
 			109.56,
@@ -2722,15 +2722,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010015] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010015,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010015,
 		rotation = 0,
 		position = {
 			77.66,
@@ -2741,15 +2741,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010016] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010016,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010016,
 		rotation = 0,
 		position = {
 			67.77,
@@ -2760,15 +2760,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010017] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 2,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010017,
+		turn_to = 0,
+		wait = 0,
+		group = 2,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010017,
 		rotation = 0,
 		position = {
 			109.04,
@@ -2779,15 +2779,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010018] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 3,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010018,
+		turn_to = 0,
+		wait = 0,
+		group = 3,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010018,
 		rotation = 0,
 		position = {
 			114.64,
@@ -2798,15 +2798,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010019] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 3,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010019,
+		turn_to = 0,
+		wait = 0,
+		group = 3,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010019,
 		rotation = 0,
 		position = {
 			93.17,
@@ -2817,15 +2817,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010020] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 3,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010020,
+		turn_to = 0,
+		wait = 0,
+		group = 3,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010020,
 		rotation = 0,
 		position = {
 			74.61,
@@ -2836,15 +2836,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010021] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 4,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010021,
+		turn_to = 0,
+		wait = 0,
+		group = 4,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010021,
 		rotation = 0,
 		position = {
 			73.95,
@@ -2855,15 +2855,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010022] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 4,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010022,
+		turn_to = 0,
+		wait = 0,
+		group = 4,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010022,
 		rotation = 0,
 		position = {
 			114.57,
@@ -2874,15 +2874,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010023] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 5,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010023,
+		turn_to = 0,
+		wait = 0,
+		group = 5,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010023,
 		rotation = 0,
 		position = {
 			77.58,
@@ -2893,15 +2893,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010024] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 5,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010024,
+		turn_to = 0,
+		wait = 0,
+		group = 5,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010024,
 		rotation = 0,
 		position = {
 			109.84,
@@ -2912,15 +2912,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010025] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 6,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010025,
+		turn_to = 0,
+		wait = 0,
+		group = 6,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010025,
 		rotation = 0,
 		position = {
 			108.54,
@@ -2931,15 +2931,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010026] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 6,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010026,
+		turn_to = 0,
+		wait = 0,
+		group = 6,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010026,
 		rotation = 0,
 		position = {
 			75.876,
@@ -2950,15 +2950,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010027] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 6,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010027,
+		turn_to = 0,
+		wait = 0,
+		group = 6,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010027,
 		rotation = 0,
 		position = {
 			106.53,
@@ -2969,15 +2969,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010028] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 7,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010028,
+		turn_to = 0,
+		wait = 0,
+		group = 7,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010028,
 		rotation = 0,
 		position = {
 			109.81,
@@ -2988,15 +2988,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010029] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 7,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010029,
+		turn_to = 0,
+		wait = 0,
+		group = 7,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010029,
 		rotation = 0,
 		position = {
 			66.41,
@@ -3007,15 +3007,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010030] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 8,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010030,
+		turn_to = 0,
+		wait = 0,
+		group = 8,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010030,
 		rotation = 0,
 		position = {
 			75.3,
@@ -3026,15 +3026,15 @@ end)()
 		arrive_action = {}
 	}
 	pg.base.island_waypoint[10010031] = {
-		turn_to = 0,
-		process_time = 0,
-		wait = 0,
-		process_dialogue = "",
-		group = 8,
-		disappear = 0,
 		mapId = 1001,
-		id = 10010031,
+		turn_to = 0,
+		wait = 0,
+		group = 8,
 		arrive_dialogue = "",
+		disappear = 0,
+		process_time = 0,
+		process_dialogue = "",
+		id = 10010031,
 		rotation = 0,
 		position = {
 			103.84,

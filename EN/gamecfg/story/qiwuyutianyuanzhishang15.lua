@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_amahara_3",
+			bgm = "musashi-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Thanks to I-404's group covering us, we managed to cover a lot of ground in a short time.",
-			bgm = "musashi-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "With Unzen constantly looking for shortcuts amidst the chaos, we finally broke through the dark tide and made it to the heart of the Sky Realm – Amahara Castle.",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "However, the safety we expected to find wasn't there.",
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "The castle has been breached despite the many magic circles around it, with many of its buildings having been stained and turned black.",
@@ -76,10 +76,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "They've breached Amahara Castle's perimeter!",
 			typewriter = {
 				speed = 0.05,
@@ -90,10 +90,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "How is that possible?! The foes we fought en route weren't especially mighty, so they shouldn't have been able to penetrate the defenses regardless of how numerous they were!",
 			typewriter = {
 				speed = 0.05,
@@ -104,10 +104,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Amahara has fallen... What a horrific sight...",
 			typewriter = {
 				speed = 0.05,
@@ -115,12 +115,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_amahara_3",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -169,10 +169,10 @@ return {
 			portrait = 399020,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
+			actorName = "Izumo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Izumo",
+			hidePaintObj = true,
 			say = "There you are, Unzen. Come this way.",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Izumo, what in the world is happening?",
 			typewriter = {
 				speed = 0.05,
@@ -210,10 +210,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Pardon? They even slipped past the castle's barrier?",
 			typewriter = {
 				speed = 0.05,
@@ -237,10 +237,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's been this long, and the Venerable Three still have yet to resolve the situation?",
 			typewriter = {
 				speed = 0.05,
@@ -290,10 +290,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Depths... Is there such a place within the Sky Realm?",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Dream Stones...",
 			typewriter = {
 				speed = 0.05,
@@ -370,11 +370,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_amahara_3",
-			portrait = 900315,
-			dir = 1,
-			actorName = "Helena META",
-			portraitNoise = true,
 			nameColor = "#FFC960",
+			dir = 1,
+			portrait = 900315,
+			portraitNoise = true,
+			actorName = "Helena META",
 			hidePaintObj = true,
 			say = "(Still working on it. There are so many things I can't explain with this attack.)",
 			typewriter = {
@@ -386,10 +386,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "bg_amahara_3",
-			nameColor = "#FFC960",
+			actorName = "Helena META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "Helena META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(They're right about one thing, though – that the source is in the Depths.)",
 			typewriter = {
@@ -401,11 +401,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_amahara_3",
-			portrait = 900315,
-			dir = 1,
-			actorName = "Helena META",
-			portraitNoise = true,
 			nameColor = "#FFC960",
+			dir = 1,
+			portrait = 900315,
+			portraitNoise = true,
+			actorName = "Helena META",
 			hidePaintObj = true,
 			say = "(Don't be alarmed. A rescue team is standing by. If things get completely out of control, we'll jump in and pull at least you and Helena out of there.)",
 			typewriter = {
@@ -430,11 +430,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_3",
-			portrait = 900315,
-			dir = 1,
-			actorName = "Helena META",
-			portraitNoise = true,
 			nameColor = "#FFC960",
+			dir = 1,
+			portrait = 900315,
+			portraitNoise = true,
+			actorName = "Helena META",
 			hidePaintObj = true,
 			say = "(We'll try.)",
 			typewriter = {
@@ -443,8 +443,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "Sometime later, Izumo escorts me and the other Sakurans to a part of the castle that was still intact.",
@@ -453,17 +453,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -471,8 +471,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "Although the black tide bangs on the barrier outside, this is as far as they can get.",
@@ -482,8 +482,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "So, I relax a bit and decide to restore my strength for the battle of attrition that's sure to come.",
@@ -493,8 +493,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "I gaze at the cloud that hangs at the castle's peak like the sun.",
@@ -504,8 +504,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "As my mind wanders, it feels like I'm looking at an even bigger space.",
@@ -525,17 +525,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -543,8 +543,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			say = "In a black void, a woman in colorful clothing stares at several picture scrolls unfolded before her eyes.",
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			say = "The one end of the scrolls hovers beside her hand, while the other stretches on endlessly into the distance.",
@@ -565,8 +565,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Houshou META",
+			side = 2,
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			dir = 1,
@@ -578,8 +578,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Houshou META",
+			side = 2,
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			dir = 1,
@@ -591,8 +591,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			say = "Her eyes fixate on one of the scrolls – and so do the countless other gazes amidst the nothingness.",
@@ -602,8 +602,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Houshou META",
+			side = 2,
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			dir = 1,
@@ -615,8 +615,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_amahara_cg8",
 			mode = 1,
+			bgName = "bg_amahara_cg8",
 			sequence = {
 				{
 					"",
@@ -624,17 +624,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -642,8 +642,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg8",
 			hidePaintObj = true,
 			say = "The scroll then moves as she lifts it not with her hand, but with her eyes.",
@@ -653,8 +653,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Houshou META",
+			side = 2,
 			bgName = "bg_amahara_cg8",
 			hidePaintObj = true,
 			dir = 1,
@@ -666,8 +666,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg8",
 			hidePaintObj = true,
 			say = "With one flick of her gaze, the danger has passed.",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg8",
 			hidePaintObj = true,
 			say = "Butterflies in three colors flutter between the scrolls while light gradually fills the void.",
@@ -688,28 +688,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_amahara_4",
+			bgm = "story-amahara-stage1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I stand on a cloud and look up at the sun-like cloud hanging over the castle's peak.",
-			bgm = "story-amahara-stage1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -717,8 +717,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			hidePaintObj = true,
 			say = "Golden light flows forth, making Amahara Castle look unscathed again.",
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			hidePaintObj = true,
 			say = "It's as though that ruthless battle never happened in the first place.",
@@ -817,8 +817,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "My voice becomes slowed and stretched, and my vision becomes fragmented and distorted.",
@@ -828,8 +828,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "The world instantly dissolves, and an endless void envelops it.",

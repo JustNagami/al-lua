@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_main_twilight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Port - Coast",
+			bgName = "bg_main_twilight",
 			bgm = "story-richang-1",
+			say = "Port - Coast",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_twilight",
 			hidePaintObj = true,
 			say = "As the sun sets, the evening breeze sweeps away sea mist, casting a splotch of pink over the horizon.",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_twilight",
 			hidePaintObj = true,
 			say = "With the day's work done, I leave my office. Immediately, I'm drawn to the sound of a very distinctive pair of footsteps.",
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_twilight",
 			hidePaintObj = true,
 			say = "A figure rushes at me from the dusk. Bright-green leaves cling to the hem of her fluttering skirt.",
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_twilight",
 			hidePaintObj = true,
 			say = "She takes a step forward and jerks her chin upward, as if trying to look down on me. Her mismatched eyes shine with excitement.",
@@ -121,10 +121,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heed my words, Commander! In this moment, on my name as Nachthexe, I declare...",
 			typewriter = {
 				speed = 0.05,
@@ -135,10 +135,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My Ultimate Flying Machine, forged by my blood and sweat, has crossed the threshold of creation before the descent of the blood moon!",
 			typewriter = {
 				speed = 0.05,
@@ -162,10 +162,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Indeed! It is the vehicle of my dreams, capable of shaking off the shackles of gravity to traverse beyond the sea of stars above!",
 			typewriter = {
 				speed = 0.05,
@@ -176,10 +176,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "HOWEVER!",
 			typewriter = {
 				speed = 0.05,
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_twilight",
 			hidePaintObj = true,
 			say = "Theatrically drawing out her words, she raises a finger and waggles it in front of her lips.",
@@ -201,10 +201,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Did you expect me to unveil such a magnificent creation so easily?",
 			typewriter = {
 				speed = 0.05,
@@ -254,10 +254,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heh heh! This ritual is a wellspring of magical power! And you, dear Commander, are an essential element!",
 			typewriter = {
 				speed = 0.05,
@@ -281,10 +281,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course! You shall be appointed the Imperator of Eternal Night's Pact, the one who will share in my power and destiny!",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Immeasurably so!",
 			typewriter = {
 				speed = 0.05,
@@ -345,8 +345,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_twilight",
 			hidePaintObj = true,
 			say = "She reaches her hand out to me. In her eyes, I see boundless anticipation and the faintest hint of nervousness.",
@@ -369,10 +369,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It sounds like fun. Let's do it.",
 			typewriter = {
 				speed = 0.05,
@@ -383,10 +383,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'd be honored to be chosen by such a powerful witch.",
 			typewriter = {
 				speed = 0.05,
@@ -397,10 +397,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Th-that'd be great!",
 			typewriter = {
 				speed = 0.05,
@@ -408,8 +408,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_twilight",
 			hidePaintObj = true,
 			say = "Mecklenburg seizes my outstretched hand, but quickly calms herself and relaxes her grip.",
@@ -422,10 +422,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I knew you'd live up to my expectations, Imperator! Your decisiveness is awe-inspiring!",
 			typewriter = {
 				speed = 0.05,
@@ -449,10 +449,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't get lost in the depths of night, Imperator of mine!",
 			typewriter = {
 				speed = 0.05,

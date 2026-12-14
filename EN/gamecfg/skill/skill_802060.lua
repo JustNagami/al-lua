@@ -162,9 +162,9 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
+	picture = "0",
+	desc = "耐久回复",
 	painting = 1,
 	id = 802060,
-	picture = "0",
-	castCV = "skill",
-	desc = "耐久回复"
+	castCV = "skill"
 }

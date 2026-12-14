@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_128",
-			say = "This warehouse, ostensibly used to store goods, actually has a second purpose.",
 			bgm = "story-china",
+			say = "This warehouse, ostensibly used to store goods, actually has a second purpose.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,14 +27,14 @@ return {
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "Truthfully, this place is Bogatyr's server room, the beating heart of this test.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -54,14 +54,14 @@ return {
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "She sits down in a very relaxed pose, her still body leaning against the central server plugged in with a large number of cables.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -72,10 +72,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Guess you dozed off while doing maintenance on the server.",
 			typewriter = {
 				speed = 0.05,
@@ -96,56 +96,56 @@ return {
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "My question dissolves into silence. Only the sound of the server fans spinning echoes in the vast warehouse.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "I wrap my arms around her, intent on carrying her somewhere more comfortable.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "The moment I touch her body, however, she goes completely limp and falls toward me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "Her head lands on the base of my neck, her breath brushing against my skin. She leans her entire body weight on me without any reserve.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -216,10 +216,10 @@ return {
 			bgName = "star_level_bg_128",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "What happened to you?",
 			typewriter = {
 				speed = 0.05,
@@ -311,42 +311,42 @@ return {
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "She gives me no chance to ask questions before clinging even closer, seemingly trying to find the most stable posture.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "The warehouse falls silent again. All I can sense clearly is the weight and warmth of her body.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "Time passes. Maybe it's just 10 seconds, maybe it's several minutes...",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,10 +357,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "...Bogatyr?",
 			typewriter = {
 				speed = 0.05,
@@ -368,14 +368,14 @@ return {
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "No response. All I hear is her breathing and the beating of her heart.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "theme-starsea-core",
 			sequence = {
@@ -22,8 +22,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -31,18 +31,18 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_503",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_503",
 			say = "As I enter the accessway, I'm immediately greeted by Saratoga and Memphis, whom I'd contacted in advance.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "If they remember the events of the brighter world, then maybe...",
@@ -96,10 +96,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Based on this, we managed to get the technology for a Type II Lexington-class rigging that's theoretically feasible and can probably even wake Lex up.",
 			typewriter = {
 				speed = 0.05,
@@ -149,10 +149,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Anyway, I've sent you all the information. I can transfer authority over to you now if you wanna take over.",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Are you considering using what we have now directly on Lex?",
 			typewriter = {
 				speed = 0.05,
@@ -268,10 +268,10 @@ return {
 			portrait = 102160,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
+			actorName = "Memphis",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Memphis",
+			hidePaintObj = true,
 			say = "Right! Come this way, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -279,28 +279,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
+			bgm = "story-memory-grief",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sea of Stars - Medical Bay \"Dolphin\" - Area U1M",
-			bgm = "story-memory-grief",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "Upon entering Lexington's intensive care unit, I immediately feel a gust of cold air.",
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "At the center of the room stands her care pod, inside which she's soundly asleep.",
@@ -330,8 +330,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "There are countless medical devices doing their tasks, all keeping the care pod running.",
@@ -341,8 +341,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "The medical devices, in turn, are kept running by the cold temperature of the room.",
@@ -352,8 +352,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "Despite all of my memories being intact, I seem to recall one of them very differently.",
@@ -363,20 +363,20 @@ return {
 			}
 		},
 		{
-			actor = 107020,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...I'm glad to be back, {playername} – my Commander...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -393,17 +393,17 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					1,
 					0
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "I shake my head, brushing off the memories from the brighter world.",
@@ -457,10 +457,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
-			portrait = 9705040,
-			dir = 1,
-			nameColor = "#FFC960",
 			actorName = "Queen Elizabeth META",
+			dir = 1,
+			portrait = 9705040,
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(We're all set. Take a breath and start the test.)",
 			typewriter = {
@@ -485,10 +485,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
-			portrait = 9705040,
-			dir = 1,
-			nameColor = "#FFC960",
 			actorName = "Queen Elizabeth META",
+			dir = 1,
+			portrait = 9705040,
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Rest assured.)",
 			typewriter = {
@@ -526,10 +526,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Orders received.",
 			typewriter = {
 				speed = 0.05,
@@ -540,10 +540,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Confirmation: Commander, will you be partaking in the proceeding Type II rigging data overwrite test?",
 			typewriter = {
 				speed = 0.05,
@@ -564,28 +564,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_1",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sea of Stars - Galactic Core - Area X",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -593,8 +593,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "As the brains of the Sea of Stars, TB really is an expert at handling various tasks around its facilities.",
@@ -604,8 +604,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "By the time I arrive at the Galactic Core, she has already finished setting up everything needed for the test.",
@@ -618,10 +618,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_starsea_core_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Beginning activation of the Galactic Core. Three...",
 			typewriter = {
 				speed = 0.05,
@@ -629,8 +629,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "Lexington's care pod comes into view at such an angle that I see her smile when looking down.",
@@ -643,10 +643,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_starsea_core_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Two...",
 			typewriter = {
 				speed = 0.05,
@@ -693,28 +693,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_4",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After a brief flash of light, the world is suddenly enveloped in silence.",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -763,28 +763,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_4",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -831,8 +831,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "The space around me warps suddenly, and I can't hear TB's static-riddled voice anymore. At the same time, Lexington's care pod starts displaying abnormal values.",
@@ -842,8 +842,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "A premonition within me grows and grows – that the \"next episode\" that Tower spoke of is about to begin.",
@@ -855,12 +855,12 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_starsea_core_4",
-			soundeffect = "event:/battle/boom2",
 			dir = 1,
+			bgName = "bg_starsea_core_4",
 			bgm = "theme-shallowoftheworld",
 			actor = 9705040,
 			nameColor = "#FFC960",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "Don't worry, we're here with you.",
 			typewriter = {
@@ -868,17 +868,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -925,8 +925,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "My field of view distorts horribly, and Elizabeth appears inside the space.",
@@ -939,10 +939,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_starsea_core_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "How intriguing... This is not the Galactic Core. The two of you have been transported.",
 			typewriter = {
 				speed = 0.05,
@@ -953,10 +953,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_starsea_core_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "This spatial distortion is caused by pressure generated while traversing the Singularity. Just keep an eye on the care pod while we work to stabilise the passage.",
 			typewriter = {
 				speed = 0.05,
@@ -977,8 +977,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "Hesitant, I turn my eyes back to the care pod. She is looking back at me from inside the glass.",
@@ -1001,28 +1001,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_4",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1155,8 +1155,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1185,28 +1185,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_4",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1253,8 +1253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "I rush through one security check after another, and then, space warps again as innumerable points of light appear out of thin air and converge around the care pod.",
@@ -1264,8 +1264,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "The blinding light reaches its peak just as the pod opens.",
@@ -1275,8 +1275,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "All of the light comes together into a cocoon.",
@@ -1285,8 +1285,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -1294,8 +1294,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "It envelops the pod, the Core of the Sea of Stars, and then the entire world.",
@@ -1311,8 +1311,8 @@ return {
 			asideType = 4,
 			spacing = 30,
 			flashin = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					1,
 					0

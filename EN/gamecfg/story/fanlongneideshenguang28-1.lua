@@ -4,25 +4,25 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "battle-thechariotvii",
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "battle-thechariotvii",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "Shrouded in thick fog, the huge machine was firing in all directions, not a single blind spot out of range of its cannons.",
@@ -130,30 +130,30 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_595",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The fog thickened, and streaks of blood-red light rushed through it.",
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "It was like the Domain of Eternal Night had converged into a single entity – like a giant had risen from its slumber.",
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "Andrea's group coordinated so closely that it was almost like they were an extension of this giant.",
@@ -187,12 +187,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_595",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "Cannons covered in fog struck the MECHArbiter's sturdy barrier as blinding beams of light burst forth.",
@@ -261,11 +261,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_595",
 			factiontag = "Republic of Venice",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Andrea, the enemy's attacks are getting duller and its barrier is growing darker!",
@@ -307,33 +307,33 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_598",
-			factiontag = "Sardegna Ecclesia",
 			dir = 1,
-			bgm = "battle-shenguang-holy",
+			factiontag = "Sardegna Ecclesia",
 			actor = 699010,
+			bgm = "battle-shenguang-holy",
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "I know! Commencing the final step of the plan now!",
 			effects = {
 				{
-					active = false,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = false
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -545,11 +545,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Can you ensure the safety of your comrades, though?",
@@ -590,28 +590,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "In the endless white expanse, I witnessed all of the shipgirls' conversations and the changes in the battle through the eyes of the statue.",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -645,8 +645,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "The image of a black tornado destroying everything in its path flashes in my mind.",
@@ -669,27 +669,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "In response to my plea, another door appears not far from me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -723,8 +723,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "I reach out to touch it, and everything changes abruptly.",
@@ -734,27 +734,27 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
-			side = 2,
 			bgName = "bg_aostelab_2",
+			side = 2,
 			dir = 1,
+			oldPhoto = true,
 			bgm = "story-dailyfuture-upspeed",
 			actor = 900408,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Well, Dr. Aoste, my experiment was a success.",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -766,13 +766,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You discovered a way to blow up Energy Cubes, you mean?",
 			typewriter = {
 				speed = 0.05,
@@ -780,8 +780,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aostelab_2",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -807,13 +807,13 @@ return {
 			}
 		},
 		{
-			actor = 900408,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My peers can be as biased against it as they want, but I still believe the explosive-propulsion engine is a promising subject.",
 			typewriter = {
 				speed = 0.05,
@@ -881,13 +881,13 @@ return {
 			}
 		},
 		{
-			actor = 900408,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Isn't it natural, then, to change our way of thinking and try to work out how METAmorphosis works for Energy Cubes?",
 			typewriter = {
 				speed = 0.05,
@@ -895,13 +895,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"In theory\" is not the same as \"in practice.\" Energy Cubes are far more stable than Wisdom Cubes. How on earth did you make it turn META?",
 			typewriter = {
 				speed = 0.05,
@@ -924,13 +924,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No, see, what I'm concerned about is the safety.",
 			typewriter = {
 				speed = 0.05,
@@ -938,13 +938,13 @@ return {
 			}
 		},
 		{
-			actor = 900408,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Talk about being a worrywart. Do you remember that Wisdom Cube power output monitor and limiter you showed me before?",
 			typewriter = {
 				speed = 0.05,
@@ -982,13 +982,13 @@ return {
 			}
 		},
 		{
-			actor = 900408,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If it's below the value, the limiter ensures not a single iota of energy will be released, preventing the expression of its META characteristics. Basically, it's just a brick then.",
 			typewriter = {
 				speed = 0.05,
@@ -1026,13 +1026,13 @@ return {
 			}
 		},
 		{
-			actor = 900408,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Since this simultaneously destroys the Cube's casing, there's also zero risk of a secondary hazard.",
 			typewriter = {
 				speed = 0.05,
@@ -1070,28 +1070,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The statue's eyes stare back at me inside the endless white space.",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1115,9 +1115,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not just that – a Cube that can be detonated...",
 			typewriter = {
 				speed = 0.05,
@@ -1133,9 +1133,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...That's what they are?!",
 			typewriter = {
 				speed = 0.05,

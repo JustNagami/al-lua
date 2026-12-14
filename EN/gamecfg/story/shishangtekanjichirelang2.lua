@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
-			say = "I stop my car and open the door to thunderous applause and cheering.",
 			bgm = "story-richang-5",
+			say = "I stop my car and open the door to thunderous applause and cheering.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "On my way to the winners' podium, the first thing I see is a fine girl glowing in the sunlight.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -81,10 +81,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 799023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Yeah. It was wonderful, as were the modifications you did to my car. The corners and straight lines were both smooth.",
 			typewriter = {
 				speed = 0.05,
@@ -119,14 +119,14 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "She takes the trophy, hands it to me, and then produces a bottle of champagne.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -165,10 +165,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 799023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Alright, just be careful.",
 			typewriter = {
 				speed = 0.05,
@@ -190,28 +190,28 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "She brims with confidence as she shakes the bottle, until suddenly, there is a pop.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "The cork flies out like a bullet, and the champagne gushes out like water from a fountain.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -232,14 +232,14 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "Seemingly unconsciously, she licks up the sweet-smelling liquid that hit her lips. She then looks at me with a gaze that gradually turns blurrier.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -291,10 +291,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 799023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You okay there, Nakhimov?",
 			typewriter = {
 				speed = 0.05,
@@ -302,28 +302,28 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "After closely observing her, it dawns on me that it was pointless to ask.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "Now she spontaneously rubs her cheek against my neck, and even coils her tail-like cable around my leg.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,14 +357,14 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "She looks up at me, her voice growing fainter. The cable wrapping around our bodies gets tighter and tighter.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -375,10 +375,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 799023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "...Where'd you get this alcohol from?",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 799023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You must've really worked hard today.",
 			typewriter = {
 				speed = 0.05,
@@ -498,14 +498,14 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "Amid the warm glow, she softly wraps a cable around my finger.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -13,12 +13,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 150939,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "烟雾弹子弹用空buff",
 	stack = 1,
-	id = 150939,
+	color = "red",
 	icon = 150930,
 	last_effect = ""
 }

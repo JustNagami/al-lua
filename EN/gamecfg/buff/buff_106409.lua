@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 106409,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 106409,
+	color = "red",
 	icon = 106390,
 	last_effect = "",
 	effect_list = {
@@ -27,9 +27,9 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
-				hpLowerBound = 0.33,
-				target = "TargetSelf",
 				hpSigned = 0,
+				target = "TargetSelf",
+				hpLowerBound = 0.33,
 				buff_id_list = {
 					106408
 				}

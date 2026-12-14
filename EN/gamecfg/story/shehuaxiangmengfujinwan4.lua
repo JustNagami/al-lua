@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"The Opulent! The Glamorous! Luxury Bay!\n\n<size=45>4 Mingling Heartbeats</size>",
@@ -17,19 +17,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
-			say = "The rumble of a helicopter's rotors reverberates through the Tower of Luxury's rooftop.",
 			bgm = "story-richang-wavelight",
+			say = "The rumble of a helicopter's rotors reverberates through the Tower of Luxury's rooftop.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -37,14 +37,14 @@ return {
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "As I approach, Mogador emerges from the helicopter's open cabin door.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -92,44 +92,44 @@ return {
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "I take her hand and board the swaying aircraft. The helicopter begins its ascent.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
-			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_490",
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "The strong, cold winds mercilessly lash at Mogador's bare skin.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -137,28 +137,28 @@ return {
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "But, it doesn't seem to bother her one bit. She instead reaches out her arms as if to catch the wind.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "Her cheeks aflush with excitement, she turns an expectant gaze toward me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -238,10 +238,10 @@ return {
 			bgName = "star_level_bg_490",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 901074,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "That sounds like an unusual experience.",
 			typewriter = {
 				speed = 0.05,
@@ -304,14 +304,14 @@ return {
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "She starts panting, her cheeks flush over as she peers into my eyes.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -361,10 +361,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 901074,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "...Let's not also throw the concept of safety out the window.",
 			typewriter = {
 				speed = 0.05,
@@ -414,28 +414,28 @@ return {
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "But then, electronic beeping fills the aircraft.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "A signal that it has reached its planned altitude.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -468,28 +468,28 @@ return {
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "Mogador holds my hand tightly, her balmy fingers interlocking with mine.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "She pulls herself close to me, and after letting out a feverish sigh, turns her nose to me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -550,44 +550,44 @@ return {
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "And so, without a moment's hesitation, we jump out of the helicopter.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 901073,
-			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = "login",
+			side = 2,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "We're wrapped in a sense of weightlessness as the helicopter rapidly pulls away from us. The wind howls in our ears.",
 			hideRecordIco = true,
+			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = "login",
+			say = "We're wrapped in a sense of weightlessness as the helicopter rapidly pulls away from us. The wind howls in our ears.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -621,28 +621,28 @@ return {
 			}
 		},
 		{
-			actor = 901073,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "I'm too excited to answer, and all I can do is keep my arms around Mogador.",
 			hideRecordIco = true,
+			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "I'm too excited to answer, and all I can do is keep my arms around Mogador.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 901073,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "As we fall, embracing one another, the wind trying to tear us apart is only making us hold onto each other all the tighter.",
 			hideRecordIco = true,
+			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "As we fall, embracing one another, the wind trying to tear us apart is only making us hold onto each other all the tighter.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -652,10 +652,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Aha~♥ You're holding me even tighter... I'm so happy!",
 			typewriter = {
 				speed = 0.05,
@@ -666,10 +666,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "All the sweat dries off so quickly, but wherever you touch me... Aaah... It feels so hot, it's like I'm melting♥",
 			typewriter = {
 				speed = 0.05,
@@ -680,10 +680,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "You didn't hear me?! Then I'll say it one more time!",
 			typewriter = {
 				speed = 0.05,
@@ -694,10 +694,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Commander! I'm the only thing on your mind right now, right?!",
 			typewriter = {
 				speed = 0.05,
@@ -708,10 +708,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = "headtouch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "The wind is blowing your smell away, but that's fine! You're already a part of me!",
 			typewriter = {
 				speed = 0.05,
@@ -737,10 +737,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "You're all that's in my eyes right now... Can you see that?♥",
 			typewriter = {
 				speed = 0.05,
@@ -751,10 +751,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Once we fall through the clouds... Hang onto me even tighter♥",
 			typewriter = {
 				speed = 0.05,
@@ -825,10 +825,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Right here... nobody can ever find us –",
 			typewriter = {
 				speed = 0.05,
@@ -839,10 +839,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Just the two of us, falling, forever and ever –",
 			typewriter = {
 				speed = 0.05,
@@ -853,10 +853,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Geheheh! It's a moment for just the two of us, until we touch down♥",
 			typewriter = {
 				speed = 0.05,

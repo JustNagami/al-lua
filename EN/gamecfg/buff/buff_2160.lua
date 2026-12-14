@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 2162,
-				target = "TargetSelf",
-				time = 20
+				time = 20,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -22,14 +22,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 2160,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 2160,
+	color = "red",
 	icon = 2160,
 	last_effect = ""
 }

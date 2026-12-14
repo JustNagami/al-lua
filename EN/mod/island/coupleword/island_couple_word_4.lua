@@ -1,7 +1,7 @@
 return {
 	{
-		characterId = 30707,
-		say = "My Commander~ You're not allowed to stray from my side today~"
+		say = "My Commander~ You're not allowed to stray from my side today~",
+		characterId = 30707
 	},
 	{
 		emoji = 8,

@@ -395,14 +395,14 @@ pg.base.world_chapter_random = {}
 
 ;(function()
 	pg.base.world_chapter_random[1] = {
-		entrance_ui = 1,
 		name = "NY City",
 		complete_effect = 1,
 		enter_cost = 0,
+		entrance_mapicon = "port1",
+		entrance_ui = 1,
 		id = 1,
 		reset_auto_complete = 1,
 		hazard_level = 1,
-		entrance_mapicon = "port1",
 		template_id = {
 			{
 				1001001,
@@ -417,14 +417,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[2] = {
-		entrance_ui = 1,
 		name = "Liverpool",
 		complete_effect = 1,
 		enter_cost = 0,
+		entrance_mapicon = "port2",
+		entrance_ui = 1,
 		id = 2,
 		reset_auto_complete = 1,
 		hazard_level = 1,
-		entrance_mapicon = "port2",
 		template_id = {
 			{
 				1002001,
@@ -439,14 +439,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[3] = {
-		entrance_ui = 1,
 		name = "Gibraltar",
 		complete_effect = 1,
 		enter_cost = 0,
+		entrance_mapicon = "port3",
+		entrance_ui = 1,
 		id = 3,
 		reset_auto_complete = 1,
 		hazard_level = 1,
-		entrance_mapicon = "port3",
 		template_id = {
 			{
 				1003001,
@@ -461,14 +461,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[4] = {
-		entrance_ui = 1,
 		name = "St. Petersburg",
 		complete_effect = 1,
 		enter_cost = 0,
+		entrance_mapicon = "port4",
+		entrance_ui = 1,
 		id = 4,
 		reset_auto_complete = 1,
 		hazard_level = 1,
-		entrance_mapicon = "port4",
 		template_id = {
 			{
 				1004001,
@@ -483,14 +483,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[5] = {
-		entrance_ui = 1,
 		name = "Kiel",
 		complete_effect = 1,
 		enter_cost = 0,
+		entrance_mapicon = "port5",
+		entrance_ui = 1,
 		id = 5,
 		reset_auto_complete = 0,
 		hazard_level = 1,
-		entrance_mapicon = "port5",
 		template_id = {
 			{
 				1005001,
@@ -505,14 +505,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[6] = {
-		entrance_ui = 1,
 		name = "Taranto",
 		complete_effect = 1,
 		enter_cost = 0,
+		entrance_mapicon = "port6",
+		entrance_ui = 1,
 		id = 6,
 		reset_auto_complete = 0,
 		hazard_level = 1,
-		entrance_mapicon = "port6",
 		template_id = {
 			{
 				1006001,
@@ -527,14 +527,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[7] = {
-		entrance_ui = 1,
 		name = "Brest",
 		complete_effect = 1,
 		enter_cost = 0,
+		entrance_mapicon = "port7",
+		entrance_ui = 1,
 		id = 7,
 		reset_auto_complete = 0,
 		hazard_level = 1,
-		entrance_mapicon = "port7",
 		template_id = {
 			{
 				1007001,
@@ -549,14 +549,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[8] = {
-		entrance_ui = 1,
 		name = "Dakar",
 		complete_effect = 1,
 		enter_cost = 0,
+		entrance_mapicon = "port8",
+		entrance_ui = 1,
 		id = 8,
 		reset_auto_complete = 0,
 		hazard_level = 1,
-		entrance_mapicon = "port8",
 		template_id = {
 			{
 				1008001,
@@ -571,14 +571,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[11] = {
-		entrance_ui = 2,
 		name = "Caribbean Sea A",
 		complete_effect = 2,
 		enter_cost = 80,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 2,
 		id = 11,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1011001,
@@ -593,14 +593,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[12] = {
-		entrance_ui = 2,
 		name = "Caribbean Sea B",
 		complete_effect = 2,
 		enter_cost = 60,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 2,
 		id = 12,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1012001,
@@ -615,14 +615,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[13] = {
-		entrance_ui = 2,
 		name = "Caribbean Sea C",
 		complete_effect = 2,
 		enter_cost = 60,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 2,
 		id = 13,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1013001,
@@ -637,14 +637,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[14] = {
-		entrance_ui = 1,
 		name = "Caribbean Sea D",
 		complete_effect = 2,
 		enter_cost = 40,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 1,
 		id = 14,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1014001,
@@ -659,14 +659,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[21] = {
-		entrance_ui = 1,
 		name = "NA Ocean SW Sector A",
 		complete_effect = 2,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 21,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1021001,
@@ -681,14 +681,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[22] = {
-		entrance_ui = 1,
 		name = "NA Ocean SW Sector B",
 		complete_effect = 2,
 		enter_cost = 10,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 22,
 		reset_auto_complete = 0,
 		hazard_level = 1,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1022001,
@@ -703,14 +703,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[23] = {
-		entrance_ui = 1,
 		name = "NA Ocean SW Sector C",
 		complete_effect = 2,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 23,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1023001,
@@ -725,14 +725,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[24] = {
-		entrance_ui = 1,
 		name = "NA Ocean SW Sector D",
 		complete_effect = 2,
 		enter_cost = 20,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 1,
 		id = 24,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1024001,
@@ -747,14 +747,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[25] = {
-		entrance_ui = 1,
 		name = "NA Ocean SW Sector E",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 25,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1025001,
@@ -769,14 +769,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[31] = {
-		entrance_ui = 1,
 		name = "Southwest Ocean Ridge A",
 		complete_effect = 2,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 31,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1031001,
@@ -791,14 +791,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[32] = {
-		entrance_ui = 1,
 		name = "Southwest Ocean Ridge B",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 32,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1032001,
@@ -813,14 +813,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[33] = {
-		entrance_ui = 1,
 		name = "Southwest Ocean Ridge C",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 1,
 		id = 33,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1033001,
@@ -835,14 +835,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[34] = {
-		entrance_ui = 1,
 		name = "Southwest Ocean Ridge D",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 1,
 		id = 34,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1034001,
@@ -857,14 +857,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[41] = {
-		entrance_ui = 1,
 		name = "West Continental Shelf A",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 41,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1041001,
@@ -879,14 +879,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[42] = {
-		entrance_ui = 1,
 		name = "West Continental Shelf B",
 		complete_effect = 2,
 		enter_cost = 40,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 42,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1042001,
@@ -901,14 +901,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[43] = {
-		entrance_ui = 1,
 		name = "West Continental Shelf C",
 		complete_effect = 2,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 43,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1043001,
@@ -923,14 +923,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[44] = {
-		entrance_ui = 1,
 		name = "West Continental Shelf D",
 		complete_effect = 2,
 		enter_cost = 10,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 44,
 		reset_auto_complete = 0,
 		hazard_level = 1,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1044001,
@@ -945,14 +945,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[51] = {
-		entrance_ui = 1,
 		name = "Southeast Ocean Ridge A",
 		complete_effect = 2,
 		enter_cost = 40,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 51,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1051001,
@@ -967,14 +967,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[52] = {
-		entrance_ui = 1,
 		name = "Southeast Ocean Ridge B",
 		complete_effect = 2,
 		enter_cost = 40,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 52,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1052001,
@@ -989,14 +989,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[53] = {
-		entrance_ui = 1,
 		name = "Southeast Ocean Ridge C",
 		complete_effect = 2,
 		enter_cost = 40,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 1,
 		id = 53,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1053001,
@@ -1011,14 +1011,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[54] = {
-		entrance_ui = 1,
 		name = "Southeast Ocean Ridge D",
 		complete_effect = 2,
 		enter_cost = 40,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 1,
 		id = 54,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1054001,
@@ -1033,14 +1033,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[61] = {
-		entrance_ui = 1,
 		name = "NA Ocean SE Sector A",
 		complete_effect = 2,
 		enter_cost = 40,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 61,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1061001,
@@ -1055,14 +1055,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[62] = {
-		entrance_ui = 1,
 		name = "NA Ocean SE Sector B",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 62,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1062001,
@@ -1077,14 +1077,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[63] = {
-		entrance_ui = 1,
 		name = "NA Ocean SE Sector C",
 		complete_effect = 2,
 		enter_cost = 40,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 63,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1063001,
@@ -1099,14 +1099,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[64] = {
-		entrance_ui = 1,
 		name = "NA Ocean SE Sector D",
 		complete_effect = 2,
 		enter_cost = 40,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 1,
 		id = 64,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1064001,
@@ -1121,14 +1121,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[65] = {
-		entrance_ui = 1,
 		name = "NA Ocean SE Sector E",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 65,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1065001,
@@ -1143,14 +1143,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[66] = {
-		entrance_ui = 1,
 		name = "NA Ocean SE Sector F",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 66,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1066001,
@@ -1165,14 +1165,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[71] = {
-		entrance_ui = 2,
 		name = "Méditerranée A",
 		complete_effect = 2,
 		enter_cost = 60,
+		entrance_mapicon = "dizhonghai",
+		entrance_ui = 2,
 		id = 71,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "dizhonghai",
 		template_id = {
 			{
 				1071001,
@@ -1187,14 +1187,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[72] = {
-		entrance_ui = 2,
 		name = "Méditerranée B",
 		complete_effect = 2,
 		enter_cost = 80,
+		entrance_mapicon = "dizhonghai",
+		entrance_ui = 2,
 		id = 72,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "dizhonghai",
 		template_id = {
 			{
 				1072001,
@@ -1209,14 +1209,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[73] = {
-		entrance_ui = 2,
 		name = "Méditerranée C",
 		complete_effect = 2,
 		enter_cost = 60,
+		entrance_mapicon = "dizhonghai",
+		entrance_ui = 2,
 		id = 73,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "dizhonghai",
 		template_id = {
 			{
 				1073001,
@@ -1231,14 +1231,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[81] = {
-		entrance_ui = 1,
 		name = "NA Ocean W Sector A",
 		complete_effect = 2,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 81,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1081001,
@@ -1253,14 +1253,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[82] = {
-		entrance_ui = 1,
 		name = "NA Ocean W Sector B",
 		complete_effect = 2,
 		enter_cost = 40,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 82,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1082001,
@@ -1275,14 +1275,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[83] = {
-		entrance_ui = 1,
 		name = "NA Ocean W Sector C",
 		complete_effect = 2,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 83,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1083001,
@@ -1297,14 +1297,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[84] = {
-		entrance_ui = 1,
 		name = "NA Ocean W Sector D",
 		complete_effect = 2,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 84,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1084001,
@@ -1319,14 +1319,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[85] = {
-		entrance_ui = 1,
 		name = "NA Ocean W Sector E",
 		complete_effect = 2,
 		enter_cost = 40,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 85,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1085001,
@@ -1341,14 +1341,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[91] = {
-		entrance_ui = 1,
 		name = "NA Ocean NW Sector A",
 		complete_effect = 2,
 		enter_cost = 40,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 91,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1091001,
@@ -1363,14 +1363,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[92] = {
-		entrance_ui = 1,
 		name = "NA Ocean NW Sector B",
 		complete_effect = 2,
 		enter_cost = 20,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 92,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1092001,
@@ -1385,14 +1385,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[93] = {
-		entrance_ui = 1,
 		name = "NA Ocean NW Sector C",
 		complete_effect = 2,
 		enter_cost = 20,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 93,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1093001,
@@ -1407,14 +1407,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[94] = {
-		entrance_ui = 1,
 		name = "NA Ocean NW Sector D",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 94,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1094001,
@@ -1429,14 +1429,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[95] = {
-		entrance_ui = 1,
 		name = "NA Ocean NW Sector E",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 95,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1095001,
@@ -1451,14 +1451,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[101] = {
-		entrance_ui = 2,
 		name = "Northwest Passage A",
 		complete_effect = 2,
 		enter_cost = 60,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 2,
 		id = 101,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1101001,
@@ -1473,14 +1473,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[102] = {
-		entrance_ui = 2,
 		name = "Northwest Passage B",
 		complete_effect = 2,
 		enter_cost = 60,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 2,
 		id = 102,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1102001,
@@ -1495,14 +1495,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[103] = {
-		entrance_ui = 1,
 		name = "Northwest Passage C",
 		complete_effect = 2,
 		enter_cost = 40,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 103,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1103001,
@@ -1517,14 +1517,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[104] = {
-		entrance_ui = 1,
 		name = "Northwest Passage D",
 		complete_effect = 2,
 		enter_cost = 40,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 104,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1104001,
@@ -1539,14 +1539,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[105] = {
-		entrance_ui = 1,
 		name = "Northwest Passage E",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 105,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1105001,
@@ -1561,14 +1561,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[106] = {
-		entrance_ui = 2,
 		name = "Northwest Passage F",
 		complete_effect = 2,
 		enter_cost = 80,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 2,
 		id = 106,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1106001,
@@ -1583,14 +1583,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[111] = {
-		entrance_ui = 1,
 		name = "NA Ocean E Sector A",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 111,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1111001,
@@ -1605,14 +1605,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[112] = {
-		entrance_ui = 1,
 		name = "NA Ocean E Sector B",
 		complete_effect = 2,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 112,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1112001,
@@ -1627,14 +1627,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[113] = {
-		entrance_ui = 1,
 		name = "NA Ocean E Sector C",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 113,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1113001,
@@ -1649,14 +1649,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[114] = {
-		entrance_ui = 1,
 		name = "NA Ocean E Sector D",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 114,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1114001,
@@ -1671,14 +1671,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[121] = {
-		entrance_ui = 2,
 		name = "East Continental Shelf A",
 		complete_effect = 2,
 		enter_cost = 80,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 2,
 		id = 121,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1121001,
@@ -1693,14 +1693,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[122] = {
-		entrance_ui = 1,
 		name = "East Continental Shelf B",
 		complete_effect = 2,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 122,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1122001,
@@ -1715,14 +1715,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[123] = {
-		entrance_ui = 1,
 		name = "East Continental Shelf C",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 123,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1123001,
@@ -1737,14 +1737,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[124] = {
-		entrance_ui = 2,
 		name = "East Continental Shelf D",
 		complete_effect = 2,
 		enter_cost = 60,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 2,
 		id = 124,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1124001,
@@ -1759,14 +1759,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[125] = {
-		entrance_ui = 1,
 		name = "East Continental Shelf E",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 125,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1125001,
@@ -1781,14 +1781,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[131] = {
-		entrance_ui = 1,
 		name = "NA Ocean NE Sector A",
 		complete_effect = 2,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 131,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1131001,
@@ -1803,14 +1803,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[132] = {
-		entrance_ui = 1,
 		name = "NA Ocean NE Sector B",
 		complete_effect = 2,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 132,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1132001,
@@ -1825,14 +1825,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[133] = {
-		entrance_ui = 1,
 		name = "NA Ocean NE Sector C",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 133,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1133001,
@@ -1847,14 +1847,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[134] = {
-		entrance_ui = 1,
 		name = "NA Ocean NE Sector D",
 		complete_effect = 2,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 134,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1134001,
@@ -1869,14 +1869,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[135] = {
-		entrance_ui = 1,
 		name = "NA Ocean NE Sector E",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 135,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1135001,
@@ -1891,14 +1891,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[141] = {
-		entrance_ui = 1,
 		name = "Northeast Passage A",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 141,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1141001,
@@ -1913,14 +1913,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[142] = {
-		entrance_ui = 1,
 		name = "Northeast Passage B",
 		complete_effect = 2,
 		enter_cost = 40,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 142,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1142001,
@@ -1935,14 +1935,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[143] = {
-		entrance_ui = 1,
 		name = "Northeast Passage C",
 		complete_effect = 2,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 143,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1143001,
@@ -1957,14 +1957,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[144] = {
-		entrance_ui = 2,
 		name = "Northeast Passage D",
 		complete_effect = 2,
 		enter_cost = 60,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 2,
 		id = 144,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1144001,
@@ -1979,14 +1979,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[151] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths A",
 		complete_effect = 2,
 		enter_cost = 60,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 151,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1151001,
@@ -2001,14 +2001,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[152] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths B",
 		complete_effect = 2,
 		enter_cost = 60,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 152,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1152001,
@@ -2023,14 +2023,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[153] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths C",
 		complete_effect = 2,
 		enter_cost = 80,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 153,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1153001,
@@ -2045,14 +2045,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[154] = {
-		entrance_ui = 2,
 		name = "NA Ocean Central Sector",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 154,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1154001,
@@ -2067,14 +2067,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[155] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths D",
 		complete_effect = 2,
 		enter_cost = 80,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 155,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1155001,
@@ -2089,14 +2089,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[156] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths E",
 		complete_effect = 2,
 		enter_cost = 80,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 156,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1156001,
@@ -2111,14 +2111,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[157] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths F",
 		complete_effect = 2,
 		enter_cost = 80,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 157,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1157001,
@@ -2133,14 +2133,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[158] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths G",
 		complete_effect = 2,
 		enter_cost = 60,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 158,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1158001,
@@ -2155,14 +2155,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[159] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths H",
 		complete_effect = 2,
 		enter_cost = 60,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 159,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1159001,
@@ -2177,14 +2177,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[200] = {
-		entrance_ui = 1,
 		name = "Chapter 1-0-1 Exercise Area",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 200,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2000,
@@ -2199,14 +2199,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[201] = {
-		entrance_ui = 1,
 		name = "Chapter 1-1 Set Sail",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 201,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2010,
@@ -2221,14 +2221,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[202] = {
-		entrance_ui = 1,
 		name = "Chapter 1-0-1 Exercise Area",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 202,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2020,
@@ -2243,14 +2243,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[203] = {
-		entrance_ui = 1,
 		name = "Chapter 1-2 Deja Vu",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 203,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2030,
@@ -2265,14 +2265,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[204] = {
-		entrance_ui = 1,
 		name = "Chapter 1-3 Return to Bermuda",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 204,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2040,
@@ -2287,14 +2287,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[205] = {
-		entrance_ui = 1,
 		name = "Chapter 1-4 Crimson Shadow",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 205,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2050,
@@ -2309,14 +2309,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[206] = {
-		entrance_ui = 1,
 		name = "Chapter 1-5 Ceasefire Agreement",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 206,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2060,
@@ -2331,14 +2331,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[207] = {
-		entrance_ui = 1,
 		name = "Chapter 1-6 Outpost",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 207,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2070,
@@ -2353,14 +2353,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[211] = {
-		entrance_ui = 1,
 		name = "Chapter 2-2 Shoulder-to-Shoulder",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 211,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2110,
@@ -2375,14 +2375,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[212] = {
-		entrance_ui = 1,
 		name = "Chapter 2-3 Peripheral Sweep",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 212,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2120,
@@ -2397,14 +2397,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[213] = {
-		entrance_ui = 1,
 		name = "Chapter 2-4 SOS Signal",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 213,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2130,
@@ -2419,14 +2419,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[214] = {
-		entrance_ui = 1,
 		name = "Chapter 2-5 Queen’s Contact",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 214,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2140,
@@ -2441,14 +2441,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[215] = {
-		entrance_ui = 1,
 		name = "Chapter 2-6 Formidable Foe",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 215,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2150,
@@ -2463,14 +2463,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[220] = {
-		entrance_ui = 1,
 		name = "Chapter 3-1 Another Assault",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 220,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2200,
@@ -2485,14 +2485,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[221] = {
-		entrance_ui = 1,
 		name = "Chapter 3-2 Navigator TB",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 221,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2210,
@@ -2507,14 +2507,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[222] = {
-		entrance_ui = 1,
 		name = "Chapter 3-3 Friendly Signal",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 222,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2220,
@@ -2529,14 +2529,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[223] = {
-		entrance_ui = 1,
 		name = "Chapter 3-4 Rescue",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 223,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				2230,
@@ -2551,14 +2551,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[224] = {
-		entrance_ui = 1,
 		name = "Chapter 3-5 Afterimage",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 224,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				2240,
@@ -2573,14 +2573,14 @@ pg.base.world_chapter_random = {}
 		}
 	}
 	pg.base.world_chapter_random[225] = {
-		entrance_ui = 1,
 		name = "Chapter 3-6 One Fell Swoop",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 225,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2250,
@@ -2597,14 +2597,14 @@ pg.base.world_chapter_random = {}
 end)()
 ;(function()
 	pg.base.world_chapter_random[230] = {
-		entrance_ui = 1,
 		name = "Chapter 4-1 Glimpses of Méditerranée",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 230,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2300,
@@ -2619,14 +2619,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[231] = {
-		entrance_ui = 1,
 		name = "Chapter 4-2 Taranto Harbor",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 231,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2310,
@@ -2641,14 +2641,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[232] = {
-		entrance_ui = 1,
 		name = "Chapter 4-3 Dakar Port",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 232,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2320,
@@ -2663,14 +2663,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[233] = {
-		entrance_ui = 1,
 		name = "Chapter 4-4 Penetration",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 233,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2330,
@@ -2685,14 +2685,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[234] = {
-		entrance_ui = 1,
 		name = "Chapter 4-5 Sea Fog",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 234,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2340,
@@ -2707,14 +2707,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[235] = {
-		entrance_ui = 1,
 		name = "Chapter 4-6 Strategic Shift",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 235,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2350,
@@ -2729,14 +2729,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[260] = {
-		entrance_ui = 1,
 		name = "Chapter 5-1 - Bogged Down",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 260,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2600,
@@ -2751,14 +2751,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[261] = {
-		entrance_ui = 1,
 		name = "Chapter 5-2 - Coordinates",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 261,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2610,
@@ -2773,14 +2773,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[262] = {
-		entrance_ui = 1,
 		name = "Chapter 5-3 - The Phantom",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 262,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2620,
@@ -2795,14 +2795,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[263] = {
-		entrance_ui = 1,
 		name = "Chapter 5-4 - Teatime",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 263,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2630,
@@ -2817,14 +2817,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[264] = {
-		entrance_ui = 1,
 		name = "Chapter 5-5 - All-Out Offensive",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 264,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2640,
@@ -2839,14 +2839,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[265] = {
-		entrance_ui = 1,
 		name = "Chapter 5-6-0 - Torus",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 265,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2650,
@@ -2861,14 +2861,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[266] = {
-		entrance_ui = 1,
 		name = "Chapter 5-6-1 - Point of Convergence",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 266,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2660,
@@ -2883,14 +2883,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[267] = {
-		entrance_ui = 1,
 		name = "Chapter 5-6-2 - Deep Circulation",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 267,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				2670,
@@ -2905,14 +2905,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[301] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 301,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				3010,
@@ -2927,14 +2927,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[400] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 400,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				4000,
@@ -2949,14 +2949,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[401] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 401,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				4001,
@@ -2971,14 +2971,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[410] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 410,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				4010,
@@ -2993,14 +2993,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[411] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 411,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				4011,
@@ -3015,14 +3015,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[412] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 412,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				4012,
@@ -3037,14 +3037,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[413] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 413,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				4013,
@@ -3059,14 +3059,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[414] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 414,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				4014,
@@ -3081,14 +3081,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[415] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 415,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				4015,
@@ -3103,14 +3103,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[416] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 416,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				4016,
@@ -3125,14 +3125,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[417] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 417,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				4017,
@@ -3147,14 +3147,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[418] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 418,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				4018,
@@ -3169,14 +3169,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[419] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 419,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				4019,
@@ -3191,14 +3191,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[420] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 420,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				4020,
@@ -3213,14 +3213,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[500] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 500,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5000,
@@ -3235,14 +3235,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[510] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 510,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5010,
@@ -3257,14 +3257,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[511] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 511,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5011,
@@ -3279,14 +3279,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[512] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 512,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5012,
@@ -3301,14 +3301,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[513] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 513,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5013,
@@ -3323,14 +3323,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[514] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 514,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5014,
@@ -3345,14 +3345,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[515] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 515,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5015,
@@ -3367,14 +3367,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[516] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 516,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5016,
@@ -3389,14 +3389,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[517] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 517,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5017,
@@ -3411,14 +3411,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[518] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 518,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5018,
@@ -3433,14 +3433,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[519] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 519,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5019,
@@ -3455,14 +3455,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[520] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 520,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5020,
@@ -3477,14 +3477,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[541] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 541,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5041,
@@ -3499,14 +3499,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[544] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 544,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5044,
@@ -3521,14 +3521,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[547] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 547,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5047,
@@ -3543,14 +3543,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[550] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 550,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5050,
@@ -3565,14 +3565,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[553] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 553,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				5053,
@@ -3587,14 +3587,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[601] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 601,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				6001,
@@ -3609,14 +3609,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[602] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 602,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				6002,
@@ -3631,14 +3631,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[610] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 610,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				6010,
@@ -3653,14 +3653,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[620] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 620,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				6020,
@@ -3675,14 +3675,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[630] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 630,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				6030,
@@ -3697,14 +3697,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[631] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 631,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				6031,
@@ -3719,14 +3719,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[632] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 632,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				6032,
@@ -3741,14 +3741,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[640] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 640,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				6040,
@@ -3763,14 +3763,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[650] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 650,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				6050,
@@ -3785,14 +3785,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[660] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 660,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				6060,
@@ -3807,14 +3807,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[700] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 700,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7000,
@@ -3829,14 +3829,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[701] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 701,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7010,
@@ -3851,14 +3851,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[702] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 702,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7020,
@@ -3873,14 +3873,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[703] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 703,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7030,
@@ -3895,14 +3895,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[710] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 710,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7100,
@@ -3917,14 +3917,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[711] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 711,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7101,
@@ -3939,14 +3939,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[712] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 712,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7102,
@@ -3961,14 +3961,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[713] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 713,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7103,
@@ -3983,14 +3983,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[715] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 715,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7150,
@@ -4005,14 +4005,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[720] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 720,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7200,
@@ -4027,14 +4027,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[721] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 721,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7210,
@@ -4049,14 +4049,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[722] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 722,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7220,
@@ -4071,14 +4071,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[723] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 723,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7230,
@@ -4093,14 +4093,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[730] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 730,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7300,
@@ -4115,14 +4115,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[731] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 731,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7310,
@@ -4137,14 +4137,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[740] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 740,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7400,
@@ -4159,14 +4159,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[741] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 741,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7410,
@@ -4181,14 +4181,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[742] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 742,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7420,
@@ -4203,14 +4203,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[743] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 743,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7430,
@@ -4225,14 +4225,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[750] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 750,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7500,
@@ -4247,14 +4247,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[760] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 760,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7600,
@@ -4269,14 +4269,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[761] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 761,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7610,
@@ -4291,14 +4291,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[762] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 762,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7620,
@@ -4313,14 +4313,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[763] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 763,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7630,
@@ -4335,14 +4335,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[770] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 770,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				7700,
@@ -4357,14 +4357,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[800] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. Q2A7L",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 800,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8000,
@@ -4379,14 +4379,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[803] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. MY4BE",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 803,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8030,
@@ -4401,14 +4401,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[806] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. K8ALD",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 806,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8060,
@@ -4423,14 +4423,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[809] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. IKTJB",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 809,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8090,
@@ -4445,14 +4445,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[820] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. EMHOD",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 820,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8200,
@@ -4467,14 +4467,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[823] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. 3PF6Z",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 823,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8230,
@@ -4489,14 +4489,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[826] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. COU42",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 826,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8260,
@@ -4511,14 +4511,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[829] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. QK3RM",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 829,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8290,
@@ -4533,14 +4533,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[840] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. E8BIJ",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 840,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8400,
@@ -4555,14 +4555,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[841] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. E8BIJ-II",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 841,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8410,
@@ -4577,14 +4577,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[843] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. 9RYH2",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 843,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8430,
@@ -4599,14 +4599,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[844] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. 9RYH2-II",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 844,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8440,
@@ -4621,14 +4621,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[846] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. ZKT5G",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 846,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8460,
@@ -4643,14 +4643,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[847] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. ZKT5G-II",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 847,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8470,
@@ -4665,14 +4665,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[849] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. YH16W",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 849,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8490,
@@ -4687,14 +4687,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[850] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. YH16W-II",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 850,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8500,
@@ -4709,14 +4709,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[860] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. SLUIA",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 860,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8600,
@@ -4731,14 +4731,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[863] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. 4KXZG",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 863,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8630,
@@ -4753,14 +4753,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[866] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. EC57Y",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 866,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8660,
@@ -4775,14 +4775,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[869] = {
-		entrance_ui = 1,
 		name = "Siren Research Facility No. KAD7O",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 869,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				8690,
@@ -4799,14 +4799,14 @@ end)()
 end)()
 ;(function()
 	pg.base.world_chapter_random[901] = {
-		entrance_ui = 1,
 		name = "Fracture Space I",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 901,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				9001,
@@ -4887,14 +4887,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[902] = {
-		entrance_ui = 1,
 		name = "Fracture Space II",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 902,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				9101,
@@ -4975,14 +4975,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[903] = {
-		entrance_ui = 1,
 		name = "Fracture Space III",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 903,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				9201,
@@ -5063,14 +5063,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1011] = {
-		entrance_ui = 2,
 		name = "Caribbean Sea A - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 40,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 2,
 		id = 1011,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1011002,
@@ -5085,14 +5085,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1012] = {
-		entrance_ui = 2,
 		name = "Caribbean Sea B - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 30,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 2,
 		id = 1012,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1012002,
@@ -5107,14 +5107,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1013] = {
-		entrance_ui = 2,
 		name = "Caribbean Sea C - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 30,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 2,
 		id = 1013,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1013002,
@@ -5129,14 +5129,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1014] = {
-		entrance_ui = 1,
 		name = "Caribbean Sea D - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 20,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 1,
 		id = 1014,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1014002,
@@ -5151,14 +5151,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1021] = {
-		entrance_ui = 1,
 		name = "NA Ocean SW Sector A - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 10,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1021,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1021002,
@@ -5173,14 +5173,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1022] = {
-		entrance_ui = 1,
 		name = "NA Ocean SW Sector B - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 5,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1022,
 		reset_auto_complete = 0,
 		hazard_level = 1,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1022002,
@@ -5195,14 +5195,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1023] = {
-		entrance_ui = 1,
 		name = "NA Ocean SW Sector C - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 10,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1023,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1023002,
@@ -5217,14 +5217,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1024] = {
-		entrance_ui = 1,
 		name = "NA Ocean SW Sector D - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 10,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 1,
 		id = 1024,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1024002,
@@ -5239,14 +5239,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1025] = {
-		entrance_ui = 1,
 		name = "NA Ocean SW Sector E - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1025,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1025002,
@@ -5261,14 +5261,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1031] = {
-		entrance_ui = 1,
 		name = "Southwest Ocean Ridge A - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 10,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1031,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1031002,
@@ -5283,14 +5283,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1032] = {
-		entrance_ui = 1,
 		name = "Southwest Ocean Ridge B - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1032,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1032002,
@@ -5305,14 +5305,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1033] = {
-		entrance_ui = 1,
 		name = "Southwest Ocean Ridge C - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 1,
 		id = 1033,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1033002,
@@ -5327,14 +5327,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1034] = {
-		entrance_ui = 1,
 		name = "Southwest Ocean Ridge D - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 1,
 		id = 1034,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1034002,
@@ -5349,14 +5349,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1041] = {
-		entrance_ui = 1,
 		name = "West Continental Shelf A - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1041,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1041002,
@@ -5371,14 +5371,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1042] = {
-		entrance_ui = 1,
 		name = "West Continental Shelf B - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1042,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1042002,
@@ -5393,14 +5393,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1043] = {
-		entrance_ui = 1,
 		name = "West Continental Shelf C - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 10,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1043,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1043002,
@@ -5415,14 +5415,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1044] = {
-		entrance_ui = 1,
 		name = "West Continental Shelf D - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 5,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1044,
 		reset_auto_complete = 0,
 		hazard_level = 1,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1044002,
@@ -5437,14 +5437,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1051] = {
-		entrance_ui = 1,
 		name = "Southeast Ocean Ridge A - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1051,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1051002,
@@ -5459,14 +5459,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1052] = {
-		entrance_ui = 1,
 		name = "Southeast Ocean Ridge B - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1052,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1052002,
@@ -5481,14 +5481,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1053] = {
-		entrance_ui = 1,
 		name = "Southeast Ocean Ridge C - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 20,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 1,
 		id = 1053,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1053002,
@@ -5503,14 +5503,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1054] = {
-		entrance_ui = 1,
 		name = "Southeast Ocean Ridge D - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 20,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 1,
 		id = 1054,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1054002,
@@ -5525,14 +5525,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1061] = {
-		entrance_ui = 1,
 		name = "NA Ocean SE Sector A - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1061,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1061002,
@@ -5547,14 +5547,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1062] = {
-		entrance_ui = 1,
 		name = "NA Ocean SE Sector B - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1062,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1062002,
@@ -5569,14 +5569,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1063] = {
-		entrance_ui = 1,
 		name = "NA Ocean SE Sector C - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1063,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1063002,
@@ -5591,14 +5591,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1064] = {
-		entrance_ui = 1,
 		name = "NA Ocean SE Sector D - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 20,
+		entrance_mapicon = "redaicaoyuan",
+		entrance_ui = 1,
 		id = 1064,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "redaicaoyuan",
 		template_id = {
 			{
 				1064002,
@@ -5613,14 +5613,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1065] = {
-		entrance_ui = 1,
 		name = "NA Ocean SE Sector E - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1065,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1065002,
@@ -5635,14 +5635,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1066] = {
-		entrance_ui = 1,
 		name = "NA Ocean SE Sector F - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1066,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1066002,
@@ -5657,14 +5657,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1071] = {
-		entrance_ui = 2,
 		name = "Méditerranée A - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 30,
+		entrance_mapicon = "dizhonghai",
+		entrance_ui = 2,
 		id = 1071,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "dizhonghai",
 		template_id = {
 			{
 				1071002,
@@ -5679,14 +5679,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1072] = {
-		entrance_ui = 2,
 		name = "Méditerranée B - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 40,
+		entrance_mapicon = "dizhonghai",
+		entrance_ui = 2,
 		id = 1072,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "dizhonghai",
 		template_id = {
 			{
 				1072002,
@@ -5701,14 +5701,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1073] = {
-		entrance_ui = 2,
 		name = "Méditerranée C - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 30,
+		entrance_mapicon = "dizhonghai",
+		entrance_ui = 2,
 		id = 1073,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "dizhonghai",
 		template_id = {
 			{
 				1073002,
@@ -5723,14 +5723,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1081] = {
-		entrance_ui = 1,
 		name = "NA Ocean W Sector A - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 10,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1081,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1081002,
@@ -5745,14 +5745,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1082] = {
-		entrance_ui = 1,
 		name = "NA Ocean W Sector B - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1082,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1082002,
@@ -5767,14 +5767,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1083] = {
-		entrance_ui = 1,
 		name = "NA Ocean W Sector C - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 10,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1083,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1083002,
@@ -5789,14 +5789,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1084] = {
-		entrance_ui = 1,
 		name = "NA Ocean W Sector D - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 10,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1084,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1084002,
@@ -5811,14 +5811,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1085] = {
-		entrance_ui = 1,
 		name = "NA Ocean W Sector E - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1085,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1085002,
@@ -5833,14 +5833,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1091] = {
-		entrance_ui = 1,
 		name = "NA Ocean NW Sector A - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 20,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 1091,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1091002,
@@ -5855,14 +5855,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1092] = {
-		entrance_ui = 1,
 		name = "NA Ocean NW Sector B - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 10,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 1092,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1092002,
@@ -5877,14 +5877,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1093] = {
-		entrance_ui = 1,
 		name = "NA Ocean NW Sector C - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 10,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 1093,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1093002,
@@ -5899,14 +5899,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1094] = {
-		entrance_ui = 1,
 		name = "NA Ocean NW Sector D - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 1094,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1094002,
@@ -5921,14 +5921,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1095] = {
-		entrance_ui = 1,
 		name = "NA Ocean NW Sector E - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 1095,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1095002,
@@ -5943,14 +5943,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1101] = {
-		entrance_ui = 2,
 		name = "Northwest Passage A - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 30,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 2,
 		id = 1101,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1101002,
@@ -5965,14 +5965,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1102] = {
-		entrance_ui = 2,
 		name = "Northwest Passage B - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 30,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 2,
 		id = 1102,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1102002,
@@ -5987,14 +5987,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1103] = {
-		entrance_ui = 1,
 		name = "Northwest Passage C - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 20,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 1103,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1103002,
@@ -6009,14 +6009,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1104] = {
-		entrance_ui = 1,
 		name = "Northwest Passage D - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 20,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 1104,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1104002,
@@ -6031,14 +6031,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1105] = {
-		entrance_ui = 1,
 		name = "Northwest Passage E - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 1105,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1105002,
@@ -6053,14 +6053,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1106] = {
-		entrance_ui = 2,
 		name = "Northwest Passage F - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 40,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 2,
 		id = 1106,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1106002,
@@ -6075,14 +6075,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1111] = {
-		entrance_ui = 1,
 		name = "NA Ocean E Sector A - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1111,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1111002,
@@ -6097,14 +6097,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1112] = {
-		entrance_ui = 1,
 		name = "NA Ocean E Sector B - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 10,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1112,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1112002,
@@ -6119,14 +6119,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1113] = {
-		entrance_ui = 1,
 		name = "NA Ocean E Sector C - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1113,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1113002,
@@ -6141,14 +6141,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1114] = {
-		entrance_ui = 1,
 		name = "NA Ocean E Sector D - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1114,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1114002,
@@ -6163,14 +6163,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1121] = {
-		entrance_ui = 2,
 		name = "East Continental Shelf A - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 40,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 2,
 		id = 1121,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1121002,
@@ -6185,14 +6185,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1122] = {
-		entrance_ui = 1,
 		name = "East Continental Shelf B - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 10,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1122,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1122002,
@@ -6207,14 +6207,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1123] = {
-		entrance_ui = 1,
 		name = "East Continental Shelf C - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1123,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1123002,
@@ -6229,14 +6229,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1124] = {
-		entrance_ui = 2,
 		name = "East Continental Shelf D - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 2,
 		id = 1124,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1124002,
@@ -6251,14 +6251,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1125] = {
-		entrance_ui = 1,
 		name = "East Continental Shelf E - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1125,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1125002,
@@ -6273,14 +6273,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1131] = {
-		entrance_ui = 1,
 		name = "NA Ocean NE Sector A - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 10,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1131,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1131002,
@@ -6295,14 +6295,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1132] = {
-		entrance_ui = 1,
 		name = "NA Ocean NE Sector B - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 10,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1132,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1132002,
@@ -6317,14 +6317,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1133] = {
-		entrance_ui = 1,
 		name = "NA Ocean NE Sector C - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1133,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1133002,
@@ -6339,14 +6339,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1134] = {
-		entrance_ui = 1,
 		name = "NA Ocean NE Sector D - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 10,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1134,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1134002,
@@ -6361,14 +6361,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1135] = {
-		entrance_ui = 1,
 		name = "NA Ocean NE Sector E - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1135,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1135002,
@@ -6383,14 +6383,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1141] = {
-		entrance_ui = 1,
 		name = "Northeast Passage A - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "yahandai",
+		entrance_ui = 1,
 		id = 1141,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "yahandai",
 		template_id = {
 			{
 				1141002,
@@ -6405,14 +6405,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1142] = {
-		entrance_ui = 1,
 		name = "Northeast Passage B - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 20,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1142,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1142002,
@@ -6427,14 +6427,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1143] = {
-		entrance_ui = 1,
 		name = "Northeast Passage C - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 15,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 1,
 		id = 1143,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1143002,
@@ -6449,14 +6449,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1144] = {
-		entrance_ui = 2,
 		name = "Northeast Passage D - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 30,
+		entrance_mapicon = "wendaihaiyang",
+		entrance_ui = 2,
 		id = 1144,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "wendaihaiyang",
 		template_id = {
 			{
 				1144002,
@@ -6471,14 +6471,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1151] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths A - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 30,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 1151,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1151002,
@@ -6493,14 +6493,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1152] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths B - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 30,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 1152,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1152002,
@@ -6515,14 +6515,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1153] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths C - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 40,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 1153,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1153002,
@@ -6537,14 +6537,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1154] = {
-		entrance_ui = 2,
 		name = "NA Ocean Central Sector - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 40,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 1154,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1154002,
@@ -6559,14 +6559,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1155] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths D - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 40,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 1155,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1155002,
@@ -6581,14 +6581,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1156] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths E - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 40,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 1156,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1156002,
@@ -6603,14 +6603,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1157] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths F - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 40,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 1157,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1157002,
@@ -6625,14 +6625,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1158] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths G - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 30,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 1158,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1158002,
@@ -6647,14 +6647,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[1159] = {
-		entrance_ui = 2,
 		name = "NA Ocean Depths H - Safe Zone",
 		complete_effect = 1,
 		enter_cost = 30,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 1159,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				1159002,
@@ -6669,14 +6669,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20001] = {
-		entrance_ui = 1,
 		name = "Obscured Zone",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20001,
 		reset_auto_complete = 0,
 		hazard_level = 1,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				110000,
@@ -6865,14 +6865,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20002] = {
-		entrance_ui = 1,
 		name = "Obscured Zone",
 		complete_effect = 0,
 		enter_cost = 10,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20002,
 		reset_auto_complete = 0,
 		hazard_level = 2,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				113000,
@@ -7061,14 +7061,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20003] = {
-		entrance_ui = 1,
 		name = "Obscured Zone",
 		complete_effect = 0,
 		enter_cost = 20,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20003,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				120000,
@@ -7257,14 +7257,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20004] = {
-		entrance_ui = 1,
 		name = "Obscured Zone",
 		complete_effect = 0,
 		enter_cost = 20,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20004,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				123000,
@@ -7453,14 +7453,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20005] = {
-		entrance_ui = 1,
 		name = "Obscured Zone",
 		complete_effect = 0,
 		enter_cost = 40,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20005,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				130000,
@@ -7649,14 +7649,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20006] = {
-		entrance_ui = 1,
 		name = "Obscured Zone",
 		complete_effect = 0,
 		enter_cost = 40,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20006,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				133000,
@@ -7845,14 +7845,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20013] = {
-		entrance_ui = 3,
 		name = "Abyssal Zone",
 		complete_effect = 0,
 		enter_cost = 80,
+		entrance_mapicon = "meixi",
+		entrance_ui = 3,
 		id = 20013,
 		reset_auto_complete = 0,
 		hazard_level = 3,
-		entrance_mapicon = "meixi",
 		template_id = {
 			{
 				140350,
@@ -7873,14 +7873,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20014] = {
-		entrance_ui = 3,
 		name = "Abyssal Zone",
 		complete_effect = 0,
 		enter_cost = 80,
+		entrance_mapicon = "meixi",
+		entrance_ui = 3,
 		id = 20014,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "meixi",
 		template_id = {
 			{
 				140004,
@@ -7895,14 +7895,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20015] = {
-		entrance_ui = 3,
 		name = "Abyssal Zone",
 		complete_effect = 0,
 		enter_cost = 100,
+		entrance_mapicon = "meixi",
+		entrance_ui = 3,
 		id = 20015,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "meixi",
 		template_id = {
 			{
 				140005,
@@ -7917,14 +7917,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20016] = {
-		entrance_ui = 3,
 		name = "Abyssal Zone",
 		complete_effect = 0,
 		enter_cost = 100,
+		entrance_mapicon = "meixi",
+		entrance_ui = 3,
 		id = 20016,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "meixi",
 		template_id = {
 			{
 				140006,
@@ -7939,14 +7939,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20017] = {
-		entrance_ui = 3,
 		name = "Abyssal Zone",
 		complete_effect = 0,
 		enter_cost = 100,
+		entrance_mapicon = "meixi",
+		entrance_ui = 3,
 		id = 20017,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "meixi",
 		template_id = {
 			{
 				141650,
@@ -7967,14 +7967,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20020] = {
-		entrance_ui = 1,
 		name = "File Zones",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20020,
 		reset_auto_complete = 0,
 		hazard_level = 4,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				200000,
@@ -8013,14 +8013,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20021] = {
-		entrance_ui = 1,
 		name = "File Zones",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20021,
 		reset_auto_complete = 0,
 		hazard_level = 5,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				200100,
@@ -8059,14 +8059,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20022] = {
-		entrance_ui = 1,
 		name = "File Zones",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20022,
 		reset_auto_complete = 0,
 		hazard_level = 6,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				200200,
@@ -8081,14 +8081,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20101] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 1,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20101,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				300000,
@@ -8103,14 +8103,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20103] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 1,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20103,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				300999,
@@ -8125,14 +8125,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20200] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 1,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20200,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				300001,
@@ -8147,14 +8147,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20201] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 1,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20201,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				300002,
@@ -8169,14 +8169,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20202] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 1,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20202,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				300003,
@@ -8191,14 +8191,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20203] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 1,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20203,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				300004,
@@ -8213,14 +8213,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[20204] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 1,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 20204,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				300005,
@@ -8235,14 +8235,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30001] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30001,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				301000,
@@ -8257,14 +8257,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30002] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30002,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				302000,
@@ -8279,14 +8279,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30003] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30003,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				303000,
@@ -8303,14 +8303,14 @@ end)()
 end)()
 ;(function()
 	pg.base.world_chapter_random[30004] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30004,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				304000,
@@ -8325,14 +8325,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30005] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30005,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				305000,
@@ -8347,14 +8347,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30006] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30006,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				306000,
@@ -8369,14 +8369,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30007] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30007,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				307000,
@@ -8391,14 +8391,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30008] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30008,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				308000,
@@ -8413,14 +8413,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30009] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30009,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				309000,
@@ -8435,14 +8435,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30010] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30010,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				310000,
@@ -8457,14 +8457,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30011] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30011,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				311000,
@@ -8479,14 +8479,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30012] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30012,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				312000,
@@ -8501,14 +8501,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30013] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30013,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				313000,
@@ -8523,14 +8523,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30014] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30014,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				314000,
@@ -8545,14 +8545,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30015] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30015,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				315000,
@@ -8567,14 +8567,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30016] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30016,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				316000,
@@ -8589,14 +8589,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30017] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30017,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				317000,
@@ -8611,14 +8611,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30018] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30018,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				318000,
@@ -8633,14 +8633,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30019] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30019,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				319000,
@@ -8655,14 +8655,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30020] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30020,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				320000,
@@ -8677,14 +8677,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30021] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30021,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				321000,
@@ -8699,14 +8699,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30022] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30022,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				322000,
@@ -8721,14 +8721,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30023] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30023,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				323000,
@@ -8743,14 +8743,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30024] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30024,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				324000,
@@ -8765,14 +8765,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30025] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30025,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				325000,
@@ -8787,14 +8787,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30026] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30026,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				326000,
@@ -8809,14 +8809,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30027] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30027,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				327000,
@@ -8831,14 +8831,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30028] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30028,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				328000,
@@ -8853,14 +8853,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30029] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30029,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				329000,
@@ -8875,14 +8875,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30030] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30030,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				330000,
@@ -8897,14 +8897,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30031] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30031,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				331000,
@@ -8919,14 +8919,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30032] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30032,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				332000,
@@ -8941,14 +8941,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30033] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30033,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				333000,
@@ -8963,14 +8963,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30034] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30034,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				334000,
@@ -8985,14 +8985,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30035] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30035,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				335000,
@@ -9007,14 +9007,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30036] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30036,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				336000,
@@ -9029,14 +9029,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30037] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30037,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				337000,
@@ -9051,14 +9051,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30038] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30038,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				338000,
@@ -9073,14 +9073,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30039] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30039,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				339000,
@@ -9095,14 +9095,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30040] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30040,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				340000,
@@ -9117,14 +9117,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30041] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30041,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				341000,
@@ -9139,14 +9139,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30042] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30042,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				342000,
@@ -9161,14 +9161,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30043] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30043,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				343000,
@@ -9183,14 +9183,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30044] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30044,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				344000,
@@ -9205,14 +9205,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30045] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30045,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				345000,
@@ -9227,14 +9227,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30046] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30046,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				346000,
@@ -9249,14 +9249,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30047] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30047,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				347000,
@@ -9271,14 +9271,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30048] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30048,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				348000,
@@ -9293,14 +9293,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30049] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30049,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				349000,
@@ -9315,14 +9315,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30050] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30050,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				350000,
@@ -9337,14 +9337,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30051] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30051,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				351000,
@@ -9359,14 +9359,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30052] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30052,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				352000,
@@ -9381,14 +9381,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30053] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30053,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				353000,
@@ -9403,14 +9403,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30054] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30054,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				354000,
@@ -9425,14 +9425,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30055] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30055,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				355000,
@@ -9447,14 +9447,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30056] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30056,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				356000,
@@ -9469,14 +9469,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30057] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30057,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				357000,
@@ -9491,14 +9491,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30058] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30058,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				358000,
@@ -9513,14 +9513,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30059] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30059,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				359000,
@@ -9535,14 +9535,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30060] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30060,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				360000,
@@ -9557,14 +9557,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30061] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30061,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				361000,
@@ -9579,14 +9579,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30062] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30062,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				362000,
@@ -9601,14 +9601,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30063] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30063,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				363000,
@@ -9623,14 +9623,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30064] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30064,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				364000,
@@ -9645,14 +9645,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30065] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30065,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				365000,
@@ -9667,14 +9667,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30066] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30066,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				366000,
@@ -9689,14 +9689,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30067] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30067,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				367000,
@@ -9711,14 +9711,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30068] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30068,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				368000,
@@ -9733,14 +9733,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30069] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30069,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				369000,
@@ -9755,14 +9755,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30070] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30070,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				370000,
@@ -9777,14 +9777,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30071] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30071,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				371000,
@@ -9799,14 +9799,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[30072] = {
-		entrance_ui = 2,
 		name = "Siren-Controlled Zone",
 		complete_effect = 1,
 		enter_cost = 200,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 30072,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				372000,
@@ -9821,14 +9821,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[89003] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 1000,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 89003,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				890030,
@@ -9843,14 +9843,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[89004] = {
-		entrance_ui = 1,
 		name = "Future Content ",
 		complete_effect = 0,
 		enter_cost = 1000,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 89004,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				890040,
@@ -9865,14 +9865,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[89014] = {
-		entrance_ui = 1,
 		name = "Destroyed Sector",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 89014,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				890140,
@@ -9887,14 +9887,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[89015] = {
-		entrance_ui = 1,
 		name = "Destroyed Sector",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 89015,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				890150,
@@ -9909,14 +9909,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[89016] = {
-		entrance_ui = 1,
 		name = "Destroyed Sector",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 89016,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				890160,
@@ -9931,14 +9931,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[89017] = {
-		entrance_ui = 1,
 		name = "Destroyed Sector",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 1,
 		id = 89017,
 		reset_auto_complete = 0,
 		hazard_level = 0,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				890170,
@@ -9953,14 +9953,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[40000] = {
-		entrance_ui = 2,
 		name = "Forward Base",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "daxuanwo",
+		entrance_ui = 2,
 		id = 40000,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "daxuanwo",
 		template_id = {
 			{
 				400000,
@@ -9975,14 +9975,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[43000] = {
-		entrance_ui = 2,
 		name = "Normal - Arbiter: Temperance XIV",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "meixi",
+		entrance_ui = 2,
 		id = 43000,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "meixi",
 		template_id = {
 			{
 				430000,
@@ -9997,14 +9997,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[43001] = {
-		entrance_ui = 2,
 		name = "Normal - Arbiter: Strength VIII",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "meixi",
+		entrance_ui = 2,
 		id = 43001,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "meixi",
 		template_id = {
 			{
 				430010,
@@ -10019,14 +10019,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[43002] = {
-		entrance_ui = 2,
 		name = "Normal - Arbiter: The Hermit IX",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "meixi",
+		entrance_ui = 2,
 		id = 43002,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "meixi",
 		template_id = {
 			{
 				430020,
@@ -10041,14 +10041,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[43010] = {
-		entrance_ui = 2,
 		name = "Hard - Arbiter: Temperance XIV",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "meixi",
+		entrance_ui = 2,
 		id = 43010,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "meixi",
 		template_id = {
 			{
 				430100,
@@ -10063,14 +10063,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[43011] = {
-		entrance_ui = 2,
 		name = "Hard - Arbiter: Strength VIII",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "meixi",
+		entrance_ui = 2,
 		id = 43011,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "meixi",
 		template_id = {
 			{
 				430110,
@@ -10085,14 +10085,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[43012] = {
-		entrance_ui = 2,
 		name = "Hard - Arbiter: The Hermit IX",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "meixi",
+		entrance_ui = 2,
 		id = 43012,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "meixi",
 		template_id = {
 			{
 				430120,
@@ -10107,14 +10107,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[43020] = {
-		entrance_ui = 2,
 		name = "Hard - Arbiter (Practice)",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "meixi",
+		entrance_ui = 2,
 		id = 43020,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "meixi",
 		template_id = {
 			{
 				430200,
@@ -10129,14 +10129,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[44000] = {
-		entrance_ui = 2,
 		name = "Practice - Enforcer XIV",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "meixi",
+		entrance_ui = 2,
 		id = 44000,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "meixi",
 		template_id = {
 			{
 				440000,
@@ -10151,14 +10151,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[44001] = {
-		entrance_ui = 2,
 		name = "Practice - Enforcer VIII",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "meixi",
+		entrance_ui = 2,
 		id = 44001,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "meixi",
 		template_id = {
 			{
 				440010,
@@ -10173,14 +10173,14 @@ end)()
 		}
 	}
 	pg.base.world_chapter_random[44002] = {
-		entrance_ui = 2,
 		name = "Practice - Enforcer IX",
 		complete_effect = 0,
 		enter_cost = 0,
+		entrance_mapicon = "meixi",
+		entrance_ui = 2,
 		id = 44002,
 		reset_auto_complete = 0,
 		hazard_level = 7,
-		entrance_mapicon = "meixi",
 		template_id = {
 			{
 				440020,

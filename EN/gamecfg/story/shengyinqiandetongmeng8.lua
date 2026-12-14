@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_558",
+			bgm = "story-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "By the time we've settled our business in Strasbourg City, the sun has already set below the horizon.",
-			bgm = "story-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "Like Regensburg, this place has electric lighting – which they call \"divine mechanisms\" – in the castle and cathedral. However, the rest of the city is lit by sparse torches and oil lamps.",
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "As such, the city is almost entirely dark at night.",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "When I go to meet Clemenceau and ask about the underwater device at the World Expo, I'm stopped by someone unexpected.",
@@ -67,9 +67,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_311",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			bgName = "star_level_bg_311",
 			actor = 9706050,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -79,17 +79,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -138,11 +138,11 @@ return {
 			}
 		},
 		{
-			actor = 9706050,
 			side = 2,
 			bgName = "star_level_bg_311",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9706050,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "But now... I believe that issue has become less complicated.",
@@ -167,11 +167,11 @@ return {
 			}
 		},
 		{
-			actor = 9706050,
 			side = 2,
 			bgName = "star_level_bg_311",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9706050,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "On my way here, I received urgent news... They say the netherworld offensive has intensified, just as we were warned.",
@@ -184,10 +184,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is the front line holding?",
 			typewriter = {
 				speed = 0.05,
@@ -213,10 +213,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Another elector has fallen... This is a grave loss.",
 			typewriter = {
 				speed = 0.05,
@@ -227,10 +227,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I suppose this does eliminate the Mainz issue.",
 			typewriter = {
 				speed = 0.05,
@@ -254,10 +254,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It concerns her status.",
 			typewriter = {
 				speed = 0.05,
@@ -268,10 +268,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As the name implies, electors are powerful lords who have the power to vote for our new Emperor.",
 			typewriter = {
 				speed = 0.05,
@@ -295,10 +295,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "When the Empire is faced with grave danger, the system is changed to prioritize shipgirls.",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Archbishop of Trier was one elector, and the shipgirl Mainz is next in the line of succession.",
 			typewriter = {
 				speed = 0.05,

@@ -257,15 +257,15 @@ pg.base.activity_shop_extra = {}
 
 ;(function()
 	pg.base.activity_shop_extra[5] = {
-		commodity_id = 201101,
-		activity = 30005,
-		scene = "",
-		id = 5,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30005,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 201101,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 5,
 		order = 998,
 		time = {
 			{
@@ -295,15 +295,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[7] = {
-		commodity_id = 101051,
-		activity = 30039,
-		scene = "",
-		id = 7,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30039,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 101051,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 7,
 		order = 995,
 		time = {
 			{
@@ -333,15 +333,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[9] = {
-		commodity_id = 305021,
-		activity = 30002,
-		scene = "",
-		id = 9,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30002,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 305021,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 9,
 		order = 999,
 		time = {
 			{
@@ -371,15 +371,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[13] = {
-		commodity_id = 101061,
-		activity = 30458,
-		scene = "",
-		id = 13,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30458,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 101061,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 13,
 		order = 1,
 		time = {
 			{
@@ -409,15 +409,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[14] = {
-		commodity_id = 401231,
-		activity = 30114,
-		scene = "",
-		id = 14,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30114,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 401231,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 14,
 		order = 993,
 		time = {
 			{
@@ -447,15 +447,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[21] = {
-		commodity_id = 101271,
-		activity = 30026,
-		scene = "",
-		id = 21,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30026,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 101271,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 21,
 		order = 997,
 		time = {
 			{
@@ -485,15 +485,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[23] = {
-		commodity_id = 201103,
-		activity = 30049,
-		scene = "",
-		id = 23,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30049,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 201103,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 23,
 		order = 994,
 		time = {
 			{
@@ -523,15 +523,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[25] = {
-		commodity_id = 101382,
-		activity = 30071,
-		scene = "",
-		id = 25,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30071,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 101382,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 25,
 		order = 5,
 		time = {
 			{
@@ -561,15 +561,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[26] = {
-		commodity_id = 306031,
-		activity = 30077,
-		scene = "",
-		id = 26,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30077,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 306031,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 26,
 		order = 3,
 		time = {
 			{
@@ -599,15 +599,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[27] = {
-		commodity_id = 107034,
-		activity = 30186,
-		scene = "",
-		id = 27,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30186,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 107034,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 27,
 		order = 3,
 		time = {
 			{
@@ -637,15 +637,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[28] = {
-		commodity_id = 201232,
-		activity = 30185,
-		scene = "",
-		id = 28,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30185,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 201232,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 28,
 		order = 3,
 		time = {
 			{
@@ -675,15 +675,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[29] = {
-		commodity_id = 201221,
-		activity = 356,
-		scene = "",
-		id = 29,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 356,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 201221,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 29,
 		order = 1,
 		time = {
 			{
@@ -713,15 +713,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[30] = {
-		commodity_id = 301181,
-		activity = 30216,
-		scene = "",
-		id = 30,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30216,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301181,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 30,
 		order = 1,
 		time = {
 			{
@@ -751,15 +751,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[40] = {
-		commodity_id = 202124,
-		activity = 30267,
-		scene = "",
-		id = 40,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30267,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 202124,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 40,
 		order = 9040,
 		time = {
 			{
@@ -789,15 +789,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[41] = {
-		commodity_id = 301641,
-		activity = 30285,
-		scene = "",
-		id = 41,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30285,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301641,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 41,
 		order = 3,
 		time = {
 			{
@@ -827,15 +827,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[42] = {
-		commodity_id = 301231,
-		activity = 30291,
-		scene = "",
-		id = 42,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30291,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301231,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 42,
 		order = 3,
 		time = {
 			{
@@ -865,15 +865,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[43] = {
-		commodity_id = 302081,
-		activity = 30301,
-		scene = "",
-		id = 43,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30301,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 302081,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 43,
 		order = 1,
 		time = {
 			{
@@ -903,15 +903,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[44] = {
-		commodity_id = 201103,
-		activity = 30299,
-		scene = "",
-		id = 44,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30299,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 201103,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 44,
 		order = 2,
 		time = {
 			{
@@ -941,15 +941,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[46] = {
-		commodity_id = 301323,
-		activity = 30310,
-		scene = "",
-		id = 46,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30310,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301323,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 46,
 		order = 5,
 		time = {
 			{
@@ -979,15 +979,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[47] = {
-		commodity_id = 312014,
-		activity = 30357,
-		scene = "",
-		id = 47,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30357,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 312014,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 47,
 		order = 3,
 		time = {
 			{
@@ -1017,15 +1017,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[48] = {
-		commodity_id = 401231,
-		activity = 30362,
-		scene = "",
-		id = 48,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30362,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 401231,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 48,
 		order = 2,
 		time = {
 			{
@@ -1055,15 +1055,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[49] = {
-		commodity_id = 107032,
-		activity = 30360,
-		scene = "",
-		id = 49,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30360,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 107032,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 49,
 		order = 2,
 		time = {
 			{
@@ -1093,15 +1093,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[50] = {
-		commodity_id = 100001,
-		activity = 30378,
-		scene = "",
-		id = 50,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30378,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 100001,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 50,
 		order = 9,
 		time = {
 			{
@@ -1131,15 +1131,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[51] = {
-		commodity_id = 202172,
-		activity = 30384,
-		scene = "",
-		id = 51,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30384,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 202172,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 51,
 		order = 4,
 		time = {
 			{
@@ -1169,15 +1169,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[53] = {
-		commodity_id = 301015,
-		activity = 30805,
-		scene = "",
-		id = 53,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30805,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301015,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 53,
 		order = 8880,
 		time = {
 			{
@@ -1207,15 +1207,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[54] = {
-		commodity_id = 108032,
-		activity = 30414,
-		scene = "",
-		id = 54,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30414,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 108032,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 54,
 		order = 6,
 		time = {
 			{
@@ -1245,15 +1245,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[55] = {
-		commodity_id = 201232,
-		activity = 30470,
-		scene = "",
-		id = 55,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30470,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 201232,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 55,
 		order = 2,
 		time = {
 			{
@@ -1283,14 +1283,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[56] = {
-		commodity_id = 103072,
-		activity = 30479,
-		id = 56,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30479,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 103072,
+		end_by_maintenance = 0,
+		id = 56,
 		order = 2,
 		scene = {
 			"scene shop",
@@ -1326,15 +1326,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[57] = {
-		commodity_id = 408041,
-		activity = 30489,
-		scene = "",
-		id = 57,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30489,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 408041,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 57,
 		order = 5,
 		time = {
 			{
@@ -1364,15 +1364,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[58] = {
-		commodity_id = 408051,
-		activity = 30492,
-		scene = "",
-		id = 58,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30492,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 408051,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 58,
 		order = 5,
 		time = {
 			{
@@ -1402,15 +1402,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[59] = {
-		commodity_id = 301181,
-		activity = 30732,
-		scene = "",
-		id = 59,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30732,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301181,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 59,
 		order = 993,
 		time = {
 			{
@@ -1440,15 +1440,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[60] = {
-		commodity_id = 102162,
-		activity = 30741,
-		scene = "",
-		id = 60,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30741,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 102162,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 60,
 		order = 8889,
 		time = {
 			{
@@ -1478,15 +1478,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[61] = {
-		commodity_id = 101291,
-		activity = 30742,
-		scene = "",
-		id = 61,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30742,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 101291,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 61,
 		order = 8889,
 		time = {
 			{
@@ -1516,14 +1516,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[62] = {
-		commodity_id = 205013,
-		activity = 30761,
-		id = 62,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 30761,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 205013,
+		end_by_maintenance = 0,
+		id = 62,
 		order = 8887,
 		scene = {
 			"scene coloring",
@@ -1557,15 +1557,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[64] = {
-		commodity_id = 102272,
-		activity = 815,
-		scene = "",
-		id = 64,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 815,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 102272,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 64,
 		order = 8885,
 		time = {
 			{
@@ -1595,15 +1595,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[65] = {
-		commodity_id = 301231,
-		activity = 814,
-		scene = "",
-		id = 65,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 814,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301231,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 65,
 		order = 8885,
 		time = {
 			{
@@ -1633,14 +1633,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[66] = {
-		commodity_id = 301571,
-		activity = 829,
-		id = 66,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 829,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301571,
+		end_by_maintenance = 0,
+		id = 66,
 		order = 8884,
 		scene = {
 			"scene NEWYEAR BACKHILL",
@@ -1676,15 +1676,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[67] = {
-		commodity_id = 502041,
-		activity = 862,
-		scene = "",
-		id = 67,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 862,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 502041,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 67,
 		order = 8776,
 		time = {
 			{
@@ -1714,15 +1714,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[68] = {
-		commodity_id = 502036,
-		activity = 915,
-		scene = "",
-		id = 68,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 915,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 502036,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 68,
 		order = 8772,
 		time = {
 			{
@@ -1752,15 +1752,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[69] = {
-		commodity_id = 502026,
-		activity = 914,
-		scene = "",
-		id = 69,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 914,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 502026,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 69,
 		order = 8772,
 		time = {
 			{
@@ -1790,15 +1790,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[70] = {
-		commodity_id = 201214,
-		activity = 958,
-		scene = "",
-		id = 70,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 958,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 201214,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 70,
 		order = 8664,
 		time = {
 			{
@@ -1828,15 +1828,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[71] = {
-		commodity_id = 107037,
-		activity = 984,
-		scene = "",
-		id = 71,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 984,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 107037,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 71,
 		order = 8662,
 		time = {
 			{
@@ -1866,15 +1866,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[72] = {
-		commodity_id = 301212,
-		activity = 4007,
-		scene = "",
-		id = 72,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4007,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301212,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 72,
 		order = 8661,
 		time = {
 			{
@@ -1904,15 +1904,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[73] = {
-		commodity_id = 305025,
-		activity = 4013,
-		scene = "",
-		id = 73,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4013,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 305025,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 73,
 		order = 8661,
 		time = {
 			{
@@ -1942,15 +1942,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[74] = {
-		commodity_id = 201221,
-		activity = 4067,
-		scene = "",
-		id = 74,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4067,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 201221,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 74,
 		order = 8660,
 		time = {
 			{
@@ -1980,15 +1980,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[75] = {
-		commodity_id = 301602,
-		activity = 4076,
-		scene = "",
-		id = 75,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4076,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301602,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 75,
 		order = 8557,
 		time = {
 			{
@@ -2018,15 +2018,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[76] = {
-		commodity_id = 301651,
-		activity = 4131,
-		scene = "",
-		id = 76,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4131,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301651,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 76,
 		order = 8555,
 		time = {
 			{
@@ -2056,14 +2056,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[77] = {
-		commodity_id = 107052,
-		activity = 7001,
-		id = 77,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7001,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 107052,
+		end_by_maintenance = 0,
+		id = 77,
 		order = 8555,
 		scene = {
 			"crusing",
@@ -2097,15 +2097,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[78] = {
-		commodity_id = 301014,
-		activity = 4138,
-		scene = "",
-		id = 78,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4138,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301014,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 78,
 		order = 8547,
 		time = {
 			{
@@ -2135,15 +2135,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[79] = {
-		commodity_id = 101291,
-		activity = 4156,
-		scene = "",
-		id = 79,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4156,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 101291,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 79,
 		order = 8554,
 		time = {
 			{
@@ -2173,14 +2173,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[80] = {
-		commodity_id = 105092,
-		activity = 7002,
-		id = 80,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7002,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 105092,
+		end_by_maintenance = 0,
+		id = 80,
 		order = 8549,
 		scene = {
 			"crusing",
@@ -2214,15 +2214,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[81] = {
-		commodity_id = 202072,
-		activity = 4601,
-		scene = "",
-		id = 81,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4601,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 202072,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 81,
 		order = 15,
 		time = {
 			{
@@ -2252,15 +2252,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[82] = {
-		commodity_id = 408052,
-		activity = 4218,
-		scene = "",
-		id = 82,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4218,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 408052,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 82,
 		order = 8548,
 		time = {
 			{
@@ -2290,15 +2290,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[83] = {
-		commodity_id = 502041,
-		activity = 4232,
-		scene = "",
-		id = 83,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4232,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 502041,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 83,
 		order = 8543,
 		time = {
 			{
@@ -2328,14 +2328,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[84] = {
-		commodity_id = 102102,
-		activity = 7003,
-		id = 84,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7003,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 102102,
+		end_by_maintenance = 0,
+		id = 84,
 		order = 8542,
 		scene = {
 			"crusing",
@@ -2369,14 +2369,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[85] = {
-		commodity_id = 107067,
-		activity = 7004,
-		id = 85,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7004,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 107067,
+		end_by_maintenance = 0,
+		id = 85,
 		order = 8541,
 		scene = {
 			"crusing",
@@ -2410,14 +2410,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[86] = {
-		commodity_id = 301094,
-		activity = 7005,
-		id = 86,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7005,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301094,
+		end_by_maintenance = 0,
+		id = 86,
 		order = 8537,
 		scene = {
 			"crusing",
@@ -2451,15 +2451,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[87] = {
-		commodity_id = 901013,
-		activity = 4425,
-		scene = "",
-		id = 87,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4425,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 901013,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 87,
 		order = 8536,
 		time = {
 			{
@@ -2489,14 +2489,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[88] = {
-		commodity_id = 399033,
-		activity = 7006,
-		id = 88,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7006,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 399033,
+		end_by_maintenance = 0,
+		id = 88,
 		order = 8635,
 		scene = {
 			"crusing",
@@ -2530,15 +2530,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[89] = {
-		commodity_id = 302054,
-		activity = 4496,
-		scene = "",
-		id = 89,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4496,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 302054,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 89,
 		order = 8530,
 		time = {
 			{
@@ -2568,15 +2568,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[90] = {
-		commodity_id = 103072,
-		activity = 4482,
-		scene = "",
-		id = 90,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4482,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 103072,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 90,
 		order = 8530,
 		time = {
 			"timer",
@@ -2607,15 +2607,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[91] = {
-		commodity_id = 105011,
-		activity = 4537,
-		scene = "",
-		id = 91,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4537,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 105011,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 91,
 		order = 8527,
 		time = {
 			{
@@ -2645,14 +2645,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[92] = {
-		commodity_id = 702023,
-		activity = 7007,
-		id = 92,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7007,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 702023,
+		end_by_maintenance = 0,
+		id = 92,
 		order = 199,
 		scene = {
 			"crusing",
@@ -2686,14 +2686,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[93] = {
-		commodity_id = 102095,
-		activity = 7008,
-		id = 93,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7008,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 102095,
+		end_by_maintenance = 0,
+		id = 93,
 		order = 15,
 		scene = {
 			"crusing",
@@ -2727,14 +2727,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[94] = {
-		commodity_id = 102233,
-		activity = 4602,
-		id = 94,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4602,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 102233,
+		end_by_maintenance = 0,
+		id = 94,
 		order = 15,
 		scene = {
 			"NEWYEAR BACKHILL 2023"
@@ -2767,14 +2767,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[95] = {
-		commodity_id = 408052,
-		activity = 4665,
-		id = 95,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4665,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 408052,
+		end_by_maintenance = 0,
+		id = 95,
 		order = 14,
 		scene = {
 			"SPRING FESTIVAL BackHill 2023"
@@ -2807,14 +2807,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[96] = {
-		commodity_id = 501021,
-		activity = 4665,
-		id = 96,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4665,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 501021,
+		end_by_maintenance = 0,
+		id = 96,
 		order = 14,
 		scene = {
 			"SPRING FESTIVAL BackHill 2023"
@@ -2847,15 +2847,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[97] = {
-		commodity_id = 301323,
-		activity = 4636,
-		scene = "",
-		id = 97,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 4636,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301323,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 97,
 		order = 14,
 		time = {
 			{
@@ -2885,14 +2885,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[98] = {
-		commodity_id = 301265,
-		activity = 7009,
-		id = 98,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7009,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301265,
+		end_by_maintenance = 0,
+		id = 98,
 		order = 199,
 		scene = {
 			"crusing",
@@ -2926,15 +2926,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[99] = {
-		commodity_id = 302041,
-		activity = 4683,
-		scene = "",
-		id = 99,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 4683,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 302041,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 99,
 		order = 14,
 		time = {
 			{
@@ -2964,14 +2964,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[100] = {
-		commodity_id = 901033,
-		activity = 7010,
-		id = 100,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7010,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 901033,
+		end_by_maintenance = 0,
+		id = 100,
 		order = 201,
 		scene = {
 			"crusing",
@@ -3005,14 +3005,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[101] = {
-		commodity_id = 307026,
-		activity = 7011,
-		id = 101,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7011,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 307026,
+		end_by_maintenance = 0,
+		id = 101,
 		order = 201,
 		scene = {
 			"crusing",
@@ -3046,15 +3046,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[102] = {
-		commodity_id = 502012,
-		activity = 4871,
-		scene = "",
-		id = 102,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 4871,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 502012,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 102,
 		order = 201,
 		time = {
 			{
@@ -3084,15 +3084,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[103] = {
-		commodity_id = 102096,
-		activity = 4883,
-		scene = "",
-		id = 103,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 4883,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 102096,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 103,
 		order = 201,
 		time = {
 			{
@@ -3122,15 +3122,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[104] = {
-		commodity_id = 502072,
-		activity = 4888,
-		scene = "",
-		id = 104,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 4888,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 502072,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 104,
 		order = 201,
 		time = {
 			{
@@ -3160,14 +3160,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[105] = {
-		commodity_id = 903012,
-		activity = 7012,
-		id = 105,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7012,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 903012,
+		end_by_maintenance = 0,
+		id = 105,
 		order = 201,
 		scene = {
 			"crusing",
@@ -3201,15 +3201,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[106] = {
-		commodity_id = 701102,
-		activity = 4960,
-		scene = "",
-		id = 106,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 4960,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 701102,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 106,
 		order = 201,
 		time = {
 			{
@@ -3239,15 +3239,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[107] = {
-		commodity_id = 302054,
-		activity = 4971,
-		scene = "",
-		id = 107,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 4971,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 302054,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 107,
 		order = 201,
 		time = {
 			{
@@ -3277,14 +3277,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[108] = {
-		commodity_id = 408112,
-		activity = 7013,
-		id = 108,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7013,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 408112,
+		end_by_maintenance = 0,
+		id = 108,
 		order = 201,
 		scene = {
 			"crusing",
@@ -3318,15 +3318,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[109] = {
-		commodity_id = 105011,
-		activity = 5022,
-		scene = "",
-		id = 109,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 5022,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 105011,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 109,
 		order = 201,
 		time = {
 			{
@@ -3356,14 +3356,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[110] = {
-		commodity_id = 301213,
-		activity = 7014,
-		id = 110,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7014,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301213,
+		end_by_maintenance = 0,
+		id = 110,
 		order = 201,
 		scene = {
 			"crusing",
@@ -3397,15 +3397,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[111] = {
-		commodity_id = 201235,
-		activity = 5140,
-		scene = "",
-		id = 111,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 5140,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 201235,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 111,
 		order = 201,
 		time = {
 			{
@@ -3435,14 +3435,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[112] = {
-		commodity_id = 301042,
-		activity = 7015,
-		id = 112,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7015,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301042,
+		end_by_maintenance = 0,
+		id = 112,
 		order = 201,
 		scene = {
 			"crusing",
@@ -3476,14 +3476,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[113] = {
-		commodity_id = 501021,
-		activity = 5188,
-		id = 113,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 5188,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 501021,
+		end_by_maintenance = 0,
+		id = 113,
 		order = 201,
 		scene = {
 			"SPRING_FESTIVAL_BACKHILL_2024",
@@ -3519,14 +3519,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[114] = {
-		commodity_id = 301882,
-		activity = 5188,
-		id = 114,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 5188,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301882,
+		end_by_maintenance = 0,
+		id = 114,
 		order = 201,
 		scene = {
 			"SPRING_FESTIVAL_BACKHILL_2024",
@@ -3562,15 +3562,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[115] = {
-		commodity_id = 401466,
-		activity = 5243,
-		scene = "",
-		id = 115,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 5243,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 401466,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 115,
 		order = 201,
 		time = {
 			{
@@ -3600,14 +3600,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[116] = {
-		commodity_id = 301124,
-		activity = 7016,
-		id = 116,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7016,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301124,
+		end_by_maintenance = 0,
+		id = 116,
 		order = 201,
 		scene = {
 			"crusing",
@@ -3641,15 +3641,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[117] = {
-		commodity_id = 100011,
-		activity = 5267,
-		scene = "",
-		id = 117,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 5267,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 100011,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 117,
 		order = 201,
 		time = {
 			{
@@ -3679,15 +3679,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[118] = {
-		commodity_id = 106014,
-		activity = 5324,
-		scene = "",
-		id = 118,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 5324,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 106014,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 118,
 		order = 201,
 		time = {
 			{
@@ -3717,15 +3717,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[119] = {
-		commodity_id = 506013,
-		activity = 5360,
-		scene = "",
-		id = 119,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 5360,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 506013,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 119,
 		order = 201,
 		time = {
 			{
@@ -3755,14 +3755,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[120] = {
-		commodity_id = 601102,
-		activity = 7017,
-		id = 120,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7017,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 601102,
+		end_by_maintenance = 0,
+		id = 120,
 		order = 201,
 		scene = {
 			"crusing",
@@ -3796,15 +3796,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[121] = {
-		commodity_id = 501052,
-		activity = 5364,
-		scene = "",
-		id = 121,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 5364,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 501052,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 121,
 		order = 201,
 		time = {
 			{
@@ -3834,15 +3834,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[122] = {
-		commodity_id = 502074,
-		activity = 5415,
-		scene = "",
-		id = 122,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 5415,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 502074,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 122,
 		order = 5,
 		time = {
 			{
@@ -3872,14 +3872,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[123] = {
-		commodity_id = 605032,
-		activity = 7018,
-		id = 123,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7018,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 605032,
+		end_by_maintenance = 0,
+		id = 123,
 		order = 201,
 		scene = {
 			"crusing",
@@ -3913,15 +3913,15 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[124] = {
-		commodity_id = 301324,
-		activity = 5548,
-		scene = "",
-		id = 124,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 5548,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301324,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 124,
 		order = 5,
 		time = {
 			{
@@ -3951,14 +3951,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[125] = {
-		commodity_id = 803012,
-		activity = 7019,
-		id = 125,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7019,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 803012,
+		end_by_maintenance = 0,
+		id = 125,
 		order = 8,
 		scene = {
 			"crusing",
@@ -3992,14 +3992,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[126] = {
-		commodity_id = 406014,
-		activity = 7020,
-		id = 126,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7020,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 406014,
+		end_by_maintenance = 0,
+		id = 126,
 		order = 7,
 		scene = {
 			"crusing",
@@ -4033,14 +4033,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[127] = {
-		commodity_id = 501021,
-		activity = 5779,
-		id = 127,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 5779,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 501021,
+		end_by_maintenance = 0,
+		id = 127,
 		order = 7,
 		scene = {
 			"scene RED PACKEY"
@@ -4073,14 +4073,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[128] = {
-		commodity_id = 301882,
-		activity = 5779,
-		id = 128,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 5779,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301882,
+		end_by_maintenance = 0,
+		id = 128,
 		order = 7,
 		scene = {
 			"scene RED PACKEY"
@@ -4113,14 +4113,14 @@ pg.base.activity_shop_extra = {}
 		}
 	}
 	pg.base.activity_shop_extra[129] = {
-		commodity_id = 204021,
-		activity = 7021,
-		id = 129,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7021,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 204021,
+		end_by_maintenance = 0,
+		id = 129,
 		order = 8,
 		scene = {
 			"crusing",
@@ -4156,15 +4156,15 @@ pg.base.activity_shop_extra = {}
 end)()
 ;(function()
 	pg.base.activity_shop_extra[130] = {
-		commodity_id = 201372,
-		activity = 5806,
-		scene = "",
-		id = 130,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 5806,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 201372,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 130,
 		order = 5,
 		time = {
 			{
@@ -4194,14 +4194,14 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[131] = {
-		commodity_id = 701062,
-		activity = 7022,
-		id = 131,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7022,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 701062,
+		end_by_maintenance = 0,
+		id = 131,
 		order = 10,
 		scene = {
 			"crusing",
@@ -4235,15 +4235,15 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[132] = {
-		commodity_id = 100021,
-		activity = 5879,
-		scene = "",
-		id = 132,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 5879,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 100021,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 132,
 		order = 1,
 		time = {
 			{
@@ -4273,15 +4273,15 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[133] = {
-		commodity_id = 702025,
-		activity = 5922,
-		scene = "",
-		id = 133,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 5922,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 702025,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 133,
 		order = 7,
 		time = {
 			{
@@ -4311,14 +4311,14 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[135] = {
-		commodity_id = 301892,
-		activity = 7023,
-		id = 135,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7023,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301892,
+		end_by_maintenance = 0,
+		id = 135,
 		order = 10,
 		scene = {
 			"crusing",
@@ -4352,15 +4352,15 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[136] = {
-		commodity_id = 501082,
-		activity = 5979,
-		scene = "",
-		id = 136,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 5979,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 501082,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 136,
 		order = 7,
 		time = {
 			{
@@ -4390,15 +4390,15 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[137] = {
-		commodity_id = 799022,
-		activity = 5990,
-		scene = "",
-		id = 137,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 5990,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 799022,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 137,
 		order = 7,
 		time = {
 			{
@@ -4428,15 +4428,15 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[138] = {
-		commodity_id = 403023,
-		activity = 50033,
-		scene = "",
-		id = 138,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 50033,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 403023,
+		end_by_maintenance = 0,
+		scene = "",
+		id = 138,
 		order = 8,
 		time = {
 			{
@@ -4466,14 +4466,14 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[139] = {
-		commodity_id = 102143,
-		activity = 7024,
-		id = 139,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7024,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 102143,
+		end_by_maintenance = 0,
+		id = 139,
 		order = 10,
 		scene = {
 			"crusing",
@@ -4507,14 +4507,14 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[140] = {
-		commodity_id = 301492,
-		activity = 7025,
-		id = 140,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7025,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301492,
+		end_by_maintenance = 0,
+		id = 140,
 		order = 10,
 		scene = {
 			"crusing",
@@ -4548,14 +4548,14 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[141] = {
-		commodity_id = 317011,
-		activity = 7026,
-		id = 141,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7026,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 317011,
+		end_by_maintenance = 0,
+		id = 141,
 		order = 10,
 		scene = {
 			"crusing",
@@ -4589,15 +4589,15 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[142] = {
-		commodity_id = 101502,
-		activity = 50296,
-		scene = "",
-		id = 142,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 50296,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 101502,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 142,
 		order = 14,
 		time = {
 			{
@@ -4627,14 +4627,14 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[143] = {
-		commodity_id = 401472,
-		activity = 7027,
-		id = 143,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7027,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 401472,
+		end_by_maintenance = 0,
+		id = 143,
 		order = 10,
 		scene = {
 			"crusing",
@@ -4668,14 +4668,14 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[144] = {
-		commodity_id = 702013,
-		activity = 7028,
-		id = 144,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7028,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 702013,
+		end_by_maintenance = 0,
+		id = 144,
 		order = 10,
 		scene = {
 			"crusing",
@@ -4709,14 +4709,14 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[145] = {
-		commodity_id = 301043,
-		activity = 7029,
-		id = 145,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7029,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301043,
+		end_by_maintenance = 0,
+		id = 145,
 		order = 10,
 		scene = {
 			"crusing",
@@ -4750,14 +4750,14 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[148] = {
-		commodity_id = 101482,
-		activity = 7031,
-		id = 148,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7031,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 101482,
+		end_by_maintenance = 0,
+		id = 148,
 		order = 10,
 		scene = {
 			"crusing",
@@ -4791,15 +4791,15 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[149] = {
-		commodity_id = 903023,
-		activity = 51201,
-		scene = "",
-		id = 149,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 51201,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 903023,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 149,
 		order = 14,
 		time = {
 			{
@@ -4829,15 +4829,15 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[150] = {
-		commodity_id = 301052,
-		activity = 51204,
-		scene = "",
-		id = 150,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 51204,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 301052,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 150,
 		order = 13,
 		time = {
 			{
@@ -4867,14 +4867,14 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[151] = {
-		commodity_id = 408043,
-		activity = 7032,
-		id = 151,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 0,
+		activity = 7032,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 408043,
+		end_by_maintenance = 0,
+		id = 151,
 		order = 10,
 		scene = {
 			"crusing",
@@ -4908,15 +4908,15 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[5007] = {
-		commodity_id = 405025,
-		activity = 50234,
-		scene = "",
-		id = 5007,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 50234,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 405025,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 5007,
 		order = 1,
 		time = {
 			{
@@ -4946,15 +4946,15 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[5008] = {
-		commodity_id = 106015,
-		activity = 50416,
-		scene = "",
-		id = 5008,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 50416,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 106015,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 5008,
 		order = 8,
 		time = {
 			{
@@ -4984,15 +4984,15 @@ end)()
 		}
 	}
 	pg.base.activity_shop_extra[5009] = {
-		commodity_id = 501021,
-		activity = 50416,
-		scene = "",
-		id = 5009,
-		num = 1,
 		num_limit = 1,
-		end_by_maintenance = 1,
+		activity = 50416,
 		commodity_type = 7,
 		shop_tag = 2,
+		num = 1,
+		commodity_id = 501021,
+		end_by_maintenance = 1,
+		scene = "",
+		id = 5009,
 		order = 9,
 		time = {
 			{

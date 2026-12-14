@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
-			blackBg = true,
 			typewriterTime = 0.02,
+			blackBg = true,
 			bgm = "musashi-2",
 			sequence = {
 				{
@@ -26,10 +26,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			say = "Your supporting Submarine Fleet has found a high-value target. Commence attack.",
+			side = 2,
 			hidePaintObj = true,
+			say = "Your supporting Submarine Fleet has found a high-value target. Commence attack.",
 			effects = {
 				{
 					active = true,

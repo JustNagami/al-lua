@@ -60,8 +60,8 @@ function var_0_0.InitData(arg_3_0)
 		},
 		groupList = {
 			{
-				dropdown = false,
 				titleTxt = "indexsort_sort",
+				dropdown = false,
 				titleENTxt = "indexsort_sorteng",
 				tags = {
 					"sortIndex"
@@ -72,32 +72,32 @@ function var_0_0.InitData(arg_3_0)
 			},
 			{
 				dropdown = false,
-				titleTxt = "indexsort_index",
 				titleENTxt = "indexsort_indexeng",
+				titleTxt = "indexsort_index",
 				tags = {
 					"typeIndex"
 				}
 			},
 			{
 				dropdown = false,
-				titleTxt = "indexsort_camp",
 				titleENTxt = "indexsort_campeng",
+				titleTxt = "indexsort_camp",
 				tags = {
 					"campIndex"
 				}
 			},
 			{
 				dropdown = false,
-				titleTxt = "indexsort_rarity",
 				titleENTxt = "indexsort_rarityeng",
+				titleTxt = "indexsort_rarity",
 				tags = {
 					"rarityIndex"
 				}
 			},
 			{
 				dropdown = false,
-				titleTxt = "indexsort_extraindex",
 				titleENTxt = "indexsort_indexeng",
+				titleTxt = "indexsort_extraindex",
 				tags = {
 					"extraIndex"
 				}

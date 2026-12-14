@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "20秒",
 	time = 0,
+	name = "20秒",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -15,9 +15,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 152040,
 				target = "TargetSelf",
-				time = 20,
-				skill_id = 152040
+				time = 20
 			}
 		}
 	}

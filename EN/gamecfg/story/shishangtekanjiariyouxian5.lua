@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_571",
-			say = "Hearing a strange rustling sound coming from the bathroom, I feel inquisitive and walk up to the door.",
 			bgm = "bar-soft",
+			say = "Hearing a strange rustling sound coming from the bathroom, I feel inquisitive and walk up to the door.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 102054,
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102054,
 			nameColor = "#A9F548FF",
 			say = "Then, I open it and find...",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -147,14 +147,14 @@ return {
 			}
 		},
 		{
-			actor = 102054,
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102054,
 			nameColor = "#A9F548FF",
 			say = "Perhaps it's due to the hot vapor in the bathroom – whatever the case, her cheeks are slightly flushed.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -165,10 +165,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
+			hideRecordIco = true,
 			actor = 102054,
 			actorName = "{playername}",
 			say = "I see...",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -179,10 +179,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
+			hideRecordIco = true,
 			actor = 102054,
 			actorName = "{playername}",
 			say = "That aside, what was that sound I heard just earlier? You okay in there?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -315,14 +315,14 @@ return {
 			}
 		},
 		{
-			actor = 102054,
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102054,
 			nameColor = "#A9F548FF",
 			say = "Her eyes widen in surprise as she realizes the thing she's been looking so hard for is right under her nose.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -358,14 +358,14 @@ return {
 			}
 		},
 		{
-			actor = 102054,
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102054,
 			nameColor = "#A9F548FF",
 			say = "However, the moment she stands up again, she staggers and bumps into the glass door before she's able to stabilize herself.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -376,10 +376,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
+			hideRecordIco = true,
 			actor = 102054,
 			actorName = "{playername}",
 			say = "You alright? You sure you don't want me to come in and help?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

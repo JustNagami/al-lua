@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 1000
+				number = 1000,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = 400
+				number = 400,
+				attr = "torpedoPower"
 			}
 		},
 		{
@@ -36,8 +36,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 1000
+				number = 1000,
+				attr = "loadSpeed"
 			}
 		},
 		{
@@ -47,8 +47,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 400
+				number = 400,
+				attr = "dodgeRate"
 			}
 		}
 	},
@@ -61,8 +61,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1000
+					number = 1000,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -72,8 +72,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 400
+					number = 400,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -83,8 +83,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1000
+					number = 1000,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -94,56 +94,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 400
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "cannonPower",
-					number = 1120
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "torpedoPower",
-					number = 460
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 1120
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "dodgeRate",
-					number = 460
+					number = 400,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -157,8 +109,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1240
+					number = 1120,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -168,8 +120,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 520
+					number = 460,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -179,8 +131,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1240
+					number = 1120,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -190,8 +142,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 520
+					number = 460,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -205,8 +157,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1400
+					number = 1240,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -216,8 +168,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 600
+					number = 520,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -227,8 +179,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1400
+					number = 1240,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -238,8 +190,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 600
+					number = 520,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -253,8 +205,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1550
+					number = 1400,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -264,8 +216,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 660
+					number = 600,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -275,8 +227,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1550
+					number = 1400,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -286,8 +238,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 660
+					number = 600,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -301,8 +253,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1700
+					number = 1550,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -312,8 +264,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 720
+					number = 660,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -323,8 +275,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1700
+					number = 1550,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -334,8 +286,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 720
+					number = 660,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -349,8 +301,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1900
+					number = 1700,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -360,8 +312,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 800
+					number = 720,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -371,8 +323,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1900
+					number = 1700,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -382,8 +334,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 800
+					number = 720,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -397,8 +349,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2080
+					number = 1900,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -408,8 +360,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 860
+					number = 800,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -419,8 +371,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 2080
+					number = 1900,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -430,8 +382,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 860
+					number = 800,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -445,8 +397,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2260
+					number = 2080,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -456,8 +408,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 920
+					number = 860,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -467,8 +419,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 2260
+					number = 2080,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -478,8 +430,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 920
+					number = 860,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -493,8 +445,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2500
+					number = 2260,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -504,8 +456,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 1000
+					number = 920,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -515,8 +467,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 2500
+					number = 2260,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -526,15 +478,63 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1000
+					number = 920,
+					attr = "dodgeRate"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 2500,
+					attr = "cannonPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "torpedoPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 2500,
+					attr = "loadSpeed"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "dodgeRate"
+				}
+			}
+		}
+	},
 	name = "太原技能",
 	init_effect = "jinengchufablue",
+	time = 0,
 	picture = "",
 	desc = "属性变化",
 	stack = 1,

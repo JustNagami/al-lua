@@ -151,14 +151,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "守卫之盾 +",
 	time = 2,
-	color = "red",
+	name = "守卫之盾 +",
+	init_effect = "",
+	id = 1010720,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1010720,
+	color = "red",
 	icon = 10720,
 	last_effect = ""
 }

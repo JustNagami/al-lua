@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "ERROR十三世-读秒",
 	time = 0,
-	color = "red",
+	name = "ERROR十三世-读秒",
+	init_effect = "",
+	id = 61131,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 61131,
+	color = "red",
 	icon = 61130,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 13,
-				skill_id = 61130
+				skill_id = 61130,
+				time = 13
 			}
 		}
 	}

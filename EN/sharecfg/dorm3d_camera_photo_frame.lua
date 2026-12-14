@@ -27,8 +27,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 
 ;(function()
 	pg.base.dorm3d_camera_photo_frame[1001] = {
-		rarity = 2,
 		name = "Default",
+		rarity = 2,
 		farme_path = "photo_frame_default",
 		frameTfName = "DefaultFrame",
 		desc = "Unlocks the Default frame for the camera feature.",
@@ -47,8 +47,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1002] = {
-		rarity = 2,
 		name = "Video",
+		rarity = 2,
 		farme_path = "photo_frame_vcr",
 		frameTfName = "VcrFrame",
 		desc = "Unlocks the Video frame for the camera feature.",
@@ -67,8 +67,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1003] = {
-		rarity = 2,
 		name = "Stamp",
+		rarity = 2,
 		farme_path = "photo_frame_counterfoil",
 		frameTfName = "CounterfoilFrame",
 		desc = "Unlocks the Stamp frame for the camera feature.",
@@ -87,8 +87,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1004] = {
-		rarity = 3,
 		name = "Photograph",
+		rarity = 3,
 		farme_path = "photo_frame_polaroid",
 		frameTfName = "InstantFrame",
 		desc = "Unlocks the Photograph frame for the camera feature.",
@@ -107,8 +107,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1005] = {
-		rarity = 3,
 		name = "Card",
+		rarity = 3,
 		farme_path = "photo_frame_card",
 		frameTfName = "CardInstantFrame",
 		desc = "Unlocks the Card frame for the camera feature.",
@@ -127,8 +127,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1006] = {
-		rarity = 3,
 		name = "Trends",
+		rarity = 3,
 		farme_path = "photo_frame_ins",
 		frameTfName = "InsFrame",
 		desc = "Unlock to obtain the Trends frame for the camera function.",
@@ -147,8 +147,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1007] = {
-		rarity = 3,
 		name = "Film",
+		rarity = 3,
 		farme_path = "photo_frame_film",
 		frameTfName = "FilmFrame",
 		desc = "Unlock to obtain the Film frame for the camera function.",
@@ -167,8 +167,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1008] = {
-		rarity = 3,
 		name = "Walnut",
+		rarity = 3,
 		farme_path = "photo_frame_Wood",
 		frameTfName = "WoodFrame",
 		desc = "Unlocks the Walnut frame for the camera feature.",
@@ -187,8 +187,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1009] = {
-		rarity = 3,
 		name = "Lens",
+		rarity = 3,
 		farme_path = "photo_frame_Focus",
 		frameTfName = "FocusFrame",
 		desc = "Unlocks the Lens frame for the camera feature.",
@@ -207,8 +207,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1010] = {
-		rarity = 3,
 		name = "Audio Player",
+		rarity = 3,
 		farme_path = "photo_frame_player",
 		frameTfName = "PlayerFrame",
 		desc = "Unlock to obtain the Audio Player frame for the camera function.",
@@ -227,8 +227,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1011] = {
-		rarity = 3,
 		name = "Chat Window",
+		rarity = 3,
 		farme_path = "photo_frame_phone",
 		frameTfName = "PhoneFrame",
 		desc = "Unlock to obtain the Chat Window frame for the camera function.",
@@ -247,8 +247,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1012] = {
-		rarity = 3,
 		name = "Gorgeous Gold",
+		rarity = 3,
 		farme_path = "photo_frame_picture",
 		frameTfName = "PictureFrame",
 		desc = "Unlocks the Gorgeous Gold frame for the camera feature.",
@@ -267,8 +267,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1013] = {
-		rarity = 3,
 		name = "Garden Memories",
+		rarity = 3,
 		farme_path = "photo_frame_train",
 		frameTfName = "TrainFrame",
 		desc = "Unlocks the Garden Memories frame for the camera feature.",
@@ -287,8 +287,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1014] = {
-		rarity = 3,
 		name = "Retro",
+		rarity = 3,
 		farme_path = "photo_frame_tv",
 		frameTfName = "TVFrame",
 		desc = "Unlocks the Retro frame for the camera feature.",
@@ -307,8 +307,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1015] = {
-		rarity = 3,
 		name = "Holofilm",
+		rarity = 3,
 		farme_path = "photo_frame_projection",
 		frameTfName = "ProjectionFrame",
 		desc = "Unlocks the Holofilm frame for the camera feature.",
@@ -327,8 +327,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1016] = {
-		rarity = 3,
 		name = "Gateway to the Past",
+		rarity = 3,
 		farme_path = "photo_drawframe",
 		frameTfName = "DrawFrame",
 		desc = "Unlocks the Gateway to the Past frame for the camera feature.",
@@ -347,8 +347,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1017] = {
-		rarity = 3,
 		name = "Undeveloped Film",
+		rarity = 3,
 		farme_path = "photo_Film2Frame",
 		frameTfName = "Film2Frame",
 		desc = "Unlocks the Undeveloped Film frame for the camera feature.",

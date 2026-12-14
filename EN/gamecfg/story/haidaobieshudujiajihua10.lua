@@ -4,15 +4,15 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 502030,
 			side = 2,
-			bgName = "star_level_bg_570",
-			actorName = "Ping Hai & Ning Hai & U-96",
 			dir = 1,
-			bgm = "story-villaisland-light",
 			hideOther = true,
 			nameColor = "#A9F548FF",
+			bgm = "story-villaisland-light",
+			actor = 502030,
+			actorName = "Ping Hai & Ning Hai & U-96",
 			hidePaintObj = true,
+			bgName = "star_level_bg_570",
 			say = "Recyclers, assemble!",
 			actorPosition = {
 				x = -555,
@@ -26,8 +26,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 502020,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 555,
 						y = 0
@@ -36,8 +36,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 408090,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -45,17 +45,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -105,10 +105,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So, won't ya be our ambassador? Also, any feedback on our pose and catchphrase would be 'preciated.",
 			typewriter = {
 				speed = 0.05,
@@ -145,10 +145,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What, is that not allowed?",
 			typewriter = {
 				speed = 0.05,
@@ -208,29 +208,29 @@ return {
 			}
 		},
 		{
-			actor = 401230,
-			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 401230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What... is this supposed to be?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "Ning Hai and Ping Hai start the machine, after which a ding rings out from the giant panda's stomach.",
@@ -447,10 +447,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heh, and it does more than just look, ya know. Got Regensburg to outfit it with all kinds of baller visual effects.",
 			typewriter = {
 				speed = 0.05,
@@ -487,10 +487,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah, these li'l babies are for shakin' drinks!",
 			typewriter = {
 				speed = 0.05,
@@ -540,10 +540,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whaddya think? Gotta be an ace among aces when it comes to recycling, right?",
 			typewriter = {
 				speed = 0.05,
@@ -577,27 +577,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_570",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_570",
 			say = "Sometime later...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -647,10 +647,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My bewitching eyes shall cleanse this filth! Oh, make a smoothie for me, too!",
 			typewriter = {
 				speed = 0.05,

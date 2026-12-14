@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_doav3_1",
+			bgm = "doa-az-story-1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The moment she sets foot on the beautiful island, Tsukushi's head is filled with ideas for manga.",
-			bgm = "doa-az-story-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_doav3_1",
 			hidePaintObj = true,
 			say = "As a result, instead of relaxing in her suite or finding teammates, she decides to start looking for a place to draw.",
@@ -43,26 +43,26 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 10600130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This place has a perfect view of the beach and the marina...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
 			hidePaintObj = true,
 			say = "She opens up her sketchbook and gets right to work, envisioning the girls playing on the beach as the characters of her story.",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
 			hidePaintObj = true,
 			say = "However, she quickly realizes that, while capturing the scenery herself, she's inadvertently encroached on somebody else's view.",
@@ -145,9 +145,9 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 10600130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait! Is she the port's most renowned painter?!",
 			typewriter = {
 				speed = 0.05,
@@ -185,13 +185,13 @@ return {
 			}
 		},
 		{
-			actor = 605080,
+			nameColor = "#A9F548FF",
 			side = 0,
-			bgName = "star_level_bg_106",
-			actorName = "Raffaello & Tsukushi",
 			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_106",
+			actor = 605080,
+			actorName = "Raffaello & Tsukushi",
 			hidePaintObj = true,
 			say = "Hey there! Did you come for material, too?! S-sorry! I'll move right away!",
 			typewriter = {
@@ -212,17 +212,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -233,11 +233,11 @@ return {
 			expression = 6,
 			side = 0,
 			bgName = "star_level_bg_106",
-			actor = 605080,
-			dir = 1,
-			actorName = "Raffaello & Leonardo da Vinci",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 605080,
+			actorName = "Raffaello & Leonardo da Vinci",
 			hidePaintObj = true,
 			say = "Hm? Huh?!",
 			typewriter = {
@@ -275,10 +275,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Aww, you're too anxious! We just wanted to come say hi since we saw a fellow professional for once!",
 			typewriter = {
 				speed = 0.05,
@@ -328,10 +328,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I totally get it! The views here are incredible, right?!",
 			typewriter = {
 				speed = 0.05,
@@ -342,10 +342,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's the same sky and sea that we know and love, but they have such a unique vibe when seen from a different island!",
 			typewriter = {
 				speed = 0.05,
@@ -353,13 +353,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Weird Machine",
+			side = 2,
 			bgName = "star_level_bg_106",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "BEEP BEEP! BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			say = "BEEP BEEP! BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -394,10 +394,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If it's going off, then that must mean... that someone's spying on us!",
 			typewriter = {
 				speed = 0.05,
@@ -425,10 +425,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's pointing... that-a-way!",
 			typewriter = {
 				speed = 0.05,
@@ -436,8 +436,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -448,11 +448,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
 			portrait = 601090,
-			dir = 1,
 			actorName = "Emanuele Pessagno",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Alfredo, I think they're on to us...",
 			typewriter = {
@@ -460,17 +460,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -481,10 +481,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_106",
-			portrait = 601080,
-			dir = 1,
-			actorName = "Alfredo Oriani",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 601080,
+			actorName = "Alfredo Oriani",
 			hidePaintObj = true,
 			say = "Aah! This is a total misunderstanding! Let me explaaain!",
 			typewriter = {
@@ -513,28 +513,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_106",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hahahaha~ Hiii there! Hehe, just so you know, I got the Commander's permission to film!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -542,12 +542,12 @@ return {
 			}
 		},
 		{
-			actor = 601080,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 601080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Can't let a single wonderful moment of this vacation go unrecorded, right?",
 			typewriter = {
 				speed = 0.05,
@@ -555,8 +555,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -568,10 +568,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I see, but–",
 			typewriter = {
 				speed = 0.05,
@@ -579,13 +579,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Weird Machine",
+			side = 2,
 			bgName = "star_level_bg_106",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "BEEP BEEP! BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			say = "BEEP BEEP! BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -595,10 +595,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's going off again! This time, it's... THAT-a-way!",
 			typewriter = {
 				speed = 0.05,
@@ -613,28 +613,28 @@ return {
 		{
 			portrait = 207021,
 			side = 2,
-			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_106",
 			actorName = "Ark Royal",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Gah, that's what I get for letting my guard down!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -655,29 +655,29 @@ return {
 			}
 		},
 		{
-			actor = 207021,
-			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 207021,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Uh, hahaha... What a coincidence. I'm here to film stuff, too!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -753,10 +753,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A full group...?",
 			typewriter = {
 				speed = 0.05,
@@ -767,10 +767,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "For the beach volleyball tournament, duh!",
 			typewriter = {
 				speed = 0.05,
@@ -781,10 +781,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We should join the tournament to get all the best material! Since we're all here, why don't the six of us team up together?",
 			typewriter = {
 				speed = 0.05,
@@ -808,10 +808,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I need to test the Peeper Perceptorator more, so I'm in, too!",
 			typewriter = {
 				speed = 0.05,
@@ -822,10 +822,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Beach volleyball sounds fun. Oh, but Tsukushi is a captain, so we should ask her...",
 			typewriter = {
 				speed = 0.05,

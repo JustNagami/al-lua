@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026虎UR活动 异常空间 我方削弱",
 	init_effect = "",
+	name = "2026虎UR活动 异常空间 我方削弱",
+	time = 0,
 	stack = 1,
 	id = 201902,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = -500
+				number = -500,
+				attr = "attackRating"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = -500
+				number = -500,
+				attr = "dodgeRate"
 			}
 		}
 	}

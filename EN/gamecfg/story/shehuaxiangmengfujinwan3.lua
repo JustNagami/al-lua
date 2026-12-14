@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"The Opulent! The Glamorous! Luxury Bay!\n\n<size=45>3 Shimmering Splashes Above the Clouds</size>",
@@ -17,22 +17,22 @@ return {
 			}
 		},
 		{
-			actor = 201355,
-			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = "login",
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "C-Commander... You're here!",
 			bgm = "story-richang-light",
+			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = "login",
+			say = "C-Commander... You're here!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,14 +44,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201355,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "I head up to the rooftop pool at Janus's invitation. The afternoon breeze sweeps through the clouds, forming ripples in the water.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -62,14 +62,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201355,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Janus isn't in the water, but reclining on a waterside bed, looking at the edge of the pool with tentative eyes.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -80,14 +80,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "The scenery on the top floor blends in perfectly with the sky, revealing a coastline stretching as far as the eye can see, and the scenery of a vibrant city below.",
 			hideRecordIco = true,
+			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "The scenery on the top floor blends in perfectly with the sky, revealing a coastline stretching as far as the eye can see, and the scenery of a vibrant city below.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -101,10 +101,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_660",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Isn't it a gorgeous view? Want to take a look around with me, Janus?",
 			typewriter = {
@@ -120,10 +120,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Oh, um... I...",
 			typewriter = {
 				speed = 0.05,
@@ -157,10 +157,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "I-I'm sorry... I-I haven't been able to get up for a while now...",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "The wind is so strong... I feel like the moment I let go of the pillow, I might get blown away...",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "I'm sorry, Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "I invited you here, yet I can't even get into the pool...",
 			typewriter = {
 				speed = 0.05,
@@ -229,8 +229,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			withoutActorName = true,
 			dir = 1,
+			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 201355,
 			nameColor = "#A9F548FF",
@@ -250,10 +250,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Don't worry, you'll be fine.",
 			typewriter = {
@@ -285,14 +285,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Janus's cool hand is damp with sweat, and she is trembling like a scared kitten.",
 			hideRecordIco = true,
+			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "Janus's cool hand is damp with sweat, and she is trembling like a scared kitten.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -306,10 +306,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_660",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "It'll be alright. You'll be safe. I'll hold you tight.",
 			typewriter = {
@@ -322,14 +322,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "I wrap my hand around hers, using my other hand to wipe the sweat from her brow.",
 			hideRecordIco = true,
+			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "I wrap my hand around hers, using my other hand to wipe the sweat from her brow.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -340,14 +340,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "This makes Janus relax her stiff muscles and entrust her weight to me.",
 			hideRecordIco = true,
+			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "This makes Janus relax her stiff muscles and entrust her weight to me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -362,10 +362,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Close your eyes, listen to the wind and focus on the warmth in your hand.",
 			typewriter = {
@@ -381,10 +381,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Alright... Commander, your hand is so warm...",
 			typewriter = {
 				speed = 0.05,
@@ -400,10 +400,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Now, take a deep breath. Inhale, and then slowly... exhale.",
 			typewriter = {
@@ -457,10 +457,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Phew... I feel a little better...",
 			typewriter = {
 				speed = 0.05,
@@ -476,10 +476,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Then why don't we take a walk by the poolside?",
 			typewriter = {
@@ -496,10 +496,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "You don't have to open your eyes if you don't want to. I'll hold your hand the whole time.",
 			typewriter = {
@@ -515,10 +515,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Yes... I think I'll be fine so long as you're with me!",
 			typewriter = {
 				speed = 0.05,
@@ -591,10 +591,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = "touch2",
 			say = "I'll let go for just a second. Don't worry, I'm right in front of you.",
 			typewriter = {
@@ -610,10 +610,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Okay... I'm not afraid. With you, I can do this...!",
 			typewriter = {
 				speed = 0.05,
@@ -628,10 +628,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Having you with me gives me courage, Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -665,10 +665,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "It feels like I could reach out and grab the clouds...! And the distant sea, too. It sparkles so much... It gives me courage!",
 			typewriter = {
 				speed = 0.05,
@@ -702,10 +702,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "If you hadn't encouraged me, I wouldn't have gotten to see this gorgeous view... I'm so happy, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -720,10 +720,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "So... Won't you stay with me a little longer? Just a little bit...",
 			typewriter = {
 				speed = 0.05,

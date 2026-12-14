@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_545",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Clemenceau escorts me and my classmates to a grand door.",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,11 +39,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Location: The Aberrinth Warp Gate. A portal permanently linked to Aberrinth set up within Benedictus. It is without a doubt the safest way to reach the first layer.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Location: The Aberrinth Warp Gate. A portal permanently linked to Aberrinth set up within Benedictus. It is without a doubt the safest way to reach the first layer.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -53,11 +53,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Character: Le Malin. The gatekeeper of the Academy's portal to Aberrinth.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Character: Le Malin. The gatekeeper of the Academy's portal to Aberrinth.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -106,10 +106,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Er... Are we starting? Already?",
 			typewriter = {
 				speed = 0.05,
@@ -133,10 +133,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But I suppose that doesn't matter now.",
 			typewriter = {
 				speed = 0.05,
@@ -147,10 +147,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Le Malin, activate the Gate and prepare to send off the 91st Team.",
 			typewriter = {
 				speed = 0.05,
@@ -161,10 +161,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Good luck, all of you. This is the first step of your own journey.",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I will remain here and await your good news.",
 			typewriter = {
 				speed = 0.05,
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "That moment, all light and sound are taken from me as I fall into a bottomless darkness.",
@@ -196,17 +196,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -217,11 +217,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			blackBg = true,
-			say = "Current Quest: Reach the first layer safe zone in Aberrinth, then report to the Academy's watchtower.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Current Quest: Reach the first layer safe zone in Aberrinth, then report to the Academy's watchtower.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -257,11 +257,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			blackBg = true,
-			say = "Aberrinth Survival Guide: The first layer is covered in snow infused with mana. Protect against the cold, and don't forget countermeasures against mana corrosion.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Aberrinth Survival Guide: The first layer is covered in snow infused with mana. Protect against the cold, and don't forget countermeasures against mana corrosion.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -284,11 +284,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			blackBg = true,
-			say = "Recommended Quests: 1. Set up camp with Le Hardi. 2. Make food with Duquesne. 3. Purify the campsite with Duguay-Trouin.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Recommended Quests: 1. Set up camp with Le Hardi. 2. Make food with Duquesne. 3. Purify the campsite with Duguay-Trouin.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -310,10 +310,10 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			actor = 0,
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, in that case...",
 			typewriter = {
 				speed = 0.05,
@@ -338,11 +338,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			blackBg = true,
-			say = "......",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "......",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

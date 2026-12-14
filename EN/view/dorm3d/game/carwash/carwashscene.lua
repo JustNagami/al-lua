@@ -33,12 +33,12 @@ end
 function var_0_0.preload(arg_8_0, arg_8_1)
 	arg_8_0.sceneInfo = {
 		{
-			path = "dorm3d/scenesres/scenes/carwash/map_carwash_01_scene",
-			name = "map_carwash_01"
+			name = "map_carwash_01",
+			path = "dorm3d/scenesres/scenes/carwash/map_carwash_01_scene"
 		},
 		{
-			path = "dorm3d/scenesres/scenes/carwash/carwash_gameplay_scene",
-			name = "carwash_gameplay"
+			name = "carwash_gameplay",
+			path = "dorm3d/scenesres/scenes/carwash/carwash_gameplay_scene"
 		}
 	}
 	arg_8_0.hxHelper = Dorm3dHxHelper.New()

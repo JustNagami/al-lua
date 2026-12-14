@@ -1,9 +1,9 @@
 local var_0_0 = class("IslandTicket", import("model.vo.BaseVO"))
 
 var_0_0.TYPES = {
-	ONE_MINUTE = 1,
+	ONE_HOUR = 3,
 	TEN_MINUTE = 2,
-	ONE_HOUR = 3
+	ONE_MINUTE = 1
 }
 var_0_0.TYPE2BG = {
 	[var_0_0.TYPES.ONE_MINUTE] = "bg_blue",

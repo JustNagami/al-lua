@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-vanguard",
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-vanguard",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -69,9 +69,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			actorName = "Iron Claw Demon",
-			actor = 403130,
 			nameColor = "#FF9B93",
+			actor = 403130,
+			actorName = "Iron Claw Demon",
 			hidePaintObj = true,
 			say = "This is it for you.",
 			typewriter = {
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			hidePaintObj = true,
 			say = "With a thundering roar from her giant dragon, the Iron Claw Demon appeared.",
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			hidePaintObj = true,
 			say = "However...",
@@ -102,11 +102,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Why are you the only one here?",
@@ -120,9 +120,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			actorName = "Iron Claw Demon",
-			actor = 403130,
 			nameColor = "#FF9B93",
+			actor = 403130,
+			actorName = "Iron Claw Demon",
 			hidePaintObj = true,
 			say = "Uh... Because an ancient rule says that us Injustice League members have to fight you one at a time in order.",
 			typewriter = {
@@ -135,9 +135,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			actorName = "Iron Claw Demon",
-			actor = 403130,
 			nameColor = "#FF9B93",
+			actor = 403130,
+			actorName = "Iron Claw Demon",
 			hidePaintObj = true,
 			say = "But as you can see, this battle is pretty unfair.",
 			typewriter = {
@@ -150,9 +150,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			actorName = "Iron Claw Demon",
-			actor = 403130,
 			nameColor = "#FF9B93",
+			actor = 403130,
+			actorName = "Iron Claw Demon",
 			hidePaintObj = true,
 			say = "How about instead we have a duel, little knight?",
 			typewriter = {
@@ -161,11 +161,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sure. Do you want to duel all of us at once, or each of us simultaneously?",
@@ -175,11 +175,11 @@ return {
 			}
 		},
 		{
-			actor = 403130,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			side = 2,
+			actor = 403130,
 			actorName = "Iron Claw Demon",
 			hidePaintObj = true,
 			say = "......",
@@ -193,9 +193,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			actorName = "Iron Claw Demon",
-			actor = 403130,
 			nameColor = "#FF9B93",
+			actor = 403130,
+			actorName = "Iron Claw Demon",
 			hidePaintObj = true,
 			say = "I'm Spee, the elusive Iron Claw Demon. I've seen a million more battles than you. You don't stand a shadow of a chance.",
 			typewriter = {
@@ -204,11 +204,11 @@ return {
 			}
 		},
 		{
-			actor = 100011,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "golden★purin",
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yeah, but there are four of us, purin!",
@@ -222,9 +222,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			actorName = "Iron Claw Demon",
-			actor = 403130,
 			nameColor = "#FF9B93",
+			actor = 403130,
+			actorName = "Iron Claw Demon",
 			hidePaintObj = true,
 			say = "......",
 			typewriter = {
@@ -237,9 +237,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			actorName = "Iron Claw Demon",
-			actor = 403130,
 			nameColor = "#FF9B93",
+			actor = 403130,
+			actorName = "Iron Claw Demon",
 			hidePaintObj = true,
 			say = "My companion, Iron Claw Mechadrake, can revive infinitely. It's indestructible. You can't win.",
 			typewriter = {
@@ -248,11 +248,11 @@ return {
 			}
 		},
 		{
-			actor = 100020,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "super★burin",
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sure, but there are four of us, bulin!",
@@ -262,11 +262,11 @@ return {
 			}
 		},
 		{
-			actor = 403130,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			side = 2,
+			actor = 403130,
 			actorName = "Iron Claw Demon",
 			hidePaintObj = true,
 			say = "......",

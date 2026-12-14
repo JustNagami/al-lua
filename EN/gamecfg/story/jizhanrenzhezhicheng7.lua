@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_129",
-			say = "After some emergency repairs, the last hole in the rice granary was finally patched up, bringing the castle's food situation back on track.",
 			bgm = "sk-az-pv2",
+			say = "After some emergency repairs, the last hole in the rice granary was finally patched up, bringing the castle's food situation back on track.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_129",
 			say = "Just as I'm about to shut the door to the granary, I hear a rustling sound.",
 			typewriter = {
@@ -82,11 +82,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_129",
-			actor = 301921,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301921,
 			nameColor = "#A9F548FF",
 			say = "A young ninja girl pokes her face out from a tree, and she carefully scans her surroundings.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -132,11 +132,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Caught myself a sneaky ninja. This onigiri trap is really effective.",
 			typewriter = {
 				speed = 0.05,
@@ -147,11 +147,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You'd be wise to confess what you came here for.",
 			typewriter = {
 				speed = 0.05,
@@ -198,11 +198,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You can have as many as you want if you tell the truth.",
 			typewriter = {
 				speed = 0.05,
@@ -260,11 +260,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Come again? \"The Ninja Five\"?",
 			typewriter = {
 				speed = 0.05,
@@ -275,11 +275,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "That means at least five infiltrators – or maybe even six or seven – are in our midst.",
 			typewriter = {
 				speed = 0.05,
@@ -290,11 +290,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I'll need to speed up the castle's repairs.",
 			typewriter = {
 				speed = 0.05,

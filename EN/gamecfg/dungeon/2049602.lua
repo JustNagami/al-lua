@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 300,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -275,11 +275,11 @@ return {
 	fleet_prefab = {
 		vanguard_unitList = {
 			{
-				tmpID = 102344,
 				configId = 102344,
+				level = 125,
 				skinId = 102341,
 				id = 1,
-				level = 125,
+				tmpID = 102344,
 				equipment = {
 					12213,
 					11273,
@@ -287,15 +287,15 @@ return {
 				},
 				properties = {
 					cannon = 250,
-					air = 0,
-					antiaircraft = 200,
+					reload = 300,
+					luck = 99,
 					torpedo = 250,
 					durability = 50000,
-					reload = 300,
-					armor = 0,
+					air = 0,
 					dodge = 30,
+					antiaircraft = 200,
 					speed = 30,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -314,11 +314,11 @@ return {
 				}
 			},
 			{
-				tmpID = 401114,
 				configId = 401114,
+				level = 125,
 				skinId = 401112,
 				id = 2,
-				level = 125,
+				tmpID = 401114,
 				equipment = {
 					41173,
 					45253,
@@ -326,15 +326,15 @@ return {
 				},
 				properties = {
 					cannon = 250,
-					air = 0,
-					antiaircraft = 200,
+					reload = 300,
+					luck = 99,
 					torpedo = 250,
 					durability = 50000,
-					reload = 300,
-					armor = 0,
+					air = 0,
 					dodge = 30,
+					antiaircraft = 200,
 					speed = 30,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -353,11 +353,11 @@ return {
 				}
 			},
 			{
-				tmpID = 299054,
 				configId = 299054,
+				level = 125,
 				skinId = 299052,
 				id = 3,
-				level = 125,
+				tmpID = 299054,
 				equipment = {
 					22293,
 					25053,
@@ -365,15 +365,15 @@ return {
 				},
 				properties = {
 					cannon = 250,
-					air = 0,
-					antiaircraft = 200,
+					reload = 300,
+					luck = 99,
 					torpedo = 250,
 					durability = 50000,
-					reload = 300,
-					armor = 0,
+					air = 0,
 					dodge = 30,
+					antiaircraft = 200,
 					speed = 30,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {

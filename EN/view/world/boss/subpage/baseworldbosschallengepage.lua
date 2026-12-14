@@ -1,8 +1,8 @@
 local var_0_0 = class("BaseWorldBossChallengePage", import("view.base.BaseSubView"))
 
 var_0_0.Listeners = {
-	onRankListUpdated = "OnRankListUpdated",
-	onCacheBossUpdated = "OnCacheBossUpdated"
+	onCacheBossUpdated = "OnCacheBossUpdated",
+	onRankListUpdated = "OnRankListUpdated"
 }
 
 local var_0_1 = {

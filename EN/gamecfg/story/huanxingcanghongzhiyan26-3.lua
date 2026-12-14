@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-amagi-up",
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-amagi-up",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "Akagi continues to call forth her immense powers, unhindered by her injuries.",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "However, Amagi and her fleet gradually gain a larger and larger advantage.",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "And as the battle draws on, Akagi's strength eventually runs dry.",
@@ -109,10 +109,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "Akagi META",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "*cough*... Heh... So, this must be the power... granted to you by the Commander...",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "Akagi META",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "These flames that purify all sin... are a fitting end for me.",
 			typewriter = {
 				speed = 0.05,
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "The dark aura surrounding Akagi suddenly flares up, but Amagi's flames are one step faster.",
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "The sinister mist is swallowed up, disappearing without a trace. And Akagi, so prideful and imposing just moments earlier, collapses to the ground.",
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "With a solemn nod, Amagi slowly makes her way over to the fallen Akagi.",
@@ -179,29 +179,29 @@ return {
 			}
 		},
 		{
-			actor = 307060,
-			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait, Amagi!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -251,10 +251,10 @@ return {
 			portrait = 900232,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePainting = true,
-			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			dir = 1,
+			hidePainting = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(Interesting. You even managed to catch on to that?)",
@@ -267,10 +267,10 @@ return {
 			portrait = 900232,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePainting = true,
-			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			dir = 1,
+			hidePainting = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(That's right. Akagi purposefully camouflaged herself with a temporary META state.)",
@@ -283,10 +283,10 @@ return {
 			portrait = 900232,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePainting = true,
-			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			dir = 1,
+			hidePainting = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(A handy trick she picked up from Helena.)",
@@ -296,8 +296,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Special Comms Channel",
+			side = 2,
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -326,9 +326,9 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			portrait = 900315,
 			dir = 1,
+			portraitNoise = true,
 			hidePainting = true,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Apologies. I needed her powers to help secure an escape route, so I had to cut the comms first.)",
@@ -369,9 +369,9 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			portrait = 900315,
 			dir = 1,
+			portraitNoise = true,
 			hidePainting = true,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Well, that depends on you. She'll become whatever you want her to be.)",
@@ -399,9 +399,9 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			portrait = 900315,
 			dir = 1,
+			portraitNoise = true,
 			hidePainting = true,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Getting a little greedy here, aren't we?)",
@@ -429,9 +429,9 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			portrait = 900315,
 			dir = 1,
+			portraitNoise = true,
 			hidePainting = true,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Still running my analyses, but everything looks pretty good so far. Your plan seems to have worked even better than expected.)",
@@ -446,9 +446,9 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			portrait = 900315,
 			dir = 1,
+			portraitNoise = true,
 			hidePainting = true,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(I still have to secure the escape route. Talk to you later.)",
@@ -458,8 +458,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "With that, Helena abruptly cuts off the call.",

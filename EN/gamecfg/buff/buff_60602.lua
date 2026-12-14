@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 60602,
 	picture = "",
 	desc = "防空炮开火监听",
 	stack = 1,
-	id = 60602,
+	color = "red",
 	icon = 60600,
 	last_effect = "",
 	effect_list = {

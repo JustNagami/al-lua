@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "airRaidAlarm",
 			sequence = {
@@ -23,28 +23,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_xiangting_2",
+			bgm = "story-worldα-brokenlight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Blaring sirens that whip at my eardrums. The acrid stench of rising smoke. Incandescent plumes of fire.",
-			bgm = "story-worldα-brokenlight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "The Long Island Defense Line has fallen, just as I remember it.",
@@ -65,10 +65,10 @@ return {
 		{
 			actor = 900332,
 			side = 2,
-			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
+			bgName = "bg_xiangting_2",
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We were crushed terribly in our last-ditch counterattack, so this place will fall soon.",
 			typewriter = {
 				speed = 0.05,
@@ -81,17 +81,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -192,10 +192,10 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			bgName = "bg_xiangting_2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's run away, together.",
 			typewriter = {
 				speed = 0.05,
@@ -208,17 +208,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -291,8 +291,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "Just as she says, everything here looks hazy and vague, like they're shrouded in mist.",
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "The sea, the land, our allies, our foes – everything. I can only perceive them as \"something.\"",
@@ -313,8 +313,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "I know what's happening, but the instant I try to identify anything – who our allies are, what equipment they have, what the enemy is, how many there are – the fog cuts it all off.",

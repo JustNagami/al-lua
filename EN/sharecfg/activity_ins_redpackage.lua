@@ -15,9 +15,9 @@ pg.base.activity_ins_redpackage = {}
 
 ;(function()
 	pg.base.activity_ins_redpackage[1000] = {
+		type = 2,
 		id = 1000,
 		desc = "Happy New Year, May You Find Riches",
-		type = 2,
 		content = {
 			1,
 			1,
@@ -45,9 +45,9 @@ pg.base.activity_ins_redpackage = {}
 		}
 	}
 	pg.base.activity_ins_redpackage[1001] = {
+		type = 2,
 		id = 1001,
 		desc = "Enjoy good food and drinks over the New Year!",
-		type = 2,
 		content = {
 			1,
 			1,
@@ -81,9 +81,9 @@ pg.base.activity_ins_redpackage = {}
 		}
 	}
 	pg.base.activity_ins_redpackage[1002] = {
+		type = 2,
 		id = 1002,
 		desc = "Have happy days over the New Year!",
-		type = 2,
 		content = {
 			1,
 			1,
@@ -111,10 +111,10 @@ pg.base.activity_ins_redpackage = {}
 		}
 	}
 	pg.base.activity_ins_redpackage[1003] = {
-		id = 1003,
-		type = 1,
-		desc = "Happy New Year, Commander",
 		group_receive = "",
+		type = 1,
+		id = 1003,
+		desc = "Happy New Year, Commander",
 		content = {
 			1,
 			1,
@@ -122,9 +122,9 @@ pg.base.activity_ins_redpackage = {}
 		}
 	}
 	pg.base.activity_ins_redpackage[1004] = {
+		type = 2,
 		id = 1004,
 		desc = "One red envelope for you!",
-		type = 2,
 		content = {
 			1,
 			1,
@@ -158,9 +158,9 @@ pg.base.activity_ins_redpackage = {}
 		}
 	}
 	pg.base.activity_ins_redpackage[1005] = {
+		type = 2,
 		id = 1005,
 		desc = "Wishing everybody a happy new year!",
-		type = 2,
 		content = {
 			1,
 			1,

@@ -1,6 +1,6 @@
 return {
-	id = "ISLAND1001045",
 	mode = 10,
+	id = "ISLAND1001045",
 	map = {
 		{
 			3120100,
@@ -19,8 +19,8 @@ return {
 	},
 	scripts = {
 		{
-			characterId = 0,
 			say = "Akashi, here's the stuff you asked for.",
+			characterId = 0,
 			face2Face = {
 				{
 					0,
@@ -33,68 +33,68 @@ return {
 			}
 		},
 		{
+			say = "Nya? Back so soon, nya?",
 			animation = "amaze",
 			characterId = 3120100,
-			say = "Nya? Back so soon, nya?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 3120100,
 			say = "You... got everything on the list, nya?",
+			characterId = 3120100,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Yep. This should be everything.",
 			animation = "nod",
 			characterId = 0,
-			say = "Yep. This should be everything.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Incredible, nya! Now Russell's assembly line can finally get to work, nya!",
 			animation = "clap",
 			characterId = 3120100,
-			say = "Incredible, nya! Now Russell's assembly line can finally get to work, nya!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "Russell? She's here, too?",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Of course, nya! I'd never be able to get a huge project like this on its feet without a subject matter expert like her, nya!",
 			animation = "elation",
 			characterId = 3120100,
-			say = "Of course, nya! I'd never be able to get a huge project like this on its feet without a subject matter expert like her, nya!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 3120100,
 			say = "She's been hard at work for days already, nya! Now Commander, let's go witness that miraculous moment, nya!",
+			characterId = 3120100,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "……",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

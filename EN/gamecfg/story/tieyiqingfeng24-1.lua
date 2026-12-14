@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 900011,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			actorName = "Tester",
 			side = 2,
-			say = "You're pushing your luck, shipgirls of the Dragon Empery.",
+			bgName = "star_level_bg_504",
 			bgm = "battle-donghuang-static",
+			actor = 900011,
+			actorName = "Tester",
+			hidePaintObj = true,
+			say = "You're pushing your luck, shipgirls of the Dragon Empery.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -73,12 +73,12 @@ return {
 			}
 		},
 		{
-			actor = 501030,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Imagine thinking we'll just lie down and take it.",
 			typewriter = {
 				speed = 0.05,
@@ -86,8 +86,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -109,12 +109,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah! Get her ass!",
 			typewriter = {
 				speed = 0.05,
@@ -122,8 +122,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -159,13 +159,13 @@ return {
 			}
 		},
 		{
-			actor = 501010,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 501010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If it's a fight you want then come at us! Alternatively, surrender peacefully and we'll let you live!",
 			typewriter = {
 				speed = 0.05,
@@ -186,13 +186,13 @@ return {
 			}
 		},
 		{
-			actor = 502090,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 502090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And we'll send you to the bottom of the sea!",
 			typewriter = {
 				speed = 0.05,

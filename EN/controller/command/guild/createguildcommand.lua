@@ -28,8 +28,8 @@ function var_0_0.execute(arg_1_0, arg_1_1)
 
 			local var_2_1 = getProxy(GuildProxy)
 			local var_2_2 = GuildMember.New({
-				online = 1,
 				liveness = 0,
+				online = 1,
 				id = var_1_4.id,
 				name = var_1_4.name,
 				lv = var_1_4.level,

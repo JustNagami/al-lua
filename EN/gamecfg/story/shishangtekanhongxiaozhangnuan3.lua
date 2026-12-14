@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
+			bgm = "story-china",
 			side = 2,
 			bgName = "star_level_bg_144",
 			spine = true,
 			withoutActorName = true,
-			bgm = "story-china",
+			hideRecordIco = true,
 			actor = 502121,
 			nameColor = "#A9F548FF",
 			say = "On the gentle night breeze ride wisps of an exotic fragrance into my dreams, awakening me from my slumber.",
@@ -22,14 +22,14 @@ return {
 			}
 		},
 		{
-			actor = 502121,
 			side = 2,
 			bgName = "star_level_bg_144",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 502121,
 			nameColor = "#A9F548FF",
 			say = "When I come to, I find myself still next to Hai Chou. She's bent over her desk, mixing something.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -451,9 +451,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_144",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_144",
 			actor = 502121,
 			nameColor = "#A9F548FF",
 			say = "Follow my lead, Commander... Did you catch a hint of that mesmerizing Sublime Pleasure?",
@@ -462,17 +462,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

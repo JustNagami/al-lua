@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026本宁顿活动 SP 龙卷风伤害",
 	init_effect = "",
+	name = "2026本宁顿活动 SP 龙卷风伤害",
+	time = 0,
 	stack = 1,
 	id = 201874,
 	picture = "",
@@ -23,9 +23,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201874,
 				time = 1,
-				target = "TargetSelf",
-				skill_id = 201874
+				target = "TargetSelf"
 			}
 		}
 	}

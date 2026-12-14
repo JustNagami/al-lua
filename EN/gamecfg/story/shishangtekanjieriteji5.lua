@@ -10,26 +10,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_151",
+			bgm = "main-christmas",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			say = "...Bismarck?",
-			bgm = "main-christmas",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "The room should be empty, save for a load of presents from the girls. Should be.",
 			typewriter = {
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "Yet, there is Bismarck, flustered and dressed in a festive Christmas outfit.",
 			typewriter = {
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "The word \"it\" makes her pause. Her cheeks turn red, and she hesitates to continue, casting an uncharacteristically shy and uncertain glance at me.",
 			typewriter = {
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "Following her downcast gaze, I realize she's sitting on a sheet of wrapping paper.",
 			typewriter = {
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "She shyly hangs her head, looking a little fidgety.",
 			typewriter = {
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "Pushing the glass of wine on the floor further away from her, she again meets my gaze.",
 			typewriter = {
@@ -397,8 +397,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "Her eyes light up, and a joyous, gentle smile appears on her lips.",
 			typewriter = {
@@ -407,8 +407,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "She leans in closer to me in her festive outfit.",
 			typewriter = {
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "The fireworks bursting outside can't hold a candle to the sparkle in her eyes.",
 			typewriter = {
@@ -427,8 +427,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "Her warm breath graces my ear...",
 			typewriter = {

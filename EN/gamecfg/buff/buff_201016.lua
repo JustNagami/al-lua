@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024匹兹堡活动EX 挑战 进入二阶段时关闭支援船武器",
 	time = 5,
+	name = "2024匹兹堡活动EX 挑战 进入二阶段时关闭支援船武器",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

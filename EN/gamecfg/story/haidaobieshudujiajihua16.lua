@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			actorName = "Huan Ch'ang",
-			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Why won't the fish bite?! The divination I did should've been accurate!",
+			bgName = "bg_villaisland_cg2",
 			bgm = "story-villaisland-light",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Why won't the fish bite?! The divination I did should've been accurate!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "A lively fishing competition is taking place over by the docks.",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "Due to the growing number of participants, the competition area has been divided into several zones along the shore.",
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "Closest to me is Huan Ch'ang, fully decked out in professional fishing gear. There is a hexagram compass lying next to her.",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "She certainly has the aura of a master angler, but the grumbling under her breath betrays her struggles.",
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Huan Ch'ang",
+			side = 2,
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Huan Ch'ang",
+			side = 2,
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Huan Ch'ang",
+			side = 2,
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Huan Ch'ang",
+			side = 2,
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Huan Ch'ang",
+			side = 2,
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Huan Ch'ang",
+			side = 2,
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -209,27 +209,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_villaisland_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_villaisland_cg2",
 			say = "The sleepy bunny in question is sitting on a chair, her hand gripping a wholly average fishing rod. Her head droops from time to time, as though she's about to fall asleep.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -240,10 +240,10 @@ return {
 			portrait = 101170,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "Laffey",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Laffey",
+			hidePaintObj = true,
 			say = "The fish aren't nibbling... I'm sleepy... Mmh...",
 			typewriter = {
 				speed = 0.05,
@@ -254,10 +254,10 @@ return {
 			portrait = 101170,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "Laffey",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Laffey",
+			hidePaintObj = true,
 			say = "Zzzzz...",
 			typewriter = {
 				speed = 0.05,
@@ -278,8 +278,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "Right as I go to wake her up, two seagulls pass by in front of me, stopping by the fishing bucket by Laffey's side.",
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "Both the birds shake their heads knowingly, then drop two fish into the bucket.",
@@ -328,28 +328,28 @@ return {
 		{
 			portrait = 102330,
 			side = 2,
-			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_villaisland_cg2",
 			actorName = "Fargo",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ah, Commander. I'm trying to focus on the fishing competition. Do you need something?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -357,8 +357,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "Fargo wields a controller in lieu of a fishing rod, silently catching fish using four drones to her front.",
@@ -384,10 +384,10 @@ return {
 			portrait = 102330,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "Fargo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Fargo",
+			hidePaintObj = true,
 			say = "Indeed it's not. This is new fishing equipment that I invented. It allows me to control several drones at once to catch fish. It can raise fishing efficiency by up to 397.21%.",
 			typewriter = {
 				speed = 0.05,
@@ -424,10 +424,10 @@ return {
 			portrait = 102330,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "Fargo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Fargo",
+			hidePaintObj = true,
 			say = "The rules said nothing against it, so I concluded that it's still fair and just.",
 			typewriter = {
 				speed = 0.05,
@@ -438,10 +438,10 @@ return {
 			portrait = 102330,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "Fargo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Fargo",
+			hidePaintObj = true,
 			say = "My current efficiency isn't so great, however. It's 21.36% below the anticipated value, and that number is getting larger.",
 			typewriter = {
 				speed = 0.05,
@@ -465,10 +465,10 @@ return {
 			portrait = 102330,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "Fargo",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Fargo",
+			hidePaintObj = true,
 			say = "Hmm. A sound suggestion. I'll do that.",
 			typewriter = {
 				speed = 0.05,
@@ -489,27 +489,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_villaisland_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_villaisland_cg2",
 			say = "I haven't even made it to Shimanto's zone yet when I catch sight of her shikigami dragon out on the water, twisting and plunging, pulling up loads of large fish every time it surfaces.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -517,8 +517,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "Shimanto herself is just controlling the shikigami from the shore. She waits until the dragon is laden with fish before recalling it to shake the catch into her bucket.",
@@ -531,10 +531,10 @@ return {
 			portrait = 399060,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "Shimanto",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Shimanto",
+			hidePaintObj = true,
 			say = "Here to watch the competition, Commander?",
 			typewriter = {
 				speed = 0.05,
@@ -558,10 +558,10 @@ return {
 			portrait = 399060,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "Shimanto",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Shimanto",
+			hidePaintObj = true,
 			say = "Yeah, about that... There are almost no fish to be caught in this zone. It's weird.",
 			typewriter = {
 				speed = 0.05,
@@ -582,8 +582,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "Looking out toward the water at the far end, I suddenly notice a drone dangling something beneath it, moving steadily along the border of Shimanto's area.",
@@ -606,27 +606,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_701",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_701",
 			say = "A few hours later, a winner had emerged from the group of four. The person who advanced to the next stage was none other than...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -702,10 +702,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 504010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I suppose you could say this is a blowout victory for old-school fishing by hand.",
 			typewriter = {
 				speed = 0.05,
@@ -713,8 +713,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "And thus, Huan Ch'ang made it through to the next stage. Her code of honest fishing will carry her onward and allow her to make waves in the next competition.",

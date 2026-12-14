@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_dal2",
+			bgm = "dal-az-theme",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After a joint attack from Fraxinus AL, the Eagle Union, the Royal Navy, and the Northern Parliament, all the enemies in sector four were wiped out.",
-			bgm = "dal-az-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,9 +36,9 @@ return {
 			portrait = "sisinai",
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
-			actorName = "Yoshinon",
 			nameColor = "#A9F548FF",
+			actorName = "Yoshinon",
+			hidePaintObj = true,
 			say = "\"I'm baaack! Aaand...?\"",
 			typewriter = {
 				speed = 0.05,
@@ -49,17 +49,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -83,10 +83,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I... I'm... also back...",
 			typewriter = {
 				speed = 0.05,
@@ -149,10 +149,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm, um... M-my name is Yoshino... And this is Yoshinon.",
 			typewriter = {
 				speed = 0.05,
@@ -163,10 +163,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I-it's... a pleasure to meet you.",
 			typewriter = {
 				speed = 0.05,

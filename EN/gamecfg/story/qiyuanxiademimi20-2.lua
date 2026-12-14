@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_556",
-			say = "The devastating battle ends with dawn's arrival. Our foes recede like the tide, leaving destruction in their wake.",
 			bgm = "battle-tulipa",
+			say = "The devastating battle ends with dawn's arrival. Our foes recede like the tide, leaving destruction in their wake.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -85,28 +85,28 @@ return {
 			}
 		},
 		{
-			actor = 403041,
-			side = 2,
 			bgName = "star_level_bg_556",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
+			actor = 403041,
+			nameColor = "#A9F548FF",
 			say = "Huh? The walls and structures are repairing themselves?!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -193,10 +193,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_556",
+			say = "Tip: You'll receive a different quest depending on whether you tell the Royal Knights the truth or lie.",
 			side = 2,
 			actorName = "Codex Magicus",
 			hideRecordIco = true,
-			say = "Tip: You'll receive a different quest depending on whether you tell the Royal Knights the truth or lie.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

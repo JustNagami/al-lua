@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We run through the damp, narrow tunnel as fast as we can, but we can't shake off Akashi's pursuers.",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -41,9 +41,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "*pant*... *pant*... So does that mean...",
 			typewriter = {
@@ -57,9 +57,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "The sandstorms, the curse, and our memory loss... Akashi was behind it all?!",
 			typewriter = {
@@ -88,9 +88,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "If we ran out of money, we'd have no choice but to stay here and live in this town!",
 			typewriter = {
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "As the light of the exit comes into view, we finally manage to escape the pursuit.",
@@ -166,28 +166,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_160",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We make it back to the bar safely and tell our rivals what we learned about the mine.",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "The green cat appears out of nowhere – with her lackeys from the mine in tow.",
@@ -309,12 +309,12 @@ return {
 			}
 		},
 		{
-			mode = 1,
-			stopbgm = true,
 			bgName = "bg_westdaily_cg3",
+			stopbgm = true,
+			mode = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "On Indiana's words, the sound of gunfire rattles the tavern.",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "Pittsburgh and Indiana whip out their guns at lightning speed.",
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "Pittsburgh & Indiana",
+			side = 1,
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -385,8 +385,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "*BANG!* *BANG!*",
@@ -396,8 +396,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "After two gunshots, two of Akashi's pursuers fall to the floor.",
@@ -407,8 +407,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "The tavern descends into chaos almost instantly. Tables and chairs go flying.",
@@ -418,8 +418,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bell",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "Tavern Waitress",
 			dir = 1,
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Fargo",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "Friendly Ranch Hand",
 			dir = 1,
@@ -446,8 +446,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Hornet",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
@@ -460,8 +460,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Herring",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "Frontier Gunslinger",
 			dir = 1,
@@ -474,8 +474,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Hornet",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
@@ -488,8 +488,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Littorio",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "Authentic Pizza Defender A",
 			dir = 1,
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Vittorio Veneto",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "Authentic Pizza Defender B",
 			hidePaintObj = true,
@@ -515,8 +515,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "Seemingly ignited by the gunfire, the other people in the tavern gradually join in the mad melee.",
@@ -526,8 +526,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "Bullets fly in all directions. The sounds of chairs and tables flying, and the tavern being destroyed, are ceaseless.",
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "At the end of it all, when dawn finally came, the tavern had finally calmed down. After that last gunshot, silence had returned.",
@@ -550,9 +550,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_178",
 			factiontag = "Avaricious Merchant",
 			dir = 1,
+			bgName = "star_level_bg_178",
 			bgm = "story-richang-5",
 			actor = 312010,
 			nameColor = "#FF9B93",
@@ -563,17 +563,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -671,11 +671,11 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "star_level_bg_178",
 			factiontag = "Avaricious Merchant",
 			dir = 1,
+			actor = 312010,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "So many business opportunities still await, nya!",
@@ -700,8 +700,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "Pittsburgh tightens the rope around Akashi's wrist.",
@@ -716,9 +716,9 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "What will you do now, Commander?",
 			typewriter = {
@@ -747,9 +747,9 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "You as the mayor, huh... Now that would make this town legendary!",
 			typewriter = {
@@ -776,9 +776,9 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Commander?",
 			typewriter = {
@@ -800,8 +800,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "I gaze into the distance. The dilapidated town has taken on a more lively air under the dawn sun.",
@@ -869,8 +869,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "I take the reins from Indiana and climb onto my horse.",
@@ -880,8 +880,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "After a gentle kick, it begins to walk.",
@@ -891,8 +891,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "As the town gradually fades in the distance behind me, I realize the adventure ahead of me is long and perilous.",
@@ -902,8 +902,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "(But that's just fine by me.)",
@@ -922,9 +922,9 @@ return {
 			}
 		},
 		{
-			spacing = 35,
 			mode = 6,
 			time = 15,
+			spacing = 35,
 			bgName = "star_level_bg_178",
 			layout = {
 				{
@@ -1155,17 +1155,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

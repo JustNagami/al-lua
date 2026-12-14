@@ -4,22 +4,22 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			NextIcon = 1,
 			side = 2,
 			bgName = "bg_youyingmicheng_cg3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			oldPhoto = true,
-			say = "After Azuchi's declaration was broadcast across all public channels, New Era City No. 7 went into top alert in no time.",
 			bgm = "story-antarctica-serious",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "After Azuchi's declaration was broadcast across all public channels, New Era City No. 7 went into top alert in no time.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_youyingmicheng_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -40,28 +40,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Floating holograms displayed the alerts arriving from other cities.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -90,9 +90,9 @@ return {
 			bgName = "bg_guild_blue_n",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I can't believe I'm the one stuck in this meeting... since the Commander took Tiger to investigate...",
 			typewriter = {
@@ -101,8 +101,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -128,9 +128,9 @@ return {
 			bgName = "bg_guild_blue_n",
 			factiontag = "Staff Member",
 			dir = 1,
-			NextIcon = 1,
-			actor = 602030,
 			nameColor = "#A9F548FF",
+			actor = 602030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "From our perspective, the situation remains unclear. It would be unwise to rashly move our main forces.",
 			typewriter = {
@@ -144,9 +144,9 @@ return {
 			bgName = "bg_guild_blue_n",
 			factiontag = "Staff Member",
 			dir = 1,
-			NextIcon = 1,
-			actor = 404070,
 			nameColor = "#A9F548FF",
+			actor = 404070,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Agreed. Number 7 is the only stable city now. Holding our position would be the best way to contribute to the war effort.",
 			typewriter = {
@@ -155,13 +155,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_guild_blue_n",
 			factiontag = "Staff Member",
 			dir = 1,
 			actor = 102030,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "But what of the diplomatic implications?",
 			typewriter = {
@@ -170,13 +170,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_guild_blue_n",
 			factiontag = "Staff Member",
 			dir = 1,
 			actor = 202030,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Who can say with confidence that this isn't a trap? What if it's just a ploy to draw our forces away from their post?",
 			typewriter = {
@@ -185,13 +185,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_guild_blue_n",
 			factiontag = "Staff Member",
 			dir = 1,
 			actor = 301180,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Whether we help them or not, this is an ideal opportunity to offload some old – er, surplus munitions from the city while recuperating some of the costs.",
 			typewriter = {
@@ -205,9 +205,9 @@ return {
 			bgName = "bg_guild_blue_n",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "B-but they're being attacked by poltergeists!",
 			typewriter = {
@@ -221,9 +221,9 @@ return {
 			bgName = "bg_guild_blue_n",
 			factiontag = "Staff Member",
 			dir = 1,
-			NextIcon = 1,
-			actor = 602030,
 			nameColor = "#A9F548FF",
+			actor = 602030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Which is exactly why we must be prudent.",
 			typewriter = {
@@ -237,9 +237,9 @@ return {
 			bgName = "bg_guild_blue_n",
 			factiontag = "Staff Member",
 			dir = 1,
-			NextIcon = 1,
-			actor = 404070,
 			nameColor = "#A9F548FF",
+			actor = 404070,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Making an emotional decision will end us. We must weigh the risks first.",
 			typewriter = {
@@ -248,8 +248,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -277,9 +277,9 @@ return {
 			bgName = "bg_guild_blue_n",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "A call from Jersey... Huh?! I have over 99 notifications?!",
 			typewriter = {
@@ -288,8 +288,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -303,9 +303,9 @@ return {
 			bgName = "bg_guild_blue_n",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I-I'm sorry! I'd better step out for a sec!",
 			typewriter = {
@@ -314,8 +314,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1,
 					dur = 1,
 					x = 2500
@@ -325,11 +325,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_503",
-			NextIcon = 1,
 			dir = 1,
-			actor = 201250,
+			bgName = "star_level_bg_503",
 			nameColor = "#A9F548FF",
+			actor = 201250,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Javelin! You finally picked up!",
 			typewriter = {
@@ -337,17 +337,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -362,10 +362,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 201250,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "The news said something bad is happening in New Era Cities! I've called you so many times now... You don't know how worried I was!",
 			typewriter = {
@@ -379,9 +379,9 @@ return {
 			bgName = "star_level_bg_503",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I'm doing okay! Number 7 is safe, at least... for now.",
 			typewriter = {
@@ -390,13 +390,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "Newbie Operative",
 			dir = 1,
 			actor = 231211,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Actually, forget that! Our city has the amazing Commander to protect it! With our powers combined, we'll drive out those bad poltergeists in no time!",
 			typewriter = {
@@ -408,10 +408,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 201250,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "You've said a lot about how much you love that Commander of yours lately...",
 			typewriter = {
@@ -423,10 +423,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 201240,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Javelin... Why don't you come home?",
 			typewriter = {
@@ -440,9 +440,9 @@ return {
 			bgName = "star_level_bg_503",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = ".........",
 			typewriter = {
@@ -456,9 +456,9 @@ return {
 			bgName = "star_level_bg_503",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I can't come home yet.",
 			typewriter = {
@@ -472,9 +472,9 @@ return {
 			bgName = "star_level_bg_503",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Look! This city needs people who can help contain the poltergeists! So right now... I'm really important to the city!",
 			typewriter = {
@@ -483,8 +483,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -498,10 +498,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 201250,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "We get it... Just make sure you protect yourself if you run into danger!",
 			typewriter = {
@@ -515,9 +515,9 @@ return {
 			bgName = "star_level_bg_503",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Yeah, I promise. You all should stay in a safe place too, okay? I'll keep in touch.",
 			typewriter = {
@@ -526,8 +526,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -543,9 +543,9 @@ return {
 			bgName = "star_level_bg_503",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "If only I could've been as confident in that meeting...",
 			typewriter = {
@@ -554,13 +554,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "Assistant Staff",
 			dir = 1,
 			actor = 401231,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Meetings aren't just a game where the loudest person wins, you know.",
 			typewriter = {
@@ -569,8 +569,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -586,9 +586,9 @@ return {
 			bgName = "star_level_bg_503",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Z23! What are you doing here?",
 			typewriter = {
@@ -597,13 +597,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "Assistant Staff",
 			dir = 1,
 			actor = 401231,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I'm an assistant to the staff officer. While you're sitting there in meetings, I run around carrying documents, organizing things, and looking for paperwork that the big shots misplaced...",
 			typewriter = {
@@ -617,9 +617,9 @@ return {
 			bgName = "star_level_bg_503",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Pfft... Hahaha... Th-thanks.",
 			typewriter = {
@@ -628,13 +628,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "Assistant Staff",
 			dir = 1,
 			actor = 401231,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "All I did was tell the truth.",
 			typewriter = {
@@ -648,9 +648,9 @@ return {
 			bgName = "star_level_bg_503",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I'm sorry!",
 			typewriter = {
@@ -659,13 +659,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "Assistant Staff",
 			dir = 1,
 			actor = 401231,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I overheard some of what you were saying. You wanted to persuade them to send reinforcements, right?",
 			typewriter = {
@@ -679,9 +679,9 @@ return {
 			bgName = "star_level_bg_503",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Yeah. But once I started talking, I realized how unprofessional I sounded...",
 			typewriter = {
@@ -690,13 +690,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "Assistant Staff",
 			dir = 1,
 			actor = 401231,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Then don't try to convince everyone at once. Find the person you can sway the most easily and find the words to convince them.",
 			typewriter = {
@@ -705,13 +705,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "Assistant Staff",
 			dir = 1,
 			actor = 401231,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Some people follow the crowd, and others are driven by self-interest. Others only believe in risk assessments.",
 			typewriter = {
@@ -720,13 +720,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "Assistant Staff",
 			dir = 1,
 			actor = 401231,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Persuading people isn't about shouting slogans. It's about making them think you two have the same opinion.",
 			typewriter = {
@@ -735,8 +735,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -747,13 +747,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "Assistant Staff",
 			dir = 1,
 			actor = 401231,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Here you go – the list of attendees. It includes assessments of their recent decisions and records of their habits from the past three years.",
 			typewriter = {
@@ -762,13 +762,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "Newbie Operative",
 			dir = 1,
 			actor = 231211,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "W-wow, impressive...",
 			typewriter = {
@@ -777,13 +777,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "Assistant Staff",
 			dir = 1,
 			actor = 401231,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "If you want to work in the field of your dreams, then that's the kind of prep you need.",
 			typewriter = {
@@ -792,13 +792,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "Assistant Staff",
 			dir = 1,
 			actor = 401231,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Wait... We've had this exchange before, haven't we?",
 			typewriter = {
@@ -807,13 +807,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "Assistant Staff",
 			dir = 1,
 			actor = 401231,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "This time, you're in a position to make a difference. You should have some faith in yourself.",
 			typewriter = {
@@ -822,8 +822,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -834,13 +834,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "Assistant Staff",
 			dir = 1,
 			actor = 401231,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Anyway, I need to go brew coffee. We'll need the saviors of the world to have sharp minds.",
 			typewriter = {
@@ -849,13 +849,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "Assistant Staff",
 			dir = 1,
 			actor = 401231,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Good luck, Javelin. One day, I'll catch up with you.",
 			typewriter = {
@@ -864,8 +864,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -878,12 +878,12 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_guild_blue_n",
 			factiontag = "Staff Member",
 			dir = 1,
-			NextIcon = 1,
-			actor = 404070,
 			nameColor = "#A9F548FF",
+			bgName = "bg_guild_blue_n",
+			actor = 404070,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Even if we were to provide support to other cities, we should still prioritize coordinating supply logistics.",
 			typewriter = {
@@ -891,17 +891,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -914,9 +914,9 @@ return {
 			bgName = "bg_guild_blue_n",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I agree with that.",
 			typewriter = {
@@ -925,8 +925,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -942,9 +942,9 @@ return {
 			bgName = "bg_guild_blue_n",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "If City No. 7 is the only one with enough capacity to act, then inactivity isn't prudence – it's giving the enemy free rein to do as they please.",
 			typewriter = {
@@ -958,9 +958,9 @@ return {
 			bgName = "bg_guild_blue_n",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "It would be detrimental to our long-term plans!",
 			typewriter = {
@@ -974,9 +974,9 @@ return {
 			bgName = "bg_guild_blue_n",
 			factiontag = "Staff Member",
 			dir = 1,
-			NextIcon = 1,
-			actor = 404070,
 			nameColor = "#A9F548FF",
+			actor = 404070,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Hmm...",
 			typewriter = {
@@ -985,8 +985,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -997,13 +997,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_guild_blue_n",
 			factiontag = "Staff Member",
 			dir = 1,
 			actor = 102030,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Given the fact that we can't establish contact with the central Cities No. 1 and No. 2, perhaps we should restore our communication network beginning with the other peripheral cities?",
 			typewriter = {
@@ -1017,9 +1017,9 @@ return {
 			bgName = "bg_guild_blue_n",
 			factiontag = "Staff Member",
 			dir = 1,
-			NextIcon = 1,
-			actor = 602030,
 			nameColor = "#A9F548FF",
+			actor = 602030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "No... We must be realistic. I can only agree to support operations that are phased and limited in scope.",
 			typewriter = {
@@ -1033,9 +1033,9 @@ return {
 			bgName = "bg_guild_blue_n",
 			factiontag = "Newbie Operative",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "We can't miss the forest for the trees here. Confining the plan to isolated areas would...",
 			typewriter = {
@@ -1044,8 +1044,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1059,10 +1059,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I support Javelin's proposal.",
 			typewriter = {
 				speed = 0.05,
@@ -1073,10 +1073,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's not sit idly by and play at isolationism. Reconnecting routes between cities while we still can is the only viable path forward.",
 			typewriter = {
 				speed = 0.05,
@@ -1089,9 +1089,9 @@ return {
 			bgName = "bg_guild_blue_n",
 			factiontag = "lady",
 			dir = 1,
-			NextIcon = 1,
-			actor = 9600030,
 			nameColor = "#A9F548FF",
+			actor = 9600030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "City Hall has made its decision. Prepare to deploy a support operation. We must aid the other cities.",
 			typewriter = {
@@ -1100,8 +1100,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

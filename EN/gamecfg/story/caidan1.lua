@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "When I open my eyes, the first thing I see is an unfamiliar ceiling.",
 			bgm = "story-hospital-light",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "When I open my eyes, the first thing I see is an unfamiliar ceiling.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_308",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_308",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -67,13 +67,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			actorName = "？？",
 			dir = 1,
 			NextIcon = 1,
-			actorName = "？？",
+			hidePaintObj = true,
 			say = "Oh, Commander! Awake already?",
 			typewriter = {
 				speed = 0.05,
@@ -81,13 +81,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			actorName = "？？",
 			dir = 1,
 			NextIcon = 1,
-			actorName = "？？",
+			hidePaintObj = true,
 			say = "Would you like the adults' romantic awakening meal, or the kids' endless fun meal?",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Uh... I'll take the adult one?",
 			typewriter = {
 				speed = 0.05,
@@ -112,10 +112,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Actually, if it comes with a toy... I wouldn't mind the kids' meal.",
 			typewriter = {
 				speed = 0.05,

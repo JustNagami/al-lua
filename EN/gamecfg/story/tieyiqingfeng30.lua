@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			bgm = "theme-donghuang",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			bgm = "theme-donghuang",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -38,10 +38,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, the fleet is in position. I can see the Sirens' defenses from here.",
 			typewriter = {
 				speed = 0.05,
@@ -64,10 +64,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In position, ready and waiting to start firing at your command.",
 			typewriter = {
 				speed = 0.05,
@@ -78,10 +78,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ditto. We've arrived at our designated location, awaiting your order to open fire.",
 			typewriter = {
 				speed = 0.05,
@@ -89,29 +89,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -207,10 +207,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Bringing several different factions to the same battle... Very interesting. I'll be watching and learning from your commanding style.",
 			typewriter = {
 				speed = 0.05,
@@ -218,29 +218,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -251,10 +251,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 407030,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "This is Peter Strasser of Iron Blood.",
 			typewriter = {
 				speed = 0.05,
@@ -265,10 +265,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 407030,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "You called, Officer, and the Floating Fortress Fleet has answered. We will help you capture the Mariana Islands.",
 			typewriter = {
 				speed = 0.05,
@@ -279,10 +279,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hindenburg speaking. We're waiting, Contract Binder. Give us your orders.",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I expect this to be a rousing battle. As always.",
 			typewriter = {
 				speed = 0.05,
@@ -352,10 +352,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I am Forbin, Templar Knight of the Orthodoxy! I'm here to partake in your operation on Cardinal Richelieu's orders!",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, I was! I received a very brief transmission from the Cardinal. She said she's dealing with the illusions in Europa as we speak!",
 			typewriter = {
 				speed = 0.05,
@@ -401,29 +401,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -434,10 +434,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This is Nagato. My fleet is in position.",
 			typewriter = {
 				speed = 0.05,
@@ -490,10 +490,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Good call. She helps the place run, so it's best that she stays there until all the problems caused by the illusions have been sorted out.",
 			typewriter = {
 				speed = 0.05,
@@ -504,10 +504,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah, that's what she told me! Oh, and that she's sad she didn't get to meet the Commander, but there's always next time!",
 			typewriter = {
 				speed = 0.05,
@@ -533,10 +533,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hornet.",
 			typewriter = {
 				speed = 0.05,
@@ -547,10 +547,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Uh-oh! That's my cue to shut up! Sorry!",
 			typewriter = {
 				speed = 0.05,

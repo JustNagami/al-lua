@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_303",
-			say = "A lone person stands before a massive door within the exhibit.",
 			bgm = "story-egypt-mystic",
+			say = "A lone person stands before a massive door within the exhibit.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,28 +35,28 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "Scythe in hand, hair fluttering in the wind, Scylla exudes an aura of mystical elegance in an exotic outfit.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "As soon as she sees me, she slightly raises her head. There is a certain playfulness in her eyes.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -77,14 +77,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "She suddenly interrupts herself and her lips form a mysterious smile.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -109,10 +109,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "What is this? The... \"door of judgment\"?",
 			typewriter = {
 				speed = 0.05,
@@ -133,14 +133,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "Gently, she caresses her scythe before she continues.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -189,11 +189,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You know what? I'll take your judgment.",
 			typewriter = {
 				speed = 0.05,
@@ -235,11 +235,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "If I go through the door, what will I find on the other side?",
 			typewriter = {
 				speed = 0.05,
@@ -311,11 +311,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Alright, then. Let's hear your judgment.",
 			typewriter = {
 				speed = 0.05,
@@ -351,14 +351,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "As she finishes, she shuts her eyes and seems to try to read into my soul, twirling her scythe a few times in the meantime.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -393,14 +393,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "Her eyes open again, and she gives me a smile of mischief.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -411,10 +411,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Huh?",
 			typewriter = {
 				speed = 0.05,
@@ -450,14 +450,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "Her expression softens again.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -524,10 +524,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I get to decide?",
 			typewriter = {
 				speed = 0.05,
@@ -549,14 +549,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "With a graceful bow, she draws a golden arc in the air with her scythe.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -591,14 +591,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "All of a sudden, her voice becomes gentle.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -618,14 +618,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "Taking a step aside, she gestures toward the door as if to say, \"If you would, please.\"",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

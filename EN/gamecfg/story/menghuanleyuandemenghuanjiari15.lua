@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_117",
+			bgm = "story-fantasyland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Leaving the water park, I return to the break area.",
-			bgm = "story-fantasyland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "There, I find the impeccable and fashionable head maid, Belfast, who has been waiting for me.",
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "She gracefully brushes her hair up, then brings out the cold drink.",
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "But then, in an uncharacteristic fashion for the maid prepared for anything, a bothered look forms on her face.",
@@ -195,11 +195,11 @@ return {
 			}
 		},
 		{
-			actor = 202127,
 			side = 2,
 			bgName = "star_level_bg_117",
 			spine = true,
 			dir = 1,
+			actor = 202127,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yes. Master, would you mind standing back a bit?",
@@ -209,8 +209,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "As she asks, I take a few steps back.",
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "She strikes some sort of ready pose, then with a lightning-quick maneuver...",
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "POP! FSSHHH!",
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "The bottlecap flies off, and a sweet aroma fills the air.",
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "A splash of liquid hits her dazzlingly fair skin, leaving a faint red trace on it.",
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "I walk back up and accept the bottle from her. That's when I notice that she's faintly blushing.",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "The sunlight coming in from the glass ceiling shines on her, highlighting every little bead of sweat on her skin.",
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "Not giving her the chance to be humble, I take a glass, fill it, and offer it to her.",
@@ -436,8 +436,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "She takes the glass. I extend mine to offer her a toast, and she reciprocates.",
@@ -477,8 +477,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "The well-spoken Belfast suddenly trails off before looking at me with a slightly cheeky smile.",

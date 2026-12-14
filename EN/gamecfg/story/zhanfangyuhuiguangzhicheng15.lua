@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 0,
 			side = 2,
+			blackBg = true,
+			bgm = "story-startravel",
+			actor = 0,
 			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "I'm here again...",
-			blackBg = true,
-			bgm = "story-startravel",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "I grabbed Miss D's hand and was sent back to the void again.",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "It stretches on endlessly in all directions. Time and orientation mean nothing here.",
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "Unlike last time, however, my consciousness isn't being wrestled from me. It's like I'm in a protective bubble, augmenting my perception of my surroundings rather than weakening it.",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "This raised awareness lets me detect something amongst the nothingness.",
@@ -84,13 +84,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			side = 2,
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "Embracing death, one after the next... Is this what you chose?",
 			painting = {
@@ -106,11 +106,11 @@ return {
 			expression = 1,
 			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Then \"I\" made the correct choice.",
 			painting = {
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "A woman's voice devoid of emotion. Close, yet distant, coming closer, yet getting further away.",
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "Someone is speaking to me through the darkness.",
@@ -148,11 +148,11 @@ return {
 			expression = 3,
 			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Life comes from nothing, and to nothing death brings it back.",
 			painting = {
@@ -168,11 +168,11 @@ return {
 			expression = 4,
 			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Oblivion is the answer to all.",
 			painting = {
@@ -188,11 +188,11 @@ return {
 			expression = 1,
 			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "You would be wise to accept your demise.",
 			painting = {
@@ -205,13 +205,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			side = 2,
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "It's better than fighting in vain somewhere between the beginning and the end.",
 			painting = {
@@ -263,11 +263,11 @@ return {
 			expression = 3,
 			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			nameColor = "#C3ABFF",
 			dir = 1,
 			blackBg = true,
 			actor = 900430,
-			nameColor = "#C3ABFF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Really?",
 			painting = {
@@ -283,11 +283,11 @@ return {
 			expression = 10,
 			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			nameColor = "#C3ABFF",
 			dir = 1,
 			blackBg = true,
 			actor = 900430,
-			nameColor = "#C3ABFF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Then what if death didn't mean returning to nothingness?",
 			painting = {
@@ -315,11 +315,11 @@ return {
 			expression = 4,
 			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "What...?",
 			painting = {
@@ -335,11 +335,11 @@ return {
 			expression = 1,
 			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "You can hear \"my\" voice?",
 			painting = {
@@ -355,11 +355,11 @@ return {
 			expression = 4,
 			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Who are you?",
 			painting = {
@@ -390,17 +390,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -408,8 +408,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -421,11 +421,11 @@ return {
 			expression = 4,
 			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "\"Assistant\"?",
 			painting = {
@@ -440,11 +440,11 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			actor = 900430,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "You heard me! Assistant, why are you here AGAIN? I'm telling you, you WILL get torn apart!",
 			painting = {
 				alpha = 0.3,
@@ -456,8 +456,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -466,8 +466,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "Miss D points to where I am. This finally alerts the other person to my presence.",
@@ -480,11 +480,11 @@ return {
 			expression = 4,
 			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Someone else... is here?",
 			painting = {
@@ -514,11 +514,11 @@ return {
 			expression = 3,
 			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "......",
 			painting = {
@@ -534,11 +534,11 @@ return {
 			expression = 1,
 			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Who are you people? Why have you come here?",
 			painting = {
@@ -565,11 +565,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 900430,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Shut up, you! There's no time to talk!",
 			painting = {
 				alpha = 0.3,
@@ -581,8 +581,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -593,11 +593,11 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 900430,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Don't make me repeat how dangerous this place is! Come along!",
 			painting = {
 				alpha = 0.3,
@@ -609,8 +609,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -621,11 +621,11 @@ return {
 		{
 			expression = 10,
 			side = 2,
-			actor = 900430,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "And you, whoever you are! You coming with us?",
 			painting = {
 				alpha = 0.3,
@@ -637,13 +637,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			side = 2,
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "\"Me\"?",
 			painting = {
@@ -659,11 +659,11 @@ return {
 			expression = 2,
 			side = 2,
 			actorShadow = true,
-			actorName = "???",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "No, \"I'm\" afraid \"I'm\" staying here.",
 			painting = {
@@ -678,11 +678,11 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			actor = 900430,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "What do you mean, \"no\"? Do you LIKE being in this dark, dreary place? Suit yourself, weirdo!",
 			painting = {
 				alpha = 0.3,
@@ -696,11 +696,11 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 900430,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Assistant, we're going back to the Martyrium! Hang on tight and don't get lost a third time!",
 			painting = {
 				alpha = 0.3,
@@ -712,8 +712,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

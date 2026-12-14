@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK2102",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK2102",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 79902,
-			say = "I'll take good care of this gift.",
 			voice = "event:/dorm/drom3d_nakhimov_freegift_voice2/drom3d_nakhimov_freegift_voice2",
+			actorName = 79902,
+			nameColor = "#FFFFFF",
+			say = "I'll take good care of this gift.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

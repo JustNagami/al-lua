@@ -1,14 +1,14 @@
 return {
-	id = 201135,
-	name = "2024天城航母活动 剧情战 长门meta弹幕",
 	cd = 0,
+	name = "2024天城航母活动 剧情战 长门meta弹幕",
 	painting = 1,
+	id = 201135,
 	effect_list = {
 		{
-			type = "BattleSkillFire",
-			casterAniEffect = "",
-			target_choise = "TargetNil",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillFire",
+			target_choise = "TargetNil",
 			arg_list = {
 				weapon_id = 3206003
 			}

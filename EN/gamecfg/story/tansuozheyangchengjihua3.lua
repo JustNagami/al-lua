@@ -8,9 +8,9 @@ return {
 	},
 	scripts = {
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			bgm = "qe-ova-13",
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_explorer_room1",
 			say = "Today is Lora's first day at school. I knock on her room door, but she doesn't answer for a while, so I let myself in.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "The morning sunlight creeps through the closed curtains, enveloping the quiet room with a faintly golden veil. The bed has been neatly done, yet Lora is nowhere to be seen.",
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "Confused, I shift my gaze over to the window, and then below the desk – that's where I spot the hem of a school skirt peeking out.",
@@ -86,10 +86,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3001,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Can't see me... Can't see me...",
 			typewriter = {
@@ -114,10 +114,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3001,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Ah... Oh no... {tb} found me!",
 			typewriter = {
@@ -129,10 +129,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3001,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Umm, I... I wasn't hiding on purpose...",
 			typewriter = {
@@ -144,10 +144,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3001,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "I made my bed, then put on my uniform... but then I realized I won't get to see you for the whole day, a-and I just...",
 			typewriter = {
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "I crouch down before her and extend my hand. She lifts one hand from the fetal position she's in, and then takes my hand and rises to her feet.",
@@ -193,14 +193,14 @@ return {
 			}
 		},
 		{
-			actor = 3001,
 			nameColor = "#A9F548FF",
-			bgName = "bg_project_explorer_room1",
-			hidePaintObj = true,
-			actorName = "Lora",
 			side = 2,
-			say = "Yeah...",
+			bgName = "bg_project_explorer_room1",
 			tbActor = true,
+			actor = 3001,
+			actorName = "Lora",
+			hidePaintObj = true,
+			say = "Yeah...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -223,10 +223,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3001,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Okay... I trust you, {tb}!",
 			typewriter = {
@@ -251,10 +251,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3001,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Alrighty.",
 			typewriter = {
@@ -263,8 +263,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg38",
 			mode = 1,
+			bgName = "bg_project_explorer_cg38",
 			sequence = {
 				{
 					"",
@@ -272,17 +272,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg38",
 			hidePaintObj = true,
 			say = "Lora sits down at the entrance and starts diligently tying her shoelaces. Although she is a bit slow, her expression shows that she's concentrating.",
@@ -301,8 +301,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg38",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -313,8 +313,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg38",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -325,8 +325,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg38",
 			hidePaintObj = true,
 			say = "Once she finishes, she looks up at me, her small hands clenched into fists on her knees.",
@@ -336,8 +336,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg38",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -361,27 +361,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_explorer_room1",
 			say = "I open the door, and a gust of wind and the light of the sun rush in.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -389,8 +389,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "Lora reaches out and takes hold of my fingers. She's squeezing them firmly, as if afraid, but there's no hesitation in her steps.",

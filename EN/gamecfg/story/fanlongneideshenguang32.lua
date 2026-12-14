@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "Inside NA Ocean Central Singularity",
@@ -25,12 +25,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
-			say = "The next thing I knew, I'd returned to the very moment when I was going to open the door to Marco Polo's cabin.",
 			bgm = "battle-eagleunion",
+			say = "The next thing I knew, I'd returned to the very moment when I was going to open the door to Marco Polo's cabin.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "The second hand on my pocket watch has only advanced a handful of ticks.",
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Just a short distance away, Miss Hat – Marco Polo – is still in a deep sleep.",
@@ -114,11 +114,11 @@ return {
 			portrait = "tongxunqi",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			actorName = "Communicator",
 			nameColor = "#A9F548FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			actorName = "Communicator",
+			hidePaintObj = true,
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -128,10 +128,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9701060,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Commander, have you finished logging that entry?",
 			typewriter = {
 				speed = 0.05,
@@ -196,10 +196,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9701060,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "Will do.",
 			typewriter = {
 				speed = 0.05,

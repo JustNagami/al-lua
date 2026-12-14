@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DGIFTAVG14041",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTAVG14041",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			actorName = 49905,
-			side = 2,
 			wait = 1,
-			hidePaintObj = true,
-			nameColor = "#FFFFFF",
-			say = "Join me for a while, {dorm3d}.",
+			side = 2,
+			actorName = 49905,
 			voice = "event:/dorm/drom3d_aegir_gift_timeline01_voice1/drom3d_aegir_gift_timeline01_voice1",
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
+			say = "Join me for a while, {dorm3d}.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -53,28 +53,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 49905,
+			side = 2,
 			wait = 1,
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFFFFF",
-			say = "I have the perfect drink to grace this lovely new glass.",
 			voice = "event:/dorm/drom3d_aegir_gift_timeline01_voice2/drom3d_aegir_gift_timeline01_voice2",
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
+			say = "I have the perfect drink to grace this lovely new glass.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			actorName = 49905,
+			side = 2,
 			wait = 1,
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFFFFF",
-			say = "Today, I'll share this sublime flavor with you.",
 			voice = "event:/dorm/drom3d_aegir_gift_timeline01_voice3/drom3d_aegir_gift_timeline01_voice3",
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
+			say = "Today, I'll share this sublime flavor with you.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -87,14 +87,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 49905,
+			side = 2,
 			wait = 1,
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFFFFF",
-			say = "That's right. Heehee, you'd better savor it.",
 			voice = "event:/dorm/drom3d_aegir_gift_timeline01_voice4/drom3d_aegir_gift_timeline01_voice4",
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
+			say = "That's right. Heehee, you'd better savor it.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

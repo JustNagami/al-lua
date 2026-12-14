@@ -15,8 +15,8 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 1019111,
 				minWeaponNumber = 1,
+				skill_id = 1019111,
 				check_weapon = true,
 				label = {
 					"CA",
@@ -31,9 +31,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 1019112,
 				time = 15,
-				target = "TargetSelf",
-				skill_id = 1019112
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -50,12 +50,12 @@ return {
 	desc_get = "",
 	name = "高爆穿甲弹+",
 	init_effect = "",
+	id = 1019110,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1019110,
+	color = "red",
 	icon = 19110,
 	last_effect = ""
 }

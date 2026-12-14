@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_178",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The spirits' curse, Bristol contradiction, high prices, and growing frequency of sandstorms.",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "Several different key phrases are involved in this mystery. But just when a vague idea comes to mind, something new comes to throw me into disarray again.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "While we wait for U-556 to come with her delivery, I tell Bell that I'm going for a walk and exit the tavern.",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "During said walk, I find a flyer regarding the curse bounty. I take it off the wall and try to glean some valuable information from it.",
@@ -123,9 +123,9 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "Panicking Girl",
 			dir = 1,
-			actorName = "???",
-			actor = 901042,
 			nameColor = "#A9F548FF",
+			actor = 901042,
+			actorName = "???",
 			hidePaintObj = true,
 			say = "W-watch out! Get out of the waaay!",
 			typewriter = {
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "A girl's panicked voice interrupts my train of thought.",
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "I realize that I've wandered close to a pasture. The cows around me quietly munch on hay, save for...",
@@ -161,9 +161,9 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "Panicking Girl",
 			dir = 1,
-			actorName = "???",
-			actor = 901042,
 			nameColor = "#A9F548FF",
+			actor = 901042,
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Waaaah... P-please help meee...",
 			typewriter = {
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "The girl, riding one cow, desperately tries to keep her balance.",
@@ -193,12 +193,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_178",
 			factiontag = "Commander",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "...!",
 			typewriter = {
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -251,8 +251,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "With her crisis resolved, Kersaint alights and thanks me.",
@@ -361,27 +361,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_178",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_178",
 			say = "Kersaint shows me to a nearby cowshed.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -553,8 +553,8 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "Bounty Hunter",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Indiana",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Commander, why are you here?",
 			typewriter = {
@@ -563,8 +563,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "I hear a familiar voice behind me.",
@@ -587,11 +587,11 @@ return {
 			}
 		},
 		{
-			actor = 105151,
 			side = 2,
 			bgName = "star_level_bg_178",
 			factiontag = "Bounty Hunter",
 			dir = 1,
+			actor = 105151,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I was wondering why Pittsburgh suddenly asked me to look for you... So Fargo's been keeping you, huh?",
@@ -616,8 +616,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "Fargo's voice is emotionless again. Apparently, her \"super friendly\" mode has been disengaged.",
@@ -670,27 +670,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_178",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_178",
 			say = "When we return to the tavern, Hornet quickly starts a lively conversation with Indiana and Pittsburgh.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -711,13 +711,13 @@ return {
 			}
 		},
 		{
-			actorName = "Hornet",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_178",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
 			actor = 107120,
-			nameColor = "#A9F548FF",
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "We still are, yep!",
 			typewriter = {
@@ -741,11 +741,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_178",
 			factiontag = "Mysterious Woman",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That's right~ Things are a lot more relaxed now than when you left.",
@@ -755,8 +755,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "While everyone chats, I hear the sound of approaching hooves.",
@@ -780,8 +780,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "While the townspeople unload the goods, I jump on the opportunity to approach her.",
@@ -985,8 +985,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "She's just given me an important piece of information without realizing – and it puts an idea in my head.",

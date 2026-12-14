@@ -16,15 +16,15 @@ local var_0_1 = {
 }
 
 var_0_0.CVBattleKey = {
-	skill = "skill",
+	hp = "hp",
 	link2 = "link2",
-	lose = "lose",
+	link4 = "link4",
 	link5 = "link5",
 	link3 = "link3",
 	link6 = "link6",
-	hp = "hp",
+	skill = "skill",
 	link1 = "link1",
-	link4 = "link4",
+	lose = "lose",
 	warcry = "warcry",
 	mvp = "mvp"
 }

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_177",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Ancient Castle - Hall",
+			bgName = "star_level_bg_177",
 			bgm = "story-ghostnight-fascinsting",
+			say = "Ancient Castle - Hall",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "As we pass through the final stretch of woods, the silhouette of the castle emerges from the haze of night.",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "The inside is surprisingly spacious. Mecklenburg guides me confidently through until we arrive at a hall with a towering dome above.",
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "There's a fissure in the decrepit dome above, allowing starlight to filter into the hall like a skylight.",
@@ -98,10 +98,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We aren't just looking.",
 			typewriter = {
 				speed = 0.05,
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "She takes my hand and guides me into the center of the hall, where she positions herself back-to-back with me.",
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Then, she points a finger up at the night sky.",
@@ -173,10 +173,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Look next to it now, at the one bathed in blue... That is the Imperator's Eternal Night, your destined star.",
 			typewriter = {
 				speed = 0.05,
@@ -200,10 +200,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now, my fated Imperator, join me in connecting the tracks of the two stars!",
 			typewriter = {
 				speed = 0.05,
@@ -211,8 +211,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Mecklenburg chants some kind of incantation. After a moment, the two planets almost look like they're slowly approaching each other.",
@@ -225,10 +225,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Behold! The trajectories of the Luminary and Eternal Night have become one in this moment!",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Never has the Rite of Celestial Alignment been completed on this planet – until now!",
 			typewriter = {
 				speed = 0.05,
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "She turns to me and takes my hands.",
@@ -264,10 +264,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "From this moment forth, our destinies will be just as the stars: forever intertwined, to share a single course throughout the boundless night!",
 			typewriter = {
 				speed = 0.05,
@@ -275,8 +275,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Her mismatched eyes gaze into mine expectantly, passion burning within them.",
@@ -289,10 +289,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do you feel it, Imperator?",
 			typewriter = {
 				speed = 0.05,
@@ -303,10 +303,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The quaking melody of destiny, resonating throughout all the heavens?",
 			typewriter = {
 				speed = 0.05,
@@ -327,10 +327,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... The colors of the stars are blue and red. Just like your eyes, Mecklenburg.",
 			typewriter = {
 				speed = 0.05,
@@ -353,8 +353,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -383,10 +383,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You know... I can feel an invisible connection between us. It's a strange feeling.",
 			typewriter = {
 				speed = 0.05,
@@ -409,8 +409,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -452,10 +452,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A mark on your heart...",
 			typewriter = {
 				speed = 0.05,
@@ -505,10 +505,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My witchy powers have guided me to this truth!",
 			typewriter = {
 				speed = 0.05,
@@ -529,8 +529,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Instead of correcting her about Mars and Venus, I decide to just play along.",
@@ -582,10 +582,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Imperator, stay close to your destined witch!",
 			typewriter = {
 				speed = 0.05,

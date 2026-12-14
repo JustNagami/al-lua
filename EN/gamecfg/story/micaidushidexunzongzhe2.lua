@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_2",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -64,9 +64,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "bg_story_task",
 			factiontag = "Police Academy Instructor",
 			dir = 1,
+			bgName = "bg_story_task",
 			bgm = "story-spycity-fashion",
 			actor = 399040,
 			nameColor = "#A9F548FF",
@@ -77,17 +77,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -124,11 +124,11 @@ return {
 			}
 		},
 		{
-			actor = 399040,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Police Academy Instructor",
 			dir = 1,
+			actor = 399040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I heard from the Commissioner that my former student was back. Heehee. Did you not want to see me?",
@@ -166,11 +166,11 @@ return {
 			}
 		},
 		{
-			actor = 399040,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Police Academy Instructor",
 			dir = 1,
+			actor = 399040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heehee. As am I.",
@@ -239,9 +239,9 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
+			actorName = "Film Narration",
 			bgName = "star_level_bg_310",
 			factiontag = "Film Narration",
-			actorName = "Film Narration",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Six pairs of eyes turn to look at you the moment you set foot inside.",
@@ -250,17 +250,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -338,11 +338,11 @@ return {
 			}
 		},
 		{
-			actor = 408100,
 			side = 2,
 			bgName = "star_level_bg_310",
 			factiontag = "Police Sergeant, TC",
 			dir = 1,
+			actor = 408100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Seeeriously? Ya called us all here just for that?",
@@ -382,11 +382,11 @@ return {
 			}
 		},
 		{
-			actor = 401130,
 			side = 2,
 			bgName = "star_level_bg_310",
 			factiontag = "Assistant Officer, CID1",
 			dir = 1,
+			actor = 401130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You know, the people over at Section One's HR department should have detailed records on us. Why don't you start your investigation with them?",
@@ -424,11 +424,11 @@ return {
 			}
 		},
 		{
-			actor = 299010,
 			side = 2,
 			bgName = "star_level_bg_310",
 			factiontag = "Officer, CID1",
 			dir = 1,
+			actor = 299010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "If I'm not mistaken, I believe they're in the adjacent building.",
@@ -515,11 +515,11 @@ return {
 			}
 		},
 		{
-			actor = 408140,
 			side = 2,
 			bgName = "star_level_bg_310",
 			factiontag = "Assistant Officer, S0",
 			dir = 1,
+			actor = 408140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Might be able to recover something if we get to it before the flames do. Ugh. Sounds like effort.",
@@ -572,11 +572,11 @@ return {
 			}
 		},
 		{
-			actor = 299010,
 			side = 2,
 			bgName = "star_level_bg_310",
 			factiontag = "Officer, CID1",
 			dir = 1,
+			actor = 299010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Kindly hold on a moment, Advisor! I'll round up Division One and we'll come with you!",
@@ -588,11 +588,11 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "bg_spycity_2",
 			factiontag = "Director",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Akashi",
+			nameColor = "#A9F548FF",
+			bgName = "bg_spycity_2",
 			hidePaintObj = true,
 			say = "Aaand cut, nya!",
 			typewriter = {
@@ -600,17 +600,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

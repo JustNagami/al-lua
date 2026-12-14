@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
-			say = "A few days later, Chien Wu hands me the completed photo collection.",
 			bgm = "theme-richang-fashion",
+			say = "A few days later, Chien Wu hands me the completed photo collection.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			say = "The coated paper beautifully displays everybody's pictures.",
 			typewriter = {
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			say = "As I flip through the pages, an answer forms in my mind.",
 			typewriter = {
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			say = "Outside the window, the setting sun casts a veil of gold across the port.",
 			typewriter = {
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			say = "Thus ends my photographic journey for now, but Chien Wu's exploration of fashion design has only just begun.",
 			typewriter = {
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			say = "Meanwhile, in Akashi's warehouse...",
 			typewriter = {
@@ -160,17 +160,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -181,8 +181,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			actor = 312010,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
 			say = "This can't be... I can't believe this is happening, nya!",
 			typewriter = {
@@ -199,8 +199,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			actor = 312010,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
 			say = "Why aren't they selling at all, nya?!",
 			typewriter = {
@@ -209,8 +209,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -235,8 +235,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			actor = 312010,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
 			say = "And the Commander even photographed them, nya!",
 			typewriter = {
@@ -266,8 +266,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			actor = 312010,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
 			say = "Could it be... that the demand just isn't there, nya?",
 			typewriter = {

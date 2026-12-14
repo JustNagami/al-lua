@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "As the vessel sailed deeper into the fog, visibility rapidly worsened.",
+			bgName = "star_level_bg_504",
 			bgm = "theme-fogsea",
+			say = "As the vessel sailed deeper into the fog, visibility rapidly worsened.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Silhouettes reminiscent of ghost ships drifted all around, sometimes approaching, sometimes drifting away.",
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "We'd braced ourselves for an ambush, but in the end, there was none. Not that it made things any less eerie, of course.",
@@ -50,10 +50,10 @@ return {
 			portrait = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "???",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "???",
+			hidePaintObj = true,
 			say = "Heeelp!",
 			typewriter = {
 				speed = 0.05,
@@ -64,10 +64,10 @@ return {
 			portrait = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "???",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "???",
+			hidePaintObj = true,
 			say = "Somebody, help meee!",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			portrait = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "???",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "???",
+			hidePaintObj = true,
 			say = "Is anybody theeeere?! Help meee!",
 			typewriter = {
 				speed = 0.05,
@@ -137,10 +137,10 @@ return {
 			portrait = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "???",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "???",
+			hidePaintObj = true,
 			say = "I'm scaaared!",
 			typewriter = {
 				speed = 0.05,
@@ -220,28 +220,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "theme-crownpolis",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After a short commotion...",
-			bgm = "theme-crownpolis",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -264,11 +264,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Were you about to say you're from Crownpolis?",
@@ -313,11 +313,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Crownpolis",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "W-well, I don't think I would go that far...",
@@ -327,11 +327,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Tch, just my luck. You don't look the sort, anyway.",
@@ -429,11 +429,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Crownpolis",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Oh! Never mind that! Now that I'm thinking about it, there is a clue I can share!",
@@ -443,11 +443,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Crownpolis",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Before I left the palace, I saw a diplomatic delegation from Stellapolis.",
@@ -487,11 +487,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A warning from Stellapolis, eh? First I've heard of it.",
@@ -516,12 +516,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -567,8 +567,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "In the middle of our conversation, the fog to our starboard side is suddenly wrenched open.",
@@ -581,10 +581,10 @@ return {
 			portrait = 9600180,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "Járnbarðinn",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Járnbarðinn",
+			hidePaintObj = true,
 			say = "Riyala Bey. You're coming with me.",
 			typewriter = {
 				speed = 0.05,
@@ -595,10 +595,10 @@ return {
 			portrait = 9600180,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "Járnbarðinn",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Járnbarðinn",
+			hidePaintObj = true,
 			say = "The situation is critical.",
 			typewriter = {
 				speed = 0.05,
@@ -606,8 +606,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "A girl wielding a massive scythe cuts through the fog as she beelines toward The Great Royal Fortune.",
@@ -636,9 +636,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_504",
 			portrait = "zhihuiguan",
-			actorName = "Commander & Royal Fortune",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "Commander & Royal Fortune",
 			hidePaintObj = true,
 			say = "- Is she here for you? - Another person without a vessel?",
 			typewriter = {
@@ -680,9 +680,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_504",
 			portrait = "zhihuiguan",
-			actorName = "Commander & Royal Fortune",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "Commander & Royal Fortune",
 			hidePaintObj = true,
 			say = "- Is that all you care about? - It's weird not to have a vessel when you go out, alright?",
 			typewriter = {
@@ -705,11 +705,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Aye-aye.",
@@ -719,28 +719,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "story-temepest-1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After another short commotion...",
-			bgm = "story-temepest-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -748,11 +748,11 @@ return {
 			}
 		},
 		{
-			actor = 9600180,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Nebula Guardian",
 			dir = 1,
+			actor = 9600180,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Captain and Commander of the Tempesta, thank you for your assistance.",
@@ -837,8 +837,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "With that, Járnbarðinn attempts to leave with the struggling Riyala Bey in tow.",
@@ -878,11 +878,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "No, no, I didn't mean it like that! You don't have supplies, a vessel, or even a route home... You can't leave like that, can ya?",
@@ -895,11 +895,11 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "star_level_bg_504",
-			actor = 9600210,
-			dir = 1,
-			actorName = "Riyala Bey & Járnbarðinn",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 9600210,
+			actorName = "Riyala Bey & Járnbarðinn",
 			hidePaintObj = true,
 			say = "……\n…………",
 			typewriter = {
@@ -970,8 +970,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "With a devious smile, she suggests a price to our two prospective passengers.",
@@ -981,11 +981,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Crownpolis",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Umm... Is this like a ticket price?",
@@ -995,11 +995,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Right! It covers meals, accommodations, and all until our adventure is over!",
@@ -1039,11 +1039,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Crownpolis",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yes?",
@@ -1173,11 +1173,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Crownpolis",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yes, that's okay with me!",
@@ -1262,11 +1262,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Nobody can beat the Commander and me!",
@@ -1276,11 +1276,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hahahahah! Hold on tight, everyone! We're charging straight into that sea of fog!",

@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024阿尔萨斯活动 直接遥控下潜",
 	time = 0.5,
-	color = "yellow",
+	name = "2024阿尔萨斯活动 直接遥控下潜",
+	init_effect = "",
+	id = 200934,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 200934,
+	color = "yellow",
 	icon = 200934,
 	last_effect = "",
 	effect_list = {

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Emotional Overload\n\n<size=45>3 Alsace, Are You Cool After All?</size>",
@@ -14,29 +14,29 @@ return {
 			}
 		},
 		{
-			fontsize = 39,
-			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "Here I am, picking up the documents that got scattered all throughout my office. How did that happen, you ask? Alsace overheated.",
+			side = 2,
 			bgm = "story-richang-8",
+			fontsize = 39,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Here I am, picking up the documents that got scattered all throughout my office. How did that happen, you ask? Alsace overheated.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -44,12 +44,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "Speaking of which, it seems the overheating was quite shocking to her – she's sitting on her chair, cradling her legs like a child who's been naughty.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -76,8 +76,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "It's no big deal. Honestly.",
 			fontsize = 39,
+			say = "It's no big deal. Honestly.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -134,8 +134,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "(Not going to ask for particulars – I can guess...)",
 			fontsize = 39,
+			say = "(Not going to ask for particulars – I can guess...)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -162,8 +162,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "I understand. Your emotion module is unstable. I assume this is a fairly recent thing.",
 			fontsize = 39,
+			say = "I understand. Your emotion module is unstable. I assume this is a fairly recent thing.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -175,8 +175,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "Regardless, I don't have any problems with it. In fact, I think it's one of your strong points.",
 			fontsize = 39,
+			say = "Regardless, I don't have any problems with it. In fact, I think it's one of your strong points.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -203,8 +203,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "Really. Think of it this way – if you easily lose control of your emotions, that means you're sensitive to your surroundings.",
 			fontsize = 39,
+			say = "Really. Think of it this way – if you easily lose control of your emotions, that means you're sensitive to your surroundings.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -216,8 +216,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "I think that's a side-effect of you becoming better attuned to the battlefield.",
 			fontsize = 39,
+			say = "I think that's a side-effect of you becoming better attuned to the battlefield.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -244,8 +244,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
+			fontsize = 39,
 			say = "I know you still think it's an issue. I'll help you come up with a solution.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -257,8 +257,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
+			fontsize = 39,
 			say = "(That emotion module is the main culprit. That being the case, I just need to teach her how to control it.)",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -270,8 +270,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "(The question is – how?)",
 			fontsize = 39,
+			say = "(The question is – how?)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -298,8 +298,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
+			fontsize = 39,
 			say = "Absolutely. So, learning to control your emotion module is synonymous with learning to control your emotions, period.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -311,8 +311,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
+			fontsize = 39,
 			say = "And, controlling your emotions is a matter of mindset. With the right mindset, you should be able to keep yourself in check.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -324,8 +324,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "Take earlier this morning, for example. You were pretty cool and detached then. What if you adopted THAT state of mind?",
 			fontsize = 39,
+			say = "Take earlier this morning, for example. You were pretty cool and detached then. What if you adopted THAT state of mind?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -352,20 +352,20 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "Exactly. Give it a try.",
 			fontsize = 39,
+			say = "Exactly. Give it a try.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "She takes a deep breath, rises to her feet, then walks up to me.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -402,38 +402,38 @@ return {
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			fontsize = 39,
+			actor = 805030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Complete. One may now function as your most r-reliable secretary.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "Her tone of voice and expression alike harbor that spotless composure she had earlier...",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "However, I can see a tremble running through her, like she's fighting for her life to hold something back.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -451,8 +451,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "Hold steady! I believe in you!",
 			fontsize = 39,
+			say = "Hold steady! I believe in you!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

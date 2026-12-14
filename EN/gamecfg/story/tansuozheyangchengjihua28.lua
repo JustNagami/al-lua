@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_570",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Today is the day of Lora's graduation ceremony.",
+			bgName = "star_level_bg_570",
 			bgm = "qe-ova-2",
+			say = "Today is the day of Lora's graduation ceremony.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "I wake up at the break of dawn and realize that the suit I'm going to wear today is on my bedside table.",
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "After changing into it, I head out into the living room to get ready...",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg31",
 			mode = 1,
+			bgName = "bg_project_explorer_cg31",
 			sequence = {
 				{
 					"",
@@ -60,17 +60,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -78,8 +78,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg31",
 			hidePaintObj = true,
 			say = "There, I find her standing on the balcony and folding the clothes I'd left out to dry overnight.",
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg31",
 			hidePaintObj = true,
 			say = "I watch her brush off the dust and fold the collars neatly. This is one of the chores she's learned over the past few years.",
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Lora",
+			side = 2,
 			bgName = "bg_project_explorer_cg31",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -125,30 +125,30 @@ return {
 			}
 		},
 		{
-			actor = 3102,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_570",
-			hidePaintObj = true,
-			actorName = "Lora",
 			side = 2,
-			say = "Today is a special day for me, that's true...",
+			bgName = "star_level_bg_570",
 			tbActor = true,
+			actor = 3102,
+			actorName = "Lora",
+			hidePaintObj = true,
+			say = "Today is a special day for me, that's true...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -159,10 +159,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_570",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3102,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Not just because you'll be there. More than that...",
 			typewriter = {
@@ -174,10 +174,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_570",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3102,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "It's because, today, I'm changing from someone in your care to someone who walks alongside you...",
 			typewriter = {
@@ -186,14 +186,14 @@ return {
 			}
 		},
 		{
-			actor = 3102,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_570",
-			hidePaintObj = true,
-			actorName = "Lora",
 			side = 2,
-			say = "Until today, I always hid behind you. Even when I first went to school, I didn't have the courage to face it alone.",
+			bgName = "star_level_bg_570",
 			tbActor = true,
+			actor = 3102,
+			actorName = "Lora",
+			hidePaintObj = true,
+			say = "Until today, I always hid behind you. Even when I first went to school, I didn't have the courage to face it alone.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -203,10 +203,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_570",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3102,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "You taught me everything I know – how to tie my shoelaces, how to put my feelings into a diary, how to pick clothes that match...",
 			typewriter = {
@@ -218,10 +218,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_570",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3102,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "And how to muster up my courage to truly become a member of society.",
 			typewriter = {
@@ -230,14 +230,14 @@ return {
 			}
 		},
 		{
-			actor = 3102,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_570",
-			hidePaintObj = true,
-			actorName = "Lora",
 			side = 2,
-			say = "So today...",
+			bgName = "star_level_bg_570",
 			tbActor = true,
+			actor = 3102,
+			actorName = "Lora",
+			hidePaintObj = true,
+			say = "So today...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -247,10 +247,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_570",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3102,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "I want to leave this house hand-in-hand with you.",
 			typewriter = {
@@ -262,10 +262,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_570",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3102,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Not with you seeing me off as my guardian, not joining you as your dependent...",
 			typewriter = {
@@ -277,10 +277,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_570",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3102,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "But as the two of us, walking together toward my graduation ceremony... and toward the next season of our lives.",
 			typewriter = {
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "I nod along with her words, and she smiles back. Her eyes gleam like stars in the night sky.",
@@ -303,10 +303,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_570",
-			actorName = "Lora",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3102,
-			nameColor = "#A9F548FF",
+			actorName = "Lora",
 			hidePaintObj = true,
 			say = "Well... Shall we?",
 			typewriter = {

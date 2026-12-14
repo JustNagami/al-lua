@@ -1,8 +1,8 @@
 return {
 	hideRecord = true,
 	mode = 2,
-	id = "DORM3DGIFTFEEDBACK5",
 	alpha = 0,
+	id = "DORM3DGIFTFEEDBACK5",
 	hideSkip = true,
 	hideAuto = true,
 	scripts = {

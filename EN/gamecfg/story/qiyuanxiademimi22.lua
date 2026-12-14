@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_304",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We follow the passage to its endpoint, where an intense sleepiness suddenly comes over us.",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,10 +39,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*yawn*... So tired. My gut is telling me to go to sleep right now.",
 			typewriter = {
 				speed = 0.05,
@@ -53,10 +53,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Same... I feel so sleepy all of a sudden.",
 			typewriter = {
 				speed = 0.05,
@@ -64,12 +64,12 @@ return {
 			}
 		},
 		{
-			actor = 403041,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403041,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmph. I suppose I can lower myself to... take a short nap with you.",
 			typewriter = {
 				speed = 0.05,
@@ -105,10 +105,10 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_304",
-			actorName = "Codex Magicus",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
-			nameColor = "#A9F548FF",
+			actorName = "Codex Magicus",
 			hidePaintObj = true,
 			say = "Attention: You should remain awake and keep watch.",
 			typewriter = {
@@ -130,27 +130,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_304",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_304",
 			say = "It's been 10 minutes.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -158,27 +158,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_304",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_304",
 			say = "It's now been 20 minutes.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -189,10 +189,10 @@ return {
 			portrait = 301123,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
+			actorName = "Inazuma",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Inazuma",
+			hidePaintObj = true,
 			say = "Ikazuchi, the Commander's starting to doze off.",
 			typewriter = {
 				speed = 0.05,
@@ -203,10 +203,10 @@ return {
 			portrait = 301113,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
+			actorName = "Ikazuchi",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Ikazuchi",
+			hidePaintObj = true,
 			say = "I see! Since you've shown just how badly you wanna see us, we'll unlock this secret event for you.",
 			typewriter = {
 				speed = 0.05,
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_304",
 			hidePaintObj = true,
 			say = "In a trance, I hear faint whispers coming from the sky. The next thing I know, a desolate land and a temple appear out of nowhere.",
@@ -228,10 +228,10 @@ return {
 			portrait = 301123,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
+			actorName = "Inazuma",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Inazuma",
+			hidePaintObj = true,
 			say = "Congratulations on getting the secret event. We're waiting for you inside the temple.",
 			typewriter = {
 				speed = 0.05,
@@ -239,28 +239,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_303",
+			bgm = "story-mmorpg",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Layer Three of Aberrinth(?) - Temple",
-			bgm = "story-mmorpg",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -310,11 +310,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
 			say = "Character: Ikazuchi. A mysterious girl who's come out of nowhere. She's smart and strong.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -324,11 +324,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
 			say = "Character: Inazuma. A mysterious girl who's come out of nowhere. She's strong and smart.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -338,11 +338,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Attention: They know about this codex's existence.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Attention: They know about this codex's existence.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -365,10 +365,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301113,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What do you reckon, Inazuma? Should we feign ignorance about the Commander's meta comments?",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -471,10 +471,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "When the Calamitous One appeared, virtually every elf in the ancient kingdom fought until their last breath to protect Benedictus and the strongholds around the region.",
 			typewriter = {
 				speed = 0.05,
@@ -524,10 +524,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301113,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Uhh... In the previous version, she was just someone you had to defeat.",
 			typewriter = {
 				speed = 0.05,
@@ -551,10 +551,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This secret quest... remains shrouded in mystery.",
 			typewriter = {
 				speed = 0.05,
@@ -578,11 +578,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Active Quest: Your current quest objective is still a mystery. Investigate further to find potential leads.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Active Quest: Your current quest objective is still a mystery. Investigate further to find potential leads.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -618,10 +618,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's a hugely important relic, so think very carefully about whether you want to use it or not.",
 			typewriter = {
 				speed = 0.05,
@@ -632,10 +632,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We've said our bit now. We wish you luck on the rest of your journey with your party.",
 			typewriter = {
 				speed = 0.05,

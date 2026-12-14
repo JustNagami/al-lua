@@ -4527,16 +4527,16 @@ pg.base.ship_data_group = {}
 
 ;(function()
 	pg.base.ship_data_group[1] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 98,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10000,
 		index_id = 1,
 		code = 1,
-		group_type = 10000,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -4579,16 +4579,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[2] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 98,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10001,
 		index_id = 2,
 		code = 2,
-		group_type = 10001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -4631,16 +4631,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[3] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 98,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10002,
 		index_id = 3,
 		code = 3,
-		group_type = 10002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -4666,16 +4666,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[5] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 101039,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 101039,
+		hide = 0,
+		group_type = 10103,
 		index_id = 4,
 		code = 5,
-		group_type = 10103,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -4731,16 +4731,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[6] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 101049,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 101049,
+		hide = 0,
+		group_type = 10104,
 		index_id = 5,
 		code = 6,
-		group_type = 10104,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -4796,16 +4796,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[7] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10105,
 		index_id = 6,
 		code = 7,
-		group_type = 10105,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -4841,16 +4841,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[4] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10102,
 		index_id = 7,
 		code = 4,
-		group_type = 10102,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -4876,16 +4876,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[406] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10140,
 		index_id = 8,
 		code = 406,
-		group_type = 10140,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -4908,16 +4908,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[8] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10106,
 		index_id = 9,
 		code = 8,
-		group_type = 10106,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -4964,16 +4964,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[9] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10107,
 		index_id = 10,
 		code = 9,
-		group_type = 10107,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5020,16 +5020,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[10] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 101089,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 101089,
+		hide = 0,
+		group_type = 10108,
 		index_id = 11,
 		code = 10,
-		group_type = 10108,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5064,16 +5064,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[26] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 101249,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 101249,
+		hide = 0,
+		group_type = 10124,
 		index_id = 12,
 		code = 26,
-		group_type = 10124,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5118,16 +5118,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[27] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 101259,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 101259,
+		hide = 0,
+		group_type = 10125,
 		index_id = 13,
 		code = 27,
-		group_type = 10125,
-		trans_type = 1,
 		share_group_id = {
 			10150
 		},
@@ -5185,16 +5185,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[18] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10116,
 		index_id = 14,
 		code = 18,
-		group_type = 10116,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5220,16 +5220,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[19] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 101179,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 101179,
+		hide = 0,
+		group_type = 10117,
 		index_id = 15,
 		code = 19,
-		group_type = 10117,
-		trans_type = 1,
 		share_group_id = {
 			10151
 		},
@@ -5277,16 +5277,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[263] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 101279,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 101279,
+		hide = 0,
+		group_type = 10127,
 		index_id = 16,
 		code = 263,
-		group_type = 10127,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5321,16 +5321,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[362] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10136,
 		index_id = 17,
 		code = 362,
-		group_type = 10136,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5364,16 +5364,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[363] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10137,
 		index_id = 18,
 		code = 363,
-		group_type = 10137,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5407,16 +5407,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[11] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10109,
 		index_id = 19,
 		code = 11,
-		group_type = 10109,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5463,16 +5463,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[299] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10129,
 		index_id = 20,
 		code = 299,
-		group_type = 10129,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5498,16 +5498,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[300] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10130,
 		index_id = 21,
 		code = 300,
-		group_type = 10130,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5533,16 +5533,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[301] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 101319,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 101319,
+		hide = 0,
+		group_type = 10131,
 		index_id = 22,
 		code = 301,
-		group_type = 10131,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5577,16 +5577,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[407] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10135,
 		index_id = 23,
 		code = 407,
-		group_type = 10135,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5613,16 +5613,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[409] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10141,
 		index_id = 24,
 		code = 409,
-		group_type = 10141,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5656,16 +5656,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[16] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10114,
 		index_id = 25,
 		code = 16,
-		group_type = 10114,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5712,16 +5712,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[17] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10115,
 		index_id = 26,
 		code = 17,
-		group_type = 10115,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5768,16 +5768,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[14] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10112,
 		index_id = 27,
 		code = 14,
-		group_type = 10112,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5813,16 +5813,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[374] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10138,
 		index_id = 28,
 		code = 374,
-		group_type = 10138,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5865,16 +5865,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[375] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10139,
 		index_id = 29,
 		code = 375,
-		group_type = 10139,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5917,16 +5917,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[355] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10133,
 		index_id = 30,
 		code = 355,
-		group_type = 10133,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -5959,16 +5959,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[365] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10134,
 		index_id = 31,
 		code = 365,
-		group_type = 10134,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6001,16 +6001,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[684] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10153,
 		index_id = 32,
 		code = 684,
-		group_type = 10153,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6033,16 +6033,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[509] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10146,
 		index_id = 33,
 		code = 509,
-		group_type = 10146,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6085,16 +6085,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[515] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10147,
 		index_id = 34,
 		code = 515,
-		group_type = 10147,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6127,16 +6127,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[417] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10142,
 		index_id = 35,
 		code = 417,
-		group_type = 10142,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6163,16 +6163,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[15] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10113,
 		index_id = 36,
 		code = 15,
-		group_type = 10113,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6219,16 +6219,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[13] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 101119,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 101119,
+		hide = 0,
+		group_type = 10111,
 		index_id = 37,
 		code = 13,
-		group_type = 10111,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6273,16 +6273,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[750] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10157,
 		index_id = 38,
 		code = 750,
-		group_type = 10157,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6305,16 +6305,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[753] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10158,
 		index_id = 39,
 		code = 753,
-		group_type = 10158,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6337,16 +6337,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[12] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10110,
 		index_id = 40,
 		code = 12,
-		group_type = 10110,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6369,16 +6369,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[659] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10152,
 		index_id = 41,
 		code = 659,
-		group_type = 10152,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6401,16 +6401,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[718] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10155,
 		index_id = 42,
 		code = 718,
-		group_type = 10155,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6433,16 +6433,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[427] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10143,
 		index_id = 43,
 		code = 427,
-		group_type = 10143,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6485,16 +6485,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[508] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10145,
 		index_id = 44,
 		code = 508,
-		group_type = 10145,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -6537,16 +6537,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[518] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10148,
 		index_id = 45,
 		code = 518,
-		group_type = 10148,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -6580,16 +6580,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[444] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10144,
 		index_id = 46,
 		code = 444,
-		group_type = 10144,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6623,16 +6623,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[615] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10151,
 		index_id = 47,
 		code = 615,
-		group_type = 10151,
-		trans_type = 0,
 		share_group_id = {
 			10117
 		},
@@ -6657,16 +6657,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[533] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10149,
 		index_id = 48,
 		code = 533,
-		group_type = 10149,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -6700,16 +6700,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[28] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 101269,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 101269,
+		hide = 0,
+		group_type = 10126,
 		index_id = 49,
 		code = 28,
-		group_type = 10126,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6742,16 +6742,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[576] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10150,
 		index_id = 50,
 		code = 576,
-		group_type = 10150,
-		trans_type = 0,
 		share_group_id = {
 			10125
 		},
@@ -6787,16 +6787,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[749] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10156,
 		index_id = 51,
 		code = 749,
-		group_type = 10156,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -6819,16 +6819,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[29] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10201,
 		index_id = 52,
 		code = 29,
-		group_type = 10201,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6875,16 +6875,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[30] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10202,
 		index_id = 53,
 		code = 30,
-		group_type = 10202,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6931,16 +6931,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[303] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10211,
 		index_id = 54,
 		code = 303,
-		group_type = 10211,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -6966,16 +6966,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[366] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10218,
 		index_id = 55,
 		code = 366,
-		group_type = 10218,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -7002,16 +7002,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[448] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10227,
 		index_id = 56,
 		code = 448,
-		group_type = 10227,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -7045,16 +7045,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[360] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10216,
 		index_id = 57,
 		code = 360,
-		group_type = 10216,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -7087,16 +7087,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[31] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10203,
 		index_id = 58,
 		code = 31,
-		group_type = 10203,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -7143,16 +7143,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[32] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10204,
 		index_id = 59,
 		code = 32,
-		group_type = 10204,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -7209,16 +7209,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[514] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10229,
 		index_id = 60,
 		code = 514,
-		group_type = 10229,
-		trans_type = 0,
 		share_group_id = {
 			10232
 		},
@@ -7254,16 +7254,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[638] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10232,
 		index_id = 61,
 		code = 638,
-		group_type = 10232,
-		trans_type = 0,
 		share_group_id = {
 			10229
 		},
@@ -7288,16 +7288,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[304] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10212,
 		index_id = 62,
 		code = 304,
-		group_type = 10212,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -7323,16 +7323,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[305] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10213,
 		index_id = 63,
 		code = 305,
-		group_type = 10213,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -7369,16 +7369,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[33] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 102059,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 102059,
+		hide = 0,
+		group_type = 10205,
 		index_id = 64,
 		code = 33,
-		group_type = 10205,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -7433,16 +7433,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[390] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10219,
 		index_id = 65,
 		code = 390,
-		group_type = 10219,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -7469,16 +7469,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[34] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10206,
 		index_id = 66,
 		code = 34,
-		group_type = 10206,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -7525,16 +7525,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[35] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 102079,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 102079,
+		hide = 0,
+		group_type = 10207,
 		index_id = 67,
 		code = 35,
-		group_type = 10207,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -7588,16 +7588,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[36] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 102089,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 102089,
+		hide = 0,
+		group_type = 10208,
 		index_id = 68,
 		code = 36,
-		group_type = 10208,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -7653,16 +7653,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[404] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10222,
 		index_id = 69,
 		code = 404,
-		group_type = 10222,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -7695,16 +7695,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[445] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10226,
 		index_id = 70,
 		code = 445,
-		group_type = 10226,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -7738,16 +7738,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[392] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10221,
 		index_id = 71,
 		code = 392,
-		group_type = 10221,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -7780,16 +7780,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[37] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10209,
 		index_id = 72,
 		code = 37,
-		group_type = 10209,
-		trans_type = 0,
 		share_group_id = {
 			10224
 		},
@@ -7837,16 +7837,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[38] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10210,
 		index_id = 73,
 		code = 38,
-		group_type = 10210,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -7872,16 +7872,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[329] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10214,
 		index_id = 74,
 		code = 329,
-		group_type = 10214,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -7908,16 +7908,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[330] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10215,
 		index_id = 75,
 		code = 330,
-		group_type = 10215,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -7944,16 +7944,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[405] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10223,
 		index_id = 76,
 		code = 405,
-		group_type = 10223,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -7996,16 +7996,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[428] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10225,
 		index_id = 77,
 		code = 428,
-		group_type = 10225,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8048,16 +8048,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[609] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10231,
 		index_id = 78,
 		code = 609,
-		group_type = 10231,
-		trans_type = 0,
 		share_group_id = {
 			10305
 		},
@@ -8085,16 +8085,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[657] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10233,
 		index_id = 79,
 		code = 657,
-		group_type = 10233,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8117,16 +8117,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[683] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10234,
 		index_id = 80,
 		code = 683,
-		group_type = 10234,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8149,16 +8149,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[719] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10235,
 		index_id = 81,
 		code = 719,
-		group_type = 10235,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8181,16 +8181,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[751] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10236,
 		index_id = 82,
 		code = 751,
-		group_type = 10236,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8213,16 +8213,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[391] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10220,
 		index_id = 83,
 		code = 391,
-		group_type = 10220,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8249,16 +8249,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[420] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10224,
 		index_id = 84,
 		code = 420,
-		group_type = 10224,
-		trans_type = 0,
 		share_group_id = {
 			10209
 		},
@@ -8303,16 +8303,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[39] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10301,
 		index_id = 85,
 		code = 39,
-		group_type = 10301,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8359,16 +8359,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[40] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10302,
 		index_id = 86,
 		code = 40,
-		group_type = 10302,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8394,16 +8394,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[41] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10303,
 		index_id = 87,
 		code = 41,
-		group_type = 10303,
-		trans_type = 0,
 		share_group_id = {
 			10326
 		},
@@ -8452,16 +8452,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[42] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10304,
 		index_id = 88,
 		code = 42,
-		group_type = 10304,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -8508,16 +8508,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[43] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10305,
 		index_id = 89,
 		code = 43,
-		group_type = 10305,
-		trans_type = 0,
 		share_group_id = {
 			10231
 		},
@@ -8566,16 +8566,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[44] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 103069,
+		type = 3,
+		trans_type = 3,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 103069,
+		hide = 0,
+		group_type = 10306,
 		index_id = 90,
 		code = 44,
-		group_type = 10306,
-		trans_type = 3,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8639,16 +8639,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[45] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10307,
 		index_id = 91,
 		code = 45,
-		group_type = 10307,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8695,16 +8695,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[521] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10312,
 		index_id = 92,
 		code = 521,
-		group_type = 10312,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8730,16 +8730,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[46] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10308,
 		index_id = 93,
 		code = 46,
-		group_type = 10308,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8772,16 +8772,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[364] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10313,
 		index_id = 94,
 		code = 364,
-		group_type = 10313,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8824,16 +8824,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[512] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10314,
 		index_id = 95,
 		code = 512,
-		group_type = 10314,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8867,16 +8867,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[47] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10309,
 		index_id = 96,
 		code = 47,
-		group_type = 10309,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8909,16 +8909,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[48] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10310,
 		index_id = 97,
 		code = 48,
-		group_type = 10310,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -8951,16 +8951,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[49] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10311,
 		index_id = 98,
 		code = 49,
-		group_type = 10311,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -8986,16 +8986,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[50] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10316,
 		index_id = 99,
 		code = 50,
-		group_type = 10316,
-		trans_type = 0,
 		share_group_id = {
 			10325
 		},
@@ -9040,16 +9040,16 @@ pg.base.ship_data_group = {}
 		}
 	}
 	pg.base.ship_data_group[655] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10328,
 		index_id = 100,
 		code = 655,
-		group_type = 10328,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -9074,16 +9074,16 @@ pg.base.ship_data_group = {}
 end)()
 ;(function()
 	pg.base.ship_data_group[443] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10324,
 		index_id = 101,
 		code = 443,
-		group_type = 10324,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -9117,16 +9117,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[575] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10326,
 		index_id = 102,
 		code = 575,
-		group_type = 10326,
-		trans_type = 0,
 		share_group_id = {
 			10303
 		},
@@ -9162,16 +9162,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[619] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10327,
 		index_id = 103,
 		code = 619,
-		group_type = 10327,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -9194,16 +9194,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[478] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10325,
 		index_id = 104,
 		code = 478,
-		group_type = 10325,
-		trans_type = 0,
 		share_group_id = {
 			10316
 		},
@@ -9248,16 +9248,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[693] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10329,
 		index_id = 105,
 		code = 693,
-		group_type = 10329,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -9280,16 +9280,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[617] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10401,
 		index_id = 106,
 		code = 617,
-		group_type = 10401,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -9312,16 +9312,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[52] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 105019,
+		type = 5,
+		trans_type = 5,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 105019,
+		hide = 0,
+		group_type = 10501,
 		index_id = 107,
 		code = 52,
-		group_type = 10501,
-		trans_type = 5,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -9377,16 +9377,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[53] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 105029,
+		type = 5,
+		trans_type = 5,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 105029,
+		hide = 0,
+		group_type = 10502,
 		index_id = 108,
 		code = 53,
-		group_type = 10502,
-		trans_type = 5,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -9442,16 +9442,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[54] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10503,
 		index_id = 109,
 		code = 54,
-		group_type = 10503,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -9508,16 +9508,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[55] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10504,
 		index_id = 110,
 		code = 55,
-		group_type = 10504,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -9574,16 +9574,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[58] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10507,
 		index_id = 111,
 		code = 58,
-		group_type = 10507,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -9630,16 +9630,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[59] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10508,
 		index_id = 112,
 		code = 59,
-		group_type = 10508,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -9686,16 +9686,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[60] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 105099,
+		type = 5,
+		trans_type = 5,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 105099,
+		hide = 0,
+		group_type = 10509,
 		index_id = 113,
 		code = 60,
-		group_type = 10509,
-		trans_type = 5,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -9737,16 +9737,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[61] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 105109,
+		type = 5,
+		trans_type = 5,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 105109,
+		hide = 0,
+		group_type = 10510,
 		index_id = 114,
 		code = 61,
-		group_type = 10510,
-		trans_type = 5,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -9788,16 +9788,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[62] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 105119,
+		type = 5,
+		trans_type = 5,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 105119,
+		hide = 0,
+		group_type = 10511,
 		index_id = 115,
 		code = 62,
-		group_type = 10511,
-		trans_type = 5,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -9839,16 +9839,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[63] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10512,
 		index_id = 116,
 		code = 63,
-		group_type = 10512,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -9891,16 +9891,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[64] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10513,
 		index_id = 117,
 		code = 64,
-		group_type = 10513,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -9943,16 +9943,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[65] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10514,
 		index_id = 118,
 		code = 65,
-		group_type = 10514,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -9978,16 +9978,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[66] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10515,
 		index_id = 119,
 		code = 66,
-		group_type = 10515,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -10010,16 +10010,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[68] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10517,
 		index_id = 120,
 		code = 68,
-		group_type = 10517,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -10064,16 +10064,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[354] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10519,
 		index_id = 121,
 		code = 354,
-		group_type = 10519,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -10116,16 +10116,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[401] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10520,
 		index_id = 122,
 		code = 401,
-		group_type = 10520,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -10168,16 +10168,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[70] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 106019,
+		type = 6,
+		trans_type = 6,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 106019,
+		hide = 0,
+		group_type = 10601,
 		index_id = 123,
 		code = 70,
-		group_type = 10601,
-		trans_type = 6,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -10233,16 +10233,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[71] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 106029,
+		type = 6,
+		trans_type = 6,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 106029,
+		hide = 0,
+		group_type = 10602,
 		index_id = 124,
 		code = 71,
-		group_type = 10602,
-		trans_type = 6,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -10298,16 +10298,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[447] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 6,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10655,
 		index_id = 125,
 		code = 447,
-		group_type = 10655,
-		trans_type = 6,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -10340,16 +10340,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[72] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 107019,
+		type = 6,
+		trans_type = 6,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 107019,
+		hide = 0,
+		group_type = 10701,
 		index_id = 126,
 		code = 72,
-		group_type = 10701,
-		trans_type = 6,
 		share_group_id = {
 			10727
 		},
@@ -10407,16 +10407,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[73] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10702,
 		index_id = 127,
 		code = 73,
-		group_type = 10702,
-		trans_type = 0,
 		share_group_id = {
 			10716
 		},
@@ -10465,16 +10465,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[74] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 107039,
+		type = 7,
+		trans_type = 7,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 107039,
+		hide = 0,
+		group_type = 10703,
 		index_id = 128,
 		code = 74,
-		group_type = 10703,
-		trans_type = 7,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -10530,16 +10530,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[75] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 107049,
+		type = 6,
+		trans_type = 6,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 107049,
+		hide = 0,
+		group_type = 10704,
 		index_id = 129,
 		code = 75,
-		group_type = 10704,
-		trans_type = 6,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -10595,16 +10595,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[76] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10705,
 		index_id = 130,
 		code = 76,
-		group_type = 10705,
-		trans_type = 0,
 		share_group_id = {
 			10710
 		},
@@ -10653,16 +10653,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[77] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10706,
 		index_id = 131,
 		code = 77,
-		group_type = 10706,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -10709,16 +10709,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[79] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10708,
 		index_id = 132,
 		code = 79,
-		group_type = 10708,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -10751,16 +10751,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[78] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10707,
 		index_id = 133,
 		code = 78,
-		group_type = 10707,
-		trans_type = 0,
 		share_group_id = {
 			10712
 		},
@@ -10809,16 +10809,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[357] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 107099,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 107099,
+		hide = 0,
+		group_type = 10709,
 		index_id = 134,
 		code = 357,
-		group_type = 10709,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -10854,16 +10854,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[574] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10710,
 		index_id = 135,
 		code = 574,
-		group_type = 10710,
-		trans_type = 0,
 		share_group_id = {
 			10705
 		},
@@ -10910,16 +10910,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[442] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10711,
 		index_id = 136,
 		code = 442,
-		group_type = 10711,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -10953,16 +10953,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[572] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10712,
 		index_id = 137,
 		code = 572,
-		group_type = 10712,
-		trans_type = 0,
 		share_group_id = {
 			10707
 		},
@@ -10998,16 +10998,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[682] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10713,
 		index_id = 138,
 		code = 682,
-		group_type = 10713,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -11030,16 +11030,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[511] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10714,
 		index_id = 139,
 		code = 511,
-		group_type = 10714,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -11073,16 +11073,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[715] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10716,
 		index_id = 140,
 		code = 715,
-		group_type = 10716,
-		trans_type = 0,
 		share_group_id = {
 			10702
 		},
@@ -11107,16 +11107,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[380] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10717,
 		index_id = 141,
 		code = 380,
-		group_type = 10717,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -11142,16 +11142,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[752] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10720,
 		index_id = 142,
 		code = 752,
-		group_type = 10720,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -11174,16 +11174,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[377] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 107229,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 107229,
+		hide = 0,
+		group_type = 10722,
 		index_id = 143,
 		code = 377,
-		group_type = 10722,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -11225,16 +11225,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[473] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10723,
 		index_id = 144,
 		code = 473,
-		group_type = 10723,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -11268,16 +11268,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[716] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10725,
 		index_id = 145,
 		code = 716,
-		group_type = 10725,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -11300,16 +11300,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[573] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10727,
 		index_id = 146,
 		code = 573,
-		group_type = 10727,
-		trans_type = 0,
 		share_group_id = {
 			10701
 		},
@@ -11344,16 +11344,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[403] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10729,
 		index_id = 147,
 		code = 403,
-		group_type = 10729,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -11386,16 +11386,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[618] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10730,
 		index_id = 148,
 		code = 618,
-		group_type = 10730,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -11418,16 +11418,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[378] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10738,
 		index_id = 149,
 		code = 378,
-		group_type = 10738,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -11461,16 +11461,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[516] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10799,
 		index_id = 150,
 		code = 516,
-		group_type = 10799,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -11504,16 +11504,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[358] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10802,
 		index_id = 151,
 		code = 358,
-		group_type = 10802,
-		trans_type = 0,
 		share_group_id = {
 			10805
 		},
@@ -11548,16 +11548,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[446] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10804,
 		index_id = 152,
 		code = 446,
-		group_type = 10804,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -11590,16 +11590,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[402] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10803,
 		index_id = 153,
 		code = 402,
-		group_type = 10803,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -11622,16 +11622,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[342] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10801,
 		index_id = 154,
 		code = 342,
-		group_type = 10801,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -11657,16 +11657,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[477] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10805,
 		index_id = 155,
 		code = 477,
-		group_type = 10805,
-		trans_type = 0,
 		share_group_id = {
 			10802
 		},
@@ -11711,16 +11711,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[513] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10806,
 		index_id = 156,
 		code = 513,
-		group_type = 10806,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -11754,16 +11754,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[519] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10807,
 		index_id = 157,
 		code = 519,
-		group_type = 10807,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -11797,16 +11797,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[620] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10808,
 		index_id = 158,
 		code = 620,
-		group_type = 10808,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -11829,16 +11829,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[658] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 10809,
 		index_id = 159,
 		code = 658,
-		group_type = 10809,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -11861,16 +11861,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[80] = {
-		type = 12,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 12,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 11201,
 		index_id = 160,
 		code = 80,
-		group_type = 11201,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -11927,16 +11927,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[616] = {
-		type = 18,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 18,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 11802,
 		index_id = 161,
 		code = 616,
-		group_type = 11802,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -11959,16 +11959,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[103] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20123,
 		index_id = 162,
 		code = 103,
-		group_type = 20123,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12001,16 +12001,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[81] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 201019,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 201019,
+		hide = 0,
+		group_type = 20101,
 		index_id = 163,
 		code = 81,
-		group_type = 20101,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12076,16 +12076,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[82] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 201029,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 201029,
+		hide = 0,
+		group_type = 20102,
 		index_id = 164,
 		code = 82,
-		group_type = 20102,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12128,16 +12128,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[83] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 201039,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 201039,
+		hide = 0,
+		group_type = 20103,
 		index_id = 165,
 		code = 83,
-		group_type = 20103,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12180,16 +12180,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[86] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20106,
 		index_id = 166,
 		code = 86,
-		group_type = 20106,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12236,16 +12236,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[87] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20107,
 		index_id = 167,
 		code = 87,
-		group_type = 20107,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12292,16 +12292,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[88] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 201089,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 201089,
+		hide = 0,
+		group_type = 20108,
 		index_id = 168,
 		code = 88,
-		group_type = 20108,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12357,16 +12357,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[89] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 201099,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 201099,
+		hide = 0,
+		group_type = 20109,
 		index_id = 169,
 		code = 89,
-		group_type = 20109,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12422,16 +12422,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[90] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 201109,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 201109,
+		hide = 0,
+		group_type = 20110,
 		index_id = 170,
 		code = 90,
-		group_type = 20110,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12487,16 +12487,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[389] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20129,
 		index_id = 171,
 		code = 389,
-		group_type = 20129,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12529,16 +12529,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[91] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 201119,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 201119,
+		hide = 0,
+		group_type = 20111,
 		index_id = 172,
 		code = 91,
-		group_type = 20111,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12594,16 +12594,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[92] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 201129,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 201129,
+		hide = 0,
+		group_type = 20112,
 		index_id = 173,
 		code = 92,
-		group_type = 20112,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12648,16 +12648,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[93] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20113,
 		index_id = 174,
 		code = 93,
-		group_type = 20113,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12690,16 +12690,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[94] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 201149,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 201149,
+		hide = 0,
+		group_type = 20114,
 		index_id = 175,
 		code = 94,
-		group_type = 20114,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12744,16 +12744,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[748] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20115,
 		index_id = 176,
 		code = 748,
-		group_type = 20115,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12776,16 +12776,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[691] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20139,
 		index_id = 177,
 		code = 691,
-		group_type = 20139,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12808,16 +12808,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[96] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 201169,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 201169,
+		hide = 0,
+		group_type = 20116,
 		index_id = 178,
 		code = 96,
-		group_type = 20116,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12860,16 +12860,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[99] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20119,
 		index_id = 179,
 		code = 99,
-		group_type = 20119,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12892,16 +12892,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[100] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20120,
 		index_id = 180,
 		code = 100,
-		group_type = 20120,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12934,16 +12934,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[585] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20136,
 		index_id = 181,
 		code = 585,
-		group_type = 20136,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -12976,16 +12976,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[757] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20140,
 		index_id = 182,
 		code = 757,
-		group_type = 20140,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -13008,16 +13008,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[465] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20133,
 		index_id = 183,
 		code = 465,
-		group_type = 20133,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -13050,16 +13050,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[101] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 201219,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 201219,
+		hide = 0,
+		group_type = 20121,
 		index_id = 184,
 		code = 101,
-		group_type = 20121,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -13105,16 +13105,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[102] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20122,
 		index_id = 185,
 		code = 102,
-		group_type = 20122,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -13150,16 +13150,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[306] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20124,
 		index_id = 186,
 		code = 306,
-		group_type = 20124,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -13203,16 +13203,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[307] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20125,
 		index_id = 187,
 		code = 307,
-		group_type = 20125,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -13256,16 +13256,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[325] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20126,
 		index_id = 188,
 		code = 325,
-		group_type = 20126,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -13308,16 +13308,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[326] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20127,
 		index_id = 189,
 		code = 326,
-		group_type = 20127,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -13350,16 +13350,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[460] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20132,
 		index_id = 190,
 		code = 460,
-		group_type = 20132,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -13393,16 +13393,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[550] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20134,
 		index_id = 191,
 		code = 550,
-		group_type = 20134,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -13436,16 +13436,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[569] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20135,
 		index_id = 192,
 		code = 569,
-		group_type = 20135,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -13479,16 +13479,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[630] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20137,
 		index_id = 193,
 		code = 630,
-		group_type = 20137,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -13511,16 +13511,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[689] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20138,
 		index_id = 194,
 		code = 689,
-		group_type = 20138,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -13543,16 +13543,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[372] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 202219,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 202219,
+		hide = 0,
+		group_type = 20221,
 		index_id = 195,
 		code = 372,
-		group_type = 20221,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -13595,16 +13595,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[373] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 202229,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 202229,
+		hide = 0,
+		group_type = 20222,
 		index_id = 196,
 		code = 373,
-		group_type = 20222,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -13647,16 +13647,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[557] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20232,
 		index_id = 197,
 		code = 557,
-		group_type = 20232,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -13690,16 +13690,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[104] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 202019,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 202019,
+		hide = 0,
+		group_type = 20201,
 		index_id = 198,
 		code = 104,
-		group_type = 20201,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -13755,16 +13755,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[105] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 202029,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 202029,
+		hide = 0,
+		group_type = 20202,
 		index_id = 199,
 		code = 105,
-		group_type = 20202,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -13820,16 +13820,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[106] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 202039,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 202039,
+		hide = 0,
+		group_type = 20203,
 		index_id = 200,
 		code = 106,
-		group_type = 20203,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -13887,16 +13887,16 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_data_group[116] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20213,
 		index_id = 201,
 		code = 116,
-		group_type = 20213,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -13932,16 +13932,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[117] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20214,
 		index_id = 202,
 		code = 117,
-		group_type = 20214,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -13977,16 +13977,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[495] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20229,
 		index_id = 203,
 		code = 495,
-		group_type = 20229,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -14029,16 +14029,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[118] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20215,
 		index_id = 204,
 		code = 118,
-		group_type = 20215,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -14065,16 +14065,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[110] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20207,
 		index_id = 205,
 		code = 110,
-		group_type = 20207,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -14108,16 +14108,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[361] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 202199,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 202199,
+		hide = 0,
+		group_type = 20219,
 		index_id = 206,
 		code = 361,
-		group_type = 20219,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -14159,16 +14159,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[111] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20208,
 		index_id = 207,
 		code = 111,
-		group_type = 20208,
-		trans_type = 0,
 		share_group_id = {
 			20225
 		},
@@ -14213,16 +14213,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[423] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20226,
 		index_id = 208,
 		code = 423,
-		group_type = 20226,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -14249,16 +14249,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[112] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20209,
 		index_id = 209,
 		code = 112,
-		group_type = 20209,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -14292,16 +14292,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[113] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20210,
 		index_id = 210,
 		code = 113,
-		group_type = 20210,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -14344,16 +14344,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[631] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20234,
 		index_id = 211,
 		code = 631,
-		group_type = 20234,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -14376,16 +14376,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[114] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20211,
 		index_id = 212,
 		code = 114,
-		group_type = 20211,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -14421,16 +14421,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[115] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 202129,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 202129,
+		hide = 0,
+		group_type = 20212,
 		index_id = 213,
 		code = 115,
-		group_type = 20212,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -14486,16 +14486,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[335] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20218,
 		index_id = 214,
 		code = 335,
-		group_type = 20218,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -14529,16 +14529,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[421] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20225,
 		index_id = 215,
 		code = 421,
-		group_type = 20225,
-		trans_type = 0,
 		share_group_id = {
 			20208
 		},
@@ -14573,16 +14573,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[107] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20204,
 		index_id = 216,
 		code = 107,
-		group_type = 20204,
-		trans_type = 0,
 		share_group_id = {
 			20228
 		},
@@ -14627,16 +14627,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[463] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20227,
 		index_id = 217,
 		code = 463,
-		group_type = 20227,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -14670,16 +14670,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[584] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20233,
 		index_id = 218,
 		code = 584,
-		group_type = 20233,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -14713,16 +14713,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[530] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20230,
 		index_id = 219,
 		code = 530,
-		group_type = 20230,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -14756,16 +14756,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[371] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20220,
 		index_id = 220,
 		code = 371,
-		group_type = 20220,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -14808,16 +14808,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[408] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20224,
 		index_id = 221,
 		code = 408,
-		group_type = 20224,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -14853,16 +14853,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[690] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20235,
 		index_id = 222,
 		code = 690,
-		group_type = 20235,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -14885,16 +14885,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[551] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20231,
 		index_id = 223,
 		code = 551,
-		group_type = 20231,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -14927,16 +14927,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[476] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20228,
 		index_id = 224,
 		code = 476,
-		group_type = 20228,
-		trans_type = 0,
 		share_group_id = {
 			20204
 		},
@@ -14981,16 +14981,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[327] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20216,
 		index_id = 225,
 		code = 327,
-		group_type = 20216,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -15023,16 +15023,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[328] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20217,
 		index_id = 226,
 		code = 328,
-		group_type = 20217,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -15075,16 +15075,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[692] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20236,
 		index_id = 227,
 		code = 692,
-		group_type = 20236,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -15107,16 +15107,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[754] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20238,
 		index_id = 228,
 		code = 754,
-		group_type = 20238,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -15139,16 +15139,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[393] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20223,
 		index_id = 229,
 		code = 393,
-		group_type = 20223,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -15175,16 +15175,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[746] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20237,
 		index_id = 230,
 		code = 746,
-		group_type = 20237,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -15207,16 +15207,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[119] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 203019,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 203019,
+		hide = 0,
+		group_type = 20301,
 		index_id = 231,
 		code = 119,
-		group_type = 20301,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -15282,16 +15282,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[120] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 203029,
+		type = 3,
+		trans_type = 3,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 203029,
+		hide = 0,
+		group_type = 20302,
 		index_id = 232,
 		code = 120,
-		group_type = 20302,
-		trans_type = 3,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -15347,16 +15347,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[337] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20309,
 		index_id = 233,
 		code = 337,
-		group_type = 20309,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -15383,16 +15383,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[121] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20303,
 		index_id = 234,
 		code = 121,
-		group_type = 20303,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -15439,16 +15439,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[122] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 203049,
+		type = 3,
+		trans_type = 3,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 203049,
+		hide = 0,
+		group_type = 20304,
 		index_id = 235,
 		code = 122,
-		group_type = 20304,
-		trans_type = 3,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -15504,16 +15504,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[123] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20305,
 		index_id = 236,
 		code = 123,
-		group_type = 20305,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -15560,16 +15560,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[124] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20306,
 		index_id = 237,
 		code = 124,
-		group_type = 20306,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -15595,16 +15595,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[125] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 203079,
+		type = 3,
+		trans_type = 3,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 203079,
+		hide = 0,
+		group_type = 20307,
 		index_id = 238,
 		code = 125,
-		group_type = 20307,
-		trans_type = 3,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -15660,16 +15660,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[126] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 203089,
+		type = 3,
+		trans_type = 3,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 203089,
+		hide = 0,
+		group_type = 20308,
 		index_id = 239,
 		code = 126,
-		group_type = 20308,
-		trans_type = 3,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -15725,16 +15725,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[552] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20310,
 		index_id = 240,
 		code = 552,
-		group_type = 20310,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -15767,16 +15767,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[632] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20313,
 		index_id = 241,
 		code = 632,
-		group_type = 20313,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -15799,16 +15799,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[747] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20314,
 		index_id = 242,
 		code = 747,
-		group_type = 20314,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -15831,16 +15831,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[127] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20401,
 		index_id = 243,
 		code = 127,
-		group_type = 20401,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -15887,16 +15887,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[128] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20402,
 		index_id = 244,
 		code = 128,
-		group_type = 20402,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -15943,16 +15943,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[451] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20404,
 		index_id = 245,
 		code = 451,
-		group_type = 20404,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -15986,16 +15986,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[129] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20403,
 		index_id = 246,
 		code = 129,
-		group_type = 20403,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -16042,16 +16042,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[130] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20501,
 		index_id = 247,
 		code = 130,
-		group_type = 20501,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -16098,16 +16098,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[131] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 205029,
+		type = 5,
+		trans_type = 5,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 205029,
+		hide = 0,
+		group_type = 20502,
 		index_id = 248,
 		code = 131,
-		group_type = 20502,
-		trans_type = 5,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -16163,16 +16163,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[464] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20510,
 		index_id = 249,
 		code = 464,
-		group_type = 20510,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -16206,16 +16206,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[554] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20511,
 		index_id = 250,
 		code = 554,
-		group_type = 20511,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -16249,16 +16249,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[582] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20514,
 		index_id = 251,
 		code = 582,
-		group_type = 20514,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -16292,16 +16292,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[132] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 205039,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 205039,
+		hide = 0,
+		group_type = 20503,
 		index_id = 252,
 		code = 132,
-		group_type = 20503,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -16357,16 +16357,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[133] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20504,
 		index_id = 253,
 		code = 133,
-		group_type = 20504,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -16413,16 +16413,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[134] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20505,
 		index_id = 254,
 		code = 134,
-		group_type = 20505,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -16455,16 +16455,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[135] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20506,
 		index_id = 255,
 		code = 135,
-		group_type = 20506,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -16507,16 +16507,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[136] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20507,
 		index_id = 256,
 		code = 136,
-		group_type = 20507,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -16549,16 +16549,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[461] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20509,
 		index_id = 258,
 		code = 461,
-		group_type = 20509,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -16592,16 +16592,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[137] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20513,
 		index_id = 259,
 		code = 137,
-		group_type = 20513,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -16646,16 +16646,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[138] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20516,
 		index_id = 260,
 		code = 138,
-		group_type = 20516,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -16678,16 +16678,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[140] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 206019,
+		type = 6,
+		trans_type = 6,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 206019,
+		hide = 0,
+		group_type = 20601,
 		index_id = 261,
 		code = 140,
-		group_type = 20601,
-		trans_type = 6,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -16743,16 +16743,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[583] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20602,
 		index_id = 262,
 		code = 583,
-		group_type = 20602,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -16786,16 +16786,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[142] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 206039,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 206039,
+		hide = 0,
+		group_type = 20603,
 		index_id = 263,
 		code = 142,
-		group_type = 20603,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -16859,16 +16859,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[376] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20605,
 		index_id = 264,
 		code = 376,
-		group_type = 20605,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -16911,16 +16911,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[462] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20606,
 		index_id = 265,
 		code = 462,
-		group_type = 20606,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -16954,16 +16954,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[578] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20608,
 		index_id = 266,
 		code = 578,
-		group_type = 20608,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -16997,16 +16997,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[356] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20604,
 		index_id = 267,
 		code = 356,
-		group_type = 20604,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -17033,16 +17033,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[570] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20607,
 		index_id = 268,
 		code = 570,
-		group_type = 20607,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -17076,16 +17076,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[143] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20701,
 		index_id = 269,
 		code = 143,
-		group_type = 20701,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -17119,16 +17119,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[148] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20706,
 		index_id = 270,
 		code = 148,
-		group_type = 20706,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -17161,16 +17161,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[144] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 207029,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 207029,
+		hide = 0,
+		group_type = 20702,
 		index_id = 271,
 		code = 144,
-		group_type = 20702,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -17226,16 +17226,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[145] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20703,
 		index_id = 272,
 		code = 145,
-		group_type = 20703,
-		trans_type = 0,
 		share_group_id = {
 			20711
 		},
@@ -17284,16 +17284,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[146] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20704,
 		index_id = 273,
 		code = 146,
-		group_type = 20704,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -17327,16 +17327,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[147] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20705,
 		index_id = 274,
 		code = 147,
-		group_type = 20705,
-		trans_type = 0,
 		share_group_id = {
 			20714
 		},
@@ -17381,16 +17381,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[553] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20712,
 		index_id = 275,
 		code = 553,
-		group_type = 20712,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -17424,16 +17424,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[459] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20709,
 		index_id = 276,
 		code = 459,
-		group_type = 20709,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -17467,16 +17467,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[480] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20711,
 		index_id = 277,
 		code = 480,
-		group_type = 20711,
-		trans_type = 0,
 		share_group_id = {
 			20703
 		},
@@ -17511,16 +17511,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[589] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20713,
 		index_id = 278,
 		code = 589,
-		group_type = 20713,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -17543,16 +17543,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[633] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20714,
 		index_id = 279,
 		code = 633,
-		group_type = 20714,
-		trans_type = 0,
 		share_group_id = {
 			20705
 		},
@@ -17577,16 +17577,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[581] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 20707,
 		index_id = 280,
 		code = 581,
-		group_type = 20707,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -17631,16 +17631,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[149] = {
-		type = 13,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 13,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 21301,
 		index_id = 281,
 		code = 149,
-		group_type = 21301,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -17687,16 +17687,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[150] = {
-		type = 13,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 13,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 21302,
 		index_id = 282,
 		code = 150,
-		group_type = 21302,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -17743,16 +17743,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[336] = {
-		type = 13,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 13,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 21304,
 		index_id = 283,
 		code = 336,
-		group_type = 21304,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -17779,16 +17779,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[269] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301309,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301309,
+		hide = 0,
+		group_type = 30130,
 		index_id = 284,
 		code = 269,
-		group_type = 30130,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -17824,16 +17824,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[270] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301319,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301319,
+		hide = 0,
+		group_type = 30131,
 		index_id = 285,
 		code = 270,
-		group_type = 30131,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -17886,16 +17886,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[369] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30179,
 		index_id = 286,
 		code = 369,
-		group_type = 30179,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -17929,16 +17929,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[507] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30185,
 		index_id = 287,
 		code = 507,
-		group_type = 30185,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -17972,16 +17972,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[271] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301329,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301329,
+		hide = 0,
+		group_type = 30132,
 		index_id = 288,
 		code = 271,
-		group_type = 30132,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18017,16 +18017,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[272] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301339,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301339,
+		hide = 0,
+		group_type = 30133,
 		index_id = 289,
 		code = 272,
-		group_type = 30133,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18062,16 +18062,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[274] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30135,
 		index_id = 290,
 		code = 274,
-		group_type = 30135,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18098,16 +18098,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[276] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30137,
 		index_id = 291,
 		code = 276,
-		group_type = 30137,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18133,16 +18133,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[277] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30138,
 		index_id = 292,
 		code = 277,
-		group_type = 30138,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18176,16 +18176,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[278] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30139,
 		index_id = 293,
 		code = 278,
-		group_type = 30139,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18218,16 +18218,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[280] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30141,
 		index_id = 294,
 		code = 280,
-		group_type = 30141,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18253,16 +18253,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[151] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30101,
 		index_id = 296,
 		code = 151,
-		group_type = 30101,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18289,16 +18289,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[152] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30102,
 		index_id = 297,
 		code = 152,
-		group_type = 30102,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18341,16 +18341,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[154] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30104,
 		index_id = 298,
 		code = 154,
-		group_type = 30104,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18383,16 +18383,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[429] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30172,
 		index_id = 299,
 		code = 429,
-		group_type = 30172,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18415,16 +18415,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[155] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301059,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301059,
+		hide = 0,
+		group_type = 30105,
 		index_id = 300,
 		code = 155,
-		group_type = 30105,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18459,16 +18459,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[159] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30109,
 		index_id = 301,
 		code = 159,
-		group_type = 30109,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18501,16 +18501,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[160] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30110,
 		index_id = 302,
 		code = 160,
-		group_type = 30110,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18545,16 +18545,16 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_data_group[161] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30111,
 		index_id = 303,
 		code = 161,
-		group_type = 30111,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18580,16 +18580,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[162] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30112,
 		index_id = 304,
 		code = 162,
-		group_type = 30112,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18615,16 +18615,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[171] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301219,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301219,
+		hide = 0,
+		group_type = 30121,
 		index_id = 305,
 		code = 171,
-		group_type = 30121,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18677,16 +18677,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[173] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30123,
 		index_id = 306,
 		code = 173,
-		group_type = 30123,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18730,16 +18730,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[174] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301249,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301249,
+		hide = 0,
+		group_type = 30124,
 		index_id = 307,
 		code = 174,
-		group_type = 30124,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18774,16 +18774,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[175] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301259,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301259,
+		hide = 0,
+		group_type = 30125,
 		index_id = 308,
 		code = 175,
-		group_type = 30125,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18825,16 +18825,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[176] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301269,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301269,
+		hide = 0,
+		group_type = 30126,
 		index_id = 309,
 		code = 176,
-		group_type = 30126,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18887,16 +18887,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[163] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301139,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301139,
+		hide = 0,
+		group_type = 30113,
 		index_id = 310,
 		code = 163,
-		group_type = 30113,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18931,16 +18931,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[165] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301159,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301159,
+		hide = 0,
+		group_type = 30115,
 		index_id = 311,
 		code = 165,
-		group_type = 30115,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -18973,16 +18973,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[164] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301149,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301149,
+		hide = 0,
+		group_type = 30114,
 		index_id = 312,
 		code = 164,
-		group_type = 30114,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -19017,16 +19017,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[286] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30147,
 		index_id = 313,
 		code = 286,
-		group_type = 30147,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19060,16 +19060,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[287] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30148,
 		index_id = 314,
 		code = 287,
-		group_type = 30148,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19102,16 +19102,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[288] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30149,
 		index_id = 315,
 		code = 288,
-		group_type = 30149,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -19144,16 +19144,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[331] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30163,
 		index_id = 316,
 		code = 331,
-		group_type = 30163,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19187,16 +19187,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[332] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30164,
 		index_id = 317,
 		code = 332,
-		group_type = 30164,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19230,16 +19230,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[333] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30165,
 		index_id = 318,
 		code = 333,
-		group_type = 30165,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19272,16 +19272,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[334] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30166,
 		index_id = 319,
 		code = 334,
-		group_type = 30166,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19314,16 +19314,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[424] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301819,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301819,
+		hide = 0,
+		group_type = 30181,
 		index_id = 320,
 		code = 424,
-		group_type = 30181,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19373,16 +19373,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[167] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301179,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301179,
+		hide = 0,
+		group_type = 30117,
 		index_id = 321,
 		code = 167,
-		group_type = 30117,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19417,16 +19417,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[168] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301189,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301189,
+		hide = 0,
+		group_type = 30118,
 		index_id = 322,
 		code = 168,
-		group_type = 30118,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19461,16 +19461,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[169] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30119,
 		index_id = 323,
 		code = 169,
-		group_type = 30119,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19493,16 +19493,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[177] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30127,
 		index_id = 324,
 		code = 177,
-		group_type = 30127,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19535,16 +19535,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[178] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30128,
 		index_id = 325,
 		code = 178,
-		group_type = 30128,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19577,16 +19577,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[166] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30116,
 		index_id = 326,
 		code = 166,
-		group_type = 30116,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19629,16 +19629,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[316] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30159,
 		index_id = 327,
 		code = 316,
-		group_type = 30159,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19671,16 +19671,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[317] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30160,
 		index_id = 328,
 		code = 317,
-		group_type = 30160,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19713,16 +19713,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[318] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301619,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301619,
+		hide = 0,
+		group_type = 30161,
 		index_id = 329,
 		code = 318,
-		group_type = 30161,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19765,16 +19765,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[319] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 301629,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 301629,
+		hide = 0,
+		group_type = 30162,
 		index_id = 330,
 		code = 319,
-		group_type = 30162,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19810,16 +19810,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[170] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30120,
 		index_id = 331,
 		code = 170,
-		group_type = 30120,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19862,16 +19862,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[517] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30186,
 		index_id = 332,
 		code = 517,
-		group_type = 30186,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19914,16 +19914,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[450] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30183,
 		index_id = 333,
 		code = 450,
-		group_type = 30183,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -19966,16 +19966,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[370] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30180,
 		index_id = 334,
 		code = 370,
-		group_type = 30180,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -20008,16 +20008,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[293] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30154,
 		index_id = 335,
 		code = 293,
-		group_type = 30154,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -20051,16 +20051,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[468] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30184,
 		index_id = 336,
 		code = 468,
-		group_type = 30184,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20094,16 +20094,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[295] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30156,
 		index_id = 337,
 		code = 295,
-		group_type = 30156,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20129,16 +20129,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[567] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30188,
 		index_id = 338,
 		code = 567,
-		group_type = 30188,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20172,16 +20172,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[607] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30189,
 		index_id = 339,
 		code = 607,
-		group_type = 30189,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20215,16 +20215,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[608] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30190,
 		index_id = 340,
 		code = 608,
-		group_type = 30190,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -20257,16 +20257,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[663] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30191,
 		index_id = 341,
 		code = 663,
-		group_type = 30191,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -20289,16 +20289,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[704] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30192,
 		index_id = 342,
 		code = 704,
-		group_type = 30192,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -20321,16 +20321,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[723] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30194,
 		index_id = 343,
 		code = 723,
-		group_type = 30194,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -20356,16 +20356,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[296] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30157,
 		index_id = 344,
 		code = 296,
-		group_type = 30157,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20408,16 +20408,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[297] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30158,
 		index_id = 345,
 		code = 297,
-		group_type = 30158,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20460,16 +20460,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[449] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30182,
 		index_id = 346,
 		code = 449,
-		group_type = 30182,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20512,16 +20512,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[268] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30129,
 		index_id = 347,
 		code = 268,
-		group_type = 30129,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20566,16 +20566,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[182] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30204,
 		index_id = 348,
 		code = 182,
-		group_type = 30204,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20602,16 +20602,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[183] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 302059,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 302059,
+		hide = 0,
+		group_type = 30205,
 		index_id = 349,
 		code = 183,
-		group_type = 30205,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20646,16 +20646,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[184] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30206,
 		index_id = 350,
 		code = 184,
-		group_type = 30206,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20689,16 +20689,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[185] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30207,
 		index_id = 351,
 		code = 185,
-		group_type = 30207,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20732,16 +20732,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[186] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 302089,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 302089,
+		hide = 0,
+		group_type = 30208,
 		index_id = 352,
 		code = 186,
-		group_type = 30208,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20783,16 +20783,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[187] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 302099,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 302099,
+		hide = 0,
+		group_type = 30209,
 		index_id = 353,
 		code = 187,
-		group_type = 30209,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20827,16 +20827,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[179] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 302019,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 302019,
+		hide = 0,
+		group_type = 30201,
 		index_id = 354,
 		code = 179,
-		group_type = 30201,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20872,16 +20872,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[308] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 302129,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 302129,
+		hide = 0,
+		group_type = 30212,
 		index_id = 355,
 		code = 308,
-		group_type = 30212,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20916,16 +20916,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[309] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 302139,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 302139,
+		hide = 0,
+		group_type = 30213,
 		index_id = 356,
 		code = 309,
-		group_type = 30213,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -20960,16 +20960,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[310] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30214,
 		index_id = 357,
 		code = 310,
-		group_type = 30214,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -21003,16 +21003,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[662] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30226,
 		index_id = 358,
 		code = 662,
-		group_type = 30226,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -21035,16 +21035,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[708] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30227,
 		index_id = 359,
 		code = 708,
-		group_type = 30227,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -21067,16 +21067,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[732] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30228,
 		index_id = 360,
 		code = 732,
-		group_type = 30228,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -21099,16 +21099,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[733] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30229,
 		index_id = 361,
 		code = 733,
-		group_type = 30229,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -21131,16 +21131,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[188] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 302109,
+		type = 2,
+		trans_type = 3,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 302109,
+		hide = 0,
+		group_type = 30210,
 		index_id = 362,
 		code = 188,
-		group_type = 30210,
-		trans_type = 3,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -21192,16 +21192,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[189] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30211,
 		index_id = 363,
 		code = 189,
-		group_type = 30211,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -21234,16 +21234,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[382] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30317,
 		index_id = 364,
 		code = 382,
-		group_type = 30317,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -21277,16 +21277,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[469] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30318,
 		index_id = 365,
 		code = 469,
-		group_type = 30318,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -21319,16 +21319,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[321] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30220,
 		index_id = 366,
 		code = 321,
-		group_type = 30220,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -21354,16 +21354,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[322] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30221,
 		index_id = 367,
 		code = 322,
-		group_type = 30221,
-		trans_type = 0,
 		share_group_id = {
 			30224
 		},
@@ -21398,16 +21398,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[324] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30223,
 		index_id = 368,
 		code = 324,
-		group_type = 30223,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -21441,16 +21441,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[635] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30224,
 		index_id = 369,
 		code = 635,
-		group_type = 30224,
-		trans_type = 0,
 		share_group_id = {
 			30221
 		},
@@ -21475,16 +21475,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[661] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30225,
 		index_id = 370,
 		code = 661,
-		group_type = 30225,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -21507,16 +21507,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[190] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 303019,
+		type = 3,
+		trans_type = 3,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 303019,
+		hide = 0,
+		group_type = 30301,
 		index_id = 371,
 		code = 190,
-		group_type = 30301,
-		trans_type = 3,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -21551,16 +21551,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[191] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 303029,
+		type = 3,
+		trans_type = 3,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 303029,
+		hide = 0,
+		group_type = 30302,
 		index_id = 372,
 		code = 191,
-		group_type = 30302,
-		trans_type = 3,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -21595,16 +21595,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[192] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30303,
 		index_id = 373,
 		code = 192,
-		group_type = 30303,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -21631,16 +21631,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[193] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30304,
 		index_id = 374,
 		code = 193,
-		group_type = 30304,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -21667,16 +21667,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[195] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30306,
 		index_id = 375,
 		code = 195,
-		group_type = 30306,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -21710,16 +21710,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[196] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30307,
 		index_id = 376,
 		code = 196,
-		group_type = 30307,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -21745,16 +21745,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[197] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 303089,
+		type = 3,
+		trans_type = 3,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 303089,
+		hide = 0,
+		group_type = 30308,
 		index_id = 377,
 		code = 197,
-		group_type = 30308,
-		trans_type = 3,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -21789,16 +21789,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[198] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30309,
 		index_id = 378,
 		code = 198,
-		group_type = 30309,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -21841,16 +21841,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[199] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30310,
 		index_id = 379,
 		code = 199,
-		group_type = 30310,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -21884,16 +21884,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[200] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30311,
 		index_id = 380,
 		code = 200,
-		group_type = 30311,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -21940,16 +21940,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[201] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30312,
 		index_id = 381,
 		code = 201,
-		group_type = 30312,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -21992,16 +21992,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[202] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30313,
 		index_id = 382,
 		code = 202,
-		group_type = 30313,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22027,16 +22027,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[203] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30314,
 		index_id = 383,
 		code = 203,
-		group_type = 30314,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -22062,16 +22062,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[605] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30319,
 		index_id = 384,
 		code = 605,
-		group_type = 30319,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22116,16 +22116,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[707] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30320,
 		index_id = 385,
 		code = 707,
-		group_type = 30320,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22148,16 +22148,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[740] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30321,
 		index_id = 386,
 		code = 740,
-		group_type = 30321,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22180,16 +22180,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[204] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30401,
 		index_id = 387,
 		code = 204,
-		group_type = 30401,
-		trans_type = 0,
 		share_group_id = {
 			30408
 		},
@@ -22224,16 +22224,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[205] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30402,
 		index_id = 388,
 		code = 205,
-		group_type = 30402,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22267,16 +22267,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[206] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30403,
 		index_id = 389,
 		code = 206,
-		group_type = 30403,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22309,16 +22309,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[207] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30404,
 		index_id = 390,
 		code = 207,
-		group_type = 30404,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22352,16 +22352,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[383] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30406,
 		index_id = 391,
 		code = 383,
-		group_type = 30406,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22395,16 +22395,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[367] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30405,
 		index_id = 392,
 		code = 367,
-		group_type = 30405,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22447,16 +22447,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[510] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30407,
 		index_id = 393,
 		code = 510,
-		group_type = 30407,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22490,16 +22490,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[636] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30408,
 		index_id = 394,
 		code = 636,
-		group_type = 30408,
-		trans_type = 0,
 		share_group_id = {
 			30401
 		},
@@ -22524,16 +22524,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[755] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30409,
 		index_id = 395,
 		code = 755,
-		group_type = 30409,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -22556,16 +22556,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[320] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30511,
 		index_id = 396,
 		code = 320,
-		group_type = 30511,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -22608,16 +22608,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[208] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 305019,
+		type = 5,
+		trans_type = 10,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 305019,
+		hide = 0,
+		group_type = 30501,
 		index_id = 397,
 		code = 208,
-		group_type = 30501,
-		trans_type = 10,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22652,16 +22652,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[209] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 305029,
+		type = 5,
+		trans_type = 10,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 305029,
+		hide = 0,
+		group_type = 30502,
 		index_id = 398,
 		code = 209,
-		group_type = 30502,
-		trans_type = 10,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22696,16 +22696,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[210] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 305039,
+		type = 5,
+		trans_type = 10,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 305039,
+		hide = 0,
+		group_type = 30503,
 		index_id = 399,
 		code = 210,
-		group_type = 30503,
-		trans_type = 10,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22758,16 +22758,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[211] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 305049,
+		type = 5,
+		trans_type = 10,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 305049,
+		hide = 0,
+		group_type = 30504,
 		index_id = 400,
 		code = 211,
-		group_type = 30504,
-		trans_type = 10,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22820,16 +22820,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[212] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30505,
 		index_id = 401,
 		code = 212,
-		group_type = 30505,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22872,16 +22872,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[213] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30506,
 		index_id = 402,
 		code = 213,
-		group_type = 30506,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22916,16 +22916,16 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_data_group[368] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30507,
 		index_id = 403,
 		code = 368,
-		group_type = 30507,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -22958,16 +22958,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[215] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30508,
 		index_id = 404,
 		code = 215,
-		group_type = 30508,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -23010,16 +23010,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[214] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30512,
 		index_id = 405,
 		code = 214,
-		group_type = 30512,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -23053,16 +23053,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[606] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30513,
 		index_id = 406,
 		code = 606,
-		group_type = 30513,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -23096,16 +23096,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[425] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30514,
 		index_id = 407,
 		code = 425,
-		group_type = 30514,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -23148,16 +23148,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[706] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30516,
 		index_id = 408,
 		code = 706,
-		group_type = 30516,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -23180,16 +23180,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[217] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30510,
 		index_id = 409,
 		code = 217,
-		group_type = 30510,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -23234,16 +23234,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[734] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30517,
 		index_id = 410,
 		code = 734,
-		group_type = 30517,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -23266,16 +23266,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[218] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30601,
 		index_id = 411,
 		code = 218,
-		group_type = 30601,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -23301,16 +23301,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[219] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30602,
 		index_id = 412,
 		code = 219,
-		group_type = 30602,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -23336,16 +23336,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[220] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30603,
 		index_id = 413,
 		code = 220,
-		group_type = 30603,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -23371,16 +23371,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[221] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30604,
 		index_id = 414,
 		code = 221,
-		group_type = 30604,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -23403,16 +23403,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[222] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 306059,
+		type = 6,
+		trans_type = 6,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 306059,
+		hide = 0,
+		group_type = 30605,
 		index_id = 415,
 		code = 222,
-		group_type = 30605,
-		trans_type = 6,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -23457,16 +23457,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[223] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30606,
 		index_id = 416,
 		code = 223,
-		group_type = 30606,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -23499,16 +23499,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[426] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30607,
 		index_id = 417,
 		code = 426,
-		group_type = 30607,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -23551,16 +23551,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[470] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30608,
 		index_id = 418,
 		code = 470,
-		group_type = 30608,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -23594,16 +23594,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[471] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30609,
 		index_id = 419,
 		code = 471,
-		group_type = 30609,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -23637,16 +23637,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[224] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30701,
 		index_id = 420,
 		code = 224,
-		group_type = 30701,
-		trans_type = 0,
 		share_group_id = {
 			30710
 		},
@@ -23674,16 +23674,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[225] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30702,
 		index_id = 421,
 		code = 225,
-		group_type = 30702,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -23709,16 +23709,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[384] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30709,
 		index_id = 422,
 		code = 384,
-		group_type = 30709,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -23752,16 +23752,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[419] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30710,
 		index_id = 423,
 		code = 419,
-		group_type = 30710,
-		trans_type = 0,
 		share_group_id = {
 			30701
 		},
@@ -23806,16 +23806,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[226] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 307039,
+		type = 7,
+		trans_type = 7,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 307039,
+		hide = 0,
+		group_type = 30703,
 		index_id = 424,
 		code = 226,
-		group_type = 30703,
-		trans_type = 7,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -23850,16 +23850,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[227] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 307049,
+		type = 7,
+		trans_type = 7,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 307049,
+		hide = 0,
+		group_type = 30704,
 		index_id = 425,
 		code = 227,
-		group_type = 30704,
-		trans_type = 7,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -23894,16 +23894,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[228] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30705,
 		index_id = 426,
 		code = 228,
-		group_type = 30705,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -23946,16 +23946,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[229] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30706,
 		index_id = 427,
 		code = 229,
-		group_type = 30706,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -23998,16 +23998,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[230] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30707,
 		index_id = 428,
 		code = 230,
-		group_type = 30707,
-		trans_type = 0,
 		share_group_id = {
 			30711
 		},
@@ -24036,16 +24036,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[474] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30711,
 		index_id = 429,
 		code = 474,
-		group_type = 30711,
-		trans_type = 0,
 		share_group_id = {
 			30707
 		},
@@ -24090,16 +24090,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[594] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30713,
 		index_id = 430,
 		code = 594,
-		group_type = 30713,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -24122,16 +24122,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[231] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30708,
 		index_id = 431,
 		code = 231,
-		group_type = 30708,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -24176,16 +24176,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[639] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30714,
 		index_id = 432,
 		code = 639,
-		group_type = 30714,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -24208,16 +24208,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[731] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30717,
 		index_id = 433,
 		code = 731,
-		group_type = 30717,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -24240,16 +24240,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[520] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30712,
 		index_id = 434,
 		code = 520,
-		group_type = 30712,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -24283,16 +24283,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[660] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30715,
 		index_id = 435,
 		code = 660,
-		group_type = 30715,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -24315,16 +24315,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[703] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30716,
 		index_id = 436,
 		code = 703,
-		group_type = 30716,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -24347,16 +24347,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[338] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30801,
 		index_id = 437,
 		code = 338,
-		group_type = 30801,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24383,16 +24383,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[396] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30804,
 		index_id = 438,
 		code = 396,
-		group_type = 30804,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24419,16 +24419,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[339] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30802,
 		index_id = 439,
 		code = 339,
-		group_type = 30802,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24455,16 +24455,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[397] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30805,
 		index_id = 440,
 		code = 397,
-		group_type = 30805,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24491,16 +24491,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[340] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30803,
 		index_id = 441,
 		code = 340,
-		group_type = 30803,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24527,16 +24527,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[398] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 30806,
 		index_id = 442,
 		code = 398,
-		group_type = 30806,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24563,16 +24563,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[381] = {
-		type = 17,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 17,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 31701,
 		index_id = 443,
 		code = 381,
-		group_type = 31701,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24606,16 +24606,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[705] = {
-		type = 17,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 17,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 31702,
 		index_id = 444,
 		code = 705,
-		group_type = 31702,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24638,16 +24638,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[756] = {
-		type = 17,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 17,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 31703,
 		index_id = 445,
 		code = 756,
-		group_type = 31703,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24670,16 +24670,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[232] = {
-		type = 12,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 12,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 31201,
 		index_id = 446,
 		code = 232,
-		group_type = 31201,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -24702,16 +24702,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[472] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 31901,
 		index_id = 447,
 		code = 472,
-		group_type = 31901,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24745,16 +24745,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[233] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 401019,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 401019,
+		hide = 0,
+		group_type = 40101,
 		index_id = 448,
 		code = 233,
-		group_type = 40101,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24799,16 +24799,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[379] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40102,
 		index_id = 449,
 		code = 379,
-		group_type = 40102,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24842,16 +24842,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[672] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40109,
 		index_id = 450,
 		code = 672,
-		group_type = 40109,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24874,16 +24874,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[673] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40111,
 		index_id = 451,
 		code = 673,
-		group_type = 40111,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24906,16 +24906,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[696] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40113,
 		index_id = 452,
 		code = 696,
-		group_type = 40113,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24938,16 +24938,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[738] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40114,
 		index_id = 453,
 		code = 738,
-		group_type = 40114,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -24970,16 +24970,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[739] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40115,
 		index_id = 454,
 		code = 739,
-		group_type = 40115,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -25002,16 +25002,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[564] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40116,
 		index_id = 455,
 		code = 564,
-		group_type = 40116,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -25045,16 +25045,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[346] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40118,
 		index_id = 456,
 		code = 346,
-		group_type = 40118,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -25087,16 +25087,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[264] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40119,
 		index_id = 457,
 		code = 264,
-		group_type = 40119,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -25130,16 +25130,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[265] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40120,
 		index_id = 458,
 		code = 265,
-		group_type = 40120,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -25162,16 +25162,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[266] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40121,
 		index_id = 459,
 		code = 266,
-		group_type = 40121,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -25194,16 +25194,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[236] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 401239,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 401239,
+		hide = 0,
+		group_type = 40123,
 		index_id = 460,
 		code = 236,
-		group_type = 40123,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -25249,16 +25249,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[487] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40124,
 		index_id = 461,
 		code = 487,
-		group_type = 40124,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -25291,16 +25291,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[237] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40125,
 		index_id = 462,
 		code = 237,
-		group_type = 40125,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -25343,16 +25343,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[466] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40126,
 		index_id = 463,
 		code = 466,
-		group_type = 40126,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -25385,16 +25385,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[488] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40128,
 		index_id = 464,
 		code = 488,
-		group_type = 40128,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -25427,16 +25427,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[345] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40135,
 		index_id = 465,
 		code = 345,
-		group_type = 40135,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -25469,16 +25469,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[388] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40136,
 		index_id = 466,
 		code = 388,
-		group_type = 40136,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -25511,16 +25511,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[651] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40143,
 		index_id = 467,
 		code = 651,
-		group_type = 40143,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -25553,16 +25553,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[267] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40146,
 		index_id = 468,
 		code = 267,
-		group_type = 40146,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -25605,16 +25605,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[649] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40147,
 		index_id = 469,
 		code = 649,
-		group_type = 40147,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -25637,16 +25637,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[670] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40152,
 		index_id = 470,
 		code = 670,
-		group_type = 40152,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -25669,16 +25669,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[590] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40199,
 		index_id = 471,
 		code = 590,
-		group_type = 40199,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -25712,16 +25712,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[547] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40207,
 		index_id = 472,
 		code = 547,
-		group_type = 40207,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -25755,16 +25755,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[548] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40208,
 		index_id = 473,
 		code = 548,
-		group_type = 40208,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -25798,16 +25798,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[238] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40201,
 		index_id = 474,
 		code = 238,
-		group_type = 40201,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -25854,16 +25854,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[239] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 402029,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 402029,
+		hide = 0,
+		group_type = 40202,
 		index_id = 475,
 		code = 239,
-		group_type = 40202,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -25919,16 +25919,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[240] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 402039,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 402039,
+		hide = 0,
+		group_type = 40203,
 		index_id = 476,
 		code = 240,
-		group_type = 40203,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -25984,16 +25984,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[241] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 402049,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 402049,
+		hide = 0,
+		group_type = 40204,
 		index_id = 477,
 		code = 241,
-		group_type = 40204,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -26028,16 +26028,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[486] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40205,
 		index_id = 478,
 		code = 486,
-		group_type = 40205,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -26071,16 +26071,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[525] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40206,
 		index_id = 479,
 		code = 525,
-		group_type = 40206,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -26114,16 +26114,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[592] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40210,
 		index_id = 480,
 		code = 592,
-		group_type = 40210,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -26157,16 +26157,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[671] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40211,
 		index_id = 481,
 		code = 671,
-		group_type = 40211,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -26189,16 +26189,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[245] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40304,
 		index_id = 482,
 		code = 245,
-		group_type = 40304,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -26232,16 +26232,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[246] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40305,
 		index_id = 483,
 		code = 246,
-		group_type = 40305,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -26274,16 +26274,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[242] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 403019,
+		type = 3,
+		trans_type = 3,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 403019,
+		hide = 0,
+		group_type = 40301,
 		index_id = 484,
 		code = 242,
-		group_type = 40301,
-		trans_type = 3,
 		share_group_id = {
 			40307
 		},
@@ -26337,16 +26337,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[243] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40302,
 		index_id = 485,
 		code = 243,
-		group_type = 40302,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -26380,16 +26380,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[244] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40303,
 		index_id = 486,
 		code = 244,
-		group_type = 40303,
-		trans_type = 0,
 		share_group_id = {
 			40315
 		},
@@ -26438,16 +26438,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[422] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40307,
 		index_id = 487,
 		code = 422,
-		group_type = 40307,
-		trans_type = 0,
 		share_group_id = {
 			40301
 		},
@@ -26492,16 +26492,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[479] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40308,
 		index_id = 488,
 		code = 479,
-		group_type = 40308,
-		trans_type = 0,
 		share_group_id = {
 			49901
 		},
@@ -26536,16 +26536,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[483] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40309,
 		index_id = 489,
 		code = 483,
-		group_type = 40309,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -26579,16 +26579,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[527] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40310,
 		index_id = 490,
 		code = 527,
-		group_type = 40310,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -26622,16 +26622,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[640] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40314,
 		index_id = 491,
 		code = 640,
-		group_type = 40314,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -26654,16 +26654,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[737] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40317,
 		index_id = 492,
 		code = 737,
-		group_type = 40317,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -26686,16 +26686,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[549] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40312,
 		index_id = 493,
 		code = 549,
-		group_type = 40312,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -26728,16 +26728,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[546] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40311,
 		index_id = 494,
 		code = 546,
-		group_type = 40311,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -26771,16 +26771,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[568] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40313,
 		index_id = 495,
 		code = 568,
-		group_type = 40313,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -26803,16 +26803,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[634] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40315,
 		index_id = 496,
 		code = 634,
-		group_type = 40315,
-		trans_type = 0,
 		share_group_id = {
 			40303
 		},
@@ -26837,16 +26837,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[697] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40316,
 		index_id = 497,
 		code = 697,
-		group_type = 40316,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -26869,16 +26869,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[248] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40401,
 		index_id = 498,
 		code = 248,
-		group_type = 40401,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -26911,16 +26911,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[249] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40402,
 		index_id = 499,
 		code = 249,
-		group_type = 40402,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -26943,16 +26943,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[543] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40403,
 		index_id = 500,
 		code = 543,
-		group_type = 40403,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -26986,16 +26986,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[544] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40404,
 		index_id = 501,
 		code = 544,
-		group_type = 40404,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -27029,16 +27029,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[566] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40405,
 		index_id = 502,
 		code = 566,
-		group_type = 40405,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -27074,16 +27074,16 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_data_group[648] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40406,
 		index_id = 503,
 		code = 648,
-		group_type = 40406,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -27106,16 +27106,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[694] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40407,
 		index_id = 504,
 		code = 694,
-		group_type = 40407,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -27138,16 +27138,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[250] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40501,
 		index_id = 505,
 		code = 250,
-		group_type = 40501,
-		trans_type = 0,
 		share_group_id = {
 			40505
 		},
@@ -27192,16 +27192,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[251] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40502,
 		index_id = 506,
 		code = 251,
-		group_type = 40502,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -27244,16 +27244,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[529] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40503,
 		index_id = 507,
 		code = 529,
-		group_type = 40503,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -27298,16 +27298,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[545] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40504,
 		index_id = 508,
 		code = 545,
-		group_type = 40504,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -27340,16 +27340,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[593] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40505,
 		index_id = 509,
 		code = 593,
-		group_type = 40505,
-		trans_type = 0,
 		share_group_id = {
 			40501
 		},
@@ -27396,16 +27396,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[647] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40506,
 		index_id = 510,
 		code = 647,
-		group_type = 40506,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -27428,16 +27428,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[735] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40507,
 		index_id = 511,
 		code = 735,
-		group_type = 40507,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -27460,16 +27460,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[485] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40601,
 		index_id = 512,
 		code = 485,
-		group_type = 40601,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -27503,16 +27503,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[526] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40602,
 		index_id = 513,
 		code = 526,
-		group_type = 40602,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -27546,16 +27546,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[591] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40603,
 		index_id = 514,
 		code = 591,
-		group_type = 40603,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -27588,16 +27588,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[252] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40701,
 		index_id = 515,
 		code = 252,
-		group_type = 40701,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -27631,16 +27631,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[482] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40703,
 		index_id = 516,
 		code = 482,
-		group_type = 40703,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -27674,16 +27674,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[669] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40704,
 		index_id = 517,
 		code = 669,
-		group_type = 40704,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -27706,16 +27706,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[385] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40702,
 		index_id = 518,
 		code = 385,
-		group_type = 40702,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -27749,16 +27749,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[650] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40813,
 		index_id = 519,
 		code = 650,
-		group_type = 40813,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -27781,16 +27781,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[484] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40810,
 		index_id = 520,
 		code = 484,
-		group_type = 40810,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -27823,16 +27823,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[343] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40802,
 		index_id = 521,
 		code = 343,
-		group_type = 40802,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -27866,16 +27866,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[387] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40805,
 		index_id = 522,
 		code = 387,
-		group_type = 40805,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -27918,16 +27918,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[341] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40801,
 		index_id = 523,
 		code = 341,
-		group_type = 40801,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -27954,16 +27954,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[467] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40809,
 		index_id = 524,
 		code = 467,
-		group_type = 40809,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -28006,16 +28006,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[399] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40806,
 		index_id = 525,
 		code = 399,
-		group_type = 40806,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -28042,16 +28042,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[416] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40808,
 		index_id = 526,
 		code = 416,
-		group_type = 40808,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -28104,16 +28104,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[492] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40811,
 		index_id = 527,
 		code = 492,
-		group_type = 40811,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -28136,16 +28136,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[400] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40807,
 		index_id = 528,
 		code = 400,
-		group_type = 40807,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -28172,16 +28172,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[695] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40814,
 		index_id = 529,
 		code = 695,
-		group_type = 40814,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -28204,16 +28204,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[736] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40815,
 		index_id = 530,
 		code = 736,
-		group_type = 40815,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -28236,16 +28236,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[386] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40804,
 		index_id = 531,
 		code = 386,
-		group_type = 40804,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -28288,16 +28288,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[344] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40803,
 		index_id = 532,
 		code = 344,
-		group_type = 40803,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -28340,16 +28340,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[528] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 40812,
 		index_id = 533,
 		code = 528,
-		group_type = 40812,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -28382,16 +28382,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[253] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 501019,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 501019,
+		hide = 0,
+		group_type = 50101,
 		index_id = 534,
 		code = 253,
-		group_type = 50101,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -28431,16 +28431,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[254] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 501029,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 501029,
+		hide = 0,
+		group_type = 50102,
 		index_id = 535,
 		code = 254,
-		group_type = 50102,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -28487,16 +28487,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[255] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 501039,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 501039,
+		hide = 0,
+		group_type = 50103,
 		index_id = 536,
 		code = 255,
-		group_type = 50103,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -28546,16 +28546,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[256] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 501049,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 501049,
+		hide = 0,
+		group_type = 50104,
 		index_id = 537,
 		code = 256,
-		group_type = 50104,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -28605,16 +28605,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[623] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 50105,
 		index_id = 538,
 		code = 623,
-		group_type = 50105,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -28648,16 +28648,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[624] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 50106,
 		index_id = 539,
 		code = 624,
-		group_type = 50106,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -28691,16 +28691,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[625] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 50107,
 		index_id = 540,
 		code = 625,
-		group_type = 50107,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -28733,16 +28733,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[676] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 50108,
 		index_id = 541,
 		code = 676,
-		group_type = 50108,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -28776,16 +28776,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[677] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 50109,
 		index_id = 542,
 		code = 677,
-		group_type = 50109,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -28818,16 +28818,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[493] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 502049,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 502049,
+		hide = 0,
+		group_type = 50204,
 		index_id = 543,
 		code = 493,
-		group_type = 50204,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -28879,16 +28879,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[494] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 502059,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 502059,
+		hide = 0,
+		group_type = 50205,
 		index_id = 544,
 		code = 494,
-		group_type = 50205,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -28940,16 +28940,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[257] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 502019,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 502019,
+		hide = 0,
+		group_type = 50201,
 		index_id = 545,
 		code = 257,
-		group_type = 50201,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -28992,16 +28992,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[258] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 502029,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 502029,
+		hide = 0,
+		group_type = 50202,
 		index_id = 546,
 		code = 258,
-		group_type = 50202,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -29036,16 +29036,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[259] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 502039,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 502039,
+		hide = 0,
+		group_type = 50203,
 		index_id = 547,
 		code = 259,
-		group_type = 50203,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -29080,16 +29080,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[531] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 50207,
 		index_id = 548,
 		code = 531,
-		group_type = 50207,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -29112,16 +29112,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[532] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 50208,
 		index_id = 549,
 		code = 532,
-		group_type = 50208,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -29144,16 +29144,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[622] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 50209,
 		index_id = 550,
 		code = 622,
-		group_type = 50209,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -29187,16 +29187,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[675] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 50210,
 		index_id = 551,
 		code = 675,
-		group_type = 50210,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -29230,16 +29230,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[726] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 50212,
 		index_id = 552,
 		code = 726,
-		group_type = 50212,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -29262,16 +29262,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[674] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 50301,
 		index_id = 553,
 		code = 674,
-		group_type = 50301,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -29305,16 +29305,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[725] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 50302,
 		index_id = 554,
 		code = 725,
-		group_type = 50302,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -29337,16 +29337,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[621] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 50401,
 		index_id = 555,
 		code = 621,
-		group_type = 50401,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -29380,16 +29380,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[534] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 506019,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 506019,
+		hide = 0,
+		group_type = 50601,
 		index_id = 556,
 		code = 534,
-		group_type = 50601,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -29432,16 +29432,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[579] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 506029,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 506029,
+		hide = 0,
+		group_type = 50602,
 		index_id = 557,
 		code = 579,
-		group_type = 50602,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -29484,16 +29484,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[580] = {
-		type = 19,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 0,
+		type = 19,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 51901,
 		index_id = 558,
 		code = 580,
-		group_type = 51901,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -29526,16 +29526,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[415] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60102,
 		index_id = 559,
 		code = 415,
-		group_type = 60102,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -29568,16 +29568,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[506] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60106,
 		index_id = 560,
 		code = 506,
-		group_type = 60106,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -29611,16 +29611,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[563] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60109,
 		index_id = 561,
 		code = 563,
-		group_type = 60109,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -29653,16 +29653,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[722] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60112,
 		index_id = 562,
 		code = 722,
-		group_type = 60112,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -29685,16 +29685,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[504] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60104,
 		index_id = 563,
 		code = 504,
-		group_type = 60104,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -29728,16 +29728,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[505] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60105,
 		index_id = 564,
 		code = 505,
-		group_type = 60105,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -29771,16 +29771,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[490] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60103,
 		index_id = 565,
 		code = 490,
-		group_type = 60103,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -29814,16 +29814,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[562] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60108,
 		index_id = 566,
 		code = 562,
-		group_type = 60108,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -29857,16 +29857,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[596] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60110,
 		index_id = 567,
 		code = 596,
-		group_type = 60110,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -29900,16 +29900,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[680] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60111,
 		index_id = 568,
 		code = 680,
-		group_type = 60111,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -29932,16 +29932,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[541] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60107,
 		index_id = 569,
 		code = 541,
-		group_type = 60107,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -29975,16 +29975,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[501] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60201,
 		index_id = 570,
 		code = 501,
-		group_type = 60201,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -30018,16 +30018,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[559] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60202,
 		index_id = 571,
 		code = 559,
-		group_type = 60202,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -30061,16 +30061,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[681] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60203,
 		index_id = 572,
 		code = 681,
-		group_type = 60203,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -30093,16 +30093,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[721] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60204,
 		index_id = 573,
 		code = 721,
-		group_type = 60204,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -30125,16 +30125,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[414] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60301,
 		index_id = 574,
 		code = 414,
-		group_type = 60301,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -30167,16 +30167,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[542] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60304,
 		index_id = 575,
 		code = 542,
-		group_type = 60304,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -30210,16 +30210,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[413] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60302,
 		index_id = 576,
 		code = 413,
-		group_type = 60302,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -30262,16 +30262,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[489] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60303,
 		index_id = 577,
 		code = 489,
-		group_type = 60303,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -30314,16 +30314,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[560] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60305,
 		index_id = 578,
 		code = 560,
-		group_type = 60305,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -30357,16 +30357,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[597] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60306,
 		index_id = 579,
 		code = 597,
-		group_type = 60306,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -30400,16 +30400,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[500] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60501,
 		index_id = 580,
 		code = 500,
-		group_type = 60501,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -30443,16 +30443,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[410] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60502,
 		index_id = 581,
 		code = 410,
-		group_type = 60502,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -30496,16 +30496,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[561] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60503,
 		index_id = 582,
 		code = 561,
-		group_type = 60503,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -30539,16 +30539,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[411] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60505,
 		index_id = 583,
 		code = 411,
-		group_type = 60505,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -30581,16 +30581,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[412] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60506,
 		index_id = 584,
 		code = 412,
-		group_type = 60506,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -30633,16 +30633,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[595] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60507,
 		index_id = 585,
 		code = 595,
-		group_type = 60507,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -30676,16 +30676,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[678] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60508,
 		index_id = 586,
 		code = 678,
-		group_type = 60508,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -30708,16 +30708,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[720] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60509,
 		index_id = 587,
 		code = 720,
-		group_type = 60509,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -30740,16 +30740,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[502] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60701,
 		index_id = 588,
 		code = 502,
-		group_type = 60701,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -30783,16 +30783,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[540] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60702,
 		index_id = 589,
 		code = 540,
-		group_type = 60702,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -30826,16 +30826,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[503] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60801,
 		index_id = 590,
 		code = 503,
-		group_type = 60801,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -30868,16 +30868,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[558] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60802,
 		index_id = 591,
 		code = 558,
-		group_type = 60802,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -30911,16 +30911,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[679] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 60803,
 		index_id = 592,
 		code = 679,
-		group_type = 60803,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -30943,16 +30943,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[499] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70108,
 		index_id = 593,
 		code = 499,
-		group_type = 70108,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -30985,16 +30985,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[497] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70107,
 		index_id = 594,
 		code = 497,
-		group_type = 70107,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -31028,16 +31028,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[431] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70102,
 		index_id = 595,
 		code = 431,
-		group_type = 70102,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -31071,16 +31071,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[491] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70106,
 		index_id = 596,
 		code = 491,
-		group_type = 70106,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -31114,16 +31114,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[537] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70109,
 		index_id = 597,
 		code = 537,
-		group_type = 70109,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -31146,16 +31146,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[432] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70103,
 		index_id = 598,
 		code = 432,
-		group_type = 70103,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -31188,16 +31188,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[433] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70104,
 		index_id = 599,
 		code = 433,
-		group_type = 70104,
-		trans_type = 0,
 		share_group_id = {
 			70105
 		},
@@ -31233,16 +31233,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[475] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70105,
 		index_id = 600,
 		code = 475,
-		group_type = 70105,
-		trans_type = 0,
 		share_group_id = {
 			70104
 		},
@@ -31287,16 +31287,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[535] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70110,
 		index_id = 601,
 		code = 535,
-		group_type = 70110,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -31319,16 +31319,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[626] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70111,
 		index_id = 602,
 		code = 626,
-		group_type = 70111,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -31353,16 +31353,16 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_data_group[728] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70113,
 		index_id = 603,
 		code = 728,
-		group_type = 70113,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -31385,16 +31385,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[627] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70112,
 		index_id = 604,
 		code = 627,
-		group_type = 70112,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -31417,16 +31417,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[262] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70201,
 		index_id = 605,
 		code = 262,
-		group_type = 70201,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -31456,16 +31456,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[730] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70210,
 		index_id = 606,
 		code = 730,
-		group_type = 70210,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -31488,16 +31488,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[434] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 702029,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 702029,
+		hide = 0,
+		group_type = 70202,
 		index_id = 607,
 		code = 434,
-		group_type = 70202,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -31540,16 +31540,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[688] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70208,
 		index_id = 608,
 		code = 688,
-		group_type = 70208,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -31572,16 +31572,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[729] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70209,
 		index_id = 609,
 		code = 729,
-		group_type = 70209,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -31604,16 +31604,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[498] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70206,
 		index_id = 610,
 		code = 498,
-		group_type = 70206,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -31647,16 +31647,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[435] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70204,
 		index_id = 611,
 		code = 435,
-		group_type = 70204,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -31690,16 +31690,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[588] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70207,
 		index_id = 612,
 		code = 588,
-		group_type = 70207,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -31733,16 +31733,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[765] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70213,
 		index_id = 613,
 		code = 765,
-		group_type = 70213,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -31765,16 +31765,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[436] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70203,
 		index_id = 614,
 		code = 436,
-		group_type = 70203,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -31808,16 +31808,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[577] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70205,
 		index_id = 615,
 		code = 577,
-		group_type = 70205,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -31851,16 +31851,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[496] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70301,
 		index_id = 616,
 		code = 496,
-		group_type = 70301,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -31894,16 +31894,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[586] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70302,
 		index_id = 617,
 		code = 586,
-		group_type = 70302,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -31937,16 +31937,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[727] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70303,
 		index_id = 618,
 		code = 727,
-		group_type = 70303,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -31969,16 +31969,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[437] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70501,
 		index_id = 619,
 		code = 437,
-		group_type = 70501,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -32011,16 +32011,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[438] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70502,
 		index_id = 620,
 		code = 438,
-		group_type = 70502,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -32043,16 +32043,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[440] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70504,
 		index_id = 621,
 		code = 440,
-		group_type = 70504,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -32086,16 +32086,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[441] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70505,
 		index_id = 622,
 		code = 441,
-		group_type = 70505,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -32129,16 +32129,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[536] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70506,
 		index_id = 623,
 		code = 536,
-		group_type = 70506,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -32161,16 +32161,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[587] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70507,
 		index_id = 624,
 		code = 587,
-		group_type = 70507,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -32204,16 +32204,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[628] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70508,
 		index_id = 625,
 		code = 628,
-		group_type = 70508,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -32236,16 +32236,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[685] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70509,
 		index_id = 626,
 		code = 685,
-		group_type = 70509,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -32268,16 +32268,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[766] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70510,
 		index_id = 627,
 		code = 766,
-		group_type = 70510,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -32300,16 +32300,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[767] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70511,
 		index_id = 628,
 		code = 767,
-		group_type = 70511,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -32332,16 +32332,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[538] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 70701,
 		index_id = 629,
 		code = 538,
-		group_type = 70701,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -32364,16 +32364,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[539] = {
-		type = 18,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 18,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 71801,
 		index_id = 630,
 		code = 539,
-		group_type = 71801,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -32396,16 +32396,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[348] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 801029,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 801029,
+		hide = 0,
+		group_type = 80102,
 		index_id = 631,
 		code = 348,
-		group_type = 80102,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -32448,16 +32448,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[359] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80103,
 		index_id = 632,
 		code = 359,
-		group_type = 80103,
-		trans_type = 0,
 		share_group_id = {
 			80109
 		},
@@ -32485,16 +32485,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[395] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80104,
 		index_id = 633,
 		code = 395,
-		group_type = 80104,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -32537,16 +32537,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[701] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80105,
 		index_id = 634,
 		code = 701,
-		group_type = 80105,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -32569,16 +32569,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[745] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80106,
 		index_id = 635,
 		code = 745,
-		group_type = 80106,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -32601,16 +32601,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[637] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80109,
 		index_id = 636,
 		code = 637,
-		group_type = 80109,
-		trans_type = 0,
 		share_group_id = {
 			80103
 		},
@@ -32635,16 +32635,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[347] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80101,
 		index_id = 637,
 		code = 347,
-		group_type = 80101,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -32687,16 +32687,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[522] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80107,
 		index_id = 638,
 		code = 522,
-		group_type = 80107,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -32730,16 +32730,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[523] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80108,
 		index_id = 639,
 		code = 523,
-		group_type = 80108,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -32773,16 +32773,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[349] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 802019,
+		type = 2,
+		trans_type = 2,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 802019,
+		hide = 0,
+		group_type = 80201,
 		index_id = 640,
 		code = 349,
-		group_type = 80201,
-		trans_type = 2,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -32824,16 +32824,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[454] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80202,
 		index_id = 641,
 		code = 454,
-		group_type = 80202,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -32867,16 +32867,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[603] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80203,
 		index_id = 642,
 		code = 603,
-		group_type = 80203,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -32910,16 +32910,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[702] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80204,
 		index_id = 643,
 		code = 702,
-		group_type = 80204,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -32942,16 +32942,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[600] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80301,
 		index_id = 644,
 		code = 600,
-		group_type = 80301,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -32985,16 +32985,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[643] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80302,
 		index_id = 645,
 		code = 643,
-		group_type = 80302,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -33017,16 +33017,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[700] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80303,
 		index_id = 646,
 		code = 700,
-		group_type = 80303,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -33049,16 +33049,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[698] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80401,
 		index_id = 647,
 		code = 698,
-		group_type = 80401,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -33081,16 +33081,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[453] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80501,
 		index_id = 648,
 		code = 453,
-		group_type = 80501,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -33124,16 +33124,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[602] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80502,
 		index_id = 649,
 		code = 602,
-		group_type = 80502,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -33167,16 +33167,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[641] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80503,
 		index_id = 650,
 		code = 641,
-		group_type = 80503,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -33199,16 +33199,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[699] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80601,
 		index_id = 651,
 		code = 699,
-		group_type = 80601,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -33231,16 +33231,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[744] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80602,
 		index_id = 652,
 		code = 744,
-		group_type = 80602,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -33263,16 +33263,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[458] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80701,
 		index_id = 653,
 		code = 458,
-		group_type = 80701,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -33305,16 +33305,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[599] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80702,
 		index_id = 654,
 		code = 599,
-		group_type = 80702,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -33348,16 +33348,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[350] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80801,
 		index_id = 655,
 		code = 350,
-		group_type = 80801,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -33391,16 +33391,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[743] = {
-		type = 18,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 18,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 81801,
 		index_id = 656,
 		code = 743,
-		group_type = 81801,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -33423,16 +33423,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[351] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 901019,
+		type = 1,
+		trans_type = 1,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 901019,
+		hide = 0,
+		group_type = 90101,
 		index_id = 657,
 		code = 351,
-		group_type = 90101,
-		trans_type = 1,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -33485,16 +33485,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[452] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90102,
 		index_id = 658,
 		code = 452,
-		group_type = 90102,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -33528,16 +33528,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[457] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90103,
 		index_id = 659,
 		code = 457,
-		group_type = 90103,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -33571,16 +33571,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[601] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90104,
 		index_id = 660,
 		code = 601,
-		group_type = 90104,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -33613,16 +33613,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[645] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90105,
 		index_id = 661,
 		code = 645,
-		group_type = 90105,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -33645,16 +33645,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[646] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90106,
 		index_id = 662,
 		code = 646,
-		group_type = 90106,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -33677,16 +33677,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[642] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90107,
 		index_id = 663,
 		code = 642,
-		group_type = 90107,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -33709,16 +33709,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[394] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90111,
 		index_id = 664,
 		code = 394,
-		group_type = 90111,
-		trans_type = 0,
 		share_group_id = {
 			90112
 		},
@@ -33763,16 +33763,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[556] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90113,
 		index_id = 665,
 		code = 556,
-		group_type = 90113,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -33806,16 +33806,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[481] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90112,
 		index_id = 666,
 		code = 481,
-		group_type = 90112,
-		trans_type = 0,
 		share_group_id = {
 			90111
 		},
@@ -33850,16 +33850,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[653] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90114,
 		index_id = 667,
 		code = 653,
-		group_type = 90114,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -33893,16 +33893,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[456] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90201,
 		index_id = 668,
 		code = 456,
-		group_type = 90201,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -33935,16 +33935,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[598] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90202,
 		index_id = 669,
 		code = 598,
-		group_type = 90202,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -33978,16 +33978,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[524] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90301,
 		index_id = 670,
 		code = 524,
-		group_type = 90301,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -34021,16 +34021,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[455] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90302,
 		index_id = 671,
 		code = 455,
-		group_type = 90302,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -34064,16 +34064,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[654] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90303,
 		index_id = 672,
 		code = 654,
-		group_type = 90303,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -34107,16 +34107,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[352] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90401,
 		index_id = 673,
 		code = 352,
-		group_type = 90401,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -34150,16 +34150,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[652] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90402,
 		index_id = 674,
 		code = 652,
-		group_type = 90402,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -34193,16 +34193,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[353] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90501,
 		index_id = 675,
 		code = 353,
-		group_type = 90501,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -34245,16 +34245,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[604] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90502,
 		index_id = 676,
 		code = 604,
-		group_type = 90502,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -34288,16 +34288,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[418] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90503,
 		index_id = 677,
 		code = 418,
-		group_type = 90503,
-		trans_type = 0,
 		share_group_id = {
 			99901
 		},
@@ -34342,16 +34342,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[555] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90701,
 		index_id = 678,
 		code = 555,
-		group_type = 90701,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -34385,16 +34385,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[687] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 11,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 110101,
 		index_id = 679,
 		code = 687,
-		group_type = 110101,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -34417,16 +34417,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[686] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 11,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 110201,
 		index_id = 680,
 		code = 686,
-		group_type = 110201,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -34449,16 +34449,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[571] = {
-		type = 22,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 22,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960001,
 		index_id = 681,
 		code = 571,
-		group_type = 960001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -34491,16 +34491,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[613] = {
-		type = 24,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 24,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960002,
 		index_id = 682,
 		code = 613,
-		group_type = 960002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -34534,16 +34534,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[610] = {
-		type = 23,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 23,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960003,
 		index_id = 683,
 		code = 610,
-		group_type = 960003,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -34577,16 +34577,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[611] = {
-		type = 22,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 22,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960004,
 		index_id = 684,
 		code = 611,
-		group_type = 960004,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -34620,16 +34620,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[614] = {
-		type = 22,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 22,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960005,
 		index_id = 685,
 		code = 614,
-		group_type = 960005,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -34663,16 +34663,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[612] = {
-		type = 23,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 23,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960006,
 		index_id = 686,
 		code = 612,
-		group_type = 960006,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -34705,16 +34705,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[664] = {
-		type = 24,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 24,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960007,
 		index_id = 687,
 		code = 664,
-		group_type = 960007,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -34748,16 +34748,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[665] = {
-		type = 23,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 23,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960008,
 		index_id = 688,
 		code = 665,
-		group_type = 960008,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -34791,16 +34791,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[666] = {
-		type = 22,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 22,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960009,
 		index_id = 689,
 		code = 666,
-		group_type = 960009,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -34834,16 +34834,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[667] = {
-		type = 23,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 23,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960010,
 		index_id = 690,
 		code = 667,
-		group_type = 960010,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -34877,16 +34877,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[668] = {
-		type = 22,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 22,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960011,
 		index_id = 691,
 		code = 668,
-		group_type = 960011,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -34919,16 +34919,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[709] = {
-		type = 24,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 24,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960012,
 		index_id = 692,
 		code = 709,
-		group_type = 960012,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -34962,16 +34962,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[710] = {
-		type = 23,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 23,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960013,
 		index_id = 693,
 		code = 710,
-		group_type = 960013,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -35005,16 +35005,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[711] = {
-		type = 24,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 24,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960014,
 		index_id = 694,
 		code = 711,
-		group_type = 960014,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -35048,16 +35048,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[712] = {
-		type = 23,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 23,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960015,
 		index_id = 695,
 		code = 712,
-		group_type = 960015,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -35091,16 +35091,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[713] = {
-		type = 22,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 22,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960016,
 		index_id = 696,
 		code = 713,
-		group_type = 960016,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -35133,16 +35133,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[763] = {
-		type = 23,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 23,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960017,
 		index_id = 697,
 		code = 763,
-		group_type = 960017,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -35165,16 +35165,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[762] = {
-		type = 22,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 22,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960018,
 		index_id = 698,
 		code = 762,
-		group_type = 960018,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -35197,16 +35197,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[764] = {
-		type = 24,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 24,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960019,
 		index_id = 699,
 		code = 764,
-		group_type = 960019,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -35229,16 +35229,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[760] = {
-		type = 23,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 23,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960020,
 		index_id = 700,
 		code = 760,
-		group_type = 960020,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -35261,16 +35261,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[761] = {
-		type = 24,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 96,
-		trans_skin = 0,
+		type = 24,
+		trans_type = 0,
 		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 960021,
 		index_id = 701,
 		code = 761,
-		group_type = 960021,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -35293,16 +35293,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10001] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 101,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1010001,
 		index_id = 10001,
 		code = 10001,
-		group_type = 1010001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -35327,16 +35327,16 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_data_group[10002] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 101,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1010002,
 		index_id = 10002,
 		code = 10002,
-		group_type = 1010002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -35359,16 +35359,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10003] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 101,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1010003,
 		index_id = 10003,
 		code = 10003,
-		group_type = 1010003,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -35391,16 +35391,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10004] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 101,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1010004,
 		index_id = 10004,
 		code = 10004,
-		group_type = 1010004,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -35423,16 +35423,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10005] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 101,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1010005,
 		index_id = 10005,
 		code = 10005,
-		group_type = 1010005,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -35455,16 +35455,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10006] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 101,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1010006,
 		index_id = 10006,
 		code = 10006,
-		group_type = 1010006,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -35487,16 +35487,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10007] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 101,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1010007,
 		index_id = 10007,
 		code = 10007,
-		group_type = 1010007,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -35519,16 +35519,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10008] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 101,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1010008,
 		index_id = 10008,
 		code = 10008,
-		group_type = 1010008,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -35551,16 +35551,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10041] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 104,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1040001,
 		index_id = 10041,
 		code = 10041,
-		group_type = 1040001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -35583,16 +35583,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10042] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 104,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1040002,
 		index_id = 10042,
 		code = 10042,
-		group_type = 1040002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -35615,16 +35615,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10043] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 104,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1040003,
 		index_id = 10043,
 		code = 10043,
-		group_type = 1040003,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -35647,16 +35647,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10044] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 104,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1040004,
 		index_id = 10044,
 		code = 10044,
-		group_type = 1040004,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -35679,16 +35679,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10051] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 105,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1050001,
 		index_id = 10051,
 		code = 10051,
-		group_type = 1050001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -35711,16 +35711,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10052] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 105,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1050002,
 		index_id = 10052,
 		code = 10052,
-		group_type = 1050002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -35743,16 +35743,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10053] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 105,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1050003,
 		index_id = 10053,
 		code = 10053,
-		group_type = 1050003,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -35775,16 +35775,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10054] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 105,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1050004,
 		index_id = 10054,
 		code = 10054,
-		group_type = 1050004,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -35807,16 +35807,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10055] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 105,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1050005,
 		index_id = 10055,
 		code = 10055,
-		group_type = 1050005,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -35839,16 +35839,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10056] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 105,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1050006,
 		index_id = 10056,
 		code = 10056,
-		group_type = 1050006,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -35871,16 +35871,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10057] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 105,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1050007,
 		index_id = 10057,
 		code = 10057,
-		group_type = 1050007,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -35903,16 +35903,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10061] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 106,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1060001,
 		index_id = 10061,
 		code = 10061,
-		group_type = 1060001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -35935,16 +35935,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10062] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 106,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1060002,
 		index_id = 10062,
 		code = 10062,
-		group_type = 1060002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -35967,16 +35967,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10063] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 106,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1060003,
 		index_id = 10063,
 		code = 10063,
-		group_type = 1060003,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -35999,16 +35999,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10064] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 106,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1060004,
 		index_id = 10064,
 		code = 10064,
-		group_type = 1060004,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -36031,16 +36031,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10065] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 106,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1060005,
 		index_id = 10065,
 		code = 10065,
-		group_type = 1060005,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -36063,16 +36063,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10066] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 106,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1060006,
 		index_id = 10066,
 		code = 10066,
-		group_type = 1060006,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -36095,16 +36095,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10067] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 106,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1060007,
 		index_id = 10067,
 		code = 10067,
-		group_type = 1060007,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -36127,16 +36127,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10068] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 106,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1060008,
 		index_id = 10068,
 		code = 10068,
-		group_type = 1060008,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -36159,16 +36159,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10069] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 106,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1060009,
 		index_id = 10069,
 		code = 10069,
-		group_type = 1060009,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -36191,16 +36191,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10990] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 106,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1060010,
 		index_id = 10990,
 		code = 10990,
-		group_type = 1060010,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -36223,16 +36223,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10991] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 106,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1060011,
 		index_id = 10991,
 		code = 10991,
-		group_type = 1060011,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -36255,16 +36255,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10992] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 106,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1060012,
 		index_id = 10992,
 		code = 10992,
-		group_type = 1060012,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -36287,16 +36287,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10993] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 106,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1060013,
 		index_id = 10993,
 		code = 10993,
-		group_type = 1060013,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -36319,16 +36319,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10994] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 106,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1060014,
 		index_id = 10994,
 		code = 10994,
-		group_type = 1060014,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -36351,16 +36351,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10995] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 106,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1060015,
 		index_id = 10995,
 		code = 10995,
-		group_type = 1060015,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -36383,16 +36383,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10071] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 107,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1070001,
 		index_id = 10071,
 		code = 10071,
-		group_type = 1070001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -36415,16 +36415,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10072] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 107,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1070002,
 		index_id = 10072,
 		code = 10072,
-		group_type = 1070002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -36447,16 +36447,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10073] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 107,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1070003,
 		index_id = 10073,
 		code = 10073,
-		group_type = 1070003,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -36479,16 +36479,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10074] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 107,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1070004,
 		index_id = 10074,
 		code = 10074,
-		group_type = 1070004,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -36511,16 +36511,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10075] = {
-		type = 19,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 107,
-		trans_skin = 0,
+		type = 19,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1070005,
 		index_id = 10075,
 		code = 10075,
-		group_type = 1070005,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -36543,16 +36543,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10076] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 107,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1070006,
 		index_id = 10076,
 		code = 10076,
-		group_type = 1070006,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -36575,16 +36575,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10077] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 107,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1070007,
 		index_id = 10077,
 		code = 10077,
-		group_type = 1070007,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -36607,16 +36607,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10081] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 108,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1080001,
 		index_id = 10081,
 		code = 10081,
-		group_type = 1080001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -36639,16 +36639,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10082] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 108,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1080002,
 		index_id = 10082,
 		code = 10082,
-		group_type = 1080002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -36671,16 +36671,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10083] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 108,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1080003,
 		index_id = 10083,
 		code = 10083,
-		group_type = 1080003,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -36703,16 +36703,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10084] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 108,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1080004,
 		index_id = 10084,
 		code = 10084,
-		group_type = 1080004,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -36735,16 +36735,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10085] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 108,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1080005,
 		index_id = 10085,
 		code = 10085,
-		group_type = 1080005,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -36767,16 +36767,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10086] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 108,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1080006,
 		index_id = 10086,
 		code = 10086,
-		group_type = 1080006,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -36799,16 +36799,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10087] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 108,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1080007,
 		index_id = 10087,
 		code = 10087,
-		group_type = 1080007,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -36831,16 +36831,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10088] = {
-		type = 10,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 108,
-		trans_skin = 0,
+		type = 10,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1080008,
 		index_id = 10088,
 		code = 10088,
-		group_type = 1080008,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -36863,16 +36863,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10089] = {
-		type = 19,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 108,
-		trans_skin = 0,
+		type = 19,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1080009,
 		index_id = 10089,
 		code = 10089,
-		group_type = 1080009,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -36895,16 +36895,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10091] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 109,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1090001,
 		index_id = 10091,
 		code = 10091,
-		group_type = 1090001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -36927,16 +36927,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10092] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 109,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1090002,
 		index_id = 10092,
 		code = 10092,
-		group_type = 1090002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -36959,16 +36959,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10093] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 109,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1090003,
 		index_id = 10093,
 		code = 10093,
-		group_type = 1090003,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -36991,16 +36991,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10094] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 109,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1090004,
 		index_id = 10094,
 		code = 10094,
-		group_type = 1090004,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -37023,16 +37023,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10095] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 109,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1090005,
 		index_id = 10095,
 		code = 10095,
-		group_type = 1090005,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -37055,16 +37055,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10096] = {
-		type = 18,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 109,
-		trans_skin = 0,
+		type = 18,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1090006,
 		index_id = 10096,
 		code = 10096,
-		group_type = 1090006,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -37087,16 +37087,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10101] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 110,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1100001,
 		index_id = 10101,
 		code = 10101,
-		group_type = 1100001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -37119,16 +37119,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10102] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 110,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1100002,
 		index_id = 10102,
 		code = 10102,
-		group_type = 1100002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -37151,16 +37151,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10103] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 110,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1100003,
 		index_id = 10103,
 		code = 10103,
-		group_type = 1100003,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -37183,16 +37183,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10104] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 110,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1100004,
 		index_id = 10104,
 		code = 10104,
-		group_type = 1100004,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -37215,16 +37215,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10105] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 110,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1100005,
 		index_id = 10105,
 		code = 10105,
-		group_type = 1100005,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -37247,16 +37247,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10106] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 110,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1100006,
 		index_id = 10106,
 		code = 10106,
-		group_type = 1100006,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -37279,16 +37279,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10107] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 110,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1100007,
 		index_id = 10107,
 		code = 10107,
-		group_type = 1100007,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -37311,16 +37311,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10111] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 111,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1110001,
 		index_id = 10111,
 		code = 10111,
-		group_type = 1110001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -37343,16 +37343,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10112] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 111,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1110002,
 		index_id = 10112,
 		code = 10112,
-		group_type = 1110002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -37375,16 +37375,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10113] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 111,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1110003,
 		index_id = 10113,
 		code = 10113,
-		group_type = 1110003,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -37407,16 +37407,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10114] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 111,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1110004,
 		index_id = 10114,
 		code = 10114,
-		group_type = 1110004,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -37439,16 +37439,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10115] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 111,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1110005,
 		index_id = 10115,
 		code = 10115,
-		group_type = 1110005,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -37471,16 +37471,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10116] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 111,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1110006,
 		index_id = 10116,
 		code = 10116,
-		group_type = 1110006,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -37503,16 +37503,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10121] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 112,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1120001,
 		index_id = 10121,
 		code = 10121,
-		group_type = 1120001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -37535,16 +37535,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10122] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 112,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1120002,
 		index_id = 10122,
 		code = 10122,
-		group_type = 1120002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -37567,16 +37567,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10131] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 113,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1130001,
 		index_id = 10131,
 		code = 10131,
-		group_type = 1130001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -37599,16 +37599,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10132] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 113,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1130002,
 		index_id = 10132,
 		code = 10132,
-		group_type = 1130002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -37631,16 +37631,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10133] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 113,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1130003,
 		index_id = 10133,
 		code = 10133,
-		group_type = 1130003,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -37663,16 +37663,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10134] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 113,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1130004,
 		index_id = 10134,
 		code = 10134,
-		group_type = 1130004,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -37695,16 +37695,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10141] = {
-		type = 12,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 114,
-		trans_skin = 0,
+		type = 12,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1140001,
 		index_id = 10141,
 		code = 10141,
-		group_type = 1140001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -37727,16 +37727,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10142] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 114,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1140002,
 		index_id = 10142,
 		code = 10142,
-		group_type = 1140002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -37759,16 +37759,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10151] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 115,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1150001,
 		index_id = 10151,
 		code = 10151,
-		group_type = 1150001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -37791,16 +37791,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10152] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 115,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1150002,
 		index_id = 10152,
 		code = 10152,
-		group_type = 1150002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -37823,16 +37823,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10153] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 115,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1150003,
 		index_id = 10153,
 		code = 10153,
-		group_type = 1150003,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -37855,16 +37855,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10154] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 115,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1150004,
 		index_id = 10154,
 		code = 10154,
-		group_type = 1150004,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -37887,16 +37887,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10155] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 115,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1150005,
 		index_id = 10155,
 		code = 10155,
-		group_type = 1150005,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -37919,16 +37919,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10156] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 115,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1150006,
 		index_id = 10156,
 		code = 10156,
-		group_type = 1150006,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -37951,16 +37951,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10171] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 117,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1170001,
 		index_id = 10171,
 		code = 10171,
-		group_type = 1170001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -37983,16 +37983,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10172] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 117,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1170002,
 		index_id = 10172,
 		code = 10172,
-		group_type = 1170002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -38015,16 +38015,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10181] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 118,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1180001,
 		index_id = 10181,
 		code = 10181,
-		group_type = 1180001,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -38047,16 +38047,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[10182] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 118,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 1,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 1180002,
 		index_id = 10182,
 		code = 10182,
-		group_type = 1180002,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -38079,16 +38079,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20001] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 29901,
 		index_id = 20001,
 		code = 20001,
-		group_type = 29901,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -38114,16 +38114,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20002] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 29902,
 		index_id = 20002,
 		code = 20002,
-		group_type = 29902,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -38149,16 +38149,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20003] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 39901,
 		index_id = 20003,
 		code = 20003,
-		group_type = 39901,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -38184,16 +38184,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20004] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 39902,
 		index_id = 20004,
 		code = 20004,
-		group_type = 39902,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -38219,16 +38219,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20005] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 49901,
 		index_id = 20005,
 		code = 20005,
-		group_type = 49901,
-		trans_type = 0,
 		share_group_id = {
 			40308
 		},
@@ -38256,16 +38256,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20006] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 89901,
 		index_id = 20006,
 		code = 20006,
-		group_type = 89901,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -38291,16 +38291,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20007] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 19901,
 		index_id = 20007,
 		code = 20007,
-		group_type = 19901,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -38326,16 +38326,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20008] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 19902,
 		index_id = 20008,
 		code = 20008,
-		group_type = 19902,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -38361,16 +38361,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20009] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 39903,
 		index_id = 20009,
 		code = 20009,
-		group_type = 39903,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -38396,16 +38396,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20010] = {
-		type = 18,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 18,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 39904,
 		index_id = 20010,
 		code = 20010,
-		group_type = 39904,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -38431,16 +38431,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20011] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 49902,
 		index_id = 20011,
 		code = 20011,
-		group_type = 49902,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -38466,16 +38466,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20012] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 99901,
 		index_id = 20012,
 		code = 20012,
-		group_type = 99901,
-		trans_type = 0,
 		share_group_id = {
 			90503
 		},
@@ -38503,16 +38503,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20013] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 29903,
 		index_id = 20013,
 		code = 20013,
-		group_type = 29903,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -38538,16 +38538,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20014] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 29904,
 		index_id = 20014,
 		code = 20014,
-		group_type = 29904,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -38575,16 +38575,16 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_data_group[20015] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 49903,
 		index_id = 20015,
 		code = 20015,
-		group_type = 49903,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -38610,16 +38610,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20016] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 49904,
 		index_id = 20016,
 		code = 20016,
-		group_type = 49904,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -38645,16 +38645,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20017] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 89902,
 		index_id = 20017,
 		code = 20017,
-		group_type = 89902,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -38680,16 +38680,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20018] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 19903,
 		index_id = 20018,
 		code = 20018,
-		group_type = 19903,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -38715,16 +38715,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20019] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 39905,
 		index_id = 20019,
 		code = 20019,
-		group_type = 39905,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -38750,16 +38750,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20020] = {
-		type = 18,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 18,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 49905,
 		index_id = 20020,
 		code = 20020,
-		group_type = 49905,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -38785,16 +38785,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20021] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 49906,
 		index_id = 20021,
 		code = 20021,
-		group_type = 49906,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -38820,16 +38820,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20022] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 69901,
 		index_id = 20022,
 		code = 20022,
-		group_type = 69901,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -38855,16 +38855,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20023] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 29905,
 		index_id = 20023,
 		code = 20023,
-		group_type = 29905,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -38890,16 +38890,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20024] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 49907,
 		index_id = 20024,
 		code = 20024,
-		group_type = 49907,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -38925,16 +38925,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20025] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 5,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 59901,
 		index_id = 20025,
 		code = 20025,
-		group_type = 59901,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -38960,16 +38960,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20026] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 79901,
 		index_id = 20026,
 		code = 20026,
-		group_type = 79901,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -38995,16 +38995,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20027] = {
-		type = 18,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 18,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 89903,
 		index_id = 20027,
 		code = 20027,
-		group_type = 89903,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -39030,16 +39030,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20028] = {
-		type = 10,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 10,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 19904,
 		index_id = 20028,
 		code = 20028,
-		group_type = 19904,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -39065,16 +39065,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20029] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 39906,
 		index_id = 20029,
 		code = 20029,
-		group_type = 39906,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -39100,16 +39100,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20030] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 49908,
 		index_id = 20030,
 		code = 20030,
-		group_type = 49908,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -39135,16 +39135,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20031] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 49909,
 		index_id = 20031,
 		code = 20031,
-		group_type = 49909,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -39170,16 +39170,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20032] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 9,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 99902,
 		index_id = 20032,
 		code = 20032,
-		group_type = 99902,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -39205,16 +39205,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20033] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 19905,
 		index_id = 20033,
 		code = 20033,
-		group_type = 19905,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -39240,16 +39240,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20034] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 39907,
 		index_id = 20034,
 		code = 20034,
-		group_type = 39907,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -39275,16 +39275,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20035] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 69902,
 		index_id = 20035,
 		code = 20035,
-		group_type = 69902,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -39310,16 +39310,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20036] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 79902,
 		index_id = 20036,
 		code = 20036,
-		group_type = 79902,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -39345,16 +39345,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20037] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 89904,
 		index_id = 20037,
 		code = 20037,
-		group_type = 89904,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -39380,16 +39380,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20039] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 49910,
 		index_id = 20039,
 		code = 20039,
-		group_type = 49910,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -39415,16 +39415,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20038] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 1,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 19906,
 		index_id = 20038,
 		code = 20038,
-		group_type = 19906,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -39450,16 +39450,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20040] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 6,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 69903,
 		index_id = 20040,
 		code = 20040,
-		group_type = 69903,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -39485,16 +39485,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20041] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 7,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 79903,
 		index_id = 20041,
 		code = 20041,
-		group_type = 79903,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -39520,16 +39520,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20042] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 11,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 119901,
 		index_id = 20042,
 		code = 20042,
-		group_type = 119901,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -39555,16 +39555,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20043] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 2,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 29906,
 		index_id = 20043,
 		code = 20043,
-		group_type = 29906,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -39590,16 +39590,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20044] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 3,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 39908,
 		index_id = 20044,
 		code = 20044,
-		group_type = 39908,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -39625,16 +39625,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20045] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 4,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 49911,
 		index_id = 20045,
 		code = 20045,
-		group_type = 49911,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -39660,16 +39660,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20046] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 8,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 89905,
 		index_id = 20046,
 		code = 20046,
-		group_type = 89905,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -39695,16 +39695,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[20047] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 12,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 2,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 129901,
 		index_id = 20047,
 		code = 20047,
-		group_type = 129901,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -39730,16 +39730,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30001] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970701,
 		index_id = 30001,
 		code = 30001,
-		group_type = 970701,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -39765,16 +39765,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30002] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970702,
 		index_id = 30002,
 		code = 30002,
-		group_type = 970702,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -39800,16 +39800,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30003] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970201,
 		index_id = 30003,
 		code = 30003,
-		group_type = 970201,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -39835,16 +39835,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30004] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970703,
 		index_id = 30004,
 		code = 30004,
-		group_type = 970703,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -39870,16 +39870,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30005] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970501,
 		index_id = 30005,
 		code = 30005,
-		group_type = 970501,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -39905,16 +39905,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30006] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970601,
 		index_id = 30006,
 		code = 30006,
-		group_type = 970601,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -39940,16 +39940,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30007] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970401,
 		index_id = 30007,
 		code = 30007,
-		group_type = 970401,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -39975,16 +39975,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30008] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970602,
 		index_id = 30008,
 		code = 30008,
-		group_type = 970602,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -40010,16 +40010,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30009] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970402,
 		index_id = 30009,
 		code = 30009,
-		group_type = 970402,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -40045,16 +40045,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30010] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970502,
 		index_id = 30010,
 		code = 30010,
-		group_type = 970502,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -40080,16 +40080,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30011] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970202,
 		index_id = 30011,
 		code = 30011,
-		group_type = 970202,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -40115,16 +40115,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30012] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970403,
 		index_id = 30012,
 		code = 30012,
-		group_type = 970403,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -40150,16 +40150,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30013] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970301,
 		index_id = 30013,
 		code = 30013,
-		group_type = 970301,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -40185,16 +40185,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30014] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970404,
 		index_id = 30014,
 		code = 30014,
-		group_type = 970404,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -40220,16 +40220,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30015] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970101,
 		index_id = 30015,
 		code = 30015,
-		group_type = 970101,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -40255,16 +40255,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30016] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970102,
 		index_id = 30016,
 		code = 30016,
-		group_type = 970102,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -40290,16 +40290,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30017] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970503,
 		index_id = 30017,
 		code = 30017,
-		group_type = 970503,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -40325,16 +40325,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30018] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970203,
 		index_id = 30018,
 		code = 30018,
-		group_type = 970203,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -40360,16 +40360,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30019] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970504,
 		index_id = 30019,
 		code = 30019,
-		group_type = 970504,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -40395,16 +40395,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30020] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970204,
 		index_id = 30020,
 		code = 30020,
-		group_type = 970204,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -40430,16 +40430,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30021] = {
-		type = 8,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 8,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970801,
 		index_id = 30021,
 		code = 30021,
-		group_type = 970801,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -40473,16 +40473,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30022] = {
-		type = 12,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 12,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 971201,
 		index_id = 30022,
 		code = 30022,
-		group_type = 971201,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -40508,16 +40508,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30023] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970302,
 		index_id = 30023,
 		code = 30023,
-		group_type = 970302,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -40543,16 +40543,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30024] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970103,
 		index_id = 30024,
 		code = 30024,
-		group_type = 970103,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -40578,16 +40578,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30025] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970205,
 		index_id = 30025,
 		code = 30025,
-		group_type = 970205,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -40613,16 +40613,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30026] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970603,
 		index_id = 30026,
 		code = 30026,
-		group_type = 970603,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -40648,16 +40648,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30027] = {
-		type = 13,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 13,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 971301,
 		index_id = 30027,
 		code = 30027,
-		group_type = 971301,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -40683,16 +40683,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30028] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970206,
 		index_id = 30028,
 		code = 30028,
-		group_type = 970206,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -40718,16 +40718,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30029] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970104,
 		index_id = 30029,
 		code = 30029,
-		group_type = 970104,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -40753,16 +40753,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30030] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970207,
 		index_id = 30030,
 		code = 30030,
-		group_type = 970207,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -40785,16 +40785,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30031] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970505,
 		index_id = 30031,
 		code = 30031,
-		group_type = 970505,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -40820,16 +40820,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30032] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970105,
 		index_id = 30032,
 		code = 30032,
-		group_type = 970105,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -40855,16 +40855,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30033] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970704,
 		index_id = 30033,
 		code = 30033,
-		group_type = 970704,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -40887,16 +40887,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30034] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970303,
 		index_id = 30034,
 		code = 30034,
-		group_type = 970303,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -40922,16 +40922,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30035] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970304,
 		index_id = 30035,
 		code = 30035,
-		group_type = 970304,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -40957,16 +40957,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30036] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970106,
 		index_id = 30036,
 		code = 30036,
-		group_type = 970106,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -40992,16 +40992,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30037] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970506,
 		index_id = 30037,
 		code = 30037,
-		group_type = 970506,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -41027,16 +41027,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30038] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970405,
 		index_id = 30038,
 		code = 30038,
-		group_type = 970405,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -41059,16 +41059,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30039] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970604,
 		index_id = 30039,
 		code = 30039,
-		group_type = 970604,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -41094,16 +41094,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30040] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970507,
 		index_id = 30040,
 		code = 30040,
-		group_type = 970507,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -41129,16 +41129,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30041] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970705,
 		index_id = 30041,
 		code = 30041,
-		group_type = 970705,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -41164,16 +41164,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30042] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970305,
 		index_id = 30042,
 		code = 30042,
-		group_type = 970305,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -41196,16 +41196,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30043] = {
-		type = 3,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 3,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970306,
 		index_id = 30043,
 		code = 30043,
-		group_type = 970306,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -41231,16 +41231,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30044] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970508,
 		index_id = 30044,
 		code = 30044,
-		group_type = 970508,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"S",
@@ -41263,16 +41263,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30045] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970706,
 		index_id = 30045,
 		code = 30045,
-		group_type = 970706,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -41298,16 +41298,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30046] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970509,
 		index_id = 30046,
 		code = 30046,
-		group_type = 970509,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -41333,16 +41333,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30047] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970107,
 		index_id = 30047,
 		code = 30047,
-		group_type = 970107,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"D",
@@ -41368,16 +41368,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30048] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970707,
 		index_id = 30048,
 		code = 30048,
-		group_type = 970707,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -41400,16 +41400,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30049] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970108,
 		index_id = 30049,
 		code = 30049,
-		group_type = 970108,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -41435,16 +41435,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30050] = {
-		type = 4,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 4,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970406,
 		index_id = 30050,
 		code = 30050,
-		group_type = 970406,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -41470,16 +41470,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30051] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970109,
 		index_id = 30051,
 		code = 30051,
-		group_type = 970109,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -41505,16 +41505,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30052] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970110,
 		index_id = 30052,
 		code = 30052,
-		group_type = 970110,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -41540,16 +41540,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30053] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970208,
 		index_id = 30053,
 		code = 30053,
-		group_type = 970208,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -41575,16 +41575,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30054] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970708,
 		index_id = 30054,
 		code = 30054,
-		group_type = 970708,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -41610,16 +41610,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30055] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970209,
 		index_id = 30055,
 		code = 30055,
-		group_type = 970209,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -41642,16 +41642,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30056] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970111,
 		index_id = 30056,
 		code = 30056,
-		group_type = 970111,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -41677,16 +41677,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30057] = {
-		type = 5,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 5,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970510,
 		index_id = 30057,
 		code = 30057,
-		group_type = 970510,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -41709,16 +41709,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30059] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970210,
 		index_id = 30059,
 		code = 30059,
-		group_type = 970210,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -41744,16 +41744,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30058] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970211,
 		index_id = 30058,
 		code = 30058,
-		group_type = 970211,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -41779,16 +41779,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30060] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970212,
 		index_id = 30060,
 		code = 30060,
-		group_type = 970212,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -41814,16 +41814,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30061] = {
-		type = 6,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 6,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970605,
 		index_id = 30061,
 		code = 30061,
-		group_type = 970605,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -41846,16 +41846,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30062] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970112,
 		index_id = 30062,
 		code = 30062,
-		group_type = 970112,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"B",
@@ -41881,16 +41881,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30063] = {
-		type = 2,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 2,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970213,
 		index_id = 30063,
 		code = 30063,
-		group_type = 970213,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -41916,16 +41916,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30064] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970710,
 		index_id = 30064,
 		code = 30064,
-		group_type = 970710,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"C",
@@ -41951,16 +41951,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30065] = {
-		type = 7,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 7,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970709,
 		index_id = 30065,
 		code = 30065,
-		group_type = 970709,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"E",
@@ -41983,16 +41983,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30066] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970113,
 		index_id = 30066,
 		code = 30066,
-		group_type = 970113,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -42018,16 +42018,16 @@ end)()
 		}
 	}
 	pg.base.ship_data_group[30067] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970114,
 		index_id = 30067,
 		code = 30067,
-		group_type = 970114,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",
@@ -42055,16 +42055,16 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_data_group[30068] = {
-		type = 1,
-		redirect_id = 101,
-		hide = 0,
 		nationality = 97,
-		trans_skin = 0,
+		type = 1,
+		trans_type = 0,
 		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970115,
 		index_id = 30068,
 		code = 30068,
-		group_type = 970115,
-		trans_type = 0,
 		share_group_id = {},
 		property_hexagon = {
 			"A",

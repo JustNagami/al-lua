@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DTOUCH21009",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH21009",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 79902,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_nakhimov_ik_tone10/drom3d_nakhimov_ik_tone10",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "Do you like my cat ears?",
-			voice = "event:/dorm/drom3d_nakhimov_ik_tone10/drom3d_nakhimov_ik_tone10",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

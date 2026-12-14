@@ -9,8 +9,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "bg_underheaven_0",
 			dir = 1,
+			bgName = "bg_underheaven_0",
 			bgm = "theme-underheaven",
 			actor = 699010,
 			nameColor = "#A9F548FF",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -42,10 +42,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Buildings line the streets.",
 			typewriter = {
 				speed = 0.05,
@@ -56,10 +56,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Upon the earth, I walk.",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mountains and rivers intertwine.",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Atop the seas, I walk.",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Coastlines stretch on eternal.",
 			typewriter = {
 				speed = 0.05,
@@ -112,10 +112,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In the skies, I walk.",
 			typewriter = {
 				speed = 0.05,
@@ -126,10 +126,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The sun dyes the world white.",
 			typewriter = {
 				speed = 0.05,
@@ -140,10 +140,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In purest white, I walk.",
 			typewriter = {
 				speed = 0.05,
@@ -154,10 +154,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Through heaven, I walk.",
 			typewriter = {
 				speed = 0.05,
@@ -168,10 +168,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Upon me, your eyes gaze.",
 			typewriter = {
 				speed = 0.05,
@@ -182,10 +182,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "On my ears, songs of adoration echo.",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#BDBDBD",
 			side = 2,
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actorName = "The Chorus",
 			say = "P HT AOL OPLYVWOHUA",
 			typewriter = {
@@ -218,10 +218,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"I am The Hierophant.\"",
 			typewriter = {
 				speed = 0.05,
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Chorus",
+			side = 2,
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -254,10 +254,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Governor of harmony, promoter of discourse.\"",
 			typewriter = {
 				speed = 0.05,
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Chorus",
+			side = 2,
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -280,10 +280,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Chosen few, gather around.\"",
 			typewriter = {
 				speed = 0.05,
@@ -291,8 +291,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "The Chorus",
+			side = 2,
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -306,10 +306,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Accept my principles, and extol my name.\"",
 			typewriter = {
 				speed = 0.05,

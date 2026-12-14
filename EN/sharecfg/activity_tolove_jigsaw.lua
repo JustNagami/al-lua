@@ -16,14 +16,14 @@ pg.base.activity_tolove_jigsaw = {}
 
 ;(function()
 	pg.base.activity_tolove_jigsaw[1] = {
+		desc_demand = "If only my cooking were more palatable...",
+		portrait_up = "tianlangxing",
 		portrait_down = "lala_tolove",
 		after_story = "WEIXIANFAMINGPOJINZHONGWEITUO2",
-		item_icon = "liaolijun",
-		portrait_up = "tianlangxing",
-		id = 1,
-		desc_demand = "If only my cooking were more palatable...",
-		desc_bubble = "To make food delicious, you need care and precision! Oh, I just had a great idea!",
 		ship_id = 202201,
+		id = 1,
+		item_icon = "liaolijun",
+		desc_bubble = "To make food delicious, you need care and precision! Oh, I just had a great idea!",
 		need = {
 			1,
 			441,
@@ -49,14 +49,14 @@ pg.base.activity_tolove_jigsaw = {}
 		}
 	}
 	pg.base.activity_tolove_jigsaw[2] = {
+		desc_demand = "I'll do anything, and I mean ANYTHING, to sell more stuff, nya!",
+		portrait_up = "mingshi",
 		portrait_down = "lala_tolove",
 		after_story = "WEIXIANFAMINGPOJINZHONGWEITUO3",
-		item_icon = "wengwengjun",
-		portrait_up = "mingshi",
-		id = 2,
-		desc_demand = "I'll do anything, and I mean ANYTHING, to sell more stuff, nya!",
-		desc_bubble = "Whoa! This looks like a tough one~",
 		ship_id = 312013,
+		id = 2,
+		item_icon = "wengwengjun",
+		desc_bubble = "Whoa! This looks like a tough one~",
 		need = {
 			1,
 			441,
@@ -82,14 +82,14 @@ pg.base.activity_tolove_jigsaw = {}
 		}
 	}
 	pg.base.activity_tolove_jigsaw[3] = {
+		desc_demand = "I wish I could slack off all the time... Think you can make that happen?",
+		portrait_up = "changdao",
 		portrait_down = "lala_tolove",
 		after_story = "WEIXIANFAMINGPOJINZHONGWEITUO4",
-		item_icon = "yinshenpenwu",
-		portrait_up = "changdao",
-		id = 3,
-		desc_demand = "I wish I could slack off all the time... Think you can make that happen?",
-		desc_bubble = "Hmm... So she just wants to avoid getting found out?",
 		ship_id = 106013,
+		id = 3,
+		item_icon = "yinshenpenwu",
+		desc_bubble = "Hmm... So she just wants to avoid getting found out?",
 		need = {
 			1,
 			441,
@@ -115,14 +115,14 @@ pg.base.activity_tolove_jigsaw = {}
 		}
 	}
 	pg.base.activity_tolove_jigsaw[4] = {
+		desc_demand = "Let me preface this by saying I don't enjoy overtime. But if I must work extra...",
+		portrait_up = "dipulaikesi",
 		portrait_down = "lala_tolove",
 		after_story = "WEIXIANFAMINGPOJINZHONGWEITUO5",
-		item_icon = "yinshenerhuan",
-		portrait_up = "dipulaikesi",
-		id = 4,
-		desc_demand = "Let me preface this by saying I don't enjoy overtime. But if I must work extra...",
-		desc_bubble = "All you have to do is control your emotions and make yourself happy, right? I can help with that!",
 		ship_id = 903031,
+		id = 4,
+		item_icon = "yinshenerhuan",
+		desc_bubble = "All you have to do is control your emotions and make yourself happy, right? I can help with that!",
 		need = {
 			1,
 			441,
@@ -148,14 +148,14 @@ pg.base.activity_tolove_jigsaw = {}
 		}
 	}
 	pg.base.activity_tolove_jigsaw[5] = {
+		desc_demand = "I'm growin' a bunch of the Commander's favorite veggies, but it's slooow. Got a fix?",
+		portrait_up = "weizhang",
 		portrait_down = "lala_tolove",
 		after_story = "WEIXIANFAMINGPOJINZHONGWEITUO6",
-		item_icon = "jiguangqiang",
-		portrait_up = "weizhang",
-		id = 5,
-		desc_demand = "I'm growin' a bunch of the Commander's favorite veggies, but it's slooow. Got a fix?",
-		desc_bubble = "Pssh, this is easy stuff!",
 		ship_id = 305131,
+		id = 5,
+		item_icon = "jiguangqiang",
+		desc_bubble = "Pssh, this is easy stuff!",
 		need = {
 			1,
 			441,
@@ -181,14 +181,14 @@ pg.base.activity_tolove_jigsaw = {}
 		}
 	}
 	pg.base.activity_tolove_jigsaw[6] = {
+		desc_demand = "Heheh. I'm an investigator of the unknown, so I need a mysterious, exciting vibe at all times!",
+		portrait_up = "bulisituoer",
 		portrait_down = "lala_tolove",
 		after_story = "WEIXIANFAMINGPOJINZHONGWEITUO7",
-		item_icon = "fenweijun",
-		portrait_up = "bulisituoer",
-		id = 6,
-		desc_demand = "Heheh. I'm an investigator of the unknown, so I need a mysterious, exciting vibe at all times!",
-		desc_bubble = "Sounds like fun! Now I'm motivated!",
 		ship_id = 101491,
+		id = 6,
+		item_icon = "fenweijun",
+		desc_bubble = "Sounds like fun! Now I'm motivated!",
 		need = {
 			1,
 			441,
@@ -214,14 +214,14 @@ pg.base.activity_tolove_jigsaw = {}
 		}
 	}
 	pg.base.activity_tolove_jigsaw[7] = {
+		desc_demand = "As queen of the Royal Navy, I wish to cultivate a royal aura!",
+		portrait_up = "yilishabai",
 		portrait_down = "lala_tolove",
 		after_story = "WEIXIANFAMINGPOJINZHONGWEITUO8",
-		item_icon = "hualitoushi",
-		portrait_up = "yilishabai",
-		id = 7,
-		desc_demand = "As queen of the Royal Navy, I wish to cultivate a royal aura!",
-		desc_bubble = "I can do that. Leave it to me, Your Majesty!",
 		ship_id = 205011,
+		id = 7,
+		item_icon = "hualitoushi",
+		desc_bubble = "I can do that. Leave it to me, Your Majesty!",
 		need = {
 			1,
 			441,

@@ -140,12 +140,12 @@ return {
 			}
 		}
 	},
-	time = 1.5,
-	name = "",
 	init_effect = "",
+	name = "",
+	time = 1.5,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 150372,
-	picture = "",
-	last_effect = "Health",
-	desc = ""
+	last_effect = "Health"
 }

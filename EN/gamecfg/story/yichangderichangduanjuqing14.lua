@@ -30,12 +30,12 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Are you scared of them, maybe?",
 			typewriter = {
 				speed = 0.05,
@@ -53,13 +53,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "You truly have nerves of steel~",
 			typewriter = {
 				speed = 0.05,
@@ -67,13 +67,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Well then, may I let them check firsthand? Or... first-tentacle?",
 			typewriter = {
 				speed = 0.05,
@@ -81,13 +81,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "That's okay~ It takes time to get familiarized.",
 			typewriter = {
 				speed = 0.05,
@@ -95,13 +95,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Let's take it slowly~",
 			typewriter = {
 				speed = 0.05,

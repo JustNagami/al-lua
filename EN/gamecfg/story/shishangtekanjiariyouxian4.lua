@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
-			say = "Taking advantage of some free time between work, I make my way to the hot springs, hoping to rest my weary bones.",
 			bgm = "bar-soft",
+			say = "Taking advantage of some free time between work, I make my way to the hot springs, hoping to rest my weary bones.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			say = "When I arrive, though, something feels wrong. This place is normally bustling, and yet, today there's an eerie silence.",
 			typewriter = {
@@ -73,8 +73,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Duguay-Trouin appears, donning black silk oozing with steam.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -84,10 +84,10 @@ return {
 			actor = 802041,
 			actorName = "{playername}",
 			bgName = "star_level_bg_157",
+			say = "I just wanted to soak and recharge my batteries... Didn't expect someone else to be here.",
 			side = 2,
 			portrait = "zhihuiguan",
 			hideRecordIco = true,
-			say = "I just wanted to soak and recharge my batteries... Didn't expect someone else to be here.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -180,11 +180,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_157",
-			actor = 802041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 802041,
 			nameColor = "#A9F548FF",
 			say = "She stops herself mid-sentence and carefully examines me from top to bottom.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -219,10 +219,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 802041,
 			actorName = "{playername}",
 			say = "A \"cleansing\"? What do I need to do?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -278,11 +278,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_157",
-			actor = 802041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 802041,
 			nameColor = "#A9F548FF",
 			say = "With those words, she temptingly retreats to the edge of the hot spring and poses with a come-hither gesture.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -294,8 +294,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She smiles as she sticks her tongue out teasingly in anticipation of what's to come next.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -330,10 +330,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 802041,
 			actorName = "{playername}",
 			say = "Ahh... I get what you mean by \"purification\" now.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -344,10 +344,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 802041,
 			actorName = "{playername}",
 			say = "It's just an excuse to lure me into your trap, isn't it?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

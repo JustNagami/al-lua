@@ -1,13 +1,13 @@
 return {
-	id = "ISLANDSIDE00707",
 	mode = 10,
+	id = "ISLANDSIDE00707",
 	cam_dir = 1,
 	map = {},
 	scripts = {
 		{
+			say = "You called?",
 			animation = "talk",
 			characterId = 0,
-			say = "You called?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -41,9 +41,9 @@ return {
 			}
 		},
 		{
+			say = "It does. Haven't gotten much sleep lately.",
 			animation = "nod",
 			characterId = 0,
-			say = "It does. Haven't gotten much sleep lately.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -77,9 +77,9 @@ return {
 			}
 		},
 		{
+			say = "Thanks for the tip. I'll ask her about it.",
 			animation = "nod",
 			characterId = 0,
-			say = "Thanks for the tip. I'll ask her about it.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

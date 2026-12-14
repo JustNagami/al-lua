@@ -8,30 +8,30 @@ return {
 	},
 	scripts = {
 		{
-			actor = 499010,
-			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Ah, Commander and Navi, excellent timing. I'm in the middle of creating a new dessert.",
 			bgm = "qe-ova-1",
+			actor = 499010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Ah, Commander and Navi, excellent timing. I'm in the middle of creating a new dessert.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "Faced with the spine-chillingly red dessert, I find myself hesitating.",
@@ -66,10 +66,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "Navi",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{tb}... I dunno about this...",
 			typewriter = {
 				speed = 0.05,
@@ -103,12 +103,12 @@ return {
 			}
 		},
 		{
-			actor = 499010,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 499010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And... I'm quite curious to see your reaction when you taste it. Nothing wrong with that, right?",
 			typewriter = {
 				speed = 0.05,
@@ -129,10 +129,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, it'd be a shame for it to go waste, so I'll try it.",
 			typewriter = {
 				speed = 0.05,
@@ -140,13 +140,13 @@ return {
 			}
 		},
 		{
-			actor = 499010,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 499010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Great! Please be sure to chew it well and savor every last bite.",
 			typewriter = {
 				speed = 0.05,
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -166,13 +166,13 @@ return {
 			}
 		},
 		{
-			actor = 499010,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 499010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahh... Watching you enjoy my dessert one bite at a time – it's so wonderful ♪",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = -2,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "......",
 			typewriter = {
@@ -198,10 +198,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sorry, but it'll have to be another time. I still have some errands to run right now.",
 			typewriter = {
 				speed = 0.05,
@@ -212,10 +212,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = -2,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "Y-yeah, exactly! We've got things to get back to.",
 			typewriter = {
@@ -224,13 +224,13 @@ return {
 			}
 		},
 		{
-			actor = 499010,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 499010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's unfortunate. I'd hoped to see how you reacted...",
 			typewriter = {
 				speed = 0.05,
@@ -238,13 +238,13 @@ return {
 			}
 		},
 		{
-			actor = 499010,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 499010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's alright, though. I'll prepare many more soothing surprises for the next time.",
 			typewriter = {
 				speed = 0.05,
@@ -304,8 +304,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "While Roon's expression remains as gentle as always, the mood around her suddenly feels a bit tense.",
@@ -331,10 +331,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "Navi",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Uhh... I'll come with {tb} next time!",
 			typewriter = {
 				speed = 0.05,
@@ -355,8 +355,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "I bid farewell to Roon and leave with Navi.",
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "On our way home, Navi seemed to think deeply and gained some inspiration.",

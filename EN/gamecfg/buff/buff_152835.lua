@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 20.1,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "烧烬",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = -500
+				number = -500,
+				attr = "attackRating"
 			}
 		},
 		{
@@ -36,13 +36,13 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0,
 				attr = "cannonPower",
-				exposeGroup = 1,
 				time = 1,
 				cloakExpose = 36,
-				number = 130,
+				exposeGroup = 1,
 				dotType = 1,
-				k = 0
+				number = 130
 			}
 		},
 		{

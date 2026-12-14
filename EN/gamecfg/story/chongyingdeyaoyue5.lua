@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Summons From the Sakura Empire\n\n<size=45>The Mystery That Deepens</size>",
@@ -17,28 +17,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_111",
+			side = 2,
+			bgm = "story-newsakura",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Today's conference was held in a fancy pagoda in the garden.",
-			bgm = "story-newsakura",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "Just as Memphis predicted, the topics were mostly things that had already been covered.",
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "It was done in just under 30 minutes. After that, the Sakurans served us lunch and even shared a tour plan for the afternoon with us.",
@@ -145,27 +145,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_509",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_509",
 			say = "Following the map, Helena and I go on a walk, checking out the worthwhile spots around the garden.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -202,10 +202,10 @@ return {
 			portrait = 305110,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
+			actorName = "Mikasa",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Mikasa",
+			hidePaintObj = true,
 			say = "Hahaha! Going further back, Nagato once gifted this garden to Amagi as a place to bolster her health.",
 			typewriter = {
 				speed = 0.05,
@@ -216,10 +216,10 @@ return {
 			portrait = 305110,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
+			actorName = "Mikasa",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Mikasa",
+			hidePaintObj = true,
 			say = "It was relinquished to Akagi later on. Now it has merely come back into its original owner's hands.",
 			typewriter = {
 				speed = 0.05,
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "Just as I point out the lack of other people, we run into a fellow person admiring the scenery just around the corner.",
@@ -267,10 +267,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm pleased by your character. You conduct yourself with the appropriate dignity of one known far and wide.",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A chance encounter amongst beautiful scenery! This place is ideal for a trip together, wouldn't you agree?",
 			typewriter = {
 				speed = 0.05,
@@ -347,10 +347,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That being said, I've stepped down from all my official posts. For that reason, I wasn't in attendance on either of those occasions.",
 			typewriter = {
 				speed = 0.05,
@@ -387,10 +387,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The world should be led by young folks such as you. I'm actually quite enjoying this relaxing life, having been freed of my former obligations.",
 			typewriter = {
 				speed = 0.05,
@@ -437,28 +437,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_191",
+			bgm = "theme-misaka",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Helena and I follow Mikasa to a building detached from the garden.",
-			bgm = "theme-misaka",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -534,10 +534,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Slightly after that. I speak of the time up to when your consciousness completely vanishes as you approach death.",
 			typewriter = {
 				speed = 0.05,
@@ -574,10 +574,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As I was on the verge of death, for but a brief moment, I had something akin to a near-death experience.",
 			typewriter = {
 				speed = 0.05,
@@ -601,10 +601,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It expanded on and on until it finally transformed into a boundless white void.",
 			typewriter = {
 				speed = 0.05,
@@ -641,10 +641,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A blink of the eyes later, I awoke in a sickroom.",
 			typewriter = {
 				speed = 0.05,
@@ -668,10 +668,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My mind was again left in a cluttered state. Even the things I'd already grasped had come undone, reverting to being indecipherable.",
 			typewriter = {
 				speed = 0.05,
@@ -682,10 +682,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Quite the fascinating experience, aye, {playername}?",
 			typewriter = {
 				speed = 0.05,
@@ -761,10 +761,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nay. A shame.",
 			typewriter = {
 				speed = 0.05,
@@ -775,10 +775,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That being said, I'm not well-acquainted with otherworldly things of this nature.",
 			typewriter = {
 				speed = 0.05,
@@ -789,10 +789,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Had it been Musashi who experienced this, she would no doubt be able to describe it in better detail and remember more than I did.",
 			typewriter = {
 				speed = 0.05,
@@ -829,10 +829,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Even so, I daresay I have a rather good memory. I am certain beyond a doubt that I experienced something unusual whilst at death's door.",
 			typewriter = {
 				speed = 0.05,
@@ -879,30 +879,30 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Mikasa",
-			bgName = "bg_story_mikasa",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "It is you, {playername}, Commander of the Azur Lane – you are that giant mystery.",
+			bgName = "bg_story_mikasa",
 			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "It is you, {playername}, Commander of the Azur Lane – you are that giant mystery.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -910,8 +910,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Mikasa",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -923,8 +923,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Mikasa",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -949,8 +949,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Mikasa",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -962,8 +962,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Mikasa",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -975,8 +975,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Mikasa",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -988,8 +988,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Mikasa",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -1001,8 +1001,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Mikasa",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -1014,8 +1014,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Mikasa",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -1118,8 +1118,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Mikasa",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -1131,8 +1131,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Mikasa",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -1183,8 +1183,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Mikasa",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -1196,8 +1196,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Mikasa",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -1209,8 +1209,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Mikasa",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Pleasure, Leisure, and Treasure\n\n<size=45>39 Heat-Beating Summer Sacrament</size>",
@@ -17,30 +17,30 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{playername}",
+			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			hideRecordIco = true,
-			say = "(The ship's pool is supposed to be around here, I think...)",
 			bgm = "story-niceship-soft",
+			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "(The ship's pool is supposed to be around here, I think...)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -48,11 +48,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = "home",
 			say = "La la la la laaa~♪",
@@ -66,11 +66,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Alsaaace~ The fleet's aaace~♪",
@@ -84,11 +84,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Fearless fighter, here with the Commander~",
@@ -102,14 +102,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 805031,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "I spot Alsace, soaking in the pool and singing an odd song to herself while she sucks on a popsicle.",
 			typewriter = {
 				speed = 0.05,
@@ -117,14 +117,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 805031,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Either her senses are dulled by the heat, or she's so relaxed that she's not paying attention...",
 			typewriter = {
 				speed = 0.05,
@@ -132,14 +132,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 805031,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Whichever it is, she doesn't seem to realize that I'm here.",
 			typewriter = {
 				speed = 0.05,
@@ -157,15 +157,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
-			live2d = true,
+			hidePaintObj = true,
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 805031,
-			actorName = "{playername}",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Ahem...",
 			typewriter = {
 				speed = 0.05,
@@ -173,15 +173,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
-			live2d = true,
+			hidePaintObj = true,
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 805031,
-			actorName = "{playername}",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Alsace?",
 			typewriter = {
 				speed = 0.05,
@@ -189,11 +189,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = "main3",
 			say = "C-Commander?! If you're coming in, wait a sec! I'm looking for something right now...",
@@ -207,14 +207,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 805031,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "When she notices me, Alsace suddenly panics. In the commotion, she drops her sunglasses into the pool.",
 			typewriter = {
 				speed = 0.05,
@@ -222,11 +222,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I-I can't find it... My Commander brainwave interceptor!",
@@ -240,14 +240,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 805031,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "(She had her sunglasses on until just now... Did she not notice?)",
 			typewriter = {
 				speed = 0.05,
@@ -255,14 +255,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 805031,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "I get into the pool and pick up her sunglasses for her.",
 			typewriter = {
 				speed = 0.05,
@@ -270,14 +270,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
-			live2d = true,
+			hidePaintObj = true,
 			hideRecordIco = true,
 			actor = 805031,
-			actorName = "{playername}",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Commander brainwave interceptor... Would those happen to be these sunglasses?",
 			typewriter = {
 				speed = 0.05,
@@ -285,11 +285,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Y-y-y-yeah... Thanks, Commander.",
@@ -303,14 +303,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 805031,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "She accepts them and puts them back on her face, still a little flustered.",
 			typewriter = {
 				speed = 0.05,
@@ -318,11 +318,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = "main1",
 			say = "Ahem! Status, fully recovered. Temperatures normal.",
@@ -336,11 +336,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Awaiting your orders, Commander.",
@@ -354,14 +354,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
-			live2d = true,
+			hidePaintObj = true,
 			hideRecordIco = true,
 			actor = 805031,
-			actorName = "{playername}",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "(She's making a big show of being fine...)",
 			typewriter = {
 				speed = 0.05,
@@ -369,14 +369,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
-			live2d = true,
+			hidePaintObj = true,
 			hideRecordIco = true,
 			actor = 805031,
-			actorName = "{playername}",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "I just came here to swim, and I happened to find you here. Kick back and relax, okay?",
 			typewriter = {
 				speed = 0.05,
@@ -384,11 +384,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Emotion module is being liquid-cooled.",
@@ -402,11 +402,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Due to a likelihood of prolonged contact with the Commander, this one has been liquid-cooling my module to avoid overheating...",
@@ -420,14 +420,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
-			live2d = true,
+			hidePaintObj = true,
 			hideRecordIco = true,
 			actor = 805031,
-			actorName = "{playername}",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "If you stay in the water forever, you won't get to join in the festivities inside.",
 			typewriter = {
 				speed = 0.05,
@@ -435,14 +435,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
-			live2d = true,
+			hidePaintObj = true,
 			hideRecordIco = true,
 			actor = 805031,
-			actorName = "{playername}",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Wanna walk around with me?",
 			typewriter = {
 				speed = 0.05,
@@ -450,11 +450,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = "headtouch",
 			say = "Commander, are you inviting me on a date...?",
@@ -478,11 +478,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Ah... Aah... Whoa...",
@@ -496,14 +496,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 805031,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Hearing my affirmative answer, Alsace suddenly starts trembling.",
 			typewriter = {
 				speed = 0.05,
@@ -511,14 +511,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 805031,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "(Is it just me, or is the pool getting hot awfully fast?)",
 			typewriter = {
 				speed = 0.05,
@@ -526,14 +526,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
-			live2d = true,
+			hidePaintObj = true,
 			hideRecordIco = true,
 			actor = 805031,
-			actorName = "{playername}",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Alsace? You okay there?",
 			typewriter = {
 				speed = 0.05,
@@ -541,11 +541,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Commander brainwave interceptor... malfunctioning... I-I'm losing control...",
@@ -559,11 +559,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "The liquid-cooling was supposed to outpace my emotion module... No, no, no, no!",
@@ -577,11 +577,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "O-oooh, the Commander's getting even closer...",
@@ -595,11 +595,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Visual module malfunctioning! Thought module connection going haywire!",
@@ -613,11 +613,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I-I'm going to explode!",
@@ -631,14 +631,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 805031,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Alsace panics more and more. Her sunglasses fall off again at some point, too.",
 			typewriter = {
 				speed = 0.05,
@@ -646,14 +646,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 805031,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "I don't know if it's because of her higher body temperature or pure embarrassment...",
 			typewriter = {
 				speed = 0.05,
@@ -661,14 +661,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 805031,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "...But her fair skin visibly turns a shade of pink.",
 			typewriter = {
 				speed = 0.05,
@@ -676,11 +676,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = "touch",
 			say = "I-I'm losing my ability to move...",
@@ -694,14 +694,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 805031,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Alsace goes limp and collapses right into my arms.",
 			typewriter = {
 				speed = 0.05,
@@ -709,11 +709,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I-I might need a more efficient liquid-cooling method...",
@@ -727,11 +727,11 @@ return {
 			}
 		},
 		{
-			actor = 805031,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_133",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805031,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Mm...♡",

@@ -7,15 +7,15 @@ return {
 			style = {
 				text = "Open the management menu.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 237.37,
+				dir = 1,
 				posX = 558.45,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandUI(Clone)/top/btn_container/device",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandUI(Clone)/top/btn_container/device"
 			}
 		},
 		{
@@ -24,15 +24,15 @@ return {
 			style = {
 				text = "Tap the Collection.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = -299.38,
+				dir = 1,
 				posX = 64.2,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandDeviceUI(Clone)/panel/btn_container/book",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandDeviceUI(Clone)/panel/btn_container/book"
 			}
 		}
 	}

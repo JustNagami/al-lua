@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
-			say = "Enterprise sent me a message that convinced me that I just had to check on her, so I went.",
 			bgm = "bar-soft",
+			say = "Enterprise sent me a message that convinced me that I just had to check on her, so I went.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			bgName = "star_level_bg_502",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "So, as rain falls around me, I arrive at an open-air bath in the woods. She's soaking in a tub and quickly notices me.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -65,10 +65,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_502",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 137061,
 			actorName = "{playername}",
 			say = "You sent me a message. \"You really can't soak for too long in a hot spring.\"",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -79,10 +79,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_502",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 137061,
 			actorName = "{playername}",
 			say = "You didn't reply after that, so I wanted to make sure you were fine.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -92,11 +92,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "On her cheeks, there are still the traces of a warm blush.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -106,11 +106,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "She becomes aware of my gaze and leans against the tub's edge, relaxing her shoulders while narrowing her eyes.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -148,8 +148,8 @@ return {
 			bgName = "star_level_bg_502",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She holds her long, wet hair up with her hand. The strands glisten around her fingers like coils of silver.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -161,8 +161,8 @@ return {
 			bgName = "star_level_bg_502",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "In her eyes, a vacant look. They're like two lakes resting in the morning mist.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -198,11 +198,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "She lightly nods her head at the showerhead lying to my side. I pick it up.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -225,11 +225,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "Before she can finish, a stream of water comes rushing out of the showerhead and splatters onto me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -240,10 +240,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_502",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 137061,
 			actorName = "{playername}",
 			say = "Uh... What were you going to say?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -279,11 +279,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "I turn the showerhead off, then Enterprise picks up a towel lying on the tub's rim and wipes my face with it.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -293,11 +293,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "She devotes her full concentration to it, and her movements are thorough and gentle.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -307,11 +307,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "Then, seeing how soaked my clothes are, she slightly furrows her brow and breathes a small sigh.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -360,11 +360,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "As she says that, she shifts her gaze to a point outside the floor-to-ceiling window, as though she's noticed something.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -374,11 +374,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "Turning around, I see that beyond the still-falling rain in the sky, a faint rainbow has formed.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -427,11 +427,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "Sitting reclined against the tub's edge, she softly leans close to me. Even through my clothes, I can clearly feel the mild warmth from her body.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 150172,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150172,
+	color = "red",
 	icon = 150172,
 	last_effect = "",
 	effect_list = {
@@ -17,9 +17,9 @@ return {
 			},
 			arg_list = {
 				attrUpperBound = 2,
-				attrInterval = "armorType",
+				attrLowerBound = 0,
 				skill_id = 150170,
-				attrLowerBound = 0
+				attrInterval = "armorType"
 			}
 		},
 		{

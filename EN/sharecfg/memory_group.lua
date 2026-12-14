@@ -430,14 +430,14 @@ pg.base.memory_group = {}
 ;(function()
 	pg.base.memory_group[1] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_main",
 		type = 1,
 		link_event = 0,
 		title = "Prologue",
 		auto_unlock = "",
 		subtype = 0,
 		id = 1,
-		icon = "title_main",
+		group_id = "",
 		memories = {
 			1,
 			2,
@@ -449,14 +449,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[2] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_main",
 		type = 1,
 		link_event = 0,
 		title = "Tora! Tora! Tora!",
 		auto_unlock = "",
 		subtype = 0,
 		id = 2,
-		icon = "title_main",
+		group_id = "",
 		memories = {
 			7,
 			8,
@@ -472,14 +472,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[3] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_main",
 		type = 1,
 		link_event = 0,
 		title = "Battle of Coral Sea",
 		auto_unlock = "",
 		subtype = 0,
 		id = 3,
-		icon = "title_main",
+		group_id = "",
 		memories = {
 			17,
 			18,
@@ -488,14 +488,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[4] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_main",
 		type = 1,
 		link_event = 0,
 		title = "Midway Showdown",
 		auto_unlock = "",
 		subtype = 0,
 		id = 4,
-		icon = "title_main",
+		group_id = "",
 		memories = {
 			20,
 			21,
@@ -510,14 +510,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[98] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_main",
 		type = 1,
 		link_event = 0,
 		title = "Unlock \"Fate Simulation.\" ",
 		auto_unlock = "",
 		subtype = 0,
 		id = 98,
-		icon = "title_main",
+		group_id = "",
 		memories = {
 			716,
 			717,
@@ -557,14 +557,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[99] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_main",
 		type = 1,
 		link_event = 0,
 		title = "Enter the Meowfficers! ",
 		auto_unlock = "",
 		subtype = 0,
 		id = 99,
-		icon = "title_main",
+		group_id = "",
 		memories = {
 			457,
 			458,
@@ -574,14 +574,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[100] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_main",
 		type = 1,
 		link_event = 0,
 		title = "Unlock the new Research feature. ",
 		auto_unlock = "",
 		subtype = 0,
 		id = 100,
-		icon = "title_main",
+		group_id = "",
 		memories = {
 			299,
 			300
@@ -589,14 +589,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[101] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Strive, Wish and Strategize ",
 		auto_unlock = "",
 		subtype = 2,
 		id = 101,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			29,
 			30,
@@ -608,14 +608,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[102] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Divergent Chessboard",
 		auto_unlock = "",
 		subtype = 1,
 		id = 102,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			35,
 			36,
@@ -640,14 +640,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[107] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Mid-Autumn Festival",
 		auto_unlock = "",
 		subtype = 3,
 		id = 107,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			107,
 			108,
@@ -660,14 +660,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[108] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Visitors Dyed in Red",
 		auto_unlock = "",
 		subtype = 1,
 		id = 108,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			114,
 			115,
@@ -691,14 +691,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[109] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Glorious Battle ",
 		auto_unlock = "",
 		subtype = 2,
 		id = 109,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			132,
 			133,
@@ -714,14 +714,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[110] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Witches' Eve",
 		auto_unlock = "",
 		subtype = 3,
 		id = 110,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			142,
 			143,
@@ -734,14 +734,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[111] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Bits of Courage",
 		auto_unlock = "",
 		subtype = 3,
 		id = 111,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			149,
 			150,
@@ -754,14 +754,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[112] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Lively Afternoon Tea Party",
 		auto_unlock = "",
 		subtype = 3,
 		id = 112,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			156,
 			157,
@@ -774,14 +774,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[113] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Sacred Love and Peace",
 		auto_unlock = "",
 		subtype = 3,
 		id = 113,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			163,
 			164,
@@ -795,14 +795,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[114] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Lunar New Year Celebration ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 114,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			171,
 			172,
@@ -815,14 +815,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[115] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Fallen Wings ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 115,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			178,
 			179,
@@ -841,14 +841,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[116] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Winter Offensive",
 		auto_unlock = "",
 		subtype = 3,
 		id = 116,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			189,
 			190,
@@ -861,14 +861,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[117] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "The Pursuit of Graf Spee ",
 		auto_unlock = "",
 		subtype = 2,
 		id = 117,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			196,
 			197,
@@ -883,14 +883,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[118] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Visitors From Another Dimension: Mission Cutscenes ",
 		auto_unlock = "",
 		subtype = 2,
 		id = 118,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			10036,
 			10037,
@@ -903,14 +903,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[119] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Visitors From Another Dimension: Stage Cutscenes ",
 		auto_unlock = "",
 		subtype = 2,
 		id = 119,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			10043,
 			10044,
@@ -924,14 +924,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[120] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "An Shan's Coloring Book ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 120,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			205,
 			206,
@@ -942,14 +942,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[121] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Fu Shun's Great Adventure ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 121,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			210,
 			211,
@@ -959,14 +959,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[122] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Sea Star on Shore",
 		auto_unlock = "",
 		subtype = 3,
 		id = 122,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			214,
 			215,
@@ -979,14 +979,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[123] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Winter's Crown ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 123,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			221,
 			222,
@@ -1010,14 +1010,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[124] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Flower Festival",
 		auto_unlock = "",
 		subtype = 3,
 		id = 124,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			239,
 			240,
@@ -1030,14 +1030,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[125] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "School Day Celebrations",
 		auto_unlock = "",
 		subtype = 3,
 		id = 125,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			253,
 			254,
@@ -1050,14 +1050,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[126] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "The War God's Return ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 126,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			10018,
 			10019,
@@ -1067,14 +1067,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[128] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Year 36 Z Class Z23-Sensei",
 		auto_unlock = "",
 		subtype = 3,
 		id = 128,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			10029,
 			10030,
@@ -1087,14 +1087,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[129] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Lady of Tomorrow",
 		auto_unlock = "",
 		subtype = 3,
 		id = 129,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			295,
 			296,
@@ -1104,14 +1104,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[131] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Ink-Stained Steel Sakura ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 131,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			10051,
 			10052,
@@ -1131,14 +1131,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[132] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Moonlit Overture ",
 		auto_unlock = "",
 		subtype = 2,
 		id = 132,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			10072,
 			10073,
@@ -1153,14 +1153,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[133] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Iris of Light and Dark ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 133,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			371,
 			372,
@@ -1177,14 +1177,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[134] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Angel or Devil in White? ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 134,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			382,
 			383,
@@ -1195,14 +1195,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[135] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Midsummer Sagittarius ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 135,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			401,
 			402,
@@ -1214,14 +1214,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[136] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Mikasa's Model Museum ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 136,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			407,
 			408,
@@ -1231,14 +1231,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[137] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Ceremonial Gala ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 137,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			432,
 			433,
@@ -1249,14 +1249,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[138] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "The Special Banquet",
 		auto_unlock = "",
 		subtype = 3,
 		id = 138,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			437,
 			438,
@@ -1268,14 +1268,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[139] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Sparkling Battle Star!",
 		auto_unlock = "",
 		subtype = 3,
 		id = 139,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			461,
 			462,
@@ -1285,14 +1285,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[141] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Trick or Treat Halloween Night! ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 141,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			494,
 			495,
@@ -1305,14 +1305,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[145] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "The Solomon Ranger",
 		auto_unlock = "",
 		subtype = 2,
 		id = 145,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			574,
 			575,
@@ -1329,14 +1329,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[146] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Operation: Christmas! ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 146,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			592,
 			593,
@@ -1349,14 +1349,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[147] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Blessed New Year",
 		auto_unlock = "",
 		subtype = 3,
 		id = 147,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			613,
 			614,
@@ -1369,14 +1369,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[148] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Crimson Echoes ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 148,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			620,
 			621,
@@ -1404,14 +1404,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[149] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Lunar New Yay-Yay-Year! ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 149,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			677,
 			678,
@@ -1424,14 +1424,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[150] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Air Raid Drills with Essex ",
 		auto_unlock = "",
 		subtype = 2,
 		id = 150,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			684,
 			685,
@@ -1442,14 +1442,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[151] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Stars of the Shimmering Fjord",
 		auto_unlock = "",
 		subtype = 2,
 		id = 151,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			696,
 			697,
@@ -1467,14 +1467,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[152] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "\"Virtual Connection Synchronicity\" - Daily Memorabilia",
 		auto_unlock = "",
 		subtype = 2,
 		id = 152,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			728,
 			729,
@@ -1487,14 +1487,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[153] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "\"Virtual Connection Synchronicity\" - Purification",
 		auto_unlock = "",
 		subtype = 2,
 		id = 153,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			735,
 			736,
@@ -1504,14 +1504,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[154] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "\"Virtual Connection Synchronicity\" - Task",
 		auto_unlock = "",
 		subtype = 2,
 		id = 154,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			739,
 			740,
@@ -1541,14 +1541,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[155] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Operation: Escape from Port!",
 		auto_unlock = "",
 		subtype = 3,
 		id = 155,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			763,
 			764,
@@ -1559,14 +1559,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[156] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "\"One Small Promise\" ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 156,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			775,
 			776,
@@ -1575,14 +1575,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[157] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Science Rules!",
 		auto_unlock = "",
 		subtype = 3,
 		id = 157,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			792,
 			793,
@@ -1593,14 +1593,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[158] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Scherzo of Iron and Blood",
 		auto_unlock = "",
 		subtype = 1,
 		id = 158,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			797,
 			798,
@@ -1627,14 +1627,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[159] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "A Prayer for Peace ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 159,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			818,
 			819,
@@ -1647,14 +1647,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[160] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Javelin's Monthly Manga ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 160,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			825,
 			826,
@@ -1665,14 +1665,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[161] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Wallflower in the Corner ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 161,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			840,
 			841,
@@ -1682,14 +1682,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[162] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Approaching Storm ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 162,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			830,
 			831,
@@ -1705,14 +1705,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[163] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Ashen Simulacrum ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 163,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			851,
 			852,
@@ -1751,14 +1751,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[164] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Superstar of the Blue Seas ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 164,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			884,
 			885,
@@ -1769,14 +1769,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[165] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Summer Festival ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 165,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			889,
 			890
@@ -1784,14 +1784,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[166] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_chara_rongyaodiantang",
 		type = 4,
 		link_event = 0,
 		title = "Hall of Fame",
 		auto_unlock = "",
 		subtype = 0,
 		id = 166,
-		icon = "title_chara_rongyaodiantang",
+		group_id = "",
 		memories = {
 			1874,
 			1869,
@@ -1806,14 +1806,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[167] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Empyreal Tragicomedy ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 167,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			907,
 			908,
@@ -1842,14 +1842,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[168] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Swept Away in the Moment ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 168,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			930,
 			931,
@@ -1859,14 +1859,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[169] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Crosswave ",
 		auto_unlock = "",
 		subtype = 2,
 		id = 169,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			934,
 			935,
@@ -1877,14 +1877,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[170] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "The Enigma and the Shark ",
 		auto_unlock = "",
 		subtype = 2,
 		id = 170,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			940,
 			941,
@@ -1900,14 +1900,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[171] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Halloween Chaos!",
 		auto_unlock = "",
 		subtype = 3,
 		id = 171,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			950,
 			951,
@@ -1918,14 +1918,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[172] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Passionate Polaris",
 		auto_unlock = "",
 		subtype = 2,
 		id = 172,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			960,
 			961,
@@ -1955,14 +1955,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[173] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "A Day with Polaris",
 		auto_unlock = "",
 		subtype = 2,
 		id = 173,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			990,
 			991,
@@ -1971,14 +1971,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[174] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Looking Glass of Fact and Fiction",
 		auto_unlock = "",
 		subtype = 2,
 		id = 174,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			995,
 			996,
@@ -2035,14 +2035,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[175] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Looking Glass of Fact and Fiction - Funsies",
 		auto_unlock = "",
 		subtype = 2,
 		id = 175,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1046,
 			1047,
@@ -2058,14 +2058,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[176] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Christmas Party! ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 176,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1056,
 			1057,
@@ -2076,14 +2076,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[177] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Swirling Cherry Blossoms",
 		auto_unlock = "",
 		subtype = 1,
 		id = 177,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1061,
 			1062,
@@ -2117,14 +2117,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[178] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Blessings and Tidings",
 		auto_unlock = "",
 		subtype = 3,
 		id = 178,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1091,
 			1092,
@@ -2135,14 +2135,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[179] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Fight On, Royal Maids!(part 2)",
 		auto_unlock = "",
 		subtype = 2,
 		id = 179,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1096,
 			1097,
@@ -2153,14 +2153,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[180] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Spring Festival Party",
 		auto_unlock = "",
 		subtype = 3,
 		id = 180,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1101,
 			1102,
@@ -2170,14 +2170,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[181] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Northern Overture ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 181,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1110,
 			1111,
@@ -2215,14 +2215,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[182] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Under the Mist ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 182,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1149,
 			1150,
@@ -2232,14 +2232,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[183] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Microlayer Medley ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 183,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1153,
 			1154,
@@ -2280,14 +2280,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[184] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "The Golden Doubulin ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 184,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1188,
 			1189,
@@ -2297,14 +2297,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[185] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "The Way Home in the Dark ",
 		auto_unlock = "",
 		subtype = 2,
 		id = 185,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1211,
 			1212,
@@ -2319,14 +2319,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[186] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Skybound Oratorio ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 186,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1231,
 			1232,
@@ -2366,14 +2366,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[187] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Counterattack Within the Fjord ",
 		auto_unlock = "",
 		subtype = 2,
 		id = 187,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1265,
 			1266,
@@ -2392,14 +2392,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[188] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Aurora Noctis ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 188,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1281,
 			1282,
@@ -2445,14 +2445,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[189] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Dreamwaker's Butterfly ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 189,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1341,
 			1342,
@@ -2500,14 +2500,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[190] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Sundered Blue ",
 		auto_unlock = "",
 		subtype = 2,
 		id = 190,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1386,
 			1387,
@@ -2523,14 +2523,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[191] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Universe in Unison ",
 		auto_unlock = "",
 		subtype = 2,
 		id = 191,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1411,
 			1412,
@@ -2558,14 +2558,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[192] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Vacation Lane - Venus Visitation ",
 		auto_unlock = "",
 		subtype = 2,
 		id = 192,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1436,
 			1437,
@@ -2587,14 +2587,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[193] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Vacation Lane - Cozy Days ",
 		auto_unlock = "",
 		subtype = 2,
 		id = 193,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1452,
 			1453,
@@ -2604,14 +2604,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[194] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Inverted Orthant ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 194,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1481,
 			1482,
@@ -2652,14 +2652,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[195] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Khorovod of Dawn's Rime",
 		auto_unlock = "",
 		subtype = 1,
 		id = 195,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1530,
 			1531,
@@ -2696,14 +2696,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[196] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Daedalian Hymn ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 196,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1601,
 			1602,
@@ -2744,14 +2744,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[197] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Silver Archives ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 197,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1661,
 			1662,
@@ -2761,14 +2761,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[198] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Mirror Involution ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 198,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1681,
 			1682,
@@ -2807,14 +2807,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[199] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Azur Anthem - Side Story",
 		auto_unlock = "",
 		subtype = 2,
 		id = 199,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1746,
 			1747,
@@ -2824,14 +2824,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[200] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Azur Anthem",
 		auto_unlock = "",
 		subtype = 2,
 		id = 200,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1751,
 			1752,
@@ -2853,14 +2853,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[202] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5069,
 		title = "Upon the Shimmering Blue ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 202,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1801,
 			1802,
@@ -2901,14 +2901,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[203] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "The Flame-Touched Dagger ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 203,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1881,
 			1882,
@@ -2926,14 +2926,14 @@ pg.base.memory_group = {}
 	}
 	pg.base.memory_group[204] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4932,
 		title = "World-Spanning Arclight",
 		auto_unlock = "",
 		subtype = 2,
 		id = 204,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1896,
 			1897,
@@ -2966,14 +2966,14 @@ end)()
 ;(function()
 	pg.base.memory_group[205] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4933,
 		title = "Dynamic Days",
 		auto_unlock = "",
 		subtype = 2,
 		id = 205,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1921,
 			1922,
@@ -2983,14 +2983,14 @@ end)()
 	}
 	pg.base.memory_group[206] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Tonic and Tea",
 		auto_unlock = "",
 		subtype = 3,
 		id = 206,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1926,
 			1927,
@@ -3008,14 +3008,14 @@ end)()
 	}
 	pg.base.memory_group[207] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Tower of Transcendence",
 		auto_unlock = "",
 		subtype = 1,
 		id = 207,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1941,
 			1942,
@@ -3058,14 +3058,14 @@ end)()
 	}
 	pg.base.memory_group[208] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "An Exercise Gone Slightly Wrong",
 		auto_unlock = "",
 		subtype = 2,
 		id = 208,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1980,
 			1981,
@@ -3076,14 +3076,14 @@ end)()
 	}
 	pg.base.memory_group[209] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "The Great Lunar New Year Photoshoot",
 		auto_unlock = "",
 		subtype = 3,
 		id = 209,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			1985,
 			1986,
@@ -3096,14 +3096,14 @@ end)()
 	}
 	pg.base.memory_group[210] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Darkness Within Dawn ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 210,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2002,
 			2003,
@@ -3113,14 +3113,14 @@ end)()
 	}
 	pg.base.memory_group[211] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Abyssal Refrain",
 		auto_unlock = "",
 		subtype = 1,
 		id = 211,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2006,
 			2007,
@@ -3159,14 +3159,14 @@ end)()
 	}
 	pg.base.memory_group[212] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Virtual Tower",
 		auto_unlock = "",
 		subtype = 2,
 		id = 212,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2050,
 			2051,
@@ -3183,14 +3183,14 @@ end)()
 	}
 	pg.base.memory_group[213] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Band of Bulins",
 		auto_unlock = "",
 		subtype = 3,
 		id = 213,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2061,
 			2062
@@ -3198,14 +3198,14 @@ end)()
 	}
 	pg.base.memory_group[214] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Tales From the Count's Castle ",
 		auto_unlock = "",
 		subtype = 3,
 		id = 214,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2071,
 			2072,
@@ -3218,14 +3218,14 @@ end)()
 	}
 	pg.base.memory_group[215] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Rondo at Rainbow's End ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 215,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2081,
 			2082,
@@ -3265,14 +3265,14 @@ end)()
 	}
 	pg.base.memory_group[216] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Letters and Travels",
 		auto_unlock = "",
 		subtype = 1,
 		id = 216,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2116,
 			2117,
@@ -3282,14 +3282,14 @@ end)()
 	}
 	pg.base.memory_group[217] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "The Many Lives of Maids",
 		auto_unlock = "",
 		subtype = 3,
 		id = 217,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2128,
 			2129,
@@ -3298,14 +3298,14 @@ end)()
 	}
 	pg.base.memory_group[218] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Pledge of the Radiant Court ",
 		auto_unlock = "",
 		subtype = 1,
 		id = 218,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2131,
 			2132,
@@ -3347,14 +3347,14 @@ end)()
 	}
 	pg.base.memory_group[219] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "The Graceful Banquet",
 		auto_unlock = "",
 		subtype = 3,
 		id = 219,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2167,
 			2168,
@@ -3364,14 +3364,14 @@ end)()
 	}
 	pg.base.memory_group[220] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Adventures in the Forest of Fables",
 		auto_unlock = "",
 		subtype = 3,
 		id = 220,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2181,
 			2182,
@@ -3383,14 +3383,14 @@ end)()
 	}
 	pg.base.memory_group[221] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Angel of the Iris",
 		auto_unlock = "",
 		subtype = 1,
 		id = 221,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2191,
 			2192,
@@ -3403,14 +3403,14 @@ end)()
 	}
 	pg.base.memory_group[222] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Where All Roads Lead",
 		auto_unlock = "",
 		subtype = 1,
 		id = 222,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2211,
 			2212,
@@ -3423,14 +3423,14 @@ end)()
 	}
 	pg.base.memory_group[223] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Aquilifer's Ballade",
 		auto_unlock = "",
 		subtype = 1,
 		id = 223,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2221,
 			2222,
@@ -3473,14 +3473,14 @@ end)()
 	}
 	pg.base.memory_group[224] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Operation Convergence",
 		auto_unlock = "",
 		subtype = 1,
 		id = 224,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2271,
 			2272,
@@ -3502,14 +3502,14 @@ end)()
 	}
 	pg.base.memory_group[225] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Tranquil Sea, Distant Thunder",
 		auto_unlock = "",
 		subtype = 1,
 		id = 225,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2291,
 			2292,
@@ -3522,14 +3522,14 @@ end)()
 	}
 	pg.base.memory_group[226] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Violet Tempest, Blooming Lycoris",
 		auto_unlock = "",
 		subtype = 1,
 		id = 226,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2301,
 			2302,
@@ -3574,14 +3574,14 @@ end)()
 	}
 	pg.base.memory_group[227] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Rising of the Ship Heroes!",
 		auto_unlock = "",
 		subtype = 2,
 		id = 227,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2351,
 			2352,
@@ -3592,14 +3592,14 @@ end)()
 	}
 	pg.base.memory_group[228] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "The Pursuit of Little Spee",
 		auto_unlock = "",
 		subtype = 2,
 		id = 228,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2361,
 			2362,
@@ -3608,14 +3608,14 @@ end)()
 	}
 	pg.base.memory_group[229] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Fight On, Royal Maids! (Part 3)",
 		auto_unlock = "",
 		subtype = 3,
 		id = 229,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2378,
 			2379,
@@ -3626,14 +3626,14 @@ end)()
 	}
 	pg.base.memory_group[230] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Halloween Hijinks",
 		auto_unlock = "",
 		subtype = 2,
 		id = 230,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2383,
 			2384,
@@ -3645,14 +3645,14 @@ end)()
 	}
 	pg.base.memory_group[231] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4584,
 		title = "The Alchemist and the Archipelago of Secrets - Peaceful Port Days",
 		auto_unlock = "",
 		subtype = 2,
 		id = 231,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2401,
 			2402,
@@ -3665,14 +3665,14 @@ end)()
 	}
 	pg.base.memory_group[232] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4580,
 		title = "The Alchemist and the Archipelago of Secrets",
 		auto_unlock = "",
 		subtype = 2,
 		id = 232,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2411,
 			2412,
@@ -3704,14 +3704,14 @@ end)()
 	}
 	pg.base.memory_group[233] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4597,
 		title = "Causality Transposition",
 		auto_unlock = "",
 		subtype = 1,
 		id = 233,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2441,
 			2442,
@@ -3724,14 +3724,14 @@ end)()
 	}
 	pg.base.memory_group[234] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4618,
 		title = "Beachside Vacation Vignettes",
 		auto_unlock = "",
 		subtype = 3,
 		id = 234,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2461,
 			2462,
@@ -3744,14 +3744,14 @@ end)()
 	}
 	pg.base.memory_group[235] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4607,
 		title = "Parallel Superimposition",
 		auto_unlock = "",
 		subtype = 1,
 		id = 235,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2471,
 			2472,
@@ -3792,14 +3792,14 @@ end)()
 	}
 	pg.base.memory_group[236] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Winter Pathfinder",
 		auto_unlock = "",
 		subtype = 3,
 		id = 236,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2521,
 			2522,
@@ -3810,14 +3810,14 @@ end)()
 	}
 	pg.base.memory_group[237] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Myriad Colors of the New Year",
 		auto_unlock = "",
 		subtype = 3,
 		id = 237,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2531,
 			2532,
@@ -3827,14 +3827,14 @@ end)()
 	}
 	pg.base.memory_group[238] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Spring Blossoms in the Sky",
 		auto_unlock = "",
 		subtype = 3,
 		id = 238,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2541,
 			2542,
@@ -3843,14 +3843,14 @@ end)()
 	}
 	pg.base.memory_group[239] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "The Queen's Ordinary Day",
 		auto_unlock = "",
 		subtype = 1,
 		id = 239,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2551,
 			2552,
@@ -3863,14 +3863,14 @@ end)()
 	}
 	pg.base.memory_group[240] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Revelations of Dust",
 		auto_unlock = "",
 		subtype = 1,
 		id = 240,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2571,
 			2572,
@@ -3906,14 +3906,14 @@ end)()
 	}
 	pg.base.memory_group[241] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Frostfall",
 		auto_unlock = "",
 		subtype = 1,
 		id = 241,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2611,
 			2612,
@@ -3938,14 +3938,14 @@ end)()
 	}
 	pg.base.memory_group[242] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Invitation of Melting Snow",
 		auto_unlock = "",
 		subtype = 3,
 		id = 242,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2631,
 			2632,
@@ -3956,14 +3956,14 @@ end)()
 	}
 	pg.base.memory_group[243] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "One-Punch! Bulin!",
 		auto_unlock = "",
 		subtype = 3,
 		id = 243,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2641,
 			2642,
@@ -3972,14 +3972,14 @@ end)()
 	}
 	pg.base.memory_group[244] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "The Weaver's Omen",
 		auto_unlock = "",
 		subtype = 1,
 		id = 244,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2661,
 			2662,
@@ -3992,14 +3992,14 @@ end)()
 	}
 	pg.base.memory_group[245] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Confluence of Nothingness",
 		auto_unlock = "",
 		subtype = 1,
 		id = 245,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2671,
 			2672,
@@ -4042,14 +4042,14 @@ end)()
 	}
 	pg.base.memory_group[246] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Uncharted Summer",
 		auto_unlock = "",
 		subtype = 2,
 		id = 246,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2711,
 			2712,
@@ -4089,42 +4089,42 @@ end)()
 	}
 	pg.base.memory_group[247] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Pristine Leaves, Rich Warmth",
 		auto_unlock = "",
 		subtype = 3,
 		id = 247,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2751
 		}
 	}
 	pg.base.memory_group[248] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Like a Soaring Apsaras",
 		auto_unlock = "",
 		subtype = 3,
 		id = 248,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2781
 		}
 	}
 	pg.base.memory_group[249] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4915,
 		title = "Reflections of the Oasis",
 		auto_unlock = "",
 		subtype = 1,
 		id = 249,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2791,
 			2792,
@@ -4135,14 +4135,14 @@ end)()
 	}
 	pg.base.memory_group[250] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4919,
 		title = "Cubicle Dreamin'",
 		auto_unlock = "",
 		subtype = 3,
 		id = 250,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2801,
 			2802,
@@ -4151,14 +4151,14 @@ end)()
 	}
 	pg.base.memory_group[251] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4940,
 		title = "Anthem of Remembrance",
 		auto_unlock = "",
 		subtype = 1,
 		id = 251,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2820,
 			2821,
@@ -4174,14 +4174,14 @@ end)()
 	}
 	pg.base.memory_group[252] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4951,
 		title = "Eventide's Eve",
 		auto_unlock = "",
 		subtype = 1,
 		id = 252,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2841,
 			2842,
@@ -4194,14 +4194,14 @@ end)()
 	}
 	pg.base.memory_group[253] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4963,
 		title = "The Orthodoxy's Banquet",
 		auto_unlock = "",
 		subtype = 2,
 		id = 253,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2851,
 			2852,
@@ -4224,14 +4224,14 @@ end)()
 	}
 	pg.base.memory_group[254] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4967,
 		title = "The Fool's Scales",
 		auto_unlock = "",
 		subtype = 1,
 		id = 254,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2871,
 			2872,
@@ -4282,14 +4282,14 @@ end)()
 	}
 	pg.base.memory_group[255] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4962,
 		title = "Invitation of the Wind",
 		auto_unlock = "",
 		subtype = 3,
 		id = 255,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2921,
 			2922,
@@ -4298,14 +4298,14 @@ end)()
 	}
 	pg.base.memory_group[256] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4974,
 		title = "Waxing Moonlight",
 		auto_unlock = "",
 		subtype = 1,
 		id = 256,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2951,
 			2952,
@@ -4318,14 +4318,14 @@ end)()
 	}
 	pg.base.memory_group[257] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5001,
 		title = "Effulgence Before Eclipse",
 		auto_unlock = "",
 		subtype = 1,
 		id = 257,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			2961,
 			2962,
@@ -4365,14 +4365,14 @@ end)()
 	}
 	pg.base.memory_group[258] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5009,
 		title = "Port Fashion Collection! Part 1",
 		auto_unlock = "",
 		subtype = 3,
 		id = 258,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3001,
 			3002,
@@ -4383,14 +4383,14 @@ end)()
 	}
 	pg.base.memory_group[259] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 4990,
 		title = "The Spiriting-Away Incident?",
 		auto_unlock = "",
 		subtype = 2,
 		id = 259,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3011,
 			3012,
@@ -4408,14 +4408,14 @@ end)()
 	}
 	pg.base.memory_group[260] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5015,
 		title = "Port Fashion Collection! Part 2",
 		auto_unlock = "",
 		subtype = 3,
 		id = 260,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3031,
 			3032,
@@ -4424,14 +4424,14 @@ end)()
 	}
 	pg.base.memory_group[261] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5019,
 		title = "Port Fashion Collection! Racing Special",
 		auto_unlock = "",
 		subtype = 3,
 		id = 261,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3041,
 			3042,
@@ -4442,14 +4442,14 @@ end)()
 	}
 	pg.base.memory_group[262] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5023,
 		title = "Royal Fortune's Secret Shipyard",
 		auto_unlock = "",
 		subtype = 2,
 		id = 262,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3061,
 			3062,
@@ -4463,14 +4463,14 @@ end)()
 	}
 	pg.base.memory_group[263] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5051,
 		title = "Tempesta and the Fountain of Youth",
 		auto_unlock = "",
 		subtype = 2,
 		id = 263,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3071,
 			3072,
@@ -4504,14 +4504,14 @@ end)()
 	}
 	pg.base.memory_group[264] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5054,
 		title = "A Bump in the Rainy Night",
 		auto_unlock = "",
 		subtype = 3,
 		id = 264,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3101,
 			3102,
@@ -4545,14 +4545,14 @@ end)()
 	}
 	pg.base.memory_group[265] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5082,
 		title = "Today's Featured Product",
 		auto_unlock = "",
 		subtype = 3,
 		id = 265,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3141,
 			3142,
@@ -4561,14 +4561,14 @@ end)()
 	}
 	pg.base.memory_group[266] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5101,
 		title = "The Ninja Scrolls: Azur Flash",
 		auto_unlock = "",
 		subtype = 2,
 		id = 266,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3151,
 			3152,
@@ -4598,14 +4598,14 @@ end)()
 	}
 	pg.base.memory_group[267] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5096,
 		title = "The Ninja Scrolls: At Your Leisure",
 		auto_unlock = "",
 		subtype = 2,
 		id = 267,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3181,
 			3182,
@@ -4618,14 +4618,14 @@ end)()
 	}
 	pg.base.memory_group[268] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 1068,
 		title = "Popularity Poll 2023",
 		auto_unlock = "",
 		subtype = 3,
 		id = 268,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3191,
 			3192,
@@ -4648,14 +4648,14 @@ end)()
 	}
 	pg.base.memory_group[269] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5105,
 		title = "Beneath Clear, Starry Skies",
 		auto_unlock = "",
 		subtype = 1,
 		id = 269,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3221,
 			3222,
@@ -4668,14 +4668,14 @@ end)()
 	}
 	pg.base.memory_group[270] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5131,
 		title = "Light-Chasing Sea of Stars",
 		auto_unlock = "",
 		subtype = 1,
 		id = 270,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3228,
 			3229,
@@ -4718,14 +4718,14 @@ end)()
 	}
 	pg.base.memory_group[271] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5143,
 		title = "Port Fashion Collection: Resplendent Night",
 		auto_unlock = "",
 		subtype = 3,
 		id = 271,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3272,
 			3273,
@@ -4735,14 +4735,14 @@ end)()
 	}
 	pg.base.memory_group[272] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5150,
 		title = "Port Fashion Collection: Resplendent Night II",
 		auto_unlock = "",
 		subtype = 3,
 		id = 272,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3281,
 			3282,
@@ -4751,14 +4751,14 @@ end)()
 	}
 	pg.base.memory_group[273] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5178,
 		title = "Spring Festive Fiasco",
 		auto_unlock = "",
 		subtype = 3,
 		id = 273,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3301,
 			3302,
@@ -4769,14 +4769,14 @@ end)()
 	}
 	pg.base.memory_group[274] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5178,
 		title = "The Queen of Adventure",
 		auto_unlock = "",
 		subtype = 3,
 		id = 274,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3311,
 			3312,
@@ -4785,14 +4785,14 @@ end)()
 	}
 	pg.base.memory_group[275] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5184,
 		title = "Port Fashion Collection: Spring Festival I",
 		auto_unlock = "",
 		subtype = 3,
 		id = 275,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3331,
 			3332,
@@ -4801,14 +4801,14 @@ end)()
 	}
 	pg.base.memory_group[276] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5184,
 		title = "Port Fashion Collection: Spring Festival II",
 		auto_unlock = "",
 		subtype = 3,
 		id = 276,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3341,
 			3342,
@@ -4817,14 +4817,14 @@ end)()
 	}
 	pg.base.memory_group[277] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5212,
 		title = "Mist Upon Silver Summits",
 		auto_unlock = "",
 		subtype = 1,
 		id = 277,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3361,
 			3362,
@@ -4838,14 +4838,14 @@ end)()
 	}
 	pg.base.memory_group[278] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5221,
 		title = "Snowrealm Peregrination",
 		auto_unlock = "",
 		subtype = 1,
 		id = 278,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3370,
 			3371,
@@ -4885,14 +4885,14 @@ end)()
 	}
 	pg.base.memory_group[279] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5224,
 		title = "Endless Drama in the Sleepless City",
 		auto_unlock = "",
 		subtype = 3,
 		id = 279,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3411,
 			3412,
@@ -4906,14 +4906,14 @@ end)()
 	}
 	pg.base.memory_group[280] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5243,
 		title = "The Bard's Poem",
 		auto_unlock = "",
 		subtype = 2,
 		id = 280,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3431,
 			3432,
@@ -4924,14 +4924,14 @@ end)()
 	}
 	pg.base.memory_group[281] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5265,
 		title = "From Zero to Hero",
 		auto_unlock = "",
 		subtype = 2,
 		id = 281,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3441,
 			3442,
@@ -4965,14 +4965,14 @@ end)()
 	}
 	pg.base.memory_group[282] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5267,
 		title = "Rebirth of Gold",
 		auto_unlock = "",
 		subtype = 2,
 		id = 282,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3471,
 			3472,
@@ -4981,14 +4981,14 @@ end)()
 	}
 	pg.base.memory_group[283] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5305,
 		title = "Spider Lily's Redolence",
 		auto_unlock = "",
 		subtype = 1,
 		id = 283,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3491,
 			3492,
@@ -5001,14 +5001,14 @@ end)()
 	}
 	pg.base.memory_group[284] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5301,
 		title = "Heart-Linking Harmony",
 		auto_unlock = "",
 		subtype = 2,
 		id = 284,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3500,
 			3501,
@@ -5031,14 +5031,14 @@ end)()
 	}
 	pg.base.memory_group[285] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5311,
 		title = "Port Fashion Collection! A Glimpse Into Another Life",
 		auto_unlock = "",
 		subtype = 3,
 		id = 285,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3520,
 			3521,
@@ -5047,14 +5047,14 @@ end)()
 	}
 	pg.base.memory_group[286] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5324,
 		title = "The Bon Before the Voyage",
 		auto_unlock = "",
 		subtype = 2,
 		id = 286,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3541,
 			3542,
@@ -5065,14 +5065,14 @@ end)()
 	}
 	pg.base.memory_group[287] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5341,
 		title = "Echoes From Afar",
 		auto_unlock = "",
 		subtype = 1,
 		id = 287,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3551,
 			3552,
@@ -5085,14 +5085,14 @@ end)()
 	}
 	pg.base.memory_group[288] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5335,
 		title = "Pleasure, Leisure, and Treasure",
 		auto_unlock = "",
 		subtype = 3,
 		id = 288,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3561,
 			3562,
@@ -5144,14 +5144,14 @@ end)()
 	}
 	pg.base.memory_group[289] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5331,
 		title = "Light of the Martyrium",
 		auto_unlock = "",
 		subtype = 1,
 		id = 289,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3610,
 			3611,
@@ -5192,42 +5192,42 @@ end)()
 	}
 	pg.base.memory_group[290] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5360,
 		title = "A Tale From the Sylvan Garden",
 		auto_unlock = "",
 		subtype = 3,
 		id = 290,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3651
 		}
 	}
 	pg.base.memory_group[291] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5364,
 		title = "A Leisurely Trip to Jade Seas",
 		auto_unlock = "",
 		subtype = 3,
 		id = 291,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3661
 		}
 	}
 	pg.base.memory_group[292] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5402,
 		title = "Welcome to Little Academy",
 		auto_unlock = "",
 		subtype = 2,
 		id = 292,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3681,
 			3682,
@@ -5243,14 +5243,14 @@ end)()
 	}
 	pg.base.memory_group[293] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5501,
 		title = "Interlude of Illusions",
 		auto_unlock = "",
 		subtype = 1,
 		id = 293,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3701,
 			3702,
@@ -5266,14 +5266,14 @@ end)()
 	}
 	pg.base.memory_group[294] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5504,
 		title = "Port Fashion Collection: Summer Racing",
 		auto_unlock = "",
 		subtype = 3,
 		id = 294,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3711,
 			3712,
@@ -5282,14 +5282,14 @@ end)()
 	}
 	pg.base.memory_group[295] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5512,
 		title = "Crimson Prelusion",
 		auto_unlock = "",
 		subtype = 1,
 		id = 295,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3731,
 			3732,
@@ -5302,14 +5302,14 @@ end)()
 	}
 	pg.base.memory_group[296] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5521,
 		title = "Windborne Steel Wings",
 		auto_unlock = "",
 		subtype = 1,
 		id = 296,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3741,
 			3742,
@@ -5352,14 +5352,14 @@ end)()
 	}
 	pg.base.memory_group[297] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5523,
 		title = "Wild West Vacation Log",
 		auto_unlock = "",
 		subtype = 3,
 		id = 297,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3781,
 			3782,
@@ -5383,14 +5383,14 @@ end)()
 	}
 	pg.base.memory_group[298] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5541,
 		title = "Whence Flowers Bear No Fruit",
 		auto_unlock = "",
 		subtype = 1,
 		id = 298,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3811,
 			3812,
@@ -5409,14 +5409,14 @@ end)()
 	}
 	pg.base.memory_group[299] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5551,
 		title = "Whence the Dust Settles",
 		auto_unlock = "",
 		subtype = 1,
 		id = 299,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3831,
 			3832,
@@ -5429,14 +5429,14 @@ end)()
 	}
 	pg.base.memory_group[300] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5548,
 		title = "Paradise Opens for Business",
 		auto_unlock = "",
 		subtype = 2,
 		id = 300,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3841,
 			3842,
@@ -5447,14 +5447,14 @@ end)()
 	}
 	pg.base.memory_group[301] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5560,
 		title = "Dreamy Day in Dream Park",
 		auto_unlock = "",
 		subtype = 2,
 		id = 301,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3851,
 			3852,
@@ -5479,14 +5479,14 @@ end)()
 	}
 	pg.base.memory_group[302] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5562,
 		title = "Ode of Everblooming Crimson",
 		auto_unlock = "",
 		subtype = 1,
 		id = 302,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3871,
 			3872,
@@ -5529,28 +5529,28 @@ end)()
 	}
 	pg.base.memory_group[303] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5581,
 		title = "Dancing Her Heart Out",
 		auto_unlock = "",
 		subtype = 3,
 		id = 303,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3908
 		}
 	}
 	pg.base.memory_group[304] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "The Dorm Extension Project",
 		auto_unlock = "",
 		subtype = 3,
 		id = 304,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3921
 		}
@@ -5559,28 +5559,28 @@ end)()
 ;(function()
 	pg.base.memory_group[305] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 1,
 		link_event = 0,
 		title = "The Newest App on the Block",
 		auto_unlock = "",
 		subtype = 0,
 		id = 305,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3941
 		}
 	}
 	pg.base.memory_group[306] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5625,
 		title = "Tempesta and the Sleeping Sea",
 		auto_unlock = "",
 		subtype = 2,
 		id = 306,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3951,
 			3952,
@@ -5608,14 +5608,14 @@ end)()
 	}
 	pg.base.memory_group[307] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5623,
 		title = "Sails and Spooks",
 		auto_unlock = "",
 		subtype = 3,
 		id = 307,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			3981,
 			3982,
@@ -5629,28 +5629,28 @@ end)()
 	}
 	pg.base.memory_group[308] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5654,
 		title = "A Brand New Sales Campaign!",
 		auto_unlock = "",
 		subtype = 3,
 		id = 308,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4011
 		}
 	}
 	pg.base.memory_group[309] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5679,
 		title = "Dangerous Inventions Incoming!",
 		auto_unlock = "",
 		subtype = 2,
 		id = 309,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4021,
 			4022,
@@ -5673,14 +5673,14 @@ end)()
 	}
 	pg.base.memory_group[310] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5681,
 		title = "Dangerous Inventions Incoming - Port Stories",
 		auto_unlock = "",
 		subtype = 2,
 		id = 310,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4041,
 			4042,
@@ -5692,14 +5692,14 @@ end)()
 	}
 	pg.base.memory_group[311] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5691,
 		title = "Help Me, Miss Lala!",
 		auto_unlock = "",
 		subtype = 2,
 		id = 311,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4051,
 			4052,
@@ -5713,14 +5713,14 @@ end)()
 	}
 	pg.base.memory_group[312] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5699,
 		title = "Return From the Beyond",
 		auto_unlock = "",
 		subtype = 1,
 		id = 312,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4071,
 			4072,
@@ -5735,14 +5735,14 @@ end)()
 	}
 	pg.base.memory_group[313] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5711,
 		title = "Substellar Crepuscule",
 		auto_unlock = "",
 		subtype = 1,
 		id = 313,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4081,
 			4082,
@@ -5781,14 +5781,14 @@ end)()
 	}
 	pg.base.memory_group[314] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5721,
 		title = "Port Fashion Collection: Holiday Special",
 		auto_unlock = "",
 		subtype = 3,
 		id = 314,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4121,
 			4122,
@@ -5800,14 +5800,14 @@ end)()
 	}
 	pg.base.memory_group[315] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5735,
 		title = "Port Fashion Collection: Holiday Special",
 		auto_unlock = "",
 		subtype = 3,
 		id = 315,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4131,
 			4132,
@@ -5818,14 +5818,14 @@ end)()
 	}
 	pg.base.memory_group[316] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5777,
 		title = "Port Fashion Collection: Spring Festival III",
 		auto_unlock = "",
 		subtype = 3,
 		id = 316,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4151,
 			4152,
@@ -5835,14 +5835,14 @@ end)()
 	}
 	pg.base.memory_group[317] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5772,
 		title = "Spring Fashion Festa",
 		auto_unlock = "",
 		subtype = 3,
 		id = 317,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4161,
 			4162,
@@ -5853,14 +5853,14 @@ end)()
 	}
 	pg.base.memory_group[318] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5790,
 		title = "Port Fashion Collection: Spring Festival IV",
 		auto_unlock = "",
 		subtype = 3,
 		id = 318,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4171,
 			4172,
@@ -5870,14 +5870,14 @@ end)()
 	}
 	pg.base.memory_group[319] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5809,
 		title = "Path of the Chosen",
 		auto_unlock = "",
 		subtype = 1,
 		id = 319,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4191,
 			4192,
@@ -5890,14 +5890,14 @@ end)()
 	}
 	pg.base.memory_group[320] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5821,
 		title = "Paradiso of Shackled Light",
 		auto_unlock = "",
 		subtype = 1,
 		id = 320,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4201,
 			4202,
@@ -5939,14 +5939,14 @@ end)()
 	}
 	pg.base.memory_group[321] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5830,
 		title = "Port Fashion Collection: Colors of the Nile",
 		auto_unlock = "",
 		subtype = 3,
 		id = 321,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4241,
 			4242,
@@ -5956,14 +5956,14 @@ end)()
 	}
 	pg.base.memory_group[322] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5871,
 		title = "Letters from Valley Hospital",
 		auto_unlock = "",
 		subtype = 2,
 		id = 322,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4261,
 			4262,
@@ -5980,14 +5980,14 @@ end)()
 	}
 	pg.base.memory_group[323] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5879,
 		title = "The Bulin Brigade in: Down with the Megacorp!",
 		auto_unlock = "",
 		subtype = 2,
 		id = 323,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4281,
 			4282,
@@ -5996,14 +5996,14 @@ end)()
 	}
 	pg.base.memory_group[324] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5911,
 		title = "Port Fashion Collection: Lazy Spring Day",
 		auto_unlock = "",
 		subtype = 3,
 		id = 324,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4301,
 			4302,
@@ -6013,14 +6013,14 @@ end)()
 	}
 	pg.base.memory_group[325] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5901,
 		title = "Toward Tulipa's Seas",
 		auto_unlock = "",
 		subtype = 1,
 		id = 325,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4311,
 			4312,
@@ -6034,14 +6034,14 @@ end)()
 	}
 	pg.base.memory_group[326] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5924,
 		title = "Planning the Villa Vacation",
 		auto_unlock = "",
 		subtype = 2,
 		id = 326,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4331,
 			4332,
@@ -6052,14 +6052,14 @@ end)()
 	}
 	pg.base.memory_group[327] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5924,
 		title = "March of the Neversetting Sun",
 		auto_unlock = "",
 		subtype = 1,
 		id = 327,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4341,
 			4342,
@@ -6072,14 +6072,14 @@ end)()
 	}
 	pg.base.memory_group[328] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5952,
 		title = "Midsummer Returns! The Villa Reconstruction",
 		auto_unlock = "",
 		subtype = 2,
 		id = 328,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4351,
 			4352,
@@ -6112,14 +6112,14 @@ end)()
 	}
 	pg.base.memory_group[329] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5941,
 		title = "A Rose on the High Tower",
 		auto_unlock = "",
 		subtype = 1,
 		id = 329,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4381,
 			4382,
@@ -6161,28 +6161,28 @@ end)()
 	}
 	pg.base.memory_group[330] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5979,
 		title = "A Sky Blue Eclipsing Jade",
 		auto_unlock = "",
 		subtype = 3,
 		id = 330,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4417
 		}
 	}
 	pg.base.memory_group[331] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5985,
 		title = "Illusory Drifters",
 		auto_unlock = "",
 		subtype = 2,
 		id = 331,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4431,
 			4432,
@@ -6193,14 +6193,14 @@ end)()
 	}
 	pg.base.memory_group[332] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 5985,
 		title = "Illusory Drifters - Warm Welcome",
 		auto_unlock = "",
 		subtype = 2,
 		id = 332,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4421,
 			4422
@@ -6208,14 +6208,14 @@ end)()
 	}
 	pg.base.memory_group[333] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50013,
 		title = "The Neon City Investigator",
 		auto_unlock = "",
 		subtype = 2,
 		id = 333,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4451,
 			4452,
@@ -6231,14 +6231,14 @@ end)()
 	}
 	pg.base.memory_group[334] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50054,
 		title = "The Alchemist and the Tower of Horizons",
 		auto_unlock = "",
 		subtype = 2,
 		id = 334,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4481,
 			4482,
@@ -6278,14 +6278,14 @@ end)()
 	}
 	pg.base.memory_group[335] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50054,
 		title = "The Alchemist and the Tower of Horizons - Daily Life",
 		auto_unlock = "",
 		subtype = 2,
 		id = 335,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4521,
 			4522,
@@ -6295,14 +6295,14 @@ end)()
 	}
 	pg.base.memory_group[336] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50081,
 		title = "Secrets of the Abyss",
 		auto_unlock = "",
 		subtype = 2,
 		id = 336,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4541,
 			4542,
@@ -6337,14 +6337,14 @@ end)()
 	}
 	pg.base.memory_group[337] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50084,
 		title = "Port Fashion Collection: Lazy Vacation Days",
 		auto_unlock = "",
 		subtype = 3,
 		id = 337,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4571,
 			4572,
@@ -6357,14 +6357,14 @@ end)()
 	}
 	pg.base.memory_group[338] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50104,
 		title = "Summons From the Sakura Empire",
 		auto_unlock = "",
 		subtype = 1,
 		id = 338,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4591,
 			4592,
@@ -6377,14 +6377,14 @@ end)()
 	}
 	pg.base.memory_group[339] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50114,
 		title = "A Dance for Amahara Above",
 		auto_unlock = "",
 		subtype = 1,
 		id = 339,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4601,
 			4602,
@@ -6429,14 +6429,14 @@ end)()
 	}
 	pg.base.memory_group[340] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50116,
 		title = "Turmoil in the Ninja Castle",
 		auto_unlock = "",
 		subtype = 2,
 		id = 340,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4641,
 			4642,
@@ -6462,14 +6462,14 @@ end)()
 	}
 	pg.base.memory_group[341] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50156,
 		title = "An Encounter Beneath Clear Skies",
 		auto_unlock = "",
 		subtype = 2,
 		id = 341,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4671,
 			4672,
@@ -6490,14 +6490,14 @@ end)()
 	}
 	pg.base.memory_group[342] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50156,
 		title = "An Encounter Beneath Clear Skies - Daily Stories",
 		auto_unlock = "",
 		subtype = 2,
 		id = 342,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4691,
 			4692
@@ -6505,14 +6505,14 @@ end)()
 	}
 	pg.base.memory_group[343] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50202,
 		title = "Sails and Spooks II",
 		auto_unlock = "",
 		subtype = 3,
 		id = 343,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4711,
 			4712,
@@ -6526,14 +6526,14 @@ end)()
 	}
 	pg.base.memory_group[344] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50181,
 		title = "Tempesta and Islas de Libertád",
 		auto_unlock = "",
 		subtype = 2,
 		id = 344,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4721,
 			4722,
@@ -6568,14 +6568,14 @@ end)()
 	}
 	pg.base.memory_group[345] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50235,
 		title = "Port Fashion Collection: Race Track Fever",
 		auto_unlock = "",
 		subtype = 3,
 		id = 345,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4761,
 			4762,
@@ -6584,28 +6584,28 @@ end)()
 	}
 	pg.base.memory_group[346] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50268,
 		title = "The New Sales Campaign Just Dropped!",
 		auto_unlock = "",
 		subtype = 3,
 		id = 346,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4771
 		}
 	}
 	pg.base.memory_group[347] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50256,
 		title = "DATE A LANE",
 		auto_unlock = "",
 		subtype = 2,
 		id = 347,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4781,
 			4782,
@@ -6643,14 +6643,14 @@ end)()
 	}
 	pg.base.memory_group[348] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50256,
 		title = "DATE A LANE - Side Stories",
 		auto_unlock = "",
 		subtype = 2,
 		id = 348,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4821,
 			4822,
@@ -6662,14 +6662,14 @@ end)()
 	}
 	pg.base.memory_group[349] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50262,
 		title = "Memories in Echo",
 		auto_unlock = "",
 		subtype = 1,
 		id = 349,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4841,
 			4842,
@@ -6694,14 +6694,14 @@ end)()
 	}
 	pg.base.memory_group[350] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50266,
 		title = "To a Brighter World",
 		auto_unlock = "",
 		subtype = 1,
 		id = 350,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4871,
 			4872,
@@ -6716,14 +6716,14 @@ end)()
 	}
 	pg.base.memory_group[351] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50281,
 		title = "A Note Through the Firmament",
 		auto_unlock = "",
 		subtype = 1,
 		id = 351,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4881,
 			4882,
@@ -6773,14 +6773,14 @@ end)()
 	}
 	pg.base.memory_group[352] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50290,
 		title = "Port Fashion Collection: Heart-Throbbing Moment I",
 		auto_unlock = "",
 		subtype = 3,
 		id = 352,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4931,
 			4932,
@@ -6791,14 +6791,14 @@ end)()
 	}
 	pg.base.memory_group[353] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50297,
 		title = "Port Fashion Collection: Heart-Throbbing Moment II",
 		auto_unlock = "",
 		subtype = 3,
 		id = 353,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4941,
 			4942,
@@ -6810,14 +6810,14 @@ end)()
 	}
 	pg.base.memory_group[354] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50360,
 		title = "Light & Shadow Fashion Shoot!",
 		auto_unlock = "",
 		subtype = 3,
 		id = 354,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4961,
 			4962,
@@ -6833,14 +6833,14 @@ end)()
 	}
 	pg.base.memory_group[355] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50404,
 		title = "Spring Auction Adventure",
 		auto_unlock = "",
 		subtype = 3,
 		id = 355,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4981,
 			4982,
@@ -6853,14 +6853,14 @@ end)()
 	}
 	pg.base.memory_group[356] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50401,
 		title = "Valentine's Day - The Chocolatastrophy!",
 		auto_unlock = "",
 		subtype = 3,
 		id = 356,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			4991,
 			4992,
@@ -6869,14 +6869,14 @@ end)()
 	}
 	pg.base.memory_group[357] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50412,
 		title = "Port Fashion Collection: Silken-Red Embrace",
 		auto_unlock = "",
 		subtype = 3,
 		id = 357,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5001,
 			5002,
@@ -6886,14 +6886,14 @@ end)()
 	}
 	pg.base.memory_group[358] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50402,
 		title = "Springtide Inn Online",
 		auto_unlock = "",
 		subtype = 2,
 		id = 358,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5011,
 			5012,
@@ -6919,11 +6919,11 @@ end)()
 	}
 	pg.base.memory_group[359] = {
 		ship_group = 0,
-		subtype = 2,
-		title = "The Vagabond's Recruitment Plan",
+		icon = "title_event",
 		type = 2,
 		link_event = 50481,
-		icon = "title_event",
+		title = "The Vagabond's Recruitment Plan",
+		subtype = 2,
 		id = 359,
 		group_id = "",
 		memories = {
@@ -6957,14 +6957,14 @@ end)()
 	}
 	pg.base.memory_group[360] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50493,
 		title = "Operation: Shining Bulin",
 		auto_unlock = "",
 		subtype = 2,
 		id = 360,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5061,
 			5062,
@@ -6973,14 +6973,14 @@ end)()
 	}
 	pg.base.memory_group[361] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 6025,
 		title = "Beachside Brilliance ~Stages~",
 		auto_unlock = "",
 		subtype = 2,
 		id = 361,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5081,
 			5082,
@@ -6999,14 +6999,14 @@ end)()
 	}
 	pg.base.memory_group[362] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 6028,
 		title = "Beachside Brilliance ~Venus~",
 		auto_unlock = "",
 		subtype = 2,
 		id = 362,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5101,
 			5102,
@@ -7019,14 +7019,14 @@ end)()
 	}
 	pg.base.memory_group[363] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51005,
 		title = "Dust-Specked Omen",
 		auto_unlock = "",
 		subtype = 1,
 		id = 363,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5121,
 			5122,
@@ -7039,14 +7039,14 @@ end)()
 	}
 	pg.base.memory_group[364] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51001,
 		title = "Spring Towards Summer!",
 		auto_unlock = "",
 		subtype = 2,
 		id = 364,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5131,
 			5132,
@@ -7057,14 +7057,14 @@ end)()
 	}
 	pg.base.memory_group[365] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50605,
 		title = "Alliance Before the Hagiobull",
 		auto_unlock = "",
 		subtype = 1,
 		id = 365,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5141,
 			5142,
@@ -7109,14 +7109,14 @@ end)()
 	}
 	pg.base.memory_group[366] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50602,
 		title = "The Opulent! The Glamorous! Luxury Bay!",
 		auto_unlock = "",
 		subtype = 2,
 		id = 366,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5181,
 			5182,
@@ -7146,42 +7146,42 @@ end)()
 	}
 	pg.base.memory_group[367] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51011,
 		title = "As Lustrous as Lacquer",
 		auto_unlock = "",
 		subtype = 3,
 		id = 367,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5211
 		}
 	}
 	pg.base.memory_group[368] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50630,
 		title = "Guardian Fae of the Mangroves",
 		auto_unlock = "",
 		subtype = 3,
 		id = 368,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5221
 		}
 	}
 	pg.base.memory_group[372] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51088,
 		title = "Fateful Encounter",
 		auto_unlock = "",
 		subtype = 1,
 		id = 372,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5301,
 			5302,
@@ -7194,14 +7194,14 @@ end)()
 	}
 	pg.base.memory_group[371] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51071,
 		title = "Authentic Horror Story: Escape from White Night Manor!",
 		auto_unlock = "",
 		subtype = 2,
 		id = 371,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5271,
 			5272,
@@ -7219,14 +7219,14 @@ end)()
 	}
 	pg.base.memory_group[369] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50651,
 		title = "Miracle by Midnight",
 		auto_unlock = "",
 		subtype = 2,
 		id = 369,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5241,
 			5242,
@@ -7241,14 +7241,14 @@ end)()
 	}
 	pg.base.memory_group[370] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50841,
 		title = "An Android's Journey",
 		auto_unlock = "",
 		subtype = 2,
 		id = 370,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5261,
 			5262,
@@ -7257,28 +7257,28 @@ end)()
 	}
 	pg.base.memory_group[373] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 970000,
 		title = "Top Bidder",
 		auto_unlock = "",
 		subtype = 3,
 		id = 373,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5311
 		}
 	}
 	pg.base.memory_group[374] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51101,
 		title = "Depths of the Astrarium",
 		auto_unlock = "",
 		subtype = 1,
 		id = 374,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5321,
 			5322,
@@ -7330,14 +7330,14 @@ end)()
 	}
 	pg.base.memory_group[375] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51113,
 		title = "Scorching Summer Wavechasers",
 		auto_unlock = "",
 		subtype = 3,
 		id = 375,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5381,
 			5382,
@@ -7365,14 +7365,14 @@ end)()
 	}
 	pg.base.memory_group[376] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51123,
 		title = "The Big Shot's Proclamation",
 		auto_unlock = "",
 		subtype = 2,
 		id = 376,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5411,
 			5412,
@@ -7383,14 +7383,14 @@ end)()
 	}
 	pg.base.memory_group[377] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51127,
 		title = "Fight On! The Ultimate Job-Hunting Operation!",
 		auto_unlock = "",
 		subtype = 2,
 		id = 377,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5431,
 			5432,
@@ -7403,14 +7403,14 @@ end)()
 	}
 	pg.base.memory_group[378] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51141,
 		title = "Tales of the Paranormal",
 		auto_unlock = "",
 		subtype = 2,
 		id = 378,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5441,
 			5442,
@@ -7440,14 +7440,14 @@ end)()
 	}
 	pg.base.memory_group[379] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51131,
 		title = "A Slightly Paranormal State of Affairs",
 		auto_unlock = "",
 		subtype = 3,
 		id = 379,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5471,
 			5472,
@@ -7519,14 +7519,14 @@ end)()
 	}
 	pg.base.memory_group[380] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51601,
 		title = "Tempesta and the Corridor of Fog",
 		auto_unlock = "",
 		subtype = 2,
 		id = 380,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5561,
 			5562,
@@ -7558,14 +7558,14 @@ end)()
 	}
 	pg.base.memory_group[381] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51605,
 		title = "Heaven or Hell: The Beckoning",
 		auto_unlock = "",
 		subtype = 3,
 		id = 381,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5591,
 			5592,
@@ -7577,14 +7577,14 @@ end)()
 	}
 	pg.base.memory_group[382] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51307,
 		title = "It's Showtime! Angels' Azur Stage - Club Exhibition",
 		auto_unlock = "",
 		subtype = 2,
 		id = 382,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5621,
 			5622,
@@ -7595,14 +7595,14 @@ end)()
 	}
 	pg.base.memory_group[383] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51307,
 		title = "It's Showtime! Angels' Azur Stage - Daily Stories",
 		auto_unlock = "",
 		subtype = 2,
 		id = 383,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5631,
 			5632
@@ -7610,14 +7610,14 @@ end)()
 	}
 	pg.base.memory_group[384] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 50662,
 		title = "Port Fashion Collection: Heartful Remedies",
 		auto_unlock = "",
 		subtype = 3,
 		id = 384,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5641,
 			5642,
@@ -7626,14 +7626,14 @@ end)()
 	}
 	pg.base.memory_group[385] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51402,
 		title = "The Transfer Student of Veritas Academy",
 		auto_unlock = "",
 		subtype = 2,
 		id = 385,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5651,
 			5652,
@@ -7656,14 +7656,14 @@ end)()
 	}
 	pg.base.memory_group[386] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51412,
 		title = "Port Fashion Collection: Autumnal Waterworld",
 		auto_unlock = "",
 		subtype = 3,
 		id = 386,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5671,
 			5672,
@@ -7672,14 +7672,14 @@ end)()
 	}
 	pg.base.memory_group[387] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 51695,
 		title = "Prelude of the Entombed",
 		auto_unlock = "",
 		subtype = 1,
 		id = 387,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			5691,
 			5692,
@@ -7692,14 +7692,14 @@ end)()
 	}
 	pg.base.memory_group[501] = {
 		ship_group = 31201,
-		group_id = "",
+		icon = "title_chara_mingshi",
 		type = 3,
 		link_event = 0,
 		title = "{namecode:98}'s Commission",
 		auto_unlock = "",
 		subtype = 0,
 		id = 501,
-		icon = "title_chara_mingshi",
+		group_id = "",
 		memories = {
 			62,
 			63,
@@ -7725,12 +7725,12 @@ end)()
 	}
 	pg.base.memory_group[502] = {
 		ship_group = 10601,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_changdao",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_changdao",
 		title = "Long Island's Inner Peace",
+		auto_unlock = "",
+		subtype = 0,
 		id = 502,
 		memories = {
 			10011,
@@ -7747,12 +7747,12 @@ end)()
 	}
 	pg.base.memory_group[503] = {
 		ship_group = 30706,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_ruihe",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_ruihe",
 		title = "The Lucky Crane ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 503,
 		memories = {
 			246,
@@ -7769,12 +7769,12 @@ end)()
 	}
 	pg.base.memory_group[504] = {
 		ship_group = 30116,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_xuefeng",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_xuefeng",
 		title = "Call Me Yukikaze the Great! ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 504,
 		memories = {
 			260,
@@ -7791,12 +7791,12 @@ end)()
 	}
 	pg.base.memory_group[505] = {
 		ship_group = 20203,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_ajiakesi",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_ajiakesi",
 		title = "My Fond Memories",
+		auto_unlock = "",
+		subtype = 0,
 		id = 505,
 		memories = {
 			267,
@@ -7813,12 +7813,12 @@ end)()
 	}
 	pg.base.memory_group[506] = {
 		ship_group = 10125,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_haman",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_haman",
 		title = "Hammann Observation Diary",
+		auto_unlock = "",
+		subtype = 0,
 		id = 506,
 		memories = {
 			274,
@@ -7835,12 +7835,12 @@ end)()
 	}
 	pg.base.memory_group[507] = {
 		ship_group = 30701,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_chicheng",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_chicheng",
 		title = "Red Spider Lily's Love",
+		auto_unlock = "",
+		subtype = 0,
 		id = 507,
 		memories = {
 			281,
@@ -7857,12 +7857,12 @@ end)()
 	}
 	pg.base.memory_group[508] = {
 		ship_group = 10209,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_kelifulan",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_kelifulan",
 		title = "Knights & Awards",
+		auto_unlock = "",
+		subtype = 0,
 		id = 508,
 		memories = {
 			288,
@@ -7879,12 +7879,12 @@ end)()
 	}
 	pg.base.memory_group[509] = {
 		ship_group = 30502,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_shancheng2",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_shancheng2",
 		title = "After the Rain Comes the Sun",
+		auto_unlock = "",
+		subtype = 0,
 		id = 509,
 		memories = {
 			301,
@@ -7901,12 +7901,12 @@ end)()
 	}
 	pg.base.memory_group[510] = {
 		ship_group = 20706,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_guangrong",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_guangrong",
 		title = "Glorious Interlude",
+		auto_unlock = "",
+		subtype = 0,
 		id = 510,
 		memories = {
 			308,
@@ -7923,12 +7923,12 @@ end)()
 	}
 	pg.base.memory_group[511] = {
 		ship_group = 10703,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_salatuojia",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_salatuojia",
 		title = "Best Pictures! ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 511,
 		memories = {
 			322,
@@ -7945,12 +7945,12 @@ end)()
 	}
 	pg.base.memory_group[512] = {
 		ship_group = 30312,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_aidang",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_aidang",
 		title = "A Date With Atago ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 512,
 		memories = {
 			329,
@@ -7967,12 +7967,12 @@ end)()
 	}
 	pg.base.memory_group[513] = {
 		ship_group = 40146,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_z46",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_z46",
 		title = "Pure-White Poem ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 513,
 		memories = {
 			336,
@@ -7989,12 +7989,12 @@ end)()
 	}
 	pg.base.memory_group[515] = {
 		ship_group = 80101,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_kaixuan",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_kaixuan",
 		title = "The Melancholy of a Princess Chevalier",
+		auto_unlock = "",
+		subtype = 0,
 		id = 515,
 		memories = {
 			350,
@@ -8011,12 +8011,12 @@ end)()
 	}
 	pg.base.memory_group[516] = {
 		ship_group = 80201,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_aimier",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_aimier",
 		title = "Émile, the Dancing Angel",
+		auto_unlock = "",
+		subtype = 0,
 		id = 516,
 		memories = {
 			357,
@@ -8033,12 +8033,12 @@ end)()
 	}
 	pg.base.memory_group[517] = {
 		ship_group = 80801,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_xukufu",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_xukufu",
 		title = "Journée Surcouf!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 517,
 		memories = {
 			364,
@@ -8055,12 +8055,12 @@ end)()
 	}
 	pg.base.memory_group[518] = {
 		ship_group = 40502,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_tierbici",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_tierbici",
 		title = "Schmelzen ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 518,
 		memories = {
 			387,
@@ -8079,12 +8079,12 @@ end)()
 ;(function()
 	pg.base.memory_group[519] = {
 		ship_group = 20604,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_banrenma",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_banrenma",
 		title = "Centaur and the Port \"Elders\" ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 519,
 		memories = {
 			394,
@@ -8101,12 +8101,12 @@ end)()
 	}
 	pg.base.memory_group[520] = {
 		ship_group = 30402,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_birui",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_birui",
 		title = "Hiei's Banquet ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 520,
 		memories = {
 			411,
@@ -8123,12 +8123,12 @@ end)()
 	}
 	pg.base.memory_group[521] = {
 		ship_group = 40304,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_deyizhi",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_deyizhi",
 		title = "The Cloudy Mask ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 521,
 		memories = {
 			418,
@@ -8145,12 +8145,12 @@ end)()
 	}
 	pg.base.memory_group[522] = {
 		ship_group = 10802,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_daqinghuayu",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_daqinghuayu",
 		title = "Submarine Subterfuge!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 522,
 		memories = {
 			425,
@@ -8167,12 +8167,12 @@ end)()
 	}
 	pg.base.memory_group[523] = {
 		ship_group = 30707,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_dafeng",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_dafeng",
 		title = "Taihou, Body and Soul",
+		auto_unlock = "",
+		subtype = 0,
 		id = 523,
 		memories = {
 			443,
@@ -8189,12 +8189,12 @@ end)()
 	}
 	pg.base.memory_group[524] = {
 		ship_group = 10709,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_aisaikesi",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_aisaikesi",
 		title = "Enterprise Troubles",
+		auto_unlock = "",
+		subtype = 0,
 		id = 524,
 		memories = {
 			450,
@@ -8211,12 +8211,12 @@ end)()
 	}
 	pg.base.memory_group[525] = {
 		ship_group = 30109,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_xiao",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_xiao",
 		title = "Enter: Akatsuki, The Ninja! ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 525,
 		memories = {
 			471,
@@ -8233,12 +8233,12 @@ end)()
 	}
 	pg.base.memory_group[526] = {
 		ship_group = 20219,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_niukasier",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_niukasier",
 		title = "A Paean for Peace ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 526,
 		memories = {
 			478,
@@ -8255,12 +8255,12 @@ end)()
 	}
 	pg.base.memory_group[527] = {
 		ship_group = 10212,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_huonululu",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_huonululu",
 		title = "An Easily Flustered Girl's Story ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 527,
 		memories = {
 			485,
@@ -8277,12 +8277,12 @@ end)()
 	}
 	pg.base.memory_group[528] = {
 		ship_group = 10127,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_beili",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_beili",
 		title = "Mysterious Rabbit Alien?! ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 528,
 		memories = {
 			501,
@@ -8299,12 +8299,12 @@ end)()
 	}
 	pg.base.memory_group[529] = {
 		ship_group = 30118,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_buzhihuo",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_buzhihuo",
 		title = "Shiranui, the Do-It-All Shopkeeper ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 529,
 		memories = {
 			508,
@@ -8321,12 +8321,12 @@ end)()
 	}
 	pg.base.memory_group[530] = {
 		ship_group = 10218,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_kangkede",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_kangkede",
 		title = "Sugary Concord ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 530,
 		memories = {
 			515,
@@ -8343,12 +8343,12 @@ end)()
 	}
 	pg.base.memory_group[531] = {
 		ship_group = 30606,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_longxiang",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_longxiang",
 		title = "Light Carrier Ryuujou, Moving Out!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 531,
 		memories = {
 			567,
@@ -8365,12 +8365,12 @@ end)()
 	}
 	pg.base.memory_group[532] = {
 		ship_group = 30164,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_dachao",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_dachao",
 		title = "Gentle and Sweet Ooshio!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 532,
 		memories = {
 			585,
@@ -8387,12 +8387,12 @@ end)()
 	}
 	pg.base.memory_group[533] = {
 		ship_group = 30309,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_zubing",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_zubing",
 		title = "Ashigara, Advance! ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 533,
 		memories = {
 			599,
@@ -8409,12 +8409,12 @@ end)()
 	}
 	pg.base.memory_group[534] = {
 		ship_group = 30703,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_canglong",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_canglong",
 		title = "Together with Souryuu ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 534,
 		memories = {
 			606,
@@ -8431,12 +8431,12 @@ end)()
 	}
 	pg.base.memory_group[535] = {
 		ship_group = 30121,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_chuchun",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_chuchun",
 		title = "The Timid Black Cat ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 535,
 		memories = {
 			642,
@@ -8453,12 +8453,12 @@ end)()
 	}
 	pg.base.memory_group[536] = {
 		ship_group = 10310,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_wensensi",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_wensensi",
 		title = "My Sister's Growth Spurt?! ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 536,
 		memories = {
 			649,
@@ -8475,12 +8475,12 @@ end)()
 	}
 	pg.base.memory_group[537] = {
 		ship_group = 20208,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_xiefeierde",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_xiefeierde",
 		title = "Loaded with Lead and Love ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 537,
 		memories = {
 			656,
@@ -8497,12 +8497,12 @@ end)()
 	}
 	pg.base.memory_group[538] = {
 		ship_group = 20220,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_tianlangxing",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_tianlangxing",
 		title = "Sirius' Improvement Plan ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 538,
 		memories = {
 			663,
@@ -8519,12 +8519,12 @@ end)()
 	}
 	pg.base.memory_group[539] = {
 		ship_group = 20502,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_yanzhan",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_yanzhan",
 		title = "The Royal Knight ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 539,
 		memories = {
 			670,
@@ -8541,12 +8541,12 @@ end)()
 	}
 	pg.base.memory_group[540] = {
 		ship_group = 10738,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_xianggelila",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_xianggelila",
 		title = "Saffron Travelogue ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 540,
 		memories = {
 			689,
@@ -8563,12 +8563,12 @@ end)()
 	}
 	pg.base.memory_group[542] = {
 		ship_group = 40305,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_sipei",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_sipei",
 		title = "One Little Incident ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 542,
 		memories = {
 			768,
@@ -8585,12 +8585,12 @@ end)()
 	}
 	pg.base.memory_group[543] = {
 		ship_group = 20505,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_qiaozhiwushi",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_qiaozhiwushi",
 		title = "Another Leader?",
+		auto_unlock = "",
+		subtype = 0,
 		id = 543,
 		memories = {
 			778,
@@ -8607,12 +8607,12 @@ end)()
 	}
 	pg.base.memory_group[544] = {
 		ship_group = 40804,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_u556story",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_u556story",
 		title = "A Knight's Promise",
+		auto_unlock = "",
+		subtype = 0,
 		id = 544,
 		memories = {
 			785,
@@ -8629,12 +8629,12 @@ end)()
 	}
 	pg.base.memory_group[545] = {
 		ship_group = 10803,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_jiqi",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_jiqi",
 		title = "I'm Not A Baby! ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 545,
 		memories = {
 			844,
@@ -8651,12 +8651,12 @@ end)()
 	}
 	pg.base.memory_group[546] = {
 		ship_group = 60302,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_zhala",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_zhala",
 		title = "Storia di Rosa ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 546,
 		memories = {
 			900,
@@ -8673,12 +8673,12 @@ end)()
 	}
 	pg.base.memory_group[547] = {
 		ship_group = 70201,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_afuleer",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_afuleer",
 		title = "Avrora and Her Jovial Friends ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 547,
 		memories = {
 			1142,
@@ -8695,12 +8695,12 @@ end)()
 	}
 	pg.base.memory_group[548] = {
 		ship_group = 30180,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_juanbo",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_juanbo",
 		title = "A Beaming Smile! ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 548,
 		memories = {
 			1204,
@@ -8717,12 +8717,12 @@ end)()
 	}
 	pg.base.memory_group[549] = {
 		ship_group = 10306,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_botelan",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_botelan",
 		title = "Anything and Everything for Indy! ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 549,
 		memories = {
 			1321,
@@ -8739,12 +8739,12 @@ end)()
 	}
 	pg.base.memory_group[550] = {
 		ship_group = 20703,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_guanghui",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_guanghui",
 		title = "A Lady's Modest Proposal ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 550,
 		memories = {
 			1331,
@@ -8761,12 +8761,12 @@ end)()
 	}
 	pg.base.memory_group[551] = {
 		ship_group = 20402,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_fanji",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_fanji",
 		title = "The Heart Beneath the Smile ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 551,
 		memories = {
 			1401,
@@ -8783,12 +8783,12 @@ end)()
 	}
 	pg.base.memory_group[552] = {
 		ship_group = 40301,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_xipeier",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_xipeier",
 		title = "Paradigm of Happiness ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 552,
 		memories = {
 			1461,
@@ -8805,12 +8805,12 @@ end)()
 	}
 	pg.base.memory_group[553] = {
 		ship_group = 20303,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_kente",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_kente",
 		title = "Unbridled Positivity ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 553,
 		memories = {
 			1471,
@@ -8827,12 +8827,12 @@ end)()
 	}
 	pg.base.memory_group[554] = {
 		ship_group = 20605,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_zhuiganzhe",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_zhuiganzhe",
 		title = "Moments with the Young Miss ",
+		auto_unlock = "",
+		subtype = 0,
 		id = 554,
 		memories = {
 			1521,
@@ -8849,12 +8849,12 @@ end)()
 	}
 	pg.base.memory_group[555] = {
 		ship_group = 20226,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_gelasige",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_gelasige",
 		title = "Tis the Season of Love!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 555,
 		memories = {
 			1561,
@@ -8871,12 +8871,12 @@ end)()
 	}
 	pg.base.memory_group[556] = {
 		ship_group = 70504,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_beilaluosi",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_beilaluosi",
 		title = "White Gallantry",
+		auto_unlock = "",
+		subtype = 0,
 		id = 556,
 		memories = {
 			1571,
@@ -8893,12 +8893,12 @@ end)()
 	}
 	pg.base.memory_group[557] = {
 		ship_group = 10215,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_danfo",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_danfo",
 		title = "Denver's Quest!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 557,
 		memories = {
 			1581,
@@ -8915,12 +8915,12 @@ end)()
 	}
 	pg.base.memory_group[558] = {
 		ship_group = 10145,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_ailunsamuna",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_ailunsamuna",
 		title = "Three-Star Luxury Romance",
+		auto_unlock = "",
+		subtype = 0,
 		id = 558,
 		memories = {
 			1591,
@@ -8937,12 +8937,12 @@ end)()
 	}
 	pg.base.memory_group[559] = {
 		ship_group = 30115,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_shiyu",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_shiyu",
 		title = "Heart in the Right Place",
+		auto_unlock = "",
+		subtype = 0,
 		id = 559,
 		memories = {
 			1641,
@@ -8959,12 +8959,12 @@ end)()
 	}
 	pg.base.memory_group[560] = {
 		ship_group = 60701,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_tianying",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_tianying",
 		title = "The Growth of a Courtly Lady",
+		auto_unlock = "",
+		subtype = 0,
 		id = 560,
 		memories = {
 			1651,
@@ -8981,12 +8981,12 @@ end)()
 	}
 	pg.base.memory_group[561] = {
 		ship_group = 40802,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_u47",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_u47",
 		title = "Days of Tranquility",
+		auto_unlock = "",
+		subtype = 0,
 		id = 561,
 		memories = {
 			1671,
@@ -9003,12 +9003,12 @@ end)()
 	}
 	pg.base.memory_group[562] = {
 		ship_group = 20503,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_naerxun",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_naerxun",
 		title = "The Virtue of Being Earnest",
+		auto_unlock = "",
+		subtype = 0,
 		id = 562,
 		memories = {
 			1716,
@@ -9025,12 +9025,12 @@ end)()
 	}
 	pg.base.memory_group[563] = {
 		ship_group = 10229,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_boyixi",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_boyixi",
 		title = "Me and the Boise",
+		auto_unlock = "",
+		subtype = 0,
 		id = 563,
 		memories = {
 			1725,
@@ -9047,12 +9047,12 @@ end)()
 	}
 	pg.base.memory_group[564] = {
 		ship_group = 30501,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_fusang",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_fusang",
 		title = "After the Flowers Bloomed",
+		auto_unlock = "",
+		subtype = 0,
 		id = 564,
 		memories = {
 			1736,
@@ -9069,12 +9069,12 @@ end)()
 	}
 	pg.base.memory_group[565] = {
 		ship_group = 30208,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_guinu",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_guinu",
 		title = "As Cool As A Demon",
+		auto_unlock = "",
+		subtype = 0,
 		id = 565,
 		memories = {
 			1771,
@@ -9091,12 +9091,12 @@ end)()
 	}
 	pg.base.memory_group[566] = {
 		ship_group = 10707,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_dahuangfeng",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_dahuangfeng",
 		title = "Duelling Sunshine!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 566,
 		memories = {
 			1781,
@@ -9113,12 +9113,12 @@ end)()
 	}
 	pg.base.memory_group[567] = {
 		ship_group = 10655,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_kasabulanka",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_kasabulanka",
 		title = "A Whirlwind Romance",
+		auto_unlock = "",
+		subtype = 0,
 		id = 567,
 		memories = {
 			1791,
@@ -9135,12 +9135,12 @@ end)()
 	}
 	pg.base.memory_group[568] = {
 		ship_group = 10227,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_mabuerheide",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_mabuerheide",
 		title = "Light Up My Day",
+		auto_unlock = "",
+		subtype = 0,
 		id = 568,
 		memories = {
 			1841,
@@ -9157,12 +9157,12 @@ end)()
 	}
 	pg.base.memory_group[569] = {
 		ship_group = 30129,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_daofeng",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_daofeng",
 		title = "Full Steam Ahead!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 569,
 		memories = {
 			1851,
@@ -9179,12 +9179,12 @@ end)()
 	}
 	pg.base.memory_group[570] = {
 		ship_group = 30514,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_junhe",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_junhe",
 		title = "Hidden Charm",
+		auto_unlock = "",
+		subtype = 0,
 		id = 570,
 		memories = {
 			1861,
@@ -9201,12 +9201,12 @@ end)()
 	}
 	pg.base.memory_group[571] = {
 		ship_group = 40503,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_wuerlixi",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_wuerlixi",
 		title = "Quintessential",
+		auto_unlock = "",
+		subtype = 0,
 		id = 571,
 		memories = {
 			1995,
@@ -9223,12 +9223,12 @@ end)()
 	}
 	pg.base.memory_group[572] = {
 		ship_group = 20132,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_aisijimoren",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_aisijimoren",
 		title = "Summer Surprise",
+		auto_unlock = "",
+		subtype = 0,
 		id = 572,
 		memories = {
 			2041,
@@ -9245,12 +9245,12 @@ end)()
 	}
 	pg.base.memory_group[573] = {
 		ship_group = 20211,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_aidingbao",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_aidingbao",
 		title = "Uniquely \"Me\"",
+		auto_unlock = "",
+		subtype = 0,
 		id = 573,
 		memories = {
 			2063,
@@ -9267,12 +9267,12 @@ end)()
 	}
 	pg.base.memory_group[574] = {
 		ship_group = 10205,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_hailunna",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_hailunna",
 		title = "Cinnamon Roll on a Rainy Day",
+		auto_unlock = "",
+		subtype = 0,
 		id = 574,
 		memories = {
 			2121,
@@ -9289,12 +9289,12 @@ end)()
 	}
 	pg.base.memory_group[575] = {
 		ship_group = 60105,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_xinanfeng",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_xinanfeng",
 		title = "A Gust of Motivation!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 575,
 		memories = {
 			2171,
@@ -9311,12 +9311,12 @@ end)()
 	}
 	pg.base.memory_group[576] = {
 		ship_group = 20134,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_jiaweisi",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_jiaweisi",
 		title = "Nursing Honesty",
+		auto_unlock = "",
+		subtype = 0,
 		id = 576,
 		memories = {
 			2201,
@@ -9333,12 +9333,12 @@ end)()
 	}
 	pg.base.memory_group[577] = {
 		ship_group = 70202,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_shuixingjinian",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_shuixingjinian",
 		title = "Work Hard, Play Harder!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 577,
 		memories = {
 			2261,
@@ -9355,12 +9355,12 @@ end)()
 	}
 	pg.base.memory_group[578] = {
 		ship_group = 10501,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_neihuada",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_neihuada",
 		title = "Song of Nevada",
+		auto_unlock = "",
+		subtype = 0,
 		id = 578,
 		memories = {
 			2341,
@@ -9377,12 +9377,12 @@ end)()
 	}
 	pg.base.memory_group[579] = {
 		ship_group = 30182,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_huayue",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_huayue",
 		title = "The Language of the Flowers",
+		auto_unlock = "",
+		subtype = 0,
 		id = 579,
 		memories = {
 			2371,
@@ -9399,12 +9399,12 @@ end)()
 	}
 	pg.base.memory_group[580] = {
 		ship_group = 40302,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_bulvxieer",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_bulvxieer",
 		title = "All-Love Assault!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 580,
 		memories = {
 			2391,
@@ -9421,12 +9421,12 @@ end)()
 	}
 	pg.base.memory_group[581] = {
 		ship_group = 60108,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_aerfuleiduo",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_aerfuleiduo",
 		title = "The Sensationalist Sensation",
+		auto_unlock = "",
+		subtype = 0,
 		id = 581,
 		memories = {
 			2451,
@@ -9443,12 +9443,12 @@ end)()
 	}
 	pg.base.memory_group[582] = {
 		ship_group = 10148,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_yinggelahan",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_yinggelahan",
 		title = "Searching for the Light",
+		auto_unlock = "",
+		subtype = 0,
 		id = 582,
 		memories = {
 			2511,
@@ -9465,12 +9465,12 @@ end)()
 	}
 	pg.base.memory_group[583] = {
 		ship_group = 19901,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_xiyatu",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_xiyatu",
 		title = "A Party for the Ages",
+		auto_unlock = "",
+		subtype = 0,
 		id = 583,
 		memories = {
 			2561,
@@ -9487,12 +9487,12 @@ end)()
 	}
 	pg.base.memory_group[584] = {
 		ship_group = 60801,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_tuolichaili",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_tuolichaili",
 		title = "Where the Sun Doesn't Shine",
+		auto_unlock = "",
+		subtype = 0,
 		id = 584,
 		memories = {
 			2601,
@@ -9509,12 +9509,12 @@ end)()
 	}
 	pg.base.memory_group[585] = {
 		ship_group = 10702,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_liekexingdun",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_liekexingdun",
 		title = "An Ode to the Sea",
+		auto_unlock = "",
+		subtype = 0,
 		id = 585,
 		memories = {
 			2651,
@@ -9531,12 +9531,12 @@ end)()
 	}
 	pg.base.memory_group[586] = {
 		ship_group = 40603,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_yade",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_yade",
 		title = "Slacking Off with the \"Good\" Girl",
+		auto_unlock = "",
+		subtype = 0,
 		id = 586,
 		memories = {
 			2761,
@@ -9553,12 +9553,12 @@ end)()
 	}
 	pg.base.memory_group[587] = {
 		ship_group = 40403,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_saidelici",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_saidelici",
 		title = "The Iron Rose Blooms",
+		auto_unlock = "",
+		subtype = 0,
 		id = 587,
 		memories = {
 			2771,
@@ -9575,12 +9575,12 @@ end)()
 	}
 	pg.base.memory_group[588] = {
 		ship_group = 60802,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_dafenqi",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_dafenqi",
 		title = "Your Dear Inventor",
+		auto_unlock = "",
+		subtype = 0,
 		id = 588,
 		memories = {
 			2811,
@@ -9597,12 +9597,12 @@ end)()
 	}
 	pg.base.memory_group[589] = {
 		ship_group = 60109,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_peisagenuo",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_peisagenuo",
 		title = "A View For Two With You",
+		auto_unlock = "",
+		subtype = 0,
 		id = 589,
 		memories = {
 			2831,
@@ -9619,12 +9619,12 @@ end)()
 	}
 	pg.base.memory_group[590] = {
 		ship_group = 90111,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_edu",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_edu",
 		title = "The Protector Needs Protecting",
+		auto_unlock = "",
+		subtype = 0,
 		id = 590,
 		memories = {
 			2941,
@@ -9641,12 +9641,12 @@ end)()
 	}
 	pg.base.memory_group[591] = {
 		ship_group = 90502,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_kelaimengsuo",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_kelaimengsuo",
 		title = "Veiled in White",
+		auto_unlock = "",
+		subtype = 0,
 		id = 591,
 		memories = {
 			3051,
@@ -9663,12 +9663,12 @@ end)()
 	}
 	pg.base.memory_group[592] = {
 		ship_group = 60107,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_pangpei",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_pangpei",
 		title = "Captain Pompey Has You Covered!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 592,
 		memories = {
 			3131,
@@ -9685,12 +9685,12 @@ end)()
 	}
 	pg.base.memory_group[593] = {
 		ship_group = 11802,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_guandao",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_guandao",
 		title = "Personality, Presenter, Secretary",
+		auto_unlock = "",
+		subtype = 0,
 		id = 593,
 		memories = {
 			3265,
@@ -9707,12 +9707,12 @@ end)()
 	}
 	pg.base.memory_group[594] = {
 		ship_group = 50102,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_fushun",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_fushun",
 		title = "Mysteries and Danger!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 594,
 		memories = {
 			3291,
@@ -9729,12 +9729,12 @@ end)()
 	}
 	pg.base.memory_group[595] = {
 		ship_group = 50601,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_zhenhai",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_zhenhai",
 		title = "The Go Master and Her Disciple",
+		auto_unlock = "",
+		subtype = 0,
 		id = 595,
 		memories = {
 			3351,
@@ -9751,12 +9751,12 @@ end)()
 	}
 	pg.base.memory_group[596] = {
 		ship_group = 10730,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_shenghaxintuo",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_shenghaxintuo",
 		title = "The Secret to Curing Exhaustion?!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 596,
 		memories = {
 			3421,
@@ -9773,12 +9773,12 @@ end)()
 	}
 	pg.base.memory_group[597] = {
 		ship_group = 90701,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_xiafei",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_xiafei",
 		title = "Date with an Angel",
+		auto_unlock = "",
+		subtype = 0,
 		id = 597,
 		memories = {
 			3481,
@@ -9795,12 +9795,12 @@ end)()
 	}
 	pg.base.memory_group[598] = {
 		ship_group = 50207,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_haitian",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_haitian",
 		title = "Set Sail! An Inspiration-Seeking Journey",
+		auto_unlock = "",
+		subtype = 0,
 		id = 598,
 		memories = {
 			3531,
@@ -9817,12 +9817,12 @@ end)()
 	}
 	pg.base.memory_group[599] = {
 		ship_group = 49905,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_aijier",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_aijier",
 		title = "Lord of Raging Seas",
+		auto_unlock = "",
+		subtype = 0,
 		id = 599,
 		memories = {
 			3671,
@@ -9839,12 +9839,12 @@ end)()
 	}
 	pg.base.memory_group[600] = {
 		ship_group = 80503,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_aersasi",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_aersasi",
 		title = "Emotional Overload",
+		auto_unlock = "",
+		subtype = 0,
 		id = 600,
 		memories = {
 			3691,
@@ -9861,12 +9861,12 @@ end)()
 	}
 	pg.base.memory_group[601] = {
 		ship_group = 10324,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_bulaimodun",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_bulaimodun",
 		title = "Consultation Corner's Day Off",
+		auto_unlock = "",
+		subtype = 0,
 		id = 601,
 		memories = {
 			3721,
@@ -9883,12 +9883,12 @@ end)()
 	}
 	pg.base.memory_group[602] = {
 		ship_group = 30311,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_gaoxiong",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_gaoxiong",
 		title = "A Study in Takao",
+		auto_unlock = "",
+		subtype = 0,
 		id = 602,
 		memories = {
 			3911,
@@ -9905,12 +9905,12 @@ end)()
 	}
 	pg.base.memory_group[603] = {
 		ship_group = 960005,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_weidahao",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_weidahao",
 		title = "Set Sail - Treasure Voyage!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 603,
 		memories = {
 			3931,
@@ -9927,12 +9927,12 @@ end)()
 	}
 	pg.base.memory_group[604] = {
 		ship_group = 20509,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_hao",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_hao",
 		title = "Our Sweet Cookies",
+		auto_unlock = "",
+		subtype = 0,
 		id = 604,
 		memories = {
 			3991,
@@ -9949,12 +9949,12 @@ end)()
 	}
 	pg.base.memory_group[605] = {
 		ship_group = 40404,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_lvzuofu",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_lvzuofu",
 		title = "Sweet Dreams, Come Back to Me",
+		auto_unlock = "",
+		subtype = 0,
 		id = 605,
 		memories = {
 			4061,
@@ -9971,12 +9971,12 @@ end)()
 	}
 	pg.base.memory_group[606] = {
 		ship_group = 50105,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_longwu",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_longwu",
 		title = "From Farm to Fork!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 606,
 		memories = {
 			4141,
@@ -9993,12 +9993,12 @@ end)()
 	}
 	pg.base.memory_group[607] = {
 		ship_group = 50209,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_jian",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_jian",
 		title = "Commander, It's Time to Eat!",
+		auto_unlock = "",
+		subtype = 0,
 		id = 607,
 		memories = {
 			4181,
@@ -10015,12 +10015,12 @@ end)()
 	}
 	pg.base.memory_group[608] = {
 		ship_group = 90107,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_mojiaduoer",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_mojiaduoer",
 		title = "Warmth in the Storm",
+		auto_unlock = "",
+		subtype = 0,
 		id = 608,
 		memories = {
 			4251,
@@ -10037,12 +10037,12 @@ end)()
 	}
 	pg.base.memory_group[609] = {
 		ship_group = 70203,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_qiabayefu",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_qiabayefu",
 		title = "Bonded Together",
+		auto_unlock = "",
+		subtype = 0,
 		id = 609,
 		memories = {
 			4291,
@@ -10059,12 +10059,12 @@ end)()
 	}
 	pg.base.memory_group[610] = {
 		ship_group = 20712,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_bunao",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_bunao",
 		title = "Ineffective Energy Saving",
+		auto_unlock = "",
+		subtype = 0,
 		id = 610,
 		memories = {
 			4321,
@@ -10081,12 +10081,12 @@ end)()
 	}
 	pg.base.memory_group[611] = {
 		ship_group = 49906,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_aogusite",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_aogusite",
 		title = "A Night with the Unhulde",
+		auto_unlock = "",
+		subtype = 0,
 		id = 611,
 		memories = {
 			4441,
@@ -10103,12 +10103,12 @@ end)()
 	}
 	pg.base.memory_group[612] = {
 		ship_group = 90401,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_dunkeerke",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_dunkeerke",
 		title = "Intoxicating Feelings",
+		auto_unlock = "",
+		subtype = 0,
 		id = 612,
 		memories = {
 			4471,
@@ -10125,12 +10125,12 @@ end)()
 	}
 	pg.base.memory_group[613] = {
 		ship_group = 90105,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_huajian",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_huajian",
 		title = "Magician of Flowers and Swords",
+		auto_unlock = "",
+		subtype = 0,
 		id = 613,
 		memories = {
 			4531,
@@ -10147,12 +10147,12 @@ end)()
 	}
 	pg.base.memory_group[614] = {
 		ship_group = 30225,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_dulianglai",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_dulianglai",
 		title = "A Bond Woven by Thread",
+		auto_unlock = "",
+		subtype = 0,
 		id = 614,
 		memories = {
 			4661,
@@ -10169,12 +10169,12 @@ end)()
 	}
 	pg.base.memory_group[615] = {
 		ship_group = 960014,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_zhenzhuhao",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_zhenzhuhao",
 		title = "Sounds of the Ocean",
+		auto_unlock = "",
+		subtype = 0,
 		id = 615,
 		memories = {
 			4701,
@@ -10191,12 +10191,12 @@ end)()
 	}
 	pg.base.memory_group[616] = {
 		ship_group = 110201,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_qisheng",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_qisheng",
 		title = "An Electronics Store in Bloom",
+		auto_unlock = "",
+		subtype = 0,
 		id = 616,
 		memories = {
 			4751,
@@ -10213,12 +10213,12 @@ end)()
 	}
 	pg.base.memory_group[617] = {
 		ship_group = 10233,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_fage",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_fage",
 		title = "Happiness Is Incalculable",
+		auto_unlock = "",
+		subtype = 0,
 		id = 617,
 		memories = {
 			4861,
@@ -10235,12 +10235,12 @@ end)()
 	}
 	pg.base.memory_group[618] = {
 		ship_group = 60501,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_weineituo",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_weineituo",
 		title = "The Guide to Sardegnian Glory",
+		auto_unlock = "",
+		subtype = 0,
 		id = 618,
 		memories = {
 			4951,
@@ -10257,12 +10257,12 @@ end)()
 	}
 	pg.base.memory_group[619] = {
 		ship_group = 51901,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_dingan",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_dingan",
 		title = "A Disastrous Investment",
+		auto_unlock = "",
+		subtype = 0,
 		id = 619,
 		memories = {
 			4971,
@@ -10281,12 +10281,12 @@ end)()
 ;(function()
 	pg.base.memory_group[620] = {
 		ship_group = 20607,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_aerbien",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_aerbien",
 		title = "Forest Breeze and the Compass of the Heart",
+		auto_unlock = "",
+		subtype = 0,
 		id = 620,
 		memories = {
 			5031,
@@ -10303,12 +10303,12 @@ end)()
 	}
 	pg.base.memory_group[621] = {
 		ship_group = 20313,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_dewenjun",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_dewenjun",
 		title = "The Facts and Fictions of Devonshire",
+		auto_unlock = "",
+		subtype = 0,
 		id = 621,
 		memories = {
 			5071,
@@ -10325,12 +10325,12 @@ end)()
 	}
 	pg.base.memory_group[622] = {
 		ship_group = 49910,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_meikelunbao",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_meikelunbao",
 		title = "The Eternal Night's Oath Under the Blood Moon",
+		auto_unlock = "",
+		subtype = 0,
 		id = 622,
 		memories = {
 			5111,
@@ -10347,12 +10347,12 @@ end)()
 	}
 	pg.base.memory_group[623] = {
 		ship_group = 60508,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_lafeier",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_lafeier",
 		title = "What the Heart Draws",
+		auto_unlock = "",
+		subtype = 0,
 		id = 623,
 		memories = {
 			5231,
@@ -10369,12 +10369,12 @@ end)()
 	}
 	pg.base.memory_group[624] = {
 		ship_group = 29905,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_pulimaosi",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_pulimaosi",
 		title = "For the Perfect Smile",
+		auto_unlock = "",
+		subtype = 0,
 		id = 624,
 		memories = {
 			5251,
@@ -10391,12 +10391,12 @@ end)()
 	}
 	pg.base.memory_group[625] = {
 		ship_group = 10234,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_shengtafei",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_shengtafei",
 		title = "Our Eighth Mystery",
+		auto_unlock = "",
+		subtype = 0,
 		id = 625,
 		memories = {
 			5291,
@@ -10413,12 +10413,12 @@ end)()
 	}
 	pg.base.memory_group[626] = {
 		ship_group = 30716,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_baifeng",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_baifeng",
 		title = "Her Scent Lingers",
+		auto_unlock = "",
+		subtype = 0,
 		id = 626,
 		memories = {
 			5421,
@@ -10435,12 +10435,12 @@ end)()
 	}
 	pg.base.memory_group[627] = {
 		ship_group = 70701,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_fuerjia",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_fuerjia",
 		title = "Volga's Healthy Missions",
+		auto_unlock = "",
+		subtype = 0,
 		id = 627,
 		memories = {
 			5491,
@@ -10457,12 +10457,12 @@ end)()
 	}
 	pg.base.memory_group[628] = {
 		ship_group = 89902,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_xiangbin",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_xiangbin",
 		title = "The Eternal Now",
+		auto_unlock = "",
+		subtype = 0,
 		id = 628,
 		memories = {
 			5611,
@@ -10479,12 +10479,12 @@ end)()
 	}
 	pg.base.memory_group[629] = {
 		ship_group = 80601,
-		subtype = 0,
-		auto_unlock = "",
+		icon = "title_chara_beilaosenlin",
 		type = 3,
 		link_event = 0,
-		icon = "title_chara_beilaosenlin",
 		title = "Caring for the Caretaker",
+		auto_unlock = "",
+		subtype = 0,
 		id = 629,
 		memories = {
 			5681,
@@ -10501,14 +10501,14 @@ end)()
 	}
 	pg.base.memory_group[1000] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Project Identity: TB",
 		auto_unlock = "",
 		subtype = 3,
 		id = 1000,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			20000,
 			20001,
@@ -10558,14 +10558,14 @@ end)()
 	}
 	pg.base.memory_group[1001] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Convergence of Hearts",
 		auto_unlock = "",
 		subtype = 3,
 		id = 1001,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			20044,
 			20045,
@@ -10579,14 +10579,14 @@ end)()
 	}
 	pg.base.memory_group[1002] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Heartfelt Conversations",
 		auto_unlock = "",
 		subtype = 3,
 		id = 1002,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			20052,
 			20053,
@@ -10622,14 +10622,14 @@ end)()
 	}
 	pg.base.memory_group[1003] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Project Identity: Oceana",
 		auto_unlock = "",
 		subtype = 3,
 		id = 1003,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			20082,
 			20083,
@@ -10681,14 +10681,14 @@ end)()
 	}
 	pg.base.memory_group[1004] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Navi's Thoughts",
 		auto_unlock = "",
 		subtype = 3,
 		id = 1004,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			20128,
 			20129,
@@ -10703,14 +10703,14 @@ end)()
 	}
 	pg.base.memory_group[1005] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Shipgirl Interactions",
 		auto_unlock = "",
 		subtype = 3,
 		id = 1005,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			20138,
 			20139,
@@ -10728,14 +10728,14 @@ end)()
 	}
 	pg.base.memory_group[1006] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Project Identity: Explorer",
 		auto_unlock = "",
 		subtype = 3,
 		id = 1006,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			20150,
 			20151,
@@ -10787,14 +10787,14 @@ end)()
 	}
 	pg.base.memory_group[1007] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Lora's Thoughts",
 		auto_unlock = "",
 		subtype = 3,
 		id = 1007,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			20196,
 			20197,
@@ -10809,14 +10809,14 @@ end)()
 	}
 	pg.base.memory_group[1008] = {
 		ship_group = 0,
-		group_id = "",
+		icon = "title_event",
 		type = 2,
 		link_event = 0,
 		title = "Shipgirl Interactions",
 		auto_unlock = "",
 		subtype = 3,
 		id = 1008,
-		icon = "title_event",
+		group_id = "",
 		memories = {
 			20206,
 			20207,

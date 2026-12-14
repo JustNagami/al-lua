@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-akagi-inside",
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-akagi-inside",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -76,10 +76,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "With your blasted corrosion storm gone, you cannot move as you please!",
 			typewriter = {
 				speed = 0.05,
@@ -90,10 +90,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Give up! Your plan has failed!",
 			typewriter = {
 				speed = 0.05,
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "The Dongyus were successful in eliminating the corrosion storm – the very thing that sustained the army of the Amagi doppelganger. Without it, the Eagle Union readily eliminated them all.",
@@ -112,13 +112,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "You look so awe-inspiring now, Lady Nagato. I'm surprised.",
 			typewriter = {
 				speed = 0.05,
@@ -129,10 +129,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do not speak using Amagi's voice, you fiend.",
 			typewriter = {
 				speed = 0.05,
@@ -140,13 +140,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "You can think whatever you like, because – guess what? I've already succeeded.",
 			typewriter = {
 				speed = 0.05,
@@ -157,10 +157,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Succeeded\"? You're lying to yourself about being satisfied with creating these abominations.",
 			typewriter = {
 				speed = 0.05,
@@ -181,13 +181,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Amagi",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			actorName = "Amagi",
+			hidePaintObj = true,
 			say = "Not at all. The fates of these creatures were sealed the moment they were made.",
 			typewriter = {
 				speed = 0.05,
@@ -195,13 +195,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Tell me, Nagato – when you look at them, what do you see?",
 			typewriter = {
 				speed = 0.05,
@@ -212,10 +212,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A herd of impostors that shan't ever, ever reach the truth.",
 			typewriter = {
 				speed = 0.05,
@@ -223,13 +223,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Interesting. Impostors of who, exactly?",
 			typewriter = {
 				speed = 0.05,
@@ -240,10 +240,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What do you mean, \"who\"?",
 			typewriter = {
 				speed = 0.05,
@@ -251,13 +251,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Amagi",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			actorName = "Amagi",
+			hidePaintObj = true,
 			say = "A falsehood can only exist if a truth exists. Imitations owe their existence to an original. Whose hull are they based on, and where is its owner?",
 			typewriter = {
 				speed = 0.05,
@@ -278,13 +278,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Dead? Is she? Why?",
 			typewriter = {
 				speed = 0.05,
@@ -292,13 +292,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Close your eyes and think about it, please. Have you not found a way to cure Amagi's illness?",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What are you talking about? That was a dream – a vision produced by the illusion.",
 			typewriter = {
 				speed = 0.05,
@@ -320,13 +320,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "A dream, you say?",
 			typewriter = {
 				speed = 0.05,
@@ -334,13 +334,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "You are in reality right now. Yet you cannot forget the memory of that perfect dream you had.",
 			typewriter = {
 				speed = 0.05,
@@ -351,10 +351,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You can't be serious...",
 			typewriter = {
 				speed = 0.05,
@@ -362,13 +362,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Where there is cause, there is effect, and vice versa.",
 			typewriter = {
 				speed = 0.05,
@@ -376,13 +376,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Amagi",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			actorName = "Amagi",
+			hidePaintObj = true,
 			say = "The impostor is the effect, the original is the cause. It's only logical.",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No... You implanted memories within us, then used the Watatsumi to make them real... That's it, isn't it? That was your plan all along!",
 			typewriter = {
 				speed = 0.05,
@@ -404,13 +404,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Heehee... AHAHAHAHAHAHA!",
 			typewriter = {
 				speed = 0.05,
@@ -418,8 +418,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "The figure with the red fox mask turned around and walked inside the rift in space, laughing triumphantly.",
@@ -429,8 +429,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "As the last traces of the corrosion storm faded away, the portal to the mainframe closed up.",
@@ -440,30 +440,30 @@ return {
 			}
 		},
 		{
-			actor = 399060,
-			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Dammit! We were THIS close!",
 			bgm = "theme-designfleet-vii",
+			actor = 399060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Dammit! We were THIS close!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -474,10 +474,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No. We were not. That impostor was already in possession of a body able to exist outside an illusion.",
 			typewriter = {
 				speed = 0.05,
@@ -501,10 +501,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She wanted to flaunt her victory to me...",
 			typewriter = {
 				speed = 0.05,
@@ -525,27 +525,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tieyiqingfeng_5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tieyiqingfeng_5",
 			say = "A crowd of shipgirls had gathered at the entrance to the Mirror Sea housing Tester's mainframe.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -553,8 +553,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "The space ahead of them appeared empty. They all knew, of course, that this was only camouflage.",
@@ -567,10 +567,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I closely examined this place before you all got here.",
 			typewriter = {
 				speed = 0.05,
@@ -594,10 +594,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A barrier, eh... Hmm...",
 			typewriter = {
 				speed = 0.05,
@@ -608,10 +608,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Given the context, do you think she's talking about a Mirror Sea?",
 			typewriter = {
 				speed = 0.05,
@@ -661,10 +661,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's a kind of Mirror Sea whose inside is hidden! Ya gotta know the right procedure to actually get inside!",
 			typewriter = {
 				speed = 0.05,
@@ -672,8 +672,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -781,10 +781,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So we've got a Sakuran expert on the subject, an Empery supercomputer, and our own Sea of Stars...",
 			typewriter = {
 				speed = 0.05,
@@ -795,10 +795,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This should be a piece of cake.",
 			typewriter = {
 				speed = 0.05,
@@ -822,10 +822,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Alright, then I'll be the crier!",
 			typewriter = {
 				speed = 0.05,
@@ -836,10 +836,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The what?",
 			typewriter = {
 				speed = 0.05,
@@ -850,10 +850,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Y'know, the one who shouts something when you use a talisman.",
 			typewriter = {
 				speed = 0.05,
@@ -916,10 +916,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A HABIT?! So I recorded all those cringy lines for nothing?!",
 			typewriter = {
 				speed = 0.05,
@@ -930,10 +930,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh god... They've been playing ON LOOP inside so many illusions!",
 			typewriter = {
 				speed = 0.05,
@@ -944,10 +944,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeowch. That's embarrassing.",
 			typewriter = {
 				speed = 0.05,
@@ -958,10 +958,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Uuuggghhh! Kill me now!",
 			typewriter = {
 				speed = 0.05,
@@ -969,8 +969,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1015,13 +1015,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "BEEP BEEP BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			say = "BEEP BEEP BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1031,10 +1031,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What? An energy pulse?",
 			typewriter = {
 				speed = 0.05,
@@ -1058,10 +1058,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Warning: Massive energy pulse was detected 30 seconds ago, originating from the Sakura Islands.",
 			typewriter = {
 				speed = 0.05,
@@ -1072,10 +1072,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Energy pulse shares 96.4% similarity with that of the creation of a Singularity.",
 			typewriter = {
 				speed = 0.05,
@@ -1086,10 +1086,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The size of this Singularity cannot be determined due to all nearby monitoring equipment having gone offline.",
 			typewriter = {
 				speed = 0.05,
@@ -1100,10 +1100,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Sea of Stars suggests giving this Singularity the provisional name \"Naraka.\"",
 			typewriter = {
 				speed = 0.05,
@@ -1114,10 +1114,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Based on calculations using available data, Naraka is believed to affect the entirety of the Sakura Islands.",
 			typewriter = {
 				speed = 0.05,
@@ -1128,10 +1128,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Threat level: Cataclysmic.",
 			typewriter = {
 				speed = 0.05,
@@ -1139,8 +1139,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Everyone",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1151,22 +1151,22 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			bgm = "theme-designfleet-vii",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1200,23 +1200,23 @@ return {
 			}
 		},
 		{
-			bgm = "theme-designfleet-vii",
-			mode = 1,
 			asideType = 1,
-			blackBg = true,
+			mode = 1,
 			soundeffect = "event:/ui/fengling",
+			blackBg = true,
+			bgm = "theme-designfleet-vii",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

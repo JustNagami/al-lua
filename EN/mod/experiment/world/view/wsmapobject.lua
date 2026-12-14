@@ -5,12 +5,12 @@ var_0_0.Fields = {
 	modelAction = "string",
 	modelResPath = "string",
 	modelParent = "userdata",
-	modelAngles = "table",
-	modelComps = "table",
 	modelActionTimer = "table",
+	request = "table",
+	modelAngles = "table",
 	modelScale = "table",
 	model = "userdata",
-	request = "table",
+	modelComps = "table",
 	modelResAsync = "boolean",
 	modelResName = "string"
 }

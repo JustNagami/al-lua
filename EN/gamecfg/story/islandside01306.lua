@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01306",
 	mode = 10,
+	id = "ISLANDSIDE01306",
 	map = {
 		{
 			101400,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "Welcome back, Commander. Is that... fertilizer?",
 			animation = "hi",
 			characterId = 101400,
 			subName = "Manager of the Plantation",
-			say = "Welcome back, Commander. Is that... fertilizer?",
 			face2Face = {
 				{
 					0,
@@ -35,56 +35,56 @@ return {
 			}
 		},
 		{
+			say = "Thank goodness. I'll finish in time for the order!",
 			subName = "Manager of the Plantation",
 			characterId = 101400,
-			say = "Thank goodness. I'll finish in time for the order!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Although, it's going to be tight, time-wise...",
 			animation = "think",
 			characterId = 101400,
 			subName = "Manager of the Plantation",
-			say = "Although, it's going to be tight, time-wise...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Say, um, could you help me plant the lavenders?",
 			subName = "Manager of the Plantation",
 			characterId = 101400,
-			say = "Say, um, could you help me plant the lavenders?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Sure.",
 			animation = "nod",
 			characterId = 0,
-			say = "Sure.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Thank you... If you take the north side, I'll take the south side.",
 			animation = "nod",
 			characterId = 101400,
 			subName = "Manager of the Plantation",
-			say = "Thank you... If you take the north side, I'll take the south side.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "I just harvested the ripe lavenders, so let's get sowing.",
 			subName = "Manager of the Plantation",
 			characterId = 101400,
-			say = "I just harvested the ripe lavenders, so let's get sowing.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

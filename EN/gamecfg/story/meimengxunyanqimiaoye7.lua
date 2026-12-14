@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_665",
-			say = "The instant I step into the next tent, an arrow whizzes past my cheek and embeds itself in a wooden stake behind me.",
 			bgm = "theme-magicalnight-mystic",
+			say = "The instant I step into the next tent, an arrow whizzes past my cheek and embeds itself in a wooden stake behind me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -43,9 +43,9 @@ return {
 			bgName = "star_level_bg_665",
 			spine = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 806021,
 			actorName = "???",
+			actor = 806021,
+			nameColor = "#A9F548FF",
 			say = "Whoa, {playername}! Sorry, sorry! I didn't hit you, did I?",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "???",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It's okay. You just missed me.",
 			typewriter = {
 				speed = 0.05,
@@ -119,12 +119,12 @@ return {
 			}
 		},
 		{
-			actor = 806021,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "Acrobatic Performer",
+			dir = 1,
+			actor = 806021,
 			nameColor = "#A9F548FF",
 			say = "I know! Come over and help me, just like you used to!",
 			typewriter = {
@@ -138,10 +138,10 @@ return {
 			bgName = "star_level_bg_665",
 			spine = true,
 			factiontag = "???",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Like I used to?",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "???",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Yeah, it was incredible.",
 			typewriter = {
 				speed = 0.05,
@@ -285,14 +285,14 @@ return {
 			}
 		},
 		{
-			actor = 806021,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806021,
 			nameColor = "#A9F548FF",
 			say = "The praise makes her smile even brighter. But instantly after, she tightens her grip on me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -395,10 +395,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "???",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Would that person happen to be me?",
 			typewriter = {
 				speed = 0.05,
@@ -562,10 +562,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "Ringmaster",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Come with me.",
 			typewriter = {
 				speed = 0.05,
@@ -594,10 +594,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "Ringmaster",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Let's go to the gate. We'll bring everyone.",
 			typewriter = {
 				speed = 0.05,
@@ -626,10 +626,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "Ringmaster",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Yeah. And then...",
 			typewriter = {
 				speed = 0.05,
@@ -643,10 +643,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "Ringmaster",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "All of us will leave together.",
 			typewriter = {
 				speed = 0.05,

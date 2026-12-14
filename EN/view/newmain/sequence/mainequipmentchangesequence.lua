@@ -2,14 +2,14 @@ local var_0_0 = class("MainEquipmentChangeSequence")
 
 function var_0_0.Execute(arg_1_0, arg_1_1)
 	local var_1_0 = {
-		equipID = 908601,
+		tip_new = "equipment_info_change_text_after",
 		isOpen = false,
 		title = "equipment_info_change_tip",
 		icon_new = "equips/50860",
 		icon_old = "equips/50860",
 		name_new = "equipment_info_change_name_b",
 		tip_old = "equipment_info_change_text_before",
-		tip_new = "equipment_info_change_text_after",
+		equipID = 908601,
 		name_old = "equipment_info_change_name_a"
 	}
 
@@ -29,8 +29,8 @@ function var_0_0.Execute(arg_1_0, arg_1_1)
 
 		pg.MsgboxMgr.GetInstance():ShowMsgBox({
 			modal = true,
-			hideNo = true,
 			hideClose = true,
+			hideNo = true,
 			type = MSGBOX_TYPE_JUST_FOR_SHOW,
 			title = pg.MsgboxMgr.TITLE_INFORMATION,
 			configData = var_1_0,

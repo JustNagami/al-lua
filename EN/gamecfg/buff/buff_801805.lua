@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "二刀流·夕照",
 	time = 5,
+	name = "二刀流·夕照",
+	init_effect = "",
 	picture = "",
 	desc = "持续伤害",
 	stack = 1,
@@ -15,13 +15,13 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0,
 				attr = "cannonPower",
-				exposeGroup = 1,
 				time = 1,
 				cloakExpose = 36,
-				number = 100,
+				exposeGroup = 1,
 				dotType = 1,
-				k = 0
+				number = 100
 			}
 		},
 		{
@@ -52,8 +52,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 60
+				skill_id = 60,
+				target = "TargetSelf"
 			}
 		},
 		{

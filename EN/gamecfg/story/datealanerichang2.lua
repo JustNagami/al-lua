@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_171",
+			bgm = "dal-az-theme",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The sound of glass shattering suddenly echoed out across the quiet back alleys of the shopping district. It doesn't take long for a woman to appear in front of Kurumi Tokisaki, trying to assess the situation.",
-			bgm = "dal-az-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My, my. Is something the matter? I get so very nervous when you stare at me with such a serious expression. Here I am trying to behave and follow the rules, but...",
 			typewriter = {
 				speed = 0.05,
@@ -63,10 +63,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Really, is that so? I do not remember doing anything of the sort.",
 			typewriter = {
 				speed = 0.05,
@@ -77,10 +77,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... Perhaps it might've been one of my clones?",
 			typewriter = {
 				speed = 0.05,
@@ -104,10 +104,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes, indeed. My Angel, Zafkiel, can create clones of my self. At times... they can even act of their own will.",
 			typewriter = {
 				speed = 0.05,
@@ -118,10 +118,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Perhaps what people saw... was a slightly rowdier version of \"me\".",
 			typewriter = {
 				speed = 0.05,
@@ -132,10 +132,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nya?! Does that mean multiple Kurumis can exist at the same time, nya?!",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Who might you be?",
 			typewriter = {
 				speed = 0.05,
@@ -173,10 +173,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The more important thing here is your ability, nya! So, I hereby propose a partnership, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -187,10 +187,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...A partnership?",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's right! Using the cloning powers, we'll be able to create the greatest one-woman entrepreneurial service team in history!",
 			typewriter = {
 				speed = 0.05,
@@ -215,10 +215,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If every job, from manager to staff, is just another one of you, then all the customers will get to have the authentic Kurumi treatment, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -242,10 +242,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But before that, I first want to know exactly what it is that my clone did. Would you mind showing me the scene of the incident?",
 			typewriter = {
 				speed = 0.05,
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "Though somewhat deflated-looking, Akashi shows Kurumi to the scene.",
@@ -264,27 +264,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_171",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_171",
 			say = "Standing before the shattered glass, Kurumi finds herself deep in thought.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -295,10 +295,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "While the security footage undoubtedly shows you in it, nya... It doesn't actually show how the glass broke, nya.",
 			typewriter = {
 				speed = 0.05,
@@ -322,10 +322,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A kitten, you say? ...Heehee, I see. I think I'm starting to understand what this clone of mine was trying to do.",
 			typewriter = {
 				speed = 0.05,
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "Laffey's account finally begins to shine a light on what happened.",
@@ -412,10 +412,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I see. My clone must've used the bullet that rewinds time – Dalet.",
 			typewriter = {
 				speed = 0.05,
@@ -452,10 +452,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I set a condition that they would only be allowed to be used during emergencies, but I suppose if it's for the kitten's sake, there's nothing to be said.",
 			typewriter = {
 				speed = 0.05,
@@ -479,10 +479,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As for the window itself, it likely shattered for some other reason. But, let us see this through to the end. With this bullet, allow me to prove my innocence.",
 			typewriter = {
 				speed = 0.05,
@@ -503,8 +503,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "The moment Kurumi fires her gun, the window itself begins to return to its original state, like a tape played in reverse.",
@@ -517,10 +517,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She's turning back time, nya?! If only I could use that for my businesses...!",
 			typewriter = {
 				speed = 0.05,
@@ -557,10 +557,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee. Who knows? You have quite the active imagination, Miss Akashi.",
 			typewriter = {
 				speed = 0.05,
@@ -568,8 +568,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "Even though her answer is completely ambiguous, Akashi's eyes start to shimmer.",
@@ -582,10 +582,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This is the request of a lifetime, nya! Please partner with me, nya! We'll be able to embark on a business venture like no other, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -622,10 +622,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee. Let's save these conversations for a later date– Aleph!",
 			typewriter = {
 				speed = 0.05,
@@ -633,8 +633,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "Kurumi raises her gun to her own temple, her lips curling into an elegant but mysterious smile. She then pulls the trigger without any hesitation.",
@@ -644,8 +644,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "Her figure is enveloped by a torrent of distorted time, and then vanishes completely.",
@@ -671,10 +671,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sh-she disappeared, nya?! What a shame... I had the best business idea ever, nya!",
 			typewriter = {
 				speed = 0.05,

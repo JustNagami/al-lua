@@ -5,13 +5,13 @@ return {
 			hideui = {
 				{
 					ishide = true,
-					path = "/UICamera/Canvas/UIMain/UIIsland/layer1/op/IslandEmptyUI(Clone)/IslandOpUI(Clone)/op_btns/jump",
-					type = 2
+					type = 2,
+					path = "/UICamera/Canvas/UIMain/UIIsland/layer1/op/IslandEmptyUI(Clone)/IslandOpUI(Clone)/op_btns/jump"
 				},
 				{
 					ishide = true,
-					path = "/UICamera/Canvas/UIMain/UIIsland/layer1/op/IslandEmptyUI(Clone)/IslandOpUI(Clone)/op_btns/run",
-					type = 2
+					type = 2,
+					path = "/UICamera/Canvas/UIMain/UIIsland/layer1/op/IslandEmptyUI(Clone)/IslandOpUI(Clone)/op_btns/run"
 				}
 			}
 		},
@@ -21,9 +21,9 @@ return {
 			style = {
 				text = "Commander, we've entered the Singularity.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -42,9 +42,9 @@ return {
 			style = {
 				text = "Press the stick to move around. You can also slide on the right side of the screen to adjust the camera.",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = -320,
+				dir = -1,
 				posX = -300,
 				uiset = {}
 			}
@@ -63,9 +63,9 @@ return {
 			style = {
 				text = "Check what's ahead.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -74,13 +74,13 @@ return {
 			hideui = {
 				{
 					ishide = false,
-					path = "UICamera/Canvas/UIMain/UIIsland/layer1/op/IslandEmptyUI(Clone)/IslandOpUI(Clone)/op_btns/jump",
-					type = 2
+					type = 2,
+					path = "UICamera/Canvas/UIMain/UIIsland/layer1/op/IslandEmptyUI(Clone)/IslandOpUI(Clone)/op_btns/jump"
 				},
 				{
 					ishide = false,
-					path = "UICamera/Canvas/UIMain/UIIsland/layer1/op/IslandEmptyUI(Clone)/IslandOpUI(Clone)/op_btns/run",
-					type = 2
+					type = 2,
+					path = "UICamera/Canvas/UIMain/UIIsland/layer1/op/IslandEmptyUI(Clone)/IslandOpUI(Clone)/op_btns/run"
 				}
 			}
 		}

@@ -181,9 +181,9 @@ function var_0_0.bindBattleEvents(arg_6_0)
 		local var_16_5, var_16_6, var_16_7 = var_0_0.getDockCallbackFuncs4ActicityFleet(arg_6_0._actType, var_16_1, var_16_0, var_16_3)
 
 		arg_6_0._target_:sendNotification(GAME.GO_SCENE, SCENE.DOCKYARD, {
-			selectedMax = 1,
-			useBlackBlock = true,
 			selectedMin = 0,
+			useBlackBlock = true,
+			selectedMax = 1,
 			leastLimitMsg = i18n("ship_formationMediator_leastLimit"),
 			quitTeam = var_16_1 ~= nil,
 			teamFilter = var_16_3,

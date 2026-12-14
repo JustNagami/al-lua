@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "",
@@ -24,27 +24,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "(Eutopia Savoy and Dr. Aoste's Project H...)",
 			bgm = "theme-underheaven",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "(Eutopia Savoy and Dr. Aoste's Project H...)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "After my return from Naraka, while I tried to deliver the sleeping Marco Polo to the Ashes, I was warped to this \"gate.\"",
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "A recording had played before leaving me in a world of endless white. The only notable thing here was the constant feeling of being watched.",
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "I looked in the direction where it seemed to come from, and amidst the white expanse, I noticed a barely perceptible change.",
@@ -111,27 +111,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "Immediately as I perceive it, a thin path seems to appear in the empty space.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "A single door stands quietly at the end of it.",
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "While I ponder it, I walk slowly toward the new door.",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "I reach out to touch it, and everything changes abruptly.",
@@ -198,25 +198,25 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
+			blackBg = true,
+			bgm = "theme-starsea-core",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Specks of blue light flicker like stars amidst a sea of black.",
-			blackBg = true,
-			bgm = "theme-starsea-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			oldPhoto = true,
 			hidePaintObj = true,
 			blackBg = true,
@@ -240,8 +240,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			oldPhoto = true,
 			hidePaintObj = true,
 			blackBg = true,
@@ -312,13 +312,13 @@ return {
 			}
 		},
 		{
-			actor = 900405,
 			oldPhoto = true,
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900405,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commencing information exchange.",
 			typewriter = {
 				speed = 0.05,
@@ -326,13 +326,13 @@ return {
 			}
 		},
 		{
-			actor = 900477,
 			oldPhoto = true,
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900477,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What a dry and formulaic intro. As usual, I guess.",
 			typewriter = {
 				speed = 0.05,
@@ -340,13 +340,13 @@ return {
 			}
 		},
 		{
-			actor = 900477,
 			oldPhoto = true,
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900477,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I have five topics for discussion. Let me start.",
 			typewriter = {
 				speed = 0.05,

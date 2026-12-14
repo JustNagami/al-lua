@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "story-antix-past",
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-antix-past",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -79,10 +79,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			actor = 900488,
 			actorName = "Grenville META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Good work, Commander! Leave this sector to us now!",
 			typewriter = {
 				speed = 0.05,
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "As soon as we approach the Rose Tower defensive line at the first combat sector, I spot the Queen's Light soaring through the sky.",
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "Our strategic retreat has gone well so far. From here on out, this operation isn't a bid for time – it's a life-or-death siege.",

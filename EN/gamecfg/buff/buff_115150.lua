@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 115151,
-				target = "TargetSelf",
-				time = 5
+				time = 5,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -27,17 +27,17 @@ return {
 				"onBeforeFatalDamage"
 			},
 			pop = {
-				painting = 1,
 				castCV = "skill",
 				displayID = 115150,
+				painting = 1,
 				trigger = {
 					"onBeforeFatalDamage"
 				}
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 115154,
+				target = "TargetSelf",
 				check_target = {
 					"TargetEntityUnit",
 					"TargetAllHelp",
@@ -59,14 +59,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 115150,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 115150,
+	color = "yellow",
 	icon = 115150,
 	last_effect = ""
 }

@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK1205",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK1205",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 30707,
-			say = "Goodness, is this for me?",
 			voice = "event:/dorm/drom3d_Taiho_gift3_voice1/drom3d_Taiho_gift3_voice1",
+			actorName = 30707,
+			nameColor = "#FFFFFF",
+			say = "Goodness, is this for me?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -47,10 +47,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFFFFF",
-			actorName = 30707,
-			say = "Wow... I see how you feel, my Commander. Allow me to return the favor♡",
 			voice = "event:/dorm/drom3d_Taiho_gift3_voice2/drom3d_Taiho_gift3_voice2",
+			actorName = 30707,
+			nameColor = "#FFFFFF",
+			say = "Wow... I see how you feel, my Commander. Allow me to return the favor♡",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

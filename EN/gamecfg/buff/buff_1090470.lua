@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 1090471,
-				time = 20,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				time = 20
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.2,
-				target = "TargetSelf",
 				skill_id = 1090471,
+				target = "TargetSelf",
 				quota = 1
 			}
 		}
@@ -37,12 +37,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1090470,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1090470,
+	color = "red",
 	icon = 2000,
 	last_effect = ""
 }

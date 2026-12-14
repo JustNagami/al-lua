@@ -7,24 +7,24 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yujin_3",
+			bgm = "battle-tulipa",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The fleet sailed on at full speed, and soon the Tulipan coastline lit up by cannon fire came into view.",
-			bgm = "battle-tulipa",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yujin_3",
 			hidePaintObj = true,
 			say = "While there was fighting all across the dam defense system, it didn't seem as disastrous as was assumed.",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yujin_3",
 			hidePaintObj = true,
 			say = "The defense line was holding, and the battle was going far better than expected.",
@@ -62,24 +62,24 @@ return {
 			}
 		},
 		{
-			actor = 405020,
-			side = 2,
 			bgName = "bg_yujin_3",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
+			actor = 405020,
+			nameColor = "#A9F548FF",
 			say = "Leipzig, Nürnberg, coordinate with the Tulipan defensive installations and destroy the enemy's vanguard force.",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -95,10 +95,10 @@ return {
 			}
 		},
 		{
-			actor = 402040,
 			nameColor = "#A9F548FF",
-			bgName = "bg_yujin_3",
 			side = 0,
+			bgName = "bg_yujin_3",
+			actor = 402040,
 			dir = 1,
 			hideOther = true,
 			actorName = "Leipzig & Nürnberg",
@@ -143,24 +143,24 @@ return {
 			}
 		},
 		{
-			actor = 702010,
-			side = 2,
 			bgName = "bg_yujin_3",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
+			actor = 702010,
+			nameColor = "#A9F548FF",
 			say = "Oh. It seems the Iron Blood had the same idea as us.",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -188,10 +188,10 @@ return {
 			}
 		},
 		{
-			actor = 702060,
 			nameColor = "#A9F548FF",
-			bgName = "bg_yujin_3",
 			side = 0,
+			bgName = "bg_yujin_3",
+			actor = 702060,
 			dir = 1,
 			hideOther = true,
 			actorName = "Murmansk & Grozny",
@@ -214,9 +214,9 @@ return {
 		{
 			expression = 6,
 			side = 2,
+			dir = 1,
 			bgName = "bg_yujin_3",
 			actor = 1102010,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "Ally reinforcements on the coastline!",
 			typewriter = {
@@ -224,17 +224,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -335,9 +335,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_yujin_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "According to intel, those are Sphyrnidae, super-dreadnought-class eradicators.",
 			typewriter = {
 				speed = 0.05,
@@ -345,8 +345,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "unknown3_jianzhuang",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1
@@ -368,9 +368,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_yujin_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We have to defeat them to complete this mission in any real sense.",
 			typewriter = {
 				speed = 0.05,
@@ -378,8 +378,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "unknown3_jianzhuang",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1

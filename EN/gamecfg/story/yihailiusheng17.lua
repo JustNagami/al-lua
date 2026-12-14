@@ -7,19 +7,19 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			soundeffect = "event:/battle/boom2",
 			dir = 1,
 			bgm = "story-worldα-brokenlight",
 			actor = 9702010,
 			nameColor = "#FFC960",
+			soundeffect = "event:/battle/boom2",
 			say = "......",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -121,11 +121,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			actor = 9702010,
 			dir = 1,
+			soundeffect = "event:/battle/boom2",
+			actor = 9702010,
 			nameColor = "#FFC960",
 			say = "A powerful force that we can never hope to resist... The threat of the X.",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -239,11 +239,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			actor = 9702010,
 			dir = 1,
+			soundeffect = "event:/battle/boom2",
+			actor = 9702010,
 			nameColor = "#FFC960",
 			say = "But that, too, ends today...",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -367,8 +367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "The entire world seemed to be set aflame.",
 			typewriter = {
@@ -376,17 +376,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -394,8 +394,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "Seas and clouds burned. Even the lashes of lightning from above were ablaze.",
 			typewriter = {
@@ -454,8 +454,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "The distant behemoth roared. Blazing winds engulfed the small fleet in the blink of an eye.",
 			typewriter = {
@@ -464,8 +464,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "A following burst of blinding light carved a path to salvation from this living hell.",
 			typewriter = {
@@ -486,8 +486,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_538",
 			nameColor = "#A9F548FF",
 			say = "BEEP BEEP!",
@@ -497,8 +497,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "Her communicator suddenly went off.",
 			typewriter = {
@@ -545,8 +545,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_538",
 			nameColor = "#A9F548FF",
 			say = "BEEP BEEP!",
@@ -607,29 +607,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
-			bgName = "bg_helena_cg1",
-			nameColor = "#C3ABFF",
+			side = 2,
 			dir = 1,
-			say = "I can't let myself be sunk today.",
+			bgName = "bg_helena_cg1",
 			bgm = "theme-helena",
+			nameColor = "#C3ABFF",
+			say = "I can't let myself be sunk today.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -637,8 +637,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_helena_cg1",
 			nameColor = "#C3ABFF",
 			dir = 1,
@@ -649,9 +649,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			bgm = "theme-helena",
 			rectOffset = {
@@ -667,8 +667,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -676,19 +676,19 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
-			bgName = "bg_helena_cg2",
+			side = 2,
 			nameColor = "#C3ABFF",
 			dir = 1,
+			bgName = "bg_helena_cg2",
 			say = "No. That's wrong.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -696,8 +696,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_helena_cg2",
 			nameColor = "#C3ABFF",
 			dir = 1,
@@ -708,8 +708,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_helena_cg2",
 			nameColor = "#C3ABFF",
 			dir = 1,
@@ -720,8 +720,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_helena_cg2",
 			say = "Countless fragments twinkled in the sky like stars, lighting up the world.",
 			typewriter = {
@@ -730,8 +730,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_helena_cg2",
 			say = "The mental images converged into a torrent of light, crashing down with overwhelming force, with the stars in tow.",
 			typewriter = {
@@ -740,28 +740,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
+			dir = 1,
 			bgName = "bg_helena_cg3",
 			nameColor = "#BDBDBD",
-			dir = 1,
 			say = "A weak cage you've trapped me in.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -769,8 +769,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_helena_cg3",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -781,8 +781,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_helena_cg3",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -793,8 +793,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_helena_cg3",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -805,8 +805,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena META",
+			side = 2,
 			bgName = "bg_helena_cg3",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -817,8 +817,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_helena_cg4",
 			say = "A blue giant extended an arm from the heavens above.",
 			typewriter = {
@@ -826,17 +826,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -844,8 +844,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_helena_cg4",
 			say = "Fragments converged upon it in accordance with the images.",
 			typewriter = {
@@ -854,8 +854,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena",
+			side = 2,
 			bgName = "bg_helena_cg4",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -866,8 +866,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena",
+			side = 2,
 			bgName = "bg_helena_cg4",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -878,8 +878,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Helena",
+			side = 2,
 			bgName = "bg_helena_cg4",
 			nameColor = "#BDBDBD",
 			dir = 1,

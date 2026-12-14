@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			bgm = "battle-unknown-approaching",
 			bgName = "star_level_bg_491",
 			say = "The writhing nightmares finally resumed their offensive.",
-			bgm = "battle-unknown-approaching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			say = "Along with the rumbling of towering waves, a black wall rose in front of everyone's eyes.",
 			typewriter = {
@@ -47,9 +47,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_491",
 			actor = 307160,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "That black wall... Is it what I think it is?",
 			typewriter = {
@@ -61,17 +61,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -168,11 +168,11 @@ return {
 			}
 		},
 		{
-			actor = 9701060,
 			side = 2,
-			bgName = "star_level_bg_491",
-			nameColor = "#C3ABFF",
 			dir = 1,
+			bgName = "star_level_bg_491",
+			actor = 9701060,
+			nameColor = "#C3ABFF",
 			say = "A wall of black...",
 			typewriter = {
 				speed = 0.05,
@@ -183,17 +183,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -254,8 +254,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_491",
-			actor = 302250,
 			dir = 1,
+			actor = 302250,
 			nameColor = "#A9F548FF",
 			say = "Everyone, the enemy force has revealed itself.",
 			typewriter = {
@@ -267,17 +267,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -324,11 +324,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
-			bgName = "star_level_bg_491",
-			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "star_level_bg_491",
+			actor = 307010,
+			nameColor = "#A9F548FF",
 			say = "Now this is a sight to behold.",
 			typewriter = {
 				speed = 0.05,
@@ -339,17 +339,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -448,9 +448,9 @@ return {
 			}
 		},
 		{
-			actor = 102059,
 			side = 2,
 			bgName = "star_level_bg_306",
+			actor = 102059,
 			nameColor = "#A9F548FF",
 			say = "Commander, the enemy's main force is approaching the coast, and all allied fleets have begun engaging.",
 			typewriter = {
@@ -462,17 +462,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

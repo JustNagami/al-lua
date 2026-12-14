@@ -9,10 +9,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_150",
-			hideRecordIco = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_150",
 			bgm = "bar-soft",
+			hideRecordIco = true,
 			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "Masséna's strategy of using puppy eyes had won me over, and she dragged me along to a place called the Sweetly Intoxicating Spring.",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -67,10 +67,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 804011,
 			actorName = "{playername}",
 			say = "Drinking bath water doesn't sound like the best idea.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -93,8 +93,8 @@ return {
 			bgName = "star_level_bg_150",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Crystal-clear hot water pours forth from the tap, slowly filling up the tub.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -104,11 +104,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "Unable to bear the wait any longer, she plops down into the bath and turns over.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -153,10 +153,10 @@ return {
 			actor = 804011,
 			actorName = "{playername}",
 			bgName = "star_level_bg_150",
+			say = "Want me to fetch you some fruit?",
 			side = 2,
 			portrait = "zhihuiguan",
 			hideRecordIco = true,
-			say = "Want me to fetch you some fruit?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -189,28 +189,28 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			bgName = "star_level_bg_150",
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "I return with a plate of cherries and find her resting on the edge of the bath, staring intently at me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -221,11 +221,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "The moment our gazes meet, she looks at me with eyes teeming with anticipation and waves at me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -259,11 +259,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "She opens her mouth for me and blinks at me, seemingly asking me to feed her.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -273,11 +273,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "Not one to let her down, I take a cherry and put it in her mouth.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -300,10 +300,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 804011,
 			actorName = "{playername}",
 			say = "Good thing I brought some fruit juice as well.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -325,11 +325,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "Delighted, she picks up the cup of juice but stops just before putting it to her lips. She freezes in place and starts thinking about something.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -340,10 +340,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 804011,
 			actorName = "{playername}",
 			say = "Something the matter?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -377,11 +377,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "She catches me off guard, hugging and pulling me into the water with her.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -427,11 +427,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "Saying that, she hands the cup to me and smoothly hooks her arm around mine.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -441,11 +441,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "Both holding on to the cup with one hand, we exchange sips from it. A trickle of cold juice runs down her lip.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

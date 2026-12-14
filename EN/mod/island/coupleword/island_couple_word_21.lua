@@ -1,7 +1,7 @@
 return {
 	{
-		characterId = 10117,
-		say = "Commander... Laffey isn't awake yet... Lemme use you as a pillow..."
+		say = "Commander... Laffey isn't awake yet... Lemme use you as a pillow...",
+		characterId = 10117
 	},
 	{
 		emoji = 12,

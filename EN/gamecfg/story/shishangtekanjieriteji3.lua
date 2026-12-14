@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
-			say = "*knock knock*",
 			bgm = "bar-soft",
+			say = "*knock knock*",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "I knock on the door of the room where Duisburg is waiting.",
 			typewriter = {
@@ -50,10 +50,10 @@ return {
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
+			withoutPainting = true,
+			actor = 402111,
+			nameColor = "#A9F548FF",
 			say = "Commander? You're here awfully early... Ah, did you want to see me that badly? Heehee.",
-			actor = 402111,
-			nameColor = "#A9F548FF",
-			withoutPainting = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -65,10 +65,10 @@ return {
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
+			withoutPainting = true,
+			actor = 402111,
+			nameColor = "#A9F548FF",
 			say = "...",
-			actor = 402111,
-			nameColor = "#A9F548FF",
-			withoutPainting = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -80,10 +80,10 @@ return {
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
-			say = "W-wait... What's THIS?!",
+			withoutPainting = true,
 			actor = 402111,
 			nameColor = "#A9F548FF",
-			withoutPainting = true,
+			say = "W-wait... What's THIS?!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -94,10 +94,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "What's what?",
 			typewriter = {
 				speed = 0.05,
@@ -120,9 +120,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_136",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_136",
 			actor = 402111,
 			nameColor = "#A9F548FF",
 			say = "Commander?! Why'd you barge in just like that?",
@@ -131,17 +131,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -166,10 +166,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You okay? What happened?",
 			typewriter = {
 				speed = 0.05,
@@ -207,10 +207,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "(Alright then... I just pretend that's all it was.)",
 			typewriter = {
 				speed = 0.05,
@@ -250,10 +250,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "First, I have a question – what's this training actually about?",
 			typewriter = {
 				speed = 0.05,
@@ -307,10 +307,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Ahh. I get it now.",
 			typewriter = {
 				speed = 0.05,
@@ -403,10 +403,10 @@ return {
 			bgName = "star_level_bg_136",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "(The clothes are the problem? Now that she mentions it, what Duisburg is wearing indeed doesn't look like the pop-up shop's attire...)",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "(Wait a second...)",
 			typewriter = {
 				speed = 0.05,
@@ -439,10 +439,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You're wearing the wrong clothes, aren't you? I don't think that's pop-up shop standard issue.",
 			typewriter = {
 				speed = 0.05,
@@ -561,11 +561,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Not only great, but very cute as well.",
 			typewriter = {
 				speed = 0.05,
@@ -577,11 +577,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "There's no reason for you to feel nervous about it.",
 			typewriter = {
 				speed = 0.05,
@@ -593,11 +593,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Super cute, in fact.",
 			typewriter = {
 				speed = 0.05,
@@ -624,11 +624,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I mean it.",
 			typewriter = {
 				speed = 0.05,
@@ -640,10 +640,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "If it really bothers you, let's call off the training and get you into your regular clothes first.",
 			typewriter = {
 				speed = 0.05,

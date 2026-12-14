@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "回血",
 	time = 0,
+	name = "回血",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 10,

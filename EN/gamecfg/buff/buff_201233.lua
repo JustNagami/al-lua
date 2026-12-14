@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024春节共斗 防止先锋领舰被牵引",
 	time = 0.1,
+	name = "2024春节共斗 防止先锋领舰被牵引",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201234,
-				minTargetNumber = 2,
 				target = "TargetSelf",
+				minTargetNumber = 2,
 				check_target = {
 					"TargetAllHelp",
 					"TargetPlayerVanguardFleet"
@@ -31,8 +31,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201235,
-				maxTargetNumber = 1,
 				target = "TargetSelf",
+				maxTargetNumber = 1,
 				check_target = {
 					"TargetAllHelp",
 					"TargetPlayerVanguardFleet"

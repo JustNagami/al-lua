@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024中飞联动 敌机雷达",
 	time = 0,
-	color = "blue",
+	name = "2024中飞联动 敌机雷达",
+	init_effect = "",
+	id = 8979,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 8979,
+	color = "blue",
 	last_effect = "zhongfei_saomiao",
 	effect_list = {
 		{

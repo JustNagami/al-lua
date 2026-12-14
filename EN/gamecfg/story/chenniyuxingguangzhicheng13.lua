@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_154",
+			bgm = "login_us_0401",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "By the time Collett finished her work, it was already late at night.",
-			bgm = "login_us_0401",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "Richard and I decided to spend another night in Essex's safehouse.",
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "Before we parted ways, Richard gave a few homework assignments to Vicksburg.",
@@ -54,10 +54,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... That ought to do it for now. Do your best, newbie~",
 			typewriter = {
 				speed = 0.05,
@@ -65,14 +65,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -92,20 +92,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_313",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "The next day, Richard and I took the first railcar back to our hotel in the upper city.",
+			bgName = "star_level_bg_313",
 			bgm = "story-whiterichard-chasing",
+			say = "The next day, Richard and I took the first railcar back to our hotel in the upper city.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "After receiving her new identity and address to her safehouse, the cowardly flame finally told us what she knew about the culprit.",
@@ -127,11 +127,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
-			actorName = "Eyewitness Yellow",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Eyewitness Yellow",
+			hidePaintObj = true,
 			say = "On a dark and stormy night, I was passing the time watching the security cameras...",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -141,11 +141,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
-			actorName = "Eyewitness Yellow",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Eyewitness Yellow",
+			hidePaintObj = true,
 			say = "Deep in the hallway, I spotted a terrifying figure.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -155,11 +155,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
-			actorName = "Eyewitness Yellow",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Eyewitness Yellow",
+			hidePaintObj = true,
 			say = "A pitch-black body, bright-red eyes... and a pair of huge wings!",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -169,11 +169,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
-			actorName = "Eyewitness Yellow",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Eyewitness Yellow",
+			hidePaintObj = true,
 			say = "She was like a tornado... Tearing through the hallway, into your room, and right out the window!",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -183,11 +183,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
-			actorName = "Eyewitness Yellow",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "Eyewitness Yellow",
+			hidePaintObj = true,
 			say = "I saw it... She was heading toward the metropolis!",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -197,11 +197,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
-			actorName = "Eyewitness Yellow",
 			nameColor = "#A9F548FF",
-			say = "But I can't get that surveillance footage back... and that's all I know!",
 			hideRecordIco = true,
+			actorName = "Eyewitness Yellow",
+			hidePaintObj = true,
+			say = "But I can't get that surveillance footage back... and that's all I know!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -211,10 +211,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Professor, do you think we can really trust her?",
 			typewriter = {
 				speed = 0.05,
@@ -238,11 +238,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
-			actorName = "Eyewitness Yellow",
 			nameColor = "#A9F548FF",
-			say = "Yeah! Yeah! S-so... can I leave now?",
 			hideRecordIco = true,
+			actorName = "Eyewitness Yellow",
+			hidePaintObj = true,
+			say = "Yeah! Yeah! S-so... can I leave now?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -252,19 +252,19 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
-			actorName = "Eyewitness Yellow",
 			nameColor = "#A9F548FF",
-			say = "I've told you everything, and I don't wanna be here anymore!",
 			hideRecordIco = true,
+			actorName = "Eyewitness Yellow",
+			hidePaintObj = true,
+			say = "I've told you everything, and I don't wanna be here anymore!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "With our approval, the yellow flame darts away in no time.",
@@ -277,10 +277,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A black body, red eyes, and big wings... It sounds like a vampire!",
 			typewriter = {
 				speed = 0.05,
@@ -304,10 +304,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Alright, Professor Detective! The thief flew off toward the metropolis, so let's give chase!",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I know! Let's ask Miss Vlogger to help us!",
 			typewriter = {
 				speed = 0.05,

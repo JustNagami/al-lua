@@ -21,10 +21,10 @@ var_0_0.ExtraDressType = {
 	var_0_0.DressType.Footprint
 }
 var_0_0.ComponentType = {
-	Body = 1,
 	Face = 2,
-	Hair = 3,
-	Headware = 4
+	Body = 1,
+	Headware = 4,
+	Hair = 3
 }
 var_0_0.DressType2ComponentType = {
 	[var_0_0.DressType.Body] = var_0_0.ComponentType.Body,

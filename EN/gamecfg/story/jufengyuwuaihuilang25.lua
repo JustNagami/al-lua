@@ -11,8 +11,8 @@ return {
 			asideType = 3,
 			bgm = "theme-amahara-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -30,19 +30,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_594",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_594",
 			say = "I open my eyes to a familiar-looking starry sky.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -78,11 +78,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The Tempesta test site... So the rumors were true. The Commander of Tempesta really does hail from another world.",
@@ -121,11 +121,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "How did you notice? Is it your special power as someone from beyond?",
@@ -149,11 +149,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I see... Coming to you for help was the right decision.",
@@ -191,11 +191,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "This is the starry sky etched into my heart... Every time we met since you first entered the Corridor of Fog, it was here.",
@@ -220,11 +220,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Regarding test sites... Logically, such information should surprise me. After all, that knowledge has been erased from this world.",
@@ -249,11 +249,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It gave me the opportunity to see things from another perspective.",
@@ -278,11 +278,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "Stellapolis",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I don't quite know what it is myself... No matter how much I change my perspective, it doesn't help.",
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
 			mode = 1,
+			bgName = "star_level_bg_594",
 			sequence = {
 				{
 					"",
@@ -346,8 +346,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

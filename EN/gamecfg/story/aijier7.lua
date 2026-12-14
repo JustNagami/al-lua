@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Lord of Raging Seas\n\n<size=45>7 Divinity of Raging Seas</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_161",
+			bgm = "story-richang-4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When I arrive, the party is already booming with activity.",
-			bgm = "story-richang-4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			hidePaintObj = true,
 			say = "I pass by drinking friends and find Ägir on the second-floor terrace.",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			hidePaintObj = true,
 			say = "She drinks the amber liquid in her cup all at once and looks over at me with pure composure.",
@@ -68,10 +68,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_161",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, it's not nice to make a girl wait.",
 			painting = {
 				alpha = 0.3,
@@ -98,10 +98,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_161",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A god, waiting for one single human... Do you think you can afford to make up for this affront?",
 			painting = {
 				alpha = 0.3,
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			hidePaintObj = true,
 			say = "While she teases me, she gets closer and rests her chin on my shoulder.",
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			hidePaintObj = true,
 			say = "I feel her hot breath on my ear as she wraps an arm around my waist.",
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			hidePaintObj = true,
 			say = "The people downstairs know nothing about what's going on. Before they can find out, I reach into my pocket and hold the package inside.",
@@ -158,12 +158,12 @@ return {
 			}
 		},
 		{
-			actor = 499050,
 			side = 2,
 			bgName = "star_level_bg_161",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 499050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh? So you are ready to pay the price. Go on. Show me what you've got.",
 			painting = {
 				alpha = 0.3,
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			hidePaintObj = true,
 			say = "I take out the box, open the lid, and show her the amber necklace within.",
@@ -213,10 +213,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_161",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait a second... This isn't what you were whispering about with Peter, is it?",
 			painting = {
 				alpha = 0.3,
@@ -243,10 +243,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_161",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course I did!",
 			painting = {
 				alpha = 0.3,
@@ -261,10 +261,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_161",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's not the only reason! Lately, you've constantly had your mind elsewhere. You keep looking at me and smiling, too. This is why, isn't it?",
 			painting = {
 				alpha = 0.3,
@@ -291,10 +291,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_161",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's not what matters! You... You've been after this from the very start!",
 			painting = {
 				alpha = 0.3,
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			hidePaintObj = true,
 			say = "She doesn't answer. Instead, she just glares at me angrily.",
@@ -361,10 +361,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_161",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Y-you little...!",
 			painting = {
 				alpha = 0.3,
@@ -381,8 +381,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			hidePaintObj = true,
 			say = "Ägir blushes madly, grabs the closest lemon water she can find, and gulps it all down at once.",
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			hidePaintObj = true,
 			say = "It takes a while after that for her to finally calm down.",
@@ -406,10 +406,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_161",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you mean that... then hurry up and put it on me.",
 			painting = {
 				alpha = 0.3,
@@ -421,8 +421,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			hidePaintObj = true,
 			say = "The proud lord of the sea lowers her head for me.",
@@ -435,10 +435,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_161",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Surely you don't mean to make me do it myself. Don't make me wait any longer.",
 			painting = {
 				alpha = 0.3,
@@ -450,8 +450,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			hidePaintObj = true,
 			say = "I take the necklace and gently put it around her neck.",
@@ -461,8 +461,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			hidePaintObj = true,
 			say = "The stylish gold matches her reds and blacks, drawing out her gold eyes even more and adding a touch of charm to her.",
@@ -472,12 +472,12 @@ return {
 			}
 		},
 		{
-			actor = 499050,
 			side = 2,
 			bgName = "star_level_bg_161",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 499050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey... Commander.",
 			painting = {
 				alpha = 0.3,
@@ -489,8 +489,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			hidePaintObj = true,
 			say = "She wraps her arm back around my waist, holds me tight, and pulls me close to her.",
@@ -500,8 +500,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			hidePaintObj = true,
 			say = "This time, we're pushed up so close together that we can feel each other's breathing.",
@@ -514,10 +514,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_161",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You're going to pay a high price for shackling me, Commander.",
 			painting = {
 				alpha = 0.3,
@@ -529,12 +529,12 @@ return {
 			}
 		},
 		{
-			actor = 499050,
 			side = 2,
 			bgName = "star_level_bg_161",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 499050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In fact... Don't even dream of getting away before sunrise... Heehee♥",
 			painting = {
 				alpha = 0.3,

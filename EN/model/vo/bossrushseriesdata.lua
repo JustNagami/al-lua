@@ -11,8 +11,8 @@ var_0_0.TYPE = {
 	SP = 2
 }
 var_0_0.MODE = {
-	SINGLE = 1,
-	MULTIPLE = 2
+	MULTIPLE = 2,
+	SINGLE = 1
 }
 
 function var_0_0.Ctor(arg_2_0, arg_2_1)

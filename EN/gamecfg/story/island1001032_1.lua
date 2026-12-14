@@ -1,6 +1,6 @@
 return {
-	id = "ISLAND1001032_1",
 	mode = 10,
+	id = "ISLAND1001032_1",
 	map = {
 		{
 			101300,
@@ -19,8 +19,8 @@ return {
 	},
 	scripts = {
 		{
-			characterId = 0,
 			say = "Is this the device you were telling me about?",
+			characterId = 0,
 			face2Face = {
 				{
 					0,
@@ -33,36 +33,36 @@ return {
 			}
 		},
 		{
+			subName = "Get-Together Island Guide",
 			say = "Yep. Try using it like I told you.",
 			characterId = 101300,
 			animation = "elation",
-			subName = "Get-Together Island Guide",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Press the button, and all sorts of stuff will come out. It's the best!",
 			subName = "Get-Together Island Guide",
 			characterId = 101300,
-			say = "Press the button, and all sorts of stuff will come out. It's the best!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Hmm... Sounds fun.",
 			animation = "nod",
 			characterId = 0,
-			say = "Hmm... Sounds fun.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "I'll give it a try.",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

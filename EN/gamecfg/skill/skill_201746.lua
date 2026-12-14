@@ -1,8 +1,8 @@
 return {
-	id = 201746,
-	name = "2026DOA三期 EX困难 召唤激光发射器",
 	cd = 0,
+	name = "2026DOA三期 EX困难 召唤激光发射器",
 	painting = 0,
+	id = 201746,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -11,8 +11,8 @@ return {
 				delay = 0,
 				spawnData = {
 					deadFX = "none",
-					monsterTemplateID = 16845102,
 					sickness = 0.1,
+					monsterTemplateID = 16845102,
 					corrdinate = {
 						-30,
 						0,
@@ -29,19 +29,19 @@ return {
 							switchParam = 0.5
 						},
 						{
-							switchType = 1,
+							switchParam = 6,
 							switchTo = 2,
 							index = 1,
-							switchParam = 6,
+							switchType = 1,
 							setAI = 20005,
 							addWeapon = {
 								3385106
 							}
 						},
 						{
-							index = 2,
 							switchType = 1,
 							switchTo = 0,
+							index = 2,
 							switchParam = 300,
 							addBuff = {
 								200440
@@ -58,8 +58,8 @@ return {
 				delay = 0,
 				spawnData = {
 					deadFX = "none",
-					monsterTemplateID = 16845102,
 					sickness = 0.1,
+					monsterTemplateID = 16845102,
 					corrdinate = {
 						-42,
 						0,
@@ -76,19 +76,19 @@ return {
 							switchParam = 0.5
 						},
 						{
-							switchType = 1,
+							switchParam = 6,
 							switchTo = 2,
 							index = 1,
-							switchParam = 6,
+							switchType = 1,
 							setAI = 20005,
 							addWeapon = {
 								3385106
 							}
 						},
 						{
-							index = 2,
 							switchType = 1,
 							switchTo = 0,
+							index = 2,
 							switchParam = 300,
 							addBuff = {
 								200440
@@ -105,8 +105,8 @@ return {
 				delay = 0,
 				spawnData = {
 					deadFX = "none",
-					monsterTemplateID = 16845102,
 					sickness = 0.1,
+					monsterTemplateID = 16845102,
 					corrdinate = {
 						-54,
 						0,
@@ -123,19 +123,19 @@ return {
 							switchParam = 0.5
 						},
 						{
-							switchType = 1,
+							switchParam = 6,
 							switchTo = 2,
 							index = 1,
-							switchParam = 6,
+							switchType = 1,
 							setAI = 20005,
 							addWeapon = {
 								3385106
 							}
 						},
 						{
-							index = 2,
 							switchType = 1,
 							switchTo = 0,
+							index = 2,
 							switchParam = 300,
 							addBuff = {
 								200440
@@ -152,8 +152,8 @@ return {
 				delay = 0,
 				spawnData = {
 					deadFX = "none",
-					monsterTemplateID = 16845102,
 					sickness = 0.1,
+					monsterTemplateID = 16845102,
 					corrdinate = {
 						-66,
 						0,
@@ -170,19 +170,19 @@ return {
 							switchParam = 0.5
 						},
 						{
-							switchType = 1,
+							switchParam = 6,
 							switchTo = 2,
 							index = 1,
-							switchParam = 6,
+							switchType = 1,
 							setAI = 20005,
 							addWeapon = {
 								3385106
 							}
 						},
 						{
-							index = 2,
 							switchType = 1,
 							switchTo = 0,
+							index = 2,
 							switchParam = 300,
 							addBuff = {
 								200440
@@ -199,8 +199,8 @@ return {
 				delay = 0,
 				spawnData = {
 					deadFX = "none",
-					monsterTemplateID = 16845102,
 					sickness = 0.1,
+					monsterTemplateID = 16845102,
 					corrdinate = {
 						-78,
 						0,
@@ -217,19 +217,19 @@ return {
 							switchParam = 0.5
 						},
 						{
-							switchType = 1,
+							switchParam = 6,
 							switchTo = 2,
 							index = 1,
-							switchParam = 6,
+							switchType = 1,
 							setAI = 20005,
 							addWeapon = {
 								3385106
 							}
 						},
 						{
-							index = 2,
 							switchType = 1,
 							switchTo = 0,
+							index = 2,
 							switchParam = 300,
 							addBuff = {
 								200440
@@ -246,8 +246,8 @@ return {
 				delay = 0,
 				spawnData = {
 					deadFX = "none",
-					monsterTemplateID = 16845102,
 					sickness = 0.1,
+					monsterTemplateID = 16845102,
 					corrdinate = {
 						-18,
 						0,
@@ -264,19 +264,19 @@ return {
 							switchParam = 0.5
 						},
 						{
-							switchType = 1,
+							switchParam = 6,
 							switchTo = 2,
 							index = 1,
-							switchParam = 6,
+							switchType = 1,
 							setAI = 20005,
 							addWeapon = {
 								3385106
 							}
 						},
 						{
-							index = 2,
 							switchType = 1,
 							switchTo = 0,
+							index = 2,
 							switchParam = 300,
 							addBuff = {
 								200440
@@ -293,8 +293,8 @@ return {
 				delay = 0,
 				spawnData = {
 					deadFX = "none",
-					monsterTemplateID = 16845102,
 					sickness = 0.1,
+					monsterTemplateID = 16845102,
 					corrdinate = {
 						-6,
 						0,
@@ -311,19 +311,19 @@ return {
 							switchParam = 0.5
 						},
 						{
-							switchType = 1,
+							switchParam = 6,
 							switchTo = 2,
 							index = 1,
-							switchParam = 6,
+							switchType = 1,
 							setAI = 20005,
 							addWeapon = {
 								3385106
 							}
 						},
 						{
-							index = 2,
 							switchType = 1,
 							switchTo = 0,
+							index = 2,
 							switchParam = 300,
 							addBuff = {
 								200440

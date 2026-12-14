@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_186",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Bristol checked and double-checked the supplies list in the waiting room. After one last check, she snapped the file shut with a grim expression on her face.",
+			bgName = "star_level_bg_186",
 			bgm = "story-cardrive-racing",
+			say = "Bristol checked and double-checked the supplies list in the waiting room. After one last check, she snapped the file shut with a grim expression on her face.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -30,10 +30,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...It's not here.",
 			typewriter = {
 				speed = 0.05,
@@ -41,8 +41,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "Seeing her distress, William D. Porter stopped labelling boxes and approached her.",
@@ -55,10 +55,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is something missing?",
 			typewriter = {
 				speed = 0.05,
@@ -69,10 +69,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The container with 1.2 tons of race event collab chocolate bars is gone! It was supposed to be right here.",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Maybe it was taken somewhere else?",
 			typewriter = {
 				speed = 0.05,
@@ -97,10 +97,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not a chance. I checked three times, and there's no record of it being received anywhere else.",
 			typewriter = {
 				speed = 0.05,
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "Bristol could not overlook this affront.",
@@ -158,8 +158,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "The two of them rushed out of the paddock and onto the venue, where they saw Vicksburg in the middle of a promotional photo shoot.",
@@ -172,10 +172,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sorry to bother you, Vicksburg, but have you seen any big vehicles leaving this paddock?",
 			typewriter = {
 				speed = 0.05,
@@ -186,10 +186,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900553,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Um... A large one? I did see a truck heading that way.",
 			typewriter = {
 				speed = 0.05,
@@ -200,10 +200,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900553,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ah. The container did have an official logo on it.",
 			typewriter = {
 				speed = 0.05,
@@ -214,10 +214,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I don't think anyone requested to take one of the trucks out today... Maybe that's our culprit?",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's looking rather likely! There's nowhere else that would even use such a gigantic chocolate bar... We're dealing with a highly coordinated and carefully planned heist!",
 			typewriter = {
 				speed = 0.05,
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "William vaulted over onto Happy D, which happened to be parked nearby. Its engine roared to life.",
@@ -276,8 +276,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "And so, she rushed out, kicking up dust as she sped off towards the coastal road.",
@@ -287,27 +287,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_168",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_168",
 			say = "Pressed low to Happy D, Porter caught up to the truck she was chasing after.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_168",
 			hidePaintObj = true,
 			say = "The truck slowed down and parked on the side of the road. When the side window rolled down, Kashiro's face came into view.",
@@ -355,10 +355,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_168",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh?! Y-you're the chocolate thief?!",
 			typewriter = {
 				speed = 0.05,
@@ -395,10 +395,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_168",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Label?",
 			typewriter = {
 				speed = 0.05,
@@ -406,8 +406,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_168",
 			hidePaintObj = true,
 			say = "William got into the trailer and examined the boxes, which were indeed labelled \"car parts.\"",
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_168",
 			hidePaintObj = true,
 			say = "But the handwriting was a little squiggly and messy, with a smiley face on the side as well.",
@@ -431,10 +431,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_168",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Ah.",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_168",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "These are the labels I put on them yesterday. I must have mixed up \"chocolate bar\" and \"car parts\"...",
 			typewriter = {
 				speed = 0.05,
@@ -469,8 +469,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_168",
 			hidePaintObj = true,
 			say = "After a couple of seconds of silence, Kashino blinked and spoke up.",

@@ -7,25 +7,25 @@ return {
 	},
 	scripts = {
 		{
-			soundeffect = "event:/battle/boom2",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOOM!",
 			bgm = "battle-tulipa",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "The Tulipan fleet is engaging the enemy.",
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Shell after shell loaded with fury ignites one hideous foe after the next.",
@@ -104,28 +104,28 @@ return {
 		{
 			portrait = 1101010,
 			side = 2,
-			bgName = "bg_yujin_cg1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_yujin_cg1",
 			actorName = "Evertsen",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Sirens are ablaze.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -136,10 +136,10 @@ return {
 			portrait = 1101010,
 			side = 2,
 			bgName = "bg_yujin_cg1",
-			hidePaintObj = true,
+			actorName = "Evertsen",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Evertsen",
+			hidePaintObj = true,
 			say = "All the blood shed since the destruction of our kingdom's fleet... can be seen in these flames.",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			portrait = 1101010,
 			side = 2,
 			bgName = "bg_yujin_cg1",
-			hidePaintObj = true,
+			actorName = "Evertsen",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Evertsen",
+			hidePaintObj = true,
 			say = "We finally did it... The Kingdom of Tulipa finally did it...",
 			typewriter = {
 				speed = 0.05,
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "De Zeven Provinciën",
+			side = 2,
 			bgName = "bg_yujin_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "De Zeven Provinciën",
+			side = 2,
 			bgName = "bg_yujin_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -190,10 +190,10 @@ return {
 			portrait = 1101010,
 			side = 2,
 			bgName = "bg_yujin_cg1",
-			hidePaintObj = true,
+			actorName = "Evertsen",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Evertsen",
+			hidePaintObj = true,
 			say = "You're right... This is only the beginning.",
 			typewriter = {
 				speed = 0.05,
@@ -204,10 +204,10 @@ return {
 			portrait = 1101010,
 			side = 2,
 			bgName = "bg_yujin_cg1",
-			hidePaintObj = true,
+			actorName = "Evertsen",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Evertsen",
+			hidePaintObj = true,
 			say = "Our new future... begins now.",
 			typewriter = {
 				speed = 0.05,
@@ -215,12 +215,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_yujin_cg1",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "De Zeven Provinciën",
+			side = 2,
 			bgName = "bg_yujin_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "De Zeven Provinciën",
+			side = 2,
 			bgName = "bg_yujin_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "De Zeven Provinciën",
+			side = 2,
 			bgName = "bg_yujin_cg1",
 			hidePaintObj = true,
 			dir = 1,

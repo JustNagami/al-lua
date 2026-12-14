@@ -88,9 +88,9 @@ function var_0_0.confirm(arg_9_0, arg_9_1)
 	end
 
 	local var_9_4 = {
-		isMonthCard = false,
-		isChargeType = false,
 		isLocalPrice = false,
+		isChargeType = false,
+		isMonthCard = false,
 		commodity = arg_9_1,
 		icon = var_9_2.icon,
 		name = var_9_2.name,

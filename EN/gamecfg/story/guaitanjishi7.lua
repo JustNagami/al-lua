@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -20,22 +20,22 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "star_level_bg_138",
 			spine = true,
-			hideRecordIco = true,
-			nameColor = "#A9F548FF",
-			bgm = "theme-hospitalnight-mystic",
-			actor = 202371,
 			actorName = "{playername}",
+			bgName = "star_level_bg_138",
+			bgm = "theme-hospitalnight-mystic",
+			hideRecordIco = true,
+			actor = 202371,
+			nameColor = "#A9F548FF",
 			say = "An unfamiliar ceiling...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,40 +47,40 @@ return {
 			}
 		},
 		{
-			actor = 202371,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "Looking up, I'm greeted by the cold gaze of a surgical lamp.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 202371,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "I realize I can't move, since I'm strapped onto an operating chair with soft leather belts.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 202371,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_138",
-			spine = true,
-			dir = 1,
 			factiontag = "Hospital Director",
+			dir = 1,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "Heheh, you're finally awake, my dear test subject.",
 			typewriter = {
@@ -139,10 +139,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202371,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "...Going straight to surgery? Aren't we skipping a few steps here?",
 			typewriter = {
 				speed = 0.05,
@@ -300,12 +300,12 @@ return {
 			}
 		},
 		{
-			actor = 202371,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_138",
-			spine = true,
-			dir = 1,
 			factiontag = "Hospital Director",
+			dir = 1,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "...I'll roll up your sleeves a little.",
 			typewriter = {
@@ -314,28 +314,28 @@ return {
 			}
 		},
 		{
-			actor = 202371,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "Superb's fingers creep into my sleeves, and I feel a cold sensation on my wrists.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 202371,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "Each time she folds my sleeves, her willowy fingers graze my skin.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

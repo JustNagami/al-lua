@@ -2,14 +2,14 @@ return {
 	hideRecord = true,
 	dialogbox = 2,
 	mode = 2,
-	alpha = 0,
 	id = "DORM3DTEST01",
+	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			recallOption = true,
 			say = "第二个分区，名为《夕阳》，同样摆放着四副画作——",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -113,11 +113,11 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 701110,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 701110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个画面倒是有些熟悉呢……",
 			painting = {
 				alpha = 0.3,
@@ -129,12 +129,12 @@ return {
 			}
 		},
 		{
-			actor = 705080,
 			side = 2,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是啊……不过近两年随着海运的打通与战况的好转。",
 			painting = {
 				alpha = 0.3,
@@ -148,11 +148,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 705080,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 705080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现在的粮食供应愈发充足，这种景象已经越来越少看到了。",
 			painting = {
 				alpha = 0.3,
@@ -164,8 +164,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -190,11 +190,11 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 705020,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥军舰冲向圣彼得伯格……看来这场审判的结果已经注定了。",
 			painting = {
 				alpha = 0.3,
@@ -208,11 +208,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 705080,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 705080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……画面描绘的，依然是未曾听说过的事件。",
 			painting = {
 				alpha = 0.3,
@@ -226,11 +226,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 705080,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 705080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是军舰不是舰船……有点摸不透这张作品的创作时期与背景呢。",
 			painting = {
 				alpha = 0.3,
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			optionFlag = 3,
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			optionFlag = 3,
@@ -268,11 +268,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 705080,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 705080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "用了这样的艺术展现方式啊。",
 			painting = {
 				alpha = 0.3,
@@ -286,11 +286,11 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			actor = 705080,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 705080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不得不说，真是抽象得恰到好处……",
 			painting = {
 				alpha = 0.3,
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			optionFlag = 4,
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			optionFlag = 4,
@@ -328,11 +328,11 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			actor = 701120,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 4,
+			actor = 701120,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……这什么啊，怎么连儿童画也能放到画廊里展示了。",
 			painting = {
 				alpha = 0.3,
@@ -346,11 +346,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 701110,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 4,
+			actor = 701110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "虽然看不清内容，但是看到这幅画，让我有些说不出的不舒服……",
 			painting = {
 				alpha = 0.3,
@@ -364,11 +364,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 701120,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 4,
+			actor = 701120,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "同感，看到就有股无名火！",
 			painting = {
 				alpha = 0.3,
@@ -380,26 +380,26 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "众人继续前进，来到画廊的下一个分区。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "众人继续前进，来到画廊的下一个分区。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

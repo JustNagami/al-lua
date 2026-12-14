@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025约战联动 角色支援 五河琴里",
 	init_effect = "",
+	name = "2025约战联动 角色支援 五河琴里",
+	time = 0,
 	stack = 1,
 	id = 201601,
 	picture = "",
@@ -23,8 +23,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "igniteReduce",
-				number = 10000
+				number = 10000,
+				attr = "igniteReduce"
 			}
 		},
 		{
@@ -34,8 +34,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "igniteEnhance",
-				number = 10000
+				number = 10000,
+				attr = "igniteEnhance"
 			}
 		}
 	}

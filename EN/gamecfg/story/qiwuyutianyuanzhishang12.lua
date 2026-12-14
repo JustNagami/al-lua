@@ -7,11 +7,11 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_amahara_2",
-			say = "Meanwhile, in the court of Amahara Castle...",
 			bgm = "musashi-2",
+			nameColor = "#A9F548FF",
+			say = "Meanwhile, in the court of Amahara Castle...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -21,17 +21,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -146,11 +146,11 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "bg_amahara_2",
-			actor = 399040,
-			dir = 1,
-			actorName = "Azuma & Kitakaze",
-			hideOther = true,
 			nameColor = "#A9F548FF",
+			dir = 1,
+			hideOther = true,
+			actor = 399040,
+			actorName = "Azuma & Kitakaze",
 			say = "- As you wish.  - Roger!",
 			typewriter = {
 				speed = 0.05,
@@ -290,12 +290,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_amahara_2",
+			fontsize = 60,
 			actorName = "Everyone",
 			say = "Yes, ma'am!",
-			fontsize = 60,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

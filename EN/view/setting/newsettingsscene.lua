@@ -167,8 +167,8 @@ end
 
 function var_0_0.OpenYostarAlertView(arg_21_0)
 	arg_21_0.yostarAlertView = YostarAlertView.New(arg_21_0._tf, arg_21_0.event, {
-		isDestroyOnClose = true,
-		isLinkMode = true
+		isLinkMode = true,
+		isDestroyOnClose = true
 	})
 
 	arg_21_0.yostarAlertView:Load()

@@ -38,10 +38,10 @@ end
 
 function var_0_0.ToTable(arg_8_0)
 	return {
-		dir = 1,
 		parent = 0,
-		x = 0,
 		y = 0,
+		dir = 1,
+		x = 0,
 		id = arg_8_0.id,
 		configId = arg_8_0.configId,
 		position = Vector2(0, 0),

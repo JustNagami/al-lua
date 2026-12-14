@@ -294,14 +294,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 1,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 801401,
 	picture = "",
 	desc = "概率发动",
 	stack = 1,
-	id = 801401,
+	color = "yellow",
 	icon = 801400,
 	last_effect = ""
 }

@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,14 +23,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,20 +50,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_527",
+			bgm = "story-richang-lightsweet",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Finally, the port's Manga Club's exhibition was about to begin.",
-			bgm = "story-richang-lightsweet",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "The Manga Club's stage was visible even from a distance as the Commander and the other shipgirls arrived.",
@@ -128,10 +128,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm sure they've got all sorts of performances planned for us. I'm getting excited just thinking about what we'll get to see.",
 			typewriter = {
 				speed = 0.05,
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "The girls all gathered before the stage, buzzing with excitement for the show that was about to unfold.",
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "Meanwhile, the photography team were already in position, ready to capture every moment of this special event.",
@@ -239,9 +239,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_196",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Behind the scenes, the Manga Club's members did their final checks.",
 			typewriter = {
@@ -249,17 +249,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -313,10 +313,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101177,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Outfits... are all perfect...",
 			typewriter = {
 				speed = 0.05,
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_196",
 			hidePaintObj = true,
 			say = "At the side of the stage, Cheshire and Prinz Eugen accompanied Ririsa and Mikari, who were preparing to take the stage.",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_196",
 			hidePaintObj = true,
 			say = "Ririsa and Mikari were dressed in their first set of costumes for the day.",
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_196",
 			hidePaintObj = true,
 			say = "The first costumes they wanted to show off were the characters they were the closest to: Liliel and Miriella.",
@@ -373,10 +373,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Breathe in... Breathe out... I can do this. The whole port will be watching us... So we have to give it our all!",
 			typewriter = {
 				speed = 0.05,
@@ -387,10 +387,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Right! Just go out there with gusto, like you always do!",
 			typewriter = {
 				speed = 0.05,
@@ -401,10 +401,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And with pride. Show them what these last few days of practice are worth.",
 			typewriter = {
 				speed = 0.05,
@@ -454,10 +454,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Right! And we'll be back here, cheering you on!",
 			typewriter = {
 				speed = 0.05,
@@ -468,10 +468,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mikari, just do like we rehearsed and show them what we worked on.",
 			typewriter = {
 				speed = 0.05,
@@ -482,10 +482,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes, I'll give it my all!",
 			typewriter = {
 				speed = 0.05,
@@ -496,10 +496,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh. Now then, go out there and dazzle the audience.",
 			typewriter = {
 				speed = 0.05,
@@ -533,28 +533,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_527",
+			bgm = "theme-25ds-az",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Suddenly, the lights in the venue went out, prompting the audience to go quiet.",
-			bgm = "theme-25ds-az",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -562,8 +562,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "Ririsa and Mikari's time to shine was finally here.",
@@ -573,8 +573,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "They appeared before the audience... as a pair of angels.",
@@ -600,10 +600,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Even if waves of despair crash over us, these ebony wings will shatter them all!",
 			typewriter = {
 				speed = 0.05,
@@ -627,10 +627,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "With love overflowing in my heart... Angel Paratrooper Miriella!",
 			typewriter = {
 				speed = 0.05,
@@ -641,10 +641,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Their outfits and poses are in perfect sync. You can tell they put a lot of thought and practice into this!",
 			typewriter = {
 				speed = 0.05,
@@ -665,28 +665,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_527",
+			soundeffect = "event:/ui/kuaimen",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "*click* *click*",
-			soundeffect = "event:/ui/kuaimen",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -720,27 +720,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_527",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_527",
 			say = "The two stand back-to-back on stage, their wings fluttering gently in the spotlight.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -764,10 +764,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In this unfamiliar but welcoming land, we met new friends...",
 			typewriter = {
 				speed = 0.05,
@@ -791,10 +791,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A friend that reached out to me, her confident smile not wavering even in combat, inspiring hope no matter the adversity we face...",
 			typewriter = {
 				speed = 0.05,
@@ -818,10 +818,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The new, other brilliance we found in this port!",
 			typewriter = {
 				speed = 0.05,
@@ -829,8 +829,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "With a single bang, colorful fireworks and lights erupted all around the stage.",
@@ -840,8 +840,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "And as Liliel and Miriella stood within that radiance, their forms began to change...",
@@ -851,29 +851,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Liliel Angel Paratroopers/Ririsa",
-			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			bgName = "bg_2.5ds_cg1",
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Tadah! It's me, Cheshire! Surprised to see me here?!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -884,10 +884,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "Miriella Angel Paratroopers/Mikari",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh, I can feel your eyes on me... Enraptured by my charm?",
 			typewriter = {
 				speed = 0.05,
@@ -895,8 +895,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Liliel Angel Paratroopers/Ririsa",
+			side = 2,
 			bgName = "bg_2.5ds_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -911,10 +911,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "Miriella Angel Paratroopers/Mikari",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "With everyone and the Commander by our side... We will crush your evil plots!",
 			typewriter = {
 				speed = 0.05,
@@ -922,12 +922,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_2.5ds_cg1",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "BOOM––!!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -982,10 +982,10 @@ return {
 			portrait = 102080,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			actorName = "San Diego",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "San Diego",
+			hidePaintObj = true,
 			say = "Wow! They changed costumes in seconds!",
 			typewriter = {
 				speed = 0.05,
@@ -996,10 +996,10 @@ return {
 			portrait = 201210,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			actorName = "Javelin",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Javelin",
+			hidePaintObj = true,
 			say = "Ririsa's Cheshire costume is so cute, and Mikari looks absolutely dashing as Prinz Eugen!",
 			typewriter = {
 				speed = 0.05,
@@ -1010,10 +1010,10 @@ return {
 			portrait = 702010,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			actorName = "Avrora",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Avrora",
+			hidePaintObj = true,
 			say = "And it's not just their costumes. They're expressing their admiration and gratitude, too.",
 			typewriter = {
 				speed = 0.05,
@@ -1024,10 +1024,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "Miriella Angel Paratroopers/Mikari",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Everyone! Was this exhibition to your liking?",
 			typewriter = {
 				speed = 0.05,
@@ -1035,20 +1035,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_2.5ds_cg1",
 			hidePaintObj = true,
-			say = "With that line, all the spotlights converged on Ririsa and Mikari, who struck their finest poses at the same time.",
 			soundeffect = "event:/ui/kuaimen",
+			say = "With that line, all the spotlights converged on Ririsa and Mikari, who struck their finest poses at the same time.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_2.5ds_cg1",
 			hidePaintObj = true,
 			say = "Vivid fireworks shot up into the sky above the stage, and at the same time, the venue erupted into cheers and applause.",
@@ -1061,10 +1061,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			portrait = 299030,
-			dir = 1,
-			actorName = "Cheshire",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 299030,
+			actorName = "Cheshire",
 			hidePaintObj = true,
 			say = "Ririsa! Mikari! You're the best!",
 			typewriter = {
@@ -1076,10 +1076,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			portrait = 403030,
-			dir = 1,
-			actorName = "Prinz Eugen",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 403030,
+			actorName = "Prinz Eugen",
 			hidePaintObj = true,
 			say = "Heheh, looks like the special exhibition was a smashing success.",
 			typewriter = {
@@ -1091,10 +1091,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "Liliel Angel Paratroopers/Ririsa",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Mikari... We got to shine in this wondrous place, with such kind, amazing friends...",
 			typewriter = {
 				speed = 0.05,
@@ -1105,10 +1105,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "Miriella Angel Paratroopers/Mikari",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...This is the finest, strangest and most wonderful stage we've ever stood on!",
 			typewriter = {
 				speed = 0.05,
@@ -1116,28 +1116,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Miriella Angel Paratroopers/Mikari",
+			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Agreed! Then let's enjoy it to the very end!",
 			soundeffect = "event:/ui/kuaimen",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Agreed! Then let's enjoy it to the very end!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

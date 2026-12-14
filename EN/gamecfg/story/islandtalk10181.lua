@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10181",
 	mode = 9,
+	id = "ISLANDTALK10181",
 	map = {
 		{
 			101800,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "Manager of the Fish Hatchery",
 			animation = "hi",
 			characterId = 101800,
 			say = "Meow... Commander, care to cultivate some fish? Should you have any questions, don't be afraid to inquire with me!",
-			subName = "Manager of the Fish Hatchery",
 			face2Face = {
 				{
 					0,

@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_494",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Having returned to my safehouse, I breathe an overdue sigh of relief. Unryuu and Nayoro aren't back yet, and the only sound in the base is the low humming of machinery.",
+			bgName = "star_level_bg_494",
 			bgm = "story-nonightcity",
+			say = "Having returned to my safehouse, I breathe an overdue sigh of relief. Unryuu and Nayoro aren't back yet, and the only sound in the base is the low humming of machinery.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_494",
 			hidePaintObj = true,
 			say = "As I'm focusing on the monitors, I suddenly hear noises coming from the air vents above me.",
@@ -39,29 +39,29 @@ return {
 			}
 		},
 		{
-			actor = 302281,
 			side = 2,
-			nameColor = "#A9F548FF",
-			say = "I pull up security camera footage from inside the ventilation duct, which shows an infiltrator wearing a black suit making her way forward.",
 			withoutActorName = true,
 			blackBg = true,
 			hideRecordIco = true,
+			actor = 302281,
+			nameColor = "#A9F548FF",
+			say = "I pull up security camera footage from inside the ventilation duct, which shows an infiltrator wearing a black suit making her way forward.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -97,11 +97,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "As she tries to adjust her posture, her leg carelessly touches the inside of the duct.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -111,11 +111,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "BWEEE!",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -125,11 +125,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "A laser beam suddenly shoots out from the side, grazing her shoulder. Her suit instantaneously dissolves, exposing her bare skin.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -165,11 +165,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "Kizu frantically dodges beam after beam as they switch on, only to ultimately hit the metal plate at the end of the duct with her back.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -179,11 +179,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "Left with nowhere to go, she's struck by more lasers.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -193,11 +193,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "Her black suit burns off of her legs, revealing the supple thighs underneath. The toolbag at her waist and the holster on her thigh dissolve one after the next.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -220,11 +220,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "Before she can even catch her breath, a thick cluster of lasers comes darting toward her.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -247,11 +247,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "In her moment of desperation, she throws herself against the vent grille behind her, breaking through it and falling backward into the monitoring room.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -261,25 +261,25 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Her suit, torn to shreds, is now little more than a few scraps and straps barely clinging to her body. Most of her skin is exposed.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -290,10 +290,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302281,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*pant*... *pant*...",
 			typewriter = {
 				speed = 0.05,
@@ -304,10 +304,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302281,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wh-what kind of lasers are these?! My suit and equipment have been dissolved... I can't finish my mission like this!",
 			typewriter = {
 				speed = 0.05,
@@ -318,10 +318,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302281,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ah! D-don't look! Not when I'm like this!",
 			typewriter = {
 				speed = 0.05,
@@ -344,10 +344,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "Kizu? Talk about a... bold way to greet me.",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302281,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ugh... D-don't think for a second that I'll yield to you!",
 			typewriter = {
 				speed = 0.05,
@@ -372,9 +372,9 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
-			important = true,
 			nameColor = "#A9F548FF",
+			important = true,
+			hidePaintObj = true,
 			say = "It seems she's also on a mission to capture me. Should I recruit her while I have the chance?",
 			typewriter = {
 				speed = 0.05,
@@ -385,18 +385,18 @@ return {
 					flag = 1,
 					content = "(Recruit her).",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 5,
 						flagValue = 1,
-						flagIndex = 5
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "(Leave her.)",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 5,
 						flagValue = 0,
-						flagIndex = 5
+						flagID = 1
 					}
 				}
 			}

@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026信标BOSS 布里斯托尔meta 维度追猎 被动效果",
 	init_effect = "",
+	name = "2026信标BOSS 布里斯托尔meta 维度追猎 被动效果",
+	time = 0,
 	stack = 1,
 	id = 201786,
 	picture = "",
@@ -26,8 +26,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.2
+				number = 0.2,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -37,8 +37,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.2
+				number = -0.2,
+				attr = "injureRatio"
 			}
 		},
 		{

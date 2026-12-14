@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10091",
 	mode = 9,
+	id = "ISLANDTALK10091",
 	map = {
 		{
 			100900,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "Manager of Production",
 			animation = "note",
 			characterId = 100900,
 			say = "Progress? Oh, right! Progress! To be specific, I think we're keeping up with the plan... probably... maybe... just barely.",
-			subName = "Manager of Production",
 			face2Face = {
 				{
 					0,

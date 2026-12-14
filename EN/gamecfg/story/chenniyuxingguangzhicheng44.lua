@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "battle-starcity-rhythm",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_543",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_543",
 			say = "In a space that one might call a shelter...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -64,10 +64,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101560,
 			actorName = "Collett?",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What a terrifying place... and what a terrifying person, too.",
 			typewriter = {
 				speed = 0.05,
@@ -182,10 +182,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101491,
 			actorName = "Bristol?",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Help from a mysterious outsider.",
 			typewriter = {
 				speed = 0.05,
@@ -222,10 +222,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101491,
 			actorName = "Bristol?",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We don't have to be undercover for this one. See, I've found some great leads worth following up on.",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101560,
 			actorName = "Collett?",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It can't be...",
 			typewriter = {
 				speed = 0.05,
@@ -263,10 +263,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101560,
 			actorName = "Collett?",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wasn't she torn to shreds by Naraka, right before our eyes?",
 			typewriter = {
 				speed = 0.05,

@@ -6,11 +6,11 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
+				skill_id = 150003,
 				minTargetNumber = 1,
 				quota = 1,
-				target = "TargetSelf",
 				hpUpperBound = 0.5,
-				skill_id = 150003,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -34,12 +34,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 150004,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150004,
+	color = "blue",
 	icon = 150000,
 	last_effect = ""
 }

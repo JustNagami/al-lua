@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025医院活动 探索计数 3层效果",
 	init_effect = "",
+	name = "2025医院活动 探索计数 3层效果",
+	time = 0,
 	stack = 1,
 	id = 201344,
 	picture = "",
@@ -15,8 +15,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = -1500
+				number = -1500,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -27,8 +27,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = -1500
+				number = -1500,
+				attr = "torpedoPower"
 			}
 		},
 		{
@@ -39,8 +39,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = -1500
+				number = -1500,
+				attr = "antiAirPower"
 			}
 		},
 		{
@@ -51,8 +51,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "airPower",
-				number = -1500
+				number = -1500,
+				attr = "airPower"
 			}
 		},
 		{
@@ -63,8 +63,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = -1500
+				number = -1500,
+				attr = "loadSpeed"
 			}
 		},
 		{
@@ -75,8 +75,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = -1500
+				number = -1500,
+				attr = "attackRating"
 			}
 		},
 		{
@@ -87,8 +87,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = -1500
+				number = -1500,
+				attr = "dodgeRate"
 			}
 		}
 	}

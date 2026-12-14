@@ -9,9 +9,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
+			bgName = "bg_story_task",
 			bgm = "bar-soft",
 			actor = 207054,
 			nameColor = "#A9F548FF",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,12 +115,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
 			optionFlag = 1,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "As a compromise, I close the door behind me but remain in the room.",
 			typewriter = {
@@ -148,11 +148,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Ahahaha... I'm here to help you. Can I borrow your scissors? Wriggling like this might hurt you.",
 			typewriter = {
 				speed = 0.05,
@@ -194,11 +194,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "(I wouldn't want to be seen like this either if I were her. I'll just get out and leave her alone.)",
 			typewriter = {
 				speed = 0.05,
@@ -206,12 +206,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
 			optionFlag = 2,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "I turn around and step outside. Then, just as I'm about to close the door...",
 			typewriter = {
@@ -220,12 +220,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "E-excuse me? Commander, where are you going?",
 			typewriter = {
@@ -249,12 +249,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
 			optionFlag = 2,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "As a compromise, I close the door behind me but remain in the room.",
 			typewriter = {
@@ -263,12 +263,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "How could you think of abandoning me like that? Be a kind soul and help cut me loose!",
 			typewriter = {
@@ -307,10 +307,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Alright, try to relax. If you move suddenly, you might get hurt while I cut the ribbon.",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Sure thing.",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I'm going to cut it now. Hold still.",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "What?",
 			typewriter = {
 				speed = 0.05,
@@ -489,10 +489,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Fair, fair... How did you end up like this, anyway?",
 			typewriter = {
 				speed = 0.05,
@@ -570,11 +570,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I'll take this with me to the grave.",
 			typewriter = {
 				speed = 0.05,
@@ -601,11 +601,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Not to tell anyone? Yes. Erasing this from my memory, though, that's a tall order...",
 			typewriter = {
 				speed = 0.05,
@@ -643,12 +643,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
 			optionFlag = 2,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "I tease her for the heck of it. Her face turns red, if only for a moment.",
 			typewriter = {

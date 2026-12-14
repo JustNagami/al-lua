@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "story-tempest-light",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,19 +27,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_598",
 			say = "On the voyage home, Ganj-i-Sawai and Pearl studied the relic they'd obtained from the observatory.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -107,11 +107,11 @@ return {
 			}
 		},
 		{
-			actor = 9600140,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Who knows what would have happened if the eyes had not warned us?",

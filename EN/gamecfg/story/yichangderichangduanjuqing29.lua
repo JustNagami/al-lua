@@ -17,12 +17,12 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201191,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "It could get dangerous out there, so let me tag along.",
 			typewriter = {
 				speed = 0.05,
@@ -42,11 +42,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 201191,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Good choice. I'll keep an eye out for any potential danger.",
 			typewriter = {
@@ -57,11 +57,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 2,
 			actor = 201191,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Ugh... Okay.",
 			typewriter = {
@@ -72,11 +72,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 2,
 			actor = 201191,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "But call me right away if anything looks dangerous.",
 			typewriter = {

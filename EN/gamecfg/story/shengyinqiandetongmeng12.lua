@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-shenguang-holy",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -35,19 +35,19 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_535",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is that really all?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_535",
 			hidePaintObj = true,
 			say = "In the cathedral, Mainz stood in the center of a sea of candles prepared by Köln.",
@@ -94,11 +94,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_535",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "This place, the origin of your name, the meanings within those things, and the expectations that come with them.",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_535",
 			hidePaintObj = true,
 			say = "She makes the final preparations and approaches me.",
@@ -162,11 +162,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_535",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "I think your presence is all that we require.",
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_535",
 			hidePaintObj = true,
 			say = "I take a look around, getting a good view of the cathedral.",
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_535",
 			hidePaintObj = true,
 			say = "Though it's decorated with furniture from this era, it seems to be the shell of a giant mechanical apparatus.",
@@ -237,27 +237,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_535",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_535",
 			say = "Köln steps out of the cathedral, leaving the two of us inside.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_535",
 			hidePaintObj = true,
 			say = "Amidst the lights of the cathedral, an ethereal chorus begins to echo throughout.",
@@ -276,8 +276,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_535",
 			hidePaintObj = true,
 			say = "Mainz suddenly falls into a deep sleep, as if lulled by the sound.",
@@ -300,27 +300,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_1104",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_1104",
 			say = "Light materializes out of thin air, filling the world around me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -331,11 +331,11 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_170",
+			nameColor = "#A9F548FF",
 			oldPhoto = true,
-			actorName = "Sophia",
 			bgm = "theme-weimu",
 			actor = 900407,
-			nameColor = "#A9F548FF",
+			actorName = "Sophia",
 			hidePaintObj = true,
 			say = "The public consciousness naturally has no conceived image of ships that have never been completed historically.",
 			typewriter = {
@@ -343,17 +343,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -364,10 +364,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "Sophia",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "Sophia",
 			hidePaintObj = true,
 			say = "To bring such entities into existence through the power of a Wisdom Cube...",
 			typewriter = {
@@ -379,10 +379,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "Sophia",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "Sophia",
 			hidePaintObj = true,
 			say = "First, their blueprints must be completed in enough details to truly build them.",
 			typewriter = {
@@ -394,10 +394,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "Sophia",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "Sophia",
 			hidePaintObj = true,
 			say = "After that, their conceptual form must be fully visualized.",
 			typewriter = {
@@ -409,10 +409,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "Sophia",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "Sophia",
 			hidePaintObj = true,
 			say = "This is easier when they have sister ships of the same class already in existence. Using those ships makes it easy to define the visual parameters, after all.",
 			typewriter = {
@@ -424,10 +424,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "Sophia",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "Sophia",
 			hidePaintObj = true,
 			say = "However, things get more difficult when no such sister ship exists.",
 			typewriter = {
@@ -439,10 +439,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "Sophia",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "Sophia",
 			hidePaintObj = true,
 			say = "In those circumstances, the most efficient starting point would be the ship's name.",
 			typewriter = {
@@ -454,10 +454,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "Sophia",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "Sophia",
 			hidePaintObj = true,
 			say = "Forging a connection between name and archetype will help to create a more tangible and communicable visual form.",
 			typewriter = {
@@ -469,10 +469,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "Sophia",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "Sophia",
 			hidePaintObj = true,
 			say = "Would you say that's a full overview of the points we've agreed on thus far?",
 			typewriter = {
@@ -481,13 +481,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			oldPhoto = true,
-			bgName = "star_level_bg_170",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_170",
+			dir = 1,
+			actor = 900332,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That about sums it up. I've been thinking, though – if a name and image can exist independently for a certain period of time...",
 			typewriter = {
 				speed = 0.05,
@@ -495,13 +495,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			oldPhoto = true,
-			bgName = "star_level_bg_170",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_170",
+			dir = 1,
+			actor = 900332,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What if we tried visualizing first, and then conceptually binding it to a name and then materializing it through a Wisdom Cube?",
 			typewriter = {
 				speed = 0.05,
@@ -509,13 +509,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			oldPhoto = true,
-			bgName = "star_level_bg_170",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_170",
+			dir = 1,
+			actor = 900332,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Would it feasibly work?",
 			typewriter = {
 				speed = 0.05,
@@ -525,9 +525,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_596",
 			oldPhoto = true,
-			dir = 1,
 			actor = 405050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -537,17 +537,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -555,13 +555,13 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			oldPhoto = true,
-			bgName = "star_level_bg_596",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_596",
+			dir = 1,
+			actor = 499020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't be surprised. I've merely taken another step further as a blueprint shipgirl.",
 			typewriter = {
 				speed = 0.05,
@@ -571,9 +571,9 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_535",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			bgName = "star_level_bg_535",
 			oldPhoto = true,
 			actor = 9702100,
 			nameColor = "#FFC960",
@@ -584,17 +584,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -602,8 +602,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_535",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
@@ -620,26 +620,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Was that... Anzeel and Sophia discussing how to birth blueprint shipgirls?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -699,8 +699,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "In that case, the certification ceremony is guaranteed to succeed and give Mainz greater power.",
@@ -710,8 +710,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "Since the concept of the Holy See has already been tied to that singular answer, the Ritual of Descent is bound to succeed, too.",
@@ -721,8 +721,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "That answer being the repeated tying and retying of concepts, gradually amassing power in the process...",

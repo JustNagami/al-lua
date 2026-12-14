@@ -14,9 +14,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				do_when_hit = "intercept",
 				effect = "shield02",
 				count = 8,
+				do_when_hit = "intercept",
 				bulletType = 1,
 				cld_list = {
 					{
@@ -54,12 +54,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151665,
 	time = 8,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151665,
+	color = "yellow",
 	icon = 151660,
 	last_effect = ""
 }

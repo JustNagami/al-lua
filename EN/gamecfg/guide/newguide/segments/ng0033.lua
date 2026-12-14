@@ -25,8 +25,8 @@ return {
 			style = {
 				text = "Let's see what materials are needed for another gathering tool, shall we?",
 				mode = 1,
-				posY = 0,
 				dir = 1,
+				posY = 0,
 				posX = 0
 			}
 		}

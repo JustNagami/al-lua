@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,11 +18,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "I stand on a rooftop at night. The thief I've cornered turns around and cracks a slightly stiff smile at me.",
 			bgm = "story-ghostnight-fascinsting",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "I stand on a rooftop at night. The thief I've cornered turns around and cracks a slightly stiff smile at me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -45,10 +45,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course, that's not true. This is where the battle really starts.",
 			typewriter = {
 				speed = 0.05,
@@ -59,10 +59,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Go on, master detective – follow me if you have the guts!",
 			typewriter = {
 				speed = 0.05,
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "The thief leaps backward off the roof, numerous tentacles sprouting from her back while she falls through the fog.",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "She is no ordinary thief, and she is no ordinary human – she is a manmade monster known as Frankenstein.",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "No one knows who she is or where she came from. All that's known is that she's an expert thief, based on the many treasures that have gone missing across the city.",
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "And I, the detective who has been on her trail, have become caught up in an endless game of cat and mouse with her.",
@@ -130,10 +130,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahaha! I win again. How boring. Here, I'll return the treasure.",
 			typewriter = {
 				speed = 0.05,
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "She cracks a joke even as she's falling, and tosses the treasure to me.",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "Her mocking laugh still rings in my ear as her red silhouette vanishes into the fog.",
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "I catch the treasure and fearlessly jump after her.",
@@ -193,8 +193,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "The rushing wind rages loudly, and an unpleasant feeling of weightlessness makes my stomach churn.",
@@ -207,10 +207,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But I gave back the treasure! Why are you still pursuing me?",
 			typewriter = {
 				speed = 0.05,
@@ -258,8 +258,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "Her sarcasm is so thick it could float on top of water. In fact, she grins at the idea of being arrested.",
@@ -272,10 +272,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You're really pursuing me to protect me, aren't you?",
 			typewriter = {
 				speed = 0.05,
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "The wind blows ever louder, and our fall is finally about to come to an end.",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "I aim my grappling hook gun at a suitable target and reach out to Amity.",
@@ -347,10 +347,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahahahaha! It was worth it making you go through all this trouble.",
 			typewriter = {
 				speed = 0.05,
@@ -358,8 +358,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "There is a sparkle in her eyes, as though she has laid eyes upon the most valuable thing in the world.",
@@ -372,10 +372,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now there's REALLY nowhere left to go for me!",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "She extends her hand and grasps mine.",
@@ -407,8 +407,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "Her tentacles grab onto a ledge on the building, forcibly halting our fall.",
@@ -418,8 +418,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "Then, she provocatively pulls herself toward me.",
@@ -432,10 +432,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You chose this, I'll have you know. Heehee.",
 			typewriter = {
 				speed = 0.05,

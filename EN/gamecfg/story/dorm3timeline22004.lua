@@ -1,18 +1,18 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3TIMELINE22004",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3TIMELINE22004",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			bgm = "story-room-implacable",
 			stopbgm = true,
+			bgm = "story-room-implacable",
 			dispatcher = {
 				nextOne = true,
 				name = STORY_EVENT.TEST,

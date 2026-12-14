@@ -7,13 +7,13 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
-			bgm = "story-ironblood-strong",
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-ironblood-strong",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -58,17 +58,17 @@ return {
 				number = 2
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -80,11 +80,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Extradimensional Horde",
+			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ROOOOOAR!",
 			typewriter = {
 				speed = 0.05,
@@ -103,8 +103,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_crystal_qingxun",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -121,9 +121,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "unknownV_crystal_qingxun",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -140,9 +140,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_crystal_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -159,9 +159,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "unknownV_crystal_hangmu",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -178,9 +178,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_crystal_zhanlie",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3

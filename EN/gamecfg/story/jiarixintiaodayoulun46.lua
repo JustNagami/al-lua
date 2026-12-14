@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Pleasure, Leisure, and Treasure\n\n<size=45>46 Duet of Guiding Stars</size>",
@@ -17,28 +17,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_180",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "On the balcony, I feel the gentle sea breeze caress my cheeks. Memories of the trip so far reverberate in my mind.",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,13 +46,13 @@ return {
 			}
 		},
 		{
-			side = 2,
+			say = "Phew...",
 			actorName = "{playername}",
 			bgName = "star_level_bg_180",
 			hidePaintObj = true,
+			side = 2,
 			nameColor = "#A9F548FF",
 			hideRecordIco = true,
-			say = "Phew...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -78,17 +78,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			withoutActorName = true,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
-			spineOrderIndex = 1,
+			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 402073,
 			nameColor = "#A9F548FF",
@@ -112,14 +112,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 402073,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Emden? Shouldn't you be busy managing the cruise?",
 			typewriter = {
@@ -168,14 +168,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 402073,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It's almost time to go back to port. Our vacation is almost over.",
 			typewriter = {
@@ -184,14 +184,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 402073,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I was just getting a little emotional...",
 			typewriter = {
@@ -200,11 +200,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 402073,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -219,14 +219,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 402073,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hey, how did you know I was here?",
 			typewriter = {
@@ -235,11 +235,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 402073,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -294,11 +294,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 402073,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -313,14 +313,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 402073,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Is this a survey, or what?",
 			typewriter = {
@@ -349,14 +349,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 402073,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Alright.",
 			typewriter = {
@@ -365,11 +365,11 @@ return {
 			}
 		},
 		{
-			withoutActorName = true,
-			side = 2,
-			bgName = "star_level_bg_180",
-			spine = true,
 			spineOrderIndex = 1,
+			side = 2,
+			spine = true,
+			withoutActorName = true,
+			bgName = "star_level_bg_180",
 			hideRecordIco = true,
 			actor = 402073,
 			nameColor = "#A9F548FF",
@@ -380,17 +380,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -398,14 +398,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 402073,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Umm, can I see what you're writing...?",
 			typewriter = {
@@ -434,11 +434,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 402073,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -453,11 +453,11 @@ return {
 			}
 		},
 		{
-			withoutActorName = true,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
-			spineOrderIndex = 1,
+			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 402073,
 			nameColor = "#A9F548FF",
@@ -509,14 +509,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 402073,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Wait, you don't mean...",
 			typewriter = {
@@ -525,11 +525,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 402073,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -564,14 +564,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 402073,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Are you planning another trip right after this one?",
 			typewriter = {
@@ -620,14 +620,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 402073,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Wh-what does that entail...?",
 			typewriter = {
@@ -636,11 +636,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 402073,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -675,11 +675,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_180",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 402073,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,

@@ -5,36 +5,36 @@ var_0_0.CELL_WIDTH = 89.5
 var_0_0.CELL_HEIGHT = 89
 var_0_0.REVEAL_ITEM_TIME = 0.35
 var_0_0.AUCTION_PHASE = {
+	WAIT_BID = 3,
+	COMMON_EVENT = 1,
 	WAIT_OVER = 5,
 	WAIT = 0,
 	PERSONAL_EVENT = 2,
-	WAIT_BID = 3,
-	COMMON_EVENT = 1,
 	ROUND_OVER = 4,
 	BID = 4
 }
 var_0_0.EVENT_TYPE_GROUP = {
-	PERSONAL = 1,
-	COMMON = 2
+	COMMON = 2,
+	PERSONAL = 1
 }
 var_0_0.EVENT_TYPE = {
-	ITEM_POSITION = 2,
+	RARITY_ITEMS_TOTAL_PRICE = 13,
 	RARITY_TOTAL_PRICE = 6,
-	RARITY_ITEMS_CELL_COUNT = 19,
+	RANDOM_ITEM_RARITY = 4,
 	REVEAL_ITEM = 5,
 	ITEM_CONTOUR_BY_SIZE = 1,
-	RANDOM_ITEM_RARITY = 4,
+	ITEM_POSITION = 2,
 	MAX_CELL_PRICE = 10,
-	NULL = 999,
+	RARITY_ITEM_COUNT = 3,
 	TOTAL_CELL_COUNT = 12,
 	CONTOUR_AVERAGE_PRICE = 18,
+	RARITY_ITEMS_CELL_COUNT = 19,
+	NULL = 999,
 	RARITY_ITEM_CONTOUR = 8,
-	AVERAGE_PRICE = 14,
-	RARITY_ITEMS_TOTAL_PRICE = 13,
 	ALL_ITEM_CONTOUR = 16,
 	MAX_RARITY = 11,
 	RARITY_ITEMS_POSITION = 17,
-	RARITY_ITEM_COUNT = 3,
+	AVERAGE_PRICE = 14,
 	MAX_PRICE_ITEM_PRICE = 9,
 	MAX_CELL_ITEM_CONTOUR = 7
 }
@@ -45,12 +45,12 @@ var_0_0.GUIDE_NPC_LIST = {
 		icon = var_0_0.TB_NPC_ID
 	},
 	{
-		icon = 102350,
-		icon_frame = 101
+		icon_frame = 101,
+		icon = 102350
 	},
 	{
-		icon = 108020,
-		icon_frame = 101
+		icon_frame = 101,
+		icon = 108020
 	}
 }
 var_0_0.GUIDE_ITEM_LIST = {
@@ -233,14 +233,14 @@ var_0_0.GUIDE_NPC_BID_VALUE = {
 	}
 }
 var_0_0.SOUND_EFFECT = {
-	COUNTDOWN = "ui_countdown",
-	COLLAPSE_POPUP = "ui_collapse_popup",
-	BID = "ui_bid",
 	EXPAND_POPUP = "ui_expand_popup",
-	REVEAL = "ui_reveal_search",
-	BID_KEYPAD = "ui_numeric_keypad",
+	COLLAPSE_POPUP = "ui_collapse_popup",
+	START_MATCHING = "ui_start_matching",
+	COUNTDOWN = "ui_countdown",
 	CANCEL_MATCHING = "ui_cancel_matching",
-	START_MATCHING = "ui_start_matching"
+	BID_KEYPAD = "ui_numeric_keypad",
+	BID = "ui_bid",
+	REVEAL = "ui_reveal_search"
 }
 
 return var_0_0

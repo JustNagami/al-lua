@@ -28,26 +28,26 @@ pg.base.dorm3d_graphic_setting = {}
 
 ;(function()
 	pg.base.dorm3d_graphic_setting[1] = {
-		settingName = "Enable GPGPU",
+		parentSetting = 0,
 		displayType = 1,
 		id = 1,
 		dispaySelectName = "",
-		parentSetting = 0,
+		settingName = "Enable GPGPU",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[2] = {
-		settingName = "High-Res Rendering",
+		parentSetting = 0,
 		displayType = 1,
 		id = 2,
 		dispaySelectName = "",
-		parentSetting = 0,
+		settingName = "High-Res Rendering",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[3] = {
-		settingName = "Draw Distance",
+		parentSetting = 0,
 		displayType = 2,
 		id = 3,
-		parentSetting = 0,
+		settingName = "Draw Distance",
 		isShow = 1,
 		dispaySelectName = {
 			"Automatic",
@@ -55,10 +55,10 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[4] = {
-		settingName = "Shader Precision",
+		parentSetting = 0,
 		displayType = 2,
 		id = 4,
-		parentSetting = 0,
+		settingName = "Shader Precision",
 		isShow = 1,
 		dispaySelectName = {
 			"Low",
@@ -67,10 +67,10 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[5] = {
-		settingName = "Hardware Anti-Aliasing",
+		parentSetting = 0,
 		displayType = 2,
 		id = 5,
-		parentSetting = 0,
+		settingName = "Hardware Anti-Aliasing",
 		isShow = 1,
 		dispaySelectName = {
 			"None",
@@ -80,10 +80,10 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[6] = {
-		settingName = "Max Resolution",
+		parentSetting = 0,
 		displayType = 2,
 		id = 6,
-		parentSetting = 0,
+		settingName = "Max Resolution",
 		isShow = 1,
 		dispaySelectName = {
 			"720P",
@@ -93,10 +93,10 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[7] = {
-		settingName = "Area Resolution",
+		parentSetting = 0,
 		displayType = 2,
 		id = 7,
-		parentSetting = 0,
+		settingName = "Area Resolution",
 		isShow = 0,
 		dispaySelectName = {
 			"Full",
@@ -112,10 +112,10 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[8] = {
-		settingName = "Minimum Area Resolution",
+		parentSetting = 0,
 		displayType = 2,
 		id = 8,
-		parentSetting = 0,
+		settingName = "Minimum Area Resolution",
 		isShow = 0,
 		dispaySelectName = {
 			"360P",
@@ -124,10 +124,10 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[9] = {
-		settingName = "Textures",
+		parentSetting = 0,
 		displayType = 2,
 		id = 9,
-		parentSetting = 0,
+		settingName = "Textures",
 		isShow = 0,
 		dispaySelectName = {
 			"Low",
@@ -137,10 +137,10 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[10] = {
-		settingName = "Shadows",
+		parentSetting = 0,
 		displayType = 2,
 		id = 10,
-		parentSetting = 0,
+		settingName = "Shadows",
 		isShow = 0,
 		dispaySelectName = {
 			"None",
@@ -149,42 +149,42 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[11] = {
-		settingName = "Real Time Shadows",
+		parentSetting = 0,
 		displayType = 1,
 		id = 11,
 		dispaySelectName = "",
-		parentSetting = 0,
+		settingName = "Real Time Shadows",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[12] = {
-		settingName = "Reflections",
+		parentSetting = 0,
 		displayType = 1,
 		id = 12,
 		dispaySelectName = "",
-		parentSetting = 0,
+		settingName = "Reflections",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[13] = {
-		settingName = "Dynamic Lighting",
+		parentSetting = 0,
 		displayType = 1,
 		id = 13,
 		dispaySelectName = "",
-		parentSetting = 0,
+		settingName = "Dynamic Lighting",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[14] = {
-		settingName = "Character Outlines",
+		parentSetting = 0,
 		displayType = 1,
 		id = 14,
 		dispaySelectName = "",
-		parentSetting = 0,
+		settingName = "Character Outlines",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[15] = {
-		settingName = "Postprocessing",
+		parentSetting = 0,
 		displayType = 2,
 		id = 15,
-		parentSetting = 0,
+		settingName = "Postprocessing",
 		isShow = 1,
 		dispaySelectName = {
 			"OFF",
@@ -193,35 +193,35 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[16] = {
-		settingName = "Anti-Aliasing",
+		parentSetting = 15,
 		displayType = 1,
 		id = 16,
 		dispaySelectName = "",
-		parentSetting = 15,
+		settingName = "Anti-Aliasing",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[17] = {
-		settingName = "HDR",
+		parentSetting = 15,
 		displayType = 1,
 		id = 17,
 		dispaySelectName = "",
-		parentSetting = 15,
+		settingName = "HDR",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[18] = {
-		settingName = "Depth of Field",
+		parentSetting = 15,
 		displayType = 1,
 		id = 18,
 		dispaySelectName = "",
-		parentSetting = 15,
+		settingName = "Depth of Field",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[19] = {
-		settingName = "Distortion",
+		parentSetting = 15,
 		displayType = 1,
 		id = 19,
 		dispaySelectName = "",
-		parentSetting = 15,
+		settingName = "Distortion",
 		isShow = 1
 	}
 end)()

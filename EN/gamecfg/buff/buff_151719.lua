@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151719,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 10,
-	id = 151719,
+	color = "blue",
 	icon = 151710,
 	last_effect = "",
 	effect_list = {
@@ -29,8 +29,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 100
+				number = 100,
+				attr = "dodgeRate"
 			}
 		},
 		{

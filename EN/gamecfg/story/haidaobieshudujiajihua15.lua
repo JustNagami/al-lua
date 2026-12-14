@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 202110,
 			side = 2,
-			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Oh nooo! Commander, look out!",
+			bgName = "star_level_bg_570",
 			bgm = "story-villaisland-light",
+			actor = 202110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Oh nooo! Commander, look out!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "While passing through a corridor, I collide with Edinburgh as she hurriedly turns a corner.",
@@ -56,12 +56,12 @@ return {
 			}
 		},
 		{
-			actor = 202110,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Owch... My head is spinning...",
 			typewriter = {
 				speed = 0.05,
@@ -79,8 +79,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -180,27 +180,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_572",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_572",
 			say = "Edinburgh and I push the cart to the gazebo. All the participants are already here.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -237,10 +237,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Alright, then you and Edinburgh should take a seat over there, please.",
 			typewriter = {
 				speed = 0.05,
@@ -264,10 +264,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't be shy. There's no guest limit or any such thing, and we're by no means as crowded as a beehive.",
 			typewriter = {
 				speed = 0.05,
@@ -278,10 +278,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm certain you, as a Royal Maid, have received formal education in poetry, and we would love to have you in attendance.",
 			typewriter = {
 				speed = 0.05,
@@ -383,10 +383,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "In that case, why don't I compose one half of the poem whilst another person takes the other half?",
 			typewriter = {
 				speed = 0.05,
@@ -423,10 +423,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "An excellent idea! That was the issue I was most concerned about, in fact.",
 			typewriter = {
 				speed = 0.05,
@@ -437,10 +437,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I have a few bookmarks we could use as substitutes for straws. Whoever pulls the red one will compose the poem's second half.",
 			typewriter = {
 				speed = 0.05,
@@ -448,29 +448,29 @@ return {
 			}
 		},
 		{
-			actor = 899030,
-			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 899030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The bookmark that I drew... It is golden.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -543,22 +543,22 @@ return {
 			}
 		},
 		{
-			actor = 202110,
-			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "C-Commander! I-I-I don't know what to do! I drew the red bookmark!",
 			fontsize = 24,
+			actor = 202110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "C-Commander! I-I-I don't know what to do! I drew the red bookmark!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -580,10 +580,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then Edinburgh will be the one to write the second half. Please start preparing now.",
 			typewriter = {
 				speed = 0.05,
@@ -685,10 +685,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Okay, Edinburgh, I've finished my part. Please continue from here.",
 			typewriter = {
 				speed = 0.05,
@@ -696,29 +696,29 @@ return {
 			}
 		},
 		{
-			actor = 401460,
-			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 401460,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -742,10 +742,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...I applaud your uncompromising effort to complete Hai Tien's sonnet. You've done well, Edinburgh.",
 			typewriter = {
 				speed = 0.05,
@@ -756,10 +756,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Royal Islands poetry is... just as brimming with character as I've heard!",
 			typewriter = {
 				speed = 0.05,
@@ -793,8 +793,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_572",
 			hidePaintObj = true,
 			say = "After the poetry salon, feeling ashamed, Edinburgh immersed herself in studying the essence of sonnets under Belfast's guidance.",

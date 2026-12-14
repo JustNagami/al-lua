@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "Kingdom of Naples - Capital",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_506",
+			bgm = "story-shenguang-holy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A group of shipgirls carried out their final combat simulations at a massive sand table.",
-			bgm = "story-shenguang-holy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -108,11 +108,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Added to the thirty percent of subordinate nodes that we've seized in four countries, we should be able to minimize the threat posed by the Lattice of God's Light.",
@@ -240,11 +240,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Otherwise, destroy them.",
@@ -283,11 +283,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "I will lead the Kingdom of the Two Sicilies on a frontal attack. Once the Ecclesia's army is focused on the southern line, attack from the north and east simultaneously.",
@@ -312,11 +312,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "The Lattice may be weakened, but we mustn't underestimate God Himself.",
@@ -356,11 +356,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "All forces must stick strictly to the plan. Do not ransack facilities without a pressing reason.",
@@ -400,11 +400,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "We'll just have to overcome it with raw force. The instant the Banner is deployed, our chance of victory skyrockets.",
@@ -429,11 +429,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "We have less than half a day left. Everyone, prepare yourselves.",

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "airRaidAlarm",
 			sequence = {
@@ -23,28 +23,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_xiangting_2",
+			bgm = "story-worldα-brokenlight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Helena and I push on through the Long Island Defense Line as shots fly all around us.",
-			bgm = "story-worldα-brokenlight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "Although the mist obfuscates all detail, it does indicate when something is there, so I can intuitively see which places are safe and which aren't.",
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "This allows us to advance without a hitch.",
@@ -74,9 +74,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_583",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Helena and I proceed into an underground passage.",
 			typewriter = {
@@ -88,17 +88,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "Like before, whenever we run into a fork in the road, I can tell which path leads to the command center and which doesn't, and I can also tell which doors we can open and which we can't.",
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "Our progress is as smooth as can be, owing to this blessing in disguise.",
@@ -128,9 +128,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_494",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We finally enter the bunker and stop at the entrance to the command center.",
 			typewriter = {
@@ -148,17 +148,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -166,8 +166,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_494",
 			hidePaintObj = true,
 			say = "With a deep breath, I slowly push open the door.",
@@ -177,30 +177,30 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Huh?",
 			bgm = "story-worldα-grief",
+			actor = 900332,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Huh?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "There's strangely no mist in the spacious hall. Everything is as clear as day.",
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Dr. Anzeel stands in front of a giant command console. She turns to us with a look of surprise.",
@@ -360,8 +360,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Anzeel is extremely sharp this time around.",
@@ -371,8 +371,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "She grasped the situation in just a few seconds, and even got to the question at the heart of this whole thing.",
@@ -420,8 +420,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			dir = 1,
@@ -471,8 +471,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "I briefly explain to her what's happened in the Sky Realm of Amahara since we entered it.",
@@ -482,8 +482,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "I omit many things, but she clearly understands the picture I'm painting for her.",
@@ -558,13 +558,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "System Announcer",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "Warning! Warning! Outer defense line is under attack. Communication lost with outposts 37, 38, and 39.",
 			soundeffect = "event:/ui/didi",
+			say = "Warning! Warning! Outer defense line is under attack. Communication lost with outposts 37, 38, and 39.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -766,8 +766,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "Anzeel suddenly falls quiet, blinks, and seems to ponder something.",
@@ -920,13 +920,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "System Announcer",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "Warning! Warning! Enemy has breached the Central Defense Line. Communication lost with outposts 147, 148, and 149.",
 			soundeffect = "event:/ui/didi",
+			say = "Warning! Warning! Enemy has breached the Central Defense Line. Communication lost with outposts 147, 148, and 149.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

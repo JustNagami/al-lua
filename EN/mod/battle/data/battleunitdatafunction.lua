@@ -769,24 +769,24 @@ function var_0_33.GeneratePlayerSubmarinPhase(arg_48_0, arg_48_1, arg_48_2, arg_
 			switchParam = var_48_0
 		},
 		{
-			switchParam = 0,
+			switchType = 5,
 			dive = "STATE_RAID",
 			switchTo = 2,
 			index = 1,
-			switchType = 5
+			switchParam = 0
 		},
 		{
-			index = 2,
 			switchType = 1,
-			switchTo = 3,
 			dive = "STATE_FLOAT",
+			switchTo = 3,
+			index = 2,
 			switchParam = arg_48_4
 		},
 		{
-			index = 3,
 			switchType = 4,
-			switchTo = 4,
 			dive = "STATE_RETREAT",
+			switchTo = 4,
+			index = 3,
 			switchParam = arg_48_1
 		},
 		{

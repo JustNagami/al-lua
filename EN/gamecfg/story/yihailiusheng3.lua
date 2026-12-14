@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-starsea-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,18 +28,18 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I know there are many questions on your mind after seeing Antiochus' plans and the sacrifices they've made.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -50,10 +50,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "But the Ashes' answer stayed the same. From beginning to end.",
 			typewriter = {
 				speed = 0.05,
@@ -90,10 +90,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "It's true. We took our swing, and we missed.",
 			typewriter = {
 				speed = 0.05,
@@ -101,28 +101,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_camelot_4",
+			bgm = "battle-ash-strong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Somewhere, in an unknown location...",
-			bgm = "battle-ash-strong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -136,12 +136,12 @@ return {
 			}
 		},
 		{
-			actor = 9702010,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9702010,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "There... I'm in. Enterprise, I'm picking up a signal from what I believe is Zero! She must be here!",
 			typewriter = {
 				speed = 0.05,
@@ -153,13 +153,13 @@ return {
 			}
 		},
 		{
-			actor = 900072,
 			nameColor = "#FFC960",
-			bgName = "bg_camelot_4",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Enterprise META",
 			side = 2,
+			bgName = "bg_camelot_4",
+			dir = 1,
+			actor = 900072,
+			actorName = "Enterprise META",
+			hidePaintObj = true,
 			say = "...All that's left is to pull the plug on the mainframe.",
 			typewriter = {
 				speed = 0.05,
@@ -174,10 +174,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702020,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "It won't be that easy. We've got several Arbiter vessels heading toward us.",
 			typewriter = {
 				speed = 0.05,
@@ -192,10 +192,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702020,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "They'll be here in... three seconds!",
 			dialogShake = {
 				speed = 0.08,
@@ -212,13 +212,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
+			actorName = "Takao META",
 			side = 2,
 			bgName = "bg_camelot_4",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
 			actor = 900192,
-			actorName = "Takao META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Maintain formation! All ships, draw your weapons!",
 			flashN = {
@@ -270,12 +270,12 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900287,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "We know about your little ambush attempt. The jig is up.",
 			typewriter = {
 				speed = 0.05,
@@ -287,12 +287,12 @@ return {
 			}
 		},
 		{
-			actor = 900286,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900286,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Even had it succeeded, the outcome of this battle would still be the same.",
 			typewriter = {
 				speed = 0.05,
@@ -304,12 +304,12 @@ return {
 			}
 		},
 		{
-			actor = 900285,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900285,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Now that your plan has failed, it's time to duke it out.",
 			typewriter = {
 				speed = 0.05,
@@ -321,12 +321,12 @@ return {
 			}
 		},
 		{
-			actor = 900327,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900327,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I can't believe this was one of Antiochus' bloody experiments! Enterprise, Takao, we'll take care of the vessels!",
 			typewriter = {
 				speed = 0.05,
@@ -341,10 +341,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Go after Zero! Hurry, Helena's hacking can't slow them down forever!",
 			typewriter = {
 				speed = 0.05,
@@ -359,10 +359,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "More vessels approaching! Fusou, they're after you!",
 			dialogShake = {
 				speed = 0.08,
@@ -437,14 +437,14 @@ return {
 			}
 		},
 		{
-			actor = 900191,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
-			say = "Presumptuous insects. Your combined power amounts to nothing before us.",
 			soundeffect = "event:/battle/boom2",
+			actor = 900191,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
+			say = "Presumptuous insects. Your combined power amounts to nothing before us.",
 			flashN = {
 				color = {
 					1,
@@ -497,10 +497,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "The Empress is here too, huh... That's how we know we're in the right place!",
 			typewriter = {
 				speed = 0.05,
@@ -512,12 +512,12 @@ return {
 			}
 		},
 		{
-			actor = 900191,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900191,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Yes, and your overconfidence has led you to your doom. It seems you haven't learned from the past.",
 			typewriter = {
 				speed = 0.05,
@@ -529,12 +529,12 @@ return {
 			}
 		},
 		{
-			actor = 900191,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900191,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "I'll let you in on a secret. The Devil and Hierophant have taken control of your warp devices.",
 			typewriter = {
 				speed = 0.05,
@@ -546,12 +546,12 @@ return {
 			}
 		},
 		{
-			actor = 900191,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900191,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Hanged Man and Death are converging upon you as we speak. Lovers, Moon, and Chariot will be here in five minutes. You fought so hard, only to be herded up like lambs to the slaughter. I pity you fools.",
 			typewriter = {
 				speed = 0.05,
@@ -563,13 +563,13 @@ return {
 			}
 		},
 		{
-			actor = 900072,
 			nameColor = "#FFC960",
-			bgName = "bg_camelot_4",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Enterprise META",
 			side = 2,
+			bgName = "bg_camelot_4",
+			dir = 1,
+			actor = 900072,
+			actorName = "Enterprise META",
+			hidePaintObj = true,
 			say = "So many Arbiters vessels... It'll be tough, but we can do it. Zero's brought the whole party to defend her mainframe.",
 			typewriter = {
 				speed = 0.05,
@@ -581,12 +581,12 @@ return {
 			}
 		},
 		{
-			actor = 900191,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900191,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "It's funny you should say her name. Zero was never here to begin with.",
 			typewriter = {
 				speed = 0.05,
@@ -598,13 +598,13 @@ return {
 			}
 		},
 		{
-			actor = 900072,
 			nameColor = "#FFC960",
-			bgName = "bg_camelot_4",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Enterprise META",
 			side = 2,
+			bgName = "bg_camelot_4",
+			dir = 1,
+			actor = 900072,
+			actorName = "Enterprise META",
+			hidePaintObj = true,
 			say = "...What?",
 			typewriter = {
 				speed = 0.05,
@@ -619,10 +619,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "...Oh no. Memphis, carry out our evacuation plan!",
 			typewriter = {
 				speed = 0.05,
@@ -633,10 +633,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Enterprise, we need to break through this point to get out!",
 			typewriter = {
 				speed = 0.05,
@@ -673,10 +673,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I know, but–",
 			typewriter = {
 				speed = 0.05,
@@ -687,10 +687,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Huh? What's this abnormal reading on my SG?!",
 			typewriter = {
 				speed = 0.05,
@@ -701,10 +701,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Wait, is that...?",
 			typewriter = {
 				speed = 0.05,
@@ -712,12 +712,12 @@ return {
 			}
 		},
 		{
-			actor = 900191,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900191,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "The only zero here is your probability of victory.",
 			typewriter = {
 				speed = 0.05,
@@ -729,13 +729,13 @@ return {
 			}
 		},
 		{
-			actor = 900325,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actorScale = 1.5,
+			actor = 900325,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "41 75 74 68 65 6E 74 69 63 61 74 69 6E 67 2E",
 			typewriter = {
 				speed = 0.05,
@@ -749,12 +749,12 @@ return {
 			}
 		},
 		{
-			actor = 9702010,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9702010,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Huh?",
 			typewriter = {
 				speed = 0.05,
@@ -768,13 +768,13 @@ return {
 			}
 		},
 		{
-			actor = 900325,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actorScale = 1.5,
+			actor = 900325,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "43 6F 6E 66 69 72 6D 2E",
 			typewriter = {
 				speed = 0.05,
@@ -782,13 +782,13 @@ return {
 			}
 		},
 		{
-			actor = 900325,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actorScale = 1.5,
+			actor = 900325,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "53 74 61 72 74 75 70 62 61 63 6B 75 70 70 72 6F 74 6F 63 6F 6C 2E",
 			typewriter = {
 				speed = 0.01,
@@ -800,13 +800,13 @@ return {
 			}
 		},
 		{
-			actor = 900325,
 			side = 2,
 			bgName = "bg_camelot_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actorScale = 1.5,
+			actor = 900325,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "45 78 65 63 75 74 65 74 72 61 6E 73 70 6F 72 74 70 72 6F 74 6F 63 6F 6C 2E",
 			typewriter = {
 				speed = 0.01,
@@ -820,8 +820,8 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_1104",
 			dir = 1,
+			bgName = "star_level_bg_1104",
 			bgm = "bgm-waterwave",
 			actor = 9702010,
 			nameColor = "#FFC960",
@@ -832,17 +832,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -859,10 +859,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_1104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "...You, SG?",
 			typewriter = {
 				speed = 0.05,

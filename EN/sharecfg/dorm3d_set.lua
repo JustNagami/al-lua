@@ -48,8 +48,8 @@ pg.base.dorm3d_set = {}
 		key_value_int = 15
 	}
 	pg.base.dorm3d_set.stage = {
-		key_value_int = 0,
 		key = "stage",
+		key_value_int = 0,
 		key_value_varchar = {
 			1,
 			2,
@@ -102,8 +102,8 @@ pg.base.dorm3d_set = {}
 		key_value_int = 2
 	}
 	pg.base.dorm3d_set.drom3d_illumination_color = {
-		key_value_int = 0,
 		key = "drom3d_illumination_color",
+		key_value_int = 0,
 		key_value_varchar = {
 			"AA5249",
 			"E4CD7B",
@@ -184,16 +184,16 @@ pg.base.dorm3d_set = {}
 		key_value_int = 5400
 	}
 	pg.base.dorm3d_set.drom3d_shop_product_panel_max = {
-		key_value_int = 0,
 		key = "drom3d_shop_product_panel_max",
+		key_value_int = 0,
 		key_value_varchar = {
 			270104,
 			270105
 		}
 	}
 	pg.base.dorm3d_set.drom3d_shop_product_panel_medium = {
-		key_value_int = 0,
 		key = "drom3d_shop_product_panel_medium",
+		key_value_int = 0,
 		key_value_varchar = {
 			270201,
 			270202,
@@ -201,8 +201,8 @@ pg.base.dorm3d_set = {}
 		}
 	}
 	pg.base.dorm3d_set.drom3d_shop_product_panel_min1 = {
-		key_value_int = 0,
 		key = "drom3d_shop_product_panel_min1",
+		key_value_int = 0,
 		key_value_varchar = {
 			270201,
 			270202,
@@ -210,8 +210,8 @@ pg.base.dorm3d_set = {}
 		}
 	}
 	pg.base.dorm3d_set.drom3d_shop_product_panel_min2 = {
-		key_value_int = 0,
 		key = "drom3d_shop_product_panel_min2",
+		key_value_int = 0,
 		key_value_varchar = {
 			270201,
 			270202,
@@ -219,8 +219,8 @@ pg.base.dorm3d_set = {}
 		}
 	}
 	pg.base.dorm3d_set.drom3d_shop_product_panel_min3 = {
-		key_value_int = 0,
 		key = "drom3d_shop_product_panel_min3",
+		key_value_int = 0,
 		key_value_varchar = {
 			260101,
 			260201

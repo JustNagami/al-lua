@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_558",
+			bgm = "battle-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Thanks to the Black Sun device, defending Reims was an easy feat.",
-			bgm = "battle-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "It also made for a good opportunity to examine the netherworld up close.",
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "Thanks to Clemenceau installing a laboratory module on the Tribunal's Hand, we were able to collect samples of it as well.",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "As for analysis... We may not have brought any researchers with us, but...",
@@ -67,9 +67,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_558",
 			factiontag = "Compiling Field",
 			dir = 1,
+			bgName = "star_level_bg_558",
 			paintingNoise = true,
 			actor = 9702020,
 			nameColor = "#C3ABFF",
@@ -80,17 +80,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -307,28 +307,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_557",
+			bgm = "theme-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Two days later, Elbe arrived with reinforcements as planned. We handed off the purified defensive line to her.",
-			bgm = "theme-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -336,8 +336,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "After that, we continued our journey to Brandenburg.",
@@ -347,9 +347,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "storymap_lianhediguo",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Reims–",
 			typewriter = {
@@ -357,17 +357,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -381,10 +381,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "Köln–",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "Köln–",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -398,10 +398,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "Mainz–",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "Mainz–",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -416,10 +416,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "Magdeburg–",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "Magdeburg–",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -435,10 +435,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "Brandenburg–",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "Brandenburg–",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -455,28 +455,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
+			bgm = "battle-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When we reach Mainz, we're welcomed lavishly.",
-			bgm = "battle-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -484,11 +484,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "I've heard whisperings of your names, but at long last, we meet. Welcome to the Empire.",
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "Though she resembles the Köln I know, her dress and demeanor are totally unlike our Köln's.",
@@ -606,11 +606,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "I'd be happy to. This is hardly the place to talk – let's return to the cathedral.",
@@ -620,11 +620,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "You said I wasn't surprised, but there is one thing that threw me off.",
@@ -634,11 +634,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "When I learned your names, I believed that Mainz was the Transcender that I summoned.",
@@ -704,11 +704,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "They're shipgirls, so that's only natural.",
@@ -748,11 +748,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "I've prepared for the ritual within the cathedral.",
@@ -762,11 +762,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "According to the Hagiobull, there exists a way to bypass the line of elector succession: the Elector Certification Ritual.",
@@ -776,11 +776,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Any shipgirl certified by the ritual can become an elector, even if seven already exist.",
@@ -790,11 +790,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Of course, the prerequisite for this is identical to the Ritual of Descent – it requires the Transcender's help.",

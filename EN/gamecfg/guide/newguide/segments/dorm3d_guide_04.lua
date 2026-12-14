@@ -6,15 +6,15 @@ return {
 			style = {
 				text = "Tap here to change the area.",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = -439,
+				dir = 1,
 				posX = 416,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone"
 			}
 		},
 		{
@@ -23,22 +23,22 @@ return {
 			style = {
 				text = "Tap the Dining Area to invite Sirius over.",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = -285,
+				dir = 1,
 				posX = 307,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone/List/Table",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone/List/Table"
 					}
 				}
 			},
 			ui = {
+				pathIndex = 1,
 				lineMode = 2,
-				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone/List",
-				pathIndex = 1
+				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone/List"
 			}
 		}
 	}

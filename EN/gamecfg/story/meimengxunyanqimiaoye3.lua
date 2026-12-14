@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_665",
-			say = "As soon as I step into the tent, a wave of heat washes over me.",
 			bgm = "story-magicalnight-pv",
+			say = "As soon as I step into the tent, a wave of heat washes over me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -41,11 +41,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "Massive iron rings engulfed in flames stand in the center, distorting the air around them.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -55,11 +55,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "A girl stands beside those rings–",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -84,8 +84,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "With a leap, she gracefully slips through the flaming rings, flips twice in midair, and lands perfectly on her feet.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -108,11 +108,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "She turns to the doorway where I'm standing, as if she knew I'd be here all along.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -137,8 +137,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "With a big smile, the girl runs over and takes me by the hand.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -162,10 +162,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "Ordinary Office Worker",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 801061,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It sure was.",
 			typewriter = {
 				speed = 0.05,
@@ -190,11 +190,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "She points at a group of owls standing neatly in line. Their round eyes all turn toward us at once.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -204,11 +204,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "Noticing that we're looking back at them, they all tilt their heads slightly in greeting.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -247,8 +247,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She whistles, prompting the owls to begin a performance involving aerial spins, somersaults, flying in formation, and more.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -259,10 +259,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "Ordinary Office Worker",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 801061,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Bravo.",
 			typewriter = {
 				speed = 0.05,
@@ -301,11 +301,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "She leans in closer and looks up at me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -329,11 +329,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "The growling of her stomach interrupts her.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -343,11 +343,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "She blushes and smiles awkwardly as she puts a hand on it.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -371,11 +371,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "Her eyes are drawn to my hands.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -385,11 +385,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "I just so happen to be holding a bag with a warm lunch inside.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -400,11 +400,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "Ordinary Office Worker",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 801061,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Wow. Did I learn magic tricks along the way, too?",
 			typewriter = {
 				speed = 0.05,
@@ -415,11 +415,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "Before I can try to comprehend what has happened, she excitedly closes in on me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -444,8 +444,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She accepts the bag and reaches in for the lunchbox.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -457,8 +457,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "After she quickly pulls it open, her eyes light up.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -496,10 +496,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "Ordinary Office Worker",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 801061,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Remembered...? Have we met before?",
 			typewriter = {
 				speed = 0.05,
@@ -525,8 +525,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She replies while stuffing her face with food.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -536,11 +536,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "The lunchbox is emptied in no time. Satisfied, the girl pats her belly adorably and smiles at me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -565,11 +565,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "Ordinary Office Worker",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 801061,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "No problem. You said we've met before, though – remind me where?",
 			typewriter = {
 				speed = 0.05,
@@ -594,11 +594,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "She stands up, comes closer, and pokes my cheek.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -676,11 +676,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "With a mischievous wink, she pats me lightly on the shoulder.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -732,8 +732,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Though she said those words so naturally, something about them caused ripples deep inside my heart.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

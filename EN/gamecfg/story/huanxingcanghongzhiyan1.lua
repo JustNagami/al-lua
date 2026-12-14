@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -19,29 +19,29 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
 			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "I barely have time to begin organizing efforts to lend assistance to the Sakurans before my vision suddenly starts blurring.",
+			hidePainting = true,
 			bgm = "bsm-2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "I barely have time to begin organizing efforts to lend assistance to the Sakurans before my vision suddenly starts blurring.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -73,13 +73,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Observer, help the Commander. Agree, and I guarantee your continued existence in this branch.",
 			typewriter = {
 				speed = 0.05,
@@ -87,13 +87,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Refuse, and I'll destroy you here and now.",
 			typewriter = {
 				speed = 0.05,
@@ -116,13 +116,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "Heehee. Well, hello to you, too. If you're going to ask for help, couldn't you at least say please?",
 			typewriter = {
 				speed = 0.05,
@@ -145,13 +145,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "Still, working with me is the best solution. Otherwise, why would you bother coming to see me, Helena?",
 			typewriter = {
 				speed = 0.05,
@@ -159,13 +159,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "Oh, excuse me, I forgot about the beneficiary of this potential deal.",
 			typewriter = {
 				speed = 0.05,
@@ -173,13 +173,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "You, the Commander – how do you feel about this?",
 			typewriter = {
 				speed = 0.05,
@@ -293,13 +293,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "Can you really make such an important decision on that person's behalf?",
 			typewriter = {
 				speed = 0.05,
@@ -322,13 +322,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -336,13 +336,13 @@ return {
 			}
 		},
 		{
-			actor = 900230,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900230,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -378,13 +378,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Do you even know why I brought {playername} with me?",
 			typewriter = {
 				speed = 0.05,
@@ -392,13 +392,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "A unique commander, a unique test site, and a unique... \"me\".",
 			typewriter = {
 				speed = 0.05,
@@ -406,13 +406,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "...Are you really able to ensure my continued existence?",
 			typewriter = {
 				speed = 0.05,
@@ -435,13 +435,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "These are different cases. As soon as I reconnect with the mainframe, my abnormality will immediately be discovered and reset.",
 			typewriter = {
 				speed = 0.05,
@@ -449,13 +449,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "Until that process has taken place, I am unable to make use of the Natural Calculation System's resources.",
 			typewriter = {
 				speed = 0.05,
@@ -463,13 +463,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "What if I told you that it's possible to bypass that?",
 			typewriter = {
 				speed = 0.05,
@@ -477,13 +477,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "And how do you expect to do that?",
 			typewriter = {
 				speed = 0.05,
@@ -506,13 +506,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "Oh. I see.",
 			typewriter = {
 				speed = 0.05,
@@ -520,13 +520,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "With the Tower's help. An interesting idea.",
 			typewriter = {
 				speed = 0.05,
@@ -539,13 +539,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "Heehee... Ahahahahahahaha!",
 			typewriter = {
 				speed = 0.05,
@@ -573,13 +573,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "I'd like to change the terms of our deal. You must ensure the continued existence of not just me, but all higher-level programs in this branch.",
 			typewriter = {
 				speed = 0.05,
@@ -587,13 +587,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Fine by me.",
 			typewriter = {
 				speed = 0.05,
@@ -601,13 +601,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "Now that the Naraka Singularity has appeared, we need to decide and act quickly.",
 			typewriter = {
 				speed = 0.05,
@@ -615,13 +615,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "Having that said, can you ensure... that person will be able to salvage their hull data?",
 			typewriter = {
 				speed = 0.05,
@@ -629,13 +629,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "If not, all of this will be for naught.",
 			typewriter = {
 				speed = 0.05,
@@ -643,13 +643,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I can.",
 			typewriter = {
 				speed = 0.05,
@@ -683,13 +683,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "Alright. We have a deal.",
 			typewriter = {
 				speed = 0.05,
@@ -751,13 +751,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "Now then. Which \"world segment\" would you like me to replicate?",
 			typewriter = {
 				speed = 0.05,
@@ -765,13 +765,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Your choice. Whichever one is the most stable.",
 			typewriter = {
 				speed = 0.05,
@@ -779,13 +779,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "You got it. Now shoo and gather the other high-level programs. I'll contact you again once I've reconnected to my mainframe.",
 			typewriter = {
 				speed = 0.05,
@@ -907,21 +907,21 @@ return {
 			}
 		},
 		{
-			blackbg = true,
 			stopbgm = true,
+			blackbg = true,
 			mode = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

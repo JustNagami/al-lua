@@ -6,10 +6,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				skill_id = 150760,
 				target = "TargetSelf",
+				minWeaponNumber = 1,
 				check_weapon = true,
+				skill_id = 150760,
 				index = {
 					3
 				},
@@ -24,9 +24,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 150761,
 				time = 10,
-				target = "TargetSelf",
-				skill_id = 150761
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -43,12 +43,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 150760,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150760,
+	color = "red",
 	icon = 150760,
 	last_effect = ""
 }

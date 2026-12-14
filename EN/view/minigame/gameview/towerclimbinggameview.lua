@@ -152,9 +152,9 @@ function var_0_0.PackData(arg_18_0)
 	local var_18_6 = var_0_0.GetAwardScores()
 
 	return {
-		shipId = 107031,
 		npcName = "TowerClimbingManjuu",
 		life = 3,
+		shipId = 107031,
 		screenWidth = var_18_0,
 		screenHeight = var_18_1,
 		higestscore = var_18_3,

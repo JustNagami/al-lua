@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_1104",
+			bgm = "story-ironblood-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That which I'd seen destroy the world before was halted by a gentler force, which weakened it more with every passing second.",
-			bgm = "story-ironblood-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "Silence took over the battlefield, engulfing all.",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "Ages seemed to pass in this moment.",
@@ -58,27 +58,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_yuhui_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_yuhui_2",
 			say = "When the light disappeared, so too did the Star Beast.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -201,10 +201,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_yuhui_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CFFC0",
 			actor = 403030,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "The future you dreamed of is reality now. Our job here is done.",
 			typewriter = {
 				speed = 0.05,
@@ -256,10 +256,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_yuhui_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CFFC0",
 			actor = 403030,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "You might just be able to find us... Or you might even realize that we've been with you all along.",
 			typewriter = {
 				speed = 0.05,
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_2",
 			hidePaintObj = true,
 			say = "A sea breeze blows through, and Prinz Eugen and Blücher begin to fade.",
@@ -337,10 +337,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_yuhui_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CFFC0",
 			actor = 403030,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "It's time for us to go... Thank you all for taking such good care of our sister. Keep her safe for us.",
 			typewriter = {
 				speed = 0.05,
@@ -351,10 +351,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yuhui_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No worries there, Eugen. We will win this war.",
 			typewriter = {
 				speed = 0.05,
@@ -377,28 +377,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_2",
+			soundeffect = "event:/ui/xipai",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "SHUFFLE...",
-			soundeffect = "event:/ui/xipai",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -406,8 +406,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_2",
 			hidePaintObj = true,
 			say = "There's the sound of shuffling cards again. But it's softer and slower, as if giving me time to prepare before I'm taken away.",
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_2",
 			hidePaintObj = true,
 			say = "It's time to say goodbye.",
@@ -470,10 +470,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yuhui_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander... Thank you.",
 			typewriter = {
 				speed = 0.05,
@@ -484,10 +484,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You're not leaving too, are you?!",
 			typewriter = {
 				speed = 0.05,
@@ -511,10 +511,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Will we ever see you again?",
 			typewriter = {
 				speed = 0.05,
@@ -538,10 +538,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yuhui_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You will forever be the Commander of the Iron Blood Resistance. Take care of yourself.",
 			typewriter = {
 				speed = 0.05,
@@ -551,8 +551,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_499",
 			dir = 1,
+			bgName = "star_level_bg_499",
 			bgm = "bgm-waterwave",
 			actor = 403030,
 			nameColor = "#5CFFC0",
@@ -563,17 +563,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -584,10 +584,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CFFC0",
 			actor = 403030,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "Long time no see... Or perhaps should I say, \"I'll see you soon.\"",
 			typewriter = {
 				speed = 0.05,
@@ -598,9 +598,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(What?!)",
 			typewriter = {
 				speed = 0.05,

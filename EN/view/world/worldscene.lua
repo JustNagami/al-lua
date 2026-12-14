@@ -3,17 +3,17 @@ local var_0_0 = class("WorldScene", import("..base.BaseUI"))
 var_0_0.SceneOp = "WorldScene.SceneOp"
 var_0_0.Listeners = {
 	onAchievementAchieved = "OnAchievementAchieved",
-	onUpdateEventTips = "OnUpdateEventTips",
-	onSelectFleet = "OnSelectFleet",
 	onUpdateSubmarineSupport = "OnUpdateSubmarineSupport",
-	onClearMoveQueue = "ClearMoveQueue",
+	onSelectFleet = "OnSelectFleet",
+	onUpdateEventTips = "OnUpdateEventTips",
+	onFleetSelected = "OnFleetSelected",
 	onModelSelectMap = "OnModelSelectMap",
-	onUpdateDaily = "OnUpdateDaily",
+	onClearMoveQueue = "ClearMoveQueue",
 	onUpdateProgress = "OnUpdateProgress",
 	onUpdateScale = "OnUpdateScale",
-	onUpdateRound = "OnUpdateRound",
+	onUpdateDaily = "OnUpdateDaily",
 	onDisposeMap = "OnDisposeMap",
-	onFleetSelected = "OnFleetSelected"
+	onUpdateRound = "OnUpdateRound"
 }
 var_0_0.optionsPath = {
 	"top/adapt/top_chapter/option",

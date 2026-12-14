@@ -7,30 +7,30 @@ return {
 	},
 	scripts = {
 		{
-			actor = 301820,
-			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Milord, I come with a report on the eastern enclosure.",
 			bgm = "story-ninjacity",
+			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Milord, I come with a report on the eastern enclosure.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -41,10 +41,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Though it occupies less real estate, repairing it is by no means easier than it was for the last two zones.",
 			typewriter = {
 				speed = 0.05,
@@ -55,10 +55,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The damaged weapons in the barracks and armory alone were enough to give Suzutsuki a headache.",
 			typewriter = {
 				speed = 0.05,
@@ -69,10 +69,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But rest assured! The weapons have been tempered and polished to perfection. They've been restored to their former glory.",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There are developments in Harutsuki's reconstruction, as well. We have assembled the necessary materials for the barrier and can now focus on the actual repairs.",
 			typewriter = {
 				speed = 0.05,
@@ -110,10 +110,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Lady Laffey and her Legion of Bunnies have done a spectacular job of making up for our manpower shortage.",
 			typewriter = {
 				speed = 0.05,
@@ -137,10 +137,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Milord, I await further orders!",
 			typewriter = {
 				speed = 0.05,
@@ -161,10 +161,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The time has come. Now's our chance to repair the inner citadel in one fell swoop.",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Enemy ninjas will be desperate to turn the tide. Stay vigilant.",
 			typewriter = {
 				speed = 0.05,
@@ -201,13 +201,13 @@ return {
 			}
 		},
 		{
-			actor = 301820,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 301820,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Under your capable command, we are fully prepared and united.",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Perfect. Get to it right away.",
 			typewriter = {
 				speed = 0.05,

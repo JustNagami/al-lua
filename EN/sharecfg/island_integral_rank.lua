@@ -1,54 +1,54 @@
 pg = pg or {}
 pg.island_integral_rank = {
 	{
-		integral3 = 10,
+		integral4 = 0,
 		integral1 = 30,
-		lower_limit = 0,
+		icon = "rank1",
 		integral2 = 25,
 		id = 1,
-		icon = "rank1",
+		integral3 = 10,
 		upper_limit = 1199,
-		integral4 = 0
+		lower_limit = 0
 	},
 	{
-		integral3 = 5,
+		integral4 = 0,
 		integral1 = 30,
-		lower_limit = 1200,
+		icon = "rank2",
 		integral2 = 20,
 		id = 2,
-		icon = "rank2",
+		integral3 = 5,
 		upper_limit = 1399,
-		integral4 = 0
+		lower_limit = 1200
 	},
 	{
-		integral3 = 5,
+		integral4 = -20,
 		integral1 = 30,
-		lower_limit = 1400,
+		icon = "rank3",
 		integral2 = 20,
 		id = 3,
-		icon = "rank3",
+		integral3 = 5,
 		upper_limit = 1599,
-		integral4 = -20
+		lower_limit = 1400
 	},
 	{
-		integral3 = 0,
+		integral4 = -30,
 		integral1 = 30,
-		lower_limit = 1600,
+		icon = "rank4",
 		integral2 = 15,
 		id = 4,
-		icon = "rank4",
+		integral3 = 0,
 		upper_limit = 1999,
-		integral4 = -30
+		lower_limit = 1600
 	},
 	{
-		integral3 = 0,
+		integral4 = -30,
 		integral1 = 30,
-		lower_limit = 2000,
+		icon = "rank5",
 		integral2 = 15,
 		id = 5,
-		icon = "rank5",
+		integral3 = 0,
 		upper_limit = 2000,
-		integral4 = -30
+		lower_limit = 2000
 	},
 	all = {
 		1,

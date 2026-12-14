@@ -1,12 +1,12 @@
 return {
-	time = 3,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 1013912,
+	time = 3,
 	picture = "",
 	desc = "1号位置装备发射的子弹伤害提高+附加减速",
 	stack = 1,
-	id = 1013912,
+	color = "red",
 	icon = 13910,
 	last_effect = "",
 	blink = {
@@ -23,8 +23,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
 				number = 0.5,
+				attr = "damageRatioBullet",
 				index = {
 					1
 				}

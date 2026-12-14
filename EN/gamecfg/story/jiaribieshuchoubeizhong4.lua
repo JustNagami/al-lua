@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Planning the Villa Vacation\n\n<size=45>4 Swimsuits and the Wind</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
-			say = "The day of the voyage is approaching.",
 			bgm = "story-richang-1",
+			say = "The day of the voyage is approaching.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "Thanks to the port's excellent logistics and Akagi's outstanding \"negotiation\" skills, all the vacation supplies had been neatly stacked by the docks, waiting to be loaded up.",
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "Meanwhile, the passengers are moving on to a more... \"private\" part of their preparations.",
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "The girls all run off, and I sit alone in the waiting area, starting to think about my plans for the near future.",
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "Just then, though, a hand reaches out from behind the curtain right ahead and gestures for me to come closer.",
@@ -148,28 +148,28 @@ return {
 			}
 		},
 		{
-			actor = 702025,
-			side = 2,
 			bgName = "star_level_bg_166",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
+			actor = 702025,
+			nameColor = "#A9F548FF",
 			say = "I need you to be my personal fashion advisor. Don't worry, this place is safe!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -182,8 +182,8 @@ return {
 			bgName = "star_level_bg_166",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "I go in, and Pamiat' Merkuria, holding a garment in each hand, beams and gives a little twirl.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -278,28 +278,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_597",
+			bgm = "story-richang-sooth",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "At the same time, on an island in the port's vicinity...",
-			bgm = "story-richang-sooth",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

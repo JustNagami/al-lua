@@ -104,12 +104,12 @@ var_0_0.chapter_data = {
 }
 var_0_0.map_data = {
 	{
-		player_start = 163,
 		vertical = 13,
+		player_start = 163,
+		grid_height = 62,
+		grid_width = 62,
 		horizontal = 25,
 		id = 1,
-		grid_height = 62,
-		grid_width = 62,
 		map_bound = {
 			1550,
 			806
@@ -504,12 +504,12 @@ var_0_0.map_data = {
 		}
 	},
 	{
-		player_start = 163,
 		vertical = 13,
+		player_start = 163,
+		grid_height = 62,
+		grid_width = 62,
 		horizontal = 25,
 		id = 2,
-		grid_height = 62,
-		grid_width = 62,
 		map_bound = {
 			1550,
 			806
@@ -904,12 +904,12 @@ var_0_0.map_data = {
 		}
 	},
 	{
-		player_start = 163,
 		vertical = 13,
+		player_start = 163,
+		grid_height = 62,
+		grid_width = 62,
 		horizontal = 25,
 		id = 3,
-		grid_height = 62,
-		grid_width = 62,
 		map_bound = {
 			1550,
 			806
@@ -1304,12 +1304,12 @@ var_0_0.map_data = {
 		}
 	},
 	{
-		player_start = 163,
 		vertical = 13,
+		player_start = 163,
+		grid_height = 62,
+		grid_width = 62,
 		horizontal = 25,
 		id = 4,
-		grid_height = 62,
-		grid_width = 62,
 		map_bound = {
 			1550,
 			806
@@ -1704,12 +1704,12 @@ var_0_0.map_data = {
 		}
 	},
 	{
-		player_start = 163,
 		vertical = 13,
+		player_start = 163,
+		grid_height = 62,
+		grid_width = 62,
 		horizontal = 25,
 		id = 5,
-		grid_height = 62,
-		grid_width = 62,
 		map_bound = {
 			1550,
 			806
@@ -2104,12 +2104,12 @@ var_0_0.map_data = {
 		}
 	},
 	{
-		player_start = 163,
 		vertical = 13,
+		player_start = 163,
+		grid_height = 62,
+		grid_width = 62,
 		horizontal = 25,
 		id = 6,
-		grid_height = 62,
-		grid_width = 62,
 		map_bound = {
 			1550,
 			806
@@ -2504,12 +2504,12 @@ var_0_0.map_data = {
 		}
 	},
 	{
-		player_start = 163,
 		vertical = 13,
-		horizontal = 25,
-		id = 7,
+		player_start = 163,
 		grid_height = 62,
 		grid_width = 62,
+		horizontal = 25,
+		id = 7,
 		map_bound = {
 			1550,
 			806
@@ -2904,12 +2904,12 @@ var_0_0.map_data = {
 		}
 	},
 	[999] = {
-		player_start = 1,
 		vertical = 13,
-		horizontal = 25,
-		id = 999,
+		player_start = 1,
 		grid_height = 62,
 		grid_width = 62,
+		horizontal = 25,
+		id = 999,
 		map_bound = {
 			1550,
 			806
@@ -3406,9 +3406,9 @@ var_0_0.grid_data = {
 	[10000] = {
 		score = 100,
 		prefab = "grid_10000",
+		pass = true,
 		editor_ignore = true,
-		id = 10000,
-		pass = true
+		id = 10000
 	},
 	[10001] = {
 		pass = false,

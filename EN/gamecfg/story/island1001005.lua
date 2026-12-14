@@ -1,6 +1,6 @@
 return {
-	fadeOut = 1,
 	mode = 10,
+	fadeOut = 1,
 	id = "ISLAND1001005",
 	map = {
 		{
@@ -28,9 +28,9 @@ return {
 	},
 	scripts = {
 		{
+			say = "John, reckon this is enough?",
 			characterId = 0,
 			camera = "StoryCamera2",
-			say = "John, reckon this is enough?",
 			face2Face = {
 				{
 					0,
@@ -43,10 +43,10 @@ return {
 			}
 		},
 		{
+			animation = "clap",
 			say = "Whoa! I knew you wouldn't let me down! You're so efficient!",
 			characterId = 100600,
 			subName = "Manager of the Mine",
-			animation = "clap",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -66,9 +66,9 @@ return {
 			}
 		},
 		{
+			say = "Combining what I've got with what you mined, we've finally got all the coal to do the repairs! There's hope!",
 			characterId = 100600,
 			subName = "Manager of the Mine",
-			say = "Combining what I've got with what you mined, we've finally got all the coal to do the repairs! There's hope!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -81,76 +81,76 @@ return {
 			}
 		},
 		{
+			animation = "think",
 			say = "Almost. To fully repair it, we'll also need wood to reinforce the roof with.",
 			characterId = 100600,
 			subName = "Manager of the Mine",
-			animation = "think",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			animation = "amaze",
 			say = "W-wood, you say? I'm afraid we don't have that ready to go.",
 			characterId = 100700,
 			subName = "Manager of the Forest",
-			animation = "amaze",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "John, will we make it in time if we start now?",
 			animation = "talk",
 			characterId = 0,
-			say = "John, will we make it in time if we start now?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			animation = "nod",
 			say = "Yeah! Easily!",
 			characterId = 100600,
 			subName = "Manager of the Mine",
-			animation = "nod",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			subName = "Manager of the Mine",
-			characterId = 100600,
 			say = "You two go off and fix the wood, and I'll use the coal to repair the road surface!",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
 			subName = "Manager of the Mine",
 			characterId = 100600,
-			say = "We'll get it done in time if we split up! O'Brien, could you bring the Commander to the woods?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "We'll get it done in time if we split up! O'Brien, could you bring the Commander to the woods?",
+			subName = "Manager of the Mine",
+			characterId = 100600,
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			animation = "nod",
 			say = "Um, sure!",
 			characterId = 100700,
 			subName = "Manager of the Forest",
-			animation = "nod",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Let's go and quickly gather some wood, Commander.",
 			characterId = 100700,
 			subName = "Manager of the Forest",
-			say = "Let's go and quickly gather some wood, Commander.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

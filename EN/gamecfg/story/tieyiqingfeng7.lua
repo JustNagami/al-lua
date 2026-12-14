@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			bgm = "airraidalarm",
@@ -25,20 +25,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
-			say = "The motley fleet sailed gently onward through the blazing seas.",
 			bgm = "story-6",
+			say = "The motley fleet sailed gently onward through the blazing seas.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "The defense line had suffered catastrophic damage following the intense fighting.",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "Though the shipgirls fought for dear life to try to prevent this, their best simply was not enough.",
@@ -62,10 +62,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why... How could this happen?",
 			typewriter = {
 				speed = 0.05,
@@ -89,10 +89,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The line fell all because of us... We were weak...",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No, that's not true. It wasn't your fault.",
 			typewriter = {
 				speed = 0.05,
@@ -130,10 +130,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You not only survived the battle, you even repelled the first attack. You should be commended for that.",
 			typewriter = {
 				speed = 0.05,
@@ -144,10 +144,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Thank you... Thank you, Amagi.",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You know, this wouldn't have happened if you had more support. Instead, your higher-ups rerouted forces away from here.",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Sirens' next attack could come at any minute. We should leave as soon as possible. Come with me and we'll retreat inland.",
 			typewriter = {
 				speed = 0.05,
@@ -222,13 +222,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/didi",
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -253,10 +253,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I-Indiana? Why are you here?",
 			typewriter = {
 				speed = 0.05,
@@ -267,10 +267,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What do you think? To save your asses! Pittsburgh, Fargo, Herring, and Bell are here with me.",
 			typewriter = {
 				speed = 0.05,
@@ -281,10 +281,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We're glad you came for us, but I'm afraid it's too late...",
 			typewriter = {
 				speed = 0.05,
@@ -295,10 +295,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Although we managed to push back the first wave of Sirens, the defense line has been utterly destroyed.",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Worse yet, we're unable to reach anyone nearby. You're the only ones who have come to help.",
 			typewriter = {
 				speed = 0.05,
@@ -323,10 +323,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You shouldn't stick around! The Siren command unit has yet to show itself, so their next attack could come at any second!",
 			typewriter = {
 				speed = 0.05,
@@ -337,10 +337,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We're going to pull back with the Sakuran delegation. You should come with us.",
 			typewriter = {
 				speed = 0.05,
@@ -351,10 +351,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We need to retreat and regroup, then we can mount a new defense!",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Sirens are going all-out. This line is only one of the many, many fortifications around the Eagle Union that they're attacking.",
 			typewriter = {
 				speed = 0.05,
@@ -420,10 +420,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Regardless, staying here is foolish. Retreating and conserving your strength is your best option.",
 			typewriter = {
 				speed = 0.05,
@@ -477,10 +477,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No. Listen up, Dewey. None of what she did for you is real.",
 			typewriter = {
 				speed = 0.05,
@@ -491,10 +491,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This is a dream – an illusion she conjured up to exploit your weakness!",
 			typewriter = {
 				speed = 0.05,
@@ -505,10 +505,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My fleet wasn't there when the line was attacked, but we looked into what happened after the fact.",
 			typewriter = {
 				speed = 0.05,
@@ -519,10 +519,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Sirens caught you off-guard. They caused serious damage to the line. That's all true...",
 			typewriter = {
 				speed = 0.05,
@@ -533,10 +533,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But that's not the whole story, is it?",
 			typewriter = {
 				speed = 0.05,
@@ -560,10 +560,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Despite having no backup, despite the huge gap in strength, you held the line – with the aid of one person in particular!",
 			typewriter = {
 				speed = 0.05,
@@ -584,12 +584,12 @@ return {
 			}
 		},
 		{
-			actor = 101020,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Farragut-class destroyer, Dewey, reporting for duty!",
 			typewriter = {
 				speed = 0.05,
@@ -602,17 +602,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -623,10 +623,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101400,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm another Farragut-class destroyer, Aylwin. Reporting for duty.",
 			typewriter = {
 				speed = 0.05,
@@ -650,10 +650,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes we are, Miss Victorious.",
 			typewriter = {
 				speed = 0.05,
@@ -690,10 +690,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101400,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We'd like to check back with the others, but the Siren fleet is blocking the way back.",
 			typewriter = {
 				speed = 0.05,
@@ -704,10 +704,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101400,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's too much for just us to handle...",
 			typewriter = {
 				speed = 0.05,
@@ -718,10 +718,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "B-but... as long as you're here, Commander, you'll think of something, right?",
 			typewriter = {
 				speed = 0.05,
@@ -744,10 +744,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Don't worry. You've done well. With the Commander's help, we'll get through this.",
 			typewriter = {
 				speed = 0.05,
@@ -771,10 +771,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "V-Victorious! We received a transmission from Juneau and Birmingham, informing us that they made contact with an elite Siren!",
 			typewriter = {
 				speed = 0.05,
@@ -785,10 +785,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, we should go save them!",
 			typewriter = {
 				speed = 0.05,
@@ -798,28 +798,28 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_xiangting_2",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I remember now! The Commander fought with us and we WON that day!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -836,10 +836,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No Sakuran delegation came by back then, either!",
 			typewriter = {
 				speed = 0.05,
@@ -850,10 +850,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But then... Who are you?!",
 			typewriter = {
 				speed = 0.05,
@@ -861,13 +861,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#FF9B93",
+			actorName = "Amagi",
 			side = 2,
-			bgName = "bg_xiangting_2",
 			dir = 1,
+			bgName = "bg_xiangting_2",
 			bgm = "theme-akagi-inside",
 			actor = 900445,
-			actorName = "Amagi",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "Heheh. So you've opened your eyes.",
 			typewriter = {
@@ -875,17 +875,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -893,13 +893,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_xiangting_2",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Even with outside help, I didn't think you'd wake up so quickly... Memories can be powerful things, I suppose.",
 			typewriter = {
 				speed = 0.05,
@@ -907,13 +907,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_xiangting_2",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "This is interesting. VERY interesting.",
 			typewriter = {
 				speed = 0.05,
@@ -921,13 +921,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "Amagi",
-			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_xiangting_2",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Now that you've awoken, enjoy your perpetual stay.",
 			typewriter = {
 				speed = 0.05,
@@ -935,8 +935,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "The moment her fake identity was stripped away, the masked person laid bare her rigging while black mist coiled up around her body.",
@@ -946,8 +946,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "The similarly sinister mass-produced ships, too, began radiating a foreboding aura the very next moment.",
@@ -960,10 +960,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "O-oh no!",
 			typewriter = {
 				speed = 0.05,
@@ -971,8 +971,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "Gone was the warm embrace of safety the dream gave them, replaced entirely with a bursting lust for blood.",
@@ -982,8 +982,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "All of a sudden, a torii gate appeared in the sky with a flash of pinkish light. Their savior leaped out from it.",
@@ -993,8 +993,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			bgName = "bg_tieyiqingfeng_cg1",
+			mode = 1,
 			bgm = "battle-eagleunion",
 			sequence = {
 				{
@@ -1003,17 +1003,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1021,14 +1021,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Indiana",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Leave!",
 			fontsize = 60,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Leave!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1046,14 +1046,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Indiana",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
-			hidePaintObj = true,
 			dir = 1,
+			fontsize = 60,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Our!",
-			fontsize = 60,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1065,14 +1065,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Indiana",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
-			hidePaintObj = true,
 			dir = 1,
+			fontsize = 60,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "DESTROYERS!",
-			fontsize = 60,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1084,14 +1084,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Indiana",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "ALOOOONE!",
 			fontsize = 60,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "ALOOOONE!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1103,9 +1103,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Relentless cannon fire rained down upon the mass-produced ships, forcing the masked figure to back off.",
 			typewriter = {
@@ -1113,17 +1113,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1137,8 +1137,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Dewey",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -1150,8 +1150,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Halsey Powell",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -1163,8 +1163,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Halsey Powell",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -1176,8 +1176,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Indiana",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -1189,8 +1189,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Indiana",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
 			hidePaintObj = true,
 			dir = 1,

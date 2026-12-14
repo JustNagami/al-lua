@@ -44,12 +44,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1012473,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "大青花鱼时弹幕",
 	stack = 1,
-	id = 1012473,
+	color = "red",
 	icon = 12470,
 	last_effect = ""
 }

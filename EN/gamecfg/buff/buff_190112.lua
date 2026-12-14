@@ -173,14 +173,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "副炮武器换弹",
 	time = 0,
-	color = "red",
+	name = "副炮武器换弹",
+	init_effect = "",
+	id = 190112,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 190112,
+	color = "red",
 	icon = 190110,
 	last_effect = ""
 }

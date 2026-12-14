@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_570",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "story-tempest-daily-light",
+			hideRecordIco = true,
 			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
@@ -22,9 +22,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,11 +47,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "Answered my call, have you? Well met, O Polymath of great wisdom.",
@@ -158,10 +158,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 205075,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "It looks great on you. The back looks a little loose, though.",
 			typewriter = {
@@ -170,11 +170,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "Heheh, truly nothing escapes thy notice. I should not expect less of the one I found worthy.",
@@ -247,11 +247,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "Well done... Great work as always. Now...",
@@ -261,11 +261,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "Now, let us capture this most captivating look for posterity.",
@@ -353,11 +353,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "Yes. Lovely.",
@@ -474,11 +474,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "I'm quite satisfied.",
@@ -492,10 +492,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 205075,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "You're done shooting, you mean?",
 			typewriter = {

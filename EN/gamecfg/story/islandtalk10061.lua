@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10061",
 	mode = 9,
+	id = "ISLANDTALK10061",
 	map = {
 		{
 			100600,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			subName = "Manager of the Mine",
 			say = "Yep, just leave the iron ore here! The silver ore goes over there. Don't get 'em mixed up.",
 			characterId = 100600,
-			subName = "Manager of the Mine",
 			face2Face = {
 				{
 					0,

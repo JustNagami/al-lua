@@ -1,10 +1,10 @@
 return {
 	{
-		characterId = 20403,
-		say = "Bismarck? ...Oh my, it's you, Eugen. My sincerest apologies."
+		say = "Bismarck? ...Oh my, it's you, Eugen. My sincerest apologies.",
+		characterId = 20403
 	},
 	{
-		characterId = 40303,
-		say = "Heehee. I do hope you remember my face next time, ma'am."
+		say = "Heehee. I do hope you remember my face next time, ma'am.",
+		characterId = 40303
 	}
 }

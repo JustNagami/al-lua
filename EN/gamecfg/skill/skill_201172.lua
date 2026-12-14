@@ -17,16 +17,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 1,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 1
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979050
@@ -51,16 +51,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 4,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 4
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979050
@@ -89,16 +89,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 1,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 1
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979050
@@ -123,16 +123,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 4,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 4
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979050
@@ -161,16 +161,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 1,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 1
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979050
@@ -195,16 +195,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 4,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 4
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979050
@@ -233,16 +233,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 1,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 1
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979051
@@ -267,16 +267,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 4,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 4
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979051
@@ -305,16 +305,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 1,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 1
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979051
@@ -339,16 +339,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 4,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 4
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979051
@@ -377,16 +377,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 1,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 1
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979051
@@ -411,16 +411,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 4,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 4
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979051
@@ -449,16 +449,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 1,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 1
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979052
@@ -483,16 +483,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 4,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 4
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979052
@@ -521,16 +521,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 1,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 1
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979052
@@ -555,16 +555,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 4,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 4
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979052
@@ -593,16 +593,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 1,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 1
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979052
@@ -627,16 +627,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 4,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 4
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979052
@@ -665,16 +665,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 1,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 1
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979053
@@ -699,16 +699,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 4,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 4
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979053
@@ -737,16 +737,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 1,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 1
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979053
@@ -771,16 +771,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 4,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 4
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979053
@@ -809,16 +809,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 1,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 1
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979053
@@ -843,16 +843,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 4,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 4
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979053
@@ -881,16 +881,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 1,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 1
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979054
@@ -915,16 +915,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 4,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 4
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979054
@@ -953,16 +953,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 1,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 1
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979054
@@ -987,16 +987,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 4,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 4
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979054
@@ -1025,16 +1025,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 1,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 1
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979054
@@ -1059,16 +1059,16 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 4,
+								switchType = 1,
 								switchTo = 1,
 								sickness = 0.1,
 								index = 0,
-								switchType = 1
+								switchParam = 4
 							},
 							{
-								index = 1,
 								switchType = 1,
 								switchTo = 0,
+								index = 1,
 								switchParam = 300,
 								addWeapon = {
 									2979054
@@ -1080,8 +1080,8 @@ return {
 			}
 		}
 	},
-	id = 201172,
-	name = "2024大凤meta 召唤物2",
 	cd = 0,
-	painting = "dafeng_alter"
+	name = "2024大凤meta 召唤物2",
+	painting = "dafeng_alter",
+	id = 201172
 }

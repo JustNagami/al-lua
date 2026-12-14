@@ -34,13 +34,13 @@ pg.base.world_joint_boss_template = {}
 
 ;(function()
 	pg.base.world_joint_boss_template[1] = {
-		state = "always",
 		name = "Hiryuu META",
-		painting = "feilong",
 		boss_level_id = 1,
-		id = 1,
-		meta_id = 970701,
+		state = "always",
 		item_id = 100000,
+		painting = "feilong",
+		meta_id = 970701,
+		id = 1,
 		description = {
 			{
 				"[Cards of Light and Dark]",
@@ -63,13 +63,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[2] = {
-		state = "always",
 		name = "Ark Royal META",
-		painting = "huangjiafangzhou",
 		boss_level_id = 16,
-		id = 2,
-		meta_id = 970702,
+		state = "always",
 		item_id = 100000,
+		painting = "huangjiafangzhou",
+		meta_id = 970702,
+		id = 2,
 		description = {
 			{
 				"[Renegade Sniper]",
@@ -92,13 +92,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[3] = {
-		state = "always",
 		name = "Helena META",
-		painting = "hailunna",
 		boss_level_id = 31,
-		id = 3,
-		meta_id = 970201,
+		state = "always",
 		item_id = 100000,
+		painting = "hailunna",
+		meta_id = 970201,
+		id = 3,
 		description = {
 			{
 				"[Scanner Hacking]",
@@ -125,13 +125,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[4] = {
-		state = "always",
 		name = "Souryuu META",
-		painting = "canglong",
 		boss_level_id = 46,
-		id = 4,
-		meta_id = 970703,
+		state = "always",
 		item_id = 100000,
+		painting = "canglong",
+		meta_id = 970703,
+		id = 4,
 		description = {
 			{
 				"Akatan of Blossoming Flame",
@@ -158,13 +158,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[5] = {
-		state = "always",
 		name = "Gneisenau META",
-		painting = "genaisennao",
 		boss_level_id = 61,
-		id = 5,
-		meta_id = 970401,
+		state = "always",
 		item_id = 100000,
+		painting = "genaisennao",
+		meta_id = 970401,
+		id = 5,
 		description = {
 			{
 				"Seething Chains",
@@ -187,13 +187,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[6] = {
-		state = "always",
 		name = "Scharnhorst META",
-		painting = "shaenhuosite",
 		boss_level_id = 76,
-		id = 6,
-		meta_id = 970402,
+		state = "always",
 		item_id = 100000,
+		painting = "shaenhuosite",
+		meta_id = 970402,
+		id = 6,
 		description = {
 			{
 				"Iron Whip",
@@ -216,13 +216,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[7] = {
-		state = "always",
 		name = "Repulse META",
-		painting = "fanji",
 		boss_level_id = 91,
-		id = 7,
-		meta_id = 970403,
+		state = "always",
 		item_id = 100000,
+		painting = "fanji",
+		meta_id = 970403,
+		id = 7,
 		description = {
 			{
 				"Repulsing Pyrotechnics",
@@ -254,13 +254,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[8] = {
-		state = "always",
 		name = "Renown META",
-		painting = "shengwang",
 		boss_level_id = 106,
-		id = 8,
-		meta_id = 970404,
+		state = "always",
 		item_id = 100000,
+		painting = "shengwang",
+		meta_id = 970404,
+		id = 8,
 		description = {
 			{
 				"Meteor Shower",
@@ -297,13 +297,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[9] = {
-		state = "always",
 		name = "Arizona META",
-		painting = "yalisangna",
 		boss_level_id = 121,
-		id = 9,
-		meta_id = 970503,
+		state = "always",
 		item_id = 100000,
+		painting = "yalisangna",
+		meta_id = 970503,
+		id = 9,
 		description = {
 			{
 				"Contagious Lament",
@@ -330,13 +330,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[10] = {
-		state = "always",
 		name = "Queen Elizabeth META",
-		painting = "yilishabainvwang",
 		boss_level_id = 136,
-		id = 10,
-		meta_id = 970504,
+		state = "always",
 		item_id = 100000,
+		painting = "yilishabainvwang",
+		meta_id = 970504,
+		id = 10,
 		description = {
 			{
 				"Dominion Expansion",
@@ -363,13 +363,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[11] = {
-		state = "always",
 		name = "Algérie META",
-		painting = "aerjiliya",
 		boss_level_id = 151,
-		id = 11,
-		meta_id = 970302,
+		state = "always",
 		item_id = 100000,
+		painting = "aerjiliya",
+		meta_id = 970302,
+		id = 11,
 		description = {
 			{
 				"Pillar of Sin",
@@ -396,13 +396,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[12] = {
-		state = "always",
 		name = "Jintsuu META",
-		painting = "shentong",
 		boss_level_id = 166,
-		id = 12,
-		meta_id = 970205,
+		state = "always",
 		item_id = 100000,
+		painting = "shentong",
+		meta_id = 970205,
+		id = 12,
 		description = {
 			{
 				"Ironclad Ultimatum",
@@ -434,13 +434,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[13] = {
-		state = "always",
 		name = "Kirov META",
-		painting = "jiluofu",
 		boss_level_id = 181,
-		id = 13,
-		meta_id = 970206,
+		state = "always",
 		item_id = 100000,
+		painting = "jiluofu",
+		meta_id = 970206,
+		id = 13,
 		description = {
 			{
 				"Mechanized Support",
@@ -467,13 +467,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[14] = {
-		state = "always",
 		name = "Rodney META",
-		painting = "luodeni",
 		boss_level_id = 196,
-		id = 14,
-		meta_id = 970505,
+		state = "always",
 		item_id = 100000,
+		painting = "luodeni",
+		meta_id = 970505,
+		id = 14,
 		description = {
 			{
 				"Dimensional Transcendence",
@@ -505,13 +505,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[15] = {
-		state = "always",
 		name = "Wichita META",
-		painting = "weiqita",
 		boss_level_id = 211,
-		id = 15,
-		meta_id = 970304,
+		state = "always",
 		item_id = 100000,
+		painting = "weiqita",
+		meta_id = 970304,
+		id = 15,
 		description = {
 			{
 				"Tooth and Nail",
@@ -543,13 +543,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[16] = {
-		state = "always",
 		name = "Nagato META",
-		painting = "changmen",
 		boss_level_id = 226,
-		id = 16,
-		meta_id = 970506,
+		state = "always",
 		item_id = 100000,
+		painting = "changmen",
+		meta_id = 970506,
+		id = 16,
 		description = {
 			{
 				"The Moon Waxes and Wanes",
@@ -576,13 +576,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[17] = {
-		state = "always",
 		name = "Taihou META",
-		painting = "dafeng",
 		boss_level_id = 241,
-		id = 17,
-		meta_id = 970705,
+		state = "always",
 		item_id = 100000,
+		painting = "dafeng",
+		meta_id = 970705,
+		id = 17,
 		description = {
 			{
 				"Otherworldly Domain",
@@ -609,13 +609,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[18] = {
-		state = "always",
 		name = "Hornet META",
-		painting = "dahuangfeng",
 		boss_level_id = 256,
-		id = 18,
-		meta_id = 970706,
+		state = "always",
 		item_id = 100000,
+		painting = "dahuangfeng",
+		meta_id = 970706,
+		id = 18,
 		description = {
 			{
 				"Low-Altitude Assault",
@@ -642,13 +642,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[19] = {
-		state = "always",
 		name = "Kawakaze META",
-		painting = "jiangfeng",
 		boss_level_id = 271,
-		id = 19,
-		meta_id = 970108,
+		state = "always",
 		item_id = 100000,
+		painting = "jiangfeng",
+		meta_id = 970108,
+		id = 19,
 		description = {
 			{
 				"Nitouryuu - Sunset Glow",
@@ -675,12 +675,12 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[20] = {
-		item_id = 100000,
 		name = "Yuudachi META",
-		painting = "xili",
 		boss_level_id = 286,
-		id = 20,
+		item_id = 100000,
+		painting = "xili",
 		meta_id = 970109,
+		id = 20,
 		description = {
 			{
 				"I'm Gonna Tear You Up",
@@ -733,12 +733,12 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[21] = {
-		item_id = 100000,
 		name = "Yorktown META",
-		painting = "yuekecheng",
 		boss_level_id = 301,
-		id = 21,
+		item_id = 100000,
+		painting = "yuekecheng",
 		meta_id = 970708,
+		id = 21,
 		description = {
 			{
 				"Philosophy of the Unobserved",
@@ -796,12 +796,12 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[22] = {
-		item_id = 100000,
 		name = "Regensburg META",
-		painting = "leigensibao",
 		boss_level_id = 316,
-		id = 22,
+		item_id = 100000,
+		painting = "leigensibao",
 		meta_id = 970211,
+		id = 22,
 		description = {
 			{
 				"Hunt of the Mighty",
@@ -854,12 +854,12 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[23] = {
-		item_id = 100000,
 		name = "Bristol META",
-		painting = "bulisituoer",
 		boss_level_id = 331,
-		id = 23,
+		item_id = 100000,
+		painting = "bulisituoer",
 		meta_id = 970112,
+		id = 23,
 		description = {
 			{
 				"I See Everything!",
@@ -917,12 +917,12 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[24] = {
-		item_id = 100000,
 		name = "Saratoga META",
-		painting = "salatuojia",
 		boss_level_id = 346,
-		id = 24,
+		item_id = 100000,
+		painting = "salatuojia",
 		meta_id = 970710,
+		id = 24,
 		description = {
 			{
 				"Punishment★From Above",
@@ -975,12 +975,12 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[25] = {
-		item_id = 100000,
 		name = "Le Terrible META",
-		painting = "kebu",
 		boss_level_id = 361,
-		id = 25,
+		item_id = 100000,
+		painting = "kebu",
 		meta_id = 970115,
+		id = 25,
 		description = {
 			{
 				"Administrator of the Bibliothèque",

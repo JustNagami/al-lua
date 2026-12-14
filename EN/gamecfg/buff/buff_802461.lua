@@ -162,14 +162,14 @@ return {
 			}
 		}
 	},
-	init_effect = "jinengchufared",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "jinengchufared",
+	id = 802461,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802461,
+	color = "red",
 	icon = 802460,
 	last_effect = ""
 }

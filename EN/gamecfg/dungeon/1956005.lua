@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 300,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-80,
 				20,
@@ -171,35 +171,35 @@ return {
 							buffList = {},
 							phase = {
 								{
-									index = 0,
 									switchType = 1,
 									switchTo = 1,
+									index = 0,
 									switchParam = 1.5,
 									addWeapon = {}
 								},
 								{
-									switchType = 1,
+									switchParam = 4,
 									switchTo = 2,
 									index = 1,
-									switchParam = 4,
+									switchType = 1,
 									setAI = 70278,
 									addWeapon = {
 										3304004
 									}
 								},
 								{
-									index = 2,
 									switchType = 1,
 									switchTo = 3,
+									index = 2,
 									switchParam = 1,
 									removeWeapon = {
 										3304004
 									}
 								},
 								{
-									index = 3,
 									switchType = 1,
 									switchTo = 4,
+									index = 3,
 									switchParam = 6,
 									addWeapon = {
 										3304005,
@@ -207,10 +207,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 1,
 									switchTo = 5,
 									index = 4,
-									switchParam = 1,
+									switchType = 1,
 									setAI = 75016,
 									removeWeapon = {
 										3304005,
@@ -218,9 +218,9 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 6,
+									index = 5,
 									switchParam = 3,
 									addWeapon = {
 										3304007,
@@ -230,27 +230,27 @@ return {
 									}
 								},
 								{
-									index = 6,
 									switchType = 1,
 									switchTo = 7,
+									index = 6,
 									switchParam = 1.5,
 									removeWeapon = {
 										3304007
 									}
 								},
 								{
-									index = 7,
 									switchType = 1,
 									switchTo = 8,
+									index = 7,
 									switchParam = 5,
 									addWeapon = {
 										3304007
 									}
 								},
 								{
-									index = 8,
 									switchType = 1,
 									switchTo = 9,
+									index = 8,
 									switchParam = 1,
 									removeWeapon = {
 										3304007,
@@ -260,27 +260,27 @@ return {
 									}
 								},
 								{
-									index = 9,
 									switchType = 1,
 									switchTo = 10,
+									index = 9,
 									switchParam = 4,
 									addWeapon = {
 										3304011
 									}
 								},
 								{
-									index = 10,
 									switchType = 1,
 									switchTo = 11,
+									index = 10,
 									switchParam = 6,
 									addWeapon = {
 										3304012
 									}
 								},
 								{
-									index = 11,
 									switchType = 1,
 									switchTo = 1,
+									index = 11,
 									switchParam = 1,
 									removeWeapon = {
 										3304011,
@@ -348,17 +348,17 @@ return {
 							},
 							phase = {
 								{
-									index = 0,
 									switchType = 1,
 									switchTo = 1,
+									index = 0,
 									switchParam = 1.5,
 									addWeapon = {}
 								},
 								{
-									switchType = 1,
+									switchParam = 4,
 									switchTo = 2,
 									index = 1,
-									switchParam = 4,
+									switchType = 1,
 									setAI = 70278,
 									addWeapon = {
 										3303201,
@@ -366,9 +366,9 @@ return {
 									}
 								},
 								{
-									index = 2,
-									switchParam = 1,
 									switchTo = 3,
+									switchParam = 1,
+									index = 2,
 									switchType = 1,
 									addBuff = {
 										201480
@@ -379,9 +379,9 @@ return {
 									}
 								},
 								{
-									index = 3,
 									switchType = 1,
 									switchTo = 4,
+									index = 3,
 									switchParam = 4,
 									addWeapon = {
 										3303203,
@@ -389,10 +389,10 @@ return {
 									}
 								},
 								{
-									switchParam = 0.5,
-									switchTo = 5,
-									index = 4,
 									switchType = 1,
+									switchTo = 5,
+									switchParam = 0.5,
+									index = 4,
 									setAI = 75016,
 									removeBuff = {
 										201480
@@ -403,36 +403,36 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 6,
+									index = 5,
 									switchParam = 0.5,
 									addBuff = {
 										201481
 									}
 								},
 								{
-									index = 6,
 									switchType = 1,
 									switchTo = 7,
+									index = 6,
 									switchParam = 2,
 									addWeapon = {
 										3303205
 									}
 								},
 								{
-									index = 7,
 									switchType = 1,
 									switchTo = 8,
+									index = 7,
 									switchParam = 5.5,
 									addWeapon = {
 										3303206
 									}
 								},
 								{
-									index = 8,
-									switchParam = 1,
 									switchTo = 9,
+									switchParam = 1,
+									index = 8,
 									switchType = 1,
 									removeBuff = {
 										201481
@@ -443,9 +443,9 @@ return {
 									}
 								},
 								{
-									index = 9,
 									switchType = 1,
 									switchTo = 10,
+									index = 9,
 									switchParam = 5,
 									addWeapon = {
 										3303207,
@@ -453,9 +453,9 @@ return {
 									}
 								},
 								{
-									index = 10,
 									switchType = 1,
 									switchTo = 11,
+									index = 10,
 									switchParam = 0.5,
 									removeWeapon = {
 										3303207,
@@ -463,9 +463,9 @@ return {
 									}
 								},
 								{
-									index = 11,
 									switchParam = 3,
 									switchTo = 12,
+									index = 11,
 									switchType = 1,
 									addBuff = {
 										201480
@@ -476,18 +476,18 @@ return {
 									}
 								},
 								{
-									index = 12,
 									switchType = 1,
 									switchTo = 13,
+									index = 12,
 									switchParam = 8,
 									addWeapon = {
 										3303211
 									}
 								},
 								{
-									index = 13,
-									switchParam = 1,
 									switchTo = 1,
+									switchParam = 1,
+									index = 13,
 									switchType = 1,
 									removeBuff = {
 										201480
@@ -516,11 +516,11 @@ return {
 	fleet_prefab = {
 		vanguard_unitList = {
 			{
-				tmpID = 801054,
 				configId = 801054,
+				level = 120,
 				skinId = 801050,
 				id = 1,
-				level = 120,
+				tmpID = 801054,
 				equipment = {
 					21613,
 					25053,
@@ -528,15 +528,15 @@ return {
 				},
 				properties = {
 					cannon = 400,
-					air = 0,
-					antiaircraft = 200,
+					reload = 300,
+					luck = 99,
 					torpedo = 400,
 					durability = 50000,
-					reload = 300,
-					armor = 0,
+					air = 0,
 					dodge = 30,
+					antiaircraft = 200,
 					speed = 30,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -555,11 +555,11 @@ return {
 				}
 			},
 			{
-				tmpID = 803034,
 				configId = 803034,
+				level = 120,
 				skinId = 803030,
 				id = 2,
-				level = 120,
+				tmpID = 803034,
 				equipment = {
 					7313,
 					5653,
@@ -567,15 +567,15 @@ return {
 				},
 				properties = {
 					cannon = 400,
-					air = 0,
-					antiaircraft = 200,
+					reload = 300,
+					luck = 99,
 					torpedo = 400,
 					durability = 50000,
-					reload = 300,
-					armor = 0,
+					air = 0,
 					dodge = 30,
+					antiaircraft = 200,
 					speed = 30,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -594,11 +594,11 @@ return {
 				}
 			},
 			{
-				tmpID = 802044,
 				configId = 802044,
+				level = 120,
 				skinId = 802040,
 				id = 3,
-				level = 120,
+				tmpID = 802044,
 				equipment = {
 					11273,
 					15253,
@@ -606,15 +606,15 @@ return {
 				},
 				properties = {
 					cannon = 400,
-					air = 0,
-					antiaircraft = 200,
+					reload = 300,
+					luck = 99,
 					torpedo = 400,
 					durability = 50000,
-					reload = 300,
-					armor = 0,
+					air = 0,
 					dodge = 30,
+					antiaircraft = 200,
 					speed = 30,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -635,11 +635,11 @@ return {
 		},
 		main_unitList = {
 			{
-				tmpID = 804014,
 				configId = 804014,
+				level = 120,
 				skinId = 804010,
 				id = 1,
-				level = 120,
+				tmpID = 804014,
 				equipment = {
 					14473,
 					21633,
@@ -647,15 +647,15 @@ return {
 				},
 				properties = {
 					cannon = 600,
-					air = 0,
-					antiaircraft = 250,
+					reload = 600,
+					luck = 99,
 					torpedo = 600,
 					durability = 50000,
-					reload = 600,
-					armor = 0,
+					air = 0,
 					dodge = 50,
+					antiaircraft = 250,
 					speed = 20,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -682,11 +682,11 @@ return {
 				}
 			},
 			{
-				tmpID = 206084,
 				configId = 206084,
+				level = 120,
 				skinId = 206080,
 				id = 2,
-				level = 120,
+				tmpID = 206084,
 				equipment = {
 					27333,
 					28413,
@@ -694,15 +694,15 @@ return {
 				},
 				properties = {
 					cannon = 600,
-					air = 600,
-					antiaircraft = 250,
+					reload = 600,
+					luck = 99,
 					torpedo = 0,
 					durability = 50000,
-					reload = 600,
-					armor = 0,
+					air = 600,
 					dodge = 50,
+					antiaircraft = 250,
 					speed = 20,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -725,11 +725,11 @@ return {
 				}
 			},
 			{
-				tmpID = 807024,
 				configId = 807024,
+				level = 120,
 				skinId = 807020,
 				id = 3,
-				level = 120,
+				tmpID = 807024,
 				equipment = {
 					91231,
 					91353,
@@ -737,15 +737,15 @@ return {
 				},
 				properties = {
 					cannon = 600,
-					air = 600,
-					antiaircraft = 250,
+					reload = 600,
+					luck = 99,
 					torpedo = 0,
 					durability = 50000,
-					reload = 600,
-					armor = 0,
+					air = 600,
 					dodge = 50,
+					antiaircraft = 250,
 					speed = 20,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {

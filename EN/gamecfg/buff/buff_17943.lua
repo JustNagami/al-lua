@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 3,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 17943,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 17943,
+	color = "red",
 	icon = 17940,
 	last_effect = "",
 	effect_list = {
@@ -17,10 +17,10 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				quota = 1,
 				time = 0.5,
-				skill_id = 17941,
 				target = "TargetSelf",
+				quota = 1,
+				skill_id = 17941,
 				check_target = {
 					"TargetAllHarm",
 					"TargetShipTag"

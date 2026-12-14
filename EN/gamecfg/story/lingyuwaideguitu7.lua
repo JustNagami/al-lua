@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Return From the Beyond\n\n<size=45>7 Everburning Flame</size>",
@@ -17,28 +17,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
+			bgm = "theme-akagi-meta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Amidst the debris in Naraka, a woman clad in dark red stood and gazed at the long-gone wake left by the Akagi.",
-			bgm = "theme-akagi-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,10 +49,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 900451,
 			actorName = "Akagi META",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -73,28 +73,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_595",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "A sea of flames. A memory. A few figures weakly swaying on the moonlit sea's surface.",
@@ -155,10 +155,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hang in there. We're almost at the eye of the storm!",
 			typewriter = {
 				speed = 0.05,
@@ -195,10 +195,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Dammit...",
 			typewriter = {
 				speed = 0.05,
@@ -235,10 +235,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There are better things to wonder about! Focus!",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "They were waiting to ambush us, so they almost definitely knew about our plan.",
 			typewriter = {
 				speed = 0.05,
@@ -263,10 +263,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If so, we're probably not their only targets. They must've attacked others, too.",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "They created and used us as no more than weapons... They held us to expectations and feared us, all without asking us...",
 			typewriter = {
 				speed = 0.05,
@@ -369,10 +369,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And now, they've decided it's time for us to sink...",
 			typewriter = {
 				speed = 0.05,
@@ -383,10 +383,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheheh...",
 			typewriter = {
 				speed = 0.05,
@@ -397,10 +397,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We tried to embrace the world, and this is what we get?",
 			typewriter = {
 				speed = 0.05,
@@ -411,10 +411,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If that's what they want, then so be it!",
 			typewriter = {
 				speed = 0.05,
@@ -422,10 +422,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
+			side = 2,
 			say = "The flames rose, and crimson spider lilies bloomed en masse.",
 			typewriter = {
 				speed = 0.05,
@@ -442,10 +442,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "Akagi META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Heheh... Heheheh... Ahahahaha!",
 			typewriter = {
 				speed = 0.05,
@@ -456,10 +456,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "Akagi META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Die, then...",
 			typewriter = {
 				speed = 0.05,
@@ -470,10 +470,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "Akagi META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Burn to ashes, then...",
 			typewriter = {
 				speed = 0.05,
@@ -484,10 +484,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "Akagi META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "If I must perish, I will take them all with me!",
 			typewriter = {
 				speed = 0.05,
@@ -498,10 +498,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "Akagi META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "AHAHAHAHAHA!",
 			typewriter = {
 				speed = 0.05,
@@ -511,28 +511,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			nameColor = "#BDBDBD",
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			actor = 900448,
 			actorName = "Akagi META",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "I have no memory of you.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -556,10 +556,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 900448,
 			actorName = "Akagi META",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "You were simply... unable to stop it.",
 			typewriter = {
 				speed = 0.05,
@@ -570,10 +570,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 900448,
 			actorName = "Akagi META",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "Many deserve to perish, but you are not one of them.",
 			typewriter = {
 				speed = 0.05,
@@ -584,10 +584,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 900448,
 			actorName = "Akagi META",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "\"Keep on changing things until there's no more sadness...\"",
 			typewriter = {
 				speed = 0.05,
@@ -611,10 +611,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 900448,
 			actorName = "Akagi META",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "And whatever lies at the end of that path, I will witness it with you.",
 			typewriter = {
 				speed = 0.05,
@@ -622,8 +622,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			say = "A wind chime appeared in Akagi's hand.",
@@ -633,39 +633,39 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
-			say = "She rang it, sending ripples propagating across the water.",
 			soundeffect = "event:/ui/fengling",
+			say = "She rang it, sending ripples propagating across the water.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_canghongzhiyan_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_canghongzhiyan_1",
 			say = "A while later, the ringing faded, and she was nowhere to be seen.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -673,8 +673,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			say = "With no one left to observe it, Naraka folded in on itself before disappearing completely.",

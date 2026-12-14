@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024瑞凤活动 我方支援弹幕 静海惊雷",
 	time = 0,
+	name = "2024瑞凤活动 我方支援弹幕 静海惊雷",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -25,9 +25,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201025,
 				target = "TargetSelf",
-				time = 20,
-				skill_id = 201025
+				time = 20
 			}
 		}
 	}

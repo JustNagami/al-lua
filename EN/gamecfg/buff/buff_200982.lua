@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024匹兹堡活动 大风暴",
 	time = 0,
+	name = "2024匹兹堡活动 大风暴",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -27,8 +27,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = -500
+				number = -500,
+				attr = "attackRating"
 			}
 		}
 	}

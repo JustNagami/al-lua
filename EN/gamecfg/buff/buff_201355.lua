@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025愚人节 剧情战",
 	init_effect = "",
+	name = "2025愚人节 剧情战",
+	time = 0,
 	stack = 1,
 	id = 201355,
 	picture = "",

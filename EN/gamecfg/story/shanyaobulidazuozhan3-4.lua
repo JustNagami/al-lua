@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_596",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Number 5: Iron Claw Demon, who had sworn to snatch up all the candy in the world, was defeated. Not long after, Number 6: The Contingency, hellbent on conquering the world with AI, joined the fray.",
+			bgName = "star_level_bg_596",
 			bgm = "theme-vanguard",
+			say = "Number 5: Iron Claw Demon, who had sworn to snatch up all the candy in the world, was defeated. Not long after, Number 6: The Contingency, hellbent on conquering the world with AI, joined the fray.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -25,11 +25,11 @@ return {
 			}
 		},
 		{
-			actor = 900480,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "the★contingency",
 			dir = 1,
+			actor = 900480,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "This is it for you.",
@@ -39,11 +39,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That's the same as what the last one said...",
@@ -113,11 +113,11 @@ return {
 			}
 		},
 		{
-			actor = 900480,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "the★contingency",
 			dir = 1,
+			actor = 900480,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "I... What I want is...",
@@ -127,11 +127,11 @@ return {
 			}
 		},
 		{
-			actor = 100020,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "super★burin",
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Now's our chance, bulin! Hit her with everything while she's distracted, bulin!",

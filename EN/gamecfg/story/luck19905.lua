@@ -1,15 +1,15 @@
 return {
-	id = "LUCK19905",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK19905",
+	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 199050,
 			dir = 1,
+			actor = 199050,
 			say = "Oooh... Cursed power wells within me! It tastes even sweeter than blood.",
 			painting = {
 				alpha = 0.3,
@@ -39,8 +39,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 199050,
 			dir = 1,
+			actor = 199050,
 			say = "I've decided to give you an opportunity to exercise a rare privilege.",
 			painting = {
 				alpha = 0.3,

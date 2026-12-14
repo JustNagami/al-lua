@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_492",
+			bgm = "story-mayrain",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Before I know it, our cloud has landed in a courtyard that smells of wine.",
-			bgm = "story-mayrain",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -56,10 +56,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We need to make just a few small preparations to carry out our daily task of expanding Amahara.",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oumi. Oumi! The Commander has arrived. Is a Dream Stone ready for use?",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			portrait = 305160,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
+			actorName = "Oumi",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Oumi",
+			hidePaintObj = true,
 			say = "Ugh... That time already? Okay, wait just a moment.",
 			typewriter = {
 				speed = 0.05,
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "A while later, a girl wearing an elegant dress yet with a languid expression appears, riding a warship with a peculiar shape.",
@@ -105,17 +105,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -152,10 +152,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heehee – are you curious about my wine gourd?",
 			typewriter = {
 				speed = 0.05,
@@ -192,10 +192,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes, yes, it's been successfully tuned. Everyone, if I may have your attention...",
 			typewriter = {
 				speed = 0.05,
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "Oumi flaps her sleeves, and an ash-grey stone the size of a billiard ball appears in the air.",
@@ -230,10 +230,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Since you could intuit the difference between the Sky Realm and Ama no Tobira, I suggest you closely examine the Stone. I think you'll sense something.",
 			typewriter = {
 				speed = 0.05,
@@ -247,9 +247,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_492",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I stare intently at it, and before I know it, the grey ball turns into a transparent bubble.",
 			typewriter = {
@@ -265,17 +265,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "There are small clouds drifting inside the bubble, with even smaller buildings and mountains inside those clouds. It's like looking at a miniature of the Sky Realm.",
@@ -305,10 +305,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What you just saw is the essence of a Dream Stone.",
 			typewriter = {
 				speed = 0.05,
@@ -319,10 +319,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It is a precious thing – a higher dimension, compressed and purified, and modified into perfection.",
 			typewriter = {
 				speed = 0.05,
@@ -333,10 +333,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whoever wields it can use their imagination to tap into its potential, and transform the space as though they're building a dream.",
 			typewriter = {
 				speed = 0.05,
@@ -383,12 +383,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
-			say = "BZZZT...",
 			soundeffect = "event:/ui/didi",
+			say = "BZZZT...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -398,10 +398,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "Helena META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "Helena META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(It took a while to get us synchronized without anyone noticing, but now we have a stable two-way line.)",
 			typewriter = {
@@ -413,10 +413,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "Helena META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "Helena META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Where are you now, Commander? Is your reception over?)",
 			typewriter = {
@@ -454,10 +454,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "Helena META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "Helena META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Amahara, I see... I know that place. My world's Yamato worked pretty hard on it in secret.)",
 			typewriter = {
@@ -482,10 +482,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "Helena META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "Helena META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Still haven't forgotten that nightmare, huh? Well, don't worry. Test site beta's Amahara is, at its core, a cognitive defense system built by Yamato.)",
 			typewriter = {
@@ -497,10 +497,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "Helena META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "Helena META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Although it's deeply linked to the Amahara you dreamed of, it's a completely different kind of technology. For all intents and purposes, they just share a name.)",
 			typewriter = {
@@ -525,10 +525,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "Helena META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "Helena META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(Come again? Dream Stone? What's that?)",
 			typewriter = {
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "I explain it as best as I can to Helena, based on what Hakuhou just told me.",
@@ -564,10 +564,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "Helena META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "Helena META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(It does. Not just that, it's also a more advanced version of that.)",
 			typewriter = {
@@ -579,10 +579,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "Helena META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "Helena META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(It not only utilizes concepts, but it even creates a set of concepts that belong specifically to Amahara.)",
 			typewriter = {
@@ -607,10 +607,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "Helena META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "Helena META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(She's not supposed to be THIS powerful.)",
 			typewriter = {
@@ -622,10 +622,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "Helena META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "Helena META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(When I did some research earlier, I found that Yamato didn't use this method to build Amahara.)",
 			typewriter = {
@@ -663,10 +663,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "Helena META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "Helena META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(I think these \"Dream Stones\" could very well have something to do with the meteorite sample.)",
 			typewriter = {
@@ -678,10 +678,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "Helena META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "Helena META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "(I'll ask Jintsuu about it. Talk to you later.)",
 			typewriter = {
@@ -690,8 +690,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "Helena hangs up, and I, Hakuhou, and the rest start heading for the next stop on this trip to experience the Sky Realm's growth.",
@@ -700,17 +700,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

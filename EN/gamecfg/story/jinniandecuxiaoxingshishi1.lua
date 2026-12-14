@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			bgm = "story-richang-12",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Port - Office",
-			bgm = "story-richang-12",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -61,10 +61,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, get a load of my promo video, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -72,22 +72,22 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			bgm = "story-richang-10",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -139,28 +139,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Um...?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -171,10 +171,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nya...? I-I mixed up the files, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -182,28 +182,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_529",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "[Overhead view of city. Music dramatically surges]",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -211,8 +211,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_529",
 			hidePaintObj = true,
 			say = "[Swap cameras to introduce actors]",
@@ -224,28 +224,28 @@ return {
 		{
 			portrait = 799010,
 			side = 2,
-			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_blackfriday_cg2",
 			actorName = "Chkalov",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Urgh, my head is spinning... I might've had a little too much to drink.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -256,10 +256,10 @@ return {
 			portrait = 799010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "Chkalov",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Chkalov",
+			hidePaintObj = true,
 			say = "Good thing we're dubbing over it in post. If I can just lip sync my lines right, I'm good.",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			portrait = 799010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "Chkalov",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Chkalov",
+			hidePaintObj = true,
 			say = "These are all from Akashi's big promotional sale. The drinks are practically a steal... You should TOTALLY check them out!",
 			typewriter = {
 				speed = 0.05,
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_blackfriday_cg2",
 			hidePaintObj = true,
 			say = "[Luxury car enters scene. Camera zooms]",
@@ -334,10 +334,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "New Jersey",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "New Jersey",
+			hidePaintObj = true,
 			say = "Wooow, honey, look! I rule the road now!",
 			typewriter = {
 				speed = 0.05,
@@ -348,10 +348,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "New Jersey",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "New Jersey",
+			hidePaintObj = true,
 			say = "Just ignore the fact that it's closed for filming, so I'm the only person who gets to drive on it anyway!",
 			typewriter = {
 				speed = 0.05,
@@ -362,10 +362,10 @@ return {
 			portrait = 904021,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "Strasbourg",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Strasbourg",
+			hidePaintObj = true,
 			say = "AHEM. New Jersey, your lines?",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "New Jersey",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "New Jersey",
+			hidePaintObj = true,
 			say = "Oh, riiight... Honey! I heard Akashi's holding another big Black Friday sale this year!",
 			typewriter = {
 				speed = 0.05,
@@ -390,10 +390,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "New Jersey",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "New Jersey",
+			hidePaintObj = true,
 			say = "Let's go check it out later!",
 			typewriter = {
 				speed = 0.05,
@@ -404,10 +404,10 @@ return {
 			portrait = 904021,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "Strasbourg",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Strasbourg",
+			hidePaintObj = true,
 			say = "That was ad-libbed, wasn't it? You don't... actually think these are good deals, do you?",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "New Jersey",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "New Jersey",
+			hidePaintObj = true,
 			say = "Huh? You don't think so?!",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "New Jersey",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "New Jersey",
+			hidePaintObj = true,
 			say = "But she has daily giveaways!",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			portrait = 904021,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "Strasbourg",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Strasbourg",
+			hidePaintObj = true,
 			say = "I will admit, that is one tradition that I appreciate.",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "Akashi",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Akashi",
+			hidePaintObj = true,
 			say = "You heard right, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "Akashi",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Akashi",
+			hidePaintObj = true,
 			say = "This year, we're trimming all the fat and delivering all the savings straight to YOU yet again, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -488,10 +488,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "Akashi",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Akashi",
+			hidePaintObj = true,
 			say = "We've got returning outfits, limited-time special sets, and more, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -502,10 +502,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "Akashi",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Akashi",
+			hidePaintObj = true,
 			say = "See you on the day of the sale, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_blackfriday_cg2",
 			hidePaintObj = true,
 			say = "[Camera pans up to the blue sky. End]",
@@ -524,29 +524,29 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = ".........",
+			side = 2,
 			bgm = "story-richang-9",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = ".........",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -554,12 +554,12 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = ".........",
 			typewriter = {
 				speed = 0.05,
@@ -580,10 +580,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll go grab the right files right now, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -604,8 +604,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "After leaving a bundle of flyers, she bolts out of my office like a flash of green lightning.",

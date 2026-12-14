@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#5CE6FF",
+			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			soundeffect = "event:/battle/boom2",
-			say = "KABOOOM!",
 			bgm = "theme-objectx-spread",
+			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Using the intel the girls gathered for me, I set the battlefield in motion.",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "The floating battleships provide all the supporting fire they can, devastating the approaching wave of enemies.",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "I thought I knew roughly how strong the Council's fleets were, based on Constellation's report. In reality, they are above and beyond that.",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "This first-hand experience tells me that, if anything, estimates that I thought were exaggerated in the report now seem overly conservative.",
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "These vessels could decimate even a mass-produced main fleet from our timeline in a matter of seconds.",
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "That's not even mentioning the shipgirls whose strength are a whole magnitude greater than our timeline's.",
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Take this fleet's Alsace, for instance. She's taken heavy damage and only one of her main batteries is still usable.",
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Even so, I genuinely don't think our Alsace could defeat her in a one-on-one.",
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "I have to know what makes them so much stronger.",
@@ -196,29 +196,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#5CE6FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/noice",
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -300,27 +300,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_504",
 			say = "The X have suffered heavy losses under my command, so to avoid further casualties, they coalesce into big blobs and disappear under the water.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "Looks like we've survived the storm.",
@@ -342,10 +342,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "There you are, assistant! I finally found you!",
 			painting = {
 				alpha = 0.3,
@@ -357,8 +357,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -370,10 +370,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "What are you doing here?!",
 			painting = {
 				alpha = 0.3,
@@ -388,10 +388,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "They're coming! The X are coming! We need to get out of here!",
 			painting = {
 				alpha = 0.3,
@@ -403,8 +403,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -416,10 +416,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Calm your tits. The X have all been wiped out.",
 			painting = {
 				alpha = 0.3,
@@ -434,10 +434,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I mean, you can see that, right?",
 			painting = {
 				alpha = 0.3,
@@ -452,10 +452,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "It's only a matter of time before they come back! When they do, you're gonna be in a world of pain!",
 			painting = {
 				alpha = 0.3,
@@ -467,8 +467,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -480,10 +480,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Whose side are you on, talking like that?",
 			painting = {
 				alpha = 0.3,
@@ -498,10 +498,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I'm on the assistant's side!",
 			painting = {
 				alpha = 0.3,
@@ -513,8 +513,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -526,10 +526,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Yeah, yeah. Your assistant's right over there. Go on, scoot.",
 			painting = {
 				alpha = 0.3,
@@ -544,10 +544,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Don't tell me what to do! You're not my mom!",
 			painting = {
 				alpha = 0.3,
@@ -559,8 +559,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -632,10 +632,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "*sniff sniff*... This place still smells like death, so I think so?",
 			painting = {
 				alpha = 0.3,
@@ -650,10 +650,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "The train cars didn't materialize it, though! Something else did!",
 			painting = {
 				alpha = 0.3,
@@ -665,8 +665,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -678,10 +678,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Look, it's really complicated!",
 			painting = {
 				alpha = 0.3,
@@ -696,10 +696,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I only found you thanks to the tracker I put on you!",
 			painting = {
 				alpha = 0.3,
@@ -711,8 +711,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -736,10 +736,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Ever since I got out of that bed! I'm smart like that!",
 			painting = {
 				alpha = 0.3,
@@ -751,8 +751,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -766,8 +766,8 @@ return {
 			bgName = "star_level_bg_504",
 			portrait = 9705040,
 			dir = 1,
-			actorName = "Queen Elizabeth META",
 			nameColor = "#FFC960",
+			actorName = "Queen Elizabeth META",
 			hidePaintObj = true,
 			say = "Ugh... Some reinforcements she sent.",
 			painting = {
@@ -785,8 +785,8 @@ return {
 			bgName = "star_level_bg_504",
 			portrait = 9705040,
 			dir = 1,
-			actorName = "Queen Elizabeth META",
 			nameColor = "#FFC960",
+			actorName = "Queen Elizabeth META",
 			hidePaintObj = true,
 			say = "At least we're all still alive thanks to you and the Commander.",
 			painting = {
@@ -804,8 +804,8 @@ return {
 			bgName = "star_level_bg_504",
 			portrait = 9705040,
 			dir = 1,
-			actorName = "Queen Elizabeth META",
 			nameColor = "#FFC960",
+			actorName = "Queen Elizabeth META",
 			hidePaintObj = true,
 			say = "Why are you here, anyway? Don't you have somewhere else to be?",
 			painting = {
@@ -821,10 +821,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Uhh...",
 			painting = {
 				alpha = 0.3,
@@ -839,10 +839,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "It's complicated, basically. Don't have the words to explain it.",
 			painting = {
 				alpha = 0.3,
@@ -857,10 +857,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "If you say so. It's been complicated for all of us lately, with bizarre things happening one after the other.",
 			painting = {
 				alpha = 0.3,
@@ -872,12 +872,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Regardless, we are glad to meet you.",
 			painting = {
 				alpha = 0.3,
@@ -892,10 +892,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "With you and the Commander aiding us, we might just live to see another day.",
 			painting = {
 				alpha = 0.3,
@@ -910,10 +910,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You will. You're coming back home.",
 			painting = {
 				alpha = 0.3,
@@ -928,10 +928,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Yeah.",
 			painting = {
 				alpha = 0.3,
@@ -984,10 +984,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "We knew it... This place is one big ambush.",
 			painting = {
 				alpha = 0.3,
@@ -1045,10 +1045,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "We will. You saw what we're capable of just a minute ago.",
 			painting = {
 				alpha = 0.3,
@@ -1063,10 +1063,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You focus on your task, and we'll focus on ours!",
 			painting = {
 				alpha = 0.3,

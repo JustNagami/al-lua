@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
-			say = "While I'm collecting data deep in the jungle, I hear a violent rustling in the thicket behind me.",
 			bgm = "doa-az-story-1",
+			say = "While I'm collecting data deep in the jungle, I hear a violent rustling in the thicket behind me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_520",
 			nameColor = "#A9F548FF",
 			say = "Gotcha! Aww, a little human wandered into my jungle.",
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "Before I can turn around, I'm tackled from behind. The world spins around, and before I know it, I'm on my back.",
 			typewriter = {
@@ -48,25 +48,25 @@ return {
 			}
 		},
 		{
-			actor = 10600151,
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600151,
 			nameColor = "#A9F548FF",
 			say = "While my camera is thrown in some other direction, I'm straddled by someone with animal ears.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 10600151,
-			side = 2,
-			bgName = "star_level_bg_520",
 			spine = true,
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_520",
+			actor = 10600151,
 			nameColor = "#A9F548FF",
 			say = "Hehehe! Caught you, Commander.",
 			typewriter = {
@@ -74,17 +74,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -92,14 +92,14 @@ return {
 			}
 		},
 		{
-			actor = 10600151,
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600151,
 			nameColor = "#A9F548FF",
 			say = "With her hands on either side of my head, she lowers her hips onto mine, pinning me beneath her. I'm unable to even sit up, let alone escape.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -123,10 +123,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Yukino? What's going on...",
 			typewriter = {
 				speed = 0.05,
@@ -147,14 +147,14 @@ return {
 			}
 		},
 		{
-			actor = 10600151,
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600151,
 			nameColor = "#A9F548FF",
 			say = "As she crouches even closer to me, her eyes sparkle, evidently proud of her successful ambush.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -194,10 +194,10 @@ return {
 			bgName = "star_level_bg_520",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "And that makes me...",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			bgName = "star_level_bg_520",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Okay... Can you get off of me first, though?",
 			typewriter = {
 				speed = 0.05,
@@ -321,14 +321,14 @@ return {
 			}
 		},
 		{
-			actor = 10600151,
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600151,
 			nameColor = "#A9F548FF",
 			say = "Instead of getting off of me, she leans even closer with a mischievous grin on her face.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -352,10 +352,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You put a lot of thought into that name, huh?",
 			typewriter = {
 				speed = 0.05,
@@ -411,10 +411,10 @@ return {
 			bgName = "star_level_bg_520",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I don't remember agreeing to this...",
 			typewriter = {
 				speed = 0.05,
@@ -435,28 +435,28 @@ return {
 			}
 		},
 		{
-			actor = 10600151,
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600151,
 			nameColor = "#A9F548FF",
 			say = "She twirls around and dashes off into a sunlit clearing.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 10600151,
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600151,
 			nameColor = "#A9F548FF",
 			say = "When she turns to face me again, her hair and animal ears shimmer in the light.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

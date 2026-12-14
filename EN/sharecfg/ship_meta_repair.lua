@@ -3431,9 +3431,9 @@ pg.base.ship_meta_repair = {}
 
 ;(function()
 	pg.base.ship_meta_repair[1301] = {
-		id = 1301,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1301,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -3441,9 +3441,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1302] = {
-		id = 1302,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1302,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -3451,9 +3451,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1303] = {
-		id = 1303,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1303,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -3461,9 +3461,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1304] = {
-		id = 1304,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1304,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -3471,9 +3471,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1305] = {
-		id = 1305,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1305,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -3481,9 +3481,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1306] = {
-		id = 1306,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1306,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -3491,9 +3491,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1307] = {
-		id = 1307,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1307,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -3501,9 +3501,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1308] = {
-		id = 1308,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1308,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -3511,9 +3511,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1309] = {
-		id = 1309,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1309,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -3521,9 +3521,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1310] = {
-		id = 1310,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1310,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -3531,9 +3531,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1311] = {
-		id = 1311,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1311,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -3541,9 +3541,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1312] = {
-		id = 1312,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1312,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -3551,9 +3551,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1313] = {
-		id = 1313,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1313,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -3561,9 +3561,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1314] = {
-		id = 1314,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1314,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -3571,9 +3571,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1315] = {
-		id = 1315,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1315,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -3581,9 +3581,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1316] = {
-		id = 1316,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1316,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -3591,9 +3591,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1317] = {
-		id = 1317,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1317,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -3601,9 +3601,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1318] = {
-		id = 1318,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1318,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -3611,9 +3611,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1319] = {
-		id = 1319,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1319,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -3621,9 +3621,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1320] = {
-		id = 1320,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1320,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -3631,9 +3631,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1321] = {
-		id = 1321,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1321,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -3641,9 +3641,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1322] = {
-		id = 1322,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1322,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -3651,9 +3651,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1323] = {
-		id = 1323,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1323,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -3661,9 +3661,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1324] = {
-		id = 1324,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1324,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -3671,9 +3671,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1325] = {
-		id = 1325,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1325,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -3681,9 +3681,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1326] = {
-		id = 1326,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1326,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -3691,9 +3691,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1327] = {
-		id = 1327,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1327,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -3701,9 +3701,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1328] = {
-		id = 1328,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1328,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -3711,9 +3711,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1329] = {
-		id = 1329,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1329,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -3721,9 +3721,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1330] = {
-		id = 1330,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 1330,
 		item_num = 28,
 		effect_attr = {
 			"air",
@@ -3731,9 +3731,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1401] = {
-		id = 1401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -3741,9 +3741,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1402] = {
-		id = 1402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -3751,9 +3751,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1403] = {
-		id = 1403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -3761,9 +3761,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1404] = {
-		id = 1404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -3771,9 +3771,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1405] = {
-		id = 1405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -3781,9 +3781,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1406] = {
-		id = 1406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -3791,9 +3791,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1407] = {
-		id = 1407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -3801,9 +3801,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1408] = {
-		id = 1408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -3811,9 +3811,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1409] = {
-		id = 1409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -3821,9 +3821,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1410] = {
-		id = 1410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -3831,9 +3831,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1411] = {
-		id = 1411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -3841,9 +3841,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1412] = {
-		id = 1412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -3851,9 +3851,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1413] = {
-		id = 1413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -3861,9 +3861,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1414] = {
-		id = 1414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -3871,9 +3871,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1415] = {
-		id = 1415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -3881,9 +3881,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1416] = {
-		id = 1416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -3891,9 +3891,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1417] = {
-		id = 1417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -3901,9 +3901,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1418] = {
-		id = 1418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -3911,9 +3911,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1419] = {
-		id = 1419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -3921,9 +3921,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[1420] = {
-		id = 1420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 1420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -3931,9 +3931,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2301] = {
-		id = 2301,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2301,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -3941,9 +3941,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2302] = {
-		id = 2302,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2302,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -3951,9 +3951,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2303] = {
-		id = 2303,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2303,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -3961,9 +3961,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2304] = {
-		id = 2304,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2304,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -3971,9 +3971,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2305] = {
-		id = 2305,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2305,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -3981,9 +3981,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2306] = {
-		id = 2306,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2306,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -3991,9 +3991,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2307] = {
-		id = 2307,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2307,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -4001,9 +4001,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2308] = {
-		id = 2308,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2308,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -4011,9 +4011,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2309] = {
-		id = 2309,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2309,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -4021,9 +4021,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2310] = {
-		id = 2310,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2310,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -4031,9 +4031,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2311] = {
-		id = 2311,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2311,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -4041,9 +4041,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2312] = {
-		id = 2312,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2312,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -4051,9 +4051,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2313] = {
-		id = 2313,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2313,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -4061,9 +4061,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2314] = {
-		id = 2314,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2314,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -4071,9 +4071,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2315] = {
-		id = 2315,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2315,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -4081,9 +4081,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2316] = {
-		id = 2316,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2316,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -4091,9 +4091,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2317] = {
-		id = 2317,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2317,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -4101,9 +4101,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2318] = {
-		id = 2318,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2318,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -4111,9 +4111,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2319] = {
-		id = 2319,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2319,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -4121,9 +4121,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2320] = {
-		id = 2320,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2320,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -4131,9 +4131,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2321] = {
-		id = 2321,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2321,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -4141,9 +4141,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2322] = {
-		id = 2322,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2322,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -4151,9 +4151,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2323] = {
-		id = 2323,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2323,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -4161,9 +4161,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2324] = {
-		id = 2324,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2324,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -4171,9 +4171,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2325] = {
-		id = 2325,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2325,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -4181,9 +4181,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2326] = {
-		id = 2326,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2326,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -4191,9 +4191,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2327] = {
-		id = 2327,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2327,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -4201,9 +4201,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2328] = {
-		id = 2328,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2328,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -4211,9 +4211,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2329] = {
-		id = 2329,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2329,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -4221,9 +4221,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2330] = {
-		id = 2330,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 2330,
 		item_num = 28,
 		effect_attr = {
 			"air",
@@ -4231,9 +4231,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2401] = {
-		id = 2401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -4241,9 +4241,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2402] = {
-		id = 2402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -4251,9 +4251,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2403] = {
-		id = 2403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -4261,9 +4261,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2404] = {
-		id = 2404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -4271,9 +4271,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2405] = {
-		id = 2405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -4281,9 +4281,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2406] = {
-		id = 2406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -4291,9 +4291,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2407] = {
-		id = 2407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -4301,9 +4301,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2408] = {
-		id = 2408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -4311,9 +4311,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2409] = {
-		id = 2409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -4321,9 +4321,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2410] = {
-		id = 2410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -4331,9 +4331,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2411] = {
-		id = 2411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -4341,9 +4341,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2412] = {
-		id = 2412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -4351,9 +4351,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2413] = {
-		id = 2413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -4361,9 +4361,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2414] = {
-		id = 2414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -4371,9 +4371,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2415] = {
-		id = 2415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -4381,9 +4381,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2416] = {
-		id = 2416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -4391,9 +4391,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2417] = {
-		id = 2417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -4401,9 +4401,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2418] = {
-		id = 2418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -4411,9 +4411,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2419] = {
-		id = 2419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -4421,9 +4421,9 @@ pg.base.ship_meta_repair = {}
 		}
 	}
 	pg.base.ship_meta_repair[2420] = {
-		id = 2420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 2420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -4433,9 +4433,9 @@ pg.base.ship_meta_repair = {}
 end)()
 ;(function()
 	pg.base.ship_meta_repair[3101] = {
-		id = 3101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -4443,9 +4443,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3102] = {
-		id = 3102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -4453,9 +4453,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3103] = {
-		id = 3103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -4463,9 +4463,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3104] = {
-		id = 3104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -4473,9 +4473,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3105] = {
-		id = 3105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -4483,9 +4483,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3106] = {
-		id = 3106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -4493,9 +4493,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3107] = {
-		id = 3107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -4503,9 +4503,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3108] = {
-		id = 3108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -4513,9 +4513,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3109] = {
-		id = 3109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -4523,9 +4523,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3110] = {
-		id = 3110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -4533,9 +4533,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3111] = {
-		id = 3111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -4543,9 +4543,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3112] = {
-		id = 3112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -4553,9 +4553,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3113] = {
-		id = 3113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -4563,9 +4563,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3114] = {
-		id = 3114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -4573,9 +4573,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3115] = {
-		id = 3115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -4583,9 +4583,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3116] = {
-		id = 3116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -4593,9 +4593,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3117] = {
-		id = 3117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -4603,9 +4603,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3118] = {
-		id = 3118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -4613,9 +4613,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3119] = {
-		id = 3119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -4623,9 +4623,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3120] = {
-		id = 3120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 3120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -4633,9 +4633,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3401] = {
-		id = 3401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -4643,9 +4643,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3402] = {
-		id = 3402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -4653,9 +4653,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3403] = {
-		id = 3403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -4663,9 +4663,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3404] = {
-		id = 3404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -4673,9 +4673,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3405] = {
-		id = 3405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -4683,9 +4683,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3406] = {
-		id = 3406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -4693,9 +4693,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3407] = {
-		id = 3407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -4703,9 +4703,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3408] = {
-		id = 3408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -4713,9 +4713,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3409] = {
-		id = 3409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -4723,9 +4723,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3410] = {
-		id = 3410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -4733,9 +4733,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3411] = {
-		id = 3411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -4743,9 +4743,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3412] = {
-		id = 3412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -4753,9 +4753,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3413] = {
-		id = 3413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -4763,9 +4763,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3414] = {
-		id = 3414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -4773,9 +4773,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3415] = {
-		id = 3415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -4783,9 +4783,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3416] = {
-		id = 3416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -4793,9 +4793,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3417] = {
-		id = 3417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -4803,9 +4803,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3418] = {
-		id = 3418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -4813,9 +4813,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3419] = {
-		id = 3419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -4823,9 +4823,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3420] = {
-		id = 3420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -4833,9 +4833,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3421] = {
-		id = 3421,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3421,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -4843,9 +4843,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3422] = {
-		id = 3422,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3422,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -4853,9 +4853,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3423] = {
-		id = 3423,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3423,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -4863,9 +4863,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3424] = {
-		id = 3424,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3424,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -4873,9 +4873,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3425] = {
-		id = 3425,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3425,
 		item_num = 24,
 		effect_attr = {
 			"reload",
@@ -4883,9 +4883,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3426] = {
-		id = 3426,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3426,
 		item_num = 24,
 		effect_attr = {
 			"reload",
@@ -4893,9 +4893,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3427] = {
-		id = 3427,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3427,
 		item_num = 24,
 		effect_attr = {
 			"reload",
@@ -4903,9 +4903,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3428] = {
-		id = 3428,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3428,
 		item_num = 24,
 		effect_attr = {
 			"reload",
@@ -4913,9 +4913,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3429] = {
-		id = 3429,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3429,
 		item_num = 24,
 		effect_attr = {
 			"reload",
@@ -4923,9 +4923,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[3430] = {
-		id = 3430,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 3430,
 		item_num = 28,
 		effect_attr = {
 			"reload",
@@ -4933,9 +4933,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4301] = {
-		id = 4301,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4301,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -4943,9 +4943,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4302] = {
-		id = 4302,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4302,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -4953,9 +4953,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4303] = {
-		id = 4303,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4303,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -4963,9 +4963,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4304] = {
-		id = 4304,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4304,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -4973,9 +4973,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4305] = {
-		id = 4305,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4305,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -4983,9 +4983,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4306] = {
-		id = 4306,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4306,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -4993,9 +4993,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4307] = {
-		id = 4307,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4307,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -5003,9 +5003,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4308] = {
-		id = 4308,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4308,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -5013,9 +5013,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4309] = {
-		id = 4309,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4309,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -5023,9 +5023,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4310] = {
-		id = 4310,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4310,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -5033,9 +5033,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4311] = {
-		id = 4311,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4311,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -5043,9 +5043,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4312] = {
-		id = 4312,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4312,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -5053,9 +5053,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4313] = {
-		id = 4313,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4313,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -5063,9 +5063,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4314] = {
-		id = 4314,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4314,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -5073,9 +5073,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4315] = {
-		id = 4315,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4315,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -5083,9 +5083,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4316] = {
-		id = 4316,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4316,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -5093,9 +5093,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4317] = {
-		id = 4317,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4317,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -5103,9 +5103,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4318] = {
-		id = 4318,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4318,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -5113,9 +5113,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4319] = {
-		id = 4319,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4319,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -5123,9 +5123,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4320] = {
-		id = 4320,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4320,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -5133,9 +5133,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4321] = {
-		id = 4321,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4321,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -5143,9 +5143,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4322] = {
-		id = 4322,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4322,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -5153,9 +5153,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4323] = {
-		id = 4323,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4323,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -5163,9 +5163,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4324] = {
-		id = 4324,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4324,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -5173,9 +5173,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4325] = {
-		id = 4325,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4325,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -5183,9 +5183,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4326] = {
-		id = 4326,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4326,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -5193,9 +5193,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4327] = {
-		id = 4327,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4327,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -5203,9 +5203,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4328] = {
-		id = 4328,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4328,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -5213,9 +5213,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4329] = {
-		id = 4329,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4329,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -5223,9 +5223,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4330] = {
-		id = 4330,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 4330,
 		item_num = 28,
 		effect_attr = {
 			"air",
@@ -5233,9 +5233,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4401] = {
-		id = 4401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -5243,9 +5243,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4402] = {
-		id = 4402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -5253,9 +5253,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4403] = {
-		id = 4403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -5263,9 +5263,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4404] = {
-		id = 4404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -5273,9 +5273,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4405] = {
-		id = 4405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -5283,9 +5283,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4406] = {
-		id = 4406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -5293,9 +5293,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4407] = {
-		id = 4407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -5303,9 +5303,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4408] = {
-		id = 4408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -5313,9 +5313,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4409] = {
-		id = 4409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -5323,9 +5323,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4410] = {
-		id = 4410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -5333,9 +5333,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4411] = {
-		id = 4411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -5343,9 +5343,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4412] = {
-		id = 4412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -5353,9 +5353,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4413] = {
-		id = 4413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -5363,9 +5363,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4414] = {
-		id = 4414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -5373,9 +5373,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4415] = {
-		id = 4415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -5383,9 +5383,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4416] = {
-		id = 4416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -5393,9 +5393,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4417] = {
-		id = 4417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -5403,9 +5403,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4418] = {
-		id = 4418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -5413,9 +5413,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4419] = {
-		id = 4419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -5423,9 +5423,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[4420] = {
-		id = 4420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 4420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -5435,9 +5435,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[5101] = {
-		id = 5101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -5445,9 +5445,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5102] = {
-		id = 5102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -5455,9 +5455,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5103] = {
-		id = 5103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -5465,9 +5465,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5104] = {
-		id = 5104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -5475,9 +5475,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5105] = {
-		id = 5105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -5485,9 +5485,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5106] = {
-		id = 5106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -5495,9 +5495,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5107] = {
-		id = 5107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -5505,9 +5505,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5108] = {
-		id = 5108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -5515,9 +5515,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5109] = {
-		id = 5109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -5525,9 +5525,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5110] = {
-		id = 5110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -5535,9 +5535,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5111] = {
-		id = 5111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -5545,9 +5545,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5112] = {
-		id = 5112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -5555,9 +5555,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5113] = {
-		id = 5113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -5565,9 +5565,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5114] = {
-		id = 5114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -5575,9 +5575,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5115] = {
-		id = 5115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -5585,9 +5585,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5116] = {
-		id = 5116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -5595,9 +5595,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5117] = {
-		id = 5117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -5605,9 +5605,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5118] = {
-		id = 5118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -5615,9 +5615,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5119] = {
-		id = 5119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -5625,9 +5625,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5120] = {
-		id = 5120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -5635,9 +5635,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5121] = {
-		id = 5121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -5645,9 +5645,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5122] = {
-		id = 5122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -5655,9 +5655,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5123] = {
-		id = 5123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -5665,9 +5665,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5124] = {
-		id = 5124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -5675,9 +5675,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5125] = {
-		id = 5125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -5685,9 +5685,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5126] = {
-		id = 5126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -5695,9 +5695,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5127] = {
-		id = 5127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -5705,9 +5705,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5128] = {
-		id = 5128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -5715,9 +5715,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5129] = {
-		id = 5129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -5725,9 +5725,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5130] = {
-		id = 5130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 5130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -5735,9 +5735,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5401] = {
-		id = 5401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -5745,9 +5745,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5402] = {
-		id = 5402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -5755,9 +5755,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5403] = {
-		id = 5403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -5765,9 +5765,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5404] = {
-		id = 5404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -5775,9 +5775,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5405] = {
-		id = 5405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -5785,9 +5785,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5406] = {
-		id = 5406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -5795,9 +5795,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5407] = {
-		id = 5407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -5805,9 +5805,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5408] = {
-		id = 5408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -5815,9 +5815,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5409] = {
-		id = 5409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -5825,9 +5825,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5410] = {
-		id = 5410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -5835,9 +5835,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5411] = {
-		id = 5411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -5845,9 +5845,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5412] = {
-		id = 5412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -5855,9 +5855,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5413] = {
-		id = 5413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -5865,9 +5865,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5414] = {
-		id = 5414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -5875,9 +5875,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5415] = {
-		id = 5415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -5885,9 +5885,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5416] = {
-		id = 5416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -5895,9 +5895,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5417] = {
-		id = 5417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -5905,9 +5905,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5418] = {
-		id = 5418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -5915,9 +5915,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5419] = {
-		id = 5419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -5925,9 +5925,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[5420] = {
-		id = 5420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 5420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -5935,9 +5935,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6301] = {
-		id = 6301,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6301,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -5945,9 +5945,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6302] = {
-		id = 6302,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6302,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -5955,9 +5955,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6303] = {
-		id = 6303,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6303,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -5965,9 +5965,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6304] = {
-		id = 6304,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6304,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -5975,9 +5975,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6305] = {
-		id = 6305,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6305,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -5985,9 +5985,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6306] = {
-		id = 6306,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6306,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -5995,9 +5995,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6307] = {
-		id = 6307,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6307,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -6005,9 +6005,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6308] = {
-		id = 6308,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6308,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -6015,9 +6015,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6309] = {
-		id = 6309,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6309,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -6025,9 +6025,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6310] = {
-		id = 6310,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6310,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -6035,9 +6035,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6311] = {
-		id = 6311,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6311,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -6045,9 +6045,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6312] = {
-		id = 6312,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6312,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -6055,9 +6055,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6313] = {
-		id = 6313,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6313,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -6065,9 +6065,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6314] = {
-		id = 6314,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6314,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -6075,9 +6075,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6315] = {
-		id = 6315,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6315,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -6085,9 +6085,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6316] = {
-		id = 6316,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6316,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -6095,9 +6095,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6317] = {
-		id = 6317,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6317,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -6105,9 +6105,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6318] = {
-		id = 6318,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6318,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -6115,9 +6115,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6319] = {
-		id = 6319,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6319,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -6125,9 +6125,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6320] = {
-		id = 6320,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6320,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -6135,9 +6135,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6321] = {
-		id = 6321,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6321,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -6145,9 +6145,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6322] = {
-		id = 6322,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6322,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -6155,9 +6155,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6323] = {
-		id = 6323,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6323,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -6165,9 +6165,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6324] = {
-		id = 6324,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6324,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -6175,9 +6175,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6325] = {
-		id = 6325,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6325,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -6185,9 +6185,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6326] = {
-		id = 6326,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6326,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -6195,9 +6195,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6327] = {
-		id = 6327,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6327,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -6205,9 +6205,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6328] = {
-		id = 6328,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6328,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -6215,9 +6215,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6329] = {
-		id = 6329,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6329,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -6225,9 +6225,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6330] = {
-		id = 6330,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 6330,
 		item_num = 28,
 		effect_attr = {
 			"air",
@@ -6235,9 +6235,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6401] = {
-		id = 6401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -6245,9 +6245,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6402] = {
-		id = 6402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -6255,9 +6255,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6403] = {
-		id = 6403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -6265,9 +6265,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6404] = {
-		id = 6404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -6275,9 +6275,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6405] = {
-		id = 6405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -6285,9 +6285,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6406] = {
-		id = 6406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -6295,9 +6295,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6407] = {
-		id = 6407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -6305,9 +6305,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6408] = {
-		id = 6408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -6315,9 +6315,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6409] = {
-		id = 6409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -6325,9 +6325,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6410] = {
-		id = 6410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -6335,9 +6335,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6411] = {
-		id = 6411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -6345,9 +6345,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6412] = {
-		id = 6412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -6355,9 +6355,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6413] = {
-		id = 6413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -6365,9 +6365,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6414] = {
-		id = 6414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -6375,9 +6375,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6415] = {
-		id = 6415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -6385,9 +6385,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6416] = {
-		id = 6416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -6395,9 +6395,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6417] = {
-		id = 6417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -6405,9 +6405,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6418] = {
-		id = 6418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -6415,9 +6415,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6419] = {
-		id = 6419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -6425,9 +6425,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[6420] = {
-		id = 6420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 6420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -6437,9 +6437,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[7101] = {
-		id = 7101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -6447,9 +6447,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7102] = {
-		id = 7102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -6457,9 +6457,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7103] = {
-		id = 7103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -6467,9 +6467,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7104] = {
-		id = 7104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -6477,9 +6477,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7105] = {
-		id = 7105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -6487,9 +6487,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7106] = {
-		id = 7106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -6497,9 +6497,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7107] = {
-		id = 7107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -6507,9 +6507,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7108] = {
-		id = 7108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -6517,9 +6517,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7109] = {
-		id = 7109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -6527,9 +6527,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7110] = {
-		id = 7110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -6537,9 +6537,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7111] = {
-		id = 7111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -6547,9 +6547,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7112] = {
-		id = 7112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -6557,9 +6557,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7113] = {
-		id = 7113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -6567,9 +6567,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7114] = {
-		id = 7114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -6577,9 +6577,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7115] = {
-		id = 7115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -6587,9 +6587,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7116] = {
-		id = 7116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -6597,9 +6597,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7117] = {
-		id = 7117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -6607,9 +6607,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7118] = {
-		id = 7118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -6617,9 +6617,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7119] = {
-		id = 7119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -6627,9 +6627,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7120] = {
-		id = 7120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -6637,9 +6637,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7121] = {
-		id = 7121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -6647,9 +6647,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7122] = {
-		id = 7122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -6657,9 +6657,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7123] = {
-		id = 7123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -6667,9 +6667,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7124] = {
-		id = 7124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -6677,9 +6677,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7125] = {
-		id = 7125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -6687,9 +6687,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7126] = {
-		id = 7126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -6697,9 +6697,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7127] = {
-		id = 7127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -6707,9 +6707,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7128] = {
-		id = 7128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -6717,9 +6717,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7129] = {
-		id = 7129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -6727,9 +6727,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7130] = {
-		id = 7130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 7130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -6737,9 +6737,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7201] = {
-		id = 7201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 7201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -6747,9 +6747,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7202] = {
-		id = 7202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 7202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -6757,9 +6757,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7203] = {
-		id = 7203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 7203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -6767,9 +6767,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7204] = {
-		id = 7204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 7204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -6777,9 +6777,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7205] = {
-		id = 7205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 7205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -6787,9 +6787,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7206] = {
-		id = 7206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 7206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -6797,9 +6797,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7207] = {
-		id = 7207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 7207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -6807,9 +6807,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7208] = {
-		id = 7208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 7208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -6817,9 +6817,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7209] = {
-		id = 7209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 7209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -6827,9 +6827,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7210] = {
-		id = 7210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 7210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -6837,9 +6837,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7401] = {
-		id = 7401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -6847,9 +6847,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7402] = {
-		id = 7402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -6857,9 +6857,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7403] = {
-		id = 7403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -6867,9 +6867,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7404] = {
-		id = 7404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -6877,9 +6877,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7405] = {
-		id = 7405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -6887,9 +6887,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7406] = {
-		id = 7406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -6897,9 +6897,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7407] = {
-		id = 7407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -6907,9 +6907,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7408] = {
-		id = 7408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -6917,9 +6917,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7409] = {
-		id = 7409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -6927,9 +6927,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7410] = {
-		id = 7410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -6937,9 +6937,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7411] = {
-		id = 7411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -6947,9 +6947,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7412] = {
-		id = 7412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -6957,9 +6957,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7413] = {
-		id = 7413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -6967,9 +6967,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7414] = {
-		id = 7414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -6977,9 +6977,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7415] = {
-		id = 7415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -6987,9 +6987,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7416] = {
-		id = 7416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -6997,9 +6997,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7417] = {
-		id = 7417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -7007,9 +7007,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7418] = {
-		id = 7418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -7017,9 +7017,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7419] = {
-		id = 7419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -7027,9 +7027,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[7420] = {
-		id = 7420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 7420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -7037,9 +7037,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8301] = {
-		id = 8301,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8301,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -7047,9 +7047,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8302] = {
-		id = 8302,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8302,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -7057,9 +7057,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8303] = {
-		id = 8303,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8303,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -7067,9 +7067,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8304] = {
-		id = 8304,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8304,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -7077,9 +7077,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8305] = {
-		id = 8305,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8305,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -7087,9 +7087,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8306] = {
-		id = 8306,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8306,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -7097,9 +7097,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8307] = {
-		id = 8307,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8307,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -7107,9 +7107,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8308] = {
-		id = 8308,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8308,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -7117,9 +7117,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8309] = {
-		id = 8309,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8309,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -7127,9 +7127,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8310] = {
-		id = 8310,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8310,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -7137,9 +7137,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8311] = {
-		id = 8311,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8311,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -7147,9 +7147,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8312] = {
-		id = 8312,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8312,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -7157,9 +7157,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8313] = {
-		id = 8313,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8313,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -7167,9 +7167,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8314] = {
-		id = 8314,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8314,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -7177,9 +7177,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8315] = {
-		id = 8315,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8315,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -7187,9 +7187,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8316] = {
-		id = 8316,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8316,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -7197,9 +7197,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8317] = {
-		id = 8317,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8317,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -7207,9 +7207,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8318] = {
-		id = 8318,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8318,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -7217,9 +7217,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8319] = {
-		id = 8319,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8319,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -7227,9 +7227,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8320] = {
-		id = 8320,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8320,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -7237,9 +7237,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8321] = {
-		id = 8321,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8321,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -7247,9 +7247,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8322] = {
-		id = 8322,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8322,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -7257,9 +7257,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8323] = {
-		id = 8323,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8323,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -7267,9 +7267,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8324] = {
-		id = 8324,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8324,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -7277,9 +7277,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8325] = {
-		id = 8325,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8325,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -7287,9 +7287,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8326] = {
-		id = 8326,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8326,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -7297,9 +7297,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8327] = {
-		id = 8327,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8327,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -7307,9 +7307,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8328] = {
-		id = 8328,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8328,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -7317,9 +7317,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8329] = {
-		id = 8329,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8329,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -7327,9 +7327,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8330] = {
-		id = 8330,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 8330,
 		item_num = 28,
 		effect_attr = {
 			"air",
@@ -7337,9 +7337,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8401] = {
-		id = 8401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -7347,9 +7347,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8402] = {
-		id = 8402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -7357,9 +7357,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8403] = {
-		id = 8403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -7367,9 +7367,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8404] = {
-		id = 8404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -7377,9 +7377,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8405] = {
-		id = 8405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -7387,9 +7387,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8406] = {
-		id = 8406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -7397,9 +7397,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8407] = {
-		id = 8407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -7407,9 +7407,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8408] = {
-		id = 8408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -7417,9 +7417,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8409] = {
-		id = 8409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -7427,9 +7427,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8410] = {
-		id = 8410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -7439,9 +7439,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[8411] = {
-		id = 8411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -7449,9 +7449,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8412] = {
-		id = 8412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -7459,9 +7459,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8413] = {
-		id = 8413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -7469,9 +7469,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8414] = {
-		id = 8414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -7479,9 +7479,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8415] = {
-		id = 8415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -7489,9 +7489,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8416] = {
-		id = 8416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -7499,9 +7499,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8417] = {
-		id = 8417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -7509,9 +7509,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8418] = {
-		id = 8418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -7519,9 +7519,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8419] = {
-		id = 8419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -7529,9 +7529,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[8420] = {
-		id = 8420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 8420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -7539,9 +7539,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9101] = {
-		id = 9101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -7549,9 +7549,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9102] = {
-		id = 9102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -7559,9 +7559,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9103] = {
-		id = 9103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -7569,9 +7569,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9104] = {
-		id = 9104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -7579,9 +7579,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9105] = {
-		id = 9105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -7589,9 +7589,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9106] = {
-		id = 9106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -7599,9 +7599,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9107] = {
-		id = 9107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -7609,9 +7609,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9108] = {
-		id = 9108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -7619,9 +7619,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9109] = {
-		id = 9109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -7629,9 +7629,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9110] = {
-		id = 9110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -7639,9 +7639,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9111] = {
-		id = 9111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -7649,9 +7649,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9112] = {
-		id = 9112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -7659,9 +7659,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9113] = {
-		id = 9113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -7669,9 +7669,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9114] = {
-		id = 9114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -7679,9 +7679,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9115] = {
-		id = 9115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -7689,9 +7689,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9116] = {
-		id = 9116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -7699,9 +7699,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9117] = {
-		id = 9117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -7709,9 +7709,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9118] = {
-		id = 9118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -7719,9 +7719,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9119] = {
-		id = 9119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -7729,9 +7729,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9120] = {
-		id = 9120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -7739,9 +7739,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9121] = {
-		id = 9121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -7749,9 +7749,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9122] = {
-		id = 9122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -7759,9 +7759,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9123] = {
-		id = 9123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -7769,9 +7769,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9124] = {
-		id = 9124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -7779,9 +7779,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9125] = {
-		id = 9125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -7789,9 +7789,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9126] = {
-		id = 9126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -7799,9 +7799,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9127] = {
-		id = 9127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -7809,9 +7809,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9128] = {
-		id = 9128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -7819,9 +7819,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9129] = {
-		id = 9129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -7829,9 +7829,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9130] = {
-		id = 9130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 9130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -7839,9 +7839,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9201] = {
-		id = 9201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 9201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -7849,9 +7849,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9202] = {
-		id = 9202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 9202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -7859,9 +7859,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9203] = {
-		id = 9203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 9203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -7869,9 +7869,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9204] = {
-		id = 9204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 9204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -7879,9 +7879,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9205] = {
-		id = 9205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 9205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -7889,9 +7889,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9206] = {
-		id = 9206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 9206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -7899,9 +7899,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9207] = {
-		id = 9207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 9207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -7909,9 +7909,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9208] = {
-		id = 9208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 9208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -7919,9 +7919,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9209] = {
-		id = 9209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 9209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -7929,9 +7929,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9210] = {
-		id = 9210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 9210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -7939,9 +7939,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9401] = {
-		id = 9401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -7949,9 +7949,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9402] = {
-		id = 9402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -7959,9 +7959,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9403] = {
-		id = 9403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -7969,9 +7969,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9404] = {
-		id = 9404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -7979,9 +7979,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9405] = {
-		id = 9405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -7989,9 +7989,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9406] = {
-		id = 9406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -7999,9 +7999,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9407] = {
-		id = 9407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -8009,9 +8009,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9408] = {
-		id = 9408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -8019,9 +8019,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9409] = {
-		id = 9409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -8029,9 +8029,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9410] = {
-		id = 9410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -8039,9 +8039,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9411] = {
-		id = 9411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -8049,9 +8049,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9412] = {
-		id = 9412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -8059,9 +8059,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9413] = {
-		id = 9413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -8069,9 +8069,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9414] = {
-		id = 9414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -8079,9 +8079,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9415] = {
-		id = 9415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -8089,9 +8089,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9416] = {
-		id = 9416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -8099,9 +8099,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9417] = {
-		id = 9417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -8109,9 +8109,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9418] = {
-		id = 9418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -8119,9 +8119,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9419] = {
-		id = 9419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -8129,9 +8129,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[9420] = {
-		id = 9420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 9420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -8139,9 +8139,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10101] = {
-		id = 10101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -8149,9 +8149,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10102] = {
-		id = 10102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -8159,9 +8159,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10103] = {
-		id = 10103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -8169,9 +8169,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10104] = {
-		id = 10104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -8179,9 +8179,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10105] = {
-		id = 10105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -8189,9 +8189,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10106] = {
-		id = 10106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -8199,9 +8199,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10107] = {
-		id = 10107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -8209,9 +8209,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10108] = {
-		id = 10108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -8219,9 +8219,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10109] = {
-		id = 10109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -8229,9 +8229,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10110] = {
-		id = 10110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -8239,9 +8239,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10111] = {
-		id = 10111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -8249,9 +8249,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10112] = {
-		id = 10112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -8259,9 +8259,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10113] = {
-		id = 10113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -8269,9 +8269,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10114] = {
-		id = 10114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -8279,9 +8279,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10115] = {
-		id = 10115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -8289,9 +8289,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10116] = {
-		id = 10116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -8299,9 +8299,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10117] = {
-		id = 10117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -8309,9 +8309,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10118] = {
-		id = 10118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -8319,9 +8319,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10119] = {
-		id = 10119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -8329,9 +8329,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10120] = {
-		id = 10120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -8339,9 +8339,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10121] = {
-		id = 10121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -8349,9 +8349,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10122] = {
-		id = 10122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -8359,9 +8359,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10123] = {
-		id = 10123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -8369,9 +8369,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10124] = {
-		id = 10124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -8379,9 +8379,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10125] = {
-		id = 10125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -8389,9 +8389,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10126] = {
-		id = 10126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -8399,9 +8399,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10127] = {
-		id = 10127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -8409,9 +8409,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10128] = {
-		id = 10128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -8419,9 +8419,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10129] = {
-		id = 10129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -8429,9 +8429,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10130] = {
-		id = 10130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 10130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -8441,9 +8441,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[10401] = {
-		id = 10401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -8451,9 +8451,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10402] = {
-		id = 10402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -8461,9 +8461,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10403] = {
-		id = 10403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -8471,9 +8471,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10404] = {
-		id = 10404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -8481,9 +8481,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10405] = {
-		id = 10405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -8491,9 +8491,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10406] = {
-		id = 10406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -8501,9 +8501,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10407] = {
-		id = 10407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -8511,9 +8511,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10408] = {
-		id = 10408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -8521,9 +8521,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10409] = {
-		id = 10409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -8531,9 +8531,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10410] = {
-		id = 10410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -8541,9 +8541,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10411] = {
-		id = 10411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -8551,9 +8551,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10412] = {
-		id = 10412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -8561,9 +8561,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10413] = {
-		id = 10413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -8571,9 +8571,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10414] = {
-		id = 10414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -8581,9 +8581,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10415] = {
-		id = 10415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -8591,9 +8591,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10416] = {
-		id = 10416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -8601,9 +8601,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10417] = {
-		id = 10417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -8611,9 +8611,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10418] = {
-		id = 10418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -8621,9 +8621,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10419] = {
-		id = 10419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -8631,9 +8631,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[10420] = {
-		id = 10420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 10420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -8641,9 +8641,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11101] = {
-		id = 11101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 11101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -8651,9 +8651,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11102] = {
-		id = 11102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 11102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -8661,9 +8661,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11103] = {
-		id = 11103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 11103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -8671,9 +8671,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11104] = {
-		id = 11104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 11104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -8681,9 +8681,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11105] = {
-		id = 11105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 11105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -8691,9 +8691,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11106] = {
-		id = 11106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 11106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -8701,9 +8701,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11107] = {
-		id = 11107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 11107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -8711,9 +8711,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11108] = {
-		id = 11108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 11108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -8721,9 +8721,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11109] = {
-		id = 11109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 11109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -8731,9 +8731,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11110] = {
-		id = 11110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 11110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -8741,9 +8741,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11201] = {
-		id = 11201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -8751,9 +8751,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11202] = {
-		id = 11202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -8761,9 +8761,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11203] = {
-		id = 11203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -8771,9 +8771,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11204] = {
-		id = 11204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -8781,9 +8781,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11205] = {
-		id = 11205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -8791,9 +8791,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11206] = {
-		id = 11206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -8801,9 +8801,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11207] = {
-		id = 11207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -8811,9 +8811,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11208] = {
-		id = 11208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -8821,9 +8821,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11209] = {
-		id = 11209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -8831,9 +8831,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11210] = {
-		id = 11210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -8841,9 +8841,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11211] = {
-		id = 11211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -8851,9 +8851,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11212] = {
-		id = 11212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -8861,9 +8861,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11213] = {
-		id = 11213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -8871,9 +8871,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11214] = {
-		id = 11214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -8881,9 +8881,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11215] = {
-		id = 11215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -8891,9 +8891,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11216] = {
-		id = 11216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -8901,9 +8901,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11217] = {
-		id = 11217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -8911,9 +8911,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11218] = {
-		id = 11218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -8921,9 +8921,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11219] = {
-		id = 11219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -8931,9 +8931,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11220] = {
-		id = 11220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 11220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -8941,9 +8941,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11401] = {
-		id = 11401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -8951,9 +8951,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11402] = {
-		id = 11402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -8961,9 +8961,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11403] = {
-		id = 11403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -8971,9 +8971,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11404] = {
-		id = 11404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -8981,9 +8981,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11405] = {
-		id = 11405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -8991,9 +8991,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11406] = {
-		id = 11406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -9001,9 +9001,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11407] = {
-		id = 11407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -9011,9 +9011,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11408] = {
-		id = 11408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -9021,9 +9021,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11409] = {
-		id = 11409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -9031,9 +9031,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11410] = {
-		id = 11410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -9041,9 +9041,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11411] = {
-		id = 11411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -9051,9 +9051,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11412] = {
-		id = 11412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -9061,9 +9061,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11413] = {
-		id = 11413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -9071,9 +9071,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11414] = {
-		id = 11414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -9081,9 +9081,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11415] = {
-		id = 11415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -9091,9 +9091,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11416] = {
-		id = 11416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -9101,9 +9101,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11417] = {
-		id = 11417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -9111,9 +9111,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11418] = {
-		id = 11418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -9121,9 +9121,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11419] = {
-		id = 11419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -9131,9 +9131,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[11420] = {
-		id = 11420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 11420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -9141,9 +9141,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12101] = {
-		id = 12101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -9151,9 +9151,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12102] = {
-		id = 12102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -9161,9 +9161,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12103] = {
-		id = 12103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -9171,9 +9171,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12104] = {
-		id = 12104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -9181,9 +9181,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12105] = {
-		id = 12105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -9191,9 +9191,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12106] = {
-		id = 12106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -9201,9 +9201,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12107] = {
-		id = 12107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -9211,9 +9211,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12108] = {
-		id = 12108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -9221,9 +9221,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12109] = {
-		id = 12109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -9231,9 +9231,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12110] = {
-		id = 12110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -9241,9 +9241,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12111] = {
-		id = 12111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -9251,9 +9251,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12112] = {
-		id = 12112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -9261,9 +9261,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12113] = {
-		id = 12113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -9271,9 +9271,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12114] = {
-		id = 12114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -9281,9 +9281,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12115] = {
-		id = 12115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -9291,9 +9291,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12116] = {
-		id = 12116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -9301,9 +9301,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12117] = {
-		id = 12117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -9311,9 +9311,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12118] = {
-		id = 12118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -9321,9 +9321,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12119] = {
-		id = 12119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -9331,9 +9331,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12120] = {
-		id = 12120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -9341,9 +9341,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12121] = {
-		id = 12121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -9351,9 +9351,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12122] = {
-		id = 12122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -9361,9 +9361,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12123] = {
-		id = 12123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -9371,9 +9371,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12124] = {
-		id = 12124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -9381,9 +9381,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12125] = {
-		id = 12125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -9391,9 +9391,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12126] = {
-		id = 12126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -9401,9 +9401,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12127] = {
-		id = 12127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -9411,9 +9411,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12128] = {
-		id = 12128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -9421,9 +9421,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12129] = {
-		id = 12129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -9431,9 +9431,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12130] = {
-		id = 12130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 12130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -9443,9 +9443,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[12401] = {
-		id = 12401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -9453,9 +9453,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12402] = {
-		id = 12402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -9463,9 +9463,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12403] = {
-		id = 12403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -9473,9 +9473,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12404] = {
-		id = 12404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -9483,9 +9483,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12405] = {
-		id = 12405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -9493,9 +9493,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12406] = {
-		id = 12406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -9503,9 +9503,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12407] = {
-		id = 12407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -9513,9 +9513,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12408] = {
-		id = 12408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -9523,9 +9523,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12409] = {
-		id = 12409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -9533,9 +9533,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12410] = {
-		id = 12410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -9543,9 +9543,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12411] = {
-		id = 12411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -9553,9 +9553,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12412] = {
-		id = 12412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -9563,9 +9563,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12413] = {
-		id = 12413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -9573,9 +9573,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12414] = {
-		id = 12414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -9583,9 +9583,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12415] = {
-		id = 12415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -9593,9 +9593,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12416] = {
-		id = 12416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -9603,9 +9603,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12417] = {
-		id = 12417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -9613,9 +9613,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12418] = {
-		id = 12418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -9623,9 +9623,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12419] = {
-		id = 12419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -9633,9 +9633,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[12420] = {
-		id = 12420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 12420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -9643,9 +9643,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13101] = {
-		id = 13101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -9653,9 +9653,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13102] = {
-		id = 13102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -9663,9 +9663,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13103] = {
-		id = 13103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -9673,9 +9673,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13104] = {
-		id = 13104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -9683,9 +9683,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13105] = {
-		id = 13105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -9693,9 +9693,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13106] = {
-		id = 13106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -9703,9 +9703,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13107] = {
-		id = 13107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -9713,9 +9713,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13108] = {
-		id = 13108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -9723,9 +9723,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13109] = {
-		id = 13109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -9733,9 +9733,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13110] = {
-		id = 13110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -9743,9 +9743,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13111] = {
-		id = 13111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -9753,9 +9753,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13112] = {
-		id = 13112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -9763,9 +9763,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13113] = {
-		id = 13113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -9773,9 +9773,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13114] = {
-		id = 13114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -9783,9 +9783,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13115] = {
-		id = 13115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -9793,9 +9793,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13116] = {
-		id = 13116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -9803,9 +9803,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13117] = {
-		id = 13117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -9813,9 +9813,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13118] = {
-		id = 13118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -9823,9 +9823,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13119] = {
-		id = 13119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -9833,9 +9833,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13120] = {
-		id = 13120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 13120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -9843,9 +9843,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13201] = {
-		id = 13201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -9853,9 +9853,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13202] = {
-		id = 13202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -9863,9 +9863,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13203] = {
-		id = 13203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -9873,9 +9873,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13204] = {
-		id = 13204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -9883,9 +9883,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13205] = {
-		id = 13205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -9893,9 +9893,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13206] = {
-		id = 13206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -9903,9 +9903,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13207] = {
-		id = 13207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -9913,9 +9913,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13208] = {
-		id = 13208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -9923,9 +9923,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13209] = {
-		id = 13209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -9933,9 +9933,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13210] = {
-		id = 13210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -9943,9 +9943,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13211] = {
-		id = 13211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -9953,9 +9953,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13212] = {
-		id = 13212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -9963,9 +9963,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13213] = {
-		id = 13213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -9973,9 +9973,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13214] = {
-		id = 13214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -9983,9 +9983,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13215] = {
-		id = 13215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -9993,9 +9993,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13216] = {
-		id = 13216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -10003,9 +10003,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13217] = {
-		id = 13217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -10013,9 +10013,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13218] = {
-		id = 13218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -10023,9 +10023,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13219] = {
-		id = 13219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -10033,9 +10033,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13220] = {
-		id = 13220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 13220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -10043,9 +10043,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13401] = {
-		id = 13401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 13401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -10053,9 +10053,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13402] = {
-		id = 13402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 13402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -10063,9 +10063,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13403] = {
-		id = 13403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 13403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -10073,9 +10073,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13404] = {
-		id = 13404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 13404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -10083,9 +10083,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13405] = {
-		id = 13405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 13405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -10093,9 +10093,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13406] = {
-		id = 13406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 13406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -10103,9 +10103,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13407] = {
-		id = 13407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 13407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -10113,9 +10113,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13408] = {
-		id = 13408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 13408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -10123,9 +10123,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13409] = {
-		id = 13409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 13409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -10133,9 +10133,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[13410] = {
-		id = 13410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 13410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -10143,9 +10143,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14101] = {
-		id = 14101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -10153,9 +10153,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14102] = {
-		id = 14102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -10163,9 +10163,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14103] = {
-		id = 14103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -10173,9 +10173,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14104] = {
-		id = 14104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -10183,9 +10183,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14105] = {
-		id = 14105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -10193,9 +10193,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14106] = {
-		id = 14106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -10203,9 +10203,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14107] = {
-		id = 14107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -10213,9 +10213,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14108] = {
-		id = 14108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -10223,9 +10223,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14109] = {
-		id = 14109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -10233,9 +10233,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14110] = {
-		id = 14110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -10243,9 +10243,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14111] = {
-		id = 14111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -10253,9 +10253,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14112] = {
-		id = 14112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -10263,9 +10263,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14113] = {
-		id = 14113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -10273,9 +10273,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14114] = {
-		id = 14114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -10283,9 +10283,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14115] = {
-		id = 14115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -10293,9 +10293,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14116] = {
-		id = 14116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -10303,9 +10303,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14117] = {
-		id = 14117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -10313,9 +10313,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14118] = {
-		id = 14118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -10323,9 +10323,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14119] = {
-		id = 14119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -10333,9 +10333,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14120] = {
-		id = 14120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -10343,9 +10343,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14121] = {
-		id = 14121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -10353,9 +10353,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14122] = {
-		id = 14122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -10363,9 +10363,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14123] = {
-		id = 14123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -10373,9 +10373,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14124] = {
-		id = 14124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -10383,9 +10383,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14125] = {
-		id = 14125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -10393,9 +10393,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14126] = {
-		id = 14126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -10403,9 +10403,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14127] = {
-		id = 14127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -10413,9 +10413,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14128] = {
-		id = 14128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -10423,9 +10423,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14129] = {
-		id = 14129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -10433,9 +10433,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14130] = {
-		id = 14130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 14130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -10445,9 +10445,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[14401] = {
-		id = 14401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -10455,9 +10455,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14402] = {
-		id = 14402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -10465,9 +10465,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14403] = {
-		id = 14403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -10475,9 +10475,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14404] = {
-		id = 14404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -10485,9 +10485,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14405] = {
-		id = 14405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -10495,9 +10495,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14406] = {
-		id = 14406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -10505,9 +10505,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14407] = {
-		id = 14407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -10515,9 +10515,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14408] = {
-		id = 14408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -10525,9 +10525,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14409] = {
-		id = 14409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -10535,9 +10535,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14410] = {
-		id = 14410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -10545,9 +10545,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14411] = {
-		id = 14411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -10555,9 +10555,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14412] = {
-		id = 14412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -10565,9 +10565,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14413] = {
-		id = 14413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -10575,9 +10575,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14414] = {
-		id = 14414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -10585,9 +10585,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14415] = {
-		id = 14415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -10595,9 +10595,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14416] = {
-		id = 14416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -10605,9 +10605,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14417] = {
-		id = 14417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -10615,9 +10615,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14418] = {
-		id = 14418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -10625,9 +10625,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14419] = {
-		id = 14419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -10635,9 +10635,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[14420] = {
-		id = 14420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 14420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -10645,9 +10645,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15201] = {
-		id = 15201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -10655,9 +10655,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15202] = {
-		id = 15202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -10665,9 +10665,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15203] = {
-		id = 15203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -10675,9 +10675,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15204] = {
-		id = 15204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -10685,9 +10685,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15205] = {
-		id = 15205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -10695,9 +10695,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15206] = {
-		id = 15206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -10705,9 +10705,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15207] = {
-		id = 15207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -10715,9 +10715,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15208] = {
-		id = 15208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -10725,9 +10725,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15209] = {
-		id = 15209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -10735,9 +10735,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15210] = {
-		id = 15210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -10745,9 +10745,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15211] = {
-		id = 15211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -10755,9 +10755,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15212] = {
-		id = 15212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -10765,9 +10765,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15213] = {
-		id = 15213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -10775,9 +10775,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15214] = {
-		id = 15214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -10785,9 +10785,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15215] = {
-		id = 15215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -10795,9 +10795,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15216] = {
-		id = 15216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -10805,9 +10805,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15217] = {
-		id = 15217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -10815,9 +10815,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15218] = {
-		id = 15218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -10825,9 +10825,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15219] = {
-		id = 15219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -10835,9 +10835,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15220] = {
-		id = 15220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -10845,9 +10845,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15221] = {
-		id = 15221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15221,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -10855,9 +10855,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15222] = {
-		id = 15222,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15222,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -10865,9 +10865,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15223] = {
-		id = 15223,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15223,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -10875,9 +10875,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15224] = {
-		id = 15224,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15224,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -10885,9 +10885,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15225] = {
-		id = 15225,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15225,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -10895,9 +10895,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15226] = {
-		id = 15226,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15226,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -10905,9 +10905,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15227] = {
-		id = 15227,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15227,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -10915,9 +10915,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15228] = {
-		id = 15228,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15228,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -10925,9 +10925,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15229] = {
-		id = 15229,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15229,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -10935,9 +10935,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15230] = {
-		id = 15230,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 15230,
 		item_num = 28,
 		effect_attr = {
 			"torpedo",
@@ -10945,9 +10945,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15401] = {
-		id = 15401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -10955,9 +10955,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15402] = {
-		id = 15402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -10965,9 +10965,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15403] = {
-		id = 15403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -10975,9 +10975,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15404] = {
-		id = 15404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -10985,9 +10985,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15405] = {
-		id = 15405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -10995,9 +10995,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15406] = {
-		id = 15406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -11005,9 +11005,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15407] = {
-		id = 15407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -11015,9 +11015,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15408] = {
-		id = 15408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -11025,9 +11025,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15409] = {
-		id = 15409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -11035,9 +11035,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15410] = {
-		id = 15410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -11045,9 +11045,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15411] = {
-		id = 15411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -11055,9 +11055,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15412] = {
-		id = 15412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -11065,9 +11065,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15413] = {
-		id = 15413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -11075,9 +11075,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15414] = {
-		id = 15414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -11085,9 +11085,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15415] = {
-		id = 15415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -11095,9 +11095,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15416] = {
-		id = 15416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -11105,9 +11105,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15417] = {
-		id = 15417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -11115,9 +11115,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15418] = {
-		id = 15418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -11125,9 +11125,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15419] = {
-		id = 15419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -11135,9 +11135,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[15420] = {
-		id = 15420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 15420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -11145,9 +11145,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16201] = {
-		id = 16201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -11155,9 +11155,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16202] = {
-		id = 16202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -11165,9 +11165,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16203] = {
-		id = 16203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -11175,9 +11175,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16204] = {
-		id = 16204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -11185,9 +11185,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16205] = {
-		id = 16205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -11195,9 +11195,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16206] = {
-		id = 16206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -11205,9 +11205,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16207] = {
-		id = 16207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -11215,9 +11215,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16208] = {
-		id = 16208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -11225,9 +11225,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16209] = {
-		id = 16209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -11235,9 +11235,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16210] = {
-		id = 16210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -11245,9 +11245,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16211] = {
-		id = 16211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -11255,9 +11255,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16212] = {
-		id = 16212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -11265,9 +11265,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16213] = {
-		id = 16213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -11275,9 +11275,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16214] = {
-		id = 16214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -11285,9 +11285,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16215] = {
-		id = 16215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -11295,9 +11295,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16216] = {
-		id = 16216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -11305,9 +11305,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16217] = {
-		id = 16217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -11315,9 +11315,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16218] = {
-		id = 16218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -11325,9 +11325,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16219] = {
-		id = 16219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -11335,9 +11335,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16220] = {
-		id = 16220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -11345,9 +11345,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16221] = {
-		id = 16221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16221,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -11355,9 +11355,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16222] = {
-		id = 16222,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16222,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -11365,9 +11365,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16223] = {
-		id = 16223,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16223,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -11375,9 +11375,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16224] = {
-		id = 16224,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16224,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -11385,9 +11385,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16225] = {
-		id = 16225,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16225,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -11395,9 +11395,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16226] = {
-		id = 16226,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16226,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -11405,9 +11405,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16227] = {
-		id = 16227,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16227,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -11415,9 +11415,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16228] = {
-		id = 16228,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16228,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -11425,9 +11425,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16229] = {
-		id = 16229,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16229,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -11435,9 +11435,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16230] = {
-		id = 16230,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 16230,
 		item_num = 28,
 		effect_attr = {
 			"torpedo",
@@ -11447,9 +11447,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[16401] = {
-		id = 16401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -11457,9 +11457,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16402] = {
-		id = 16402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -11467,9 +11467,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16403] = {
-		id = 16403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -11477,9 +11477,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16404] = {
-		id = 16404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -11487,9 +11487,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16405] = {
-		id = 16405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -11497,9 +11497,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16406] = {
-		id = 16406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -11507,9 +11507,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16407] = {
-		id = 16407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -11517,9 +11517,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16408] = {
-		id = 16408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -11527,9 +11527,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16409] = {
-		id = 16409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -11537,9 +11537,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16410] = {
-		id = 16410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -11547,9 +11547,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16411] = {
-		id = 16411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -11557,9 +11557,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16412] = {
-		id = 16412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -11567,9 +11567,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16413] = {
-		id = 16413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -11577,9 +11577,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16414] = {
-		id = 16414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -11587,9 +11587,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16415] = {
-		id = 16415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -11597,9 +11597,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16416] = {
-		id = 16416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -11607,9 +11607,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16417] = {
-		id = 16417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -11617,9 +11617,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16418] = {
-		id = 16418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -11627,9 +11627,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16419] = {
-		id = 16419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -11637,9 +11637,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[16420] = {
-		id = 16420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 16420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -11647,9 +11647,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17101] = {
-		id = 17101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -11657,9 +11657,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17102] = {
-		id = 17102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -11667,9 +11667,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17103] = {
-		id = 17103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -11677,9 +11677,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17104] = {
-		id = 17104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -11687,9 +11687,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17105] = {
-		id = 17105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -11697,9 +11697,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17106] = {
-		id = 17106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -11707,9 +11707,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17107] = {
-		id = 17107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -11717,9 +11717,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17108] = {
-		id = 17108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -11727,9 +11727,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17109] = {
-		id = 17109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -11737,9 +11737,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17110] = {
-		id = 17110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -11747,9 +11747,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17111] = {
-		id = 17111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -11757,9 +11757,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17112] = {
-		id = 17112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -11767,9 +11767,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17113] = {
-		id = 17113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -11777,9 +11777,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17114] = {
-		id = 17114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -11787,9 +11787,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17115] = {
-		id = 17115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -11797,9 +11797,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17116] = {
-		id = 17116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -11807,9 +11807,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17117] = {
-		id = 17117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -11817,9 +11817,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17118] = {
-		id = 17118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -11827,9 +11827,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17119] = {
-		id = 17119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -11837,9 +11837,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17120] = {
-		id = 17120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -11847,9 +11847,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17121] = {
-		id = 17121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -11857,9 +11857,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17122] = {
-		id = 17122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -11867,9 +11867,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17123] = {
-		id = 17123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -11877,9 +11877,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17124] = {
-		id = 17124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -11887,9 +11887,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17125] = {
-		id = 17125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -11897,9 +11897,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17126] = {
-		id = 17126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -11907,9 +11907,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17127] = {
-		id = 17127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -11917,9 +11917,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17128] = {
-		id = 17128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -11927,9 +11927,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17129] = {
-		id = 17129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -11937,9 +11937,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17130] = {
-		id = 17130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 17130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -11947,9 +11947,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17401] = {
-		id = 17401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -11957,9 +11957,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17402] = {
-		id = 17402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -11967,9 +11967,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17403] = {
-		id = 17403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -11977,9 +11977,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17404] = {
-		id = 17404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -11987,9 +11987,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17405] = {
-		id = 17405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -11997,9 +11997,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17406] = {
-		id = 17406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -12007,9 +12007,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17407] = {
-		id = 17407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -12017,9 +12017,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17408] = {
-		id = 17408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -12027,9 +12027,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17409] = {
-		id = 17409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -12037,9 +12037,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17410] = {
-		id = 17410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -12047,9 +12047,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17411] = {
-		id = 17411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -12057,9 +12057,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17412] = {
-		id = 17412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -12067,9 +12067,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17413] = {
-		id = 17413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -12077,9 +12077,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17414] = {
-		id = 17414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -12087,9 +12087,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17415] = {
-		id = 17415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -12097,9 +12097,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17416] = {
-		id = 17416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -12107,9 +12107,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17417] = {
-		id = 17417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -12117,9 +12117,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17418] = {
-		id = 17418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -12127,9 +12127,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17419] = {
-		id = 17419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -12137,9 +12137,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[17420] = {
-		id = 17420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 17420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -12147,9 +12147,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18101] = {
-		id = 18101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 18101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -12157,9 +12157,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18102] = {
-		id = 18102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 18102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -12167,9 +12167,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18103] = {
-		id = 18103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 18103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -12177,9 +12177,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18104] = {
-		id = 18104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 18104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -12187,9 +12187,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18105] = {
-		id = 18105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 18105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -12197,9 +12197,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18106] = {
-		id = 18106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 18106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -12207,9 +12207,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18107] = {
-		id = 18107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 18107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -12217,9 +12217,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18108] = {
-		id = 18108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 18108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -12227,9 +12227,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18109] = {
-		id = 18109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 18109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -12237,9 +12237,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18110] = {
-		id = 18110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 18110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -12247,9 +12247,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18201] = {
-		id = 18201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -12257,9 +12257,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18202] = {
-		id = 18202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -12267,9 +12267,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18203] = {
-		id = 18203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -12277,9 +12277,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18204] = {
-		id = 18204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -12287,9 +12287,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18205] = {
-		id = 18205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -12297,9 +12297,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18206] = {
-		id = 18206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -12307,9 +12307,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18207] = {
-		id = 18207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -12317,9 +12317,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18208] = {
-		id = 18208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -12327,9 +12327,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18209] = {
-		id = 18209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -12337,9 +12337,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18210] = {
-		id = 18210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -12347,9 +12347,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18211] = {
-		id = 18211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -12357,9 +12357,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18212] = {
-		id = 18212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -12367,9 +12367,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18213] = {
-		id = 18213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -12377,9 +12377,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18214] = {
-		id = 18214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -12387,9 +12387,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18215] = {
-		id = 18215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -12397,9 +12397,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18216] = {
-		id = 18216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -12407,9 +12407,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18217] = {
-		id = 18217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -12417,9 +12417,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18218] = {
-		id = 18218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -12427,9 +12427,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18219] = {
-		id = 18219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -12437,9 +12437,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18220] = {
-		id = 18220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 18220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -12449,9 +12449,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[18401] = {
-		id = 18401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -12459,9 +12459,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18402] = {
-		id = 18402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -12469,9 +12469,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18403] = {
-		id = 18403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -12479,9 +12479,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18404] = {
-		id = 18404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -12489,9 +12489,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18405] = {
-		id = 18405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -12499,9 +12499,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18406] = {
-		id = 18406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -12509,9 +12509,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18407] = {
-		id = 18407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -12519,9 +12519,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18408] = {
-		id = 18408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -12529,9 +12529,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18409] = {
-		id = 18409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -12539,9 +12539,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18410] = {
-		id = 18410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -12549,9 +12549,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18411] = {
-		id = 18411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -12559,9 +12559,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18412] = {
-		id = 18412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -12569,9 +12569,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18413] = {
-		id = 18413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -12579,9 +12579,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18414] = {
-		id = 18414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -12589,9 +12589,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18415] = {
-		id = 18415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -12599,9 +12599,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18416] = {
-		id = 18416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -12609,9 +12609,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18417] = {
-		id = 18417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -12619,9 +12619,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18418] = {
-		id = 18418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -12629,9 +12629,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18419] = {
-		id = 18419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -12639,9 +12639,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[18420] = {
-		id = 18420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 18420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -12649,9 +12649,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19101] = {
-		id = 19101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -12659,9 +12659,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19102] = {
-		id = 19102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -12669,9 +12669,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19103] = {
-		id = 19103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -12679,9 +12679,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19104] = {
-		id = 19104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -12689,9 +12689,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19105] = {
-		id = 19105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -12699,9 +12699,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19106] = {
-		id = 19106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -12709,9 +12709,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19107] = {
-		id = 19107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -12719,9 +12719,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19108] = {
-		id = 19108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -12729,9 +12729,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19109] = {
-		id = 19109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -12739,9 +12739,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19110] = {
-		id = 19110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -12749,9 +12749,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19111] = {
-		id = 19111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -12759,9 +12759,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19112] = {
-		id = 19112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -12769,9 +12769,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19113] = {
-		id = 19113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -12779,9 +12779,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19114] = {
-		id = 19114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -12789,9 +12789,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19115] = {
-		id = 19115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -12799,9 +12799,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19116] = {
-		id = 19116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -12809,9 +12809,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19117] = {
-		id = 19117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -12819,9 +12819,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19118] = {
-		id = 19118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -12829,9 +12829,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19119] = {
-		id = 19119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -12839,9 +12839,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19120] = {
-		id = 19120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -12849,9 +12849,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19121] = {
-		id = 19121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -12859,9 +12859,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19122] = {
-		id = 19122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -12869,9 +12869,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19123] = {
-		id = 19123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -12879,9 +12879,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19124] = {
-		id = 19124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -12889,9 +12889,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19125] = {
-		id = 19125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -12899,9 +12899,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19126] = {
-		id = 19126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -12909,9 +12909,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19127] = {
-		id = 19127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -12919,9 +12919,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19128] = {
-		id = 19128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -12929,9 +12929,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19129] = {
-		id = 19129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -12939,9 +12939,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19130] = {
-		id = 19130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 19130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -12949,9 +12949,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19401] = {
-		id = 19401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -12959,9 +12959,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19402] = {
-		id = 19402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -12969,9 +12969,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19403] = {
-		id = 19403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -12979,9 +12979,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19404] = {
-		id = 19404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -12989,9 +12989,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19405] = {
-		id = 19405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -12999,9 +12999,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19406] = {
-		id = 19406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -13009,9 +13009,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19407] = {
-		id = 19407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -13019,9 +13019,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19408] = {
-		id = 19408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -13029,9 +13029,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19409] = {
-		id = 19409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -13039,9 +13039,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19410] = {
-		id = 19410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -13049,9 +13049,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19411] = {
-		id = 19411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -13059,9 +13059,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19412] = {
-		id = 19412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -13069,9 +13069,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19413] = {
-		id = 19413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -13079,9 +13079,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19414] = {
-		id = 19414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -13089,9 +13089,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19415] = {
-		id = 19415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -13099,9 +13099,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19416] = {
-		id = 19416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -13109,9 +13109,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19417] = {
-		id = 19417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -13119,9 +13119,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19418] = {
-		id = 19418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -13129,9 +13129,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19419] = {
-		id = 19419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -13139,9 +13139,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[19420] = {
-		id = 19420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 19420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -13149,9 +13149,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20101] = {
-		id = 20101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 20101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -13159,9 +13159,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20102] = {
-		id = 20102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 20102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -13169,9 +13169,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20103] = {
-		id = 20103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 20103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -13179,9 +13179,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20104] = {
-		id = 20104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 20104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -13189,9 +13189,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20105] = {
-		id = 20105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 20105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -13199,9 +13199,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20106] = {
-		id = 20106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 20106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -13209,9 +13209,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20107] = {
-		id = 20107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 20107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -13219,9 +13219,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20108] = {
-		id = 20108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 20108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -13229,9 +13229,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20109] = {
-		id = 20109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 20109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -13239,9 +13239,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20110] = {
-		id = 20110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 20110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -13249,9 +13249,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20201] = {
-		id = 20201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -13259,9 +13259,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20202] = {
-		id = 20202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -13269,9 +13269,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20203] = {
-		id = 20203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -13279,9 +13279,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20204] = {
-		id = 20204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -13289,9 +13289,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20205] = {
-		id = 20205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -13299,9 +13299,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20206] = {
-		id = 20206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -13309,9 +13309,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20207] = {
-		id = 20207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -13319,9 +13319,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20208] = {
-		id = 20208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -13329,9 +13329,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20209] = {
-		id = 20209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -13339,9 +13339,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20210] = {
-		id = 20210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -13349,9 +13349,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20211] = {
-		id = 20211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -13359,9 +13359,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20212] = {
-		id = 20212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -13369,9 +13369,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20213] = {
-		id = 20213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -13379,9 +13379,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20214] = {
-		id = 20214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -13389,9 +13389,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20215] = {
-		id = 20215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -13399,9 +13399,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20216] = {
-		id = 20216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -13409,9 +13409,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20217] = {
-		id = 20217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -13419,9 +13419,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20218] = {
-		id = 20218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -13429,9 +13429,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20219] = {
-		id = 20219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -13439,9 +13439,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20220] = {
-		id = 20220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -13451,9 +13451,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[20221] = {
-		id = 20221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 20221,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -13461,9 +13461,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20401] = {
-		id = 20401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -13471,9 +13471,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20402] = {
-		id = 20402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -13481,9 +13481,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20403] = {
-		id = 20403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -13491,9 +13491,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20404] = {
-		id = 20404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -13501,9 +13501,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20405] = {
-		id = 20405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -13511,9 +13511,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20406] = {
-		id = 20406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -13521,9 +13521,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20407] = {
-		id = 20407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -13531,9 +13531,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20408] = {
-		id = 20408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -13541,9 +13541,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20409] = {
-		id = 20409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -13551,9 +13551,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20410] = {
-		id = 20410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -13561,9 +13561,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20411] = {
-		id = 20411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -13571,9 +13571,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20412] = {
-		id = 20412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -13581,9 +13581,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20413] = {
-		id = 20413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -13591,9 +13591,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20414] = {
-		id = 20414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -13601,9 +13601,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20415] = {
-		id = 20415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -13611,9 +13611,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20416] = {
-		id = 20416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -13621,9 +13621,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20417] = {
-		id = 20417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -13631,9 +13631,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20418] = {
-		id = 20418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -13641,9 +13641,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20419] = {
-		id = 20419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -13651,9 +13651,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20420] = {
-		id = 20420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -13661,9 +13661,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[20421] = {
-		id = 20421,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 20421,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -13671,9 +13671,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21101] = {
-		id = 21101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 21101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -13681,9 +13681,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21102] = {
-		id = 21102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 21102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -13691,9 +13691,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21103] = {
-		id = 21103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 21103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -13701,9 +13701,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21104] = {
-		id = 21104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 21104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -13711,9 +13711,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21105] = {
-		id = 21105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 21105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -13721,9 +13721,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21106] = {
-		id = 21106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 21106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -13731,9 +13731,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21107] = {
-		id = 21107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 21107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -13741,9 +13741,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21108] = {
-		id = 21108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 21108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -13751,9 +13751,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21109] = {
-		id = 21109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 21109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -13761,9 +13761,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21110] = {
-		id = 21110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 21110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -13771,9 +13771,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21201] = {
-		id = 21201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -13781,9 +13781,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21202] = {
-		id = 21202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -13791,9 +13791,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21203] = {
-		id = 21203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -13801,9 +13801,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21204] = {
-		id = 21204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -13811,9 +13811,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21205] = {
-		id = 21205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -13821,9 +13821,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21206] = {
-		id = 21206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -13831,9 +13831,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21207] = {
-		id = 21207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -13841,9 +13841,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21208] = {
-		id = 21208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -13851,9 +13851,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21209] = {
-		id = 21209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -13861,9 +13861,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21210] = {
-		id = 21210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -13871,9 +13871,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21211] = {
-		id = 21211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -13881,9 +13881,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21212] = {
-		id = 21212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -13891,9 +13891,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21213] = {
-		id = 21213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -13901,9 +13901,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21214] = {
-		id = 21214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -13911,9 +13911,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21215] = {
-		id = 21215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -13921,9 +13921,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21216] = {
-		id = 21216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -13931,9 +13931,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21217] = {
-		id = 21217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -13941,9 +13941,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21218] = {
-		id = 21218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -13951,9 +13951,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21219] = {
-		id = 21219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -13961,9 +13961,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21220] = {
-		id = 21220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 21220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -13971,9 +13971,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21401] = {
-		id = 21401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -13981,9 +13981,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21402] = {
-		id = 21402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -13991,9 +13991,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21403] = {
-		id = 21403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -14001,9 +14001,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21404] = {
-		id = 21404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -14011,9 +14011,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21405] = {
-		id = 21405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -14021,9 +14021,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21406] = {
-		id = 21406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -14031,9 +14031,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21407] = {
-		id = 21407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -14041,9 +14041,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21408] = {
-		id = 21408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -14051,9 +14051,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21409] = {
-		id = 21409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -14061,9 +14061,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21410] = {
-		id = 21410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -14071,9 +14071,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21411] = {
-		id = 21411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -14081,9 +14081,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21412] = {
-		id = 21412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -14091,9 +14091,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21413] = {
-		id = 21413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -14101,9 +14101,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21414] = {
-		id = 21414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -14111,9 +14111,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21415] = {
-		id = 21415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -14121,9 +14121,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21416] = {
-		id = 21416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -14131,9 +14131,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21417] = {
-		id = 21417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -14141,9 +14141,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21418] = {
-		id = 21418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -14151,9 +14151,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21419] = {
-		id = 21419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -14161,9 +14161,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[21420] = {
-		id = 21420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 21420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -14171,9 +14171,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22101] = {
-		id = 22101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -14181,9 +14181,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22102] = {
-		id = 22102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -14191,9 +14191,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22103] = {
-		id = 22103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -14201,9 +14201,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22104] = {
-		id = 22104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -14211,9 +14211,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22105] = {
-		id = 22105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -14221,9 +14221,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22106] = {
-		id = 22106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -14231,9 +14231,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22107] = {
-		id = 22107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -14241,9 +14241,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22108] = {
-		id = 22108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -14251,9 +14251,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22109] = {
-		id = 22109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -14261,9 +14261,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22110] = {
-		id = 22110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -14271,9 +14271,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22111] = {
-		id = 22111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -14281,9 +14281,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22112] = {
-		id = 22112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -14291,9 +14291,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22113] = {
-		id = 22113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -14301,9 +14301,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22114] = {
-		id = 22114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -14311,9 +14311,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22115] = {
-		id = 22115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -14321,9 +14321,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22116] = {
-		id = 22116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -14331,9 +14331,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22117] = {
-		id = 22117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -14341,9 +14341,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22118] = {
-		id = 22118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -14351,9 +14351,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22119] = {
-		id = 22119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -14361,9 +14361,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22120] = {
-		id = 22120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -14371,9 +14371,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22121] = {
-		id = 22121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -14381,9 +14381,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22122] = {
-		id = 22122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -14391,9 +14391,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22123] = {
-		id = 22123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -14401,9 +14401,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22124] = {
-		id = 22124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -14411,9 +14411,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22125] = {
-		id = 22125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -14421,9 +14421,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22126] = {
-		id = 22126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -14431,9 +14431,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22127] = {
-		id = 22127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -14441,9 +14441,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22128] = {
-		id = 22128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -14453,9 +14453,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[22129] = {
-		id = 22129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -14463,9 +14463,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22130] = {
-		id = 22130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 22130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -14473,9 +14473,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22401] = {
-		id = 22401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -14483,9 +14483,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22402] = {
-		id = 22402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -14493,9 +14493,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22403] = {
-		id = 22403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -14503,9 +14503,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22404] = {
-		id = 22404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -14513,9 +14513,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22405] = {
-		id = 22405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -14523,9 +14523,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22406] = {
-		id = 22406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -14533,9 +14533,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22407] = {
-		id = 22407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -14543,9 +14543,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22408] = {
-		id = 22408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -14553,9 +14553,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22409] = {
-		id = 22409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -14563,9 +14563,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22410] = {
-		id = 22410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -14573,9 +14573,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22411] = {
-		id = 22411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -14583,9 +14583,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22412] = {
-		id = 22412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -14593,9 +14593,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22413] = {
-		id = 22413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -14603,9 +14603,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22414] = {
-		id = 22414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -14613,9 +14613,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22415] = {
-		id = 22415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -14623,9 +14623,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22416] = {
-		id = 22416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -14633,9 +14633,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22417] = {
-		id = 22417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -14643,9 +14643,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22418] = {
-		id = 22418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -14653,9 +14653,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22419] = {
-		id = 22419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -14663,9 +14663,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[22420] = {
-		id = 22420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 22420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -14673,9 +14673,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23101] = {
-		id = 23101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -14683,9 +14683,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23102] = {
-		id = 23102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -14693,9 +14693,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23103] = {
-		id = 23103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -14703,9 +14703,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23104] = {
-		id = 23104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -14713,9 +14713,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23105] = {
-		id = 23105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -14723,9 +14723,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23106] = {
-		id = 23106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -14733,9 +14733,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23107] = {
-		id = 23107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -14743,9 +14743,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23108] = {
-		id = 23108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -14753,9 +14753,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23109] = {
-		id = 23109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -14763,9 +14763,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23110] = {
-		id = 23110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -14773,9 +14773,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23111] = {
-		id = 23111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -14783,9 +14783,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23112] = {
-		id = 23112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -14793,9 +14793,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23113] = {
-		id = 23113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -14803,9 +14803,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23114] = {
-		id = 23114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -14813,9 +14813,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23115] = {
-		id = 23115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -14823,9 +14823,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23116] = {
-		id = 23116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -14833,9 +14833,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23117] = {
-		id = 23117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -14843,9 +14843,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23118] = {
-		id = 23118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -14853,9 +14853,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23119] = {
-		id = 23119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -14863,9 +14863,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23120] = {
-		id = 23120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 23120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -14873,9 +14873,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23201] = {
-		id = 23201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -14883,9 +14883,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23202] = {
-		id = 23202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -14893,9 +14893,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23203] = {
-		id = 23203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -14903,9 +14903,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23204] = {
-		id = 23204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -14913,9 +14913,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23205] = {
-		id = 23205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -14923,9 +14923,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23206] = {
-		id = 23206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -14933,9 +14933,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23207] = {
-		id = 23207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -14943,9 +14943,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23208] = {
-		id = 23208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -14953,9 +14953,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23209] = {
-		id = 23209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -14963,9 +14963,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23210] = {
-		id = 23210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -14973,9 +14973,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23211] = {
-		id = 23211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -14983,9 +14983,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23212] = {
-		id = 23212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -14993,9 +14993,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23213] = {
-		id = 23213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -15003,9 +15003,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23214] = {
-		id = 23214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -15013,9 +15013,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23215] = {
-		id = 23215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -15023,9 +15023,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23216] = {
-		id = 23216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -15033,9 +15033,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23217] = {
-		id = 23217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -15043,9 +15043,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23218] = {
-		id = 23218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -15053,9 +15053,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23219] = {
-		id = 23219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -15063,9 +15063,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23220] = {
-		id = 23220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 23220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -15073,9 +15073,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23401] = {
-		id = 23401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 23401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -15083,9 +15083,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23402] = {
-		id = 23402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 23402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -15093,9 +15093,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23403] = {
-		id = 23403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 23403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -15103,9 +15103,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23404] = {
-		id = 23404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 23404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -15113,9 +15113,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23405] = {
-		id = 23405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 23405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -15123,9 +15123,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23406] = {
-		id = 23406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 23406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -15133,9 +15133,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23407] = {
-		id = 23407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 23407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -15143,9 +15143,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23408] = {
-		id = 23408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 23408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -15153,9 +15153,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23409] = {
-		id = 23409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 23409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -15163,9 +15163,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[23410] = {
-		id = 23410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 23410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -15173,9 +15173,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24201] = {
-		id = 24201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -15183,9 +15183,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24202] = {
-		id = 24202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -15193,9 +15193,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24203] = {
-		id = 24203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -15203,9 +15203,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24204] = {
-		id = 24204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -15213,9 +15213,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24205] = {
-		id = 24205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -15223,9 +15223,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24206] = {
-		id = 24206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -15233,9 +15233,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24207] = {
-		id = 24207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -15243,9 +15243,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24208] = {
-		id = 24208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -15253,9 +15253,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24209] = {
-		id = 24209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -15263,9 +15263,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24210] = {
-		id = 24210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -15273,9 +15273,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24211] = {
-		id = 24211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -15283,9 +15283,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24212] = {
-		id = 24212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -15293,9 +15293,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24213] = {
-		id = 24213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -15303,9 +15303,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24214] = {
-		id = 24214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -15313,9 +15313,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24215] = {
-		id = 24215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -15323,9 +15323,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24216] = {
-		id = 24216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -15333,9 +15333,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24217] = {
-		id = 24217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -15343,9 +15343,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24218] = {
-		id = 24218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -15353,9 +15353,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24219] = {
-		id = 24219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -15363,9 +15363,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24220] = {
-		id = 24220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -15373,9 +15373,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24221] = {
-		id = 24221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24221,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -15383,9 +15383,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24222] = {
-		id = 24222,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24222,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -15393,9 +15393,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24223] = {
-		id = 24223,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24223,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -15403,9 +15403,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24224] = {
-		id = 24224,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24224,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -15413,9 +15413,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24225] = {
-		id = 24225,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24225,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -15423,9 +15423,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24226] = {
-		id = 24226,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24226,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -15433,9 +15433,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24227] = {
-		id = 24227,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24227,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -15443,9 +15443,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24228] = {
-		id = 24228,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24228,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -15455,9 +15455,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[24229] = {
-		id = 24229,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24229,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -15465,9 +15465,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24230] = {
-		id = 24230,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 24230,
 		item_num = 28,
 		effect_attr = {
 			"torpedo",
@@ -15475,9 +15475,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24401] = {
-		id = 24401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -15485,9 +15485,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24402] = {
-		id = 24402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -15495,9 +15495,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24403] = {
-		id = 24403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -15505,9 +15505,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24404] = {
-		id = 24404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -15515,9 +15515,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24405] = {
-		id = 24405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -15525,9 +15525,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24406] = {
-		id = 24406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -15535,9 +15535,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24407] = {
-		id = 24407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -15545,9 +15545,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24408] = {
-		id = 24408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -15555,9 +15555,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24409] = {
-		id = 24409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -15565,9 +15565,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24410] = {
-		id = 24410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -15575,9 +15575,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24411] = {
-		id = 24411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -15585,9 +15585,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24412] = {
-		id = 24412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -15595,9 +15595,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24413] = {
-		id = 24413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -15605,9 +15605,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24414] = {
-		id = 24414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -15615,9 +15615,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24415] = {
-		id = 24415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -15625,9 +15625,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24416] = {
-		id = 24416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -15635,9 +15635,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24417] = {
-		id = 24417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -15645,9 +15645,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24418] = {
-		id = 24418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -15655,9 +15655,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24419] = {
-		id = 24419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -15665,9 +15665,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[24420] = {
-		id = 24420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 24420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -15675,9 +15675,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25101] = {
-		id = 25101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 25101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -15685,9 +15685,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25102] = {
-		id = 25102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 25102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -15695,9 +15695,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25103] = {
-		id = 25103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 25103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -15705,9 +15705,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25104] = {
-		id = 25104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 25104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -15715,9 +15715,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25105] = {
-		id = 25105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 25105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -15725,9 +15725,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25106] = {
-		id = 25106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 25106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -15735,9 +15735,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25107] = {
-		id = 25107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 25107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -15745,9 +15745,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25108] = {
-		id = 25108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 25108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -15755,9 +15755,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25109] = {
-		id = 25109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 25109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -15765,9 +15765,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25110] = {
-		id = 25110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 25110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -15775,9 +15775,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25201] = {
-		id = 25201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -15785,9 +15785,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25202] = {
-		id = 25202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -15795,9 +15795,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25203] = {
-		id = 25203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -15805,9 +15805,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25204] = {
-		id = 25204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -15815,9 +15815,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25205] = {
-		id = 25205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -15825,9 +15825,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25206] = {
-		id = 25206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -15835,9 +15835,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25207] = {
-		id = 25207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -15845,9 +15845,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25208] = {
-		id = 25208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -15855,9 +15855,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25209] = {
-		id = 25209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -15865,9 +15865,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25210] = {
-		id = 25210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -15875,9 +15875,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25211] = {
-		id = 25211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -15885,9 +15885,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25212] = {
-		id = 25212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -15895,9 +15895,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25213] = {
-		id = 25213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -15905,9 +15905,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25214] = {
-		id = 25214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -15915,9 +15915,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25215] = {
-		id = 25215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -15925,9 +15925,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25216] = {
-		id = 25216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -15935,9 +15935,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25217] = {
-		id = 25217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -15945,9 +15945,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25218] = {
-		id = 25218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -15955,9 +15955,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25219] = {
-		id = 25219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -15965,9 +15965,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25220] = {
-		id = 25220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 25220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -15975,9 +15975,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25401] = {
-		id = 25401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -15985,9 +15985,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25402] = {
-		id = 25402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -15995,9 +15995,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25403] = {
-		id = 25403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -16005,9 +16005,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25404] = {
-		id = 25404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -16015,9 +16015,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25405] = {
-		id = 25405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -16025,9 +16025,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25406] = {
-		id = 25406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -16035,9 +16035,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25407] = {
-		id = 25407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -16045,9 +16045,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25408] = {
-		id = 25408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -16055,9 +16055,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25409] = {
-		id = 25409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -16065,9 +16065,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25410] = {
-		id = 25410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -16075,9 +16075,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25411] = {
-		id = 25411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -16085,9 +16085,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25412] = {
-		id = 25412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -16095,9 +16095,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25413] = {
-		id = 25413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -16105,9 +16105,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25414] = {
-		id = 25414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -16115,9 +16115,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25415] = {
-		id = 25415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -16125,9 +16125,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25416] = {
-		id = 25416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -16135,9 +16135,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25417] = {
-		id = 25417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -16145,9 +16145,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25418] = {
-		id = 25418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -16155,9 +16155,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25419] = {
-		id = 25419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -16165,9 +16165,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[25420] = {
-		id = 25420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 25420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -16175,9 +16175,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26301] = {
-		id = 26301,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26301,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -16185,9 +16185,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26302] = {
-		id = 26302,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26302,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -16195,9 +16195,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26303] = {
-		id = 26303,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26303,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -16205,9 +16205,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26304] = {
-		id = 26304,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26304,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -16215,9 +16215,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26305] = {
-		id = 26305,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26305,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -16225,9 +16225,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26306] = {
-		id = 26306,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26306,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -16235,9 +16235,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26307] = {
-		id = 26307,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26307,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -16245,9 +16245,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26308] = {
-		id = 26308,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26308,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -16255,9 +16255,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26309] = {
-		id = 26309,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26309,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -16265,9 +16265,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26310] = {
-		id = 26310,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26310,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -16275,9 +16275,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26311] = {
-		id = 26311,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26311,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -16285,9 +16285,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26312] = {
-		id = 26312,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26312,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -16295,9 +16295,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26313] = {
-		id = 26313,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26313,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -16305,9 +16305,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26314] = {
-		id = 26314,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26314,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -16315,9 +16315,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26315] = {
-		id = 26315,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26315,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -16325,9 +16325,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26316] = {
-		id = 26316,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26316,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -16335,9 +16335,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26317] = {
-		id = 26317,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26317,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -16345,9 +16345,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26318] = {
-		id = 26318,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26318,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -16355,9 +16355,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26319] = {
-		id = 26319,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26319,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -16365,9 +16365,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26320] = {
-		id = 26320,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26320,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -16375,9 +16375,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26321] = {
-		id = 26321,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26321,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -16385,9 +16385,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26322] = {
-		id = 26322,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26322,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -16395,9 +16395,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26323] = {
-		id = 26323,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26323,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -16405,9 +16405,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26324] = {
-		id = 26324,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26324,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -16415,9 +16415,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26325] = {
-		id = 26325,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26325,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -16425,9 +16425,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26326] = {
-		id = 26326,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26326,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -16435,9 +16435,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26327] = {
-		id = 26327,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26327,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -16445,9 +16445,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26328] = {
-		id = 26328,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26328,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -16457,9 +16457,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[26329] = {
-		id = 26329,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26329,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -16467,9 +16467,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26330] = {
-		id = 26330,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 26330,
 		item_num = 28,
 		effect_attr = {
 			"air",
@@ -16477,9 +16477,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26401] = {
-		id = 26401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -16487,9 +16487,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26402] = {
-		id = 26402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -16497,9 +16497,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26403] = {
-		id = 26403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -16507,9 +16507,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26404] = {
-		id = 26404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -16517,9 +16517,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26405] = {
-		id = 26405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -16527,9 +16527,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26406] = {
-		id = 26406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -16537,9 +16537,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26407] = {
-		id = 26407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -16547,9 +16547,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26408] = {
-		id = 26408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -16557,9 +16557,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26409] = {
-		id = 26409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -16567,9 +16567,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26410] = {
-		id = 26410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -16577,9 +16577,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26411] = {
-		id = 26411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -16587,9 +16587,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26412] = {
-		id = 26412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -16597,9 +16597,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26413] = {
-		id = 26413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -16607,9 +16607,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26414] = {
-		id = 26414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -16617,9 +16617,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26415] = {
-		id = 26415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -16627,9 +16627,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26416] = {
-		id = 26416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -16637,9 +16637,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26417] = {
-		id = 26417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -16647,9 +16647,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26418] = {
-		id = 26418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -16657,9 +16657,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26419] = {
-		id = 26419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -16667,9 +16667,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[26420] = {
-		id = 26420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 26420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -16677,9 +16677,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27101] = {
-		id = 27101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -16687,9 +16687,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27102] = {
-		id = 27102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -16697,9 +16697,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27103] = {
-		id = 27103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -16707,9 +16707,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27104] = {
-		id = 27104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -16717,9 +16717,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27105] = {
-		id = 27105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -16727,9 +16727,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27106] = {
-		id = 27106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -16737,9 +16737,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27107] = {
-		id = 27107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -16747,9 +16747,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27108] = {
-		id = 27108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -16757,9 +16757,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27109] = {
-		id = 27109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -16767,9 +16767,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27110] = {
-		id = 27110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -16777,9 +16777,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27111] = {
-		id = 27111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -16787,9 +16787,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27112] = {
-		id = 27112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -16797,9 +16797,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27113] = {
-		id = 27113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -16807,9 +16807,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27114] = {
-		id = 27114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -16817,9 +16817,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27115] = {
-		id = 27115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -16827,9 +16827,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27116] = {
-		id = 27116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -16837,9 +16837,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27117] = {
-		id = 27117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -16847,9 +16847,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27118] = {
-		id = 27118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -16857,9 +16857,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27119] = {
-		id = 27119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -16867,9 +16867,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27120] = {
-		id = 27120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -16877,9 +16877,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27121] = {
-		id = 27121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -16887,9 +16887,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27122] = {
-		id = 27122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -16897,9 +16897,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27123] = {
-		id = 27123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -16907,9 +16907,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27124] = {
-		id = 27124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -16917,9 +16917,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27125] = {
-		id = 27125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -16927,9 +16927,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27126] = {
-		id = 27126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -16937,9 +16937,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27127] = {
-		id = 27127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -16947,9 +16947,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27128] = {
-		id = 27128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -16957,9 +16957,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27129] = {
-		id = 27129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -16967,9 +16967,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27130] = {
-		id = 27130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 27130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -16977,9 +16977,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27401] = {
-		id = 27401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -16987,9 +16987,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27402] = {
-		id = 27402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -16997,9 +16997,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27403] = {
-		id = 27403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -17007,9 +17007,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27404] = {
-		id = 27404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -17017,9 +17017,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27405] = {
-		id = 27405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -17027,9 +17027,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27406] = {
-		id = 27406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -17037,9 +17037,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27407] = {
-		id = 27407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -17047,9 +17047,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27408] = {
-		id = 27408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -17057,9 +17057,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27409] = {
-		id = 27409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -17067,9 +17067,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27410] = {
-		id = 27410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -17077,9 +17077,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27411] = {
-		id = 27411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -17087,9 +17087,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27412] = {
-		id = 27412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -17097,9 +17097,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27413] = {
-		id = 27413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -17107,9 +17107,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27414] = {
-		id = 27414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -17117,9 +17117,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27415] = {
-		id = 27415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -17127,9 +17127,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27416] = {
-		id = 27416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -17137,9 +17137,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27417] = {
-		id = 27417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -17147,9 +17147,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27418] = {
-		id = 27418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -17157,9 +17157,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27419] = {
-		id = 27419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -17167,9 +17167,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[27420] = {
-		id = 27420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 27420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -17177,9 +17177,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28101] = {
-		id = 28101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 28101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -17187,9 +17187,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28102] = {
-		id = 28102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 28102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -17197,9 +17197,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28103] = {
-		id = 28103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 28103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -17207,9 +17207,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28104] = {
-		id = 28104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 28104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -17217,9 +17217,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28105] = {
-		id = 28105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 28105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -17227,9 +17227,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28106] = {
-		id = 28106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 28106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -17237,9 +17237,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28107] = {
-		id = 28107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 28107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -17247,9 +17247,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28108] = {
-		id = 28108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 28108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -17257,9 +17257,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28109] = {
-		id = 28109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 28109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -17267,9 +17267,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28110] = {
-		id = 28110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 28110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -17277,9 +17277,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28201] = {
-		id = 28201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -17287,9 +17287,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28202] = {
-		id = 28202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -17297,9 +17297,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28203] = {
-		id = 28203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -17307,9 +17307,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28204] = {
-		id = 28204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -17317,9 +17317,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28205] = {
-		id = 28205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -17327,9 +17327,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28206] = {
-		id = 28206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -17337,9 +17337,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28207] = {
-		id = 28207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -17347,9 +17347,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28208] = {
-		id = 28208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -17357,9 +17357,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28209] = {
-		id = 28209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -17367,9 +17367,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28210] = {
-		id = 28210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -17377,9 +17377,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28211] = {
-		id = 28211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -17387,9 +17387,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28212] = {
-		id = 28212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -17397,9 +17397,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28213] = {
-		id = 28213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -17407,9 +17407,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28214] = {
-		id = 28214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -17417,9 +17417,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28215] = {
-		id = 28215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -17427,9 +17427,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28216] = {
-		id = 28216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -17437,9 +17437,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28217] = {
-		id = 28217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -17447,9 +17447,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28218] = {
-		id = 28218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -17459,9 +17459,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[28219] = {
-		id = 28219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -17469,9 +17469,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28220] = {
-		id = 28220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 28220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -17479,9 +17479,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28401] = {
-		id = 28401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -17489,9 +17489,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28402] = {
-		id = 28402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -17499,9 +17499,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28403] = {
-		id = 28403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -17509,9 +17509,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28404] = {
-		id = 28404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -17519,9 +17519,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28405] = {
-		id = 28405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -17529,9 +17529,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28406] = {
-		id = 28406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -17539,9 +17539,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28407] = {
-		id = 28407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -17549,9 +17549,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28408] = {
-		id = 28408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -17559,9 +17559,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28409] = {
-		id = 28409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -17569,9 +17569,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28410] = {
-		id = 28410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -17579,9 +17579,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28411] = {
-		id = 28411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -17589,9 +17589,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28412] = {
-		id = 28412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -17599,9 +17599,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28413] = {
-		id = 28413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -17609,9 +17609,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28414] = {
-		id = 28414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -17619,9 +17619,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28415] = {
-		id = 28415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -17629,9 +17629,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28416] = {
-		id = 28416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -17639,9 +17639,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28417] = {
-		id = 28417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -17649,9 +17649,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28418] = {
-		id = 28418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -17659,9 +17659,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28419] = {
-		id = 28419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -17669,9 +17669,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[28420] = {
-		id = 28420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 28420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -17679,9 +17679,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29201] = {
-		id = 29201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -17689,9 +17689,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29202] = {
-		id = 29202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -17699,9 +17699,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29203] = {
-		id = 29203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -17709,9 +17709,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29204] = {
-		id = 29204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -17719,9 +17719,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29205] = {
-		id = 29205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -17729,9 +17729,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29206] = {
-		id = 29206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -17739,9 +17739,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29207] = {
-		id = 29207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -17749,9 +17749,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29208] = {
-		id = 29208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -17759,9 +17759,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29209] = {
-		id = 29209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -17769,9 +17769,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29210] = {
-		id = 29210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -17779,9 +17779,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29211] = {
-		id = 29211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -17789,9 +17789,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29212] = {
-		id = 29212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -17799,9 +17799,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29213] = {
-		id = 29213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -17809,9 +17809,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29214] = {
-		id = 29214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -17819,9 +17819,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29215] = {
-		id = 29215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -17829,9 +17829,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29216] = {
-		id = 29216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -17839,9 +17839,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29217] = {
-		id = 29217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -17849,9 +17849,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29218] = {
-		id = 29218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -17859,9 +17859,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29219] = {
-		id = 29219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -17869,9 +17869,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29220] = {
-		id = 29220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -17879,9 +17879,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29221] = {
-		id = 29221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29221,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -17889,9 +17889,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29222] = {
-		id = 29222,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29222,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -17899,9 +17899,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29223] = {
-		id = 29223,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29223,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -17909,9 +17909,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29224] = {
-		id = 29224,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29224,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -17919,9 +17919,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29225] = {
-		id = 29225,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29225,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -17929,9 +17929,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29226] = {
-		id = 29226,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29226,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -17939,9 +17939,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29227] = {
-		id = 29227,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29227,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -17949,9 +17949,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29228] = {
-		id = 29228,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29228,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -17959,9 +17959,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29229] = {
-		id = 29229,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29229,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -17969,9 +17969,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29230] = {
-		id = 29230,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 29230,
 		item_num = 28,
 		effect_attr = {
 			"torpedo",
@@ -17979,9 +17979,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29401] = {
-		id = 29401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -17989,9 +17989,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29402] = {
-		id = 29402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -17999,9 +17999,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29403] = {
-		id = 29403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -18009,9 +18009,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29404] = {
-		id = 29404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -18019,9 +18019,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29405] = {
-		id = 29405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -18029,9 +18029,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29406] = {
-		id = 29406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -18039,9 +18039,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29407] = {
-		id = 29407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -18049,9 +18049,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29408] = {
-		id = 29408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -18059,9 +18059,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29409] = {
-		id = 29409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -18069,9 +18069,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29410] = {
-		id = 29410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -18079,9 +18079,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29411] = {
-		id = 29411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -18089,9 +18089,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29412] = {
-		id = 29412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -18099,9 +18099,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29413] = {
-		id = 29413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -18109,9 +18109,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29414] = {
-		id = 29414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -18119,9 +18119,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29415] = {
-		id = 29415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -18129,9 +18129,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29416] = {
-		id = 29416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -18139,9 +18139,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29417] = {
-		id = 29417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -18149,9 +18149,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29418] = {
-		id = 29418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -18159,9 +18159,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29419] = {
-		id = 29419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -18169,9 +18169,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[29420] = {
-		id = 29420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 29420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -18179,9 +18179,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30101] = {
-		id = 30101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 30101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -18189,9 +18189,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30102] = {
-		id = 30102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 30102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -18199,9 +18199,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30103] = {
-		id = 30103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 30103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -18209,9 +18209,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30104] = {
-		id = 30104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 30104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -18219,9 +18219,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30105] = {
-		id = 30105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 30105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -18229,9 +18229,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30106] = {
-		id = 30106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 30106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -18239,9 +18239,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30107] = {
-		id = 30107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 30107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -18249,9 +18249,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30108] = {
-		id = 30108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 30108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -18259,9 +18259,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30109] = {
-		id = 30109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 30109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -18269,9 +18269,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30110] = {
-		id = 30110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 30110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -18279,9 +18279,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30201] = {
-		id = 30201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -18289,9 +18289,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30202] = {
-		id = 30202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -18299,9 +18299,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30203] = {
-		id = 30203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -18309,9 +18309,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30204] = {
-		id = 30204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -18319,9 +18319,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30205] = {
-		id = 30205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -18329,9 +18329,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30206] = {
-		id = 30206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -18339,9 +18339,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30207] = {
-		id = 30207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -18349,9 +18349,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30208] = {
-		id = 30208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -18359,9 +18359,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30209] = {
-		id = 30209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -18369,9 +18369,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30210] = {
-		id = 30210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -18379,9 +18379,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30211] = {
-		id = 30211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -18389,9 +18389,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30212] = {
-		id = 30212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -18399,9 +18399,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30213] = {
-		id = 30213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -18409,9 +18409,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30214] = {
-		id = 30214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -18419,9 +18419,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30215] = {
-		id = 30215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -18429,9 +18429,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30216] = {
-		id = 30216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -18439,9 +18439,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30217] = {
-		id = 30217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -18449,9 +18449,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30218] = {
-		id = 30218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -18461,9 +18461,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[30219] = {
-		id = 30219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -18471,9 +18471,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30220] = {
-		id = 30220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 30220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -18481,9 +18481,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30401] = {
-		id = 30401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -18491,9 +18491,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30402] = {
-		id = 30402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -18501,9 +18501,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30403] = {
-		id = 30403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -18511,9 +18511,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30404] = {
-		id = 30404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -18521,9 +18521,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30405] = {
-		id = 30405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -18531,9 +18531,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30406] = {
-		id = 30406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -18541,9 +18541,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30407] = {
-		id = 30407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -18551,9 +18551,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30408] = {
-		id = 30408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -18561,9 +18561,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30409] = {
-		id = 30409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -18571,9 +18571,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30410] = {
-		id = 30410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -18581,9 +18581,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30411] = {
-		id = 30411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -18591,9 +18591,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30412] = {
-		id = 30412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -18601,9 +18601,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30413] = {
-		id = 30413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -18611,9 +18611,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30414] = {
-		id = 30414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -18621,9 +18621,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30415] = {
-		id = 30415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -18631,9 +18631,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30416] = {
-		id = 30416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -18641,9 +18641,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30417] = {
-		id = 30417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -18651,9 +18651,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30418] = {
-		id = 30418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -18661,9 +18661,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30419] = {
-		id = 30419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -18671,9 +18671,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[30420] = {
-		id = 30420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 30420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -18681,9 +18681,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31101] = {
-		id = 31101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -18691,9 +18691,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31102] = {
-		id = 31102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -18701,9 +18701,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31103] = {
-		id = 31103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -18711,9 +18711,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31104] = {
-		id = 31104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -18721,9 +18721,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31105] = {
-		id = 31105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -18731,9 +18731,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31106] = {
-		id = 31106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -18741,9 +18741,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31107] = {
-		id = 31107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -18751,9 +18751,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31108] = {
-		id = 31108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -18761,9 +18761,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31109] = {
-		id = 31109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -18771,9 +18771,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31110] = {
-		id = 31110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -18781,9 +18781,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31111] = {
-		id = 31111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -18791,9 +18791,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31112] = {
-		id = 31112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -18801,9 +18801,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31113] = {
-		id = 31113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -18811,9 +18811,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31114] = {
-		id = 31114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -18821,9 +18821,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31115] = {
-		id = 31115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -18831,9 +18831,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31116] = {
-		id = 31116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -18841,9 +18841,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31117] = {
-		id = 31117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -18851,9 +18851,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31118] = {
-		id = 31118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -18861,9 +18861,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31119] = {
-		id = 31119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -18871,9 +18871,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31120] = {
-		id = 31120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -18881,9 +18881,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31121] = {
-		id = 31121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -18891,9 +18891,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31122] = {
-		id = 31122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -18901,9 +18901,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31123] = {
-		id = 31123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -18911,9 +18911,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31124] = {
-		id = 31124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -18921,9 +18921,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31125] = {
-		id = 31125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -18931,9 +18931,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31126] = {
-		id = 31126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -18941,9 +18941,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31127] = {
-		id = 31127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -18951,9 +18951,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31128] = {
-		id = 31128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -18961,9 +18961,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31129] = {
-		id = 31129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -18971,9 +18971,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31130] = {
-		id = 31130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 31130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -18981,9 +18981,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31401] = {
-		id = 31401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -18991,9 +18991,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31402] = {
-		id = 31402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -19001,9 +19001,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31403] = {
-		id = 31403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -19011,9 +19011,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31404] = {
-		id = 31404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -19021,9 +19021,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31405] = {
-		id = 31405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -19031,9 +19031,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31406] = {
-		id = 31406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -19041,9 +19041,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31407] = {
-		id = 31407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -19051,9 +19051,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31408] = {
-		id = 31408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -19061,9 +19061,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31409] = {
-		id = 31409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -19071,9 +19071,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31410] = {
-		id = 31410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -19081,9 +19081,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31411] = {
-		id = 31411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -19091,9 +19091,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31412] = {
-		id = 31412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -19101,9 +19101,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31413] = {
-		id = 31413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -19111,9 +19111,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31414] = {
-		id = 31414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -19121,9 +19121,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31415] = {
-		id = 31415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -19131,9 +19131,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31416] = {
-		id = 31416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -19141,9 +19141,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31417] = {
-		id = 31417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -19151,9 +19151,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31418] = {
-		id = 31418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -19161,9 +19161,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31419] = {
-		id = 31419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -19171,9 +19171,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[31420] = {
-		id = 31420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 31420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -19181,9 +19181,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32201] = {
-		id = 32201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -19191,9 +19191,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32202] = {
-		id = 32202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -19201,9 +19201,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32203] = {
-		id = 32203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -19211,9 +19211,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32204] = {
-		id = 32204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -19221,9 +19221,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32205] = {
-		id = 32205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -19231,9 +19231,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32206] = {
-		id = 32206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -19241,9 +19241,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32207] = {
-		id = 32207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -19251,9 +19251,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32208] = {
-		id = 32208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -19261,9 +19261,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32209] = {
-		id = 32209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -19271,9 +19271,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32210] = {
-		id = 32210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -19281,9 +19281,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32211] = {
-		id = 32211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -19291,9 +19291,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32212] = {
-		id = 32212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -19301,9 +19301,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32213] = {
-		id = 32213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -19311,9 +19311,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32214] = {
-		id = 32214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -19321,9 +19321,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32215] = {
-		id = 32215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -19331,9 +19331,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32216] = {
-		id = 32216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -19341,9 +19341,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32217] = {
-		id = 32217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -19351,9 +19351,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32218] = {
-		id = 32218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -19361,9 +19361,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32219] = {
-		id = 32219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -19371,9 +19371,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32220] = {
-		id = 32220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -19381,9 +19381,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32221] = {
-		id = 32221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32221,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -19391,9 +19391,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32222] = {
-		id = 32222,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32222,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -19401,9 +19401,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32223] = {
-		id = 32223,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32223,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -19411,9 +19411,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32224] = {
-		id = 32224,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32224,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -19421,9 +19421,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32225] = {
-		id = 32225,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32225,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -19431,9 +19431,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32226] = {
-		id = 32226,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32226,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -19441,9 +19441,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32227] = {
-		id = 32227,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32227,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -19451,9 +19451,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32228] = {
-		id = 32228,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32228,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -19463,9 +19463,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[32229] = {
-		id = 32229,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32229,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -19473,9 +19473,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32230] = {
-		id = 32230,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 32230,
 		item_num = 28,
 		effect_attr = {
 			"torpedo",
@@ -19483,9 +19483,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32401] = {
-		id = 32401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -19493,9 +19493,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32402] = {
-		id = 32402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -19503,9 +19503,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32403] = {
-		id = 32403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -19513,9 +19513,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32404] = {
-		id = 32404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -19523,9 +19523,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32405] = {
-		id = 32405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -19533,9 +19533,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32406] = {
-		id = 32406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -19543,9 +19543,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32407] = {
-		id = 32407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -19553,9 +19553,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32408] = {
-		id = 32408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -19563,9 +19563,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32409] = {
-		id = 32409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -19573,9 +19573,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32410] = {
-		id = 32410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -19583,9 +19583,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32411] = {
-		id = 32411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -19593,9 +19593,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32412] = {
-		id = 32412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -19603,9 +19603,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32413] = {
-		id = 32413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -19613,9 +19613,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32414] = {
-		id = 32414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -19623,9 +19623,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32415] = {
-		id = 32415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -19633,9 +19633,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32416] = {
-		id = 32416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -19643,9 +19643,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32417] = {
-		id = 32417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -19653,9 +19653,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32418] = {
-		id = 32418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -19663,9 +19663,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32419] = {
-		id = 32419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -19673,9 +19673,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[32420] = {
-		id = 32420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 32420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -19683,9 +19683,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33101] = {
-		id = 33101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -19693,9 +19693,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33102] = {
-		id = 33102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -19703,9 +19703,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33103] = {
-		id = 33103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -19713,9 +19713,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33104] = {
-		id = 33104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -19723,9 +19723,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33105] = {
-		id = 33105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -19733,9 +19733,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33106] = {
-		id = 33106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -19743,9 +19743,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33107] = {
-		id = 33107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -19753,9 +19753,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33108] = {
-		id = 33108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -19763,9 +19763,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33109] = {
-		id = 33109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -19773,9 +19773,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33110] = {
-		id = 33110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -19783,9 +19783,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33111] = {
-		id = 33111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -19793,9 +19793,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33112] = {
-		id = 33112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -19803,9 +19803,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33113] = {
-		id = 33113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -19813,9 +19813,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33114] = {
-		id = 33114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -19823,9 +19823,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33115] = {
-		id = 33115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -19833,9 +19833,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33116] = {
-		id = 33116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -19843,9 +19843,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33117] = {
-		id = 33117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -19853,9 +19853,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33118] = {
-		id = 33118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -19863,9 +19863,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33119] = {
-		id = 33119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -19873,9 +19873,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33120] = {
-		id = 33120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 33120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -19883,9 +19883,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33301] = {
-		id = 33301,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33301,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -19893,9 +19893,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33302] = {
-		id = 33302,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33302,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -19903,9 +19903,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33303] = {
-		id = 33303,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33303,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -19913,9 +19913,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33304] = {
-		id = 33304,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33304,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -19923,9 +19923,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33305] = {
-		id = 33305,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33305,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -19933,9 +19933,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33306] = {
-		id = 33306,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33306,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -19943,9 +19943,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33307] = {
-		id = 33307,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33307,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -19953,9 +19953,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33308] = {
-		id = 33308,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33308,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -19963,9 +19963,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33309] = {
-		id = 33309,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33309,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -19973,9 +19973,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33310] = {
-		id = 33310,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33310,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -19983,9 +19983,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33311] = {
-		id = 33311,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33311,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -19993,9 +19993,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33312] = {
-		id = 33312,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33312,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -20003,9 +20003,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33313] = {
-		id = 33313,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33313,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -20013,9 +20013,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33314] = {
-		id = 33314,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33314,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -20023,9 +20023,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33315] = {
-		id = 33315,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33315,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -20033,9 +20033,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33316] = {
-		id = 33316,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33316,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -20043,9 +20043,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33317] = {
-		id = 33317,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33317,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -20053,9 +20053,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33318] = {
-		id = 33318,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33318,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -20063,9 +20063,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33319] = {
-		id = 33319,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33319,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -20073,9 +20073,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33320] = {
-		id = 33320,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 33320,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -20083,9 +20083,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33401] = {
-		id = 33401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 33401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -20093,9 +20093,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33402] = {
-		id = 33402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 33402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -20103,9 +20103,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33403] = {
-		id = 33403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 33403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -20113,9 +20113,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33404] = {
-		id = 33404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 33404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -20123,9 +20123,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33405] = {
-		id = 33405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 33405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -20133,9 +20133,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33406] = {
-		id = 33406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 33406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -20143,9 +20143,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33407] = {
-		id = 33407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 33407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -20153,9 +20153,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33408] = {
-		id = 33408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 33408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -20163,9 +20163,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33409] = {
-		id = 33409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 33409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -20173,9 +20173,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[33410] = {
-		id = 33410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 33410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -20183,9 +20183,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34101] = {
-		id = 34101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -20193,9 +20193,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34102] = {
-		id = 34102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -20203,9 +20203,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34103] = {
-		id = 34103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -20213,9 +20213,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34104] = {
-		id = 34104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -20223,9 +20223,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34105] = {
-		id = 34105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -20233,9 +20233,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34106] = {
-		id = 34106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -20243,9 +20243,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34107] = {
-		id = 34107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -20253,9 +20253,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34108] = {
-		id = 34108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -20263,9 +20263,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34109] = {
-		id = 34109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -20273,9 +20273,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34110] = {
-		id = 34110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -20283,9 +20283,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34111] = {
-		id = 34111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -20293,9 +20293,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34112] = {
-		id = 34112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -20303,9 +20303,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34113] = {
-		id = 34113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -20313,9 +20313,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34114] = {
-		id = 34114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -20323,9 +20323,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34115] = {
-		id = 34115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -20333,9 +20333,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34116] = {
-		id = 34116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -20343,9 +20343,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34117] = {
-		id = 34117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -20353,9 +20353,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34118] = {
-		id = 34118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -20363,9 +20363,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34119] = {
-		id = 34119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -20373,9 +20373,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34120] = {
-		id = 34120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 34120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -20383,9 +20383,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34201] = {
-		id = 34201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -20393,9 +20393,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34202] = {
-		id = 34202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -20403,9 +20403,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34203] = {
-		id = 34203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -20413,9 +20413,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34204] = {
-		id = 34204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -20423,9 +20423,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34205] = {
-		id = 34205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -20433,9 +20433,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34206] = {
-		id = 34206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -20443,9 +20443,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34207] = {
-		id = 34207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -20453,9 +20453,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34208] = {
-		id = 34208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -20465,9 +20465,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[34209] = {
-		id = 34209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -20475,9 +20475,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34210] = {
-		id = 34210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -20485,9 +20485,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34211] = {
-		id = 34211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -20495,9 +20495,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34212] = {
-		id = 34212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -20505,9 +20505,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34213] = {
-		id = 34213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -20515,9 +20515,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34214] = {
-		id = 34214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -20525,9 +20525,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34215] = {
-		id = 34215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -20535,9 +20535,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34216] = {
-		id = 34216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -20545,9 +20545,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34217] = {
-		id = 34217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -20555,9 +20555,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34218] = {
-		id = 34218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -20565,9 +20565,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34219] = {
-		id = 34219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -20575,9 +20575,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34220] = {
-		id = 34220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 34220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -20585,9 +20585,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34401] = {
-		id = 34401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 34401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -20595,9 +20595,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34402] = {
-		id = 34402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 34402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -20605,9 +20605,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34403] = {
-		id = 34403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 34403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -20615,9 +20615,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34404] = {
-		id = 34404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 34404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -20625,9 +20625,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34405] = {
-		id = 34405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 34405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -20635,9 +20635,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34406] = {
-		id = 34406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 34406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -20645,9 +20645,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34407] = {
-		id = 34407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 34407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -20655,9 +20655,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34408] = {
-		id = 34408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 34408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -20665,9 +20665,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34409] = {
-		id = 34409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 34409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -20675,9 +20675,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[34410] = {
-		id = 34410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 34410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -20685,9 +20685,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35101] = {
-		id = 35101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -20695,9 +20695,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35102] = {
-		id = 35102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -20705,9 +20705,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35103] = {
-		id = 35103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -20715,9 +20715,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35104] = {
-		id = 35104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -20725,9 +20725,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35105] = {
-		id = 35105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -20735,9 +20735,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35106] = {
-		id = 35106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -20745,9 +20745,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35107] = {
-		id = 35107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -20755,9 +20755,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35108] = {
-		id = 35108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -20765,9 +20765,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35109] = {
-		id = 35109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -20775,9 +20775,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35110] = {
-		id = 35110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -20785,9 +20785,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35111] = {
-		id = 35111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -20795,9 +20795,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35112] = {
-		id = 35112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -20805,9 +20805,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35113] = {
-		id = 35113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -20815,9 +20815,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35114] = {
-		id = 35114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -20825,9 +20825,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35115] = {
-		id = 35115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -20835,9 +20835,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35116] = {
-		id = 35116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -20845,9 +20845,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35117] = {
-		id = 35117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -20855,9 +20855,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35118] = {
-		id = 35118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -20865,9 +20865,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35119] = {
-		id = 35119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -20875,9 +20875,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35120] = {
-		id = 35120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -20885,9 +20885,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35121] = {
-		id = 35121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -20895,9 +20895,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35122] = {
-		id = 35122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -20905,9 +20905,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35123] = {
-		id = 35123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -20915,9 +20915,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35124] = {
-		id = 35124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -20925,9 +20925,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35125] = {
-		id = 35125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -20935,9 +20935,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35126] = {
-		id = 35126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -20945,9 +20945,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35127] = {
-		id = 35127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -20955,9 +20955,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35128] = {
-		id = 35128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -20965,9 +20965,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35129] = {
-		id = 35129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -20975,9 +20975,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35130] = {
-		id = 35130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 35130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -20985,9 +20985,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35401] = {
-		id = 35401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -20995,9 +20995,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35402] = {
-		id = 35402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -21005,9 +21005,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35403] = {
-		id = 35403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -21015,9 +21015,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35404] = {
-		id = 35404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -21025,9 +21025,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35405] = {
-		id = 35405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -21035,9 +21035,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35406] = {
-		id = 35406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -21045,9 +21045,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35407] = {
-		id = 35407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -21055,9 +21055,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35408] = {
-		id = 35408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -21065,9 +21065,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35409] = {
-		id = 35409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -21075,9 +21075,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35410] = {
-		id = 35410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -21085,9 +21085,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35411] = {
-		id = 35411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -21095,9 +21095,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35412] = {
-		id = 35412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -21105,9 +21105,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35413] = {
-		id = 35413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -21115,9 +21115,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35414] = {
-		id = 35414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -21125,9 +21125,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35415] = {
-		id = 35415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -21135,9 +21135,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35416] = {
-		id = 35416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -21145,9 +21145,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35417] = {
-		id = 35417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -21155,9 +21155,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35418] = {
-		id = 35418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -21165,9 +21165,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35419] = {
-		id = 35419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -21175,9 +21175,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[35420] = {
-		id = 35420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 35420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -21185,9 +21185,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36201] = {
-		id = 36201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -21195,9 +21195,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36202] = {
-		id = 36202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -21205,9 +21205,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36203] = {
-		id = 36203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -21215,9 +21215,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36204] = {
-		id = 36204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -21225,9 +21225,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36205] = {
-		id = 36205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -21235,9 +21235,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36206] = {
-		id = 36206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -21245,9 +21245,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36207] = {
-		id = 36207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -21255,9 +21255,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36208] = {
-		id = 36208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -21265,9 +21265,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36209] = {
-		id = 36209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -21275,9 +21275,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36210] = {
-		id = 36210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -21285,9 +21285,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36211] = {
-		id = 36211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -21295,9 +21295,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36212] = {
-		id = 36212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -21305,9 +21305,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36213] = {
-		id = 36213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -21315,9 +21315,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36214] = {
-		id = 36214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -21325,9 +21325,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36215] = {
-		id = 36215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -21335,9 +21335,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36216] = {
-		id = 36216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -21345,9 +21345,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36217] = {
-		id = 36217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -21355,9 +21355,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36218] = {
-		id = 36218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -21365,9 +21365,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36219] = {
-		id = 36219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -21375,9 +21375,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36220] = {
-		id = 36220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -21385,9 +21385,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36221] = {
-		id = 36221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36221,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -21395,9 +21395,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36222] = {
-		id = 36222,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36222,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -21405,9 +21405,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36223] = {
-		id = 36223,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36223,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -21415,9 +21415,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36224] = {
-		id = 36224,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36224,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -21425,9 +21425,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36225] = {
-		id = 36225,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36225,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -21435,9 +21435,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36226] = {
-		id = 36226,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36226,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -21445,9 +21445,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36227] = {
-		id = 36227,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36227,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -21455,9 +21455,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36228] = {
-		id = 36228,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36228,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -21467,9 +21467,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[36229] = {
-		id = 36229,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36229,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -21477,9 +21477,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36230] = {
-		id = 36230,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 36230,
 		item_num = 28,
 		effect_attr = {
 			"torpedo",
@@ -21487,9 +21487,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36401] = {
-		id = 36401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -21497,9 +21497,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36402] = {
-		id = 36402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -21507,9 +21507,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36403] = {
-		id = 36403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -21517,9 +21517,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36404] = {
-		id = 36404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -21527,9 +21527,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36405] = {
-		id = 36405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -21537,9 +21537,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36406] = {
-		id = 36406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -21547,9 +21547,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36407] = {
-		id = 36407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -21557,9 +21557,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36408] = {
-		id = 36408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -21567,9 +21567,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36409] = {
-		id = 36409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -21577,9 +21577,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36410] = {
-		id = 36410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -21587,9 +21587,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36411] = {
-		id = 36411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -21597,9 +21597,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36412] = {
-		id = 36412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -21607,9 +21607,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36413] = {
-		id = 36413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -21617,9 +21617,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36414] = {
-		id = 36414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -21627,9 +21627,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36415] = {
-		id = 36415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -21637,9 +21637,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36416] = {
-		id = 36416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -21647,9 +21647,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36417] = {
-		id = 36417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -21657,9 +21657,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36418] = {
-		id = 36418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -21667,9 +21667,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36419] = {
-		id = 36419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -21677,9 +21677,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[36420] = {
-		id = 36420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 36420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -21687,9 +21687,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37101] = {
-		id = 37101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -21697,9 +21697,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37102] = {
-		id = 37102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -21707,9 +21707,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37103] = {
-		id = 37103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -21717,9 +21717,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37104] = {
-		id = 37104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -21727,9 +21727,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37105] = {
-		id = 37105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -21737,9 +21737,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37106] = {
-		id = 37106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -21747,9 +21747,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37107] = {
-		id = 37107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -21757,9 +21757,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37108] = {
-		id = 37108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -21767,9 +21767,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37109] = {
-		id = 37109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -21777,9 +21777,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37110] = {
-		id = 37110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -21787,9 +21787,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37111] = {
-		id = 37111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -21797,9 +21797,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37112] = {
-		id = 37112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -21807,9 +21807,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37113] = {
-		id = 37113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -21817,9 +21817,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37114] = {
-		id = 37114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -21827,9 +21827,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37115] = {
-		id = 37115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -21837,9 +21837,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37116] = {
-		id = 37116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -21847,9 +21847,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37117] = {
-		id = 37117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -21857,9 +21857,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37118] = {
-		id = 37118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -21867,9 +21867,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37119] = {
-		id = 37119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -21877,9 +21877,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37120] = {
-		id = 37120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -21887,9 +21887,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37121] = {
-		id = 37121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -21897,9 +21897,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37122] = {
-		id = 37122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -21907,9 +21907,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37123] = {
-		id = 37123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -21917,9 +21917,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37124] = {
-		id = 37124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -21927,9 +21927,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37125] = {
-		id = 37125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -21937,9 +21937,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37126] = {
-		id = 37126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -21947,9 +21947,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37127] = {
-		id = 37127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -21957,9 +21957,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37128] = {
-		id = 37128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -21967,9 +21967,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37129] = {
-		id = 37129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -21977,9 +21977,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37130] = {
-		id = 37130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 37130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -21987,9 +21987,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37401] = {
-		id = 37401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -21997,9 +21997,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37402] = {
-		id = 37402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -22007,9 +22007,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37403] = {
-		id = 37403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -22017,9 +22017,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37404] = {
-		id = 37404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -22027,9 +22027,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37405] = {
-		id = 37405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -22037,9 +22037,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37406] = {
-		id = 37406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -22047,9 +22047,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37407] = {
-		id = 37407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -22057,9 +22057,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37408] = {
-		id = 37408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -22067,9 +22067,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37409] = {
-		id = 37409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -22077,9 +22077,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37410] = {
-		id = 37410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -22087,9 +22087,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37411] = {
-		id = 37411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -22097,9 +22097,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37412] = {
-		id = 37412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -22107,9 +22107,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37413] = {
-		id = 37413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -22117,9 +22117,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37414] = {
-		id = 37414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -22127,9 +22127,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37415] = {
-		id = 37415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -22137,9 +22137,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37416] = {
-		id = 37416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -22147,9 +22147,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37417] = {
-		id = 37417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -22157,9 +22157,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37418] = {
-		id = 37418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -22167,9 +22167,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37419] = {
-		id = 37419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -22177,9 +22177,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[37420] = {
-		id = 37420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 37420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -22187,9 +22187,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38101] = {
-		id = 38101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -22197,9 +22197,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38102] = {
-		id = 38102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -22207,9 +22207,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38103] = {
-		id = 38103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -22217,9 +22217,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38104] = {
-		id = 38104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -22227,9 +22227,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38105] = {
-		id = 38105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -22237,9 +22237,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38106] = {
-		id = 38106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -22247,9 +22247,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38107] = {
-		id = 38107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -22257,9 +22257,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38108] = {
-		id = 38108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -22267,9 +22267,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38109] = {
-		id = 38109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -22277,9 +22277,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38110] = {
-		id = 38110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -22287,9 +22287,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38111] = {
-		id = 38111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -22297,9 +22297,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38112] = {
-		id = 38112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -22307,9 +22307,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38113] = {
-		id = 38113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -22317,9 +22317,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38114] = {
-		id = 38114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -22327,9 +22327,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38115] = {
-		id = 38115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -22337,9 +22337,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38116] = {
-		id = 38116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -22347,9 +22347,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38117] = {
-		id = 38117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -22357,9 +22357,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38118] = {
-		id = 38118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -22367,9 +22367,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38119] = {
-		id = 38119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -22377,9 +22377,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38120] = {
-		id = 38120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -22387,9 +22387,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38121] = {
-		id = 38121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -22397,9 +22397,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38122] = {
-		id = 38122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -22407,9 +22407,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38123] = {
-		id = 38123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -22417,9 +22417,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38124] = {
-		id = 38124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -22427,9 +22427,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38125] = {
-		id = 38125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -22437,9 +22437,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38126] = {
-		id = 38126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -22447,9 +22447,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38127] = {
-		id = 38127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -22457,9 +22457,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38128] = {
-		id = 38128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -22469,9 +22469,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[38129] = {
-		id = 38129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -22479,9 +22479,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38130] = {
-		id = 38130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 38130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -22489,9 +22489,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38401] = {
-		id = 38401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -22499,9 +22499,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38402] = {
-		id = 38402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -22509,9 +22509,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38403] = {
-		id = 38403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -22519,9 +22519,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38404] = {
-		id = 38404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -22529,9 +22529,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38405] = {
-		id = 38405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -22539,9 +22539,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38406] = {
-		id = 38406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -22549,9 +22549,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38407] = {
-		id = 38407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -22559,9 +22559,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38408] = {
-		id = 38408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -22569,9 +22569,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38409] = {
-		id = 38409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -22579,9 +22579,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38410] = {
-		id = 38410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -22589,9 +22589,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38411] = {
-		id = 38411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -22599,9 +22599,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38412] = {
-		id = 38412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -22609,9 +22609,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38413] = {
-		id = 38413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -22619,9 +22619,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38414] = {
-		id = 38414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -22629,9 +22629,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38415] = {
-		id = 38415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -22639,9 +22639,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38416] = {
-		id = 38416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -22649,9 +22649,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38417] = {
-		id = 38417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -22659,9 +22659,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38418] = {
-		id = 38418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -22669,9 +22669,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38419] = {
-		id = 38419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -22679,9 +22679,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[38420] = {
-		id = 38420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 38420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -22689,9 +22689,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39301] = {
-		id = 39301,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39301,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -22699,9 +22699,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39302] = {
-		id = 39302,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39302,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -22709,9 +22709,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39303] = {
-		id = 39303,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39303,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -22719,9 +22719,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39304] = {
-		id = 39304,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39304,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -22729,9 +22729,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39305] = {
-		id = 39305,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39305,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -22739,9 +22739,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39306] = {
-		id = 39306,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39306,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -22749,9 +22749,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39307] = {
-		id = 39307,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39307,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -22759,9 +22759,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39308] = {
-		id = 39308,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39308,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -22769,9 +22769,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39309] = {
-		id = 39309,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39309,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -22779,9 +22779,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39310] = {
-		id = 39310,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39310,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -22789,9 +22789,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39311] = {
-		id = 39311,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39311,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -22799,9 +22799,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39312] = {
-		id = 39312,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39312,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -22809,9 +22809,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39313] = {
-		id = 39313,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39313,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -22819,9 +22819,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39314] = {
-		id = 39314,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39314,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -22829,9 +22829,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39315] = {
-		id = 39315,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39315,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -22839,9 +22839,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39316] = {
-		id = 39316,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39316,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -22849,9 +22849,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39317] = {
-		id = 39317,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39317,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -22859,9 +22859,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39318] = {
-		id = 39318,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39318,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -22869,9 +22869,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39319] = {
-		id = 39319,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39319,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -22879,9 +22879,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39320] = {
-		id = 39320,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39320,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -22889,9 +22889,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39321] = {
-		id = 39321,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39321,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -22899,9 +22899,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39322] = {
-		id = 39322,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39322,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -22909,9 +22909,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39323] = {
-		id = 39323,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39323,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -22919,9 +22919,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39324] = {
-		id = 39324,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39324,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -22929,9 +22929,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39325] = {
-		id = 39325,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39325,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -22939,9 +22939,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39326] = {
-		id = 39326,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39326,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -22949,9 +22949,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39327] = {
-		id = 39327,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39327,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -22959,9 +22959,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39328] = {
-		id = 39328,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39328,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -22969,9 +22969,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39329] = {
-		id = 39329,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39329,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -22979,9 +22979,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39330] = {
-		id = 39330,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 39330,
 		item_num = 28,
 		effect_attr = {
 			"air",
@@ -22989,9 +22989,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39401] = {
-		id = 39401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -22999,9 +22999,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39402] = {
-		id = 39402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -23009,9 +23009,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39403] = {
-		id = 39403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -23019,9 +23019,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39404] = {
-		id = 39404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -23029,9 +23029,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39405] = {
-		id = 39405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -23039,9 +23039,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39406] = {
-		id = 39406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -23049,9 +23049,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39407] = {
-		id = 39407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -23059,9 +23059,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39408] = {
-		id = 39408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -23069,9 +23069,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39409] = {
-		id = 39409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -23079,9 +23079,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39410] = {
-		id = 39410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -23089,9 +23089,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39411] = {
-		id = 39411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -23099,9 +23099,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39412] = {
-		id = 39412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -23109,9 +23109,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39413] = {
-		id = 39413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -23119,9 +23119,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39414] = {
-		id = 39414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -23129,9 +23129,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39415] = {
-		id = 39415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -23139,9 +23139,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39416] = {
-		id = 39416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -23149,9 +23149,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39417] = {
-		id = 39417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -23159,9 +23159,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39418] = {
-		id = 39418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -23169,9 +23169,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39419] = {
-		id = 39419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -23179,9 +23179,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[39420] = {
-		id = 39420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 39420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -23189,9 +23189,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40101] = {
-		id = 40101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -23199,9 +23199,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40102] = {
-		id = 40102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -23209,9 +23209,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40103] = {
-		id = 40103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -23219,9 +23219,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40104] = {
-		id = 40104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -23229,9 +23229,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40105] = {
-		id = 40105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -23239,9 +23239,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40106] = {
-		id = 40106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -23249,9 +23249,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40107] = {
-		id = 40107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -23259,9 +23259,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40108] = {
-		id = 40108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -23269,9 +23269,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40109] = {
-		id = 40109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -23279,9 +23279,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40110] = {
-		id = 40110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -23289,9 +23289,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40111] = {
-		id = 40111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -23299,9 +23299,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40112] = {
-		id = 40112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -23309,9 +23309,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40113] = {
-		id = 40113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -23319,9 +23319,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40114] = {
-		id = 40114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -23329,9 +23329,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40115] = {
-		id = 40115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -23339,9 +23339,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40116] = {
-		id = 40116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -23349,9 +23349,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40117] = {
-		id = 40117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -23359,9 +23359,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40118] = {
-		id = 40118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -23369,9 +23369,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40119] = {
-		id = 40119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -23379,9 +23379,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40120] = {
-		id = 40120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -23389,9 +23389,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40121] = {
-		id = 40121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -23399,9 +23399,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40122] = {
-		id = 40122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -23409,9 +23409,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40123] = {
-		id = 40123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -23419,9 +23419,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40124] = {
-		id = 40124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -23429,9 +23429,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40125] = {
-		id = 40125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -23439,9 +23439,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40126] = {
-		id = 40126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -23449,9 +23449,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40127] = {
-		id = 40127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -23459,9 +23459,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40128] = {
-		id = 40128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -23471,9 +23471,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[40129] = {
-		id = 40129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -23481,9 +23481,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40130] = {
-		id = 40130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 40130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -23491,9 +23491,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40401] = {
-		id = 40401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -23501,9 +23501,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40402] = {
-		id = 40402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -23511,9 +23511,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40403] = {
-		id = 40403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -23521,9 +23521,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40404] = {
-		id = 40404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -23531,9 +23531,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40405] = {
-		id = 40405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -23541,9 +23541,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40406] = {
-		id = 40406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -23551,9 +23551,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40407] = {
-		id = 40407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -23561,9 +23561,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40408] = {
-		id = 40408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -23571,9 +23571,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40409] = {
-		id = 40409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -23581,9 +23581,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40410] = {
-		id = 40410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -23591,9 +23591,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40411] = {
-		id = 40411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -23601,9 +23601,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40412] = {
-		id = 40412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -23611,9 +23611,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40413] = {
-		id = 40413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -23621,9 +23621,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40414] = {
-		id = 40414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -23631,9 +23631,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40415] = {
-		id = 40415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -23641,9 +23641,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40416] = {
-		id = 40416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -23651,9 +23651,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40417] = {
-		id = 40417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -23661,9 +23661,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40418] = {
-		id = 40418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -23671,9 +23671,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40419] = {
-		id = 40419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -23681,9 +23681,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[40420] = {
-		id = 40420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 40420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -23691,9 +23691,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41301] = {
-		id = 41301,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41301,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -23701,9 +23701,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41302] = {
-		id = 41302,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41302,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -23711,9 +23711,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41303] = {
-		id = 41303,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41303,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -23721,9 +23721,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41304] = {
-		id = 41304,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41304,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -23731,9 +23731,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41305] = {
-		id = 41305,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41305,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -23741,9 +23741,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41306] = {
-		id = 41306,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41306,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -23751,9 +23751,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41307] = {
-		id = 41307,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41307,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -23761,9 +23761,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41308] = {
-		id = 41308,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41308,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -23771,9 +23771,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41309] = {
-		id = 41309,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41309,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -23781,9 +23781,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41310] = {
-		id = 41310,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41310,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -23791,9 +23791,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41311] = {
-		id = 41311,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41311,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -23801,9 +23801,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41312] = {
-		id = 41312,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41312,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -23811,9 +23811,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41313] = {
-		id = 41313,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41313,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -23821,9 +23821,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41314] = {
-		id = 41314,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41314,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -23831,9 +23831,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41315] = {
-		id = 41315,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41315,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -23841,9 +23841,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41316] = {
-		id = 41316,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41316,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -23851,9 +23851,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41317] = {
-		id = 41317,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41317,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -23861,9 +23861,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41318] = {
-		id = 41318,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41318,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -23871,9 +23871,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41319] = {
-		id = 41319,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41319,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -23881,9 +23881,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41320] = {
-		id = 41320,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41320,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -23891,9 +23891,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41321] = {
-		id = 41321,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41321,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -23901,9 +23901,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41322] = {
-		id = 41322,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41322,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -23911,9 +23911,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41323] = {
-		id = 41323,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41323,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -23921,9 +23921,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41324] = {
-		id = 41324,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41324,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -23931,9 +23931,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41325] = {
-		id = 41325,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41325,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -23941,9 +23941,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41326] = {
-		id = 41326,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41326,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -23951,9 +23951,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41327] = {
-		id = 41327,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41327,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -23961,9 +23961,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41328] = {
-		id = 41328,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41328,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -23971,9 +23971,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41329] = {
-		id = 41329,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41329,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -23981,9 +23981,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41330] = {
-		id = 41330,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 41330,
 		item_num = 28,
 		effect_attr = {
 			"air",
@@ -23991,9 +23991,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41401] = {
-		id = 41401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -24001,9 +24001,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41402] = {
-		id = 41402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -24011,9 +24011,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41403] = {
-		id = 41403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -24021,9 +24021,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41404] = {
-		id = 41404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -24031,9 +24031,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41405] = {
-		id = 41405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -24041,9 +24041,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41406] = {
-		id = 41406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -24051,9 +24051,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41407] = {
-		id = 41407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -24061,9 +24061,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41408] = {
-		id = 41408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -24071,9 +24071,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41409] = {
-		id = 41409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -24081,9 +24081,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41410] = {
-		id = 41410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -24091,9 +24091,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41411] = {
-		id = 41411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -24101,9 +24101,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41412] = {
-		id = 41412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -24111,9 +24111,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41413] = {
-		id = 41413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -24121,9 +24121,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41414] = {
-		id = 41414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -24131,9 +24131,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41415] = {
-		id = 41415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -24141,9 +24141,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41416] = {
-		id = 41416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -24151,9 +24151,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41417] = {
-		id = 41417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -24161,9 +24161,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41418] = {
-		id = 41418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -24171,9 +24171,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41419] = {
-		id = 41419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -24181,9 +24181,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[41420] = {
-		id = 41420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 41420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -24191,9 +24191,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42101] = {
-		id = 42101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -24201,9 +24201,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42102] = {
-		id = 42102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -24211,9 +24211,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42103] = {
-		id = 42103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -24221,9 +24221,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42104] = {
-		id = 42104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -24231,9 +24231,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42105] = {
-		id = 42105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -24241,9 +24241,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42106] = {
-		id = 42106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -24251,9 +24251,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42107] = {
-		id = 42107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -24261,9 +24261,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42108] = {
-		id = 42108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -24271,9 +24271,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42109] = {
-		id = 42109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -24281,9 +24281,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42110] = {
-		id = 42110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -24291,9 +24291,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42111] = {
-		id = 42111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -24301,9 +24301,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42112] = {
-		id = 42112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -24311,9 +24311,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42113] = {
-		id = 42113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -24321,9 +24321,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42114] = {
-		id = 42114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -24331,9 +24331,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42115] = {
-		id = 42115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -24341,9 +24341,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42116] = {
-		id = 42116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -24351,9 +24351,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42117] = {
-		id = 42117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -24361,9 +24361,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42118] = {
-		id = 42118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -24371,9 +24371,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42119] = {
-		id = 42119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -24381,9 +24381,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42120] = {
-		id = 42120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 42120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -24391,9 +24391,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42201] = {
-		id = 42201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -24401,9 +24401,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42202] = {
-		id = 42202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -24411,9 +24411,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42203] = {
-		id = 42203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -24421,9 +24421,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42204] = {
-		id = 42204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -24431,9 +24431,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42205] = {
-		id = 42205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -24441,9 +24441,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42206] = {
-		id = 42206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -24451,9 +24451,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42207] = {
-		id = 42207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -24461,9 +24461,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42208] = {
-		id = 42208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -24473,9 +24473,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[42209] = {
-		id = 42209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -24483,9 +24483,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42210] = {
-		id = 42210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -24493,9 +24493,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42211] = {
-		id = 42211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -24503,9 +24503,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42212] = {
-		id = 42212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -24513,9 +24513,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42213] = {
-		id = 42213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -24523,9 +24523,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42214] = {
-		id = 42214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -24533,9 +24533,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42215] = {
-		id = 42215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -24543,9 +24543,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42216] = {
-		id = 42216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -24553,9 +24553,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42217] = {
-		id = 42217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -24563,9 +24563,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42218] = {
-		id = 42218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -24573,9 +24573,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42219] = {
-		id = 42219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -24583,9 +24583,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42220] = {
-		id = 42220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 42220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -24593,9 +24593,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42401] = {
-		id = 42401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 42401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -24603,9 +24603,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42402] = {
-		id = 42402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 42402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -24613,9 +24613,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42403] = {
-		id = 42403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 42403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -24623,9 +24623,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42404] = {
-		id = 42404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 42404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -24633,9 +24633,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42405] = {
-		id = 42405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 42405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -24643,9 +24643,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42406] = {
-		id = 42406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 42406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -24653,9 +24653,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42407] = {
-		id = 42407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 42407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -24663,9 +24663,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42408] = {
-		id = 42408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 42408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -24673,9 +24673,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42409] = {
-		id = 42409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 42409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -24683,9 +24683,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[42410] = {
-		id = 42410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 42410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -24693,9 +24693,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43101] = {
-		id = 43101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -24703,9 +24703,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43102] = {
-		id = 43102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -24713,9 +24713,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43103] = {
-		id = 43103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -24723,9 +24723,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43104] = {
-		id = 43104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -24733,9 +24733,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43105] = {
-		id = 43105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -24743,9 +24743,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43106] = {
-		id = 43106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -24753,9 +24753,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43107] = {
-		id = 43107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -24763,9 +24763,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43108] = {
-		id = 43108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -24773,9 +24773,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43109] = {
-		id = 43109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -24783,9 +24783,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43110] = {
-		id = 43110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -24793,9 +24793,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43111] = {
-		id = 43111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -24803,9 +24803,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43112] = {
-		id = 43112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -24813,9 +24813,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43113] = {
-		id = 43113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -24823,9 +24823,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43114] = {
-		id = 43114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -24833,9 +24833,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43115] = {
-		id = 43115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -24843,9 +24843,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43116] = {
-		id = 43116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -24853,9 +24853,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43117] = {
-		id = 43117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -24863,9 +24863,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43118] = {
-		id = 43118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -24873,9 +24873,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43119] = {
-		id = 43119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -24883,9 +24883,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43120] = {
-		id = 43120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 43120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -24893,9 +24893,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43201] = {
-		id = 43201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -24903,9 +24903,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43202] = {
-		id = 43202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -24913,9 +24913,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43203] = {
-		id = 43203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -24923,9 +24923,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43204] = {
-		id = 43204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -24933,9 +24933,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43205] = {
-		id = 43205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -24943,9 +24943,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43206] = {
-		id = 43206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -24953,9 +24953,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43207] = {
-		id = 43207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -24963,9 +24963,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43208] = {
-		id = 43208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -24973,9 +24973,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43209] = {
-		id = 43209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -24983,9 +24983,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43210] = {
-		id = 43210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -24993,9 +24993,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43211] = {
-		id = 43211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -25003,9 +25003,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43212] = {
-		id = 43212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -25013,9 +25013,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43213] = {
-		id = 43213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -25023,9 +25023,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43214] = {
-		id = 43214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -25033,9 +25033,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43215] = {
-		id = 43215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -25043,9 +25043,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43216] = {
-		id = 43216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -25053,9 +25053,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43217] = {
-		id = 43217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -25063,9 +25063,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43218] = {
-		id = 43218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -25073,9 +25073,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43219] = {
-		id = 43219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -25083,9 +25083,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43220] = {
-		id = 43220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 43220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -25093,9 +25093,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43401] = {
-		id = 43401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 43401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -25103,9 +25103,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43402] = {
-		id = 43402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 43402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -25113,9 +25113,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43403] = {
-		id = 43403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 43403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -25123,9 +25123,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43404] = {
-		id = 43404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 43404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -25133,9 +25133,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43405] = {
-		id = 43405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 43405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -25143,9 +25143,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43406] = {
-		id = 43406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 43406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -25153,9 +25153,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43407] = {
-		id = 43407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 43407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -25163,9 +25163,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43408] = {
-		id = 43408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 43408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -25173,9 +25173,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43409] = {
-		id = 43409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 43409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -25183,9 +25183,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[43410] = {
-		id = 43410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 43410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -25193,9 +25193,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44101] = {
-		id = 44101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -25203,9 +25203,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44102] = {
-		id = 44102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -25213,9 +25213,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44103] = {
-		id = 44103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -25223,9 +25223,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44104] = {
-		id = 44104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -25233,9 +25233,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44105] = {
-		id = 44105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -25243,9 +25243,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44106] = {
-		id = 44106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -25253,9 +25253,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44107] = {
-		id = 44107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -25263,9 +25263,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44108] = {
-		id = 44108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -25273,9 +25273,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44109] = {
-		id = 44109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -25283,9 +25283,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44110] = {
-		id = 44110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -25293,9 +25293,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44111] = {
-		id = 44111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -25303,9 +25303,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44112] = {
-		id = 44112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -25313,9 +25313,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44113] = {
-		id = 44113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -25323,9 +25323,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44114] = {
-		id = 44114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -25333,9 +25333,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44115] = {
-		id = 44115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -25343,9 +25343,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44116] = {
-		id = 44116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -25353,9 +25353,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44117] = {
-		id = 44117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -25363,9 +25363,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44118] = {
-		id = 44118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -25373,9 +25373,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44119] = {
-		id = 44119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -25383,9 +25383,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44120] = {
-		id = 44120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -25393,9 +25393,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44121] = {
-		id = 44121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -25403,9 +25403,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44122] = {
-		id = 44122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -25413,9 +25413,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44123] = {
-		id = 44123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -25423,9 +25423,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44124] = {
-		id = 44124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -25433,9 +25433,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44125] = {
-		id = 44125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -25443,9 +25443,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44126] = {
-		id = 44126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -25453,9 +25453,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44127] = {
-		id = 44127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -25463,9 +25463,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44128] = {
-		id = 44128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -25475,9 +25475,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[44129] = {
-		id = 44129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -25485,9 +25485,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44130] = {
-		id = 44130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 44130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -25495,9 +25495,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44401] = {
-		id = 44401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -25505,9 +25505,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44402] = {
-		id = 44402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -25515,9 +25515,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44403] = {
-		id = 44403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -25525,9 +25525,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44404] = {
-		id = 44404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -25535,9 +25535,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44405] = {
-		id = 44405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -25545,9 +25545,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44406] = {
-		id = 44406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -25555,9 +25555,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44407] = {
-		id = 44407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -25565,9 +25565,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44408] = {
-		id = 44408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -25575,9 +25575,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44409] = {
-		id = 44409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -25585,9 +25585,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44410] = {
-		id = 44410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -25595,9 +25595,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44411] = {
-		id = 44411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -25605,9 +25605,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44412] = {
-		id = 44412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -25615,9 +25615,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44413] = {
-		id = 44413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -25625,9 +25625,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44414] = {
-		id = 44414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -25635,9 +25635,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44415] = {
-		id = 44415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -25645,9 +25645,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44416] = {
-		id = 44416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -25655,9 +25655,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44417] = {
-		id = 44417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -25665,9 +25665,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44418] = {
-		id = 44418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -25675,9 +25675,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44419] = {
-		id = 44419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -25685,9 +25685,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[44420] = {
-		id = 44420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 44420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -25695,9 +25695,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45301] = {
-		id = 45301,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45301,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -25705,9 +25705,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45302] = {
-		id = 45302,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45302,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -25715,9 +25715,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45303] = {
-		id = 45303,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45303,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -25725,9 +25725,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45304] = {
-		id = 45304,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45304,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -25735,9 +25735,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45305] = {
-		id = 45305,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45305,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -25745,9 +25745,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45306] = {
-		id = 45306,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45306,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -25755,9 +25755,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45307] = {
-		id = 45307,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45307,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -25765,9 +25765,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45308] = {
-		id = 45308,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45308,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -25775,9 +25775,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45309] = {
-		id = 45309,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45309,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -25785,9 +25785,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45310] = {
-		id = 45310,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45310,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -25795,9 +25795,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45311] = {
-		id = 45311,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45311,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -25805,9 +25805,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45312] = {
-		id = 45312,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45312,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -25815,9 +25815,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45313] = {
-		id = 45313,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45313,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -25825,9 +25825,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45314] = {
-		id = 45314,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45314,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -25835,9 +25835,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45315] = {
-		id = 45315,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45315,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -25845,9 +25845,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45316] = {
-		id = 45316,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45316,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -25855,9 +25855,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45317] = {
-		id = 45317,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45317,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -25865,9 +25865,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45318] = {
-		id = 45318,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45318,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -25875,9 +25875,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45319] = {
-		id = 45319,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45319,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -25885,9 +25885,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45320] = {
-		id = 45320,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45320,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -25895,9 +25895,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45321] = {
-		id = 45321,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45321,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -25905,9 +25905,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45322] = {
-		id = 45322,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45322,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -25915,9 +25915,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45323] = {
-		id = 45323,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45323,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -25925,9 +25925,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45324] = {
-		id = 45324,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45324,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -25935,9 +25935,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45325] = {
-		id = 45325,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45325,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -25945,9 +25945,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45326] = {
-		id = 45326,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45326,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -25955,9 +25955,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45327] = {
-		id = 45327,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45327,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -25965,9 +25965,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45328] = {
-		id = 45328,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45328,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -25975,9 +25975,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45329] = {
-		id = 45329,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45329,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -25985,9 +25985,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45330] = {
-		id = 45330,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 45330,
 		item_num = 28,
 		effect_attr = {
 			"air",
@@ -25995,9 +25995,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45401] = {
-		id = 45401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -26005,9 +26005,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45402] = {
-		id = 45402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -26015,9 +26015,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45403] = {
-		id = 45403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -26025,9 +26025,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45404] = {
-		id = 45404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -26035,9 +26035,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45405] = {
-		id = 45405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -26045,9 +26045,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45406] = {
-		id = 45406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -26055,9 +26055,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45407] = {
-		id = 45407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -26065,9 +26065,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45408] = {
-		id = 45408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -26075,9 +26075,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45409] = {
-		id = 45409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -26085,9 +26085,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45410] = {
-		id = 45410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -26095,9 +26095,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45411] = {
-		id = 45411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -26105,9 +26105,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45412] = {
-		id = 45412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -26115,9 +26115,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45413] = {
-		id = 45413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -26125,9 +26125,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45414] = {
-		id = 45414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -26135,9 +26135,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45415] = {
-		id = 45415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -26145,9 +26145,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45416] = {
-		id = 45416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -26155,9 +26155,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45417] = {
-		id = 45417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -26165,9 +26165,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45418] = {
-		id = 45418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -26175,9 +26175,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45419] = {
-		id = 45419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -26185,9 +26185,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[45420] = {
-		id = 45420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 45420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -26195,9 +26195,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46101] = {
-		id = 46101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -26205,9 +26205,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46102] = {
-		id = 46102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -26215,9 +26215,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46103] = {
-		id = 46103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -26225,9 +26225,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46104] = {
-		id = 46104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -26235,9 +26235,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46105] = {
-		id = 46105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -26245,9 +26245,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46106] = {
-		id = 46106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -26255,9 +26255,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46107] = {
-		id = 46107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -26265,9 +26265,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46108] = {
-		id = 46108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -26275,9 +26275,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46109] = {
-		id = 46109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -26285,9 +26285,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46110] = {
-		id = 46110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -26295,9 +26295,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46111] = {
-		id = 46111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -26305,9 +26305,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46112] = {
-		id = 46112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -26315,9 +26315,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46113] = {
-		id = 46113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -26325,9 +26325,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46114] = {
-		id = 46114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -26335,9 +26335,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46115] = {
-		id = 46115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -26345,9 +26345,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46116] = {
-		id = 46116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -26355,9 +26355,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46117] = {
-		id = 46117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -26365,9 +26365,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46118] = {
-		id = 46118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -26375,9 +26375,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46119] = {
-		id = 46119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -26385,9 +26385,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46120] = {
-		id = 46120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -26395,9 +26395,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46121] = {
-		id = 46121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -26405,9 +26405,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46122] = {
-		id = 46122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -26415,9 +26415,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46123] = {
-		id = 46123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -26425,9 +26425,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46124] = {
-		id = 46124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -26435,9 +26435,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46125] = {
-		id = 46125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -26445,9 +26445,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46126] = {
-		id = 46126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -26455,9 +26455,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46127] = {
-		id = 46127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -26465,9 +26465,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46128] = {
-		id = 46128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -26477,9 +26477,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[46129] = {
-		id = 46129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -26487,9 +26487,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46130] = {
-		id = 46130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 46130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -26497,9 +26497,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46401] = {
-		id = 46401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -26507,9 +26507,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46402] = {
-		id = 46402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -26517,9 +26517,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46403] = {
-		id = 46403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -26527,9 +26527,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46404] = {
-		id = 46404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -26537,9 +26537,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46405] = {
-		id = 46405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -26547,9 +26547,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46406] = {
-		id = 46406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -26557,9 +26557,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46407] = {
-		id = 46407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -26567,9 +26567,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46408] = {
-		id = 46408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -26577,9 +26577,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46409] = {
-		id = 46409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -26587,9 +26587,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46410] = {
-		id = 46410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -26597,9 +26597,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46411] = {
-		id = 46411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -26607,9 +26607,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46412] = {
-		id = 46412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -26617,9 +26617,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46413] = {
-		id = 46413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -26627,9 +26627,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46414] = {
-		id = 46414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -26637,9 +26637,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46415] = {
-		id = 46415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -26647,9 +26647,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46416] = {
-		id = 46416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -26657,9 +26657,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46417] = {
-		id = 46417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -26667,9 +26667,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46418] = {
-		id = 46418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -26677,9 +26677,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46419] = {
-		id = 46419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -26687,9 +26687,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[46420] = {
-		id = 46420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 46420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -26697,9 +26697,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47201] = {
-		id = 47201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -26707,9 +26707,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47202] = {
-		id = 47202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -26717,9 +26717,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47203] = {
-		id = 47203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -26727,9 +26727,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47204] = {
-		id = 47204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -26737,9 +26737,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47205] = {
-		id = 47205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -26747,9 +26747,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47206] = {
-		id = 47206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -26757,9 +26757,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47207] = {
-		id = 47207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -26767,9 +26767,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47208] = {
-		id = 47208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -26777,9 +26777,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47209] = {
-		id = 47209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -26787,9 +26787,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47210] = {
-		id = 47210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -26797,9 +26797,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47211] = {
-		id = 47211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -26807,9 +26807,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47212] = {
-		id = 47212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -26817,9 +26817,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47213] = {
-		id = 47213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -26827,9 +26827,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47214] = {
-		id = 47214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -26837,9 +26837,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47215] = {
-		id = 47215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -26847,9 +26847,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47216] = {
-		id = 47216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -26857,9 +26857,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47217] = {
-		id = 47217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -26867,9 +26867,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47218] = {
-		id = 47218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -26877,9 +26877,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47219] = {
-		id = 47219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -26887,9 +26887,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47220] = {
-		id = 47220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -26897,9 +26897,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47221] = {
-		id = 47221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47221,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -26907,9 +26907,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47222] = {
-		id = 47222,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47222,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -26917,9 +26917,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47223] = {
-		id = 47223,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47223,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -26927,9 +26927,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47224] = {
-		id = 47224,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47224,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -26937,9 +26937,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47225] = {
-		id = 47225,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47225,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -26947,9 +26947,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47226] = {
-		id = 47226,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47226,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -26957,9 +26957,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47227] = {
-		id = 47227,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47227,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -26967,9 +26967,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47228] = {
-		id = 47228,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47228,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -26977,9 +26977,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47229] = {
-		id = 47229,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47229,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -26987,9 +26987,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47230] = {
-		id = 47230,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 47230,
 		item_num = 28,
 		effect_attr = {
 			"torpedo",
@@ -26997,9 +26997,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47401] = {
-		id = 47401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -27007,9 +27007,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47402] = {
-		id = 47402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -27017,9 +27017,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47403] = {
-		id = 47403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -27027,9 +27027,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47404] = {
-		id = 47404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -27037,9 +27037,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47405] = {
-		id = 47405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -27047,9 +27047,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47406] = {
-		id = 47406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -27057,9 +27057,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47407] = {
-		id = 47407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -27067,9 +27067,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47408] = {
-		id = 47408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -27077,9 +27077,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47409] = {
-		id = 47409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -27087,9 +27087,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47410] = {
-		id = 47410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -27097,9 +27097,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47411] = {
-		id = 47411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -27107,9 +27107,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47412] = {
-		id = 47412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -27117,9 +27117,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47413] = {
-		id = 47413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -27127,9 +27127,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47414] = {
-		id = 47414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -27137,9 +27137,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47415] = {
-		id = 47415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -27147,9 +27147,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47416] = {
-		id = 47416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -27157,9 +27157,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47417] = {
-		id = 47417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -27167,9 +27167,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47418] = {
-		id = 47418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -27177,9 +27177,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47419] = {
-		id = 47419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -27187,9 +27187,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[47420] = {
-		id = 47420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 47420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -27197,9 +27197,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48301] = {
-		id = 48301,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48301,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -27207,9 +27207,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48302] = {
-		id = 48302,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48302,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -27217,9 +27217,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48303] = {
-		id = 48303,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48303,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -27227,9 +27227,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48304] = {
-		id = 48304,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48304,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -27237,9 +27237,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48305] = {
-		id = 48305,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48305,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -27247,9 +27247,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48306] = {
-		id = 48306,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48306,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -27257,9 +27257,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48307] = {
-		id = 48307,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48307,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -27267,9 +27267,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48308] = {
-		id = 48308,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48308,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -27277,9 +27277,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48309] = {
-		id = 48309,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48309,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -27287,9 +27287,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48310] = {
-		id = 48310,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48310,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -27297,9 +27297,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48311] = {
-		id = 48311,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48311,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -27307,9 +27307,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48312] = {
-		id = 48312,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48312,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -27317,9 +27317,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48313] = {
-		id = 48313,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48313,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -27327,9 +27327,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48314] = {
-		id = 48314,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48314,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -27337,9 +27337,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48315] = {
-		id = 48315,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48315,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -27347,9 +27347,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48316] = {
-		id = 48316,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48316,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -27357,9 +27357,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48317] = {
-		id = 48317,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48317,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -27367,9 +27367,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48318] = {
-		id = 48318,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48318,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -27377,9 +27377,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48319] = {
-		id = 48319,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48319,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -27387,9 +27387,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48320] = {
-		id = 48320,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48320,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -27397,9 +27397,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48321] = {
-		id = 48321,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48321,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -27407,9 +27407,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48322] = {
-		id = 48322,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48322,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -27417,9 +27417,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48323] = {
-		id = 48323,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48323,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -27427,9 +27427,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48324] = {
-		id = 48324,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48324,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -27437,9 +27437,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48325] = {
-		id = 48325,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48325,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -27447,9 +27447,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48326] = {
-		id = 48326,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48326,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -27457,9 +27457,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48327] = {
-		id = 48327,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48327,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -27467,9 +27467,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48328] = {
-		id = 48328,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48328,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -27479,9 +27479,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[48329] = {
-		id = 48329,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48329,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -27489,9 +27489,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48330] = {
-		id = 48330,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 48330,
 		item_num = 28,
 		effect_attr = {
 			"air",
@@ -27499,9 +27499,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48401] = {
-		id = 48401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -27509,9 +27509,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48402] = {
-		id = 48402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -27519,9 +27519,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48403] = {
-		id = 48403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -27529,9 +27529,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48404] = {
-		id = 48404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -27539,9 +27539,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48405] = {
-		id = 48405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -27549,9 +27549,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48406] = {
-		id = 48406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -27559,9 +27559,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48407] = {
-		id = 48407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -27569,9 +27569,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48408] = {
-		id = 48408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -27579,9 +27579,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48409] = {
-		id = 48409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -27589,9 +27589,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48410] = {
-		id = 48410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -27599,9 +27599,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48411] = {
-		id = 48411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -27609,9 +27609,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48412] = {
-		id = 48412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -27619,9 +27619,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48413] = {
-		id = 48413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -27629,9 +27629,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48414] = {
-		id = 48414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -27639,9 +27639,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48415] = {
-		id = 48415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -27649,9 +27649,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48416] = {
-		id = 48416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -27659,9 +27659,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48417] = {
-		id = 48417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -27669,9 +27669,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48418] = {
-		id = 48418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -27679,9 +27679,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48419] = {
-		id = 48419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -27689,9 +27689,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[48420] = {
-		id = 48420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 48420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -27699,9 +27699,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49201] = {
-		id = 49201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -27709,9 +27709,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49202] = {
-		id = 49202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -27719,9 +27719,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49203] = {
-		id = 49203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -27729,9 +27729,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49204] = {
-		id = 49204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -27739,9 +27739,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49205] = {
-		id = 49205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -27749,9 +27749,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49206] = {
-		id = 49206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -27759,9 +27759,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49207] = {
-		id = 49207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -27769,9 +27769,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49208] = {
-		id = 49208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -27779,9 +27779,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49209] = {
-		id = 49209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -27789,9 +27789,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49210] = {
-		id = 49210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -27799,9 +27799,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49211] = {
-		id = 49211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -27809,9 +27809,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49212] = {
-		id = 49212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -27819,9 +27819,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49213] = {
-		id = 49213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -27829,9 +27829,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49214] = {
-		id = 49214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -27839,9 +27839,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49215] = {
-		id = 49215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -27849,9 +27849,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49216] = {
-		id = 49216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -27859,9 +27859,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49217] = {
-		id = 49217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -27869,9 +27869,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49218] = {
-		id = 49218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -27879,9 +27879,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49219] = {
-		id = 49219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -27889,9 +27889,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49220] = {
-		id = 49220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -27899,9 +27899,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49221] = {
-		id = 49221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49221,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -27909,9 +27909,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49222] = {
-		id = 49222,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49222,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -27919,9 +27919,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49223] = {
-		id = 49223,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49223,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -27929,9 +27929,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49224] = {
-		id = 49224,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49224,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -27939,9 +27939,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49225] = {
-		id = 49225,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49225,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -27949,9 +27949,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49226] = {
-		id = 49226,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49226,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -27959,9 +27959,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49227] = {
-		id = 49227,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49227,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -27969,9 +27969,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49228] = {
-		id = 49228,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49228,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -27979,9 +27979,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49229] = {
-		id = 49229,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49229,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -27989,9 +27989,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49230] = {
-		id = 49230,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 49230,
 		item_num = 28,
 		effect_attr = {
 			"torpedo",
@@ -27999,9 +27999,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49401] = {
-		id = 49401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -28009,9 +28009,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49402] = {
-		id = 49402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -28019,9 +28019,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49403] = {
-		id = 49403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -28029,9 +28029,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49404] = {
-		id = 49404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -28039,9 +28039,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49405] = {
-		id = 49405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -28049,9 +28049,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49406] = {
-		id = 49406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -28059,9 +28059,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49407] = {
-		id = 49407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -28069,9 +28069,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49408] = {
-		id = 49408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -28079,9 +28079,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49409] = {
-		id = 49409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -28089,9 +28089,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49410] = {
-		id = 49410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -28099,9 +28099,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49411] = {
-		id = 49411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -28109,9 +28109,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49412] = {
-		id = 49412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -28119,9 +28119,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49413] = {
-		id = 49413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -28129,9 +28129,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49414] = {
-		id = 49414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -28139,9 +28139,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49415] = {
-		id = 49415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -28149,9 +28149,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49416] = {
-		id = 49416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -28159,9 +28159,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49417] = {
-		id = 49417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -28169,9 +28169,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49418] = {
-		id = 49418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -28179,9 +28179,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49419] = {
-		id = 49419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -28189,9 +28189,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[49420] = {
-		id = 49420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 49420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -28199,9 +28199,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50101] = {
-		id = 50101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -28209,9 +28209,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50102] = {
-		id = 50102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -28219,9 +28219,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50103] = {
-		id = 50103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -28229,9 +28229,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50104] = {
-		id = 50104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -28239,9 +28239,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50105] = {
-		id = 50105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -28249,9 +28249,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50106] = {
-		id = 50106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -28259,9 +28259,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50107] = {
-		id = 50107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -28269,9 +28269,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50108] = {
-		id = 50108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -28279,9 +28279,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50109] = {
-		id = 50109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -28289,9 +28289,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50110] = {
-		id = 50110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -28299,9 +28299,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50111] = {
-		id = 50111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -28309,9 +28309,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50112] = {
-		id = 50112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -28319,9 +28319,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50113] = {
-		id = 50113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -28329,9 +28329,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50114] = {
-		id = 50114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -28339,9 +28339,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50115] = {
-		id = 50115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -28349,9 +28349,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50116] = {
-		id = 50116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -28359,9 +28359,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50117] = {
-		id = 50117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -28369,9 +28369,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50118] = {
-		id = 50118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -28379,9 +28379,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50119] = {
-		id = 50119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -28389,9 +28389,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50120] = {
-		id = 50120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -28399,9 +28399,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50121] = {
-		id = 50121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -28409,9 +28409,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50122] = {
-		id = 50122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -28419,9 +28419,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50123] = {
-		id = 50123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -28429,9 +28429,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50124] = {
-		id = 50124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -28439,9 +28439,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50125] = {
-		id = 50125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -28449,9 +28449,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50126] = {
-		id = 50126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -28459,9 +28459,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50127] = {
-		id = 50127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -28469,9 +28469,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50128] = {
-		id = 50128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -28481,9 +28481,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[50129] = {
-		id = 50129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -28491,9 +28491,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50130] = {
-		id = 50130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 50130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -28501,9 +28501,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50401] = {
-		id = 50401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -28511,9 +28511,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50402] = {
-		id = 50402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -28521,9 +28521,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50403] = {
-		id = 50403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -28531,9 +28531,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50404] = {
-		id = 50404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -28541,9 +28541,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50405] = {
-		id = 50405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -28551,9 +28551,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50406] = {
-		id = 50406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -28561,9 +28561,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50407] = {
-		id = 50407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -28571,9 +28571,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50408] = {
-		id = 50408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -28581,9 +28581,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50409] = {
-		id = 50409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -28591,9 +28591,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50410] = {
-		id = 50410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -28601,9 +28601,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50411] = {
-		id = 50411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -28611,9 +28611,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50412] = {
-		id = 50412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -28621,9 +28621,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50413] = {
-		id = 50413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -28631,9 +28631,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50414] = {
-		id = 50414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -28641,9 +28641,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50415] = {
-		id = 50415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -28651,9 +28651,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50416] = {
-		id = 50416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -28661,9 +28661,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50417] = {
-		id = 50417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -28671,9 +28671,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50418] = {
-		id = 50418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -28681,9 +28681,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50419] = {
-		id = 50419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -28691,9 +28691,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[50420] = {
-		id = 50420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 50420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -28701,9 +28701,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51201] = {
-		id = 51201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -28711,9 +28711,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51202] = {
-		id = 51202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -28721,9 +28721,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51203] = {
-		id = 51203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -28731,9 +28731,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51204] = {
-		id = 51204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -28741,9 +28741,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51205] = {
-		id = 51205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -28751,9 +28751,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51206] = {
-		id = 51206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -28761,9 +28761,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51207] = {
-		id = 51207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -28771,9 +28771,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51208] = {
-		id = 51208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -28781,9 +28781,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51209] = {
-		id = 51209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -28791,9 +28791,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51210] = {
-		id = 51210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -28801,9 +28801,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51211] = {
-		id = 51211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -28811,9 +28811,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51212] = {
-		id = 51212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -28821,9 +28821,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51213] = {
-		id = 51213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -28831,9 +28831,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51214] = {
-		id = 51214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -28841,9 +28841,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51215] = {
-		id = 51215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -28851,9 +28851,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51216] = {
-		id = 51216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -28861,9 +28861,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51217] = {
-		id = 51217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -28871,9 +28871,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51218] = {
-		id = 51218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -28881,9 +28881,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51219] = {
-		id = 51219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -28891,9 +28891,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51220] = {
-		id = 51220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -28901,9 +28901,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51221] = {
-		id = 51221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51221,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -28911,9 +28911,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51222] = {
-		id = 51222,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51222,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -28921,9 +28921,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51223] = {
-		id = 51223,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51223,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -28931,9 +28931,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51224] = {
-		id = 51224,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51224,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -28941,9 +28941,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51225] = {
-		id = 51225,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51225,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -28951,9 +28951,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51226] = {
-		id = 51226,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51226,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -28961,9 +28961,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51227] = {
-		id = 51227,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51227,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -28971,9 +28971,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51228] = {
-		id = 51228,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51228,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -28981,9 +28981,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51229] = {
-		id = 51229,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51229,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -28991,9 +28991,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51230] = {
-		id = 51230,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 51230,
 		item_num = 28,
 		effect_attr = {
 			"torpedo",
@@ -29001,9 +29001,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51401] = {
-		id = 51401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -29011,9 +29011,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51402] = {
-		id = 51402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -29021,9 +29021,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51403] = {
-		id = 51403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -29031,9 +29031,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51404] = {
-		id = 51404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -29041,9 +29041,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51405] = {
-		id = 51405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -29051,9 +29051,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51406] = {
-		id = 51406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -29061,9 +29061,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51407] = {
-		id = 51407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -29071,9 +29071,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51408] = {
-		id = 51408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -29081,9 +29081,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51409] = {
-		id = 51409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -29091,9 +29091,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51410] = {
-		id = 51410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -29101,9 +29101,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51411] = {
-		id = 51411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -29111,9 +29111,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51412] = {
-		id = 51412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -29121,9 +29121,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51413] = {
-		id = 51413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -29131,9 +29131,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51414] = {
-		id = 51414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -29141,9 +29141,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51415] = {
-		id = 51415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -29151,9 +29151,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51416] = {
-		id = 51416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -29161,9 +29161,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51417] = {
-		id = 51417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -29171,9 +29171,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51418] = {
-		id = 51418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -29181,9 +29181,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51419] = {
-		id = 51419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -29191,9 +29191,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[51420] = {
-		id = 51420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 51420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -29201,9 +29201,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52201] = {
-		id = 52201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -29211,9 +29211,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52202] = {
-		id = 52202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -29221,9 +29221,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52203] = {
-		id = 52203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -29231,9 +29231,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52204] = {
-		id = 52204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -29241,9 +29241,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52205] = {
-		id = 52205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -29251,9 +29251,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52206] = {
-		id = 52206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -29261,9 +29261,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52207] = {
-		id = 52207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -29271,9 +29271,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52208] = {
-		id = 52208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -29281,9 +29281,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52209] = {
-		id = 52209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -29291,9 +29291,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52210] = {
-		id = 52210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -29301,9 +29301,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52211] = {
-		id = 52211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -29311,9 +29311,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52212] = {
-		id = 52212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -29321,9 +29321,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52213] = {
-		id = 52213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -29331,9 +29331,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52214] = {
-		id = 52214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -29341,9 +29341,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52215] = {
-		id = 52215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -29351,9 +29351,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52216] = {
-		id = 52216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -29361,9 +29361,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52217] = {
-		id = 52217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -29371,9 +29371,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52218] = {
-		id = 52218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -29381,9 +29381,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52219] = {
-		id = 52219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -29391,9 +29391,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52220] = {
-		id = 52220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -29401,9 +29401,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52221] = {
-		id = 52221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52221,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -29411,9 +29411,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52222] = {
-		id = 52222,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52222,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -29421,9 +29421,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52223] = {
-		id = 52223,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52223,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -29431,9 +29431,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52224] = {
-		id = 52224,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52224,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -29441,9 +29441,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52225] = {
-		id = 52225,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52225,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -29451,9 +29451,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52226] = {
-		id = 52226,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52226,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -29461,9 +29461,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52227] = {
-		id = 52227,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52227,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -29471,9 +29471,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52228] = {
-		id = 52228,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52228,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -29483,9 +29483,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[52229] = {
-		id = 52229,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52229,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -29493,9 +29493,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52230] = {
-		id = 52230,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 52230,
 		item_num = 28,
 		effect_attr = {
 			"torpedo",
@@ -29503,9 +29503,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52401] = {
-		id = 52401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -29513,9 +29513,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52402] = {
-		id = 52402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -29523,9 +29523,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52403] = {
-		id = 52403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -29533,9 +29533,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52404] = {
-		id = 52404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -29543,9 +29543,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52405] = {
-		id = 52405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -29553,9 +29553,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52406] = {
-		id = 52406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -29563,9 +29563,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52407] = {
-		id = 52407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -29573,9 +29573,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52408] = {
-		id = 52408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -29583,9 +29583,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52409] = {
-		id = 52409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -29593,9 +29593,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52410] = {
-		id = 52410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -29603,9 +29603,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52411] = {
-		id = 52411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -29613,9 +29613,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52412] = {
-		id = 52412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -29623,9 +29623,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52413] = {
-		id = 52413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -29633,9 +29633,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52414] = {
-		id = 52414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -29643,9 +29643,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52415] = {
-		id = 52415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -29653,9 +29653,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52416] = {
-		id = 52416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -29663,9 +29663,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52417] = {
-		id = 52417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -29673,9 +29673,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52418] = {
-		id = 52418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -29683,9 +29683,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52419] = {
-		id = 52419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -29693,9 +29693,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[52420] = {
-		id = 52420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 52420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -29703,9 +29703,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53101] = {
-		id = 53101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -29713,9 +29713,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53102] = {
-		id = 53102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -29723,9 +29723,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53103] = {
-		id = 53103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -29733,9 +29733,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53104] = {
-		id = 53104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -29743,9 +29743,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53105] = {
-		id = 53105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -29753,9 +29753,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53106] = {
-		id = 53106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -29763,9 +29763,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53107] = {
-		id = 53107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -29773,9 +29773,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53108] = {
-		id = 53108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -29783,9 +29783,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53109] = {
-		id = 53109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -29793,9 +29793,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53110] = {
-		id = 53110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -29803,9 +29803,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53111] = {
-		id = 53111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -29813,9 +29813,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53112] = {
-		id = 53112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -29823,9 +29823,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53113] = {
-		id = 53113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -29833,9 +29833,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53114] = {
-		id = 53114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -29843,9 +29843,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53115] = {
-		id = 53115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -29853,9 +29853,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53116] = {
-		id = 53116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -29863,9 +29863,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53117] = {
-		id = 53117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -29873,9 +29873,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53118] = {
-		id = 53118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -29883,9 +29883,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53119] = {
-		id = 53119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -29893,9 +29893,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53120] = {
-		id = 53120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 53120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -29903,9 +29903,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53401] = {
-		id = 53401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -29913,9 +29913,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53402] = {
-		id = 53402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -29923,9 +29923,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53403] = {
-		id = 53403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -29933,9 +29933,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53404] = {
-		id = 53404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -29943,9 +29943,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53405] = {
-		id = 53405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -29953,9 +29953,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53406] = {
-		id = 53406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -29963,9 +29963,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53407] = {
-		id = 53407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -29973,9 +29973,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53408] = {
-		id = 53408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -29983,9 +29983,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53409] = {
-		id = 53409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -29993,9 +29993,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53410] = {
-		id = 53410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -30003,9 +30003,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53411] = {
-		id = 53411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -30013,9 +30013,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53412] = {
-		id = 53412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -30023,9 +30023,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53413] = {
-		id = 53413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -30033,9 +30033,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53414] = {
-		id = 53414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -30043,9 +30043,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53415] = {
-		id = 53415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -30053,9 +30053,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53416] = {
-		id = 53416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -30063,9 +30063,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53417] = {
-		id = 53417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -30073,9 +30073,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53418] = {
-		id = 53418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -30083,9 +30083,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53419] = {
-		id = 53419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -30093,9 +30093,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53420] = {
-		id = 53420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -30103,9 +30103,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53421] = {
-		id = 53421,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53421,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -30113,9 +30113,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53422] = {
-		id = 53422,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53422,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -30123,9 +30123,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53423] = {
-		id = 53423,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53423,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -30133,9 +30133,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53424] = {
-		id = 53424,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53424,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -30143,9 +30143,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53425] = {
-		id = 53425,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53425,
 		item_num = 24,
 		effect_attr = {
 			"reload",
@@ -30153,9 +30153,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53426] = {
-		id = 53426,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53426,
 		item_num = 24,
 		effect_attr = {
 			"reload",
@@ -30163,9 +30163,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53427] = {
-		id = 53427,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53427,
 		item_num = 24,
 		effect_attr = {
 			"reload",
@@ -30173,9 +30173,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53428] = {
-		id = 53428,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53428,
 		item_num = 24,
 		effect_attr = {
 			"reload",
@@ -30183,9 +30183,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53429] = {
-		id = 53429,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53429,
 		item_num = 24,
 		effect_attr = {
 			"reload",
@@ -30193,9 +30193,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[53430] = {
-		id = 53430,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 53430,
 		item_num = 28,
 		effect_attr = {
 			"reload",
@@ -30203,9 +30203,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54301] = {
-		id = 54301,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54301,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -30213,9 +30213,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54302] = {
-		id = 54302,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54302,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -30223,9 +30223,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54303] = {
-		id = 54303,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54303,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -30233,9 +30233,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54304] = {
-		id = 54304,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54304,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -30243,9 +30243,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54305] = {
-		id = 54305,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54305,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -30253,9 +30253,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54306] = {
-		id = 54306,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54306,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -30263,9 +30263,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54307] = {
-		id = 54307,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54307,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -30273,9 +30273,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54308] = {
-		id = 54308,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54308,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -30283,9 +30283,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54309] = {
-		id = 54309,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54309,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -30293,9 +30293,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54310] = {
-		id = 54310,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54310,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -30303,9 +30303,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54311] = {
-		id = 54311,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54311,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -30313,9 +30313,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54312] = {
-		id = 54312,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54312,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -30323,9 +30323,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54313] = {
-		id = 54313,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54313,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -30333,9 +30333,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54314] = {
-		id = 54314,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54314,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -30343,9 +30343,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54315] = {
-		id = 54315,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54315,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -30353,9 +30353,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54316] = {
-		id = 54316,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54316,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -30363,9 +30363,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54317] = {
-		id = 54317,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54317,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -30373,9 +30373,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54318] = {
-		id = 54318,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54318,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -30383,9 +30383,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54319] = {
-		id = 54319,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54319,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -30393,9 +30393,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54320] = {
-		id = 54320,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54320,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -30403,9 +30403,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54321] = {
-		id = 54321,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54321,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -30413,9 +30413,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54322] = {
-		id = 54322,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54322,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -30423,9 +30423,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54323] = {
-		id = 54323,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54323,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -30433,9 +30433,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54324] = {
-		id = 54324,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54324,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -30443,9 +30443,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54325] = {
-		id = 54325,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54325,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -30453,9 +30453,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54326] = {
-		id = 54326,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54326,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -30463,9 +30463,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54327] = {
-		id = 54327,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54327,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -30473,9 +30473,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54328] = {
-		id = 54328,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54328,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -30485,9 +30485,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[54329] = {
-		id = 54329,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54329,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -30495,9 +30495,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54330] = {
-		id = 54330,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 54330,
 		item_num = 28,
 		effect_attr = {
 			"air",
@@ -30505,9 +30505,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54401] = {
-		id = 54401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -30515,9 +30515,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54402] = {
-		id = 54402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -30525,9 +30525,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54403] = {
-		id = 54403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -30535,9 +30535,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54404] = {
-		id = 54404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -30545,9 +30545,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54405] = {
-		id = 54405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -30555,9 +30555,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54406] = {
-		id = 54406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -30565,9 +30565,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54407] = {
-		id = 54407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -30575,9 +30575,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54408] = {
-		id = 54408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -30585,9 +30585,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54409] = {
-		id = 54409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -30595,9 +30595,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54410] = {
-		id = 54410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -30605,9 +30605,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54411] = {
-		id = 54411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -30615,9 +30615,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54412] = {
-		id = 54412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -30625,9 +30625,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54413] = {
-		id = 54413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -30635,9 +30635,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54414] = {
-		id = 54414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -30645,9 +30645,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54415] = {
-		id = 54415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -30655,9 +30655,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54416] = {
-		id = 54416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -30665,9 +30665,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54417] = {
-		id = 54417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -30675,9 +30675,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54418] = {
-		id = 54418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -30685,9 +30685,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54419] = {
-		id = 54419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -30695,9 +30695,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[54420] = {
-		id = 54420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 54420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -30705,9 +30705,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55101] = {
-		id = 55101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -30715,9 +30715,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55102] = {
-		id = 55102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -30725,9 +30725,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55103] = {
-		id = 55103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -30735,9 +30735,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55104] = {
-		id = 55104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -30745,9 +30745,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55105] = {
-		id = 55105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -30755,9 +30755,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55106] = {
-		id = 55106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -30765,9 +30765,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55107] = {
-		id = 55107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -30775,9 +30775,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55108] = {
-		id = 55108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -30785,9 +30785,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55109] = {
-		id = 55109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -30795,9 +30795,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55110] = {
-		id = 55110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -30805,9 +30805,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55111] = {
-		id = 55111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -30815,9 +30815,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55112] = {
-		id = 55112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -30825,9 +30825,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55113] = {
-		id = 55113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -30835,9 +30835,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55114] = {
-		id = 55114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -30845,9 +30845,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55115] = {
-		id = 55115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -30855,9 +30855,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55116] = {
-		id = 55116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -30865,9 +30865,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55117] = {
-		id = 55117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -30875,9 +30875,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55118] = {
-		id = 55118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -30885,9 +30885,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55119] = {
-		id = 55119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -30895,9 +30895,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55120] = {
-		id = 55120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 55120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -30905,9 +30905,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55401] = {
-		id = 55401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -30915,9 +30915,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55402] = {
-		id = 55402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -30925,9 +30925,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55403] = {
-		id = 55403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -30935,9 +30935,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55404] = {
-		id = 55404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -30945,9 +30945,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55405] = {
-		id = 55405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -30955,9 +30955,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55406] = {
-		id = 55406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -30965,9 +30965,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55407] = {
-		id = 55407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -30975,9 +30975,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55408] = {
-		id = 55408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -30985,9 +30985,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55409] = {
-		id = 55409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -30995,9 +30995,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55410] = {
-		id = 55410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -31005,9 +31005,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55411] = {
-		id = 55411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -31015,9 +31015,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55412] = {
-		id = 55412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -31025,9 +31025,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55413] = {
-		id = 55413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -31035,9 +31035,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55414] = {
-		id = 55414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -31045,9 +31045,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55415] = {
-		id = 55415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -31055,9 +31055,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55416] = {
-		id = 55416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -31065,9 +31065,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55417] = {
-		id = 55417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -31075,9 +31075,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55418] = {
-		id = 55418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -31085,9 +31085,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55419] = {
-		id = 55419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -31095,9 +31095,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55420] = {
-		id = 55420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -31105,9 +31105,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55421] = {
-		id = 55421,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55421,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -31115,9 +31115,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55422] = {
-		id = 55422,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55422,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -31125,9 +31125,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55423] = {
-		id = 55423,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55423,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -31135,9 +31135,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55424] = {
-		id = 55424,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55424,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -31145,9 +31145,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55425] = {
-		id = 55425,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55425,
 		item_num = 24,
 		effect_attr = {
 			"reload",
@@ -31155,9 +31155,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55426] = {
-		id = 55426,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55426,
 		item_num = 24,
 		effect_attr = {
 			"reload",
@@ -31165,9 +31165,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55427] = {
-		id = 55427,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55427,
 		item_num = 24,
 		effect_attr = {
 			"reload",
@@ -31175,9 +31175,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55428] = {
-		id = 55428,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55428,
 		item_num = 24,
 		effect_attr = {
 			"reload",
@@ -31185,9 +31185,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55429] = {
-		id = 55429,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55429,
 		item_num = 24,
 		effect_attr = {
 			"reload",
@@ -31195,9 +31195,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[55430] = {
-		id = 55430,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 55430,
 		item_num = 28,
 		effect_attr = {
 			"reload",
@@ -31205,9 +31205,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56201] = {
-		id = 56201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -31215,9 +31215,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56202] = {
-		id = 56202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -31225,9 +31225,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56203] = {
-		id = 56203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -31235,9 +31235,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56204] = {
-		id = 56204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -31245,9 +31245,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56205] = {
-		id = 56205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -31255,9 +31255,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56206] = {
-		id = 56206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -31265,9 +31265,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56207] = {
-		id = 56207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -31275,9 +31275,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56208] = {
-		id = 56208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -31285,9 +31285,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56209] = {
-		id = 56209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -31295,9 +31295,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56210] = {
-		id = 56210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -31305,9 +31305,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56211] = {
-		id = 56211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -31315,9 +31315,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56212] = {
-		id = 56212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -31325,9 +31325,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56213] = {
-		id = 56213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -31335,9 +31335,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56214] = {
-		id = 56214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -31345,9 +31345,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56215] = {
-		id = 56215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -31355,9 +31355,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56216] = {
-		id = 56216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -31365,9 +31365,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56217] = {
-		id = 56217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -31375,9 +31375,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56218] = {
-		id = 56218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -31385,9 +31385,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56219] = {
-		id = 56219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -31395,9 +31395,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56220] = {
-		id = 56220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -31405,9 +31405,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56221] = {
-		id = 56221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56221,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -31415,9 +31415,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56222] = {
-		id = 56222,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56222,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -31425,9 +31425,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56223] = {
-		id = 56223,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56223,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -31435,9 +31435,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56224] = {
-		id = 56224,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56224,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -31445,9 +31445,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56225] = {
-		id = 56225,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56225,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -31455,9 +31455,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56226] = {
-		id = 56226,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56226,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -31465,9 +31465,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56227] = {
-		id = 56227,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56227,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -31475,9 +31475,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56228] = {
-		id = 56228,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56228,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -31487,9 +31487,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[56229] = {
-		id = 56229,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56229,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -31497,9 +31497,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56230] = {
-		id = 56230,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 56230,
 		item_num = 28,
 		effect_attr = {
 			"torpedo",
@@ -31507,9 +31507,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56401] = {
-		id = 56401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -31517,9 +31517,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56402] = {
-		id = 56402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -31527,9 +31527,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56403] = {
-		id = 56403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -31537,9 +31537,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56404] = {
-		id = 56404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -31547,9 +31547,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56405] = {
-		id = 56405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -31557,9 +31557,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56406] = {
-		id = 56406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -31567,9 +31567,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56407] = {
-		id = 56407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -31577,9 +31577,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56408] = {
-		id = 56408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -31587,9 +31587,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56409] = {
-		id = 56409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -31597,9 +31597,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56410] = {
-		id = 56410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -31607,9 +31607,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56411] = {
-		id = 56411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -31617,9 +31617,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56412] = {
-		id = 56412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -31627,9 +31627,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56413] = {
-		id = 56413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -31637,9 +31637,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56414] = {
-		id = 56414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -31647,9 +31647,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56415] = {
-		id = 56415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -31657,9 +31657,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56416] = {
-		id = 56416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -31667,9 +31667,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56417] = {
-		id = 56417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -31677,9 +31677,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56418] = {
-		id = 56418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -31687,9 +31687,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56419] = {
-		id = 56419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -31697,9 +31697,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[56420] = {
-		id = 56420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 56420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -31707,9 +31707,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57101] = {
-		id = 57101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -31717,9 +31717,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57102] = {
-		id = 57102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -31727,9 +31727,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57103] = {
-		id = 57103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -31737,9 +31737,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57104] = {
-		id = 57104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -31747,9 +31747,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57105] = {
-		id = 57105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -31757,9 +31757,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57106] = {
-		id = 57106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -31767,9 +31767,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57107] = {
-		id = 57107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -31777,9 +31777,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57108] = {
-		id = 57108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -31787,9 +31787,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57109] = {
-		id = 57109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -31797,9 +31797,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57110] = {
-		id = 57110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -31807,9 +31807,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57111] = {
-		id = 57111,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57111,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -31817,9 +31817,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57112] = {
-		id = 57112,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57112,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -31827,9 +31827,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57113] = {
-		id = 57113,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57113,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -31837,9 +31837,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57114] = {
-		id = 57114,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57114,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -31847,9 +31847,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57115] = {
-		id = 57115,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57115,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -31857,9 +31857,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57116] = {
-		id = 57116,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57116,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -31867,9 +31867,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57117] = {
-		id = 57117,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57117,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -31877,9 +31877,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57118] = {
-		id = 57118,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57118,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -31887,9 +31887,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57119] = {
-		id = 57119,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57119,
 		item_num = 16,
 		effect_attr = {
 			"cannon",
@@ -31897,9 +31897,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57120] = {
-		id = 57120,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57120,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -31907,9 +31907,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57121] = {
-		id = 57121,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57121,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -31917,9 +31917,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57122] = {
-		id = 57122,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57122,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -31927,9 +31927,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57123] = {
-		id = 57123,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57123,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -31937,9 +31937,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57124] = {
-		id = 57124,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57124,
 		item_num = 20,
 		effect_attr = {
 			"cannon",
@@ -31947,9 +31947,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57125] = {
-		id = 57125,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57125,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -31957,9 +31957,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57126] = {
-		id = 57126,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57126,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -31967,9 +31967,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57127] = {
-		id = 57127,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57127,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -31977,9 +31977,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57128] = {
-		id = 57128,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57128,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -31987,9 +31987,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57129] = {
-		id = 57129,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57129,
 		item_num = 24,
 		effect_attr = {
 			"cannon",
@@ -31997,9 +31997,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57130] = {
-		id = 57130,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 57130,
 		item_num = 28,
 		effect_attr = {
 			"cannon",
@@ -32007,9 +32007,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57401] = {
-		id = 57401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -32017,9 +32017,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57402] = {
-		id = 57402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -32027,9 +32027,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57403] = {
-		id = 57403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -32037,9 +32037,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57404] = {
-		id = 57404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -32047,9 +32047,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57405] = {
-		id = 57405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -32057,9 +32057,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57406] = {
-		id = 57406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -32067,9 +32067,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57407] = {
-		id = 57407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -32077,9 +32077,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57408] = {
-		id = 57408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -32087,9 +32087,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57409] = {
-		id = 57409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -32097,9 +32097,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57410] = {
-		id = 57410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -32107,9 +32107,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57411] = {
-		id = 57411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -32117,9 +32117,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57412] = {
-		id = 57412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -32127,9 +32127,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57413] = {
-		id = 57413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -32137,9 +32137,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57414] = {
-		id = 57414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -32147,9 +32147,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57415] = {
-		id = 57415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -32157,9 +32157,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57416] = {
-		id = 57416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -32167,9 +32167,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57417] = {
-		id = 57417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -32177,9 +32177,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57418] = {
-		id = 57418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -32187,9 +32187,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57419] = {
-		id = 57419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -32197,9 +32197,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[57420] = {
-		id = 57420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 57420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -32207,9 +32207,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59101] = {
-		id = 59101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 59101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -32217,9 +32217,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59102] = {
-		id = 59102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 59102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -32227,9 +32227,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59103] = {
-		id = 59103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 59103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -32237,9 +32237,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59104] = {
-		id = 59104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 59104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -32247,9 +32247,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59105] = {
-		id = 59105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 59105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -32257,9 +32257,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59106] = {
-		id = 59106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 59106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -32267,9 +32267,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59107] = {
-		id = 59107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 59107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -32277,9 +32277,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59108] = {
-		id = 59108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 59108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -32287,9 +32287,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59109] = {
-		id = 59109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 59109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -32297,9 +32297,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59110] = {
-		id = 59110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 59110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -32307,9 +32307,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59201] = {
-		id = 59201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -32317,9 +32317,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59202] = {
-		id = 59202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -32327,9 +32327,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59203] = {
-		id = 59203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -32337,9 +32337,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59204] = {
-		id = 59204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -32347,9 +32347,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59205] = {
-		id = 59205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -32357,9 +32357,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59206] = {
-		id = 59206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -32367,9 +32367,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59207] = {
-		id = 59207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -32377,9 +32377,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59208] = {
-		id = 59208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -32387,9 +32387,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59209] = {
-		id = 59209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -32397,9 +32397,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59210] = {
-		id = 59210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -32407,9 +32407,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59211] = {
-		id = 59211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -32417,9 +32417,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59212] = {
-		id = 59212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -32427,9 +32427,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59213] = {
-		id = 59213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -32437,9 +32437,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59214] = {
-		id = 59214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -32447,9 +32447,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59215] = {
-		id = 59215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -32457,9 +32457,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59216] = {
-		id = 59216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -32467,9 +32467,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59217] = {
-		id = 59217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -32477,9 +32477,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59218] = {
-		id = 59218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -32489,9 +32489,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[59219] = {
-		id = 59219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -32499,9 +32499,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59220] = {
-		id = 59220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 59220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -32509,9 +32509,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59401] = {
-		id = 59401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -32519,9 +32519,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59402] = {
-		id = 59402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -32529,9 +32529,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59403] = {
-		id = 59403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -32539,9 +32539,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59404] = {
-		id = 59404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -32549,9 +32549,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59405] = {
-		id = 59405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -32559,9 +32559,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59406] = {
-		id = 59406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -32569,9 +32569,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59407] = {
-		id = 59407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -32579,9 +32579,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59408] = {
-		id = 59408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -32589,9 +32589,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59409] = {
-		id = 59409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -32599,9 +32599,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59410] = {
-		id = 59410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -32609,9 +32609,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59411] = {
-		id = 59411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -32619,9 +32619,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59412] = {
-		id = 59412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -32629,9 +32629,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59413] = {
-		id = 59413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -32639,9 +32639,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59414] = {
-		id = 59414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -32649,9 +32649,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59415] = {
-		id = 59415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -32659,9 +32659,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59416] = {
-		id = 59416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -32669,9 +32669,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59417] = {
-		id = 59417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -32679,9 +32679,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59418] = {
-		id = 59418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -32689,9 +32689,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59419] = {
-		id = 59419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -32699,9 +32699,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[59420] = {
-		id = 59420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 59420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -32709,9 +32709,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58101] = {
-		id = 58101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 58101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -32719,9 +32719,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58102] = {
-		id = 58102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 58102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -32729,9 +32729,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58103] = {
-		id = 58103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 58103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -32739,9 +32739,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58104] = {
-		id = 58104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 58104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -32749,9 +32749,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58105] = {
-		id = 58105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 58105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -32759,9 +32759,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58106] = {
-		id = 58106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 58106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -32769,9 +32769,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58107] = {
-		id = 58107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 58107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -32779,9 +32779,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58108] = {
-		id = 58108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 58108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -32789,9 +32789,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58109] = {
-		id = 58109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 58109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -32799,9 +32799,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58110] = {
-		id = 58110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 58110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -32809,9 +32809,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58201] = {
-		id = 58201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -32819,9 +32819,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58202] = {
-		id = 58202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -32829,9 +32829,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58203] = {
-		id = 58203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -32839,9 +32839,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58204] = {
-		id = 58204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -32849,9 +32849,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58205] = {
-		id = 58205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -32859,9 +32859,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58206] = {
-		id = 58206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -32869,9 +32869,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58207] = {
-		id = 58207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -32879,9 +32879,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58208] = {
-		id = 58208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -32889,9 +32889,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58209] = {
-		id = 58209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -32899,9 +32899,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58210] = {
-		id = 58210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -32909,9 +32909,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58211] = {
-		id = 58211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -32919,9 +32919,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58212] = {
-		id = 58212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -32929,9 +32929,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58213] = {
-		id = 58213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -32939,9 +32939,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58214] = {
-		id = 58214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -32949,9 +32949,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58215] = {
-		id = 58215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -32959,9 +32959,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58216] = {
-		id = 58216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -32969,9 +32969,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58217] = {
-		id = 58217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -32979,9 +32979,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58218] = {
-		id = 58218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -32989,9 +32989,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58219] = {
-		id = 58219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -32999,9 +32999,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58220] = {
-		id = 58220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 58220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -33009,9 +33009,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58401] = {
-		id = 58401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -33019,9 +33019,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58402] = {
-		id = 58402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -33029,9 +33029,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58403] = {
-		id = 58403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -33039,9 +33039,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58404] = {
-		id = 58404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -33049,9 +33049,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58405] = {
-		id = 58405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -33059,9 +33059,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58406] = {
-		id = 58406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -33069,9 +33069,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58407] = {
-		id = 58407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -33079,9 +33079,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58408] = {
-		id = 58408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -33089,9 +33089,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58409] = {
-		id = 58409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -33099,9 +33099,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58410] = {
-		id = 58410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -33109,9 +33109,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58411] = {
-		id = 58411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -33119,9 +33119,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58412] = {
-		id = 58412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -33129,9 +33129,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58413] = {
-		id = 58413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -33139,9 +33139,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58414] = {
-		id = 58414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -33149,9 +33149,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58415] = {
-		id = 58415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -33159,9 +33159,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58416] = {
-		id = 58416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -33169,9 +33169,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58417] = {
-		id = 58417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -33179,9 +33179,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58418] = {
-		id = 58418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -33189,9 +33189,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58419] = {
-		id = 58419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -33199,9 +33199,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[58420] = {
-		id = 58420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 58420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -33209,9 +33209,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60101] = {
-		id = 60101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 60101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -33219,9 +33219,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60102] = {
-		id = 60102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 60102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -33229,9 +33229,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60103] = {
-		id = 60103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 60103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -33239,9 +33239,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60104] = {
-		id = 60104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 60104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -33249,9 +33249,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60105] = {
-		id = 60105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 60105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -33259,9 +33259,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60106] = {
-		id = 60106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 60106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -33269,9 +33269,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60107] = {
-		id = 60107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 60107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -33279,9 +33279,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60108] = {
-		id = 60108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 60108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -33289,9 +33289,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60109] = {
-		id = 60109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 60109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -33299,9 +33299,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60110] = {
-		id = 60110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 60110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -33309,9 +33309,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60201] = {
-		id = 60201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -33319,9 +33319,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60202] = {
-		id = 60202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -33329,9 +33329,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60203] = {
-		id = 60203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -33339,9 +33339,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60204] = {
-		id = 60204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -33349,9 +33349,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60205] = {
-		id = 60205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -33359,9 +33359,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60206] = {
-		id = 60206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -33369,9 +33369,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60207] = {
-		id = 60207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -33379,9 +33379,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60208] = {
-		id = 60208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -33389,9 +33389,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60209] = {
-		id = 60209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -33399,9 +33399,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60210] = {
-		id = 60210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -33409,9 +33409,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60211] = {
-		id = 60211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -33419,9 +33419,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60212] = {
-		id = 60212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -33429,9 +33429,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60213] = {
-		id = 60213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -33439,9 +33439,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60214] = {
-		id = 60214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -33449,9 +33449,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60215] = {
-		id = 60215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -33459,9 +33459,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60216] = {
-		id = 60216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -33469,9 +33469,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60217] = {
-		id = 60217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -33479,9 +33479,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60218] = {
-		id = 60218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -33491,9 +33491,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[60219] = {
-		id = 60219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -33501,9 +33501,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60220] = {
-		id = 60220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 60220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -33511,9 +33511,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60401] = {
-		id = 60401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -33521,9 +33521,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60402] = {
-		id = 60402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -33531,9 +33531,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60403] = {
-		id = 60403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -33541,9 +33541,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60404] = {
-		id = 60404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -33551,9 +33551,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60405] = {
-		id = 60405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -33561,9 +33561,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60406] = {
-		id = 60406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -33571,9 +33571,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60407] = {
-		id = 60407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -33581,9 +33581,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60408] = {
-		id = 60408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -33591,9 +33591,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60409] = {
-		id = 60409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -33601,9 +33601,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60410] = {
-		id = 60410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -33611,9 +33611,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60411] = {
-		id = 60411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -33621,9 +33621,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60412] = {
-		id = 60412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -33631,9 +33631,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60413] = {
-		id = 60413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -33641,9 +33641,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60414] = {
-		id = 60414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -33651,9 +33651,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60415] = {
-		id = 60415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -33661,9 +33661,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60416] = {
-		id = 60416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -33671,9 +33671,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60417] = {
-		id = 60417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -33681,9 +33681,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60418] = {
-		id = 60418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -33691,9 +33691,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60419] = {
-		id = 60419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -33701,9 +33701,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[60420] = {
-		id = 60420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 60420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -33711,9 +33711,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61301] = {
-		id = 61301,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61301,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -33721,9 +33721,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61302] = {
-		id = 61302,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61302,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -33731,9 +33731,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61303] = {
-		id = 61303,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61303,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -33741,9 +33741,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61304] = {
-		id = 61304,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61304,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -33751,9 +33751,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61305] = {
-		id = 61305,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61305,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -33761,9 +33761,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61306] = {
-		id = 61306,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61306,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -33771,9 +33771,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61307] = {
-		id = 61307,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61307,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -33781,9 +33781,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61308] = {
-		id = 61308,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61308,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -33791,9 +33791,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61309] = {
-		id = 61309,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61309,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -33801,9 +33801,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61310] = {
-		id = 61310,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61310,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -33811,9 +33811,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61311] = {
-		id = 61311,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61311,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -33821,9 +33821,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61312] = {
-		id = 61312,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61312,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -33831,9 +33831,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61313] = {
-		id = 61313,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61313,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -33841,9 +33841,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61314] = {
-		id = 61314,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61314,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -33851,9 +33851,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61315] = {
-		id = 61315,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61315,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -33861,9 +33861,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61316] = {
-		id = 61316,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61316,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -33871,9 +33871,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61317] = {
-		id = 61317,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61317,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -33881,9 +33881,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61318] = {
-		id = 61318,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61318,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -33891,9 +33891,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61319] = {
-		id = 61319,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61319,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -33901,9 +33901,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61320] = {
-		id = 61320,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61320,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -33911,9 +33911,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61321] = {
-		id = 61321,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61321,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -33921,9 +33921,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61322] = {
-		id = 61322,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61322,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -33931,9 +33931,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61323] = {
-		id = 61323,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61323,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -33941,9 +33941,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61324] = {
-		id = 61324,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61324,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -33951,9 +33951,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61325] = {
-		id = 61325,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61325,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -33961,9 +33961,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61326] = {
-		id = 61326,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61326,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -33971,9 +33971,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61327] = {
-		id = 61327,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61327,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -33981,9 +33981,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61328] = {
-		id = 61328,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61328,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -33991,9 +33991,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61329] = {
-		id = 61329,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61329,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -34001,9 +34001,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61330] = {
-		id = 61330,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 61330,
 		item_num = 28,
 		effect_attr = {
 			"air",
@@ -34011,9 +34011,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61401] = {
-		id = 61401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -34021,9 +34021,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61402] = {
-		id = 61402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -34031,9 +34031,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61403] = {
-		id = 61403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -34041,9 +34041,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61404] = {
-		id = 61404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -34051,9 +34051,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61405] = {
-		id = 61405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -34061,9 +34061,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61406] = {
-		id = 61406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -34071,9 +34071,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61407] = {
-		id = 61407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -34081,9 +34081,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61408] = {
-		id = 61408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -34091,9 +34091,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61409] = {
-		id = 61409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -34101,9 +34101,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61410] = {
-		id = 61410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -34111,9 +34111,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61411] = {
-		id = 61411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -34121,9 +34121,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61412] = {
-		id = 61412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -34131,9 +34131,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61413] = {
-		id = 61413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -34141,9 +34141,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61414] = {
-		id = 61414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -34151,9 +34151,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61415] = {
-		id = 61415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -34161,9 +34161,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61416] = {
-		id = 61416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -34171,9 +34171,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61417] = {
-		id = 61417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -34181,9 +34181,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61418] = {
-		id = 61418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -34191,9 +34191,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61419] = {
-		id = 61419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -34201,9 +34201,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[61420] = {
-		id = 61420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 61420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -34211,9 +34211,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62201] = {
-		id = 62201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -34221,9 +34221,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62202] = {
-		id = 62202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -34231,9 +34231,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62203] = {
-		id = 62203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -34241,9 +34241,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62204] = {
-		id = 62204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -34251,9 +34251,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62205] = {
-		id = 62205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -34261,9 +34261,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62206] = {
-		id = 62206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -34271,9 +34271,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62207] = {
-		id = 62207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -34281,9 +34281,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62208] = {
-		id = 62208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -34291,9 +34291,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62209] = {
-		id = 62209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -34301,9 +34301,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62210] = {
-		id = 62210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -34311,9 +34311,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62211] = {
-		id = 62211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -34321,9 +34321,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62212] = {
-		id = 62212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -34331,9 +34331,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62213] = {
-		id = 62213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -34341,9 +34341,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62214] = {
-		id = 62214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -34351,9 +34351,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62215] = {
-		id = 62215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -34361,9 +34361,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62216] = {
-		id = 62216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -34371,9 +34371,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62217] = {
-		id = 62217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -34381,9 +34381,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62218] = {
-		id = 62218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -34391,9 +34391,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62219] = {
-		id = 62219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -34401,9 +34401,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62220] = {
-		id = 62220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -34411,9 +34411,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62221] = {
-		id = 62221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62221,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -34421,9 +34421,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62222] = {
-		id = 62222,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62222,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -34431,9 +34431,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62223] = {
-		id = 62223,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62223,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -34441,9 +34441,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62224] = {
-		id = 62224,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62224,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -34451,9 +34451,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62225] = {
-		id = 62225,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62225,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -34461,9 +34461,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62226] = {
-		id = 62226,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62226,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -34471,9 +34471,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62227] = {
-		id = 62227,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62227,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -34481,9 +34481,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62228] = {
-		id = 62228,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62228,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -34493,9 +34493,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[62229] = {
-		id = 62229,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62229,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -34503,9 +34503,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62230] = {
-		id = 62230,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 62230,
 		item_num = 28,
 		effect_attr = {
 			"torpedo",
@@ -34513,9 +34513,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62401] = {
-		id = 62401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -34523,9 +34523,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62402] = {
-		id = 62402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -34533,9 +34533,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62403] = {
-		id = 62403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -34543,9 +34543,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62404] = {
-		id = 62404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -34553,9 +34553,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62405] = {
-		id = 62405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -34563,9 +34563,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62406] = {
-		id = 62406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -34573,9 +34573,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62407] = {
-		id = 62407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -34583,9 +34583,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62408] = {
-		id = 62408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -34593,9 +34593,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62409] = {
-		id = 62409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -34603,9 +34603,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62410] = {
-		id = 62410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -34613,9 +34613,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62411] = {
-		id = 62411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -34623,9 +34623,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62412] = {
-		id = 62412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -34633,9 +34633,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62413] = {
-		id = 62413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -34643,9 +34643,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62414] = {
-		id = 62414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -34653,9 +34653,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62415] = {
-		id = 62415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -34663,9 +34663,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62416] = {
-		id = 62416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -34673,9 +34673,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62417] = {
-		id = 62417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -34683,9 +34683,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62418] = {
-		id = 62418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -34693,9 +34693,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62419] = {
-		id = 62419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -34703,9 +34703,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[62420] = {
-		id = 62420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 62420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -34713,9 +34713,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63101] = {
-		id = 63101,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 63101,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -34723,9 +34723,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63102] = {
-		id = 63102,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 63102,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -34733,9 +34733,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63103] = {
-		id = 63103,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 63103,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -34743,9 +34743,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63104] = {
-		id = 63104,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 63104,
 		item_num = 4,
 		effect_attr = {
 			"cannon",
@@ -34753,9 +34753,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63105] = {
-		id = 63105,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 63105,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -34763,9 +34763,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63106] = {
-		id = 63106,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 63106,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -34773,9 +34773,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63107] = {
-		id = 63107,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 63107,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -34783,9 +34783,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63108] = {
-		id = 63108,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 63108,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -34793,9 +34793,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63109] = {
-		id = 63109,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 63109,
 		item_num = 8,
 		effect_attr = {
 			"cannon",
@@ -34803,9 +34803,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63110] = {
-		id = 63110,
 		repair_exp = 100,
 		item_id = 21101,
+		id = 63110,
 		item_num = 12,
 		effect_attr = {
 			"cannon",
@@ -34813,9 +34813,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63201] = {
-		id = 63201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -34823,9 +34823,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63202] = {
-		id = 63202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -34833,9 +34833,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63203] = {
-		id = 63203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -34843,9 +34843,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63204] = {
-		id = 63204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -34853,9 +34853,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63205] = {
-		id = 63205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -34863,9 +34863,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63206] = {
-		id = 63206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -34873,9 +34873,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63207] = {
-		id = 63207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -34883,9 +34883,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63208] = {
-		id = 63208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -34893,9 +34893,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63209] = {
-		id = 63209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -34903,9 +34903,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63210] = {
-		id = 63210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -34913,9 +34913,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63211] = {
-		id = 63211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -34923,9 +34923,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63212] = {
-		id = 63212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -34933,9 +34933,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63213] = {
-		id = 63213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -34943,9 +34943,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63214] = {
-		id = 63214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -34953,9 +34953,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63215] = {
-		id = 63215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -34963,9 +34963,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63216] = {
-		id = 63216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -34973,9 +34973,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63217] = {
-		id = 63217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -34983,9 +34983,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63218] = {
-		id = 63218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -34993,9 +34993,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63219] = {
-		id = 63219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -35003,9 +35003,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63220] = {
-		id = 63220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 63220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -35013,9 +35013,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63401] = {
-		id = 63401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -35023,9 +35023,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63402] = {
-		id = 63402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -35033,9 +35033,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63403] = {
-		id = 63403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -35043,9 +35043,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63404] = {
-		id = 63404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -35053,9 +35053,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63405] = {
-		id = 63405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -35063,9 +35063,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63406] = {
-		id = 63406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -35073,9 +35073,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63407] = {
-		id = 63407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -35083,9 +35083,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63408] = {
-		id = 63408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -35093,9 +35093,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63409] = {
-		id = 63409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -35103,9 +35103,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63410] = {
-		id = 63410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -35113,9 +35113,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63411] = {
-		id = 63411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -35123,9 +35123,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63412] = {
-		id = 63412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -35133,9 +35133,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63413] = {
-		id = 63413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -35143,9 +35143,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63414] = {
-		id = 63414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -35153,9 +35153,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63415] = {
-		id = 63415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -35163,9 +35163,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63416] = {
-		id = 63416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -35173,9 +35173,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63417] = {
-		id = 63417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -35183,9 +35183,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63418] = {
-		id = 63418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -35193,9 +35193,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63419] = {
-		id = 63419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -35203,9 +35203,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[63420] = {
-		id = 63420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 63420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -35213,9 +35213,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64301] = {
-		id = 64301,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64301,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -35223,9 +35223,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64302] = {
-		id = 64302,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64302,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -35233,9 +35233,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64303] = {
-		id = 64303,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64303,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -35243,9 +35243,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64304] = {
-		id = 64304,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64304,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -35253,9 +35253,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64305] = {
-		id = 64305,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64305,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -35263,9 +35263,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64306] = {
-		id = 64306,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64306,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -35273,9 +35273,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64307] = {
-		id = 64307,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64307,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -35283,9 +35283,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64308] = {
-		id = 64308,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64308,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -35293,9 +35293,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64309] = {
-		id = 64309,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64309,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -35303,9 +35303,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64310] = {
-		id = 64310,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64310,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -35313,9 +35313,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64311] = {
-		id = 64311,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64311,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -35323,9 +35323,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64312] = {
-		id = 64312,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64312,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -35333,9 +35333,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64313] = {
-		id = 64313,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64313,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -35343,9 +35343,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64314] = {
-		id = 64314,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64314,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -35353,9 +35353,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64315] = {
-		id = 64315,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64315,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -35363,9 +35363,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64316] = {
-		id = 64316,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64316,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -35373,9 +35373,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64317] = {
-		id = 64317,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64317,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -35383,9 +35383,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64318] = {
-		id = 64318,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64318,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -35393,9 +35393,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64319] = {
-		id = 64319,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64319,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -35403,9 +35403,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64320] = {
-		id = 64320,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64320,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -35413,9 +35413,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64321] = {
-		id = 64321,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64321,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -35423,9 +35423,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64322] = {
-		id = 64322,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64322,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -35433,9 +35433,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64323] = {
-		id = 64323,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64323,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -35443,9 +35443,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64324] = {
-		id = 64324,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64324,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -35453,9 +35453,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64325] = {
-		id = 64325,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64325,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -35463,9 +35463,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64326] = {
-		id = 64326,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64326,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -35473,9 +35473,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64327] = {
-		id = 64327,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64327,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -35483,9 +35483,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64328] = {
-		id = 64328,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64328,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -35495,9 +35495,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[64329] = {
-		id = 64329,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64329,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -35505,9 +35505,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64330] = {
-		id = 64330,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 64330,
 		item_num = 28,
 		effect_attr = {
 			"air",
@@ -35515,9 +35515,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64401] = {
-		id = 64401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -35525,9 +35525,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64402] = {
-		id = 64402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -35535,9 +35535,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64403] = {
-		id = 64403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -35545,9 +35545,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64404] = {
-		id = 64404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -35555,9 +35555,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64405] = {
-		id = 64405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -35565,9 +35565,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64406] = {
-		id = 64406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -35575,9 +35575,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64407] = {
-		id = 64407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -35585,9 +35585,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64408] = {
-		id = 64408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -35595,9 +35595,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64409] = {
-		id = 64409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -35605,9 +35605,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64410] = {
-		id = 64410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -35615,9 +35615,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64411] = {
-		id = 64411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -35625,9 +35625,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64412] = {
-		id = 64412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -35635,9 +35635,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64413] = {
-		id = 64413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -35645,9 +35645,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64414] = {
-		id = 64414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -35655,9 +35655,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64415] = {
-		id = 64415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -35665,9 +35665,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64416] = {
-		id = 64416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -35675,9 +35675,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64417] = {
-		id = 64417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -35685,9 +35685,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64418] = {
-		id = 64418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -35695,9 +35695,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64419] = {
-		id = 64419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -35705,9 +35705,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[64420] = {
-		id = 64420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 64420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -35715,9 +35715,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65301] = {
-		id = 65301,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65301,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -35725,9 +35725,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65302] = {
-		id = 65302,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65302,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -35735,9 +35735,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65303] = {
-		id = 65303,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65303,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -35745,9 +35745,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65304] = {
-		id = 65304,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65304,
 		item_num = 4,
 		effect_attr = {
 			"air",
@@ -35755,9 +35755,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65305] = {
-		id = 65305,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65305,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -35765,9 +35765,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65306] = {
-		id = 65306,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65306,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -35775,9 +35775,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65307] = {
-		id = 65307,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65307,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -35785,9 +35785,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65308] = {
-		id = 65308,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65308,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -35795,9 +35795,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65309] = {
-		id = 65309,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65309,
 		item_num = 8,
 		effect_attr = {
 			"air",
@@ -35805,9 +35805,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65310] = {
-		id = 65310,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65310,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -35815,9 +35815,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65311] = {
-		id = 65311,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65311,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -35825,9 +35825,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65312] = {
-		id = 65312,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65312,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -35835,9 +35835,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65313] = {
-		id = 65313,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65313,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -35845,9 +35845,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65314] = {
-		id = 65314,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65314,
 		item_num = 12,
 		effect_attr = {
 			"air",
@@ -35855,9 +35855,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65315] = {
-		id = 65315,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65315,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -35865,9 +35865,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65316] = {
-		id = 65316,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65316,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -35875,9 +35875,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65317] = {
-		id = 65317,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65317,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -35885,9 +35885,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65318] = {
-		id = 65318,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65318,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -35895,9 +35895,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65319] = {
-		id = 65319,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65319,
 		item_num = 16,
 		effect_attr = {
 			"air",
@@ -35905,9 +35905,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65320] = {
-		id = 65320,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65320,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -35915,9 +35915,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65321] = {
-		id = 65321,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65321,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -35925,9 +35925,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65322] = {
-		id = 65322,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65322,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -35935,9 +35935,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65323] = {
-		id = 65323,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65323,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -35945,9 +35945,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65324] = {
-		id = 65324,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65324,
 		item_num = 20,
 		effect_attr = {
 			"air",
@@ -35955,9 +35955,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65325] = {
-		id = 65325,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65325,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -35965,9 +35965,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65326] = {
-		id = 65326,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65326,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -35975,9 +35975,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65327] = {
-		id = 65327,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65327,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -35985,9 +35985,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65328] = {
-		id = 65328,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65328,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -35995,9 +35995,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65329] = {
-		id = 65329,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65329,
 		item_num = 24,
 		effect_attr = {
 			"air",
@@ -36005,9 +36005,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65330] = {
-		id = 65330,
 		repair_exp = 100,
 		item_id = 21111,
+		id = 65330,
 		item_num = 28,
 		effect_attr = {
 			"air",
@@ -36015,9 +36015,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65401] = {
-		id = 65401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -36025,9 +36025,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65402] = {
-		id = 65402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -36035,9 +36035,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65403] = {
-		id = 65403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -36045,9 +36045,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65404] = {
-		id = 65404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -36055,9 +36055,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65405] = {
-		id = 65405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -36065,9 +36065,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65406] = {
-		id = 65406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -36075,9 +36075,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65407] = {
-		id = 65407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -36085,9 +36085,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65408] = {
-		id = 65408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -36095,9 +36095,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65409] = {
-		id = 65409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -36105,9 +36105,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65410] = {
-		id = 65410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -36115,9 +36115,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65411] = {
-		id = 65411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -36125,9 +36125,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65412] = {
-		id = 65412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -36135,9 +36135,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65413] = {
-		id = 65413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -36145,9 +36145,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65414] = {
-		id = 65414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -36155,9 +36155,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65415] = {
-		id = 65415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -36165,9 +36165,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65416] = {
-		id = 65416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -36175,9 +36175,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65417] = {
-		id = 65417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -36185,9 +36185,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65418] = {
-		id = 65418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -36195,9 +36195,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65419] = {
-		id = 65419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -36205,9 +36205,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[65420] = {
-		id = 65420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 65420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -36215,9 +36215,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66201] = {
-		id = 66201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -36225,9 +36225,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66202] = {
-		id = 66202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -36235,9 +36235,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66203] = {
-		id = 66203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -36245,9 +36245,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66204] = {
-		id = 66204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -36255,9 +36255,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66205] = {
-		id = 66205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -36265,9 +36265,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66206] = {
-		id = 66206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -36275,9 +36275,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66207] = {
-		id = 66207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -36285,9 +36285,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66208] = {
-		id = 66208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -36295,9 +36295,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66209] = {
-		id = 66209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -36305,9 +36305,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66210] = {
-		id = 66210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -36315,9 +36315,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66211] = {
-		id = 66211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -36325,9 +36325,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66212] = {
-		id = 66212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -36335,9 +36335,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66213] = {
-		id = 66213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -36345,9 +36345,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66214] = {
-		id = 66214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -36355,9 +36355,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66215] = {
-		id = 66215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -36365,9 +36365,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66216] = {
-		id = 66216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -36375,9 +36375,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66217] = {
-		id = 66217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -36385,9 +36385,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66218] = {
-		id = 66218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -36395,9 +36395,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66219] = {
-		id = 66219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -36405,9 +36405,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66220] = {
-		id = 66220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -36415,9 +36415,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66221] = {
-		id = 66221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66221,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -36425,9 +36425,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66222] = {
-		id = 66222,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66222,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -36435,9 +36435,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66223] = {
-		id = 66223,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66223,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -36445,9 +36445,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66224] = {
-		id = 66224,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66224,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -36455,9 +36455,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66225] = {
-		id = 66225,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66225,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -36465,9 +36465,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66226] = {
-		id = 66226,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66226,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -36475,9 +36475,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66227] = {
-		id = 66227,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66227,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -36485,9 +36485,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66228] = {
-		id = 66228,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66228,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -36497,9 +36497,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[66229] = {
-		id = 66229,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66229,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -36507,9 +36507,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66230] = {
-		id = 66230,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 66230,
 		item_num = 28,
 		effect_attr = {
 			"torpedo",
@@ -36517,9 +36517,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66401] = {
-		id = 66401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -36527,9 +36527,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66402] = {
-		id = 66402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -36537,9 +36537,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66403] = {
-		id = 66403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -36547,9 +36547,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66404] = {
-		id = 66404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -36557,9 +36557,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66405] = {
-		id = 66405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -36567,9 +36567,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66406] = {
-		id = 66406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -36577,9 +36577,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66407] = {
-		id = 66407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -36587,9 +36587,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66408] = {
-		id = 66408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -36597,9 +36597,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66409] = {
-		id = 66409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -36607,9 +36607,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66410] = {
-		id = 66410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -36617,9 +36617,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66411] = {
-		id = 66411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -36627,9 +36627,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66412] = {
-		id = 66412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -36637,9 +36637,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66413] = {
-		id = 66413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -36647,9 +36647,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66414] = {
-		id = 66414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -36657,9 +36657,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66415] = {
-		id = 66415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -36667,9 +36667,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66416] = {
-		id = 66416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -36677,9 +36677,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66417] = {
-		id = 66417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -36687,9 +36687,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66418] = {
-		id = 66418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -36697,9 +36697,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66419] = {
-		id = 66419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -36707,9 +36707,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[66420] = {
-		id = 66420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 66420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -36717,9 +36717,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67201] = {
-		id = 67201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -36727,9 +36727,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67202] = {
-		id = 67202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -36737,9 +36737,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67203] = {
-		id = 67203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -36747,9 +36747,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67204] = {
-		id = 67204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -36757,9 +36757,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67205] = {
-		id = 67205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -36767,9 +36767,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67206] = {
-		id = 67206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -36777,9 +36777,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67207] = {
-		id = 67207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -36787,9 +36787,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67208] = {
-		id = 67208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -36797,9 +36797,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67209] = {
-		id = 67209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -36807,9 +36807,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67210] = {
-		id = 67210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -36817,9 +36817,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67211] = {
-		id = 67211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -36827,9 +36827,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67212] = {
-		id = 67212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -36837,9 +36837,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67213] = {
-		id = 67213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -36847,9 +36847,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67214] = {
-		id = 67214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -36857,9 +36857,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67215] = {
-		id = 67215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -36867,9 +36867,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67216] = {
-		id = 67216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -36877,9 +36877,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67217] = {
-		id = 67217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -36887,9 +36887,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67218] = {
-		id = 67218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -36897,9 +36897,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67219] = {
-		id = 67219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -36907,9 +36907,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67220] = {
-		id = 67220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -36917,9 +36917,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67221] = {
-		id = 67221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67221,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -36927,9 +36927,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67222] = {
-		id = 67222,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67222,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -36937,9 +36937,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67223] = {
-		id = 67223,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67223,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -36947,9 +36947,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67224] = {
-		id = 67224,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67224,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -36957,9 +36957,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67225] = {
-		id = 67225,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67225,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -36967,9 +36967,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67226] = {
-		id = 67226,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67226,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -36977,9 +36977,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67227] = {
-		id = 67227,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67227,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -36987,9 +36987,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67228] = {
-		id = 67228,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67228,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -36997,9 +36997,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67229] = {
-		id = 67229,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67229,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -37007,9 +37007,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67230] = {
-		id = 67230,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 67230,
 		item_num = 28,
 		effect_attr = {
 			"torpedo",
@@ -37017,9 +37017,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67401] = {
-		id = 67401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -37027,9 +37027,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67402] = {
-		id = 67402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -37037,9 +37037,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67403] = {
-		id = 67403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -37047,9 +37047,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67404] = {
-		id = 67404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -37057,9 +37057,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67405] = {
-		id = 67405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -37067,9 +37067,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67406] = {
-		id = 67406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -37077,9 +37077,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67407] = {
-		id = 67407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -37087,9 +37087,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67408] = {
-		id = 67408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -37097,9 +37097,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67409] = {
-		id = 67409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -37107,9 +37107,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67410] = {
-		id = 67410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -37117,9 +37117,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67411] = {
-		id = 67411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -37127,9 +37127,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67412] = {
-		id = 67412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -37137,9 +37137,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67413] = {
-		id = 67413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -37147,9 +37147,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67414] = {
-		id = 67414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -37157,9 +37157,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67415] = {
-		id = 67415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -37167,9 +37167,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67416] = {
-		id = 67416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -37177,9 +37177,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67417] = {
-		id = 67417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -37187,9 +37187,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67418] = {
-		id = 67418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -37197,9 +37197,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67419] = {
-		id = 67419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -37207,9 +37207,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[67420] = {
-		id = 67420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 67420,
 		item_num = 20,
 		effect_attr = {
 			"reload",
@@ -37217,9 +37217,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68201] = {
-		id = 68201,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68201,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -37227,9 +37227,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68202] = {
-		id = 68202,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68202,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -37237,9 +37237,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68203] = {
-		id = 68203,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68203,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -37247,9 +37247,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68204] = {
-		id = 68204,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68204,
 		item_num = 4,
 		effect_attr = {
 			"torpedo",
@@ -37257,9 +37257,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68205] = {
-		id = 68205,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68205,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -37267,9 +37267,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68206] = {
-		id = 68206,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68206,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -37277,9 +37277,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68207] = {
-		id = 68207,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68207,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -37287,9 +37287,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68208] = {
-		id = 68208,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68208,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -37297,9 +37297,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68209] = {
-		id = 68209,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68209,
 		item_num = 8,
 		effect_attr = {
 			"torpedo",
@@ -37307,9 +37307,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68210] = {
-		id = 68210,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68210,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -37317,9 +37317,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68211] = {
-		id = 68211,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68211,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -37327,9 +37327,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68212] = {
-		id = 68212,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68212,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -37337,9 +37337,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68213] = {
-		id = 68213,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68213,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -37347,9 +37347,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68214] = {
-		id = 68214,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68214,
 		item_num = 12,
 		effect_attr = {
 			"torpedo",
@@ -37357,9 +37357,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68215] = {
-		id = 68215,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68215,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -37367,9 +37367,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68216] = {
-		id = 68216,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68216,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -37377,9 +37377,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68217] = {
-		id = 68217,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68217,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -37387,9 +37387,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68218] = {
-		id = 68218,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68218,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -37397,9 +37397,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68219] = {
-		id = 68219,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68219,
 		item_num = 16,
 		effect_attr = {
 			"torpedo",
@@ -37407,9 +37407,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68220] = {
-		id = 68220,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68220,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -37417,9 +37417,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68221] = {
-		id = 68221,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68221,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -37427,9 +37427,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68222] = {
-		id = 68222,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68222,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -37437,9 +37437,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68223] = {
-		id = 68223,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68223,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -37447,9 +37447,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68224] = {
-		id = 68224,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68224,
 		item_num = 20,
 		effect_attr = {
 			"torpedo",
@@ -37457,9 +37457,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68225] = {
-		id = 68225,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68225,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -37467,9 +37467,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68226] = {
-		id = 68226,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68226,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -37477,9 +37477,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68227] = {
-		id = 68227,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68227,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -37487,9 +37487,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68228] = {
-		id = 68228,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68228,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -37499,9 +37499,9 @@ end)()
 end)()
 ;(function()
 	pg.base.ship_meta_repair[68229] = {
-		id = 68229,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68229,
 		item_num = 24,
 		effect_attr = {
 			"torpedo",
@@ -37509,9 +37509,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68230] = {
-		id = 68230,
 		repair_exp = 100,
 		item_id = 21131,
+		id = 68230,
 		item_num = 28,
 		effect_attr = {
 			"torpedo",
@@ -37519,9 +37519,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68401] = {
-		id = 68401,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68401,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -37529,9 +37529,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68402] = {
-		id = 68402,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68402,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -37539,9 +37539,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68403] = {
-		id = 68403,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68403,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -37549,9 +37549,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68404] = {
-		id = 68404,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68404,
 		item_num = 4,
 		effect_attr = {
 			"reload",
@@ -37559,9 +37559,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68405] = {
-		id = 68405,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68405,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -37569,9 +37569,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68406] = {
-		id = 68406,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68406,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -37579,9 +37579,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68407] = {
-		id = 68407,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68407,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -37589,9 +37589,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68408] = {
-		id = 68408,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68408,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -37599,9 +37599,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68409] = {
-		id = 68409,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68409,
 		item_num = 8,
 		effect_attr = {
 			"reload",
@@ -37609,9 +37609,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68410] = {
-		id = 68410,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68410,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -37619,9 +37619,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68411] = {
-		id = 68411,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68411,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -37629,9 +37629,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68412] = {
-		id = 68412,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68412,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -37639,9 +37639,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68413] = {
-		id = 68413,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68413,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -37649,9 +37649,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68414] = {
-		id = 68414,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68414,
 		item_num = 12,
 		effect_attr = {
 			"reload",
@@ -37659,9 +37659,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68415] = {
-		id = 68415,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68415,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -37669,9 +37669,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68416] = {
-		id = 68416,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68416,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -37679,9 +37679,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68417] = {
-		id = 68417,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68417,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -37689,9 +37689,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68418] = {
-		id = 68418,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68418,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -37699,9 +37699,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68419] = {
-		id = 68419,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68419,
 		item_num = 16,
 		effect_attr = {
 			"reload",
@@ -37709,9 +37709,9 @@ end)()
 		}
 	}
 	pg.base.ship_meta_repair[68420] = {
-		id = 68420,
 		repair_exp = 100,
 		item_id = 21121,
+		id = 68420,
 		item_num = 20,
 		effect_attr = {
 			"reload",

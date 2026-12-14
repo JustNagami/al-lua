@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025医院活动 探索计数 4层效果",
 	init_effect = "",
+	name = "2025医院活动 探索计数 4层效果",
+	time = 0,
 	stack = 1,
 	id = 201346,
 	picture = "",
@@ -33,8 +33,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 1,
+				target = "TargetSelf",
 				skill_id = 201346
 			}
 		}

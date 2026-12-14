@@ -39,8 +39,8 @@ return {
 			},
 			arg_list = {
 				rant = 5000,
-				target = "TargetSelf",
-				skill_id = 1011810
+				skill_id = 1011810,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -85,8 +85,8 @@ return {
 				},
 				arg_list = {
 					rant = 5000,
-					target = "TargetSelf",
-					skill_id = 1011810
+					skill_id = 1011810,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -132,8 +132,8 @@ return {
 				},
 				arg_list = {
 					rant = 5550,
-					target = "TargetSelf",
-					skill_id = 1011810
+					skill_id = 1011810,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -179,8 +179,8 @@ return {
 				},
 				arg_list = {
 					rant = 6100,
-					target = "TargetSelf",
-					skill_id = 1011810
+					skill_id = 1011810,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -226,8 +226,8 @@ return {
 				},
 				arg_list = {
 					rant = 6650,
-					target = "TargetSelf",
-					skill_id = 1011810
+					skill_id = 1011810,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -273,8 +273,8 @@ return {
 				},
 				arg_list = {
 					rant = 7200,
-					target = "TargetSelf",
-					skill_id = 1011810
+					skill_id = 1011810,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -320,8 +320,8 @@ return {
 				},
 				arg_list = {
 					rant = 7750,
-					target = "TargetSelf",
-					skill_id = 1011810
+					skill_id = 1011810,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -367,8 +367,8 @@ return {
 				},
 				arg_list = {
 					rant = 8300,
-					target = "TargetSelf",
-					skill_id = 1011810
+					skill_id = 1011810,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -414,8 +414,8 @@ return {
 				},
 				arg_list = {
 					rant = 8850,
-					target = "TargetSelf",
-					skill_id = 1011810
+					skill_id = 1011810,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -461,8 +461,8 @@ return {
 				},
 				arg_list = {
 					rant = 9400,
-					target = "TargetSelf",
-					skill_id = 1011810
+					skill_id = 1011810,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -508,8 +508,8 @@ return {
 				},
 				arg_list = {
 					rant = 10000,
-					target = "TargetSelf",
-					skill_id = 1011810
+					skill_id = 1011810,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -517,12 +517,12 @@ return {
 	desc_get = "",
 	name = "战无不胜 +",
 	init_effect = "",
+	id = 1011810,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "战斗开始时提高自身炮击、命中；主炮开火时概率发射专属弹幕，奇数轮主炮开火时使敌方航速变为0并提高受到加贺BB的伤害",
 	stack = 1,
-	id = 1011810,
+	color = "red",
 	icon = 11810,
 	last_effect = ""
 }

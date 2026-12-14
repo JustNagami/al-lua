@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			bgm = "story-richang-afterschool",
-			say = "RRRUMBLE...",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-richang-afterschool",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "RRRUMBLE...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_311",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_311",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -84,10 +84,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Be careful. Someone's inside.",
 			typewriter = {
@@ -96,28 +96,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_381",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Behind the door is a bizarre scene.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_381",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -137,8 +137,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_381",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -157,13 +157,13 @@ return {
 			}
 		},
 		{
-			actor = 101271,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_381",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_381",
+			dir = 1,
+			actor = 101271,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Hero, what time is it?",
 			typewriter = {
 				speed = 0.05,
@@ -174,10 +174,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 201361,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Get your head on straight. We don't have to go to school anymore! We wished to make every day the weekend, remember?",
 			typewriter = {
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_381",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -201,10 +201,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 101161,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "You're right! It's all Saturday and Sunday!",
 			typewriter = {
@@ -213,13 +213,13 @@ return {
 			}
 		},
 		{
-			actor = 702130,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_381",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_381",
+			dir = 1,
+			actor = 702130,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Hero, you've been playing hooky for days. Come to class.",
 			typewriter = {
 				speed = 0.05,
@@ -230,10 +230,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 201361,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Whoa, the professor's here. Hah! As if I'd ever go to class again!",
 			typewriter = {
@@ -245,10 +245,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 201361,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "We have the all-powerful grail on our side. You can't stop us now!",
 			typewriter = {

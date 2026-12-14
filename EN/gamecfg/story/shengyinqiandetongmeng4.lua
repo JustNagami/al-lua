@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_518",
+			bgm = "story-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Guided by Carabiniere, the Tribunal's Hand makes it to Regensburg City.",
-			bgm = "story-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "Judging by the scenery along the way, the geography here – that which hasn't been engulfed by the netherworld, at least – bears a resemblance to test site beta's.",
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "However, their network of waterways is much denser.",
@@ -51,11 +51,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
-			bgName = "star_level_bg_518",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			bgName = "star_level_bg_518",
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "I am the Archbishop of Regensburg, an elector of the Empire and the administrator of this land.",
@@ -64,17 +64,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "It seems the city is already aware of our presence, as the archbishop demands to inspect our identities at the outer checkpoint.",
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "The Archbishop of Regensburg is none other than the shipgirl Regensburg herself.",
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "A clear user of controlled METAmorphosis, she sits atop a mechanical chariot reminiscent of Type II Sirens.",
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "Combat drones circle around her, presenting a stark contrast to the knights wielding lances and shields at her sides.",
@@ -157,9 +157,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -177,13 +177,13 @@ return {
 			}
 		},
 		{
-			actor = 403030,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 403030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Relying blindly on Siren technology tends to lead to these bizarre combinations.",
 			typewriter = {
 				speed = 0.05,
@@ -266,9 +266,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_518",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			bgName = "star_level_bg_518",
 			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -278,17 +278,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

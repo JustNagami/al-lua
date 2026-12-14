@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				type = "airAssist",
-				number = -0.2
+				number = -0.2,
+				type = "airAssist"
 			}
 		},
 		{
@@ -31,9 +31,9 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 60,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "航空时间减少",
 	stack = 1,

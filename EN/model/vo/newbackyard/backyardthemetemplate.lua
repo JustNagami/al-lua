@@ -19,8 +19,8 @@ function var_0_0.GetAllFurniture(arg_4_0)
 		local var_4_0 = arg_4_0:GetRawPutList()
 
 		arg_4_0.furnitruesByIds = arg_4_0:InitFurnitures({
-			skipCheck = true,
 			floor = 1,
+			skipCheck = true,
 			mapSize = arg_4_0:GetMapSize(),
 			furniture_put_list = var_4_0
 		})

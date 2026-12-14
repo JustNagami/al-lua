@@ -162,14 +162,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 5,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 150511,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150511,
+	color = "red",
 	icon = 150510,
 	last_effect = "Darkness"
 }

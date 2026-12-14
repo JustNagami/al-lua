@@ -4,18 +4,18 @@ return {
 	map = {},
 	scripts = {
 		{
+			say = "Rattle... Rattle... Rattle...",
+			withoutIcon = true,
 			withoutName = true,
 			camera = "StoryCamera10",
-			withoutIcon = true,
-			say = "Rattle... Rattle... Rattle...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			withoutIcon = true,
 			withoutName = true,
+			withoutIcon = true,
 			say = "There is a faint but certainly audible metallic sound coming from the woods in the quiet night.",
 			typewriter = {
 				speed = 0.05,
@@ -23,16 +23,16 @@ return {
 			}
 		},
 		{
-			characterId = 0,
 			say = "They weren't kidding, huh.",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			withoutIcon = true,
 			withoutName = true,
+			withoutIcon = true,
 			say = "The sound comes closer and closer until something emerges from the thick bushes ahead...",
 			typewriter = {
 				speed = 0.05,
@@ -49,16 +49,16 @@ return {
 			}
 		},
 		{
-			characterId = 0,
 			say = "Moo Moo Cow? What the hell are you doing out here?",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "Did you break out to come munch on some grass? But then, what was that noise?",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -72,17 +72,17 @@ return {
 			}
 		},
 		{
+			say = "So it's you... You're the \"red-eyed monster\" the girls saw, huh?",
 			animation = "shakehead",
 			characterId = 0,
-			say = "So it's you... You're the \"red-eyed monster\" the girls saw, huh?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "Well, I'd better go back and explain this to Homeric. This should be a relief for them.",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

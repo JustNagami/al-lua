@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK14",
 	mode = 10,
+	id = "ISLANDDAILYTASK14",
 	map = {
 		{
 			100900,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "Is all of it done already?",
 			animation = "doubt",
 			characterId = 100900,
 			subName = "Manager of Production",
-			say = "Is all of it done already?",
 			face2Face = {
 				{
 					0,
@@ -35,19 +35,19 @@ return {
 			}
 		},
 		{
+			say = "Yep, looks like there weren't any issues with the manufacturing equipment.",
 			subName = "Manager of Production",
 			characterId = 100900,
-			say = "Yep, looks like there weren't any issues with the manufacturing equipment.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "That's good. Let me know whenever you want to make something.",
 			animation = "clap",
 			characterId = 100900,
 			subName = "Manager of Production",
-			say = "That's good. Let me know whenever you want to make something.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

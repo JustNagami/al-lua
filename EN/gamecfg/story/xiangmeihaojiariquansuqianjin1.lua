@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,9 +15,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_guild_blue_n",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_guild_blue_n",
 			spacing = 30,
 			bgm = "theme-seaandsun-image",
 			rectMargin = {
@@ -49,9 +49,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -59,11 +59,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
-			bgName = "bg_guild_blue",
 			factiontag = "Royal Navy ??? Ambassador",
 			dir = 1,
+			bgName = "bg_guild_blue",
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ahem! Greetings, tourism ambassadors, as well as my subordinate and special advisor to this council: the Commander.",
@@ -72,17 +72,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "There's a moment of confused silence until, finally, Giosuè Carducci speaks up.",
@@ -243,11 +243,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Royal Navy ??? Ambassador",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heheh, well, she happened to lose a little wager to yours truly...",
@@ -272,11 +272,11 @@ return {
 			}
 		},
 		{
-			actor = 102330,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Eagle Union Tourism Ambassador",
 			dir = 1,
+			actor = 102330,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Looks like I should increase my empathy index to 82.97% for now...",
@@ -361,11 +361,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Royal Navy Tourism Ambassador",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ah, right! We're discussing a vacation! Frankly, calling me to chair such a meeting feels like a waste of talent!",
@@ -375,11 +375,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Royal Navy Tourism Ambassador",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When it comes to rich histories, unique cultures, and beautiful scenery, there's clearly no better choice than the Royal Navy. We have it all!",
@@ -389,11 +389,11 @@ return {
 			}
 		},
 		{
-			actor = 502080,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Dragon Empery Tourism Ambassador",
 			dir = 1,
+			actor = 502080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Vacation! I'll go anywhere as long as we're having fun! Vacation, vacation!",
@@ -403,11 +403,11 @@ return {
 			}
 		},
 		{
-			actor = 403020,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Iron Blood Tourism Ambassador",
 			dir = 1,
+			actor = 403020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Vacation! I'll go anywhere as long as we're having fun! Vacation, vacation!",
@@ -417,11 +417,11 @@ return {
 			}
 		},
 		{
-			actor = 1101010,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Kingdom of Tulipa Tourism Ambassador",
 			dir = 1,
+			actor = 1101010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "*reads furiously*",
@@ -431,11 +431,11 @@ return {
 			}
 		},
 		{
-			actor = 901110,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Vichya Dominion Tourism Ambassador",
 			dir = 1,
+			actor = 901110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "*sleeps furiously*",
@@ -445,8 +445,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "Before long, everyone starts blurting things out without listening to each other... Oddly, I can't help noticing that someone's voice is missing.",
@@ -456,8 +456,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "I survey the round table until my eyes land on Akashi, who is unusually quiet.",
@@ -467,8 +467,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "She sits politely with her hands on her knees and her back straight, with the perfect customer service smile. And yet, she has not said a word.",
@@ -478,11 +478,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Royal Navy Tourism Ambassador",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Say... Is there nothing to add from the representative of the Sakura Empire?",
@@ -492,11 +492,11 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Sakura Empire Tourism Ambassador",
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Nya?",
@@ -521,11 +521,11 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Sakura Empire Tourism Ambassador",
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Nya~",
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Everyone",
+			side = 2,
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -575,11 +575,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Royal Navy Tourism Ambassador",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hmm... Brilliant! In that case, everyone, submit your requests and suggestions to Commander's...",
@@ -589,8 +589,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "Before she finishes that sentence, I hear hurried sprinting coming from the hallway.",
@@ -600,8 +600,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "The meeting room door is thrown open with a bang. A figure rushes in like the wind and stops right in front of me.",
@@ -611,11 +611,11 @@ return {
 			}
 		},
 		{
-			actor = 401520,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Special Courier",
 			dir = 1,
+			actor = 401520,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Whoosh! Commander, urgent delivery for you!",
@@ -625,8 +625,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "I accept the letter. As soon as I tear it open, an elaborately printed card falls out.",
@@ -651,11 +651,11 @@ return {
 			}
 		},
 		{
-			actor = 403020,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Iron Blood Tourism Ambassador",
 			dir = 1,
+			actor = 403020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Your prize: a one-person VIP trip to the unforgettable Luxury Bay! Um...?!",
@@ -768,8 +768,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "I pick up a pen and cross out the word \"one-person\" on the card.",
@@ -835,11 +835,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Royal Navy Tourism Ambassador",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "If my subordinate says so, I'm sure everyone will like this idea.",
@@ -849,11 +849,11 @@ return {
 			}
 		},
 		{
-			actor = 401520,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Special Courier",
 			dir = 1,
+			actor = 401520,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Is that it? Then let's get going! I'm ready any time!",
@@ -877,8 +877,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "Clearly not listening at all, Z52 pulls a surfboard out from behind a filing cabinet, eyes sparkling with excitement.",
@@ -888,11 +888,11 @@ return {
 			}
 		},
 		{
-			actor = 401520,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "Special Courier",
 			dir = 1,
+			actor = 401520,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The waves wait for no shipgirl! I'm gonna go scout the place out, Commander!",

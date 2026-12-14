@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Queen Elizabeth META made the right call by introducing herself along with the Queen's Light.",
+			bgName = "star_level_bg_598",
 			bgm = "theme-weimu",
+			say = "Queen Elizabeth META made the right call by introducing herself along with the Queen's Light.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "Because, while the members of the Council's fleet had already seen most of the world's cutting-edge technologies...",
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "When they saw her \"old-school\" train soaring through the sky at speeds even higher than their latest aircraft, they could do nothing but stare with slack jaws.",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "This also made her identity as a \"mysterious guest\" as clear as day.",
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "Thus, under the motive of meeting up with the other mysterious guests, she joined the Council's fleet and headed toward their destination of Anchorage.",
@@ -68,9 +68,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It was nearing winter, and sunsets in Alaska always came early in the day.",
 			typewriter = {
@@ -82,17 +82,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -100,8 +100,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "They arrived in Anchorage by the evening, at which point the skies overhead had already gone completely dark.",
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "There, unfolding before Elizabeth's eyes, was a massive metropolis enveloped in colorful neon.",
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "Contrary to the small town she had envisioned, its prosperity was unlike anything she had seen in any other test site.",
@@ -136,10 +136,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "(Rows upon rows of skyscrapers, a dense industrial area, a coastal defense system stretching on forever... There's even a fleet of floating battleships attached.)",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "(What is this? Is this place truly the city of Anchorage?)",
 			typewriter = {
 				speed = 0.05,
@@ -164,10 +164,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702090,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Whew. Elizabeth, we're here.",
 			typewriter = {
 				speed = 0.05,
@@ -191,10 +191,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702090,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Once you get through the formalities, we'll lead you to the other two mysterious guests!",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "There'll be no need for that. They're already there.",
 			typewriter = {
 				speed = 0.05,
@@ -219,10 +219,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702090,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Say what? Where? I don't see 'em anywhere.",
 			typewriter = {
 				speed = 0.05,
@@ -233,10 +233,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "(...She's with the Council, but her technology is incapable of detecting the Ashes – who should be their allies?)",
 			typewriter = {
 				speed = 0.05,
@@ -273,10 +273,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She's coming to meet us? I believe that goes against our proper procedures.",
 			typewriter = {
 				speed = 0.05,
@@ -313,10 +313,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "(Enterprise alone could devastate your entire fleet with only a half-arsed attempt...)",
 			typewriter = {
 				speed = 0.05,
@@ -327,10 +327,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "(We are already concealing our full power. The Ashes do so to an even greater extent.)",
 			typewriter = {
 				speed = 0.05,
@@ -341,10 +341,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "(That being said, this test site must be hiding some great secret if that Enterprise considers it worthwhile to stay here. Things are getting increasingly interesting...)",
 			typewriter = {
 				speed = 0.05,
@@ -365,14 +365,14 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_1",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_tianqiong_1",
 			spacing = 30,
 			bgm = "battle-ash-strong",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -404,20 +404,20 @@ return {
 			}
 		},
 		{
-			actor = 900072,
 			nameColor = "#FFC960",
-			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
-			actorName = "Enterprise META",
 			side = 2,
+			bgName = "bg_tianqiong_1",
+			actor = 900072,
+			actorName = "Enterprise META",
+			hidePaintObj = true,
 			say = "You're not her. Who are you?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -428,10 +428,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Well, good day to you too, Enterprise of the Ashes.",
 			typewriter = {
 				speed = 0.05,
@@ -442,10 +442,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Indeed, we are not \"her,\" and we've never entered the resculpting stage. Thus, we have to go great lengths to gather intel from all over the place.",
 			typewriter = {
 				speed = 0.05,
@@ -482,10 +482,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "What if we told you that we simply got caught up in Helena's plan?",
 			typewriter = {
 				speed = 0.05,
@@ -496,10 +496,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Actually, what are YOU lot doing here?",
 			typewriter = {
 				speed = 0.05,
@@ -510,10 +510,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You must have noticed how strange this place is. HOW did you even get here?",
 			typewriter = {
 				speed = 0.05,
@@ -550,10 +550,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Understand what, pray tell?",
 			typewriter = {
 				speed = 0.05,
@@ -590,10 +590,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Excuse us? We're here, right in this world. How is this \"none of our business\"?",
 			typewriter = {
 				speed = 0.05,
@@ -604,10 +604,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Never mind. Since you don't wish to say, we'll just find out on our own.",
 			typewriter = {
 				speed = 0.05,
@@ -618,10 +618,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Begin examination.",
 			typewriter = {
 				speed = 0.05,
@@ -631,28 +631,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "bg_tianqiong_1",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "What? There's... nothing?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -663,10 +663,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Our examination doesn't work on you?",
 			typewriter = {
 				speed = 0.05,
@@ -690,10 +690,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Well, then...",
 			typewriter = {
 				speed = 0.05,
@@ -704,10 +704,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "PUZPNOA (Insight!)",
 			typewriter = {
 				speed = 0.05,
@@ -717,28 +717,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "bg_tianqiong_1",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "...That neither?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -749,10 +749,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Not even insight works on you?",
 			typewriter = {
 				speed = 0.05,
@@ -763,10 +763,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "What makes you... so unique?",
 			typewriter = {
 				speed = 0.05,
@@ -841,11 +841,11 @@ return {
 		{
 			portrait = 9707060,
 			side = 2,
-			bgName = "bg_tianqiong_1",
-			nameColor = "#FFC960",
 			dir = 1,
-			bgm = "theme-weimu",
+			bgName = "bg_tianqiong_1",
 			actorName = "Hornet META",
+			bgm = "theme-weimu",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "...A really long, really fast, and really old-school train?",
 			typewriter = {
@@ -853,17 +853,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -887,10 +887,10 @@ return {
 			portrait = 107250,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
+			actorName = "Cowpens",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Cowpens",
+			hidePaintObj = true,
 			say = "Yes. It went even faster than my aircraft. It was truly a sight to behold.",
 			typewriter = {
 				speed = 0.05,
@@ -901,10 +901,10 @@ return {
 			portrait = 101550,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
+			actorName = "Clarence K. Bronson",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Clarence K. Bronson",
+			hidePaintObj = true,
 			say = "How I'd love to study its interior...",
 			typewriter = {
 				speed = 0.05,
@@ -915,10 +915,10 @@ return {
 			portrait = 9701100,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
+			actorName = "Dewey META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "Dewey META",
+			hidePaintObj = true,
 			say = "Um... I'm also really curious about it. We should definitely ask Elizabeth about it later.",
 			typewriter = {
 				speed = 0.05,
@@ -929,10 +929,10 @@ return {
 			portrait = 101100,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
+			actorName = "William D. Porter",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "William D. Porter",
+			hidePaintObj = true,
 			say = "Wish she'd wrap things up over there already. Come on, hurry uuup!",
 			typewriter = {
 				speed = 0.05,
@@ -943,10 +943,10 @@ return {
 			portrait = 101100,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
+			actorName = "William D. Porter",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "William D. Porter",
+			hidePaintObj = true,
 			say = "Oh, seems she's done. She's looking at us!",
 			typewriter = {
 				speed = 0.05,
@@ -956,28 +956,28 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "bg_tianqiong_1",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "(She has a point... We should connect more with the locals and gather some useful information.)",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

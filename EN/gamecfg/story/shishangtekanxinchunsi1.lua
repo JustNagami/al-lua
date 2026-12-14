@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
-			say = "The lounge is especially comforting today, owing to the mixture of the heater's warmth and the gentle aroma of tea.",
 			bgm = "china-party",
+			say = "The lounge is especially comforting today, owing to the mixture of the heater's warmth and the gentle aroma of tea.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			say = "My eyes wander around the room until they naturally arrive on the sofa.",
 			typewriter = {
@@ -50,8 +50,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Mainz, who's usually stiff and formal, is splayed out on said sofa in relaxation. A rare sight, indeed.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -63,8 +63,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Apparently hearing my entry, she raises her head. A soft smile spreads on her face.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -89,8 +89,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She pats the open spot next to her invitingly.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -100,8 +100,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_157",
-			actor = 900472,
 			dir = 1,
+			actor = 900472,
 			nameColor = "#A9F548FF",
 			say = "Come on. Take the opportunity to relax a little.",
 			typewriter = {
@@ -123,11 +123,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_157",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 900472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Thanks. I think I'll do just that.",
 			typewriter = {
 				speed = 0.05,
@@ -138,11 +138,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_157",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 900472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It's not often that we get to take a break together.",
 			typewriter = {
 				speed = 0.05,
@@ -153,11 +153,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_157",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 900472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Good idea. I was just looking for a place to take a break.",
 			typewriter = {
 				speed = 0.05,
@@ -168,11 +168,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_157",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 900472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "There are precious few opportunities to relax with you.",
 			typewriter = {
 				speed = 0.05,
@@ -185,8 +185,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "When I sit next to her, she sits up and skillfully brews a pot of tea.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -198,8 +198,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "As the aroma intensifies, she fills two teacups and offers me one.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -223,10 +223,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 900472,
 			nameColor = "#A9F548FF",
 			say = "Thank you.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -238,8 +238,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "When I accept it, warmth spreads from the porcelain to my fingers.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -251,8 +251,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "But I hardly realize it, because my fingers also brush against Mainz's silky skin.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -264,8 +264,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She looks surprised for a moment, but she calmly takes her hand back as if nothing had happened.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -277,8 +277,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "I take a sip. The flavor of smooth, rich tea fills my mouth. Its aftertaste is comforting, as well, bringing a smile to my face.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -290,8 +290,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Before I can sing its praises, I notice a rosy blush adorning Mainz's cheeks.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -315,10 +315,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 900472,
 			nameColor = "#A9F548FF",
 			say = "I love it. Suits my tastes perfectly.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -329,10 +329,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 900472,
 			nameColor = "#A9F548FF",
 			say = "You always know what I like, Mainz. Whether it's tea or coffee.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -344,8 +344,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She gives a small smile, and her expression softens.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,8 +357,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Wrapped in the aroma of tea, we chat about what's happening at the port.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -370,8 +370,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Her dress reflects the light softly. Seeing her in it reminds me of the New Year's party.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -382,10 +382,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 900472,
 			nameColor = "#A9F548FF",
 			say = "That dress fits you well. Did you pick it just for the party?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -423,8 +423,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She looks down and adjusts the dress a little. Is it just me, or is she in a good mood?",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -436,8 +436,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Just then, one of her shoes slips and falls onto the floor.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -448,10 +448,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 900472,
 			nameColor = "#A9F548FF",
 			say = "I'll get that.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -463,8 +463,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "I bend down, pick up the pretty high heel, and kneel in front of her.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -489,8 +489,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She frantically waves her hands, and her face turns a deep red.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -502,8 +502,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "But she doesn't stop me, perhaps trying not to ruin the mood, or perhaps not wanting to let the moment go. Rather, she lets me lift her foot.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -515,8 +515,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "As I do, I feel the silky softness of her stockings.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -528,8 +528,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She trembles a little, but she doesn't break her elegant posture.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -541,8 +541,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Like the glass slippers of fairy tales, the high heel fits perfectly on her foot.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -554,8 +554,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "I look up to find Mainz's eyes looking unusually bashful.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

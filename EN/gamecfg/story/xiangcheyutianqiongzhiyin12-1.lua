@@ -4,18 +4,18 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			bgm = "battle-boss-ucnf",
 			bgName = "star_level_bg_596",
 			say = "Having discovered the existence of the Veil with her power of examination, Queen Elizabeth META didn't go a step further and use her insight. She went easy on herself, as she had only just recovered.",
-			bgm = "battle-boss-ucnf",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "Following this, she invited Hornet META and her companions to a training site to provide tactical guidance on their combat capabilities.",
 			typewriter = {
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "That is, until the 7th Task Force received an order to sortie from War Protocol Moon.",
 			typewriter = {
@@ -50,10 +50,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900475,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I have received an emergency alert from the front lines.",
 			typewriter = {
 				speed = 0.05,
@@ -64,10 +64,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900475,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A corrosion phenomenon has occurred within the jurisdictional area of Alaska Command, accompanied by a localized spacetime anomaly of unknown origin.",
 			typewriter = {
 				speed = 0.05,
@@ -78,10 +78,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900475,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As the fleet stationed there, the 7th Task Force is to head to the site immediately, eliminate the corrosion phenomenon, and determine the cause of the spacetime anomaly.",
 			typewriter = {
 				speed = 0.05,

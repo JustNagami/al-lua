@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -24,20 +24,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
-			say = "The Dragon Empery's plan is to destroy the Storm. As such, they've codenamed their operation, \"Wind-Crushing Ice Dragon.\"",
 			bgm = "theme-donghuang",
+			say = "The Dragon Empery's plan is to destroy the Storm. As such, they've codenamed their operation, \"Wind-Crushing Ice Dragon.\"",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "This operation has been in the works for a long time. The chain of command across all of the Empery are now performing the final preparations.",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "That includes me, the one who'll lead the fleet.",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "There's one thing I've been hung up on, however.",
@@ -120,10 +120,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Since the storm has picked up, it's basically impossible to get info on what's happening beyond the Empery's borders.",
 			typewriter = {
 				speed = 0.05,
@@ -134,10 +134,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "At least thanks to you, we've made contact with the Northern Parliament's base at Karaginsky Island.",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Speaking of which, I have Sovetsky Soyuz on the line. She wants to talk to you.",
 			typewriter = {
 				speed = 0.05,
@@ -185,9 +185,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_157",
 			paintingNoise = true,
-			dir = 1,
 			actor = 705020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -197,17 +197,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -245,10 +245,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, I'm sure you're already aware of the illusion that has struck Europa.",
 			typewriter = {
 				speed = 0.05,
@@ -304,10 +304,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We've issued commands for all our fleets to relocate as well, but we were slightly too late. Only approximately 50% of our forces made the move in time.",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Additionally, I have something else to relay to you.",
 			typewriter = {
 				speed = 0.05,
@@ -392,10 +392,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Northern Parliament is willing to share what information it has.",
 			typewriter = {
 				speed = 0.05,
@@ -421,10 +421,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The Sakura Empire is on the offensive, while the Eagle Union has a fleet moving toward the Marshall Islands.",
 			typewriter = {
 				speed = 0.05,
@@ -495,10 +495,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm afraid I can't send forces directly to the Pacific to verify this information since the situation is complicated as it is.",
 			typewriter = {
 				speed = 0.05,
@@ -536,10 +536,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You're welcome. I hope your operation will be a success.",
 			typewriter = {
 				speed = 0.05,
@@ -547,8 +547,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "I hang up the line and start processing the information she just gave me.",

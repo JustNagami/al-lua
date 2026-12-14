@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 100
+				number = 100,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 100
+				number = 100,
+				attr = "loadSpeed"
 			}
 		},
 		{
@@ -41,8 +41,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 100
+					number = 100,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -52,43 +52,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1000
-				}
-			},
-			{
-				type = "BattleBuffCastSkill",
-				trigger = {
-					"onRemove"
-				},
-				arg_list = {
-					skill_id = 1011497
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "cannonPower",
-					number = 200
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 200
+					number = 1000,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -111,8 +76,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 300
+					number = 200,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -122,43 +87,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 300
-				}
-			},
-			{
-				type = "BattleBuffCastSkill",
-				trigger = {
-					"onRemove"
-				},
-				arg_list = {
-					skill_id = 1011497
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "cannonPower",
-					number = 400
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 400
+					number = 200,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -181,8 +111,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 500
+					number = 300,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -192,43 +122,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 500
-				}
-			},
-			{
-				type = "BattleBuffCastSkill",
-				trigger = {
-					"onRemove"
-				},
-				arg_list = {
-					skill_id = 1011497
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "cannonPower",
-					number = 600
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 600
+					number = 300,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -251,8 +146,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 700
+					number = 400,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -262,43 +157,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 700
-				}
-			},
-			{
-				type = "BattleBuffCastSkill",
-				trigger = {
-					"onRemove"
-				},
-				arg_list = {
-					skill_id = 1011497
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "cannonPower",
-					number = 800
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 800
+					number = 400,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -321,8 +181,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 900
+					number = 500,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -332,8 +192,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 900
+					number = 500,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -356,8 +216,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1000
+					number = 600,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -367,8 +227,148 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1000
+					number = 600,
+					attr = "loadSpeed"
+				}
+			},
+			{
+				type = "BattleBuffCastSkill",
+				trigger = {
+					"onRemove"
+				},
+				arg_list = {
+					skill_id = 1011497
+				}
+			}
+		}
+	},
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 700,
+					attr = "cannonPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 700,
+					attr = "loadSpeed"
+				}
+			},
+			{
+				type = "BattleBuffCastSkill",
+				trigger = {
+					"onRemove"
+				},
+				arg_list = {
+					skill_id = 1011497
+				}
+			}
+		}
+	},
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 800,
+					attr = "cannonPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 800,
+					attr = "loadSpeed"
+				}
+			},
+			{
+				type = "BattleBuffCastSkill",
+				trigger = {
+					"onRemove"
+				},
+				arg_list = {
+					skill_id = 1011497
+				}
+			}
+		}
+	},
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 900,
+					attr = "cannonPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 900,
+					attr = "loadSpeed"
+				}
+			},
+			{
+				type = "BattleBuffCastSkill",
+				trigger = {
+					"onRemove"
+				},
+				arg_list = {
+					skill_id = 1011497
+				}
+			}
+		}
+	},
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "cannonPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "loadSpeed"
 				}
 			},
 			{

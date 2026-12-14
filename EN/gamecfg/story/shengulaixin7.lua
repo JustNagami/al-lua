@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
-			say = "Lying down in my clean and comfy bed, I let the waves of fatigue wash over me, my eyelids getting heavier and heavier.",
 			bgm = "theme-room-rosy",
+			say = "Lying down in my clean and comfy bed, I let the waves of fatigue wash over me, my eyelids getting heavier and heavier.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,12 +35,12 @@ return {
 			}
 		},
 		{
-			actor = 102341,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_309",
 			hidePainting = true,
 			dir = 1,
-			side = 2,
+			actor = 102341,
 			actorName = "？？？",
 			say = "Here we go...",
 			typewriter = {
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "There is a mutter, and my bed shakes slightly.",
 			typewriter = {
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "I open my eyes and turn in the sound's direction.",
 			typewriter = {
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "Santa Fe freezes in the position she snuck into bed with. She has the awkward look of a criminal caught red-handed.",
 			typewriter = {
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "Having received my permission, the tension in her eyes fades away, replaced by a carefree smile.",
 			typewriter = {
@@ -224,8 +224,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "She hugs her pillow tightly and sits on the bed, eyes blinking and looking at me.",
 			typewriter = {
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "Planting both her hands on the bed, Santa Fe adopts a mysterious air as she begins to whisper to me.",
 			typewriter = {
@@ -306,8 +306,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "THUD!",
 			typewriter = {
@@ -316,8 +316,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "All of a sudden, a muffled noise sounds from outside the room.",
 			typewriter = {
@@ -329,8 +329,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "Eeek! Help me, Detective!",
 			typewriter = {
@@ -339,8 +339,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -349,8 +349,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "She leaps like a startled cat and throws herself into my chest, gripping my collar tightly.",
 			typewriter = {
@@ -373,8 +373,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "W-wait! It always goes badly for people in movies when they go off on their own like this!",
 			typewriter = {
@@ -392,9 +392,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
 			optionFlag = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "You... sound strangely convincing when you put it like that.",
 			typewriter = {
@@ -406,9 +406,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
 			optionFlag = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "Wait... If you're the MC, wouldn't it put me in danger if you left me behind?!",
 			typewriter = {
@@ -420,9 +420,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
 			optionFlag = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "I-I'll come with you!",
 			typewriter = {
@@ -431,8 +431,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			optionFlag = 1,
 			say = "She hurriedly rises to her feet, wrapping her arms around one of mine.",
@@ -445,9 +445,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
 			optionFlag = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "Okay, let's go!",
 			typewriter = {
@@ -458,9 +458,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_309",
 			actor = 102341,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "Phew... So that's all it was! The blackboard just fell off the wall!",
 			typewriter = {
@@ -468,17 +468,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -486,8 +486,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "After seeing that nothing of note happened in the corridor, we both returned to the hospital room.",
 			typewriter = {
@@ -496,8 +496,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "While Santa Fe sounds nonchalant in tone, she hasn't let go of my arm in the slightest.",
 			typewriter = {
@@ -506,8 +506,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "As soon as I get into bed, she leaps into my chest again. She is still trembling slightly.",
 			typewriter = {
@@ -516,8 +516,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "A while later, she finally manages to calm down and relaxes her shoulders.",
 			typewriter = {
@@ -526,8 +526,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "By which I mean, she is back to being cocky again.",
 			typewriter = {
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "She tightly buries her face in my arms and snickers to herself.",
 			typewriter = {

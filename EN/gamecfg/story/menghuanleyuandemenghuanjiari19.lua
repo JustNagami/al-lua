@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 0,
-			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whew...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "Having spent the whole day at the amusement park, I fall into bed like a tree toppling over.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "While I'm still barely awake, I suddenly sense that something isn't quite right.",
@@ -58,10 +58,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			actorName = "???",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900454,
-			nameColor = "#A9F548FF",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Heheh! Good morning, Commander!",
 			typewriter = {
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "My bed creaks, and suddenly I feel the weight of a woman's body on me.",
@@ -190,8 +190,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -284,10 +284,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Just close your eyes and relax. I'll handle everything else!",
 			typewriter = {
 				speed = 0.05,
@@ -298,10 +298,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "First up, let's get some essential oil on you. Ooh, this smells good! Just gonna warm this up with my hands aaand...",
 			typewriter = {
 				speed = 0.05,
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "She spreads the warm oil over my back and shoulders. Its light aroma fills my nostrils.",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "Then the massage begins. It's neither too rough, nor too gentle – it's just perfect.",
@@ -347,10 +347,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Today must've been a REAL workout for you. Your muscles feel like rubber.",
 			typewriter = {
 				speed = 0.05,
@@ -358,12 +358,12 @@ return {
 			}
 		},
 		{
-			actor = 900454,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900454,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Speakin' of, did you enjoy yourself at the amusement park? Call me curious.",
 			typewriter = {
 				speed = 0.05,
@@ -396,13 +396,13 @@ return {
 			}
 		},
 		{
-			actor = 900454,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 900454,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I bet! You haven't had a chance to let loose for a long while now!",
 			typewriter = {
 				speed = 0.05,
@@ -410,8 +410,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "Between our chit-chat and the rhythmic massage I'm getting, I can feel the sleepiness creeping up on me.",
@@ -424,10 +424,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander? Hellooo? Mind if I press on this spot?",
 			typewriter = {
 				speed = 0.05,
@@ -450,10 +450,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'll take your silence as a yes!",
 			typewriter = {
 				speed = 0.05,
@@ -473,27 +473,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_109",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_109",
 			say = "Straddling the line between dreams and reality, I hear Bremerton grumble something under her breath.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -504,10 +504,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Maaan... Just falling asleep on a girl when she's massaging you like this...",
 			typewriter = {
 				speed = 0.05,
@@ -528,8 +528,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "The bed jiggles faintly, and a moment later, I feel a warm kiss on my cheek.",
@@ -542,10 +542,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "G'night, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -556,10 +556,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sleep tight♪",
 			typewriter = {
 				speed = 0.05,

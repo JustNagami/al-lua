@@ -7,9 +7,9 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
+				nationality = 4,
 				buff_id = 1090521,
 				isBuffStackByCheckTarget = true,
-				nationality = 4,
 				check_target = {
 					"TargetNationalityFriendly",
 					"TargetShipTypeFriendly"
@@ -37,10 +37,10 @@ return {
 			arg_list = {
 				minTargetNumber = 1,
 				quota = 1,
-				skill_id = 1090523,
 				nationality = 4,
 				exceptCaster = true,
 				target = "TargetSelf",
+				skill_id = 1090523,
 				bulletTag = {
 					"U522MINE"
 				},
@@ -67,12 +67,12 @@ return {
 	desc_get = "",
 	name = "狼群战术-U522",
 	init_effect = "",
+	id = 1090520,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1090520,
+	color = "red",
 	icon = 3610,
 	last_effect = ""
 }

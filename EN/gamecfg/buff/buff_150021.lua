@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0.1,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "检查是否审判过",
 	stack = 1,

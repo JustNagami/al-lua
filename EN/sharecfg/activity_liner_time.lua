@@ -64,8 +64,8 @@ pg.base.activity_liner_time = {}
 
 ;(function()
 	pg.base.activity_liner_time[1] = {
-		type = 4,
 		desc_before = "Rest time.",
+		type = 4,
 		id = 1,
 		desc_after = "Rest time.",
 		bg_name = "night",
@@ -79,8 +79,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[2] = {
-		type = 1,
 		desc_before = "Attend the maiden voyage banquet.",
+		type = 1,
 		id = 2,
 		desc_after = "You had a great time at the banquet.",
 		bg_name = "day",
@@ -94,8 +94,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[3] = {
-		type = 1,
 		desc_before = "Go to the gym and exercise.",
+		type = 1,
 		id = 3,
 		desc_after = "You saw a fantastic match.",
 		bg_name = "day",
@@ -109,8 +109,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[4] = {
-		type = 1,
 		desc_before = "Check out the aquarium.",
+		type = 1,
 		id = 4,
 		desc_after = "You had a leisurely time at the aquarium.",
 		bg_name = "day",
@@ -124,8 +124,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[5] = {
-		type = 1,
 		desc_before = "Have a drink at the balcony bar.",
+		type = 1,
 		id = 5,
 		desc_after = "Cheshire's magic show was phenomenal.",
 		bg_name = "dusk",
@@ -140,8 +140,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[6] = {
 		param = "4",
-		type = 2,
 		desc_before = "Free time.",
+		type = 2,
 		id = 6,
 		desc_after = "You investigated $1.",
 		bg_name = "night",
@@ -151,8 +151,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[7] = {
-		type = 3,
 		desc_before = "Go to the mystery room.",
+		type = 3,
 		id = 7,
 		desc_after = "You should retire and become a detective!",
 		bg_name = "night",
@@ -170,8 +170,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[8] = {
-		type = 4,
 		desc_before = "Rest time.",
+		type = 4,
 		id = 8,
 		desc_after = "Rest time.",
 		bg_name = "night",
@@ -185,8 +185,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[9] = {
-		type = 1,
 		desc_before = "Check out the deck pool.",
+		type = 1,
 		id = 9,
 		desc_after = "You carried Alsace to the medical bay after she overheated.",
 		bg_name = "day",
@@ -200,8 +200,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[10] = {
-		type = 1,
 		desc_before = "Have a stroll through the cabin areas.",
+		type = 1,
 		id = 10,
 		desc_after = "Huh. Nothing happened.",
 		bg_name = "day",
@@ -215,8 +215,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[11] = {
-		type = 1,
 		desc_before = "Play in the water park tournament.",
+		type = 1,
 		id = 11,
 		desc_after = "The competition was fierce and the match was a smash hit.",
 		bg_name = "day",
@@ -230,8 +230,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[12] = {
-		type = 1,
 		desc_before = "Check out the classroom.",
+		type = 1,
 		id = 12,
 		desc_after = "The girls are studying hard out there.",
 		bg_name = "dusk",
@@ -246,8 +246,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[13] = {
 		param = "4",
-		type = 2,
 		desc_before = "Free time.",
+		type = 2,
 		id = 13,
 		desc_after = "You investigated $1.",
 		bg_name = "night",
@@ -257,8 +257,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[14] = {
-		type = 3,
 		desc_before = "Investigate a mystery.",
+		type = 3,
 		id = 14,
 		desc_after = "You investigated a mystery.",
 		bg_name = "night",
@@ -294,8 +294,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[15] = {
-		type = 4,
 		desc_before = "Rest time.",
+		type = 4,
 		id = 15,
 		desc_after = "Rest time.",
 		bg_name = "night",
@@ -309,8 +309,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[16] = {
-		type = 1,
 		desc_before = "Have a break at the garden.",
+		type = 1,
 		id = 16,
 		desc_after = "You got a thank-you gift from Constellation.",
 		bg_name = "day",
@@ -324,9 +324,9 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[17] = {
+		type = 1,
 		id = 17,
 		bg_name = "day",
-		type = 1,
 		time = {
 			12,
 			18
@@ -363,8 +363,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[18] = {
-		type = 1,
 		desc_before = "Visit the thermae with Mogador.",
+		type = 1,
 		id = 18,
 		desc_after = "You fixed the AC in the dressing room while you were there.",
 		bg_name = "dusk",
@@ -379,8 +379,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[19] = {
 		param = "4",
-		type = 2,
 		desc_before = "Free time.",
+		type = 2,
 		id = 19,
 		desc_after = "You investigated $1.",
 		bg_name = "night",
@@ -390,8 +390,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[20] = {
-		type = 3,
 		desc_before = "Investigate a mystery.",
+		type = 3,
 		id = 20,
 		desc_after = "You and the Investigation Committee had a meeting.",
 		bg_name = "night",
@@ -433,8 +433,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[21] = {
-		type = 4,
 		desc_before = "Rest time.",
+		type = 4,
 		id = 21,
 		desc_after = "Rest time.",
 		bg_name = "night",
@@ -448,8 +448,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[22] = {
-		type = 1,
 		desc_before = "Participate in the security drill.",
+		type = 1,
 		id = 22,
 		desc_after = "You saw the drill to its completion.",
 		bg_name = "day",
@@ -463,8 +463,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[23] = {
-		type = 1,
 		desc_before = "Investigate the commotion at the cargo unloading area.",
+		type = 1,
 		id = 23,
 		desc_after = "Investigate the commotion at the cargo unloading area.",
 		bg_name = "day",
@@ -478,8 +478,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[24] = {
-		type = 1,
 		desc_before = "Speak to St. Louis at the deck pool.",
+		type = 1,
 		id = 24,
 		desc_after = "The sunscreen worked, and the drinks were good.",
 		bg_name = "day",
@@ -493,8 +493,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[25] = {
-		type = 1,
 		desc_before = "Visit the central kitchen.",
+		type = 1,
 		id = 25,
 		desc_after = "Mmm. Kitchen treats.",
 		bg_name = "dusk",
@@ -509,8 +509,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[26] = {
 		param = "4",
-		type = 2,
 		desc_before = "Free time.",
+		type = 2,
 		id = 26,
 		desc_after = "You investigated $1.",
 		bg_name = "night",
@@ -520,8 +520,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[27] = {
-		type = 3,
 		desc_before = "Investigate a mystery.",
+		type = 3,
 		id = 27,
 		desc_after = "You investigated a mystery.",
 		bg_name = "night",
@@ -557,9 +557,9 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[28] = {
+		type = 4,
 		id = 28,
 		bg_name = "night",
-		type = 4,
 		time = {
 			3,
 			3
@@ -616,8 +616,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[29] = {
-		type = 4,
 		desc_before = "Rest time.",
+		type = 4,
 		id = 29,
 		desc_after = "Rest time.",
 		bg_name = "night",
@@ -631,8 +631,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[30] = {
-		type = 1,
 		desc_before = "It's a perfect day to sunbathe.",
+		type = 1,
 		id = 30,
 		desc_after = "You made a new promise to Harbin.",
 		bg_name = "day",
@@ -646,8 +646,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[31] = {
-		type = 1,
 		desc_before = "Tour Tempesta's base.",
+		type = 1,
 		id = 31,
 		desc_after = "You found \"treasure\" hidden under the surface.",
 		bg_name = "day",
@@ -661,8 +661,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[32] = {
-		type = 1,
 		desc_before = "Meet Tosa at the cabin area.",
+		type = 1,
 		id = 32,
 		desc_after = "You were treated to a nice view before the party.",
 		bg_name = "day",
@@ -676,8 +676,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[33] = {
-		type = 1,
 		desc_before = "Attend the masquerade ball.",
+		type = 1,
 		id = 33,
 		desc_after = "You saw the party to its conclusion.",
 		bg_name = "dusk",
@@ -692,8 +692,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[34] = {
 		param = "4",
-		type = 2,
 		desc_before = "Free time.",
+		type = 2,
 		id = 34,
 		desc_after = "You investigated $1.",
 		bg_name = "night",
@@ -703,8 +703,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[35] = {
-		type = 3,
 		desc_before = "Check out the food storage.",
+		type = 3,
 		id = 35,
 		desc_after = "After much work, you finally got to the bottom of the case.",
 		bg_name = "night",
@@ -722,8 +722,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[36] = {
-		type = 4,
 		desc_before = "Rest time.",
+		type = 4,
 		id = 36,
 		desc_after = "Rest time.",
 		bg_name = "night",
@@ -737,8 +737,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[37] = {
-		type = 1,
 		desc_before = "Watch for icebergs on the bridge.",
+		type = 1,
 		id = 37,
 		desc_after = "The iceberg got turned into ice sculptures. Recycling is good!",
 		bg_name = "day",
@@ -752,8 +752,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[38] = {
-		type = 1,
 		desc_before = "See what the maid competition is about.",
+		type = 1,
 		id = 38,
 		desc_after = "Looks like the match is over. Probably.",
 		bg_name = "day",
@@ -767,8 +767,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[39] = {
-		type = 1,
 		desc_before = "Play with cats at the cat lodge.",
+		type = 1,
 		id = 39,
 		desc_after = "You returned a cat to the cat lodge.",
 		bg_name = "day",
@@ -782,8 +782,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[40] = {
-		type = 1,
 		desc_before = "Visit Adalbert in her cabin.",
+		type = 1,
 		id = 40,
 		desc_after = "You should watch your step so you don't slip.",
 		bg_name = "dusk",
@@ -798,8 +798,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[41] = {
 		param = "4",
-		type = 2,
 		desc_before = "Free time.",
+		type = 2,
 		id = 41,
 		desc_after = "You investigated $1.",
 		bg_name = "night",
@@ -809,8 +809,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[42] = {
-		type = 3,
 		desc_before = "Rendezvous at the mystery room.",
+		type = 3,
 		id = 42,
 		desc_after = "Another mystery has cropped up. Time to investigate.",
 		bg_name = "night",
@@ -828,8 +828,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[43] = {
-		type = 4,
 		desc_before = "Rest time.",
+		type = 4,
 		id = 43,
 		desc_after = "Rest time.",
 		bg_name = "night",
@@ -843,8 +843,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[44] = {
-		type = 1,
 		desc_before = "Go shopping at the mall.",
+		type = 1,
 		id = 44,
 		desc_after = "You uncovered the truth hidden inside the product.",
 		bg_name = "day",
@@ -858,8 +858,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[45] = {
-		type = 1,
 		desc_before = "Have a stroll through the cabin areas.",
+		type = 1,
 		id = 45,
 		desc_after = "That was close. You almost dozed off.",
 		bg_name = "day",
@@ -873,8 +873,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[46] = {
-		type = 1,
 		desc_before = "Game it up at the arcade.",
+		type = 1,
 		id = 46,
 		desc_after = "You were given a \"punishment\" by Tashkent.",
 		bg_name = "day",
@@ -888,8 +888,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[47] = {
-		type = 1,
 		desc_before = "Game night time.",
+		type = 1,
 		id = 47,
 		desc_after = "GGWP.",
 		bg_name = "dusk",
@@ -904,8 +904,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[48] = {
 		param = "4",
-		type = 2,
 		desc_before = "Free time.",
+		type = 2,
 		id = 48,
 		desc_after = "You investigated $1.",
 		bg_name = "night",
@@ -915,8 +915,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[49] = {
-		type = 3,
 		desc_before = "Investigate a mystery.",
+		type = 3,
 		id = 49,
 		desc_after = "You investigated a mystery.",
 		bg_name = "night",
@@ -952,8 +952,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[50] = {
-		type = 4,
 		desc_before = "Rest time.",
+		type = 4,
 		id = 50,
 		desc_after = "Rest time.",
 		bg_name = "aurora",
@@ -967,8 +967,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[51] = {
-		type = 1,
 		desc_before = "Have a breather on the balcony.",
+		type = 1,
 		id = 51,
 		desc_after = "You got a hint from Emden.",
 		bg_name = "aurora",
@@ -982,8 +982,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[52] = {
-		type = 1,
 		desc_before = "Attend the open-air barbecue.",
+		type = 1,
 		id = 52,
 		desc_after = "Barbecue party under the aurora was a great success.",
 		bg_name = "aurora",
@@ -997,9 +997,9 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[53] = {
+		type = 1,
 		id = 53,
 		bg_name = "aurora",
-		type = 1,
 		time = {
 			14,
 			20
@@ -1037,8 +1037,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[54] = {
 		param = "3",
-		type = 2,
 		desc_before = "Free time.",
+		type = 2,
 		id = 54,
 		desc_after = "You investigated $1.",
 		bg_name = "aurora",
@@ -1048,8 +1048,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[55] = {
-		type = 3,
 		desc_before = "Investigate a mystery.",
+		type = 3,
 		id = 55,
 		desc_after = "You learned the truth.",
 		bg_name = "aurora",

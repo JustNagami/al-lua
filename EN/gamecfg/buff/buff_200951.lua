@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024 阿尔萨斯活动EX 开场检测",
 	time = 3,
+	name = "2024 阿尔萨斯活动EX 开场检测",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

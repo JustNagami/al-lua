@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_181",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "story-richang-5",
+			hideRecordIco = true,
 			actor = 202352,
 			nameColor = "#A9F548FF",
 			say = "Today, the water park is hosting an aquatic athletics competition.",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,14 +31,14 @@ return {
 			}
 		},
 		{
-			actor = 202352,
 			side = 2,
 			bgName = "star_level_bg_181",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202352,
 			nameColor = "#A9F548FF",
 			say = "Cleopatra and I have reached the final challenge: the rhythmic fountain.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -92,10 +92,10 @@ return {
 			bgName = "star_level_bg_181",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202352,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "...Isn't it just a water park attraction?",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			bgName = "star_level_bg_181",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202352,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "What should I do?",
 			typewriter = {
 				speed = 0.05,
@@ -276,14 +276,14 @@ return {
 			}
 		},
 		{
-			actor = 202352,
 			side = 2,
 			bgName = "star_level_bg_181",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202352,
 			nameColor = "#A9F548FF",
 			say = "Even throughout our conversation, the floating platform beneath our feet moves along the current.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

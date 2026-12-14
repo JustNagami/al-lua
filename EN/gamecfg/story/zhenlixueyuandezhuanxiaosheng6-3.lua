@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_381",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			bgm = "story-richang-afterschool",
-			say = "RRRUMBLE...",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-richang-afterschool",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "RRRUMBLE...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -60,10 +60,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 201361,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Sorry! We were wrong!",
 			typewriter = {
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_381",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -87,10 +87,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "So this is the Romantic Grail...",
 			typewriter = {
@@ -102,10 +102,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_381",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It doesn't look like something that could be destroyed by force.",
 			typewriter = {
 				speed = 0.05,
@@ -113,13 +113,13 @@ return {
 			}
 		},
 		{
-			actor = 705110,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_381",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_381",
+			dir = 1,
+			actor = 705110,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "May I see it?",
 			typewriter = {
 				speed = 0.05,
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_381",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -139,28 +139,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_381",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "When the light fades, the grail has vanished into thin air.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -171,10 +171,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "The grail... is gone?",
 			typewriter = {
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_381",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -198,10 +198,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Was this the true form of those monsters?",
 			typewriter = {
@@ -213,10 +213,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_381",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The wishes weren't granted, then. It was all an illusion.",
 			typewriter = {
 				speed = 0.05,
@@ -227,10 +227,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 201361,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "H-hey, wait a sec. Does that mean... we've been eating this trash for the past few days?!",
 			typewriter = {
@@ -239,8 +239,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -252,10 +252,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 101161,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Suddenly, my tummy doesn't feel so good...",
 			typewriter = {
@@ -264,13 +264,13 @@ return {
 			}
 		},
 		{
-			actor = 101271,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_381",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_381",
+			dir = 1,
+			actor = 101271,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Same! I'm off to the bathroom!",
 			typewriter = {
 				speed = 0.05,
@@ -278,8 +278,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1,
 					dur = 1,
 					x = 2500
@@ -287,8 +287,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_381",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -302,10 +302,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_381",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "When Mariya's jewel shone, the illusions made by the grail disappeared.",
 			typewriter = {
 				speed = 0.05,
@@ -316,10 +316,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Is it true? Am I really a sorcerer like everybody has been saying?",
 			typewriter = {
@@ -331,10 +331,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I don't think that's right... but I did find a few leads in the school's history about how the grail and your jewel are connected.",
 			typewriter = {
@@ -346,10 +346,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "As it turns out, the Romantic Grail was discovered by none other than the founder of this academy.",
 			typewriter = {
@@ -361,10 +361,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "According to the records, it has the power to grant any wish related to romance.",
 			typewriter = {
@@ -376,10 +376,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "If that really was the Romantic Grail, then it does follow that the jewel left by Her Highness's royal tutor could neutralize its effects.",
 			typewriter = {
@@ -391,10 +391,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Like a lock and its key...",
 			typewriter = {
@@ -406,10 +406,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Any wish related to romance? That sounds awfully vague.",
 			typewriter = {
@@ -421,10 +421,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Those girls' wishes had nothing to do with romance. Why were they granted?",
 			typewriter = {
@@ -436,10 +436,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "There's still so much that we don't know about the grail.",
 			typewriter = {
@@ -451,10 +451,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_381",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "But the immediate danger has been dealt with. Let's head back and get some rest, okay?",
 			typewriter = {
@@ -463,9 +463,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_381",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_381",
 			spacing = 30,
 			rectMargin = {
 				100,

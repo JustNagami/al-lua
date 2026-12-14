@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.1
+				number = -0.1,
+				attr = "injureRatio"
 			}
 		},
 		{
@@ -17,8 +17,8 @@ return {
 				"onTakeDamage"
 			},
 			arg_list = {
-				maxHPRatio = 0.15,
-				countType = 150593
+				countType = 150593,
+				maxHPRatio = 0.15
 			}
 		},
 		{
@@ -28,8 +28,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 150590,
+				target = "TargetSelf",
 				countType = 150593
 			}
 		}
@@ -43,8 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.1
+					number = -0.1,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -53,8 +53,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					maxHPRatio = 0.15,
-					countType = 150593
+					countType = 150593,
+					maxHPRatio = 0.15
 				}
 			},
 			{
@@ -64,8 +64,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 150590,
+					target = "TargetSelf",
 					countType = 150593
 				}
 			}
@@ -80,8 +80,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.111
+					number = -0.111,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -90,8 +90,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					maxHPRatio = 0.15,
-					countType = 150593
+					countType = 150593,
+					maxHPRatio = 0.15
 				}
 			},
 			{
@@ -101,8 +101,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 150590,
+					target = "TargetSelf",
 					countType = 150593
 				}
 			}
@@ -117,8 +117,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.122
+					number = -0.122,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -127,8 +127,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					maxHPRatio = 0.15,
-					countType = 150593
+					countType = 150593,
+					maxHPRatio = 0.15
 				}
 			},
 			{
@@ -138,8 +138,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 150590,
+					target = "TargetSelf",
 					countType = 150593
 				}
 			}
@@ -154,8 +154,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.133
+					number = -0.133,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -164,8 +164,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					maxHPRatio = 0.15,
-					countType = 150593
+					countType = 150593,
+					maxHPRatio = 0.15
 				}
 			},
 			{
@@ -175,8 +175,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 150590,
+					target = "TargetSelf",
 					countType = 150593
 				}
 			}
@@ -191,8 +191,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.144
+					number = -0.144,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -201,8 +201,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					maxHPRatio = 0.15,
-					countType = 150593
+					countType = 150593,
+					maxHPRatio = 0.15
 				}
 			},
 			{
@@ -212,8 +212,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 150590,
+					target = "TargetSelf",
 					countType = 150593
 				}
 			}
@@ -228,8 +228,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.155
+					number = -0.155,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -238,8 +238,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					maxHPRatio = 0.15,
-					countType = 150593
+					countType = 150593,
+					maxHPRatio = 0.15
 				}
 			},
 			{
@@ -249,8 +249,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 150590,
+					target = "TargetSelf",
 					countType = 150593
 				}
 			}
@@ -265,8 +265,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.166
+					number = -0.166,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -275,8 +275,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					maxHPRatio = 0.15,
-					countType = 150593
+					countType = 150593,
+					maxHPRatio = 0.15
 				}
 			},
 			{
@@ -286,8 +286,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 150590,
+					target = "TargetSelf",
 					countType = 150593
 				}
 			}
@@ -302,8 +302,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.177
+					number = -0.177,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -312,8 +312,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					maxHPRatio = 0.15,
-					countType = 150593
+					countType = 150593,
+					maxHPRatio = 0.15
 				}
 			},
 			{
@@ -323,8 +323,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 150590,
+					target = "TargetSelf",
 					countType = 150593
 				}
 			}
@@ -339,8 +339,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.188
+					number = -0.188,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -349,8 +349,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					maxHPRatio = 0.15,
-					countType = 150593
+					countType = 150593,
+					maxHPRatio = 0.15
 				}
 			},
 			{
@@ -360,8 +360,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 150590,
+					target = "TargetSelf",
 					countType = 150593
 				}
 			}
@@ -376,8 +376,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.2
+					number = -0.2,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -386,8 +386,8 @@ return {
 					"onTakeDamage"
 				},
 				arg_list = {
-					maxHPRatio = 0.15,
-					countType = 150593
+					countType = 150593,
+					maxHPRatio = 0.15
 				}
 			},
 			{
@@ -397,21 +397,21 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 150590,
+					target = "TargetSelf",
 					countType = 150593
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "减伤",
 	time = 10,
-	color = "blue",
+	name = "减伤",
+	init_effect = "",
+	id = 150593,
 	picture = "",
 	desc = "受到伤害降低",
 	stack = 1,
-	id = 150593,
+	color = "blue",
 	icon = 150590,
 	last_effect = ""
 }

@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_187",
-			say = "The next day, noon came and went in a blink. As the curtain of night falls again, the army of monsters once more amasses itself outside the fortress.",
 			bgm = "story-tulipa-pv",
+			say = "The next day, noon came and went in a blink. As the curtain of night falls again, the army of monsters once more amasses itself outside the fortress.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_187",
 			say = "Just as she'd done every night for hundreds of years, Centaur commands the knights to go into battle against the approaching army.",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_187",
 			say = "Meanwhile, I, Masséna, and Deutschland leave the fortress together to search for something in the wastes.",
 			typewriter = {
@@ -93,9 +93,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_187",
-			actor = 804010,
 			dir = 1,
 			optionFlag = 1,
+			actor = 804010,
 			nameColor = "#A9F548FF",
 			say = "Okay. My gut tells me to go this way.",
 			typewriter = {
@@ -104,29 +104,29 @@ return {
 			}
 		},
 		{
-			actor = 804010,
-			side = 2,
 			bgName = "star_level_bg_187",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
 			optionFlag = 1,
+			actor = 804010,
+			nameColor = "#A9F548FF",
 			say = "Left!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -134,29 +134,29 @@ return {
 			}
 		},
 		{
-			actor = 804010,
-			side = 2,
 			bgName = "star_level_bg_187",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
 			optionFlag = 1,
+			actor = 804010,
+			nameColor = "#A9F548FF",
 			say = "Now... right!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -166,10 +166,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_187",
-			actor = 804010,
 			dir = 1,
 			optionFlag = 1,
+			bgName = "star_level_bg_187",
+			actor = 804010,
 			nameColor = "#A9F548FF",
 			say = "Another left turn here, and...",
 			typewriter = {
@@ -177,17 +177,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -198,9 +198,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			actor = 804010,
 			dir = 1,
 			optionFlag = 1,
+			actor = 804010,
 			nameColor = "#A9F548FF",
 			say = "Found it!",
 			typewriter = {
@@ -213,10 +213,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_187",
 			nameColor = "#A9F548FF",
-			actorName = "Codex Magicus",
 			optionFlag = 2,
-			say = "Treasure Site: The magic circle in the Place of Illusions has been marked on your map.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			say = "Treasure Site: The magic circle in the Place of Illusions has been marked on your map.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -236,8 +236,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_187",
 			say = "At the same time, at the Enduring Fortress...",
 			typewriter = {
@@ -245,17 +245,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -325,27 +325,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_556",
-			say = "Sometime later, Centaur fired her final golden arrow as the enemy was beginning to retreat.",
 			bgm = "theme-tulipa",
+			say = "Sometime later, Centaur fired her final golden arrow as the enemy was beginning to retreat.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -353,8 +353,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_556",
 			say = "The magic circle's destruction had broken the equilibrium, and the massive illusion could no longer sustain itself.",
 			typewriter = {
@@ -464,8 +464,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_556",
 			say = "The illusory fortress disappears. The elder elves who gave their lives for their kingdom leave for their final resting place.",
 			typewriter = {
@@ -474,8 +474,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_556",
 			say = "During all this, a mysterious passage appears.",
 			typewriter = {

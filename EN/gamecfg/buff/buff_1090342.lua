@@ -36,11 +36,11 @@ return {
 	desc_get = "",
 	name = "快速起飞·博格 给敌人的计数buff",
 	init_effect = "",
+	id = 1090342,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 3,
-	id = 1090342,
+	color = "blue",
 	last_effect = ""
 }

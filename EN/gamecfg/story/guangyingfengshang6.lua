@@ -9,11 +9,11 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_319",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
+			bgName = "star_level_bg_319",
 			bgm = "theme-richang-fashion",
+			hideRecordIco = true,
 			actor = 105202,
 			nameColor = "#A9F548FF",
 			say = "When I go into Alabama's studio, I find her carefully adjusting the lights.",
@@ -22,9 +22,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -93,10 +93,10 @@ return {
 			bgName = "star_level_bg_319",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105202,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It looks great to me. A little more soft lighting on the right, and I think it would be perfect.",
 			typewriter = {
 				speed = 0.05,
@@ -117,14 +117,14 @@ return {
 			}
 		},
 		{
-			actor = 105202,
 			side = 2,
 			bgName = "star_level_bg_319",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105202,
 			nameColor = "#A9F548FF",
 			say = "She nods. Then, for some reason, she hooks a finger around her stockings and begins pulling them down.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -135,10 +135,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_319",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105202,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Why are you stripping now, exactly?",
 			typewriter = {
 				speed = 0.05,
@@ -164,10 +164,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_319",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105202,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Let's do one with them on first. They might help guide the eyes better.",
 			typewriter = {
 				speed = 0.05,
@@ -189,14 +189,14 @@ return {
 			}
 		},
 		{
-			actor = 105202,
 			side = 2,
 			bgName = "star_level_bg_319",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105202,
 			nameColor = "#A9F548FF",
 			say = "She tilts her head in thought.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -232,14 +232,14 @@ return {
 			}
 		},
 		{
-			actor = 105202,
 			side = 2,
 			bgName = "star_level_bg_319",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105202,
 			nameColor = "#A9F548FF",
 			say = "Alabama turns slightly to let the light hit the patterns on the fabric.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -279,10 +279,10 @@ return {
 			bgName = "star_level_bg_319",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105202,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You're fine just as you are.",
 			typewriter = {
 				speed = 0.05,

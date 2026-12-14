@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_160",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When I enter the tavern at the arranged time, I find Pittsburgh already sitting at a table.",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,11 +36,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = "home",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "home",
 			say = "Heheheh. You're late, bounty hunter.",
 			typewriter = {
 				speed = 0.05,
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "I reply with my line and approach her.",
@@ -95,11 +95,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Really? In that case...",
@@ -112,11 +112,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = "main1",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "main1",
 			say = "How's about you and I pass the time together 'till then?",
 			typewriter = {
 				speed = 0.05,
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "She takes me by the sleeve and leans in.",
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "Her breath hits my neck. It feels like the room is getting hotter.",
@@ -161,11 +161,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Say, bounty hunter... Cat got your tongue? Not sure what to say or do now?",
 			typewriter = {
 				speed = 0.05,
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "She presses her prop gun's muzzle against my collar and then lowers it down to my chest.",
@@ -199,11 +199,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = "touch",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "touch",
 			say = "Then let me tell you... how we can kill some time♡",
 			typewriter = {
 				speed = 0.05,
@@ -211,8 +211,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "Flushed cheeks, eyes burning with passion.",
@@ -237,11 +237,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Heehee♡ Your heart's just pounding, isn't it?",
 			typewriter = {
 				speed = 0.05,
@@ -252,11 +252,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Is it because the window's open, and people can look in and see us? Did that excite you?",
 			typewriter = {
 				speed = 0.05,
@@ -279,11 +279,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Go on, I'm listening. What do you wanna do to me? I'm ready to satisfy♡",
 			typewriter = {
 				speed = 0.05,
@@ -301,8 +301,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "I grab the barrel of her prop gun before it can touch any... inappropriate places.",
@@ -315,11 +315,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Commander, this is a rehearsal. Get into an acting mood already~",
 			typewriter = {
 				speed = 0.05,
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "She huffs unhappily.",
@@ -353,11 +353,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "I'm not drunk~",
 			typewriter = {
 				speed = 0.05,
@@ -365,8 +365,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "While we struggle over the gun, a wooden cask next to me falls over.",
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "An orange liquid spills out of it.",
@@ -402,11 +402,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Yep~ It's too hot, so I drank a little between shoots...",
 			typewriter = {
 				speed = 0.05,
@@ -417,11 +417,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = "main3",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "main3",
 			say = "It's still just a rehearsal... If you're thirsty, have a drink~",
 			typewriter = {
 				speed = 0.05,
@@ -432,11 +432,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Oh... Did I drink it all already?",
 			typewriter = {
 				speed = 0.05,
@@ -444,8 +444,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "She tries to look inside the cask, but as soon as she leans forward, she falls toward me.",
@@ -458,11 +458,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Such sweet, refreshing orange juice... It's a shame you didn't get some~",
 			typewriter = {
 				speed = 0.05,
@@ -473,11 +473,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "There might be a taste of it still on my lips... Wanna try?",
 			typewriter = {
 				speed = 0.05,
@@ -488,11 +488,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Oh my, bounty hunter... I mean, Commander. You're awfully hot...",
 			typewriter = {
 				speed = 0.05,
@@ -527,11 +527,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Like where? There are rooms upstairs, but...",
 			typewriter = {
 				speed = 0.05,
@@ -542,11 +542,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Just going back to my room and sleeping... That's boring. I'll pass on that.",
 			typewriter = {
 				speed = 0.05,
@@ -557,11 +557,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "Except...",
 			typewriter = {
 				speed = 0.05,
@@ -569,8 +569,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "Her crimson eyes look up at me. There's a gleam behind that glaze of intoxication.",
@@ -583,11 +583,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = "touch2",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "touch2",
 			say = "If you do something fun with me... I might change my mind♡",
 			typewriter = {
 				speed = 0.05,

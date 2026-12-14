@@ -2,10 +2,10 @@ return {
 	uiEffect = "",
 	name = "塔什干专武",
 	cd = 0,
-	castCV = "",
-	id = 1012991,
 	picture = "0",
 	desc = "北联驱逐武器效率提高",
+	id = 1012991,
+	castCV = "",
 	aniEffect = {
 		effect = "jineng",
 		offset = {
@@ -16,9 +16,9 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
 			target_choise = {
 				"TargetSelf"
 			},
@@ -27,9 +27,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
 			target_choise = {
 				"TargetSelf"
 			},

@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "login-2022401us",
 			side = 2,
 			bgName = "star_level_bg_542",
+			soundeffect = "event:/battle/boom2",
+			bgm = "login-2022401us",
 			nameColor = "#A9F548FF",
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			say = "Clemenceau is sent flying and tries to move forward again, but that same moment, the warp gate begins to glow, and a snowstorm whips up.",
 			typewriter = {
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "The Calamitous One soars high in the dark sky, seemingly anticipating the battle that's soon to come.",
 			typewriter = {
@@ -155,17 +155,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"Heheh. You've finally come, my darling human.\"",
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"There are those who lose their minds or even their lives when they lay eyes upon me. Some who've lost all hope even surrender to me.\"",
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"But you... You alone are able to gaze upon me without fear. Why is that?\"",
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"I want to know the answer.\"",
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"That look you have, brimming with confidence... I find it surprisingly amusing.\"",
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"Heehee. You've thoroughly entertained me, and for that, I must thank you.\"",
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"Haven't you forgotten something, though, human?\"",
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"If you want your enemy to surrender, the best thing...\"",
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "\"If you want your enemy to surrender, the best thing...\"",
 			typewriter = {
@@ -281,8 +281,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"Is a bang – from a cannon!\"",
@@ -316,8 +316,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "\"Emden\"",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "\"Yes, it does, doesn't it? Now let us take a few shots at each other!\"",

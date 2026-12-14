@@ -6,9 +6,9 @@ return {
 				"onFire"
 			},
 			arg_list = {
-				countType = 30280,
-				countTarget = 10,
 				gunnerBonus = true,
+				countTarget = 10,
+				countType = 30280,
 				index = {
 					1
 				}
@@ -20,8 +20,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30282,
+				target = "TargetSelf",
 				countType = 30280
 			}
 		},
@@ -45,12 +45,12 @@ return {
 	desc_get = "主炮每进行10次攻击，触发专属弹幕-Z47II",
 	name = "专属弹幕-Z47II",
 	init_effect = "",
+	id = 30282,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "主炮每进行10次攻击，触发专属弹幕-Z47II",
 	stack = 1,
-	id = 30282,
+	color = "red",
 	icon = 30280,
 	last_effect = ""
 }

@@ -3,10 +3,10 @@ local var_0_0 = class("ChapterAutoProxy", import("model.proxy.NetProxy"))
 var_0_0.FINISH_UPDATE = "ChapterAutoProxy.FINISH_UPDATE"
 var_0_0.EXPIRED_TIP_MARK = "ChapterAutoProxy.EXPIRED_TIP_MARK"
 var_0_0.TYPE = {
+	BOSS = 3,
 	RUSH = 4,
-	SLG = 1,
 	WORLD = 2,
-	BOSS = 3
+	SLG = 1
 }
 
 function var_0_0.register(arg_1_0)

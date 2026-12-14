@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_105",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "At the boarding gate for our flight, the joy and excitement are palpable.",
+			bgName = "star_level_bg_105",
 			bgm = "story-richang-11",
+			say = "At the boarding gate for our flight, the joy and excitement are palpable.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_105",
 			hidePaintObj = true,
 			say = "Everyone is talking excitedly about what they hope to do on their vacation.",
@@ -144,10 +144,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A leisure area... You're a business genius, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -158,10 +158,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I already snapped up a vacant shopping mall for dirt-cheap price, nya! Here I was thinking of how I should develop it, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nya? Hehe... If you wanna thank me, then be my business partner, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -199,10 +199,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You'll come up with ideas and manage operations, while I lend you the space, nya. We'll share the profits 30/70 between you and me, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -226,10 +226,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nya?! The best I can give you is 40/60, nya! That's my limit, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -266,10 +266,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You're a tough customer, nya... Making a fortune together sounds great to me though, nya~ With your planning, I know I'll win big, nya!",
 			typewriter = {
 				speed = 0.05,
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_105",
 			hidePaintObj = true,
 			say = "Right on cue, Emanuele comes rushing over.",
@@ -291,10 +291,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, there's something closing in on port at awesome speed. At this rate, it'll reach your location in–",
 			typewriter = {
 				speed = 0.05,
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_105",
 			hidePaintObj = true,
 			say = "Everyone turns to look in that direction. A figure beelines toward the boarding gate, leaving a long wake behind her.",
@@ -313,29 +313,29 @@ return {
 			}
 		},
 		{
-			actor = 401522,
-			side = 2,
 			bgName = "star_level_bg_105",
-			nameColor = "#A9F548FF",
+			side = 2,
 			withoutActorName = true,
-			say = "Z52 rushes over, performing a perfect drift to a halt right in front of me.",
 			hideRecordIco = true,
+			actor = 401522,
+			nameColor = "#A9F548FF",
+			say = "Z52 rushes over, performing a perfect drift to a halt right in front of me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -360,8 +360,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Still carrying the scent of fresh seawater in her hair, she smiles radiantly at me.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -424,10 +424,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 401522,
 			nameColor = "#A9F548FF",
 			say = "What was it?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -464,10 +464,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 401522,
 			nameColor = "#A9F548FF",
 			say = "Wait, don't tell me you...",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -500,8 +500,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_105",
 			hidePaintObj = true,
 			say = "Thus, we took our flight to Luxury Bay, carrying our hopes and dreams with us.",
@@ -511,14 +511,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

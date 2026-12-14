@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "theme-ganjisawai",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			bgName = "bg_wuaihuilang_1",
+			side = 2,
 			factiontag = "Church of the Goddess",
 			dir = 1,
 			actor = 9600070,
@@ -41,9 +41,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "As she proudly pats her chest, she notices Royal Fortune's visible grief.",
@@ -408,8 +408,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "She glances down at the water. Only the remains of wreckage skelebeasts are left.",
@@ -479,8 +479,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "Her demeanor is flawless. If she's lying, I certainly can't tell.",
@@ -504,27 +504,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_wuaihuilang_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_wuaihuilang_1",
 			say = "Some time later, Pearl and a fleet of ships under the Church of the Goddess arrived at the Star-Sinking Abyss.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -562,11 +562,11 @@ return {
 			}
 		},
 		{
-			actor = 9600140,
 			side = 2,
 			bgName = "bg_wuaihuilang_1",
 			factiontag = "Church of the Goddess",
 			dir = 1,
+			actor = 9600140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I hope that you will work with us in the Church to bring the predicament to a swift end.",
@@ -636,29 +636,29 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuaihuilang_1",
-			hidePaintObj = true,
-			shakeTime = 2,
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/noice",
+			nameColor = "#A9F548FF",
+			shakeTime = 2,
+			hidePaintObj = true,
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -666,8 +666,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "A piercing sound rings out, interrupting the conversation.",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "Our third warning – all know its meaning.",
@@ -718,8 +718,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -743,8 +743,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "Ganj-i-Sawai turns to look at the tiny speck on the horizon.",
@@ -769,12 +769,12 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorYFlip = true,
 			say = "Wait, something is wrong. Could it be?",
 			typewriter = {
@@ -783,10 +783,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
+			side = 2,
 			say = "Her vessel emits golden ripples, causing the distant scenery to shatter like glass.",
 			typewriter = {
 				speed = 0.05,
@@ -800,28 +800,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuaihuilang_2",
+			bgm = "theme-fogsea",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The observatory's island at the end of the fogbound sea reveals its true form.",
-			bgm = "theme-fogsea",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

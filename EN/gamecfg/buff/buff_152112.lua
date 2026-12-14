@@ -6,9 +6,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 152112,
 				time = 1,
-				target = "TargetSelf",
-				skill_id = 152112
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -22,9 +22,9 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "回复效果",
 	time = 10,
+	name = "回复效果",
+	init_effect = "",
 	picture = "",
 	desc = "回复效果",
 	stack = 1,

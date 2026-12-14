@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			actor = 307161,
-			side = 2,
 			bgName = "star_level_bg_190",
-			live2d = "main3",
-			nameColor = "#A9F548FF",
-			say = "My lord, your tea is cold. Allow me to get you a new one.",
+			side = 2,
 			bgm = "sk-az-pv2",
+			actor = 307161,
+			nameColor = "#A9F548FF",
+			live2d = "main3",
+			say = "My lord, your tea is cold. Allow me to get you a new one.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			say = "In this scenario, I had a secret tea house built in the castle tower to store my treasures safely.",
 			typewriter = {
@@ -86,17 +86,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			say = "However, after the repairs, I was ambushed by Hakuhou when I went to check on said treasures.",
 			typewriter = {
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			say = "I managed to subdue her, leading to... this.",
 			typewriter = {
@@ -127,26 +127,26 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_190",
-			live2d = "expedition",
-			nameColor = "#A9F548FF",
 			actor = 307161,
+			nameColor = "#A9F548FF",
+			live2d = "expedition",
 			say = "I must tell you, my lord...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -250,10 +250,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_190",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "...If I'm not mistaken, I already signed the order for your release.",
 			typewriter = {
@@ -462,10 +462,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_190",
-			live2d = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 307161,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Why, I've gotten dizzy... I'm not sure I can sit up straight.",
 			typewriter = {
 				speed = 0.05,
@@ -489,10 +489,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			live2d = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 307161,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "You don't want to see me get hurt again?",
 			typewriter = {
 				speed = 0.05,
@@ -503,10 +503,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_190",
-			live2d = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 307161,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "If that's how you feel, then you must be my rock, my dear lord.",
 			typewriter = {
 				speed = 0.05,

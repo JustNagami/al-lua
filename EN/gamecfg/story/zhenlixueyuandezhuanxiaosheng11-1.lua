@@ -7,21 +7,21 @@ return {
 	},
 	scripts = {
 		{
-			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "Mariya's jewel radiates holy light, revealing the true form of the Romantic Grail.",
+			NextIcon = 1,
 			bgm = "battle-inthememory",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Mariya's jewel radiates holy light, revealing the true form of the Romantic Grail.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,13 +29,13 @@ return {
 			}
 		},
 		{
-			actor = 705100,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_130",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_130",
+			dir = 1,
+			actor = 705100,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "The grail has awakened... Once my wish is granted, all will come to an end.",
 			typewriter = {
 				speed = 0.05,
@@ -46,10 +46,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_130",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I wish that {playername} and I will never have to graduate.",
 			typewriter = {
@@ -58,13 +58,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
-			NextIcon = 1,
-			sayColor = "#ff5c5c",
 			actorName = "Romantic Grail",
+			sayColor = "#ff5c5c",
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Your wish...",
 			typewriter = {
 				speed = 0.05,
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_130",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -92,29 +92,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			stopbgm = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "When I open my eyes, I see the familiar sight of the academy again.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_highschool_future",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -137,10 +137,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Finally... Finally!",
 			typewriter = {
@@ -152,10 +152,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "My wish has come true. I can live an endless academy life with you... Heehee...",
 			typewriter = {
@@ -164,8 +164,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_highschool_future",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -179,11 +179,11 @@ return {
 			portrait = 201361,
 			side = 2,
 			bgName = "bg_highschool_future",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			NextIcon = 1,
-			bgm = "story-nonightcity",
 			actorName = "Hero",
+			dir = 1,
+			nameColor = "#A9F548FF",
+			bgm = "story-nonightcity",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Umm... What happened?",
 			typewriter = {
@@ -195,10 +195,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Huh?! Why are you here?",
 			typewriter = {
@@ -210,10 +210,10 @@ return {
 			portrait = 705110,
 			side = 2,
 			bgName = "bg_highschool_future",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			NextIcon = 1,
 			actorName = "Imperatritsa Mariya",
+			dir = 1,
+			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Oh... How on earth did I fall asleep here?",
 			typewriter = {
@@ -225,10 +225,10 @@ return {
 			portrait = 702130,
 			side = 2,
 			bgName = "bg_highschool_future",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			NextIcon = 1,
 			actorName = "Molotov",
+			dir = 1,
+			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Transfer student, are you okay? You're not hurt, are you?",
 			typewriter = {
@@ -240,10 +240,10 @@ return {
 			portrait = 201350,
 			side = 2,
 			bgName = "bg_highschool_future",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			NextIcon = 1,
 			actorName = "Janus",
+			dir = 1,
+			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I feel like I was just having a wonderful dream... but I can't remember what it was.",
 			typewriter = {
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_highschool_future",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -267,10 +267,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Why are you all here? My wish shouldn't have involved anybody but me and the transfer student!",
 			typewriter = {
@@ -279,12 +279,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			NextIcon = 1,
 			actorName = "Romantic Grail",
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "WARNING: System error. Aborting process.",
 			typewriter = {
 				speed = 0.05,
@@ -303,10 +303,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Could it be... that your wish wasn't romantic?",
 			typewriter = {
@@ -318,10 +318,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "The real Romantic Grail only grants wishes that are romantic.",
 			typewriter = {
@@ -333,10 +333,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "That can't be... What wish could possibly be more romantic and joyful than mine?",
 			typewriter = {
@@ -345,21 +345,21 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_highschool_future",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "WEEEE WOOOOO!",
 			soundeffect = "event:/ui/alarm",
+			say = "WEEEE WOOOOO!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_highschool_future",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -373,10 +373,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So she's finally here.",
 			typewriter = {
 				speed = 0.05,
@@ -387,10 +387,10 @@ return {
 			portrait = 701091,
 			side = 2,
 			bgName = "bg_highschool_future",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			NextIcon = 1,
 			actorName = "Soobrazitelny",
+			dir = 1,
+			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Sinop! Surrender without a fight!",
 			typewriter = {
@@ -402,10 +402,10 @@ return {
 			portrait = 701091,
 			side = 2,
 			bgName = "bg_highschool_future",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			NextIcon = 1,
 			actorName = "Soobrazitelny",
+			dir = 1,
+			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "You are suspected of illegal trespassing, forgery, and intentional bodily harm!",
 			typewriter = {
@@ -417,10 +417,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "The bureau...?",
 			typewriter = {
@@ -432,10 +432,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's right. While you were prattling on about your dream, I happened to get a phone call from Soobrazitelny.",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You're surrounded. Surrender now.",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "...",
 			typewriter = {
@@ -472,8 +472,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_highschool_future",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -484,8 +484,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_highschool_future",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -496,13 +496,13 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -530,12 +530,12 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_501",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "star_level_bg_501",
 			bgm = "story-richang-afterschool",
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Do you grasp the logic behind this spell now?",
 			typewriter = {
@@ -543,9 +543,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -556,10 +556,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah... Can I try it now?",
 			typewriter = {
 				speed = 0.05,
@@ -570,10 +570,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_501",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Of course. But for safety's sake, you'd best use my wand this time.",
 			typewriter = {
@@ -582,8 +582,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -594,8 +594,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -609,10 +609,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_501",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Now that you've officially enrolled and become my student...",
 			typewriter = {
@@ -624,10 +624,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_501",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "It's only natural that I'm taking better care of you now.",
 			typewriter = {
@@ -639,10 +639,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_501",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Magic is a lifelong pursuit. Let's continue on this journey together.",
 			typewriter = {
@@ -651,12 +651,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -672,12 +672,12 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_306",
-			NextIcon = 1,
 			dir = 1,
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_306",
 			bgm = "story-magicschool-pv",
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Is this game bugged? Why didn't the Romantic Grail work?",
 			typewriter = {
@@ -685,17 +685,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -710,10 +710,10 @@ return {
 			portrait = "zhenlixueyuannpc_hei",
 			side = 2,
 			bgName = "star_level_bg_306",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			NextIcon = 1,
 			actorName = "???",
+			dir = 1,
+			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "That's a feature, not a bug!",
 			typewriter = {
@@ -725,10 +725,10 @@ return {
 			portrait = "zhenlixueyuannpc_hei",
 			side = 2,
 			bgName = "star_level_bg_306",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			NextIcon = 1,
 			actorName = "???",
+			dir = 1,
+			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "It's not very romantic to make the protagonist sad, now, is it? And the grail won't grant wishes that aren't romantic!",
 			typewriter = {
@@ -740,10 +740,10 @@ return {
 			portrait = "zhenlixueyuannpc_hei",
 			side = 2,
 			bgName = "star_level_bg_306",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			NextIcon = 1,
 			actorName = "???",
+			dir = 1,
+			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Keep at it! I'm sure you and the transfer student can reach your perfect ending!",
 			typewriter = {

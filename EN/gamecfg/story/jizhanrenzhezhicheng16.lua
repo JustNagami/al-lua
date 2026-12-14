@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
-			say = "While I'm busy dealing with our little youkai infestation, I receive good news from Shimakaze.",
 			bgm = "sk-az-pv2",
+			say = "While I'm busy dealing with our little youkai infestation, I receive good news from Shimakaze.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "The lady of the neighboring Castle of the Bunnies has answered our call and asked to meet me in the forest between our castles. This could be a huge boon.",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "I arrive at the meeting point early. The scent of pine drifts through the forest.",
 			typewriter = {
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "After a while, I encounter her in a very surprising way.",
 			typewriter = {
@@ -213,10 +213,10 @@ return {
 			bgName = "star_level_bg_520",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101512,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "And just let youkai and random ninjas wreak havoc in my own?",
 			typewriter = {
 				speed = 0.05,
@@ -349,10 +349,10 @@ return {
 			bgName = "star_level_bg_520",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101512,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Zzzz...",
 			typewriter = {
 				speed = 0.05,

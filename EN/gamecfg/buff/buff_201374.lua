@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2025狮UR活动 SP 召唤物死亡强化本体",
 	time = 0,
-	color = "red",
+	name = "2025狮UR活动 SP 召唤物死亡强化本体",
+	init_effect = "",
+	id = 201374,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201374,
+	color = "red",
 	icon = 201374,
 	last_effect = "",
 	effect_list = {
@@ -27,8 +27,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.15
+				number = 0.15,
+				attr = "damageRatioBullet"
 			}
 		}
 	}

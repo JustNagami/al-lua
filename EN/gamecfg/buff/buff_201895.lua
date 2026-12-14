@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026年信标BOSS 萨拉托加meta 场外跨射弹条展示",
 	init_effect = "",
+	name = "2026年信标BOSS 萨拉托加meta 场外跨射弹条展示",
+	time = 0,
 	stack = 1,
 	id = 201895,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 3.5,
-				skill_id = 201895
+				skill_id = 201895,
+				time = 3.5
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 15.5,
-				skill_id = 201895
+				skill_id = 201895,
+				time = 15.5
 			}
 		},
 		{
@@ -36,8 +36,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 27.5,
-				skill_id = 201895
+				skill_id = 201895,
+				time = 27.5
 			}
 		},
 		{
@@ -47,8 +47,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 54.5,
-				skill_id = 201895
+				skill_id = 201895,
+				time = 54.5
 			}
 		}
 	}

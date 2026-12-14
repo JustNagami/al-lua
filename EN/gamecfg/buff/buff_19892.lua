@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_meikelunbaozhanji",
-				number = 0.035
+				number = 0.035,
+				attr = "DMG_TAG_EHC_meikelunbaozhanji"
 			}
 		},
 		{
@@ -17,8 +17,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "CRI_TAG_EHC_meikelunbaobiaoji",
-				number = 0.01
+				number = 0.01,
+				attr = "CRI_TAG_EHC_meikelunbaobiaoji"
 			}
 		},
 		{
@@ -27,8 +27,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji",
-				number = 0.1
+				number = 0.1,
+				attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji"
 			}
 		}
 	},
@@ -41,8 +41,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_meikelunbaozhanji",
-					number = 0.035
+					number = 0.035,
+					attr = "DMG_TAG_EHC_meikelunbaozhanji"
 				}
 			},
 			{
@@ -51,8 +51,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRI_TAG_EHC_meikelunbaobiaoji",
-					number = 0.01
+					number = 0.01,
+					attr = "CRI_TAG_EHC_meikelunbaobiaoji"
 				}
 			},
 			{
@@ -61,43 +61,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji",
-					number = 0.1
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "DMG_TAG_EHC_meikelunbaozhanji",
-					number = 0.04
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "CRI_TAG_EHC_meikelunbaobiaoji",
-					number = 0.02
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji",
-					number = 0.111
+					number = 0.1,
+					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji"
 				}
 			}
 		}
@@ -111,8 +76,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_meikelunbaozhanji",
-					number = 0.045
+					number = 0.04,
+					attr = "DMG_TAG_EHC_meikelunbaozhanji"
 				}
 			},
 			{
@@ -121,8 +86,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRI_TAG_EHC_meikelunbaobiaoji",
-					number = 0.03
+					number = 0.02,
+					attr = "CRI_TAG_EHC_meikelunbaobiaoji"
 				}
 			},
 			{
@@ -131,8 +96,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji",
-					number = 0.122
+					number = 0.111,
+					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji"
 				}
 			}
 		}
@@ -146,8 +111,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_meikelunbaozhanji",
-					number = 0.05
+					number = 0.045,
+					attr = "DMG_TAG_EHC_meikelunbaozhanji"
 				}
 			},
 			{
@@ -156,8 +121,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRI_TAG_EHC_meikelunbaobiaoji",
-					number = 0.04
+					number = 0.03,
+					attr = "CRI_TAG_EHC_meikelunbaobiaoji"
 				}
 			},
 			{
@@ -166,8 +131,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji",
-					number = 0.133
+					number = 0.122,
+					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji"
 				}
 			}
 		}
@@ -181,8 +146,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_meikelunbaozhanji",
-					number = 0.055
+					number = 0.05,
+					attr = "DMG_TAG_EHC_meikelunbaozhanji"
 				}
 			},
 			{
@@ -191,8 +156,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRI_TAG_EHC_meikelunbaobiaoji",
-					number = 0.05
+					number = 0.04,
+					attr = "CRI_TAG_EHC_meikelunbaobiaoji"
 				}
 			},
 			{
@@ -201,8 +166,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji",
-					number = 0.144
+					number = 0.133,
+					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji"
 				}
 			}
 		}
@@ -216,8 +181,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_meikelunbaozhanji",
-					number = 0.06
+					number = 0.055,
+					attr = "DMG_TAG_EHC_meikelunbaozhanji"
 				}
 			},
 			{
@@ -226,8 +191,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRI_TAG_EHC_meikelunbaobiaoji",
-					number = 0.06
+					number = 0.05,
+					attr = "CRI_TAG_EHC_meikelunbaobiaoji"
 				}
 			},
 			{
@@ -236,8 +201,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji",
-					number = 0.155
+					number = 0.144,
+					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji"
 				}
 			}
 		}
@@ -251,8 +216,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_meikelunbaozhanji",
-					number = 0.065
+					number = 0.06,
+					attr = "DMG_TAG_EHC_meikelunbaozhanji"
 				}
 			},
 			{
@@ -261,8 +226,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRI_TAG_EHC_meikelunbaobiaoji",
-					number = 0.07
+					number = 0.06,
+					attr = "CRI_TAG_EHC_meikelunbaobiaoji"
 				}
 			},
 			{
@@ -271,8 +236,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji",
-					number = 0.166
+					number = 0.155,
+					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji"
 				}
 			}
 		}
@@ -286,8 +251,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_meikelunbaozhanji",
-					number = 0.07
+					number = 0.065,
+					attr = "DMG_TAG_EHC_meikelunbaozhanji"
 				}
 			},
 			{
@@ -296,8 +261,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRI_TAG_EHC_meikelunbaobiaoji",
-					number = 0.08
+					number = 0.07,
+					attr = "CRI_TAG_EHC_meikelunbaobiaoji"
 				}
 			},
 			{
@@ -306,8 +271,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji",
-					number = 0.177
+					number = 0.166,
+					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji"
 				}
 			}
 		}
@@ -321,8 +286,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_meikelunbaozhanji",
-					number = -0.075
+					number = 0.07,
+					attr = "DMG_TAG_EHC_meikelunbaozhanji"
 				}
 			},
 			{
@@ -331,8 +296,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRI_TAG_EHC_meikelunbaobiaoji",
-					number = 0.09
+					number = 0.08,
+					attr = "CRI_TAG_EHC_meikelunbaobiaoji"
 				}
 			},
 			{
@@ -341,8 +306,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji",
-					number = 0.188
+					number = 0.177,
+					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji"
 				}
 			}
 		}
@@ -356,8 +321,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_meikelunbaozhanji",
-					number = 0.08
+					number = -0.075,
+					attr = "DMG_TAG_EHC_meikelunbaozhanji"
 				}
 			},
 			{
@@ -366,8 +331,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRI_TAG_EHC_meikelunbaobiaoji",
-					number = 0.1
+					number = 0.09,
+					attr = "CRI_TAG_EHC_meikelunbaobiaoji"
 				}
 			},
 			{
@@ -376,19 +341,54 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji",
-					number = 0.2
+					number = 0.188,
+					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji"
 				}
 			}
 		}
 	},
-	color = "red",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 0.08,
+					attr = "DMG_TAG_EHC_meikelunbaozhanji"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.1,
+					attr = "CRI_TAG_EHC_meikelunbaobiaoji"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "CRIDMG_TAG_EHC_meikelunbaobiaoji"
+				}
+			}
+		}
+	},
+	id = 19892,
 	name = "",
 	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 19892,
+	color = "red",
 	icon = 19890,
 	last_effect = ""
 }

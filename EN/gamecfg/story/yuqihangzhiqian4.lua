@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"The Bon Before the Voyage\n\n<size=45>4 Treat Yourself</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
-			say = "Yet again, I'm at the door to the Cruise Planning Committee.",
 			bgm = "story-richang-11",
+			say = "Yet again, I'm at the door to the Cruise Planning Committee.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "I press my ear up against the door. It's silent on the other side.",
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "I peek in through the crack in the door and see a smorgasbord of snacks on the table.",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "As for Miss Receptionist, she's lying face-down, having a nap.",
@@ -107,29 +107,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Phone",
+			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "RING RING RING!",
 			soundeffect = "event:/ui/bell",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "RING RING RING!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -140,10 +140,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Zzzzz...",
 			painting = {
 				alpha = 0.3,
@@ -155,26 +155,26 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Phone",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "RING RING RING!",
 			soundeffect = "event:/ui/bell",
+			say = "RING RING RING!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			actorName = "Phone",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "RING RING RING!",
 			soundeffect = "event:/ui/bell",
+			say = "RING RING RING!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -184,10 +184,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*yaaawn*... Oh, crap! I succumbed to food coma after eating all those snacks!",
 			painting = {
 				alpha = 0.3,
@@ -202,10 +202,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Um, hi! This is Long Island from General Affairs! How can I help you?",
 			painting = {
 				alpha = 0.3,
@@ -220,10 +220,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Come again? Oh, the Supplies Committee... Yeah, they gave me an answer yesterday.",
 			painting = {
 				alpha = 0.3,
@@ -238,10 +238,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "They said, uh, there's tons of cargo space, so you can bring all the raw ingredients you want.",
 			painting = {
 				alpha = 0.3,
@@ -256,10 +256,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You heard me. Bring as much as you want!",
 			painting = {
 				alpha = 0.3,
@@ -274,10 +274,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yup, all of them! Sardegna, the Eagle Union, the Orthodoxy, the Empery, et cetera et cetera.",
 			painting = {
 				alpha = 0.3,
@@ -292,10 +292,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hm? What about the Royal Navy?",
 			painting = {
 				alpha = 0.3,
@@ -310,10 +310,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Uhh, forget about their food and just bring their desserts!",
 			painting = {
 				alpha = 0.3,
@@ -328,10 +328,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is, um, what the Central Committee said. Yes.",
 			painting = {
 				alpha = 0.3,
@@ -346,10 +346,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let me reiterate – bring anything you want and as much of it as you want. There's ample room!",
 			painting = {
 				alpha = 0.3,
@@ -364,10 +364,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I hope that answers your question. Please call again if you have any more. Bye!",
 			painting = {
 				alpha = 0.3,
@@ -379,13 +379,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Phone",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "RING RING RING!",
 			soundeffect = "event:/ui/bell",
+			say = "RING RING RING!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -395,10 +395,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Um, hi! This is Long Island from General Affairs! How can I help you?",
 			painting = {
 				alpha = 0.3,
@@ -410,12 +410,12 @@ return {
 			}
 		},
 		{
-			actor = 106014,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 106014,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...You'd like to know about security measures for the Commander's cabin?",
 			painting = {
 				alpha = 0.3,
@@ -430,10 +430,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I mean, do we really need any?",
 			painting = {
 				alpha = 0.3,
@@ -445,12 +445,12 @@ return {
 			}
 		},
 		{
-			actor = 106014,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 106014,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Because, you know, it'll just be us shipgirls and the Commander aboard the ship.",
 			painting = {
 				alpha = 0.3,
@@ -462,12 +462,12 @@ return {
 			}
 		},
 		{
-			actor = 106014,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 106014,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...What do you mean, \"that's exactly why we need it\"?",
 			painting = {
 				alpha = 0.3,
@@ -482,10 +482,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh. That's why. In that case, I think– Sorry, I mean the Central Committee thinks you're right!",
 			painting = {
 				alpha = 0.3,
@@ -500,10 +500,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Please install all the strongest security measures in the Commander's cabin!",
 			painting = {
 				alpha = 0.3,
@@ -518,10 +518,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Of course! You need a blast door if you want the strongest security possible!",
 			painting = {
 				alpha = 0.3,
@@ -536,10 +536,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Well, yeah, a guard room is indispensable, too!",
 			painting = {
 				alpha = 0.3,
@@ -554,10 +554,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Absolutely! If Fort Knox has a separate ammo storage, I don't see why we shouldn't!",
 			painting = {
 				alpha = 0.3,
@@ -572,10 +572,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Look, long story short, you can never be too sure when it comes to ensuring the Commander's safety!",
 			painting = {
 				alpha = 0.3,
@@ -590,10 +590,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I hope that answers your question. Please call again if you have any more. Bye!",
 			painting = {
 				alpha = 0.3,
@@ -605,8 +605,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Phone",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -620,10 +620,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Geesh, there's a lot of people calling today. Nothing I can't handle, though!",
 			painting = {
 				alpha = 0.3,
@@ -638,10 +638,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Answering those calls really woke me up. Now it's time for snacks!",
 			painting = {
 				alpha = 0.3,
@@ -653,28 +653,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I take it back. She is screwing it up spectacularly.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -706,8 +706,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Even if the project is proceeding without a hitch, I can't help but feel like this is going wrong.",
@@ -717,8 +717,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "But, yet again, I can't bring this up with the Central Committee because I promised to let them do their work.",
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "There isn't much I can do, but at least I can...",
@@ -779,8 +779,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -791,28 +791,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			optionFlag = 1,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sometime later...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -923,8 +923,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -948,8 +948,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -960,28 +960,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			optionFlag = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sometime later...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1118,28 +1118,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			optionFlag = 3,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Sometime later...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_605",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "story-richang-quiet",
+			hideRecordIco = true,
 			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "As I push open the door to the rooftop, a sea breeze caresses my cheeks. Bedsheets billow like sails in the wind.",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,14 +31,14 @@ return {
 			}
 		},
 		{
-			actor = 807023,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "Painlevé's silhouette is visible through them.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -71,28 +71,28 @@ return {
 			}
 		},
 		{
-			actor = 807023,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "Another gust blows across the rooftop, causing the sheet she's trying to secure to fly my way.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 807023,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "She reaches out to catch it, but she loses her balance. Worse, the wind causes her skirt to flutter upward.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -112,14 +112,14 @@ return {
 			}
 		},
 		{
-			actor = 807023,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "As I pluck the sheet out of the air, I rush forward and support her with my free hand.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -156,10 +156,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 807023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Need some help?",
 			typewriter = {
 				speed = 0.05,
@@ -258,10 +258,10 @@ return {
 			bgName = "star_level_bg_605",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 807023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "There's a lucky order for everything, huh?",
 			typewriter = {
 				speed = 0.05,
@@ -297,11 +297,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			withoutActorName = true,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
-			withoutActorName = true,
+			dir = 1,
 			hideRecordIco = true,
 			actor = 807023,
 			nameColor = "#A9F548FF",
@@ -325,14 +325,14 @@ return {
 			}
 		},
 		{
-			actor = 807023,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "I lose my own footing this time, and both of us fall to the floor.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -358,10 +358,10 @@ return {
 			bgName = "star_level_bg_605",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 807023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I'm fine, don't worry... It's not every day that you get tangled up in a bedsheet, huh?",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			bgName = "star_level_bg_605",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 807023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Did you divine that?",
 			typewriter = {
 				speed = 0.05,
@@ -490,10 +490,10 @@ return {
 			bgName = "star_level_bg_605",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 807023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Not necessary. I trust your judgment.",
 			typewriter = {
 				speed = 0.05,

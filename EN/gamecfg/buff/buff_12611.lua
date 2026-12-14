@@ -7,9 +7,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				do_when_hit = "intercept",
 				effect = "shield05",
 				count = 1,
+				do_when_hit = "intercept",
 				bulletType = 3,
 				cld_list = {
 					{
@@ -40,9 +40,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				do_when_hit = "intercept",
 				effect = "shield05",
 				count = 1,
+				do_when_hit = "intercept",
 				bulletType = 3,
 				cld_list = {
 					{
@@ -76,9 +76,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 1,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -109,9 +109,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 1,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -146,9 +146,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 1,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -179,9 +179,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 1,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -216,9 +216,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 1,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -249,9 +249,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 1,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -286,9 +286,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 1,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -319,9 +319,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 1,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -356,9 +356,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 1,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -389,9 +389,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 1,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -426,9 +426,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 1,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -459,9 +459,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 1,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -496,9 +496,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 2,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -529,9 +529,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 2,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -566,9 +566,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 2,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -599,9 +599,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 2,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -636,9 +636,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 2,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -669,9 +669,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 2,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -706,9 +706,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 2,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -739,9 +739,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield05",
 					count = 2,
+					do_when_hit = "intercept",
 					bulletType = 3,
 					cld_list = {
 						{
@@ -770,12 +770,12 @@ return {
 	desc_get = "鱼雷防御盾",
 	name = "鱼雷防御盾",
 	init_effect = "",
+	id = 12611,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "鱼雷防御盾",
 	stack = 1,
-	id = 12611,
+	color = "red",
 	icon = 12610,
 	last_effect = ""
 }

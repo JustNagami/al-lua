@@ -1,8 +1,8 @@
 return {
 	hideRecord = true,
 	mode = 2,
-	id = "DORM3DGIFTFEEDBACK3",
 	alpha = 0,
+	id = "DORM3DGIFTFEEDBACK3",
 	hideSkip = true,
 	hideAuto = true,
 	placeholder = {

@@ -6,23 +6,23 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201190,
 				time = 3,
-				target = "TargetSelf",
-				skill_id = 201190
+				target = "TargetSelf"
 			}
 		}
 	},
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "2024鲁梅活动 航母自回血",
 	time = 0,
-	color = "yellow",
+	name = "2024鲁梅活动 航母自回血",
+	init_effect = "",
+	id = 201190,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201190,
+	color = "yellow",
 	icon = 201190,
 	last_effect = "health"
 }

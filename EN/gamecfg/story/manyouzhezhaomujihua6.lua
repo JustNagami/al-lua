@@ -10,10 +10,10 @@ return {
 			portrait = 302291,
 			side = 2,
 			bgName = "star_level_bg_154",
-			nameColor = "#A9F548FF",
 			dir = 1,
-			bgm = "story-nonightcity",
 			actorName = "Nayoro",
+			bgm = "story-nonightcity",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Commander, we're about to enter the airspace above the central skyscraper area.",
 			typewriter = {
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,10 +47,10 @@ return {
 			portrait = 302291,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
+			actorName = "Nayoro",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Nayoro",
+			hidePaintObj = true,
 			say = "Relax. I \"borrowed\" this helicopter. Nobody will know we're taking it for a short spin.",
 			typewriter = {
 				speed = 0.05,
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "Below the window stretches the neon sea of Thorn City.",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "I cast my gaze at a distant high-rise building. According to our intel, the phantom thief Choukai will appear there tonight.",
@@ -83,10 +83,10 @@ return {
 			portrait = 307171,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
+			actorName = "Unryuu",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Unryuu",
+			hidePaintObj = true,
 			say = "Oh! Look – there's someone on top of that building.",
 			typewriter = {
 				speed = 0.05,
@@ -107,29 +107,29 @@ return {
 			}
 		},
 		{
-			actor = 303131,
 			side = 2,
-			nameColor = "#A9F548FF",
-			say = "We fly closer to the skyscraper and see a figure calmly standing at the top, arms folded and her silver hair fluttering in the night breeze.",
 			withoutActorName = true,
 			blackBg = true,
 			hideRecordIco = true,
+			actor = 303131,
+			nameColor = "#A9F548FF",
+			say = "We fly closer to the skyscraper and see a figure calmly standing at the top, arms folded and her silver hair fluttering in the night breeze.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -154,8 +154,8 @@ return {
 			bgName = "star_level_bg_154",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Maya... That name wasn't on L'Indomptable's list.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -166,10 +166,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 303131,
 			nameColor = "#A9F548FF",
 			say = "Were you drawn here by the mission?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -192,11 +192,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_154",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 303131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "That would be a real sight, but it's not happening tonight.",
 			typewriter = {
 				speed = 0.05,
@@ -246,8 +246,8 @@ return {
 			bgName = "star_level_bg_154",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Light glimmers off of her blade. The helicopter suffers a calculated strike and rocks hard in the air.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -257,11 +257,11 @@ return {
 			portrait = 307171,
 			side = 2,
 			bgName = "star_level_bg_154",
-			actorName = "Unryuu",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			hideRecordIco = true,
 			actor = 303131,
-			nameColor = "#A9F548FF",
+			actorName = "Unryuu",
 			say = "Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -285,11 +285,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_154",
-			actor = 303131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 303131,
 			nameColor = "#A9F548FF",
 			say = "The moment she tries to catch me, I dodge to the side and grab her wrist, exploiting her momentum to pull her backward.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -299,25 +299,25 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Thrown off balance, she faceplants into my chest. Using my free hand, I lock her in a hold.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -328,10 +328,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Son of a– Let go! Wh-what the hell are you doing?!",
 			typewriter = {
 				speed = 0.05,
@@ -342,10 +342,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "You got yourself into this by boarding our helicopter.",
 			typewriter = {
 				speed = 0.05,
@@ -356,10 +356,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Urgh... Let GO, dammit! My blade – my pride and honor – won't stand for this!",
 			typewriter = {
 				speed = 0.05,
@@ -370,10 +370,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "Hold still. You could fall.",
 			typewriter = {
 				speed = 0.05,
@@ -396,10 +396,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "Listen. That mission you accepted wasn't authentic. Someone's been tampering with the system.",
 			typewriter = {
 				speed = 0.05,
@@ -433,8 +433,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "She firmly grasps the grip of her sword.",
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			important = true,
@@ -472,18 +472,18 @@ return {
 					flag = 1,
 					content = "(Recruit Maya.)",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 2,
 						flagValue = 1,
-						flagIndex = 2
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "(Leave her.)",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 2,
 						flagValue = 0,
-						flagIndex = 2
+						flagID = 1
 					}
 				}
 			}
@@ -492,10 +492,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I've got a plan, and I'm recruiting Vagabonds across the city. Wanna join me, Maya?",
 			typewriter = {
 				speed = 0.05,
@@ -521,10 +521,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We're standing in the eye of the storm. Things are about to get dangerous. You shouldn't come along.",
 			typewriter = {
 				speed = 0.05,

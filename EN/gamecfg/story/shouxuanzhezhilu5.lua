@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Path of the Chosen\n\n<size=45>5 Intro to the Eternal Night</size>",
@@ -14,8 +14,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "Sardegna Ecclesia - Rome",
@@ -31,28 +31,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_506",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It was afternoon, and soft sunlight shone upon a quiet garden where a meeting was taking place.",
-			bgm = "story-theme-sardinia",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -60,11 +60,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "Republic of Venice",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "According to my intel, the Cardinals will announce the final result later today.",
@@ -131,11 +131,11 @@ return {
 			}
 		},
 		{
-			actor = 9703060,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "Republic of Venice",
 			dir = 1,
+			actor = 9703060,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Secularism and religion, royal and divine power, humans and shipgirls... There are too many things to balance and calculate.",
@@ -215,11 +215,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "Republic of Venice",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "It would be fine if it were just a belief, but that God is more than just a symbol of faith.",
@@ -244,11 +244,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "Republic of Venice",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "That knowledge has forbidden me from sleeping soundly even a single night since then...",
@@ -329,11 +329,11 @@ return {
 			}
 		},
 		{
-			actor = 9703060,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "Republic of Venice",
 			dir = 1,
+			actor = 9703060,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "But now, it has come to this. I am a knight of the Sardegnia League, and my loyalty is sworn solely to the League.",

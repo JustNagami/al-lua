@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2025拉斐尔活动 EX 转阶段",
 	time = 3,
+	name = "2025拉斐尔活动 EX 转阶段",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -46,8 +46,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.8
+				number = -0.8,
+				attr = "injureRatio"
 			}
 		}
 	}

@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DTOUCH12027",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH12027",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 30707,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_Taiho_ik_gfit3_tone7/drom3d_Taiho_ik_gfit3_tone7",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "My heart is practically pounding... If you don't believe me, then feel it for yourself~",
-			voice = "event:/dorm/drom3d_Taiho_ik_gfit3_tone7/drom3d_Taiho_ik_gfit3_tone7",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

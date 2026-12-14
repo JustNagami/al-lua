@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "进水",
 	time = 18.1,
+	name = "进水",
+	init_effect = "",
 	picture = "",
 	desc = "U31进水水雷",
 	stack = 1,
@@ -31,11 +31,11 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0.4,
 				attr = "torpedoPower",
-				number = 5,
 				time = 3,
 				dotType = 2,
-				k = 0.4
+				number = 5
 			}
 		},
 		{

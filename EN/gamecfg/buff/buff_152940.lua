@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 152941,
-				time = 4,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				time = 4
 			}
 		},
 		{
@@ -17,9 +17,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 152940,
 				target = "TargetSelf",
-				time = 4,
-				skill_id = 152940
+				time = 4
 			}
 		},
 		{
@@ -29,8 +29,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 152943,
-				time = 16,
 				target = "TargetSelf",
+				time = 16,
 				quota = 1
 			}
 		}
@@ -48,12 +48,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152940,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152940,
+	color = "red",
 	icon = 152940,
 	last_effect = ""
 }

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
-			say = "It's now day two of my investigation into this nightclub.",
 			bgm = "story-ghostnight-fascinsting",
+			say = "It's now day two of my investigation into this nightclub.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			say = "According to my leads, the bartender here serves a special kind of cocktail. Anyone who drinks it supposedly becomes a rabid fan of hers.",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			say = "However you cut it, there has to be some foul play going on here.",
 			typewriter = {
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			say = "My investigation yesterday yielded nothing, so tonight, I'm going to be infiltrating under the guise of a lost customer.",
 			typewriter = {
@@ -76,12 +76,12 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 399022,
 			actorName = "???",
 			say = "Hmph. Found you, you sneaky little rat.",
 			typewriter = {
@@ -94,10 +94,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Whuh?!",
 			typewriter = {
 				speed = 0.05,
@@ -105,12 +105,12 @@ return {
 			}
 		},
 		{
-			hideRecordIco = true,
+			soundeffect = "event:/ui/tiji",
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			withoutActorName = true,
-			soundeffect = "event:/ui/tiji",
+			hideRecordIco = true,
 			actor = 399022,
 			nameColor = "#A9F548FF",
 			say = "BANG!",
@@ -120,25 +120,25 @@ return {
 			}
 		},
 		{
-			nextBgName = "star_level_bg_115",
 			mode = 8,
 			bgName = "star_level_bg_115",
+			nextBgName = "star_level_bg_115",
 			blurTimeFactor = {
 				0.7,
 				1
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -146,14 +146,14 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399022,
 			nameColor = "#A9F548FF",
 			say = "As I slowly shake off this dizziness, my eyes open to a strangely familiar ceiling.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -164,10 +164,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "A... detached room in the nightclub?",
 			typewriter = {
 				speed = 0.05,
@@ -175,12 +175,12 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 399022,
 			actorName = "???",
 			say = "You awake?",
 			typewriter = {
@@ -189,28 +189,28 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399022,
 			nameColor = "#A9F548FF",
 			say = "A beautiful lady sitting in a gorgeous chair addresses me in a deep voice.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 399022,
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399022,
 			nameColor = "#A9F548FF",
 			say = "There is a crystal glass in her hand. She gently runs her slender fingers around it while tapping the chair's leather surface with her tail.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -222,9 +222,9 @@ return {
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			actorName = "???",
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			actor = 399022,
+			actorName = "???",
 			say = "You're the one who went sniffing around the club last night, aren't you?",
 			typewriter = {
 				speed = 0.05,
@@ -232,12 +232,12 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 399022,
 			actorName = "???",
 			say = "You caught me off guard, and you got away once. Here you are again, except you've gotten further this time.",
 			typewriter = {
@@ -246,12 +246,12 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 399022,
 			actorName = "???",
 			say = "Curiosity killed the cat, Investigator. You should know better.",
 			typewriter = {
@@ -265,9 +265,9 @@ return {
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			actorName = "???",
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			actor = 399022,
+			actorName = "???",
 			say = "That said, I respect your bravery.",
 			typewriter = {
 				speed = 0.05,
@@ -305,10 +305,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "(I'm not only in the dark on the situation, but also her captive now... I'll just have to improvise.)",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I'm not working for anybody. I'm doing this investigation of my own volition.",
 			typewriter = {
 				speed = 0.05,
@@ -480,9 +480,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_115",
 			actor = 399022,
 			nameColor = "#A9F548FF",
 			say = "Wow, you've had a lot. You can really hold your liquor compared to the average person.",
@@ -491,17 +491,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

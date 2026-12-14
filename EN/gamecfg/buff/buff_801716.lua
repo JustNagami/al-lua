@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.08
+				number = 0.08,
+				attr = "damageRatioBullet"
 			}
 		}
 	},
@@ -22,14 +22,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 801716,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801716,
+	color = "yellow",
 	icon = 801710,
 	last_effect = ""
 }

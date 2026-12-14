@@ -25,8 +25,8 @@ pg.base.class_upgrade_template = {}
 ;(function()
 	pg.base.class_upgrade_template[1] = {
 		store = 100000,
-		time = 900,
 		proficency_cost_per_min = 55,
+		time = 900,
 		user_level = 55,
 		proficency_to_exp_rant = 100,
 		item_id = 16501,
@@ -40,8 +40,8 @@ pg.base.class_upgrade_template = {}
 	}
 	pg.base.class_upgrade_template[2] = {
 		store = 110000,
-		time = 3600,
 		proficency_cost_per_min = 60,
+		time = 3600,
 		user_level = 60,
 		proficency_to_exp_rant = 100,
 		item_id = 16501,
@@ -55,8 +55,8 @@ pg.base.class_upgrade_template = {}
 	}
 	pg.base.class_upgrade_template[3] = {
 		store = 120000,
-		time = 7200,
 		proficency_cost_per_min = 65,
+		time = 7200,
 		user_level = 65,
 		proficency_to_exp_rant = 100,
 		item_id = 16501,
@@ -70,8 +70,8 @@ pg.base.class_upgrade_template = {}
 	}
 	pg.base.class_upgrade_template[4] = {
 		store = 130000,
-		time = 14400,
 		proficency_cost_per_min = 70,
+		time = 14400,
 		user_level = 70,
 		proficency_to_exp_rant = 100,
 		item_id = 16501,
@@ -85,8 +85,8 @@ pg.base.class_upgrade_template = {}
 	}
 	pg.base.class_upgrade_template[5] = {
 		store = 140000,
-		time = 28800,
 		proficency_cost_per_min = 75,
+		time = 28800,
 		user_level = 75,
 		proficency_to_exp_rant = 100,
 		item_id = 16501,
@@ -100,8 +100,8 @@ pg.base.class_upgrade_template = {}
 	}
 	pg.base.class_upgrade_template[6] = {
 		store = 150000,
-		time = 43200,
 		proficency_cost_per_min = 80,
+		time = 43200,
 		user_level = 80,
 		proficency_to_exp_rant = 100,
 		item_id = 16501,
@@ -115,8 +115,8 @@ pg.base.class_upgrade_template = {}
 	}
 	pg.base.class_upgrade_template[7] = {
 		store = 160000,
-		time = 64800,
 		proficency_cost_per_min = 85,
+		time = 64800,
 		user_level = 85,
 		proficency_to_exp_rant = 100,
 		item_id = 16501,
@@ -130,8 +130,8 @@ pg.base.class_upgrade_template = {}
 	}
 	pg.base.class_upgrade_template[8] = {
 		store = 170000,
-		time = 86400,
 		proficency_cost_per_min = 90,
+		time = 86400,
 		user_level = 90,
 		proficency_to_exp_rant = 100,
 		item_id = 16501,
@@ -145,8 +145,8 @@ pg.base.class_upgrade_template = {}
 	}
 	pg.base.class_upgrade_template[9] = {
 		store = 180000,
-		time = 172800,
 		proficency_cost_per_min = 95,
+		time = 172800,
 		user_level = 95,
 		proficency_to_exp_rant = 100,
 		item_id = 16501,
@@ -160,8 +160,8 @@ pg.base.class_upgrade_template = {}
 	}
 	pg.base.class_upgrade_template[10] = {
 		store = 200000,
-		time = 7200,
 		proficency_cost_per_min = 100,
+		time = 7200,
 		user_level = 100,
 		proficency_to_exp_rant = 100,
 		item_id = 16501,
@@ -175,8 +175,8 @@ pg.base.class_upgrade_template = {}
 	}
 	pg.base.class_upgrade_template[11] = {
 		store = 210000,
-		time = 7200,
 		proficency_cost_per_min = 105,
+		time = 7200,
 		user_level = 105,
 		proficency_to_exp_rant = 100,
 		item_id = 16501,
@@ -190,8 +190,8 @@ pg.base.class_upgrade_template = {}
 	}
 	pg.base.class_upgrade_template[12] = {
 		store = 220000,
-		time = 7200,
 		proficency_cost_per_min = 110,
+		time = 7200,
 		user_level = 110,
 		proficency_to_exp_rant = 100,
 		item_id = 16501,
@@ -205,8 +205,8 @@ pg.base.class_upgrade_template = {}
 	}
 	pg.base.class_upgrade_template[13] = {
 		store = 230000,
-		time = 7200,
 		proficency_cost_per_min = 115,
+		time = 7200,
 		user_level = 115,
 		proficency_to_exp_rant = 100,
 		item_id = 16501,
@@ -220,8 +220,8 @@ pg.base.class_upgrade_template = {}
 	}
 	pg.base.class_upgrade_template[14] = {
 		store = 240000,
-		time = 7200,
 		proficency_cost_per_min = 120,
+		time = 7200,
 		user_level = 120,
 		proficency_to_exp_rant = 100,
 		item_id = 16501,
@@ -235,8 +235,8 @@ pg.base.class_upgrade_template = {}
 	}
 	pg.base.class_upgrade_template[15] = {
 		store = 250000,
-		time = 0,
 		proficency_cost_per_min = 125,
+		time = 0,
 		user_level = 125,
 		proficency_to_exp_rant = 100,
 		item_id = 16501,

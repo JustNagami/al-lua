@@ -1,11 +1,11 @@
 return {
 	{
-		characterId = 10517,
-		say = "Hoooney! I was just about to go see you~!"
+		say = "Hoooney! I was just about to go see you~!",
+		characterId = 10517
 	},
 	{
-		characterId = 10517,
-		say = "Wanna go on a date with the indomitable Black Dragon?"
+		say = "Wanna go on a date with the indomitable Black Dragon?",
+		characterId = 10517
 	},
 	{
 		emoji = 2,

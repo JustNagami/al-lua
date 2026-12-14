@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,19 +23,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg12",
-			say = "A lone girl floated through a sea of endless darkness.",
 			bgm = "story-weimu-link",
+			say = "A lone girl floated through a sea of endless darkness.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Observer Zero",
+			side = 2,
 			bgName = "bg_tianqiong_cg12",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Observer Zero",
+			side = 2,
 			bgName = "bg_tianqiong_cg12",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -67,8 +67,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg12",
 			say = "Days pass, years go by.",
 			typewriter = {
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg12",
 			say = "Yet in this place, time seemed to be frozen.",
 			typewriter = {
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Observer Zero",
+			side = 2,
 			bgName = "bg_tianqiong_cg12",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Observer Zero",
+			side = 2,
 			bgName = "bg_tianqiong_cg12",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg13",
 			say = "On this day, there was a change in this unchanging place.",
 			typewriter = {
@@ -133,17 +133,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg13",
 			say = "Somebody came to visit.",
 			typewriter = {
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Observer Zero",
+			side = 2,
 			bgName = "bg_tianqiong_cg13",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -199,8 +199,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Observer Zero",
+			side = 2,
 			bgName = "bg_tianqiong_cg13",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Observer Zero",
+			side = 2,
 			bgName = "bg_tianqiong_cg13",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -262,8 +262,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Observer Zero",
+			side = 2,
 			bgName = "bg_tianqiong_cg13",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -289,9 +289,9 @@ return {
 		{
 			portrait = 900356,
 			side = 2,
+			dir = 1,
 			bgName = "bg_tianqiong_cg14",
 			actorName = "Arbiter: The Tower XVI",
-			dir = 1,
 			nameColor = "#FF9B93",
 			say = "Farewell, Zero.",
 			typewriter = {
@@ -299,17 +299,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -332,9 +332,9 @@ return {
 		{
 			portrait = 900356,
 			side = 2,
+			dir = 1,
 			bgName = "bg_tianqiong_cg15",
 			actorName = "Arbiter: The Tower XVI",
-			dir = 1,
 			nameColor = "#FF9B93",
 			say = "......",
 			typewriter = {
@@ -342,17 +342,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -360,28 +360,28 @@ return {
 			}
 		},
 		{
-			actor = 900356,
-			side = 2,
 			bgName = "bg_tianqiong_cg16",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
+			actor = 900356,
+			nameColor = "#A9F548FF",
 			say = "...Deletion complete.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -463,9 +463,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			bgName = "bg_tianqiong_cg16",
 			actor = 900356,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "Done. All system permissions have been seized.",
 			typewriter = {
@@ -473,17 +473,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

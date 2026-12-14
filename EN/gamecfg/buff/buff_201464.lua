@@ -1,12 +1,12 @@
 return {
-	time = 1,
-	name = "2025优米雅联动 锁链攻击减速",
 	init_effect = "",
+	name = "2025优米雅联动 锁链攻击减速",
+	time = 1,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201464,
-	picture = "",
 	last_effect = "heiyan_suolian",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffFixVelocity",

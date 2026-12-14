@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026信标BOSS 可怖meta 咏唱成功后自身永久增伤",
 	init_effect = "",
+	name = "2026信标BOSS 可怖meta 咏唱成功后自身永久增伤",
+	time = 0,
 	stack = 99,
 	id = 201969,
 	picture = "",
@@ -15,8 +15,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.05
+				number = 0.05,
+				attr = "damageRatioBullet"
 			}
 		}
 	}

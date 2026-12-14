@@ -6,9 +6,9 @@ return {
 			style = {
 				text = "先和天狼星互动一下吧！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = -269,
+				dir = 1,
 				posX = 641,
 				uiset = {}
 			},
@@ -45,22 +45,22 @@ return {
 			style = {
 				text = "和她说说话吧！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = -217,
+				dir = 1,
 				posX = -137,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/Role/Talk",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/Role/Talk"
 			}
 		},
 		{
 			alpha = 0.4,
 			ui = {
-				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/btn_back",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/btn_back"
 			}
 		},
 		{
@@ -86,9 +86,9 @@ return {
 		{
 			alpha = 0.4,
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/LevelUpWindow/bg/Image",
+				pathIndex = -1,
 				eventPath = "OverlayCamera/Overlay/UIMain/LevelUpWindow/bg",
-				pathIndex = -1
+				path = "OverlayCamera/Overlay/UIMain/LevelUpWindow/bg/Image"
 			}
 		},
 		{
@@ -96,16 +96,16 @@ return {
 			style = {
 				text = "领取到了新的礼物呢，去看看吧",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = -230,
+				dir = 1,
 				posX = -425,
 				uiset = {}
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/Dorm3dAwardInfoUI(Clone)/bg/dot",
+				pathIndex = -1,
 				eventPath = "OverlayCamera/Overlay/UIMain/Dorm3dAwardInfoUI(Clone)/bg",
-				pathIndex = -1
+				path = "OverlayCamera/Overlay/UIMain/Dorm3dAwardInfoUI(Clone)/bg/dot"
 			}
 		}
 	}

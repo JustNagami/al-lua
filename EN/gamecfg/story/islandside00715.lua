@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE00715",
 	mode = 10,
+	id = "ISLANDSIDE00715",
 	map = {
 		{
 			101500,
@@ -19,8 +19,8 @@ return {
 	},
 	scripts = {
 		{
-			characterId = 0,
 			say = "This is for you. Try it.",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -45,17 +45,17 @@ return {
 			}
 		},
 		{
+			say = "Yeah. I wouldn't have known about this delicious drink if it weren't for you.",
 			animation = "nod",
 			characterId = 0,
-			say = "Yeah. I wouldn't have known about this delicious drink if it weren't for you.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "Just thought I'd share the final result with you.",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -71,17 +71,17 @@ return {
 			}
 		},
 		{
+			say = "So, uh... How do I give it to you?",
 			animation = "talk",
 			characterId = 0,
-			say = "So, uh... How do I give it to you?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "Do I just leave it on top of the stone, or...?",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			withoutIcon = true,
 			withoutName = true,
+			withoutIcon = true,
 			say = "I hear a stressed voice from behind me.",
 			typewriter = {
 				speed = 0.05,
@@ -106,16 +106,16 @@ return {
 			}
 		},
 		{
-			characterId = 0,
 			say = "Canteen?",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			withoutIcon = true,
 			withoutName = true,
+			withoutIcon = true,
 			say = "After a short while, she appears from behind a tree.",
 			typewriter = {
 				speed = 0.05,
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			characterId = 0,
 			say = "Well, there aren't exactly many people who know about Bremen's secret recipes.",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

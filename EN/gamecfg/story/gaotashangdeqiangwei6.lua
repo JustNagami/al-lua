@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_538",
+			bgm = "theme-lion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Many of the parts from the Mesektet's experimental phase were a product of compromise, and not all of them could be said to be cutting-edge technology.",
-			bgm = "theme-lion",
 			location = {
 				"In the air - Aboard the Mesektet",
 				3
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "Either their cruising speed was low or the sea was just too big, but either way, it took a long while for the Mesektet to leave the Rising Tide's effective range.",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "All the while, the sky above them remained a hazy grey, day and night.",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "Lion had grown sick of waiting, and ordered an ascent to high altitude. That's when they finally sighted the edge of land.",
@@ -70,30 +70,30 @@ return {
 			}
 		},
 		{
-			actor = 201390,
-			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Fwee-fwee! Land! I see land!",
 			soundeffect = "event:/ui/koushao",
+			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Fwee-fwee! Land! I see land!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -130,10 +130,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If so, the landmass beyond that should be... the Royal Islands.",
 			typewriter = {
 				speed = 0.05,
@@ -144,10 +144,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We have returned home, Miss Governor.",
 			typewriter = {
 				speed = 0.05,
@@ -158,10 +158,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Using the word \"home\" to describe this place feels wrong.",
 			typewriter = {
 				speed = 0.05,
@@ -172,10 +172,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, wait a moment. We're flying toward the Isle of Wight, yes?",
 			typewriter = {
 				speed = 0.05,
@@ -199,10 +199,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Where is Europa? Or the Britannian Peninsula? Where has the Iris Orthodoxy gone?",
 			typewriter = {
 				speed = 0.05,
@@ -213,10 +213,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Good questions. It doesn't seem like we cannot observe them due to some fault on our end.",
 			typewriter = {
 				speed = 0.05,
@@ -227,10 +227,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes. Unless the geography of this world's Royal Islands is completely inverse to ours, that shouldn't be possible.",
 			typewriter = {
 				speed = 0.05,
@@ -241,10 +241,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The notion that the entire continent of Europa has disappeared is, frankly, too far-fetched.",
 			typewriter = {
 				speed = 0.05,
@@ -255,10 +255,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We must not jump to conclusions. Let us make landfall before anything else.",
 			typewriter = {
 				speed = 0.05,
@@ -269,10 +269,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We do know that the distress signal came from a Royal Navy source. We'll find answers if we ask around.",
 			typewriter = {
 				speed = 0.05,
@@ -280,13 +280,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			actorName = "Siren",
-			say = "BWEEEEE!",
 			bgm = "theme-brokenworld-sad",
+			actorName = "Siren",
+			hidePaintObj = true,
+			say = "BWEEEEE!",
 			location = {
 				"Royal Islands - Isle of Wight",
 				3
@@ -296,17 +296,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "As the Mesektet descended, the ship's sirens began to blare, warning that the land on the island was emitting serious levels of radiation.",
@@ -325,8 +325,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "Fortunately, the onboard barrier generator was able to protect against it.",
@@ -336,8 +336,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "The Mesektet landed, and then established a safe zone on the isle's surface using its golden barrier.",
@@ -350,10 +350,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Cleopatra, Trinidad, stay and watch the ship.",
 			typewriter = {
 				speed = 0.05,
@@ -364,10 +364,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Gallant, Trafalgar, you'll disembark with me. The barrier has a limited range, so don't go too far from the ship.",
 			typewriter = {
 				speed = 0.05,
@@ -375,27 +375,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_538",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_538",
 			say = "The island was uninhabited and desolate, with ruins as far as the eye could see. The word \"wasteland\" summed it up perfectly.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "Although they identified this place as the Isle of Wight, it looked nothing like how they remembered it.",
@@ -417,10 +417,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What a horrific sight. One can presume there are no survivors.",
 			typewriter = {
 				speed = 0.05,
@@ -431,10 +431,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Although the wreckages have long since crumbled away, there is still no sign of nature. No plants, not even a single insect.",
 			typewriter = {
 				speed = 0.05,
@@ -445,10 +445,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's the same as the wreck we saw in the sea.",
 			typewriter = {
 				speed = 0.05,
@@ -459,10 +459,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Do you think it's linked to the radiation? We detected none on the wreckage.",
 			typewriter = {
 				speed = 0.05,
@@ -496,14 +496,14 @@ return {
 			}
 		},
 		{
-			actor = 201390,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Fwee-fwee!",
 			soundeffect = "event:/ui/koushao",
+			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Fwee-fwee!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -523,8 +523,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "The others looked where Gallant was pointing. There was a small hill there – or rather, a massive thing that assumed the shape of a hill.",
@@ -537,10 +537,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My god! Is this the thing that the piece we retrieved came from?!",
 			typewriter = {
 				speed = 0.05,
@@ -551,10 +551,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Incredible. It's less like a carcass and more like... a mountain of white rock that resembles some giant creature mixed with metal shards.",
 			typewriter = {
 				speed = 0.05,
@@ -565,10 +565,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Is it an artificial lifeform? Or is it a machine?",
 			typewriter = {
 				speed = 0.05,
@@ -591,28 +591,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
+			bgm = "theme-lion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The security pup worked like normal even outside the barrier. It arrived at its destination and deployed its cutting implement.",
-			bgm = "theme-lion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -620,8 +620,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg2",
 			hidePaintObj = true,
 			say = "Then, the earth began to quake, and to the group's amazement, the hill of mass started moving.",
@@ -631,8 +631,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg2",
 			hidePaintObj = true,
 			say = "Despite appearing to be made of marble, it extended several tentacles, much like a living creature.",
@@ -642,8 +642,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg2",
 			hidePaintObj = true,
 			say = "The metal shards that were initially brown and scattered then merged into one inside the white giant and began glowing with a blue light.",
@@ -656,10 +656,10 @@ return {
 			portrait = 201390,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
-			hidePaintObj = true,
+			actorName = "Gallant",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Gallant",
+			hidePaintObj = true,
 			say = "Is that thing... bringing itself back to life?",
 			typewriter = {
 				speed = 0.05,
@@ -672,8 +672,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Trafalgar",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -685,12 +685,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -736,8 +736,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg2",
 			hidePaintObj = true,
 			say = "Trafalgar fired a volley at a tentacle extending forward. Her shells pierced through it and shattered it in the middle.",
@@ -747,8 +747,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Trafalgar",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -760,8 +760,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg2",
 			hidePaintObj = true,
 			say = "The attack seemed to stir something in the alien creature. It swelled like a pufferfish, which made the earth's quaking even more violent.",
@@ -771,8 +771,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Trafalgar",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -784,8 +784,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg2",
 			hidePaintObj = true,
 			say = "Trafalgar fired her main cannons again.",
@@ -798,10 +798,10 @@ return {
 			portrait = 205160,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
-			hidePaintObj = true,
+			actorName = "Lion",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Lion",
+			hidePaintObj = true,
 			say = "No, wait... No matter how big this monster is, it can't possibly be causing this earthquake by itself!",
 			typewriter = {
 				speed = 0.05,
@@ -812,10 +812,10 @@ return {
 			portrait = 205160,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
-			hidePaintObj = true,
+			actorName = "Lion",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Lion",
+			hidePaintObj = true,
 			say = "Cleopatra! Report on our surroundings, now!",
 			typewriter = {
 				speed = 0.05,
@@ -826,10 +826,10 @@ return {
 			portrait = 202350,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
-			hidePaintObj = true,
+			actorName = "Cleopatra",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Cleopatra",
+			hidePaintObj = true,
 			say = "Miss Governor! There are hostiles all around us trying to revive themselves! Something's moving under the water, too!",
 			typewriter = {
 				speed = 0.05,
@@ -840,10 +840,10 @@ return {
 			portrait = 202350,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
-			hidePaintObj = true,
+			actorName = "Cleopatra",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Cleopatra",
+			hidePaintObj = true,
 			say = "Please retreat at once for your own safety!",
 			typewriter = {
 				speed = 0.05,
@@ -854,10 +854,10 @@ return {
 			portrait = 205160,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
-			hidePaintObj = true,
+			actorName = "Lion",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Lion",
+			hidePaintObj = true,
 			say = "I knew it.",
 			typewriter = {
 				speed = 0.05,
@@ -868,10 +868,10 @@ return {
 			portrait = 201380,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
-			hidePaintObj = true,
+			actorName = "Trafalgar",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Trafalgar",
+			hidePaintObj = true,
 			say = "A moment, please, Miss Governor. Our enemy isn't all that strong. It's worth engaging it at least once.",
 			typewriter = {
 				speed = 0.05,
@@ -882,10 +882,10 @@ return {
 			portrait = 201380,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
-			hidePaintObj = true,
+			actorName = "Trafalgar",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Trafalgar",
+			hidePaintObj = true,
 			say = "When an enemy appears on the horizon, it is the Royal Navy's duty to face it!",
 			typewriter = {
 				speed = 0.05,
@@ -896,10 +896,10 @@ return {
 			portrait = 205160,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
-			hidePaintObj = true,
+			actorName = "Lion",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Lion",
+			hidePaintObj = true,
 			say = "No! There are too many of them!",
 			typewriter = {
 				speed = 0.05,
@@ -915,10 +915,10 @@ return {
 			portrait = 205160,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
-			hidePaintObj = true,
+			actorName = "Lion",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Lion",
+			hidePaintObj = true,
 			say = "Have you in the Mediterranean fleet been getting influenced by the bloody Sardegnians?! Face reality!",
 			typewriter = {
 				speed = 0.05,
@@ -929,10 +929,10 @@ return {
 			portrait = 205160,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
-			hidePaintObj = true,
+			actorName = "Lion",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Lion",
+			hidePaintObj = true,
 			say = "Listen to my orders! Cleopatra, prepare for takeoff!",
 			typewriter = {
 				speed = 0.05,
@@ -943,10 +943,10 @@ return {
 			portrait = 205160,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg2",
-			hidePaintObj = true,
+			actorName = "Lion",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Lion",
+			hidePaintObj = true,
 			say = "Gallant, Trafalgar, come with me! We're retreating immediately!",
 			typewriter = {
 				speed = 0.05,

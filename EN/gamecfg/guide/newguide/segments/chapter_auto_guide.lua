@@ -7,9 +7,9 @@ return {
 			style = {
 				text = "With Operational Handover, you can have your allies automatically clear stages to gain Proficiency!",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -20,9 +20,9 @@ return {
 			style = {
 				text = "Use Handover Permits, obtainable from daily missions and other sources, to receive the same rewards you would get from a manual sortie!",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -33,9 +33,9 @@ return {
 			style = {
 				text = "Once you've cleared a stage on Auto-Repeat, it will be unlocked for Operational Handover!",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},

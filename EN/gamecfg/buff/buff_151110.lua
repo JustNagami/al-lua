@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 151111,
-				time = 12,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				time = 12
 			}
 		}
 	},
@@ -22,14 +22,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "疯狂科学家模式",
 	time = 0,
-	color = "yellow",
+	name = "疯狂科学家模式",
+	init_effect = "",
+	id = 151110,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151110,
+	color = "yellow",
 	icon = 151110,
 	last_effect = ""
 }

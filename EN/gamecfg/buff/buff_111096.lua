@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 111097,
-				minTargetNumber = 1,
 				target = "TargetSelf",
+				minTargetNumber = 1,
 				check_target = {
 					"TargetSelf",
 					"TargetPlayerVanguardFleet"
@@ -22,8 +22,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 111098,
-				minTargetNumber = 1,
 				target = "TargetSelf",
+				minTargetNumber = 1,
 				check_target = {
 					"TargetSelf",
 					"TargetPlayerMainFleet"
@@ -37,8 +37,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 111093
+				skill_id = 111093,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -52,14 +52,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 1,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 111096,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 111096,
+	color = "red",
 	icon = 111090,
 	last_effect = ""
 }

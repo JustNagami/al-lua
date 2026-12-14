@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_172",
-			say = "White steam rises from the hot spring lined with black stone. A few pale cherry blossom tree petals rest on the water's surface.",
 			bgm = "bar-soft",
+			say = "White steam rises from the hot spring lined with black stone. A few pale cherry blossom tree petals rest on the water's surface.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 332210,
 			side = 2,
 			bgName = "star_level_bg_172",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 332210,
 			nameColor = "#A9F548FF",
 			say = "Noshiro moves back out of the water and reclines against a nearby rock surface, then turns and waves her hand at me.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

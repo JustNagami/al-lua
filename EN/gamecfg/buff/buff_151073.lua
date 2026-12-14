@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "点燃自身",
 	time = 15.1,
+	name = "点燃自身",
+	init_effect = "",
 	picture = "",
 	desc = "持续伤害",
 	stack = 1,
@@ -15,11 +15,11 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0,
 				attr = "cannonPower",
-				number = 13,
 				time = 1,
 				dotType = 1,
-				k = 0
+				number = 13
 			}
 		},
 		{

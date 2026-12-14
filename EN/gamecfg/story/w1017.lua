@@ -1,13 +1,13 @@
 return {
-	id = "W1017",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W1017",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
 			option_force_center = true,
+			dir = 1,
 			say = "By expending certain items, you might be able to discover hidden investigation points in the area...",
 			typewriter = {
 				speed = 0.05,

@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 10151761,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHarm",
 					"TargetShipTag"
@@ -24,9 +24,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
+				skill_id = 10151760,
 				maxTargetNumber = 0,
 				target = "TargetSelf",
-				skill_id = 10151760,
 				check_target = {
 					"TargetAllHarm",
 					"TargetShipTag"
@@ -50,12 +50,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 10151761,
 	time = 2,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 10151761,
+	color = "red",
 	icon = 150960,
 	last_effect = ""
 }

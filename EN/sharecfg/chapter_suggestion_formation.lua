@@ -41,11 +41,11 @@ pg.base.chapter_suggestion_formation = {}
 
 ;(function()
 	pg.base.chapter_suggestion_formation[1] = {
-		type = 1,
 		chapter = 13,
-		describe = "Recommended Formation: Circular Defense. The Vanguard fleet should include ships with high AA, while the Main Fleet should consist of 3 CVs. ",
 		describe_title = "Recommended Fleet",
+		type = 1,
 		id = 1,
+		describe = "Recommended Formation: Circular Defense. The Vanguard fleet should include ships with high AA, while the Main Fleet should consist of 3 CVs. ",
 		page_title = "Fleetbuilding Guide - Chapter 13",
 		teamid = {
 			1302,
@@ -59,11 +59,11 @@ pg.base.chapter_suggestion_formation = {}
 		}
 	}
 	pg.base.chapter_suggestion_formation[2] = {
-		type = 2,
 		chapter = 13,
-		describe = "Recommended Formation: Circular Defense. The Vanguard fleet should include 2 ships with high AA and survival capabilities, and one ship with superior AA capabilities. The Main Fleet should consist of 1 BB and 2 CVs.",
 		describe_title = "Recommended Fleet",
+		type = 2,
 		id = 2,
+		describe = "Recommended Formation: Circular Defense. The Vanguard fleet should include 2 ships with high AA and survival capabilities, and one ship with superior AA capabilities. The Main Fleet should consist of 1 BB and 2 CVs.",
 		page_title = "Fleetbuilding Guide - Chapter 13",
 		teamid = {
 			1312,
@@ -77,11 +77,11 @@ pg.base.chapter_suggestion_formation = {}
 		}
 	}
 	pg.base.chapter_suggestion_formation[3] = {
-		type = 3,
 		chapter = 13,
-		describe = "It is highly recommended to use a well-developed SS fleet.",
 		describe_title = "Recommended Fleet",
+		type = 3,
 		id = 3,
+		describe = "It is highly recommended to use a well-developed SS fleet.",
 		page_title = "Fleetbuilding Guide - Chapter 13",
 		teamid1 = "",
 		teamid = {
@@ -91,11 +91,11 @@ pg.base.chapter_suggestion_formation = {}
 		}
 	}
 	pg.base.chapter_suggestion_formation[4] = {
-		type = 1,
 		chapter = 14,
-		describe = "Recommended Formation: Double Line Advance. The Vanguard fleet should consist of a highly survivable ship such as a CA or CB in the frontmost position, followed by 2 supporting ships (CL or DD) capable of handling ASW. The Main Fleet should consist of a highly-durable BB and 2 CVs with healing capabilities.",
 		describe_title = "Recommended Fleet",
+		type = 1,
 		id = 4,
+		describe = "Recommended Formation: Double Line Advance. The Vanguard fleet should consist of a highly survivable ship such as a CA or CB in the frontmost position, followed by 2 supporting ships (CL or DD) capable of handling ASW. The Main Fleet should consist of a highly-durable BB and 2 CVs with healing capabilities.",
 		page_title = "Fleetbuilding Guide - Chapter 14",
 		teamid = {
 			1402,
@@ -109,11 +109,11 @@ pg.base.chapter_suggestion_formation = {}
 		}
 	}
 	pg.base.chapter_suggestion_formation[5] = {
-		type = 2,
 		chapter = 14,
-		describe = "Recommended Formation: Double Line Advance. The Vanguard fleet should consist of 3 highly survivable ships. The Main Fleet should consist of 1 CV with healing capabilities, and 2 BBs with high damage output.",
 		describe_title = "Recommended Fleet",
+		type = 2,
 		id = 5,
+		describe = "Recommended Formation: Double Line Advance. The Vanguard fleet should consist of 3 highly survivable ships. The Main Fleet should consist of 1 CV with healing capabilities, and 2 BBs with high damage output.",
 		page_title = "Fleetbuilding Guide - Chapter 14",
 		teamid = {
 			1412,
@@ -127,11 +127,11 @@ pg.base.chapter_suggestion_formation = {}
 		}
 	}
 	pg.base.chapter_suggestion_formation[6] = {
-		type = 3,
 		chapter = 14,
-		describe = "It is highly recommended to use a well-developed SS fleet.",
 		describe_title = "Recommended Fleet",
+		type = 3,
 		id = 6,
+		describe = "It is highly recommended to use a well-developed SS fleet.",
 		page_title = "Fleetbuilding Guide - Chapter 14",
 		teamid1 = "",
 		teamid = {

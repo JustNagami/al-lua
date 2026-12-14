@@ -7,11 +7,11 @@ return {
 			eventDelay = 1,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			bgm = "theme-underheaven",
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -56,17 +56,17 @@ return {
 				number = 2
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -74,8 +74,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "shenpanjijia_zhipei",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1

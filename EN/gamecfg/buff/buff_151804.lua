@@ -25,12 +25,12 @@ return {
 	desc_get = "血量检测",
 	name = "",
 	init_effect = "",
+	id = 151804,
 	time = 0.1,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151804,
+	color = "red",
 	icon = 151800,
 	last_effect = "EVDdowm"
 }

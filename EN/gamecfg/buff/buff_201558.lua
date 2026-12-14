@@ -1,10 +1,10 @@
 return {
-	time = 0,
 	name = "2025约战联动 L3 BOSS光环",
 	init_effect = "",
+	time = 0,
+	picture = "",
 	stack = 1,
 	id = 201558,
-	picture = "",
 	last_effect = "",
 	blink = {
 		0,
@@ -21,8 +21,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.5
+				number = 0.5,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -32,8 +32,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 5000
+				number = 5000,
+				attr = "loadSpeed"
 			}
 		},
 		{
@@ -42,9 +42,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201557,
 				time = 3,
-				target = "TargetSelf",
-				skill_id = 201557
+				target = "TargetSelf"
 			}
 		}
 	}

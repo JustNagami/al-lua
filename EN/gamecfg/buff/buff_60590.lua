@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "奇怪装置D",
 	time = 0,
-	color = "yellow",
+	name = "奇怪装置D",
+	init_effect = "",
+	id = 60590,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60590,
+	color = "yellow",
 	icon = 60590,
 	last_effect = "",
 	effect_list = {

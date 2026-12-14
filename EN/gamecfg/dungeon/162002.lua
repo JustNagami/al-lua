@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -59,8 +59,8 @@ return {
 					}
 				},
 				{
-					triggerType = 0,
 					key = true,
+					triggerType = 0,
 					waveIndex = 101,
 					conditionType = 1,
 					preWaves = {
@@ -70,9 +70,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16001,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								0,
 								0,
@@ -85,9 +85,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16002,
-							moveCast = true,
-							delay = 2,
 							score = 0,
+							delay = 2,
+							moveCast = true,
 							corrdinate = {
 								20,
 								0,
@@ -100,10 +100,10 @@ return {
 						},
 						{
 							monsterTemplateID = 16201,
-							reinforceDelay = 5,
 							score = 0,
 							delay = 0,
 							moveCast = true,
+							reinforceDelay = 5,
 							corrdinate = {
 								-15,
 								0,
@@ -116,9 +116,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16106,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								20,
 								0,
@@ -132,9 +132,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16002,
-							moveCast = true,
-							delay = 2,
 							score = 0,
+							delay = 2,
+							moveCast = true,
 							corrdinate = {
 								20,
 								0,
@@ -147,9 +147,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16001,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								0,
 								0,
@@ -164,8 +164,8 @@ return {
 					reinforcement = {
 						{
 							monsterTemplateID = 16103,
-							moveCast = true,
 							delay = 3,
+							moveCast = true,
 							corrdinate = {
 								30,
 								0,
@@ -178,8 +178,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16103,
-							moveCast = true,
 							delay = 3,
+							moveCast = true,
 							corrdinate = {
 								30,
 								0,
@@ -196,8 +196,8 @@ return {
 							interval = 1,
 							onceNumber = 5,
 							formation = 10006,
-							delay = 0,
 							templateID = 370001,
+							delay = 0,
 							totalNumber = 5,
 							weaponID = {
 								370004
@@ -222,9 +222,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16104,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -235,11 +235,11 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 20,
+									switchType = 1,
 									dive = "STATE_RAID",
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 20,
 									setAI = 20009
 								},
 								{
@@ -277,9 +277,9 @@ return {
 						{
 							monsterTemplateID = 16202,
 							reinforceDelay = 6,
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							score = 0,
 							corrdinate = {
 								-15,
 								0,
@@ -292,8 +292,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16204,
-							reinforceDelay = 6,
 							score = 0,
+							reinforceDelay = 6,
 							delay = 0,
 							moveCast = true,
 							corrdinate = {
@@ -306,9 +306,9 @@ return {
 					reinforcement = {
 						{
 							monsterTemplateID = 16108,
-							moveCast = true,
-							delay = 2,
 							score = 0,
+							delay = 2,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -323,9 +323,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16108,
-							moveCast = true,
-							delay = 2,
 							score = 0,
+							delay = 2,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -340,8 +340,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16103,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								30,
 								0,
@@ -354,8 +354,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16103,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								30,
 								0,
@@ -380,9 +380,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16104,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -393,11 +393,11 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 20,
+									switchType = 1,
 									dive = "STATE_RAID",
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 20,
 									setAI = 20009
 								},
 								{
@@ -410,9 +410,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16104,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -423,11 +423,11 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 20,
+									switchType = 1,
 									dive = "STATE_RAID",
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 20,
 									setAI = 20009
 								},
 								{
@@ -481,9 +481,9 @@ return {
 					reinforcement = {
 						{
 							monsterTemplateID = 16001,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								15,
 								0,
@@ -496,9 +496,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16001,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								15,
 								0,
@@ -511,8 +511,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16103,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								30,
 								0,
@@ -525,8 +525,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16103,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								30,
 								0,
@@ -551,9 +551,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16104,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -564,11 +564,11 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 20,
+									switchType = 1,
 									dive = "STATE_RAID",
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 20,
 									setAI = 20009
 								},
 								{
@@ -581,9 +581,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16104,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -594,11 +594,11 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 20,
+									switchType = 1,
 									dive = "STATE_RAID",
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 20,
 									setAI = 20009
 								},
 								{
@@ -636,10 +636,10 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16208,
-							reinforceDelay = 6,
 							score = 0,
 							delay = 0,
 							moveCast = true,
+							reinforceDelay = 6,
 							corrdinate = {
 								10,
 								0,
@@ -652,8 +652,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16206,
-							reinforceDelay = 6,
 							score = 0,
+							reinforceDelay = 6,
 							delay = 0,
 							moveCast = true,
 							corrdinate = {
@@ -666,9 +666,9 @@ return {
 					reinforcement = {
 						{
 							monsterTemplateID = 16105,
-							moveCast = true,
-							delay = 0,
 							score = 10,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								5,
 								0,
@@ -681,9 +681,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16001,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								0,
 								0,
@@ -696,9 +696,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16001,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								0,
 								0,
@@ -711,9 +711,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16006,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								-10,
 								0,
@@ -726,8 +726,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16103,
-							moveCast = true,
 							delay = 1,
+							moveCast = true,
 							corrdinate = {
 								30,
 								0,
@@ -740,8 +740,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16103,
-							moveCast = true,
 							delay = 1,
+							moveCast = true,
 							corrdinate = {
 								30,
 								0,
@@ -785,8 +785,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 15040,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								50,
 								0,
@@ -819,8 +819,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 15040,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								50,
 								0,
@@ -834,8 +834,8 @@ return {
 							interval = 5.5,
 							onceNumber = 5,
 							formation = 10010,
-							delay = 0,
 							templateID = 370003,
+							delay = 0,
 							totalNumber = 5,
 							weaponID = {
 								370006,
@@ -851,8 +851,8 @@ return {
 							interval = 6,
 							onceNumber = 6,
 							formation = 10008,
-							delay = 1,
 							templateID = 370004,
+							delay = 1,
 							totalNumber = 6,
 							weaponID = {
 								370004
@@ -867,8 +867,8 @@ return {
 							interval = 6.5,
 							onceNumber = 4,
 							formation = 10012,
-							delay = 2,
 							templateID = 370002,
+							delay = 2,
 							totalNumber = 4,
 							weaponID = {
 								370005
@@ -883,8 +883,8 @@ return {
 							interval = 20,
 							onceNumber = 5,
 							formation = 10001,
-							delay = 0,
 							templateID = 370003,
+							delay = 0,
 							totalNumber = 28,
 							weaponID = {
 								370006,
@@ -900,8 +900,8 @@ return {
 							interval = 20,
 							onceNumber = 6,
 							formation = 10003,
-							delay = 1,
 							templateID = 370004,
+							delay = 1,
 							totalNumber = 32,
 							weaponID = {
 								370004
@@ -916,8 +916,8 @@ return {
 							interval = 20,
 							onceNumber = 4,
 							formation = 10013,
-							delay = 2,
 							templateID = 370002,
+							delay = 2,
 							totalNumber = 24,
 							weaponID = {
 								370005
@@ -932,8 +932,8 @@ return {
 							interval = 20,
 							onceNumber = 5,
 							formation = 10010,
-							delay = 9,
 							templateID = 370003,
+							delay = 9,
 							totalNumber = 28,
 							weaponID = {
 								370006,
@@ -949,8 +949,8 @@ return {
 							interval = 20,
 							onceNumber = 6,
 							formation = 10008,
-							delay = 10,
 							templateID = 370001,
+							delay = 10,
 							totalNumber = 32,
 							weaponID = {
 								370004
@@ -965,8 +965,8 @@ return {
 							interval = 20,
 							onceNumber = 4,
 							formation = 10005,
-							delay = 11,
 							templateID = 370002,
+							delay = 11,
 							totalNumber = 24,
 							weaponID = {
 								370005
@@ -996,8 +996,8 @@ return {
 							interval = 7,
 							onceNumber = 5,
 							formation = 10010,
-							delay = 6,
 							templateID = 370078,
+							delay = 6,
 							totalNumber = 80,
 							weaponID = {
 								370078
@@ -1027,8 +1027,8 @@ return {
 							interval = 9,
 							onceNumber = 5,
 							formation = 10010,
-							delay = 6,
 							templateID = 370078,
+							delay = 6,
 							totalNumber = 80,
 							weaponID = {
 								370078
@@ -1058,8 +1058,8 @@ return {
 							interval = 11,
 							onceNumber = 5,
 							formation = 10010,
-							delay = 6,
 							templateID = 370078,
+							delay = 6,
 							totalNumber = 80,
 							weaponID = {
 								370078
@@ -1089,8 +1089,8 @@ return {
 							interval = 3,
 							onceNumber = 5,
 							formation = 10010,
-							delay = 6,
 							templateID = 370078,
+							delay = 6,
 							totalNumber = 80,
 							weaponID = {
 								370078
@@ -1120,8 +1120,8 @@ return {
 							interval = 5,
 							onceNumber = 5,
 							formation = 10010,
-							delay = 6,
 							templateID = 370078,
+							delay = 6,
 							totalNumber = 80,
 							weaponID = {
 								370078
@@ -1151,8 +1151,8 @@ return {
 							interval = 6,
 							onceNumber = 5,
 							formation = 10010,
-							delay = 6,
 							templateID = 370078,
+							delay = 6,
 							totalNumber = 80,
 							weaponID = {
 								370078
@@ -1182,8 +1182,8 @@ return {
 							interval = 7,
 							onceNumber = 5,
 							formation = 10010,
-							delay = 6,
 							templateID = 370078,
+							delay = 6,
 							totalNumber = 80,
 							weaponID = {
 								370078
@@ -1213,8 +1213,8 @@ return {
 							interval = 8,
 							onceNumber = 5,
 							formation = 10010,
-							delay = 6,
 							templateID = 370078,
+							delay = 6,
 							totalNumber = 80,
 							weaponID = {
 								370078

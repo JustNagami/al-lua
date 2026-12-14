@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 52.5,
+				target = "TargetSelf",
 				skill_id = 201634
 			}
 		},
@@ -44,9 +44,9 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
-	name = "2025信标BOSS 约克城meta 浮游炮",
 	init_effect = "",
+	name = "2025信标BOSS 约克城meta 浮游炮",
+	time = 0,
 	stack = 1,
 	id = 201634,
 	picture = "",

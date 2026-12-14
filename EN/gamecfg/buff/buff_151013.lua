@@ -8,8 +8,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 600
+				number = 600,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -20,8 +20,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = 600
+				number = 600,
+				attr = "antiAirPower"
 			}
 		}
 	},
@@ -35,14 +35,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "jinengchufared",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "jinengchufared",
+	id = 151013,
 	picture = "",
 	desc = "",
 	stack = 3,
-	id = 151013,
+	color = "red",
 	icon = 151010,
 	last_effect = ""
 }

@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
+			bgm = "theme-akagi-meta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I was finally reunited with my friends in the magic circle, surrounded by a kaleidoscope of butterflies.",
-			bgm = "theme-akagi-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,13 +36,13 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_589",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Memphis&{namecode:91:赤城}",
 			side = 0,
+			bgName = "star_level_bg_589",
+			dir = 1,
+			actor = 102160,
+			actorName = "Memphis&{namecode:91:赤城}",
+			hidePaintObj = true,
 			say = "Commander!",
 			typewriter = {
 				speed = 0.05,
@@ -52,8 +52,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 307010,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1185,
 						y = 0
@@ -62,13 +62,13 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_589",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "Memphis&{namecode:91:赤城}",
 			side = 0,
+			bgName = "star_level_bg_589",
+			dir = 1,
+			actor = 102160,
+			actorName = "Memphis&{namecode:91:赤城}",
+			hidePaintObj = true,
 			say = "- You're finally home! - I've been waiting for you!",
 			typewriter = {
 				speed = 0.05,
@@ -78,8 +78,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 307010,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1185,
 						y = 0
@@ -116,11 +116,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "Tracking Pointer",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We're honestly surprised how fast you were. Have you already finished everything you needed to do?",
@@ -210,11 +210,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "Guiding Mark",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Commander? You just froze up... Did you forget something you needed to do?",
@@ -265,11 +265,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "Tracking Pointer",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I'd be happy to accompany you, Commander.",
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-mirrorheart-mystic",
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{

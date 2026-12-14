@@ -59,8 +59,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16805101,
-							delay = 0.1,
 							sickness = 0.5,
+							delay = 0.1,
 							corrdinate = {
 								-10,
 								0,
@@ -84,9 +84,9 @@ return {
 									switchParam = 0.5
 								},
 								{
-									index = 1,
 									switchType = 1,
 									switchTo = 21,
+									index = 1,
 									switchParam = 300,
 									addBuff = {
 										201666

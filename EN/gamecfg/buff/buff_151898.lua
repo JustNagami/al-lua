@@ -1,7 +1,7 @@
 return {
-	time = 2,
 	name = "LuckyE",
 	init_effect = "jinengchufared",
+	time = 2,
 	picture = "",
 	desc = "伤害提高，闪避",
 	stack = 1,
@@ -23,8 +23,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "perfectDodge",
-				number = 1
+				number = 1,
+				attr = "perfectDodge"
 			}
 		},
 		{
@@ -34,8 +34,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "immuneDirectHit",
-				number = 1
+				number = 1,
+				attr = "immuneDirectHit"
 			}
 		},
 		{

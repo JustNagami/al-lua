@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10051",
 	mode = 9,
+	id = "ISLANDTALK10051",
 	map = {
 		{
 			100500,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "Manager of the Ranch",
 			animation = "nod",
 			characterId = 100500,
 			say = "Feeding 'em especially fresh grass makes their milk extra tasty. That's our hard work paying off right there!",
-			subName = "Manager of the Ranch",
 			face2Face = {
 				{
 					0,

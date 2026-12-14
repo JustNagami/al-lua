@@ -39,8 +39,8 @@ pg.base.world_collection_file_group = {}
 
 ;(function()
 	pg.base.world_collection_file_group[110] = {
-		name = "Aerolith Incident",
 		id_2 = "011",
+		name = "Aerolith Incident",
 		name_abbreviate = "1",
 		type = 2,
 		id = 110,
@@ -54,8 +54,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[210] = {
-		name = "Energy Revolution",
 		id_2 = "021",
+		name = "Energy Revolution",
 		name_abbreviate = "2",
 		type = 1,
 		id = 210,
@@ -69,8 +69,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[310] = {
-		name = "Tech & Life",
 		id_2 = "031",
+		name = "Tech & Life",
 		name_abbreviate = "3",
 		type = 1,
 		id = 310,
@@ -84,8 +84,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[320] = {
-		name = "New Lifestyle",
 		id_2 = "032",
+		name = "New Lifestyle",
 		name_abbreviate = "4",
 		type = 1,
 		id = 320,
@@ -99,8 +99,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[330] = {
-		name = "Cube Militarization",
 		id_2 = "033",
+		name = "Cube Militarization",
 		name_abbreviate = "5",
 		type = 5,
 		id = 330,
@@ -114,8 +114,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[410] = {
-		name = "Cube Militarization II",
 		id_2 = "041",
+		name = "Cube Militarization II",
 		name_abbreviate = "6",
 		type = 5,
 		id = 410,
@@ -129,8 +129,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[510] = {
-		name = "Project Dusk",
 		id_2 = "051",
+		name = "Project Dusk",
 		name_abbreviate = "7",
 		type = 3,
 		id = 510,
@@ -144,8 +144,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[610] = {
-		name = "Mysterious",
 		id_2 = "061",
+		name = "Mysterious",
 		name_abbreviate = "8",
 		type = 3,
 		id = 610,
@@ -159,8 +159,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[710] = {
-		name = "Mysterious",
 		id_2 = "071",
+		name = "Mysterious",
 		name_abbreviate = "9",
 		type = 3,
 		id = 710,
@@ -174,8 +174,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[810] = {
-		name = "Global Affairs",
 		id_2 = "081",
+		name = "Global Affairs",
 		name_abbreviate = "10",
 		type = 2,
 		id = 810,
@@ -189,8 +189,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[910] = {
-		name = "Mysterious",
 		id_2 = "091",
+		name = "Mysterious",
 		name_abbreviate = "11",
 		type = 5,
 		id = 910,
@@ -204,8 +204,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1010] = {
-		name = "Global Affairs II",
 		id_2 = "101",
+		name = "Global Affairs II",
 		name_abbreviate = "12",
 		type = 2,
 		id = 1010,
@@ -219,8 +219,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1110] = {
-		name = "College Life",
 		id_2 = "111",
+		name = "College Life",
 		name_abbreviate = "15",
 		type = 4,
 		id = 1110,
@@ -236,8 +236,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1130] = {
-		name = "Creator and Magister",
 		id_2 = "113",
+		name = "Creator and Magister",
 		name_abbreviate = "21",
 		type = 4,
 		id = 1130,
@@ -251,8 +251,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1150] = {
-		name = "Present and Future",
 		id_2 = "115",
+		name = "Present and Future",
 		name_abbreviate = "16",
 		type = 4,
 		id = 1150,
@@ -266,8 +266,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1160] = {
-		name = "Technological Competition",
 		id_2 = "116",
+		name = "Technological Competition",
 		name_abbreviate = "24",
 		type = 1,
 		id = 1160,
@@ -284,8 +284,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1310] = {
-		name = "Breaking News I",
 		id_2 = "131",
+		name = "Breaking News I",
 		name_abbreviate = "17",
 		type = 1,
 		id = 1310,
@@ -299,8 +299,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1320] = {
-		name = "Breaking News II",
 		id_2 = "132",
+		name = "Breaking News II",
 		name_abbreviate = "18",
 		type = 3,
 		id = 1320,
@@ -314,8 +314,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1330] = {
-		name = "Global Crisis",
 		id_2 = "133",
+		name = "Global Crisis",
 		name_abbreviate = "22",
 		type = 2,
 		id = 1330,
@@ -329,8 +329,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1410] = {
-		name = "Richard Files I",
 		id_2 = "141",
+		name = "Richard Files I",
 		name_abbreviate = "13",
 		type = 1,
 		id = 1410,
@@ -344,8 +344,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1420] = {
-		name = "Richard Files II",
 		id_2 = "142",
+		name = "Richard Files II",
 		name_abbreviate = "14",
 		type = 1,
 		id = 1420,
@@ -359,8 +359,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1430] = {
-		name = "Richard Files III",
 		id_2 = "143",
+		name = "Richard Files III",
 		name_abbreviate = "19",
 		type = 1,
 		id = 1430,
@@ -374,8 +374,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1440] = {
-		name = "Richard Files IV",
 		id_2 = "144",
+		name = "Richard Files IV",
 		name_abbreviate = "20",
 		type = 3,
 		id = 1440,
@@ -394,8 +394,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1460] = {
-		name = "Richard Archives I",
 		id_2 = "146",
+		name = "Richard Archives I",
 		name_abbreviate = "23",
 		type = 3,
 		id = 1460,
@@ -412,8 +412,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1500] = {
-		name = "KAN-SEN Decomissioning",
 		id_2 = "150",
+		name = "KAN-SEN Decomissioning",
 		name_abbreviate = "25",
 		type = 4,
 		id = 1500,
@@ -422,8 +422,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1510] = {
-		name = "Deepening Crisis",
 		id_2 = "151",
+		name = "Deepening Crisis",
 		name_abbreviate = "26",
 		type = 1,
 		id = 1510,
@@ -433,8 +433,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1800] = {
-		name = "Second Standoff",
 		id_2 = "180",
+		name = "Second Standoff",
 		name_abbreviate = "27",
 		type = 3,
 		id = 1800,
@@ -443,8 +443,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1900] = {
-		name = "Superimposed Future I",
 		id_2 = "190",
+		name = "Superimposed Future I",
 		name_abbreviate = "28",
 		type = 5,
 		id = 1900,
@@ -458,8 +458,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[5000] = {
-		name = "Constellars of the Council I",
 		id_2 = "500",
+		name = "Constellars of the Council I",
 		name_abbreviate = "29",
 		type = 3,
 		id = 5000,
@@ -473,8 +473,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[5010] = {
-		name = "Constellars of the Council II",
 		id_2 = "501",
+		name = "Constellars of the Council II",
 		name_abbreviate = "30",
 		type = 3,
 		id = 5010,

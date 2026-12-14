@@ -9,13 +9,13 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "star_level_bg_306",
+			say = "Loading modules...",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			bgm = "story-richang-2",
 			actor = 702100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Loading modules...",
 			actorPosition = {
 				x = -200,
 				y = -135
@@ -25,9 +25,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -38,11 +38,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 702100,
 			say = "Reading map data...",
+			dir = 1,
+			actor = 702100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = -135
@@ -53,13 +53,13 @@ return {
 			}
 		},
 		{
-			actor = 702100,
+			say = "Entering final phase...",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702100,
 			nameColor = "#A9F548FF",
-			say = "Entering final phase...",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = -135
@@ -70,9 +70,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_306",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_306",
 			spacing = 30,
 			rectMargin = {
 				300,
@@ -108,10 +108,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ah, Commander. You came at the perfect time.",
 			typewriter = {
 				speed = 0.05,
@@ -122,10 +122,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This is the inn simulation game I told you about before. It's designed specifically so you don't have to endure the burden of farm life and grow potatoes the hard way.",
 			typewriter = {
 				speed = 0.05,
@@ -136,10 +136,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Naturally, this project couldn't have been brought from proposal to completion without the Dragon Empery's help.",
 			typewriter = {
 				speed = 0.05,
@@ -163,11 +163,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 702100,
 			say = "Player connected...",
+			dir = 1,
+			actor = 702100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = -135
@@ -178,9 +178,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_306",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_306",
 			spacing = 30,
 			rectMargin = {
 				300,
@@ -203,27 +203,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "Whoa, your outfits all changed. This is incredible tech.",
 			bgm = "story-kezhan-china",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Whoa, your outfits all changed. This is incredible tech.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -234,10 +234,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh. Do you think you'll join us on this first test, Commander?",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Our inn is already prepped and ready to accept a new manager.",
 			typewriter = {
 				speed = 0.05,
@@ -275,10 +275,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Um, if I may butt in...",
 			typewriter = {
 				speed = 0.05,
@@ -289,10 +289,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Bogatyr, could you please include my prized recipes in the game? They've all been tried and tested.",
 			typewriter = {
 				speed = 0.05,
@@ -316,10 +316,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Uh... You don't need to push the edge of the envelope.",
 			typewriter = {
 				speed = 0.05,
@@ -330,10 +330,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702101,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Scanning... Recipe data registered.",
 			typewriter = {
 				speed = 0.05,
@@ -341,9 +341,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_kezhan_cg_0",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_kezhan_cg_0",
 			spacing = 30,
 			rectMargin = {
 				300,
@@ -363,8 +363,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_kezhan_cg_1",
 			mode = 1,
+			bgName = "bg_kezhan_cg_1",
 			sequence = {
 				{
 					"",
@@ -372,17 +372,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -390,8 +390,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Moskva",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Moskva",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Moskva",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -429,8 +429,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Moskva",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -445,10 +445,10 @@ return {
 			portrait = 506011,
 			side = 2,
 			bgName = "bg_kezhan_cg_1",
-			hidePaintObj = true,
+			actorName = "Chen Hai",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Chen Hai",
+			hidePaintObj = true,
 			say = "Also, the test will focus on the two most important aspects of managing an inn: Dining and lodging.",
 			typewriter = {
 				speed = 0.05,
@@ -456,8 +456,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			say = "Moskva's and Chen Hai's explanation is suddenly interrupted by a resounding warning from Bogatyr.",
@@ -467,8 +467,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bogatyr",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -483,10 +483,10 @@ return {
 			portrait = 501021,
 			side = 2,
 			bgName = "bg_kezhan_cg_1",
-			hidePaintObj = true,
+			actorName = "Fu Shun",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Fu Shun",
+			hidePaintObj = true,
 			say = "Heehee! If you're making a game, you definitely need some of my original ideas!",
 			typewriter = {
 				speed = 0.05,
@@ -497,10 +497,10 @@ return {
 			portrait = 501021,
 			side = 2,
 			bgName = "bg_kezhan_cg_1",
-			hidePaintObj = true,
+			actorName = "Fu Shun",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Fu Shun",
+			hidePaintObj = true,
 			say = "This addition makes it so that staff have a chance to be flung into a fantasy world while serving, and they've gotta defeat the King of Evil before the food goes cold!",
 			typewriter = {
 				speed = 0.05,
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bogatyr",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -524,10 +524,10 @@ return {
 			portrait = 501021,
 			side = 2,
 			bgName = "bg_kezhan_cg_1",
-			hidePaintObj = true,
+			actorName = "Fu Shun",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Fu Shun",
+			hidePaintObj = true,
 			say = "Failed?! Why?! I just tested it and it worked fine!",
 			typewriter = {
 				speed = 0.05,
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bogatyr",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -548,9 +548,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_kezhan_cg_1",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_kezhan_cg_1",
 			spacing = 30,
 			rectMargin = {
 				300,
@@ -570,8 +570,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bogatyr",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -583,8 +583,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Moskva",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -596,8 +596,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bogatyr",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -609,8 +609,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bogatyr",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -622,8 +622,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_kezhan_cg_2",
 			mode = 1,
+			bgName = "bg_kezhan_cg_2",
 			sequence = {
 				{
 					"",
@@ -631,17 +631,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -649,8 +649,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bogatyr",
+			side = 2,
 			bgName = "bg_kezhan_cg_2",
 			hidePaintObj = true,
 			dir = 1,
@@ -662,8 +662,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Bogatyr",
+			side = 2,
 			bgName = "bg_kezhan_cg_2",
 			hidePaintObj = true,
 			dir = 1,
@@ -675,8 +675,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Moskva",
+			side = 2,
 			bgName = "bg_kezhan_cg_2",
 			hidePaintObj = true,
 			dir = 1,
@@ -688,8 +688,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,
@@ -697,17 +697,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

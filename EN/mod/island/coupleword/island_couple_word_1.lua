@@ -1,7 +1,7 @@
 return {
 	{
-		characterId = 10703,
-		say = "Commander, Sister Sara has come to help with your work!"
+		say = "Commander, Sister Sara has come to help with your work!",
+		characterId = 10703
 	},
 	{
 		emoji = 1,

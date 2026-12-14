@@ -15,13 +15,13 @@ pg.base.black_friday_battlepass_event_pt = {}
 
 ;(function()
 	pg.base.black_friday_battlepass_event_pt[7301] = {
-		id = 7301,
-		spine_name = "chess_hude",
-		equip_skin = "",
-		type = 1,
-		crusing_map = "CrusingMap_0",
-		bg = "bg_worldcruise_1",
 		map_name = "1113",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_1",
+		crusing_map = "CrusingMap_0",
+		spine_name = "chess_hude",
+		id = 7301,
 		pt = 65107,
 		target = {
 			100,
@@ -79,13 +79,13 @@ pg.base.black_friday_battlepass_event_pt = {}
 		}
 	}
 	pg.base.black_friday_battlepass_event_pt[7302] = {
-		id = 7302,
-		spine_name = "chess_hude",
-		equip_skin = "",
-		type = 1,
-		crusing_map = "CrusingMap_0",
-		bg = "bg_worldcruise_1",
 		map_name = "1211",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_1",
+		crusing_map = "CrusingMap_0",
+		spine_name = "chess_hude",
+		id = 7302,
 		pt = 65112,
 		target = {
 			100,
@@ -143,13 +143,13 @@ pg.base.black_friday_battlepass_event_pt = {}
 		}
 	}
 	pg.base.black_friday_battlepass_event_pt[7303] = {
-		id = 7303,
-		spine_name = "chess_hude",
-		equip_skin = "",
-		type = 1,
-		crusing_map = "CrusingMap_0",
-		bg = "bg_worldcruise_1",
 		map_name = "226",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_1",
+		crusing_map = "CrusingMap_0",
+		spine_name = "chess_hude",
+		id = 7303,
 		pt = 65112,
 		target = {
 			100,
@@ -207,13 +207,13 @@ pg.base.black_friday_battlepass_event_pt = {}
 		}
 	}
 	pg.base.black_friday_battlepass_event_pt[7304] = {
-		id = 7304,
-		spine_name = "chess_hude",
-		equip_skin = "",
-		type = 1,
-		crusing_map = "CrusingMap_0",
-		bg = "bg_worldcruise_1",
 		map_name = "226",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_1",
+		crusing_map = "CrusingMap_0",
+		spine_name = "chess_hude",
+		id = 7304,
 		pt = 65112,
 		target = {
 			100,
@@ -271,13 +271,13 @@ pg.base.black_friday_battlepass_event_pt = {}
 		}
 	}
 	pg.base.black_friday_battlepass_event_pt[7306] = {
-		id = 7306,
-		spine_name = "chess_hude",
-		equip_skin = "",
-		type = 1,
-		crusing_map = "CrusingMap_0",
-		bg = "bg_worldcruise_1",
 		map_name = "1119",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_1",
+		crusing_map = "CrusingMap_0",
+		spine_name = "chess_hude",
+		id = 7306,
 		pt = 65107,
 		target = {
 			100,
@@ -335,13 +335,13 @@ pg.base.black_friday_battlepass_event_pt = {}
 		}
 	}
 	pg.base.black_friday_battlepass_event_pt[7307] = {
-		id = 7307,
-		spine_name = "chess_hude",
-		equip_skin = "",
-		type = 1,
-		crusing_map = "CrusingMap_0",
-		bg = "bg_worldcruise_1",
 		map_name = "1210",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_1",
+		crusing_map = "CrusingMap_0",
+		spine_name = "chess_hude",
+		id = 7307,
 		pt = 65112,
 		target = {
 			100,

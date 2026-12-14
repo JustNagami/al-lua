@@ -44,12 +44,12 @@ return {
 	desc_get = "",
 	name = "埃吉尔lily 周围有人效果",
 	init_effect = "",
+	id = 151151,
 	time = 0.1,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 2,
-	id = 151151,
+	color = "red",
 	icon = 151150,
 	last_effect = ""
 }

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Emotional Overload\n\n<size=45>1 The Guardian Blade, the Impeccable Secretary</size>",
@@ -14,29 +14,29 @@ return {
 			}
 		},
 		{
-			fontsize = 39,
-			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "A girl was prancing down the corridor to the Commander's office.",
+			side = 2,
 			bgm = "story-richang-6",
+			fontsize = 39,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "A girl was prancing down the corridor to the Commander's office.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -44,12 +44,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "Though her eyes were covered by a mask, her wide smile and the cheerful tune she hummed gave away her mood.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -86,14 +86,14 @@ return {
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Purging baddies all so fearlessly♪",
 			fontsize = 39,
+			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Purging baddies all so fearlessly♪",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -145,26 +145,26 @@ return {
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Affirmative! The Commander wills it. You needn't be envious, Fleuret – work hard, and one is sure you'll get your own opportunity.",
 			fontsize = 39,
+			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Affirmative! The Commander wills it. You needn't be envious, Fleuret – work hard, and one is sure you'll get your own opportunity.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "Alsace addressed the two little knights before her with marked sincerity.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -246,14 +246,14 @@ return {
 			}
 		},
 		{
-			actor = 901060,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Y-yeah, you're right...",
 			fontsize = 39,
+			actor = 901060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Y-yeah, you're right...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -290,38 +290,38 @@ return {
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
+			fontsize = 39,
+			actor = 805030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now, one needs to get moving.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "Alsace bowed her head and excused herself, then resumed humming her tune as she proceeded down the corridor.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "Fleuret lingered in place, watching Alsace move forward with a tinge of nervousness.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -343,14 +343,14 @@ return {
 			}
 		},
 		{
-			actor = 901060,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "I-I think she'll be okay!",
 			fontsize = 39,
+			actor = 901060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "I-I think she'll be okay!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -402,28 +402,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_story_task_2",
+			side = 2,
+			fontsize = 39,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Port - Office",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -431,26 +431,26 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "Following a knock on the door, Alsace quietly comes into my office.",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "This one is battleship Alsace – Sacrament of the Unified Orthodoxy, an unreachable dream, and guardian of the Holy See.",
 			fontsize = 39,
+			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "This one is battleship Alsace – Sacrament of the Unified Orthodoxy, an unreachable dream, and guardian of the Holy See.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

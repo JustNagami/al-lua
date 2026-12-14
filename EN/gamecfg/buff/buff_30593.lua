@@ -1,12 +1,12 @@
 return {
-	icon = 30590,
 	name = "",
 	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 30593,
-	picture = "",
+	icon = 30590,
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffOverrideBullet",

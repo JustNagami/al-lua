@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,20 +32,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_177",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "After the ceremony, Friedrich der Große received the blessings of her audience, as was customary.",
+			bgName = "star_level_bg_177",
 			bgm = "battle-hrr",
+			say = "After the ceremony, Friedrich der Große received the blessings of her audience, as was customary.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "But, bad news quickly came to dampen the mood of this momentous occasion.",
@@ -64,11 +64,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Following the coronation, the netherworld launched a full-scale assault. Combat reports are flooding in from all border regions.",
@@ -158,11 +158,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "The Emperor",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "My child? My child, are you listening?",
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "Her voice interrupts my train of thought.",
@@ -183,11 +183,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "The Emperor",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I'm right here.",
@@ -212,11 +212,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "The Emperor",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "But why were you brought here, my child?",
@@ -256,11 +256,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "The Emperor",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "These are the matters you must focus on, my child.",
@@ -273,9 +273,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = ".........",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The most suspicious target would be the five towers that suddenly appeared. I'll start by investigating them.",
 			typewriter = {
 				speed = 0.05,
@@ -353,11 +353,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "The Emperor",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "By the way, may I borrow Prinz Eugen and Marco Polo for a spell?",
@@ -380,11 +380,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "The Emperor",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That is the plan.",
@@ -437,11 +437,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "The Emperor",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Marco Polo, you'll be deployed to the Sardegnia League.",
@@ -511,11 +511,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "The Emperor",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The rest of our forces along the five battle lines will remain in place. You four will have the authority to command them.",
@@ -631,11 +631,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "The Emperor",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "What will you do, my child? Where will you begin?",

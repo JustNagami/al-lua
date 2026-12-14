@@ -1,9 +1,9 @@
 return {
-	skillSlotCount = 2,
+	width = 30,
 	height = 25,
 	id = "map_112",
 	duration = 70,
-	width = 30,
+	skillSlotCount = 2,
 	ratingThresholds = {
 		70,
 		52,
@@ -1624,24 +1624,24 @@ return {
 	},
 	spawnPoints = {
 		{
-			y = 2,
+			monsterConfigId = 3307,
 			x = 3,
-			monsterConfigId = 3307
+			y = 2
 		},
 		{
-			y = 2,
+			monsterConfigId = 3312,
 			x = 28,
-			monsterConfigId = 3312
+			y = 2
 		},
 		{
-			y = 18,
+			monsterConfigId = 3309,
 			x = 12,
-			monsterConfigId = 3309
+			y = 18
 		},
 		{
-			y = 18,
+			monsterConfigId = 3314,
 			x = 19,
-			monsterConfigId = 3314
+			y = 18
 		}
 	}
 }

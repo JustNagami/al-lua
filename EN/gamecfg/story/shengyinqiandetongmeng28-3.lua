@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "Thus, she stepped elegantly into the darkness.",
 			bgm = "theme-vichy-slaughter",
+			say = "Thus, she stepped elegantly into the darkness.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "Beneath the distant tower, a legion of sin gathered, ready to overflow at any moment.",
 			typewriter = {
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "Clemenceau raised her gaze to the top of the tower, and then back to the darkness stirring at its base.",
 			typewriter = {
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg5",
 			mode = 1,
+			bgName = "bg_hrr_cg5",
 			sequence = {
 				{
 					"",
@@ -143,17 +143,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Clemenceau",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "A golden warhorse reared back, and then, bearing a rider, charged forth.",
 			typewriter = {
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Clemenceau",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "A bow-wielding knight on a shining white horse appeared and joined the charge.",
 			typewriter = {
@@ -205,8 +205,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Clemenceau",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "A sword-wielding knight on a blood red horse appeared and joined the charge.",
 			typewriter = {
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Clemenceau",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "A scale-wielding knight on a pitch black horse appeared and joined the charge.",
 			typewriter = {
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Clemenceau",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "A scythe-wielding knight on a deathly pale horse appeared and joined the charge.",
 			typewriter = {
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Clemenceau",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "A chorus of voices rang out.",
 			typewriter = {
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Clemenceau",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "The Black Sun hung overhead, setting fire to the black abyss.",
 			typewriter = {
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Clemenceau",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg6",
 			mode = 1,
+			bgName = "bg_hrr_cg6",
 			sequence = {
 				{
 					"",
@@ -336,17 +336,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -354,8 +354,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg6",
 			say = "The Sin Shadow army attempted to launch an assault, but the cold light held them in place as the knights tore through their ranks.",
 			typewriter = {
@@ -364,8 +364,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Clemenceau",
+			side = 2,
 			bgName = "bg_hrr_cg6",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Clemenceau",
+			side = 2,
 			bgName = "bg_hrr_cg6",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -388,8 +388,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg7",
 			mode = 1,
+			bgName = "bg_hrr_cg7",
 			sequence = {
 				{
 					"",
@@ -397,17 +397,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg7",
 			say = "The Black Sun cast away its darkness and radiated blinding light.",
 			typewriter = {
@@ -425,8 +425,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg7",
 			say = "Its light pierced the heavens, creating a spectacle visible from even the far reaches of the Empire.",
 			typewriter = {
@@ -435,8 +435,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg7",
 			say = "Then, it turned into countless spears of light, which rained down until every inch of the tower was bathed in brilliance.",
 			typewriter = {
@@ -456,17 +456,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

@@ -1,7 +1,7 @@
 return {
-	time = 2,
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 2,
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -24,8 +24,8 @@ return {
 			},
 			arg_list = {
 				group = 801952,
-				attr = "isInvincible",
-				number = 1
+				number = 1,
+				attr = "isInvincible"
 			}
 		},
 		{

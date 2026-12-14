@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_703",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "As we'd arranged some time ago, I come to Hwah Jah's door, prepared to depart for our trip.",
+			bgName = "star_level_bg_703",
 			bgm = "theme-yixian-soft-loop",
+			say = "As we'd arranged some time ago, I come to Hwah Jah's door, prepared to depart for our trip.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_703",
 			hidePaintObj = true,
 			say = "I hear the rustle of clothing behind the door, accompanied by cheerful humming.",
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_703",
 			hidePaintObj = true,
 			say = "I knock on the door. Hearing her answer, I open the door.",
@@ -50,29 +50,29 @@ return {
 			}
 		},
 		{
-			actor = 506022,
-			side = 2,
 			bgName = "star_level_bg_703",
-			nameColor = "#A9F548FF",
+			side = 2,
 			withoutActorName = true,
-			say = "Hwah Jah stands before a mirror, slender fingers gently adjusting her hair.",
 			hideRecordIco = true,
+			actor = 506022,
+			nameColor = "#A9F548FF",
+			say = "Hwah Jah stands before a mirror, slender fingers gently adjusting her hair.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -85,8 +85,8 @@ return {
 			bgName = "star_level_bg_703",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "The sunlight casts a warm outline on her focused profile.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -161,11 +161,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_703",
-			actor = 506022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 506022,
 			nameColor = "#A9F548FF",
 			say = "She points, and I follow with my eyes.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -175,11 +175,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_703",
-			actor = 506022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 506022,
 			nameColor = "#A9F548FF",
 			say = "My eyes are drawn to a lacquered box sitting on a desk by the window. It seems to glow with a subtle, elegant light.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -216,10 +216,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_703",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 506022,
 			nameColor = "#A9F548FF",
 			say = "That sounds awfully difficult to make.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -231,8 +231,8 @@ return {
 			bgName = "star_level_bg_703",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "I reach out and touch it. Its texture is firm, yet delicate.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -244,8 +244,8 @@ return {
 			bgName = "star_level_bg_703",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She smiles knowingly at my motions.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -307,11 +307,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_703",
-			actor = 506022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 506022,
 			nameColor = "#A9F548FF",
 			say = "The smile on her lips as she tucks a few stray hairs behind her ear is utterly enchanting.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -347,11 +347,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_703",
-			actor = 506022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 506022,
 			nameColor = "#A9F548FF",
 			say = "Her soft words strike a chord deep in my heart.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -361,11 +361,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_703",
-			actor = 506022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 506022,
 			nameColor = "#A9F548FF",
 			say = "Finishing her sentence, Hwah Jah sidles over and rests her fingers on the box.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -401,11 +401,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_703",
-			actor = 506022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 506022,
 			nameColor = "#A9F548FF",
 			say = "As she steps closer, I smell a faint fragrance on her. Her murmurings tickle my earlobe.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -428,11 +428,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_703",
-			actor = 506022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 506022,
 			nameColor = "#A9F548FF",
 			say = "Suddenly, she turns and walks away from me, picking up a basket beside the door.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -442,11 +442,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_703",
-			actor = 506022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 506022,
 			nameColor = "#A9F548FF",
 			say = "Bright sunlight and a gentle breeze flow into the room.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -14,8 +14,8 @@ pg.base.extraenemy_challenge_template = {}
 
 ;(function()
 	pg.base.extraenemy_challenge_template[1] = {
-		id = 1,
 		ex_challenge_enemy = 1729005,
+		id = 1,
 		score_pt = {
 			5000,
 			300,
@@ -246,8 +246,8 @@ pg.base.extraenemy_challenge_template = {}
 		}
 	}
 	pg.base.extraenemy_challenge_template[2] = {
-		id = 2,
 		ex_challenge_enemy = 1789005,
+		id = 2,
 		score_pt = {
 			5000,
 			300,
@@ -479,8 +479,8 @@ pg.base.extraenemy_challenge_template = {}
 		}
 	}
 	pg.base.extraenemy_challenge_template[3] = {
-		id = 3,
 		ex_challenge_enemy = 1889005,
+		id = 3,
 		score_pt = {
 			5000,
 			300,
@@ -711,8 +711,8 @@ pg.base.extraenemy_challenge_template = {}
 		}
 	}
 	pg.base.extraenemy_challenge_template[4] = {
-		id = 4,
 		ex_challenge_enemy = 1999905,
+		id = 4,
 		score_pt = {
 			5000,
 			300,
@@ -943,8 +943,8 @@ pg.base.extraenemy_challenge_template = {}
 		}
 	}
 	pg.base.extraenemy_challenge_template[5] = {
-		id = 5,
 		ex_challenge_enemy = 2059005,
+		id = 5,
 		score_pt = {
 			5000,
 			300,

@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10081",
 	mode = 9,
+	id = "ISLANDTALK10081",
 	map = {
 		{
 			100800,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "Commercial Area Supervisor",
 			animation = "hi",
 			characterId = 100800,
 			say = "Greetings. I am Am-Mer-Mar, and I manage the commercial area.",
-			subName = "Commercial Area Supervisor",
 			face2Face = {
 				{
 					0,

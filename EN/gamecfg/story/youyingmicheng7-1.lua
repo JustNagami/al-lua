@@ -6,15 +6,15 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist Operative",
 			dir = 1,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
+			say = "Ugh, I still can't get in contact with Javelin! She didn't get taken, did she?!",
 			bgm = "story-visioncity-1",
 			actor = 900557,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
+			bgName = "star_level_bg_495",
 			hidePaintObj = true,
-			say = "Ugh, I still can't get in contact with Javelin! She didn't get taken, did she?!",
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -24,9 +24,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -34,8 +34,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -58,13 +58,13 @@ return {
 			}
 		},
 		{
-			actor = 231211,
 			actorName = "Javelin?",
-			bgName = "star_level_bg_495",
-			hidePaintObj = true,
 			side = 2,
-			NextIcon = 1,
+			bgName = "star_level_bg_495",
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Commandeeer! I'm here!",
 			typewriter = {
 				speed = 0.05,
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -87,11 +87,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_495",
+			nameColor = "#A9F548FF",
 			actorName = "Javelin?",
 			paintingNoise = true,
-			NextIcon = 1,
 			actor = 231211,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Sorry I'm late! It got a little hectic outside... but everything is okay now!",
 			typewriter = {
@@ -100,8 +100,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -112,8 +112,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -127,11 +127,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_495",
+			nameColor = "#A9F548FF",
 			actorName = "Javelin?",
 			paintingNoise = true,
-			NextIcon = 1,
 			actor = 231211,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Why aren't you all eating?",
 			typewriter = {
@@ -143,11 +143,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_495",
+			nameColor = "#A9F548FF",
 			actorName = "Javelin?",
 			paintingNoise = true,
-			NextIcon = 1,
 			actor = 231211,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Oh, I know! Do I have to start the party, since it's for me? I'm surprised people in the big city are so considerate~",
 			typewriter = {
@@ -159,10 +159,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Javelin...",
 			typewriter = {
 				speed = 0.05,
@@ -173,10 +173,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_495",
-			actorName = "Javelin?",
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actorName = "Javelin?",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "I'm here! Would you like to say a few words first, Commander?",
 			typewriter = {
@@ -188,10 +188,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm going to save you.",
 			typewriter = {
 				speed = 0.05,
@@ -202,10 +202,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_495",
-			actorName = "Javelin?",
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actorName = "Javelin?",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Um... What? But I'm here.",
 			typewriter = {
@@ -219,9 +219,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Back off.",
 			typewriter = {
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -242,11 +242,11 @@ return {
 			}
 		},
 		{
-			actor = 403113,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist",
-			side = 2,
+			actor = 403113,
 			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Aww... I was so close.",
@@ -262,8 +262,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -278,9 +278,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist Operative",
+			actorName = "Amatsukaze's Voice",
 			nameColor = "#A9F548FF",
 			NextIcon = 1,
-			actorName = "Amatsukaze's Voice",
 			hidePaintObj = true,
 			say = "Ooh! You're a genius at shoulder massages, rookie! Let's get the other shoulder now~",
 			typewriter = {
@@ -293,9 +293,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist Operative",
+			actorName = "Amatsukaze's Voice",
 			nameColor = "#A9F548FF",
 			NextIcon = 1,
-			actorName = "Amatsukaze's Voice",
 			hidePaintObj = true,
 			say = "Huh?! Wh-what's going on? Was I dreaming? Where's the Commander?!",
 			typewriter = {
@@ -304,13 +304,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_495",
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The shadow approaches with almost dance-like steps. Metal rings in her hands draw eerie afterimages behind her.",
 			typewriter = {
@@ -319,13 +319,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_495",
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "With each spin and undulation, another clone of her appears. They draw nearer, clearly trying to seduce me.",
 			typewriter = {
@@ -338,9 +338,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist",
-			NextIcon = 1,
-			actor = 403113,
 			nameColor = "#FF9B93",
+			actor = 403113,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "The spotlights and audience are in position... Yorck the dancer takes the stage!",
 			typewriter = {
@@ -349,11 +349,11 @@ return {
 			}
 		},
 		{
-			actor = 403113,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist",
-			side = 2,
+			actor = 403113,
 			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Won't you dance this beautiful, illusory night away with me?",
@@ -367,9 +367,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist Operative",
+			actorName = "Amatsukaze's Voice",
 			nameColor = "#A9F548FF",
 			NextIcon = 1,
-			actorName = "Amatsukaze's Voice",
 			hidePaintObj = true,
 			say = "C-Commander, don't fall for her charms! Tch, there are too many fakes to tell where the real one is!",
 			typewriter = {
@@ -378,8 +378,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -395,9 +395,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "No matter how many there are, they're only noise in the end.",
 			typewriter = {
@@ -406,13 +406,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Close your eyes, Commander. Have faith in me, and I will lead you from this labyrinth.",
 			typewriter = {
@@ -421,13 +421,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Follow my lead. Amatsukaze will be there.",
 			typewriter = {
@@ -436,11 +436,11 @@ return {
 			}
 		},
 		{
-			actor = 403113,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist",
-			side = 2,
+			actor = 403113,
 			NextIcon = 1,
 			hidePaintObj = true,
 			say = "You'd entrust yourself to a poltergeist? She and I are fundamentally the same.",
@@ -455,9 +455,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "Poltergeist",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Quiet, you.",
 			typewriter = {

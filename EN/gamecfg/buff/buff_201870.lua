@@ -1,7 +1,7 @@
 return {
-	time = 10,
-	name = "2026本宁顿活动 EX普通 吹风阶段 左侧风向",
 	init_effect = "",
+	name = "2026本宁顿活动 EX普通 吹风阶段 左侧风向",
+	time = 10,
 	stack = 1,
 	id = 201870,
 	picture = "",
@@ -24,8 +24,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201872,
-				target = "TargetShipTag",
 				time = 0.4,
+				target = "TargetShipTag",
 				ship_tag_list = {
 					"left"
 				}

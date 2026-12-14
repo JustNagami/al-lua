@@ -1,7 +1,7 @@
 return {
-	time = 13,
-	name = "2025狮UR活动 女王之光号",
 	init_effect = "",
+	name = "2025狮UR活动 女王之光号",
+	time = 13,
 	stack = 1,
 	id = 201383,
 	picture = "",

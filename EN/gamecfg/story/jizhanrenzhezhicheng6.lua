@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
-			say = "Sometime after repairs on the castle's longhouses were complete, rumors began spreading that an oni had appeared there.",
 			bgm = "sk-az-pv2",
+			say = "Sometime after repairs on the castle's longhouses were complete, rumors began spreading that an oni had appeared there.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,8 +75,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Donned in a black gown, Asama leans against the low table next to her.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -88,8 +88,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She gently plays with the wick of the flame beside her using her long nails. In the wavering light, her expression is lost to the shadows.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -125,8 +125,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She speaks in a hushed tone, hiding her smile with her hand as she subtly leans closer. A sense of temptation undertones her voice.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -209,8 +209,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "The tea has a nice fragrance with a strange hint of sweetness.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -222,8 +222,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "A wave of sleepiness overwhelms me, beguiled as I am by her graceful service and the tea she served.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -270,8 +270,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She removes her black garment like a breeze lifting the fog covering the truth, revealing the bare skin beneath that glows with an unhumanly white luster.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -283,8 +283,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Her shadow from the lamplight stretches and bends, and a pair of frightening horns begins to grow.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -294,11 +294,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_320",
-			actor = 303201,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 303201,
 			nameColor = "#A9F548FF",
 			say = "Then, the next moment, it disperses.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -345,8 +345,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She leans down, and gently rubs the back of my hand with her cool cheek.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -429,8 +429,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Her voice, although as light as a whisper, conceals an unbearable hunger.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

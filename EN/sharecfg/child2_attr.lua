@@ -35,15 +35,15 @@ pg.base.child2_attr = {}
 
 ;(function()
 	pg.base.child2_attr[101] = {
-		default_value = 0,
-		name = "Fitness",
-		icon = "attr_tineng",
-		type = 1,
-		max_value = 999999,
-		min_value = 0,
 		character = 1,
-		id = 101,
+		name = "Fitness",
 		item_icon = "attr_tineng2",
+		type = 1,
+		min_value = 0,
+		max_value = 999999,
+		default_value = 0,
+		id = 101,
+		icon = "attr_tineng",
 		rank = {
 			{
 				{
@@ -76,15 +76,15 @@ pg.base.child2_attr = {}
 		}
 	}
 	pg.base.child2_attr[102] = {
-		default_value = 0,
-		name = "Knowledge",
-		icon = "attr_zhishi",
-		type = 1,
-		max_value = 999999,
-		min_value = 0,
 		character = 1,
-		id = 102,
+		name = "Knowledge",
 		item_icon = "attr_zhishi2",
+		type = 1,
+		min_value = 0,
+		max_value = 999999,
+		default_value = 0,
+		id = 102,
+		icon = "attr_zhishi",
 		rank = {
 			{
 				{
@@ -117,15 +117,15 @@ pg.base.child2_attr = {}
 		}
 	}
 	pg.base.child2_attr[103] = {
-		default_value = 0,
-		name = "Dexterity",
-		icon = "attr_shijian",
-		type = 1,
-		max_value = 999999,
-		min_value = 0,
 		character = 1,
-		id = 103,
+		name = "Dexterity",
 		item_icon = "attr_shijian2",
+		type = 1,
+		min_value = 0,
+		max_value = 999999,
+		default_value = 0,
+		id = 103,
+		icon = "attr_shijian",
 		rank = {
 			{
 				{
@@ -158,15 +158,15 @@ pg.base.child2_attr = {}
 		}
 	}
 	pg.base.child2_attr[104] = {
-		default_value = 0,
-		name = "Sensitivity",
-		icon = "attr_ganzhi",
-		type = 1,
-		max_value = 999999,
-		min_value = 0,
 		character = 1,
-		id = 104,
+		name = "Sensitivity",
 		item_icon = "attr_ganzhi2",
+		type = 1,
+		min_value = 0,
+		max_value = 999999,
+		default_value = 0,
+		id = 104,
+		icon = "attr_ganzhi",
 		rank = {
 			{
 				{
@@ -199,27 +199,27 @@ pg.base.child2_attr = {}
 		}
 	}
 	pg.base.child2_attr[201] = {
-		default_value = 155,
-		name = "Personality",
-		icon = "attr_xingge",
-		type = 2,
-		max_value = 300,
-		min_value = 0,
 		character = 1,
-		id = 201,
+		name = "Personality",
 		item_icon = "attr_xingge",
+		type = 2,
+		min_value = 0,
+		max_value = 300,
+		default_value = 155,
+		id = 201,
+		icon = "attr_xingge",
 		rank = {}
 	}
 	pg.base.child2_attr[301] = {
-		default_value = 0,
-		name = "Fitness",
-		icon = "attr_tineng",
-		type = 1,
-		max_value = 99999999,
-		min_value = 0,
 		character = 2,
-		id = 301,
+		name = "Fitness",
 		item_icon = "attr_tineng2",
+		type = 1,
+		min_value = 0,
+		max_value = 99999999,
+		default_value = 0,
+		id = 301,
+		icon = "attr_tineng",
 		rank = {
 			{
 				{
@@ -252,15 +252,15 @@ pg.base.child2_attr = {}
 		}
 	}
 	pg.base.child2_attr[302] = {
-		default_value = 0,
-		name = "Knowledge",
-		icon = "attr_zhishi",
-		type = 1,
-		max_value = 99999999,
-		min_value = 0,
 		character = 2,
-		id = 302,
+		name = "Knowledge",
 		item_icon = "attr_zhishi2",
+		type = 1,
+		min_value = 0,
+		max_value = 99999999,
+		default_value = 0,
+		id = 302,
+		icon = "attr_zhishi",
 		rank = {
 			{
 				{
@@ -293,15 +293,15 @@ pg.base.child2_attr = {}
 		}
 	}
 	pg.base.child2_attr[303] = {
-		default_value = 0,
-		name = "Dexterity",
-		icon = "attr_shijian",
-		type = 1,
-		max_value = 99999999,
-		min_value = 0,
 		character = 2,
-		id = 303,
+		name = "Dexterity",
 		item_icon = "attr_shijian2",
+		type = 1,
+		min_value = 0,
+		max_value = 99999999,
+		default_value = 0,
+		id = 303,
+		icon = "attr_shijian",
 		rank = {
 			{
 				{
@@ -334,15 +334,15 @@ pg.base.child2_attr = {}
 		}
 	}
 	pg.base.child2_attr[304] = {
-		default_value = 0,
-		name = "Sensitivity",
-		icon = "attr_ganzhi",
-		type = 1,
-		max_value = 99999999,
-		min_value = 0,
 		character = 2,
-		id = 304,
+		name = "Sensitivity",
 		item_icon = "attr_ganzhi2",
+		type = 1,
+		min_value = 0,
+		max_value = 99999999,
+		default_value = 0,
+		id = 304,
+		icon = "attr_ganzhi",
 		rank = {
 			{
 				{
@@ -375,15 +375,15 @@ pg.base.child2_attr = {}
 		}
 	}
 	pg.base.child2_attr[305] = {
-		default_value = 145,
-		name = "Personality",
-		icon = "attr_xingge",
-		type = 2,
-		max_value = 300,
-		min_value = 0,
 		character = 2,
-		id = 305,
+		name = "Personality",
 		item_icon = "attr_xingge",
+		type = 2,
+		min_value = 0,
+		max_value = 300,
+		default_value = 145,
+		id = 305,
+		icon = "attr_xingge",
 		rank = {}
 	}
 end)()

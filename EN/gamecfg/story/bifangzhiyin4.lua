@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
+			bgm = "theme-starsea-core",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It was a barren place, its endless vastness being its sole defining quality.",
-			bgm = "theme-starsea-core",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "There was no sky, no land, not even a sea. It was a blank space in every sense.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "For this was the border between truth and falsehood.",
@@ -71,10 +71,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 9705050,
 			actorName = "？？？",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "It's so lonesome, so noisy in this place...",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 9705050,
 			actorName = "？？？",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "Perhaps it is. Perhaps it isn't.",
 			typewriter = {
 				speed = 0.05,
@@ -125,10 +125,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 9705050,
 			actorName = "？？？",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "\"I\" was born from the void. The void \"I\" brought with me, and the void \"I\" shall return to.",
 			typewriter = {
 				speed = 0.05,
@@ -139,10 +139,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 9705050,
 			actorName = "？？？",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "Travelers from afar, please give \"me\" your attention...",
 			typewriter = {
 				speed = 0.05,
@@ -163,28 +163,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "battle-arbitrator-type1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Somewhere, in an unknown location...",
-			bgm = "battle-arbitrator-type1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -325,28 +325,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_zhuiluo_2",
+			bgm = "battle-ashes-theme",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "??? - Ashes' Temporary Base",
-			bgm = "battle-ashes-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -414,10 +414,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9706020,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I thought we wouldn't get to strike back at them until Scharnhorst and that Friedrich der Große were done constructing our new base.",
 			painting = {
 				alpha = 0.3,

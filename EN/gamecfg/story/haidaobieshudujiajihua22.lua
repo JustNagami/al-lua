@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
-			say = "*knock knock*",
 			bgm = "story-villaisland-night",
+			say = "*knock knock*",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			say = "After receiving a message from Formidable, I headed to the studio where her photo shoot had just ended.",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Formidable",
+			side = 2,
 			bgName = "star_level_bg_570",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -57,30 +57,30 @@ return {
 			}
 		},
 		{
-			actor = 207055,
-			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "home",
+			side = 2,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "As soon as I go inside, I'm stunned by the unbelievable scene before me.",
 			hideRecordIco = true,
+			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "home",
+			say = "As soon as I go inside, I'm stunned by the unbelievable scene before me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -88,28 +88,28 @@ return {
 			}
 		},
 		{
-			actor = 207055,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "She sits within an oversized picture frame. A vivid blue ribbon hangs from her beautiful neck.",
 			hideRecordIco = true,
+			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "She sits within an oversized picture frame. A vivid blue ribbon hangs from her beautiful neck.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 207055,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Her hair droops like a waterfall, shining like exquisite silk under the spotlight.",
 			hideRecordIco = true,
+			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "Her hair droops like a waterfall, shining like exquisite silk under the spotlight.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -119,10 +119,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_116",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "(She's like a work of art, but for some reason, she seems tense.)",
 			typewriter = {
@@ -149,10 +149,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "main2",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "main2",
 			say = "Oh, Commander... You're finally here.",
 			typewriter = {
 				speed = 0.05,
@@ -178,10 +178,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "mission",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "mission",
 			say = "...H-hmph. You're late!",
 			typewriter = {
 				speed = 0.05,
@@ -192,10 +192,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "You're my Commander, so you need to be ready to come see me at a moment's notice!",
 			typewriter = {
 				speed = 0.05,
@@ -236,10 +236,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "U-umm... It's untied...",
 			typewriter = {
 				speed = 0.05,
@@ -251,10 +251,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_116",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Sorry, what?",
 			typewriter = {
@@ -266,10 +266,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "My dress! My dress came untied!",
 			typewriter = {
 				speed = 0.05,
@@ -280,10 +280,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "touch2",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "touch2",
 			say = "If I move at all... It's going to fall off completely...",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "And this frame is unstable. I need to hold on tight, or else...",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "D-don't look at me like that, please! Even Royal ladies are only born with two hands!",
 			typewriter = {
 				speed = 0.05,
@@ -352,10 +352,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Please be careful...",
 			typewriter = {
 				speed = 0.05,
@@ -407,11 +407,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_116",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 207055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "No. This strap is long, so I was thinking of tying another knot into it.",
 			typewriter = {
@@ -468,10 +468,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "T-thank you...",
 			typewriter = {
 				speed = 0.05,
@@ -482,10 +482,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "headtouch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "M-more importantly! Did you see that last photo? Did it look nice?",
 			typewriter = {
 				speed = 0.05,
@@ -527,10 +527,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_116",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "You did great, but I could tell you were nervous.",
 			typewriter = {
@@ -542,10 +542,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "main3",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "main3",
 			say = "Hmph! Be a little nicer, why don't you? I went through all this effort–",
 			typewriter = {
 				speed = 0.05,
@@ -586,10 +586,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "C-Commander?!",
 			typewriter = {
 				speed = 0.05,
@@ -615,10 +615,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Urk... I-it came untied again...",
 			typewriter = {
 				speed = 0.05,
@@ -629,10 +629,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "mission_complete",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "mission_complete",
 			say = "You have to stay with me... until it's tied good and tight, okay?",
 			typewriter = {
 				speed = 0.05,
@@ -643,10 +643,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Please, Commander?",
 			typewriter = {
 				speed = 0.05,

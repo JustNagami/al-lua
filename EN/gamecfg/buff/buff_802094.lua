@@ -6,8 +6,8 @@ return {
 				"onFoeDying"
 			},
 			arg_list = {
-				countTarget = 3,
 				killer = "self",
+				countTarget = 3,
 				countType = 802090
 			}
 		},
@@ -36,12 +36,12 @@ return {
 	desc_get = "",
 	name = "击破计数器1",
 	init_effect = "",
+	id = 802094,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802094,
+	color = "red",
 	icon = 802090,
 	last_effect = ""
 }

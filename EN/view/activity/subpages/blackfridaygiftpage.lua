@@ -240,9 +240,9 @@ function var_0_0.OnCharge(arg_16_0, arg_16_1)
 		end
 
 		local var_16_11 = {
-			isMonthCard = false,
-			isChargeType = false,
 			isLocalPrice = false,
+			isChargeType = false,
+			isMonthCard = false,
 			commodity = arg_16_1,
 			icon = var_16_9.icon,
 			name = var_16_9.name,

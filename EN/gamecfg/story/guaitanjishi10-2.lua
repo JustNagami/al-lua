@@ -23,8 +23,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "Superb throws a few lancets at us to block our way out, and then rushes us with great speed.",
@@ -47,11 +47,11 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_583",
 			factiontag = "Head Nurse",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We're in the age of modern warfare now.",
@@ -239,12 +239,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_583",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "Our concentrated barrage easily takes Superb down.",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -308,10 +308,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nyahaha! We cleared the game!",
 			typewriter = {
 				speed = 0.05,
@@ -334,8 +334,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "I step forward and reach for the hatch's handle. With everyone's eyes on me, I pull the rusted door open...",
@@ -347,9 +347,9 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_583",
 			factiontag = "Head Nurse",
 			dir = 1,
+			bgName = "star_level_bg_583",
 			actor = 299052,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -359,17 +359,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -380,10 +380,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401112,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh??",
 			typewriter = {
 				speed = 0.05,
@@ -394,10 +394,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh???",
 			typewriter = {
 				speed = 0.05,
@@ -420,8 +420,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "On the other side of the door we find not a path to freedom, nor do we find more underground corridors... Only a thick, impenetrable wall.",
@@ -433,9 +433,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "Stage Supervisor",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			bgm = "story-richang-13",
 			actor = 401130,
 			nameColor = "#A9F548FF",
@@ -446,17 +446,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -468,11 +468,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Scenery Team Leader",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yes, Raffaello from the scenery team here☆",
@@ -482,11 +482,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Scenery Team Leader",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You mean the exit hatch in the basement? That's just a decoration~ We weren't going to go to the trouble of actually digging a tunnel for the duct.",
@@ -496,11 +496,11 @@ return {
 			}
 		},
 		{
-			actor = 203140,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Actress",
 			dir = 1,
+			actor = 203140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Wait... Is this another trap you set? And the real escape route is somewhere else...",
@@ -555,11 +555,11 @@ return {
 			}
 		},
 		{
-			actor = 408080,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Actress",
 			dir = 1,
+			actor = 408080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "No, they ski their way out.",
@@ -614,11 +614,11 @@ return {
 			}
 		},
 		{
-			actor = 203140,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Actress",
 			dir = 1,
+			actor = 203140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I updated my version just last night...",
@@ -688,13 +688,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Radio",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "*crackle*",
 			soundeffect = "event:/ui/didi",
+			say = "*crackle*",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -719,10 +719,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "Uhh, can you hear me?",
 			typewriter = {
 				speed = 0.05,
@@ -751,8 +751,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

@@ -17,8 +17,8 @@ return {
 			arg_list = {
 				fleetPos = "Leader",
 				minTargetNumber = 1,
-				skill_id = 151491,
 				nationality = 8,
+				skill_id = 151491,
 				check_target = {
 					"TargetFleetIndex",
 					"TargetNationalityFriendly"
@@ -33,8 +33,8 @@ return {
 			arg_list = {
 				fleetPos = "Leader",
 				minTargetNumber = 1,
-				skill_id = 151491,
 				nationality = 9,
+				skill_id = 151491,
 				check_target = {
 					"TargetFleetIndex",
 					"TargetNationalityFriendly"
@@ -75,12 +75,12 @@ return {
 	desc_get = "",
 	name = "歼灭武装",
 	init_effect = "",
+	id = 151490,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151490,
+	color = "red",
 	icon = 151490,
 	last_effect = ""
 }

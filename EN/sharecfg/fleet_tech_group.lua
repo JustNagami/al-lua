@@ -13,8 +13,8 @@ pg.base.fleet_tech_group = {}
 
 ;(function()
 	pg.base.fleet_tech_group[1] = {
-		id = 1,
 		name = "Eagle Union",
+		id = 1,
 		nation = {
 			1
 		},
@@ -32,8 +32,8 @@ pg.base.fleet_tech_group = {}
 		}
 	}
 	pg.base.fleet_tech_group[2] = {
-		id = 2,
 		name = "Royal Navy",
+		id = 2,
 		nation = {
 			2
 		},
@@ -51,8 +51,8 @@ pg.base.fleet_tech_group = {}
 		}
 	}
 	pg.base.fleet_tech_group[3] = {
-		id = 3,
 		name = "Sakura Empire",
+		id = 3,
 		nation = {
 			3
 		},
@@ -70,8 +70,8 @@ pg.base.fleet_tech_group = {}
 		}
 	}
 	pg.base.fleet_tech_group[4] = {
-		id = 4,
 		name = "Iron Blood",
+		id = 4,
 		nation = {
 			4
 		},

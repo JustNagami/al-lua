@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 403113,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			NextIcon = 1,
 			side = 2,
-			say = "May I have this dance, Commander?",
+			bgName = "star_level_bg_496",
 			bgm = "story-ghostnight-fascinsting",
+			actor = 403113,
+			NextIcon = 1,
+			hidePaintObj = true,
+			say = "May I have this dance, Commander?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -37,12 +37,12 @@ return {
 			}
 		},
 		{
-			actor = 403113,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_496",
+			actor = 403113,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "All of that is written in their reactions before they take a single step.",
 			typewriter = {
 				speed = 0.05,
@@ -69,12 +69,12 @@ return {
 			}
 		},
 		{
-			actor = 403113,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_496",
+			actor = 403113,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "If they hesitate for even a moment, it won't matter what they know.",
 			typewriter = {
 				speed = 0.05,
@@ -130,10 +130,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_496",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I think I got what I need.",
 			typewriter = {
 				speed = 0.05,
@@ -144,10 +144,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_496",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yorck, you're in.",
 			typewriter = {
 				speed = 0.05,

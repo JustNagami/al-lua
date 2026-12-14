@@ -45,8 +45,8 @@ pg.base.activity_event_building = {}
 
 ;(function()
 	pg.base.activity_event_building[1] = {
-		id = 1,
 		name = "Manjuu Café",
+		id = 1,
 		desc = "A café with tastes from around the world: coffee from the Royal Navy, bread from the Northern Parliament, and pizza from Sardegna.",
 		buff = {
 			13,
@@ -71,8 +71,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[2] = {
-		id = 2,
 		name = "Dumpling House",
+		id = 2,
 		desc = "Piping-hot soup dumplings, bursting with authentic Dragon Empery flavors. Step right up and get a basket!",
 		buff = {
 			16,
@@ -97,8 +97,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[3] = {
-		id = 3,
 		name = "Burger Joint",
+		id = 3,
 		desc = "The trifecta of happiness: a tasty hamburger, ice-cold cola, and crispy fries.",
 		buff = {
 			19,
@@ -123,8 +123,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[4] = {
-		id = 4,
 		name = "Dango Shop",
+		id = 4,
 		desc = "These commemorative dangos from the Sakura Empire almost look too beautiful to eat.",
 		buff = {
 			22,
@@ -149,8 +149,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[5] = {
-		id = 5,
 		name = "Manjuu Bookstore",
+		id = 5,
 		desc = "My friend asked me to pick something up! S-seriously, I'm not into this kind of literature...",
 		buff = {
 			13,
@@ -175,8 +175,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[6] = {
-		id = 6,
 		name = "Manjuju Game Shop",
+		id = 6,
 		desc = "Wow, what a spectacular array of games they have this month... This ghost's wallet isn't going to survive...",
 		buff = {
 			16,
@@ -201,8 +201,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[7] = {
-		id = 7,
 		name = "Manjuu Capsule Shop",
+		id = 7,
 		desc = "No longer shall the gacha gods deny me!!!",
 		buff = {
 			19,
@@ -227,8 +227,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[8] = {
-		id = 8,
 		name = "Juju Café",
+		id = 8,
 		desc = "Slightly rebranded, same delicious flavors.",
 		buff = {
 			22,
@@ -253,8 +253,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[9] = {
-		id = 9,
 		name = "Dizzy Manjuu",
+		id = 9,
 		desc = "It's a need for speed, not a need for angular velocity! Arrrrgh...!",
 		buff = {
 			13,
@@ -279,8 +279,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[10] = {
-		id = 10,
 		name = "Cloud-Chasing Manjuu",
+		id = 10,
 		desc = "Manjuus may be flightless, but roller coasters have given them a taste of their true potential.",
 		buff = {
 			16,
@@ -305,8 +305,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[11] = {
-		id = 11,
 		name = "Xtreme Bunjuu",
+		id = 11,
 		desc = "I fear no heights. But gachas? Those scare me...",
 		buff = {
 			19,
@@ -331,8 +331,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[12] = {
-		id = 12,
 		name = "Manjuu Pirate Ship",
+		id = 12,
 		desc = "C'mon, you should know by now that this game is all about the booty.",
 		buff = {
 			22,
@@ -357,8 +357,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[13] = {
-		id = 13,
 		name = "Manjuu Waverider",
+		id = 13,
 		desc = "The wildest and wettest ride of your life!",
 		buff = {
 			13,
@@ -383,8 +383,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[14] = {
-		id = 14,
 		name = "Manjuu Diver",
+		id = 14,
 		desc = "Remember to shout \"Geronimooooo\"!",
 		buff = {
 			16,
@@ -409,8 +409,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[15] = {
-		id = 15,
 		name = "Slippy Slide",
+		id = 15,
 		desc = "High speeds and crazy turns with a splashing climax!",
 		buff = {
 			19,
@@ -435,8 +435,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[16] = {
-		id = 16,
 		name = "Mini Waterfall",
+		id = 16,
 		desc = "Will you take the plunge?",
 		buff = {
 			22,
@@ -461,8 +461,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[17] = {
-		id = 17,
 		name = "Royal Navy Teahouse",
+		id = 17,
 		desc = "A teahouse with a classy atmosphere. It beckons you inside with the scent of fragrant herbs and creamy pastries.",
 		buff = {
 			49,
@@ -503,8 +503,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[18] = {
-		id = 18,
 		name = "Iron Blood Café",
+		id = 18,
 		desc = "A café with a laid-back atmosphere. It tempts you with the promise of hot coffee and savory food.",
 		buff = {
 			54,
@@ -545,8 +545,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[19] = {
-		id = 19,
 		name = "Manjuu Schoolhouse",
+		id = 19,
 		desc = "\"Myoukou, how many times do I have to tell you not to run in the hallway...?\" – Upgrade this facility to improve its benefits.",
 		buff = {
 			13,
@@ -571,8 +571,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[20] = {
-		id = 20,
 		name = "Manjuu Fortune Teller",
+		id = 20,
 		desc = "\"Hey, stop flipping over the tarot cards without me telling you to!\" – Upgrade this facility to improve its benefits.",
 		buff = {
 			16,
@@ -597,8 +597,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[21] = {
-		id = 21,
 		name = "Manjuu Stage",
+		id = 21,
 		desc = "\"Stop it, Cygnet! You can't go to the stalls until AFTER the concert!\" – Upgrade this facility to improve its benefits.",
 		buff = {
 			19,
@@ -623,8 +623,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[22] = {
-		id = 22,
 		name = "Manjuu School Shops",
+		id = 22,
 		desc = "\"Thank you for your patronyage. Heh heh heh.\" – Upgrade this facility to improve its benefits.",
 		buff = {
 			22,
@@ -649,8 +649,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[23] = {
-		id = 23,
 		name = "Living Quarters",
+		id = 23,
 		desc = "",
 		buff = {
 			126,
@@ -683,8 +683,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[24] = {
-		id = 24,
 		name = "Crafting Station",
+		id = 24,
 		desc = "",
 		buff = {
 			130,
@@ -717,8 +717,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[25] = {
-		id = 25,
 		name = "Expedition Squad",
+		id = 25,
 		desc = "",
 		buff = {
 			134,
@@ -751,8 +751,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[26] = {
-		id = 26,
 		name = "Dining Area",
+		id = 26,
 		desc = "",
 		buff = {
 			138,
@@ -785,8 +785,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[27] = {
-		id = 27,
 		name = "Base Camp",
+		id = 27,
 		desc = "",
 		buff = {
 			110,
@@ -814,8 +814,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[31] = {
-		id = 31,
 		name = "Eagle Union Tech Module",
+		id = 31,
 		buff = {
 			300300,
 			300301,
@@ -852,8 +852,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[32] = {
-		id = 32,
 		name = "Royal Navy Tech Module",
+		id = 32,
 		buff = {
 			300300,
 			300304,
@@ -890,8 +890,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[33] = {
-		id = 33,
 		name = "Iris Orthodoxy Tech Module",
+		id = 33,
 		buff = {
 			300300,
 			300307,
@@ -928,8 +928,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[34] = {
-		id = 34,
 		name = "Iron Blood Tech Module",
+		id = 34,
 		buff = {
 			300300,
 			300310,
@@ -966,8 +966,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[35] = {
-		id = 35,
 		name = "Dragon Empery Tech Module",
+		id = 35,
 		buff = {
 			300300,
 			300313,
@@ -1004,8 +1004,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[36] = {
-		id = 36,
 		name = "Sardegna Empire Tech Module",
+		id = 36,
 		buff = {
 			300300,
 			300316,
@@ -1042,8 +1042,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[37] = {
-		id = 37,
 		name = "Kingdom of Tulipa Tech Module",
+		id = 37,
 		buff = {
 			300300,
 			300319,
@@ -1080,8 +1080,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[38] = {
-		id = 38,
 		name = "Northern Parliament Tech Module",
+		id = 38,
 		buff = {
 			300300,
 			300322,
@@ -1118,8 +1118,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[39] = {
-		id = 39,
 		name = "Sakura Empire Tech Module",
+		id = 39,
 		buff = {
 			300300,
 			300325,

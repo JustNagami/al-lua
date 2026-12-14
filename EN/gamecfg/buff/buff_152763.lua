@@ -15,8 +15,8 @@ return {
 			},
 			arg_list = {
 				group = 152760,
-				attr = "perfectDodge",
-				number = 1
+				number = 1,
+				attr = "perfectDodge"
 			}
 		},
 		{
@@ -40,9 +40,9 @@ return {
 	{},
 	{},
 	{},
-	time = 4,
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 4,
 	picture = "",
 	desc = "",
 	stack = 1,

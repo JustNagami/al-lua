@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-80,
 				20,
@@ -265,9 +265,9 @@ return {
 					spawn = {
 						{
 							deadFX = "None",
+							sickness = 0.1,
 							delay = 0,
 							monsterTemplateID = 16695010,
-							sickness = 0.1,
 							corrdinate = {
 								-30,
 								0,

@@ -312,14 +312,14 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "yellow",
+	id = 802421,
+	time = 0,
 	picture = "",
 	desc = "装备效率提高",
 	stack = 1,
-	id = 802421,
+	color = "yellow",
 	icon = 802420,
 	last_effect = ""
 }

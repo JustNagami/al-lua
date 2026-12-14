@@ -1,13 +1,13 @@
 return {
-	id = "DORM3DVIDEO2201",
 	mode = 2,
 	shipGroup = 20707,
+	id = "DORM3DVIDEO2201",
 	label = "dorm3d_VIDEO_CHAT_LABEL",
 	scripts = {
 		{
-			say = "Do you have a moment, Commander?",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_implacable_telephone1/dorm3d_implacable_telephone1",
+			wait = 1,
+			say = "Do you have a moment, Commander?",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -38,9 +38,9 @@ return {
 			}
 		},
 		{
-			say = "I was just praying for you when I realised something.",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_implacable_telephone2/dorm3d_implacable_telephone2",
+			wait = 1,
+			say = "I was just praying for you when I realised something.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -71,9 +71,9 @@ return {
 			}
 		},
 		{
-			say = "Recently, I've been trying a new stew recipe...",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_implacable_telephone3/dorm3d_implacable_telephone3",
+			wait = 1,
+			say = "Recently, I've been trying a new stew recipe...",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -104,9 +104,9 @@ return {
 			}
 		},
 		{
-			say = "I only need one portion, but I seem to often end up with more than that.",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_implacable_telephone4/dorm3d_implacable_telephone4",
+			wait = 1,
+			say = "I only need one portion, but I seem to often end up with more than that.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -137,9 +137,9 @@ return {
 			}
 		},
 		{
-			say = "And so, if you'd like...",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_implacable_telephone5/dorm3d_implacable_telephone5",
+			wait = 1,
+			say = "And so, if you'd like...",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -170,9 +170,9 @@ return {
 			}
 		},
 		{
-			say = "You could share in this sinful indulgence with me once in a while.",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_implacable_telephone6/dorm3d_implacable_telephone6",
+			wait = 1,
+			say = "You could share in this sinful indulgence with me once in a while.",
 			options = {
 				{
 					content = "Stew? Sounds good.",
@@ -209,9 +209,9 @@ return {
 			}
 		},
 		{
-			say = "Heehee... Although, I'm still not certain about the seasoning.",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_implacable_telephone7/dorm3d_implacable_telephone7",
+			wait = 1,
+			say = "Heehee... Although, I'm still not certain about the seasoning.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -242,14 +242,14 @@ return {
 			}
 		},
 		{
-			say = "And while it shames me to admit it, I don't know all that much about your preferences yet either, Commander.",
+			voice = "event:/dorm/dorm3d_implacable_telephone8/dorm3d_implacable_telephone8",
 			wait = 1,
-			voice = "event:/dorm/dorm3d_implacable_telephone8/dorm3d_implacable_telephone8"
+			say = "And while it shames me to admit it, I don't know all that much about your preferences yet either, Commander."
 		},
 		{
-			say = "Do you prefer a deeper or more delicate flavour?",
-			wait = 2,
 			voice = "event:/dorm/dorm3d_implacable_telephone9/dorm3d_implacable_telephone9",
+			wait = 2,
+			say = "Do you prefer a deeper or more delicate flavour?",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -280,9 +280,9 @@ return {
 			}
 		},
 		{
-			say = "Or perhaps you'd like to try something just a touch more...dangerous? I made it specially...and I DO recommend it.",
-			wait = 2,
 			voice = "event:/dorm/dorm3d_implacable_telephone10/dorm3d_implacable_telephone10",
+			wait = 2,
+			say = "Or perhaps you'd like to try something just a touch more...dangerous? I made it specially...and I DO recommend it.",
 			options = {
 				{
 					content = "It's hard to choose. Can I try them all?",
@@ -319,9 +319,9 @@ return {
 			}
 		},
 		{
-			say = "Heehee, aren't you greedy? Your honesty with your desires is really very stirring.",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_implacable_telephone11/dorm3d_implacable_telephone11",
+			wait = 1,
+			say = "Heehee, aren't you greedy? Your honesty with your desires is really very stirring.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -352,9 +352,9 @@ return {
 			}
 		},
 		{
-			say = "So, would you come by tonight?",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_implacable_telephone12/dorm3d_implacable_telephone12",
+			wait = 1,
+			say = "So, would you come by tonight?",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -385,9 +385,9 @@ return {
 			}
 		},
 		{
-			say = "I'll make sure it's all ready for you. And then...",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_implacable_telephone13/dorm3d_implacable_telephone13",
+			wait = 1,
+			say = "I'll make sure it's all ready for you. And then...",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -418,9 +418,9 @@ return {
 			}
 		},
 		{
-			say = "While you're tasting it, I'll take my time to drink in the expressions you make, and every exhalation that leaves you.",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_implacable_telephone14/dorm3d_implacable_telephone14",
+			wait = 1,
+			say = "While you're tasting it, I'll take my time to drink in the expressions you make, and every exhalation that leaves you.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -451,9 +451,9 @@ return {
 			}
 		},
 		{
-			say = "I want you to tell me the true flavour you seek, in the warm candlelight.",
-			wait = 2,
 			voice = "event:/dorm/dorm3d_implacable_telephone15/dorm3d_implacable_telephone15",
+			wait = 2,
+			say = "I want you to tell me the true flavour you seek, in the warm candlelight.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -484,9 +484,9 @@ return {
 			}
 		},
 		{
-			say = "Wrapped in fragrances and whispers...",
-			wait = 2,
 			voice = "event:/dorm/dorm3d_implacable_telephone16/dorm3d_implacable_telephone16",
+			wait = 2,
+			say = "Wrapped in fragrances and whispers...",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -517,9 +517,9 @@ return {
 			}
 		},
 		{
-			say = "Let's seek something that satisfies both our palates and our hearts...",
-			wait = 2,
 			voice = "event:/dorm/dorm3d_implacable_telephone17/dorm3d_implacable_telephone17",
+			wait = 2,
+			say = "Let's seek something that satisfies both our palates and our hearts...",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {

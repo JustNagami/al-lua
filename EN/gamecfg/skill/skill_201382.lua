@@ -55,8 +55,8 @@ return {
 			}
 		}
 	},
-	id = 201382,
-	name = "2025狮UR活动 女王之光号",
 	cd = 0,
-	painting = "yilishabai_alter"
+	name = "2025狮UR活动 女王之光号",
+	painting = "yilishabai_alter",
+	id = 201382
 }

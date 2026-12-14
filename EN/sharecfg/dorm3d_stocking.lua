@@ -11,12 +11,12 @@ pg.base.dorm3d_stocking = {}
 
 ;(function()
 	pg.base.dorm3d_stocking[1] = {
-		character_position = "Pos500510",
 		character_action = "IK_sp01_idle01",
-		id = 1,
-		skin_id = 307071,
 		character_id = 30707,
+		skin_id = 307071,
 		camera = "Cam500510",
+		id = 1,
+		character_position = "Pos500510",
 		enable_drag = {
 			1,
 			0
@@ -68,12 +68,12 @@ pg.base.dorm3d_stocking = {}
 		}
 	}
 	pg.base.dorm3d_stocking[2] = {
-		character_position = "Pos500540",
 		character_action = "IK_sp01_idle03",
-		id = 2,
-		skin_id = 307071,
 		character_id = 30707,
+		skin_id = 307071,
 		camera = "Cam500540",
+		id = 2,
+		character_position = "Pos500540",
 		enable_drag = {
 			1,
 			1

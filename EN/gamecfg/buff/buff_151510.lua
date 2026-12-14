@@ -15,10 +15,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				target = "TargetSelf",
 				skill_id = 151511,
+				minWeaponNumber = 1,
 				check_weapon = true,
+				target = "TargetSelf",
 				index = {
 					1,
 					2
@@ -35,10 +35,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				target = "TargetSelf",
 				skill_id = 151511,
+				minWeaponNumber = 1,
 				check_weapon = true,
+				target = "TargetSelf",
 				index = {
 					1,
 					2
@@ -56,8 +56,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.2,
-				target = "TargetSelf",
 				skill_id = 151512,
+				target = "TargetSelf",
 				quota = 1
 			}
 		}
@@ -75,12 +75,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151510,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151510,
+	color = "blue",
 	icon = 151510,
 	last_effect = ""
 }

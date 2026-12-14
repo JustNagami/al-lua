@@ -16,9 +16,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 200920,
 				time = 25,
-				target = "TargetSelf",
-				skill_id = 200920
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -27,14 +27,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "2024阿尔萨斯活动 死神之桥 攻击",
 	time = 0,
-	color = "yellow",
+	name = "2024阿尔萨斯活动 死神之桥 攻击",
+	init_effect = "",
+	id = 200924,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 200924,
+	color = "yellow",
 	icon = 200924,
 	last_effect = ""
 }

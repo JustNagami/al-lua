@@ -17,10 +17,10 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 300,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 300,
 								setAI = 70278
 							}
 						}
@@ -29,8 +29,8 @@ return {
 			}
 		}
 	},
-	id = 201413,
-	name = "2025狮UR活动 剧情战触发 召唤塞壬航母",
 	cd = 0,
-	painting = 0
+	name = "2025狮UR活动 剧情战触发 召唤塞壬航母",
+	painting = 0,
+	id = 201413
 }

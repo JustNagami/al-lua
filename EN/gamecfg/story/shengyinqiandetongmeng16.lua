@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-marcopolo",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,19 +32,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_534",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_534",
 			say = "With Hierophant's assistance, the Ritual of Descent ended in success.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_534",
 			hidePaintObj = true,
 			say = "Marco Polo had appeared out of thin air in Avignon's cathedral, just like in test site theta.",
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_534",
 			hidePaintObj = true,
 			say = "After smugly making her grand entrance, she was markedly disappointed to find that she was in Avignon instead of Rome.",
@@ -100,27 +100,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_534",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_534",
 			say = "Köln returns to the cathedral and requests that Marco Polo accompany her to Brandenburg for the coronation.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_534",
 			hidePaintObj = true,
 			say = "However...",
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_534",
 			hidePaintObj = true,
 			say = "Marco Polo waves a hand, causing a pedestal to rise up from the cathedral floor.",
@@ -165,11 +165,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The original Hagiobull... Well done, rescuing it from Rome.",
@@ -194,11 +194,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "There's a copy of the Hagiobull in Brandenburg, too...",
@@ -208,11 +208,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yes, a copy. I require the original.",
@@ -252,11 +252,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "...Patterns?",
@@ -296,11 +296,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That is where the value of the original lies.",
@@ -343,10 +343,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh? Treating me like little more than a warm body now, are you?",
 			typewriter = {
 				speed = 0.05,
@@ -357,10 +357,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's been ages since someone looked down on me so.",
 			typewriter = {
 				speed = 0.05,
@@ -368,11 +368,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Excuse you. I require an assistant for the ritual – do you consider yourself worthy, or not?",
@@ -385,10 +385,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm... I'm sure Z2 would be more than happy to learn.",
 			typewriter = {
 				speed = 0.05,
@@ -409,11 +409,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "You're performing a ritual? But what kind?",
@@ -513,11 +513,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "See? I understand your sense of urgency, but you must remain calm.",
@@ -540,11 +540,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Yes, but it would be extremely difficult to have her certified.",
@@ -580,11 +580,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Friedrich der Große... The Hagiobull's list of names includes no such shipgirl.",
@@ -650,11 +650,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "As for the title of Emperor, I've not heard the name Friedrich der Große... Which Frederick is her namesake, exactly? The first, second, or third?",
@@ -680,10 +680,10 @@ return {
 			portrait = 403030,
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
+			actorName = "Prinz Eugen",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Prinz Eugen",
+			hidePaintObj = true,
 			say = "Hmm?",
 			typewriter = {
 				speed = 0.05,
@@ -696,8 +696,8 @@ return {
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Marco Polo",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Pfft...",
 			typewriter = {
@@ -721,11 +721,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "However, the Imperial Summoning Ritual is not recorded within the holy texts...",
@@ -776,11 +776,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Friedrich will do! Leave the summoning ritual to us!",
@@ -818,11 +818,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "While I was investigating the secret messages in the Hagiobull, I found a ritual that seems to fit the description of the Imperial Summoning Ritual.",
@@ -860,11 +860,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Wh-why, of course.",
@@ -915,11 +915,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "The Kingdom of Sicily must exist... Maybe you are right.",
@@ -942,11 +942,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Don't you worry about it. You'll understand when the time comes.",
@@ -956,11 +956,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You summoned me here because you needed my special expertise, no? Then have faith in my decisions!",
@@ -1000,11 +1000,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "A paradox, if I've ever heard one.",
@@ -1042,11 +1042,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Test site ES-131618 – the one with the Sardegnia League – features an intact Apennine Peninsula, while the regions outside of the peninsula are missing.",
@@ -1087,9 +1087,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Are you saying you're going to piece them together?!",
 			typewriter = {
 				speed = 0.05,
@@ -1145,11 +1145,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heheh. The Hagiobull says it is.",
@@ -1159,11 +1159,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You all lack the power to fight the netherworld, don't you?",
@@ -1229,9 +1229,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = ".........",
 			typewriter = {
 				speed = 0.05,
@@ -1336,11 +1336,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "The Apostle",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Don't worry. I have absolute confidence.",

@@ -1,8 +1,8 @@
 return {
-	id = 201367,
-	name = "2025荷兰活动 堤坝防御带",
 	cd = 0,
+	name = "2025荷兰活动 堤坝防御带",
 	painting = 0,
+	id = 201367,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -11,8 +11,8 @@ return {
 				emitter = "BattleBulletEmitter",
 				weapon_id = 3264503,
 				attack_attribute_convert = {
-					attr_type = "fleetGS",
 					A = 80,
+					attr_type = "fleetGS",
 					B = 400
 				}
 			}

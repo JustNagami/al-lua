@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_1",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -65,31 +65,31 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			bgm = "story-spycity-fashion",
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_529",
+			bgm = "story-spycity-fashion",
 			say = "Assistant Officer U-552? Why are you... sleeping on this train?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -114,10 +114,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "\"Commander\"?",
 			typewriter = {
 				speed = 0.05,
@@ -157,11 +157,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I'm not tired. So, are you undercover or something?",
 			typewriter = {
 				speed = 0.05,
@@ -242,11 +242,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You sound awkward. Not used to service work, I take it?",
 			typewriter = {
 				speed = 0.05,
@@ -286,11 +286,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "That makes sense, but...",
 			typewriter = {
 				speed = 0.05,
@@ -308,12 +308,12 @@ return {
 			}
 		},
 		{
-			actor = 408141,
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Assistant Officer, S0",
 			dir = 1,
 			optionFlag = 1,
+			actor = 408141,
 			nameColor = "#A9F548FF",
 			say = "What? Is being lazy reason enough to get suspicion cast on me?",
 			typewriter = {
@@ -341,12 +341,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Uh-huh. So, did you hear any juicy intel?",
 			typewriter = {
 				speed = 0.05,
@@ -354,12 +354,12 @@ return {
 			}
 		},
 		{
-			actor = 408141,
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Assistant Officer, S0",
 			dir = 1,
 			optionFlag = 1,
+			actor = 408141,
 			nameColor = "#A9F548FF",
 			say = "Look. Espionage takes knowledge and, above all else, patience. Being from Section Zero, I need to put more importance on staying hidden than relaying information.",
 			typewriter = {
@@ -372,11 +372,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "In other words, you haven't.",
 			typewriter = {
 				speed = 0.05,
@@ -418,12 +418,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "And what exactly is the issue at its core?",
 			typewriter = {
 				speed = 0.05,
@@ -450,12 +450,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Okay. Have you found it or not?",
 			typewriter = {
 				speed = 0.05,
@@ -478,12 +478,12 @@ return {
 			}
 		},
 		{
-			actor = 408141,
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Assistant Officer, S0",
 			dir = 1,
 			optionFlag = 1,
+			actor = 408141,
 			nameColor = "#A9F548FF",
 			say = "But trust me, Advisor, I had a reason for it. Don't make me a suspect just because I was a little lazy.",
 			typewriter = {
@@ -511,12 +511,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "So, you have it, but you don't have it?",
 			typewriter = {
 				speed = 0.05,
@@ -543,12 +543,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -556,12 +556,12 @@ return {
 			}
 		},
 		{
-			actor = 408141,
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Assistant Officer, S0",
 			dir = 1,
 			optionFlag = 1,
+			actor = 408141,
 			nameColor = "#A9F548FF",
 			say = "Ahem... I've already sent in everything I've gathered.",
 			typewriter = {
@@ -589,12 +589,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Who'd you send it to?",
 			typewriter = {
 				speed = 0.05,
@@ -617,12 +617,12 @@ return {
 			}
 		},
 		{
-			actor = 408141,
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Assistant Officer, S0",
 			dir = 1,
 			optionFlag = 1,
+			actor = 408141,
 			nameColor = "#A9F548FF",
 			say = "Go talk to her and she should clear my name for you!",
 			typewriter = {
@@ -631,12 +631,12 @@ return {
 			}
 		},
 		{
-			actor = 408141,
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Assistant Officer, S0",
 			dir = 1,
 			optionFlag = 2,
+			actor = 408141,
 			nameColor = "#A9F548FF",
 			say = "...But what?",
 			typewriter = {
@@ -649,11 +649,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "No, forget it. The weather IS perfect weather for a nap, so I can't blame you.",
 			typewriter = {
 				speed = 0.05,
@@ -665,11 +665,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "This isn't a bad opportunity to take a break.",
 			typewriter = {
 				speed = 0.05,
@@ -771,12 +771,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I'd be even more satisfied if you had any intel for me.",
 			typewriter = {
 				speed = 0.05,
@@ -788,12 +788,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "Special Advisor",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 408141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Still, I'm eager to see the fruits of your work.",
 			typewriter = {
 				speed = 0.05,
@@ -848,28 +848,28 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_529",
-			factiontag = "Director",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Akashi",
+			factiontag = "Director",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_529",
 			say = "Aaand cut, nya!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

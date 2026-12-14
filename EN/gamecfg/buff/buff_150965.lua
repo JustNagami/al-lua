@@ -6,9 +6,9 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
+				number = 0.5,
 				bulletID = 167421,
-				number = 0.5
+				attr = "cri"
 			}
 		},
 		{
@@ -17,9 +17,9 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
+				number = 0.5,
 				bulletID = 167422,
-				number = 0.5
+				attr = "cri"
 			}
 		},
 		{
@@ -28,9 +28,9 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
+				number = 0.5,
 				bulletID = 167423,
-				number = 0.5
+				attr = "cri"
 			}
 		},
 		{
@@ -39,9 +39,9 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
+				number = 0.5,
 				bulletID = 167424,
-				number = 0.5
+				attr = "cri"
 			}
 		},
 		{
@@ -50,9 +50,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
+				skill_id = 150964,
 				maxTargetNumber = 0,
 				target = "TargetSelf",
-				skill_id = 150964,
 				check_target = {
 					"TargetAllHarm",
 					"TargetShipTag"
@@ -68,9 +68,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
+				skill_id = 150960,
 				maxTargetNumber = 0,
 				target = "TargetSelf",
-				skill_id = 150960,
 				check_target = {
 					"TargetAllHarm",
 					"TargetShipTag"
@@ -112,12 +112,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 150965,
 	time = 5,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150965,
+	color = "red",
 	icon = 150960,
 	last_effect = ""
 }

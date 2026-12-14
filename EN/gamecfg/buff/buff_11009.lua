@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 11009,
 	time = 3,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 11009,
+	color = "red",
 	icon = 11000,
 	last_effect = "",
 	effect_list = {
@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				skill_id = 11009,
 				target = "TargetSelf",
+				skill_id = 11009,
 				check_target = {
 					"TargetSelf",
 					"TargetShipType"

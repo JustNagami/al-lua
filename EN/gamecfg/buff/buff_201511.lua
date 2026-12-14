@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025白凤UR活动 EX 烟雾玉烟雾效果",
 	init_effect = "",
+	name = "2025白凤UR活动 EX 烟雾玉烟雾效果",
+	time = 0,
 	stack = 1,
 	id = 201511,
 	picture = "",

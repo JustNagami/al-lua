@@ -69,16 +69,16 @@ pg.base.activity_ryza_recipe = {}
 
 ;(function()
 	pg.base.activity_ryza_recipe[10] = {
-		display = "An Augment Module for Reisalin Stout. A constantly glowing staff. It continues to give off a bright, dazzling light even if you don't do anything. It's said that its light makes the hearts of everyone it shines on brighter.",
 		rarity = 4,
+		display = "An Augment Module for Reisalin Stout. A constantly glowing staff. It continues to give off a bright, dazzling light even if you don't do anything. It's said that its light makes the hearts of everyone it shines on brighter.",
 		prop_type = "",
 		type = 1,
-		name = "Sparkling Reverie",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/10360",
-		id = 10,
+		name = "Sparkling Reverie",
 		version = 1,
+		shape = 0,
+		id = 10,
+		icon = "equips/10360",
 		item_id = {
 			21,
 			10360
@@ -98,16 +98,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[20] = {
-		display = "An Augment Module for Klaudia Valentz. This bow is named for the way the arrows it releases shine like stars in the dark. It must be awful seeing someone aim this at you in the darkness...",
 		rarity = 4,
+		display = "An Augment Module for Klaudia Valentz. This bow is named for the way the arrows it releases shine like stars in the dark. It must be awful seeing someone aim this at you in the darkness...",
 		prop_type = "",
 		type = 1,
-		name = "Astrumnox",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/10380",
-		id = 20,
+		name = "Astrumnox",
 		version = 1,
+		shape = 0,
+		id = 20,
+		icon = "equips/10380",
 		item_id = {
 			21,
 			10380
@@ -127,16 +127,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[30] = {
-		display = "An Augment Module for Patricia Abelheim. A sentient sword that chooses its own wielder. If a warrior doesn't have a proud soul, they'll never be able to use it no matter how skilled they might be.",
 		rarity = 4,
+		display = "An Augment Module for Patricia Abelheim. A sentient sword that chooses its own wielder. If a warrior doesn't have a proud soul, they'll never be able to use it no matter how skilled they might be.",
 		prop_type = "",
 		type = 1,
-		name = "Edel Schwert",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/10400",
-		id = 30,
+		name = "Edel Schwert",
 		version = 1,
+		shape = 0,
+		id = 30,
+		icon = "equips/10400",
 		item_id = {
 			21,
 			10400
@@ -157,16 +157,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[40] = {
-		display = "An Augment Module for Lila Decyrus. A legendary weapon once wielded by warriors of the Oren race. It's said that simply equipping it grants you the strength of nature spirits in your surroundings.",
 		rarity = 4,
+		display = "An Augment Module for Lila Decyrus. A legendary weapon once wielded by warriors of the Oren race. It's said that simply equipping it grants you the strength of nature spirits in your surroundings.",
 		prop_type = "",
 		type = 1,
-		name = "Oren Herald",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/10420",
-		id = 40,
+		name = "Oren Herald",
 		version = 1,
+		shape = 0,
+		id = 40,
+		icon = "equips/10420",
 		item_id = {
 			21,
 			10420
@@ -189,16 +189,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[50] = {
-		display = "An Augment Module for Serri Glaus. This band was once worn by someone known as the Flower Sage. Apparently, this person was always surrounded by flowers, and flowers will bloom wherever the wearer walks.",
 		rarity = 4,
+		display = "An Augment Module for Serri Glaus. This band was once worn by someone known as the Flower Sage. Apparently, this person was always surrounded by flowers, and flowers will bloom wherever the wearer walks.",
 		prop_type = "",
 		type = 1,
-		name = "Grand Floracion",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/10440",
-		id = 50,
+		name = "Grand Floracion",
 		version = 1,
+		shape = 0,
+		id = 50,
+		icon = "equips/10440",
 		item_id = {
 			21,
 			10440
@@ -219,16 +219,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[60] = {
-		display = "An Augment Module for Kala Ideas. A war hammer with an unusual shape. The opposite side of the flat part is just stylish.",
 		rarity = 4,
+		display = "An Augment Module for Kala Ideas. A war hammer with an unusual shape. The opposite side of the flat part is just stylish.",
 		prop_type = "",
 		type = 1,
-		name = "Elder Lily",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/10460",
-		id = 60,
+		name = "Elder Lily",
 		version = 1,
+		shape = 0,
+		id = 60,
+		icon = "equips/10460",
 		item_id = {
 			21,
 			10460
@@ -251,16 +251,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[70] = {
-		display = "An incredibly powerful explosive with fire affinity. Deals damage to the enemy.",
 		rarity = 4,
+		display = "An incredibly powerful explosive with fire affinity. Deals damage to the enemy.",
 		prop_type = "",
 		type = 1,
-		name = "Grand Bomb",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/89420",
-		id = 70,
+		name = "Grand Bomb",
 		version = 1,
+		shape = 0,
+		id = 70,
+		icon = "equips/89420",
 		item_id = {
 			3,
 			89420
@@ -284,16 +284,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[80] = {
-		display = "An incredibly powerful explosive with ice affinity. Deals damage to the enemy.",
 		rarity = 4,
+		display = "An incredibly powerful explosive with ice affinity. Deals damage to the enemy.",
 		prop_type = "",
 		type = 1,
-		name = "Crystal Ice Bomb",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/89440",
-		id = 80,
+		name = "Crystal Ice Bomb",
 		version = 1,
+		shape = 0,
+		id = 80,
+		icon = "equips/89440",
 		item_id = {
 			3,
 			89440
@@ -317,16 +317,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[90] = {
-		display = "An incredibly powerful explosive with lightning affinity. Deals damage to the enemy.",
 		rarity = 4,
+		display = "An incredibly powerful explosive with lightning affinity. Deals damage to the enemy.",
 		prop_type = "",
 		type = 1,
-		name = "Laute Plajig",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/89460",
-		id = 90,
+		name = "Laute Plajig",
 		version = 1,
+		shape = 0,
+		id = 90,
+		icon = "equips/89460",
 		item_id = {
 			3,
 			89460
@@ -350,16 +350,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[100] = {
-		display = "An incredibly powerful explosive with wind affinity. Deals damage to the enemy.",
 		rarity = 4,
+		display = "An incredibly powerful explosive with wind affinity. Deals damage to the enemy.",
 		prop_type = "",
 		type = 1,
-		name = "Wirbel Luft",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/89480",
-		id = 100,
+		name = "Wirbel Luft",
 		version = 1,
+		shape = 0,
+		id = 100,
+		icon = "equips/89480",
 		item_id = {
 			3,
 			89480
@@ -382,16 +382,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[110] = {
-		display = "A hammer that has the power to shake the earth with a single powerful strike. It got its name due to the fact that when the earth shakes and the air trembles, it reminds people of the creation of the world.",
 		rarity = 4,
+		display = "A hammer that has the power to shake the earth with a single powerful strike. It got its name due to the fact that when the earth shakes and the air trembles, it reminds people of the creation of the world.",
 		prop_type = "",
 		type = 1,
-		name = "Genesis Hammer",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/89580",
-		id = 110,
+		name = "Genesis Hammer",
 		version = 1,
+		shape = 0,
+		id = 110,
+		icon = "equips/89580",
 		item_id = {
 			3,
 			89580
@@ -416,16 +416,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[120] = {
-		display = "A bullet that does not require a gun barrel. When you release it toward the target, it will fly around in the sky and then go in a straight line to the target, exploding on impact.",
 		rarity = 4,
+		display = "A bullet that does not require a gun barrel. When you release it toward the target, it will fly around in the sky and then go in a straight line to the target, exploding on impact.",
 		prop_type = "",
 		type = 1,
-		name = "Bubble Bullet",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/89600",
-		id = 120,
+		name = "Bubble Bullet",
 		version = 1,
+		shape = 0,
+		id = 120,
+		icon = "equips/89600",
 		item_id = {
 			3,
 			89600
@@ -453,16 +453,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[130] = {
-		display = "An incredibly powerful explosive. Can lower the enemy's defense.",
 		rarity = 4,
+		display = "An incredibly powerful explosive. Can lower the enemy's defense.",
 		prop_type = "",
 		type = 1,
-		name = "N/A",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/89560",
-		id = 130,
+		name = "N/A",
 		version = 1,
+		shape = 0,
+		id = 130,
+		icon = "equips/89560",
 		item_id = {
 			3,
 			89560
@@ -487,16 +487,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[140] = {
-		display = "An incredibly powerful item. Can lower the enemy's stats, but using it consumes HP.",
 		rarity = 4,
+		display = "An incredibly powerful item. Can lower the enemy's stats, but using it consumes HP.",
 		prop_type = "",
 		type = 1,
-		name = "Apocalypse",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/89540",
-		id = 140,
+		name = "Apocalypse",
 		version = 1,
+		shape = 0,
+		id = 140,
+		icon = "equips/89540",
 		item_id = {
 			3,
 			89540
@@ -529,16 +529,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[150] = {
-		display = "A thin cloth with a mystical pattern. Spread it over yourself to protect against all kinds of attacks.",
 		rarity = 4,
+		display = "A thin cloth with a mystical pattern. Spread it over yourself to protect against all kinds of attacks.",
 		prop_type = "",
 		type = 1,
-		name = "Mystic Robe",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/89520",
-		id = 150,
+		name = "Mystic Robe",
 		version = 1,
+		shape = 0,
+		id = 150,
+		icon = "equips/89520",
 		item_id = {
 			3,
 			89520
@@ -569,16 +569,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[160] = {
-		display = "A powerful medicine said to heal all illness and injuries, and even revive the dead. It's one of alchemy's greatest creations, and only a handful of alchemists are skilled enough to make it.",
 		rarity = 4,
+		display = "A powerful medicine said to heal all illness and injuries, and even revive the dead. It's one of alchemy's greatest creations, and only a handful of alchemists are skilled enough to make it.",
 		prop_type = "",
 		type = 1,
-		name = "Elixir",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/89500",
-		id = 160,
+		name = "Elixir",
 		version = 1,
+		shape = 0,
+		id = 160,
+		icon = "equips/89500",
 		item_id = {
 			3,
 			89500
@@ -607,16 +607,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[170] = {
-		display = "A harmonica that will convey your feelings and thoughts through its sound. It provides various enhancements both to the one who plays it and to those who hear it.",
 		rarity = 4,
+		display = "A harmonica that will convey your feelings and thoughts through its sound. It provides various enhancements both to the one who plays it and to those who hear it.",
 		prop_type = "",
 		type = 1,
-		name = "Energianica",
 		item_num = 1,
-		shape = 0,
-		icon = "equips/89620",
-		id = 170,
+		name = "Energianica",
 		version = 1,
+		shape = 0,
+		id = 170,
+		icon = "equips/89620",
 		item_id = {
 			3,
 			89620
@@ -635,16 +635,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[180] = {
-		display = "Contains a random Alchemist's Workshop-themed gear skin.",
 		rarity = 4,
+		display = "Contains a random Alchemist's Workshop-themed gear skin.",
 		prop_type = "",
 		type = 2,
-		name = "Random Gear Skin Box (Atelier Ryza)",
 		item_num = 10,
-		shape = 0,
-		icon = "props/appearanceboxlaisha",
-		id = 180,
+		name = "Random Gear Skin Box (Atelier Ryza)",
 		version = 1,
+		shape = 0,
+		id = 180,
+		icon = "props/appearanceboxlaisha",
 		item_id = {
 			2,
 			30373
@@ -669,16 +669,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[190] = {
-		display = "An item resembling a keycard, made from combining the other four keys. It should slot into the device by the barrier's door at the Central Foundation.",
 		rarity = 3,
+		display = "An item resembling a keycard, made from combining the other four keys. It should slot into the device by the barrier's door at the Central Foundation.",
 		prop_type = "",
 		type = 2,
-		name = "Central Foundation Key",
 		item_num = 1,
-		shape = 0,
-		icon = "props/ryza_item_31",
-		id = 190,
+		name = "Central Foundation Key",
 		version = 1,
+		shape = 0,
+		id = 190,
+		icon = "props/ryza_item_31",
 		item_id = {
 			1001,
 			31
@@ -692,16 +692,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[200] = {
-		display = "A sculpture made from materials gathered among the ruins, commemorating the glorious adventure you've had. Obtained from the collab event The Alchemist and the Archipelago of Secrets.\n \"...Yup, this is also a barrel! \"",
 		rarity = 4,
+		display = "A sculpture made from materials gathered among the ruins, commemorating the glorious adventure you've had. Obtained from the collab event The Alchemist and the Archipelago of Secrets.\n \"...Yup, this is also a barrel! \"",
 		prop_type = "",
 		type = 2,
-		name = "Ruins Explorer Sculpture",
 		item_num = 1,
-		shape = 0,
-		icon = "furnitureicon/chuanmo/lianjinxunzhangicon",
-		id = 200,
+		name = "Ruins Explorer Sculpture",
 		version = 1,
+		shape = 0,
+		id = 200,
+		icon = "furnitureicon/chuanmo/lianjinxunzhangicon",
 		item_id = {
 			5,
 			239
@@ -728,16 +728,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[210] = {
-		display = "A small bottle containing elemental power. It has an affinity with all elements, which is useful but also makes it difficult to work with.",
 		rarity = 2,
+		display = "A small bottle containing elemental power. It has an affinity with all elements, which is useful but also makes it difficult to work with.",
 		prop_type = "",
 		type = 4,
-		name = "Spirit Bottle",
 		item_num = -1,
-		shape = 0,
-		icon = "props/ryza_item_21",
-		id = 210,
+		name = "Spirit Bottle",
 		version = 1,
+		shape = 0,
+		id = 210,
+		icon = "props/ryza_item_21",
 		item_id = {
 			1001,
 			21
@@ -749,16 +749,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[220] = {
-		display = "A common alchemic compound. A red liquid with fire affinity.",
 		rarity = 3,
+		display = "A common alchemic compound. A red liquid with fire affinity.",
 		prop_type = "",
 		type = 4,
-		name = "Red Neutralizer",
 		item_num = -1,
-		shape = 0,
-		icon = "props/ryza_item_22",
-		id = 220,
+		name = "Red Neutralizer",
 		version = 1,
+		shape = 0,
+		id = 220,
+		icon = "props/ryza_item_22",
 		item_id = {
 			1001,
 			22
@@ -771,16 +771,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[230] = {
-		display = "A common alchemic compound. A blue liquid with ice affinity.",
 		rarity = 3,
+		display = "A common alchemic compound. A blue liquid with ice affinity.",
 		prop_type = "",
 		type = 4,
-		name = "Blue Neutralizer",
 		item_num = -1,
-		shape = 0,
-		icon = "props/ryza_item_23",
-		id = 230,
+		name = "Blue Neutralizer",
 		version = 1,
+		shape = 0,
+		id = 230,
+		icon = "props/ryza_item_23",
 		item_id = {
 			1001,
 			23
@@ -793,16 +793,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[240] = {
-		display = "A common alchemic compound. A yellow liquid with lightning affinity.",
 		rarity = 3,
+		display = "A common alchemic compound. A yellow liquid with lightning affinity.",
 		prop_type = "",
 		type = 4,
-		name = "Yellow Neutralizer",
 		item_num = -1,
-		shape = 0,
-		icon = "props/ryza_item_25",
-		id = 240,
+		name = "Yellow Neutralizer",
 		version = 1,
+		shape = 0,
+		id = 240,
+		icon = "props/ryza_item_25",
 		item_id = {
 			1001,
 			24
@@ -815,16 +815,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[250] = {
-		display = "A common alchemic compound. A green liquid with wind affinity.",
 		rarity = 3,
+		display = "A common alchemic compound. A green liquid with wind affinity.",
 		prop_type = "",
 		type = 4,
-		name = "Green Neutralizer",
 		item_num = -1,
-		shape = 0,
-		icon = "props/ryza_item_24",
-		id = 250,
+		name = "Green Neutralizer",
 		version = 1,
+		shape = 0,
+		id = 250,
+		icon = "props/ryza_item_24",
 		item_id = {
 			1001,
 			25
@@ -837,16 +837,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[260] = {
-		display = "An advanced material created from the four Elemental Cores. Since it has high affinity with all elements, it's extremely useful in alchemy.",
 		rarity = 4,
+		display = "An advanced material created from the four Elemental Cores. Since it has high affinity with all elements, it's extremely useful in alchemy.",
 		prop_type = "",
 		type = 4,
-		name = "Crystal Element",
 		item_num = -1,
-		shape = 0,
-		icon = "props/ryza_item_26",
-		id = 260,
+		name = "Crystal Element",
 		version = 1,
+		shape = 0,
+		id = 260,
+		icon = "props/ryza_item_26",
 		item_id = {
 			1001,
 			26
@@ -860,16 +860,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[270] = {
-		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: increases the FP, AVI, and TRP of your ships.",
 		rarity = 4,
+		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: increases the FP, AVI, and TRP of your ships.",
 		prop_type = "",
 		type = 2,
-		name = "Offense Boost Core",
 		item_num = 2,
-		shape = 0,
-		icon = "props/ryza_item_34",
-		id = 270,
+		name = "Offense Boost Core",
 		version = 1,
+		shape = 0,
+		id = 270,
+		icon = "props/ryza_item_34",
 		item_id = {
 			1001,
 			34
@@ -887,16 +887,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[280] = {
-		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: reduces the DMG taken by your ships.",
 		rarity = 4,
+		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: reduces the DMG taken by your ships.",
 		prop_type = "",
 		type = 2,
-		name = "Defense Boost Core",
 		item_num = 3,
-		shape = 0,
-		icon = "props/ryza_item_35",
-		id = 280,
+		name = "Defense Boost Core",
 		version = 1,
+		shape = 0,
+		id = 280,
+		icon = "props/ryza_item_35",
 		item_id = {
 			1001,
 			35
@@ -914,16 +914,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[290] = {
-		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: in combat, your ships slowly restore HP over time.",
 		rarity = 4,
+		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: in combat, your ships slowly restore HP over time.",
 		prop_type = "",
 		type = 2,
-		name = "Regeneration Core",
 		item_num = 3,
-		shape = 0,
-		icon = "props/ryza_item_36",
-		id = 290,
+		name = "Regeneration Core",
 		version = 1,
+		shape = 0,
+		id = 290,
+		icon = "props/ryza_item_36",
 		item_id = {
 			1001,
 			36
@@ -941,16 +941,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[300] = {
-		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: once per battle, when one of your ship's HP falls beneath 20.0%, she will regain a portion of her HP.",
 		rarity = 4,
+		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: once per battle, when one of your ship's HP falls beneath 20.0%, she will regain a portion of her HP.",
 		prop_type = "",
 		type = 2,
-		name = "Damage Control Core",
 		item_num = 3,
-		shape = 0,
-		icon = "props/ryza_item_37",
-		id = 300,
+		name = "Damage Control Core",
 		version = 1,
+		shape = 0,
+		id = 300,
+		icon = "props/ryza_item_37",
 		item_id = {
 			1001,
 			37
@@ -968,16 +968,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[310] = {
-		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: your fleets will receive supporting barrages during combat that Burn enemies hit.",
 		rarity = 4,
+		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: your fleets will receive supporting barrages during combat that Burn enemies hit.",
 		prop_type = "",
 		type = 2,
-		name = "Covering Fire Core",
 		item_num = 3,
-		shape = 0,
-		icon = "props/ryza_item_38",
-		id = 310,
+		name = "Covering Fire Core",
 		version = 1,
+		shape = 0,
+		id = 310,
+		icon = "props/ryza_item_38",
 		item_id = {
 			1001,
 			38
@@ -995,16 +995,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[320] = {
-		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: your fleets will receive supporting barrages during combat that will temporarily increase the DMG taken by enemies hit.",
 		rarity = 4,
+		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: your fleets will receive supporting barrages during combat that will temporarily increase the DMG taken by enemies hit.",
 		prop_type = "",
 		type = 2,
-		name = "Anti-Armor Volley Core",
 		item_num = 3,
-		shape = 0,
-		icon = "props/ryza_item_39",
-		id = 320,
+		name = "Anti-Armor Volley Core",
 		version = 1,
+		shape = 0,
+		id = 320,
+		icon = "props/ryza_item_39",
 		item_id = {
 			1001,
 			39
@@ -1022,16 +1022,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[330] = {
-		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: your fleets will receive additional EXP from sorties.",
 		rarity = 4,
+		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: your fleets will receive additional EXP from sorties.",
 		prop_type = "",
 		type = 2,
-		name = "Experience Boost Core",
 		item_num = 3,
-		shape = 0,
-		icon = "props/ryza_item_40",
-		id = 330,
+		name = "Experience Boost Core",
 		version = 1,
+		shape = 0,
+		id = 330,
+		icon = "props/ryza_item_40",
 		item_id = {
 			1001,
 			40
@@ -1049,16 +1049,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[340] = {
-		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: your fleets will gain additional Affinity from sorties.",
 		rarity = 4,
+		display = "Can be added to the Core Nexus in The Alchemist and the Archipelago of Secrets, granting the following effect in corresponding event stages: your fleets will gain additional Affinity from sorties.",
 		prop_type = "",
 		type = 2,
-		name = "Affinity Boost Core",
 		item_num = 1,
-		shape = 0,
-		icon = "props/ryza_item_41",
-		id = 340,
+		name = "Affinity Boost Core",
 		version = 1,
+		shape = 0,
+		id = 340,
+		icon = "props/ryza_item_41",
 		item_id = {
 			1001,
 			41
@@ -1076,16 +1076,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[350] = {
-		display = "Resource used to craft, upgrade and convert Augment Modules.",
 		rarity = 3,
+		display = "Resource used to craft, upgrade and convert Augment Modules.",
 		prop_type = "",
 		type = 2,
-		name = "Augment Module Stone T2",
 		item_num = 100,
-		shape = 0,
-		icon = "props/15016",
-		id = 350,
+		name = "Augment Module Stone T2",
 		version = 1,
+		shape = 0,
+		id = 350,
+		icon = "props/15016",
 		item_id = {
 			2,
 			15016
@@ -1097,16 +1097,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1001] = {
-		display = "Yumia Liessfeldt's weapon.\nA gunstaff designed to draw out its maximum potential when used for either shooting or striking. The lamp is lit by condensed mana.",
 		rarity = 3,
+		display = "Yumia Liessfeldt's weapon.\nA gunstaff designed to draw out its maximum potential when used for either shooting or striking. The lamp is lit by condensed mana.",
 		prop_type = "",
 		type = 1,
-		name = "Ephemeral Record",
 		item_num = 1,
-		shape = 1,
-		icon = "props/ryza_item_4",
-		id = 1001,
+		name = "Ephemeral Record",
 		version = 2,
+		shape = 1,
+		id = 1001,
+		icon = "props/ryza_item_4",
 		item_id = {
 			21,
 			14320
@@ -1122,16 +1122,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1002] = {
-		display = "Isla von Duerer's weapon.\nA spear with a tip made from a jewel. Even if the spearhead were to break, it can be replaced without needing to swap out any other part.",
 		rarity = 3,
+		display = "Isla von Duerer's weapon.\nA spear with a tip made from a jewel. Even if the spearhead were to break, it can be replaced without needing to swap out any other part.",
 		prop_type = "",
 		type = 1,
-		name = "Secret Triaina",
 		item_num = 1,
-		shape = 1,
-		icon = "props/ryza_item_4",
-		id = 1002,
+		name = "Secret Triaina",
 		version = 2,
+		shape = 1,
+		id = 1002,
+		icon = "props/ryza_item_4",
 		item_id = {
 			21,
 			14340
@@ -1147,16 +1147,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1003] = {
-		display = "Nina Friede's weapon.\nA pistol and dagger that are compact and easy to wield. The dagger is light and incredibly sharp, while the pistol boasts impressive firepower, though it has strong recoil.",
 		rarity = 3,
+		display = "Nina Friede's weapon.\nA pistol and dagger that are compact and easy to wield. The dagger is light and incredibly sharp, while the pistol boasts impressive firepower, though it has strong recoil.",
 		prop_type = "",
 		type = 1,
-		name = "Huntress",
 		item_num = 1,
-		shape = 1,
-		icon = "props/ryza_item_4",
-		id = 1003,
+		name = "Huntress",
 		version = 2,
+		shape = 1,
+		id = 1003,
+		icon = "props/ryza_item_4",
 		item_id = {
 			21,
 			14360
@@ -1172,16 +1172,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1004] = {
-		display = "Lenja's weapon.\nA weapon with a serrated edge that cuts more like a saw than a sword. The wounds it can create are difficult to heal and prone to scarring.",
 		rarity = 3,
+		display = "Lenja's weapon.\nA weapon with a serrated edge that cuts more like a saw than a sword. The wounds it can create are difficult to heal and prone to scarring.",
 		prop_type = "",
 		type = 1,
-		name = "Hellion Mantis",
 		item_num = 1,
-		shape = 1,
-		icon = "props/ryza_item_4",
-		id = 1004,
+		name = "Hellion Mantis",
 		version = 2,
+		shape = 1,
+		id = 1004,
+		icon = "props/ryza_item_4",
 		item_id = {
 			21,
 			14380
@@ -1197,16 +1197,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1011] = {
-		display = "Its double-ended blade flickers with the power of both fire and lightning. Those who master its use can wield both elemental powers readily.",
 		rarity = 3,
+		display = "Its double-ended blade flickers with the power of both fire and lightning. Those who master its use can wield both elemental powers readily.",
 		prop_type = "",
 		type = 1,
-		name = "Endemeteo",
 		item_num = 1,
-		shape = 1,
-		icon = "props/ryza_item_4",
-		id = 1011,
+		name = "Endemeteo",
 		version = 2,
+		shape = 1,
+		id = 1011,
+		icon = "props/ryza_item_4",
 		item_id = {
 			3,
 			150720
@@ -1222,16 +1222,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1012] = {
-		display = "A grimoire with immense wind power trapped within its pages. Opening it unleashes its full force.",
 		rarity = 3,
+		display = "A grimoire with immense wind power trapped within its pages. Opening it unleashes its full force.",
 		prop_type = "",
 		type = 1,
-		name = "Superior Grimoire",
 		item_num = 1,
-		shape = 1,
-		icon = "props/ryza_item_4",
-		id = 1012,
+		name = "Superior Grimoire",
 		version = 2,
+		shape = 1,
+		id = 1012,
+		icon = "props/ryza_item_4",
 		item_id = {
 			3,
 			150700
@@ -1247,16 +1247,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1013] = {
-		display = "A large sword wrapped in rainbow light. It's imbued with every sort of power imaginable.",
 		rarity = 3,
+		display = "A large sword wrapped in rainbow light. It's imbued with every sort of power imaginable.",
 		prop_type = "",
 		type = 1,
-		name = "Granshine",
 		item_num = 1,
-		shape = 1,
-		icon = "props/ryza_item_4",
-		id = 1013,
+		name = "Granshine",
 		version = 2,
+		shape = 1,
+		id = 1013,
+		icon = "props/ryza_item_4",
 		item_id = {
 			3,
 			150680
@@ -1272,16 +1272,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1014] = {
-		display = "A crystal ball that projects an image of a field of flowers beneath a blue sky. It can heal all the beholder's wounds.",
 		rarity = 3,
+		display = "A crystal ball that projects an image of a field of flowers beneath a blue sky. It can heal all the beholder's wounds.",
 		prop_type = "",
 		type = 1,
-		name = "Panacea Sphere",
 		item_num = 1,
-		shape = 1,
-		icon = "props/ryza_item_4",
-		id = 1014,
+		name = "Panacea Sphere",
 		version = 2,
+		shape = 1,
+		id = 1014,
+		icon = "props/ryza_item_4",
 		item_id = {
 			3,
 			150740
@@ -1297,16 +1297,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1015] = {
-		display = "An armillary sphere with the power of regeneration. Its healing power lies within the jewel in the center.",
 		rarity = 3,
+		display = "An armillary sphere with the power of regeneration. Its healing power lies within the jewel in the center.",
 		prop_type = "",
 		type = 1,
-		name = "Heavenly Armillary",
 		item_num = 1,
-		shape = 1,
-		icon = "props/ryza_item_4",
-		id = 1015,
+		name = "Heavenly Armillary",
 		version = 2,
+		shape = 1,
+		id = 1015,
+		icon = "props/ryza_item_4",
 		item_id = {
 			3,
 			150780
@@ -1322,16 +1322,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1016] = {
-		display = "A cube containing an ancient, horrifying monster. You'd be smart to not try to break the seal.",
 		rarity = 3,
+		display = "A cube containing an ancient, horrifying monster. You'd be smart to not try to break the seal.",
 		prop_type = "",
 		type = 1,
-		name = "Enfer Cube",
 		item_num = 1,
-		shape = 1,
-		icon = "props/ryza_item_4",
-		id = 1016,
+		name = "Enfer Cube",
 		version = 2,
+		shape = 1,
+		id = 1016,
+		icon = "props/ryza_item_4",
 		item_id = {
 			3,
 			150760
@@ -1347,16 +1347,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1017] = {
-		display = "Specialized equipment for tuning the Skynexus Tower's energy. Equipment level 1.",
 		rarity = 3,
+		display = "Specialized equipment for tuning the Skynexus Tower's energy. Equipment level 1.",
 		prop_type = "",
 		type = 2,
-		name = "Skynexus Tower Energy Tuner 1",
 		item_num = 1,
-		shape = 3,
-		icon = "props/yumia_item_28",
-		id = 1017,
+		name = "Skynexus Tower Energy Tuner 1",
 		version = 2,
+		shape = 3,
+		id = 1017,
+		icon = "props/yumia_item_28",
 		item_id = {
 			1001,
 			134
@@ -1373,16 +1373,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1018] = {
-		display = "Specialized equipment for tuning the Skynexus Tower's energy. Equipment level 2.",
 		rarity = 3,
+		display = "Specialized equipment for tuning the Skynexus Tower's energy. Equipment level 2.",
 		prop_type = "",
 		type = 2,
-		name = "Skynexus Tower Energy Tuner 2",
 		item_num = 1,
-		shape = 3,
-		icon = "props/yumia_item_29",
-		id = 1018,
+		name = "Skynexus Tower Energy Tuner 2",
 		version = 2,
+		shape = 3,
+		id = 1018,
+		icon = "props/yumia_item_29",
 		item_id = {
 			1001,
 			135
@@ -1399,16 +1399,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1019] = {
-		display = "Specialized equipment for tuning the Skynexus Tower's energy. Equipment level 3.",
 		rarity = 3,
+		display = "Specialized equipment for tuning the Skynexus Tower's energy. Equipment level 3.",
 		prop_type = "",
 		type = 2,
-		name = "Skynexus Tower Energy Tuner 3",
 		item_num = 1,
-		shape = 3,
-		icon = "props/yumia_item_30",
-		id = 1019,
+		name = "Skynexus Tower Energy Tuner 3",
 		version = 2,
+		shape = 3,
+		id = 1019,
+		icon = "props/yumia_item_30",
 		item_id = {
 			1001,
 			136
@@ -1425,16 +1425,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1020] = {
-		display = "Specialized equipment for tuning the Skynexus Tower's energy. Equipment level 4.",
 		rarity = 3,
+		display = "Specialized equipment for tuning the Skynexus Tower's energy. Equipment level 4.",
 		prop_type = "",
 		type = 2,
-		name = "Skynexus Tower Energy Tuner 4",
 		item_num = 1,
-		shape = 3,
-		icon = "props/yumia_item_31",
-		id = 1020,
+		name = "Skynexus Tower Energy Tuner 4",
 		version = 2,
+		shape = 3,
+		id = 1020,
+		icon = "props/yumia_item_31",
 		item_id = {
 			1001,
 			137
@@ -1451,16 +1451,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1021] = {
-		display = "A basic alchemical solution. Red Neutralizer has an affinity to fire.",
 		rarity = 3,
+		display = "A basic alchemical solution. Red Neutralizer has an affinity to fire.",
 		prop_type = "",
 		type = 2,
-		name = "Red Neutralizer",
 		item_num = -1,
-		shape = 2,
-		icon = "props/yumia_item_23",
-		id = 1021,
+		name = "Red Neutralizer",
 		version = 2,
+		shape = 2,
+		id = 1021,
+		icon = "props/yumia_item_23",
 		item_id = {
 			1001,
 			129
@@ -1472,16 +1472,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1022] = {
-		display = "A basic alchemical solution. Blue Neutralizer has an affinity to ice.",
 		rarity = 3,
+		display = "A basic alchemical solution. Blue Neutralizer has an affinity to ice.",
 		prop_type = "",
 		type = 2,
-		name = "Blue Neutralizer",
 		item_num = -1,
-		shape = 2,
-		icon = "props/yumia_item_24",
-		id = 1022,
+		name = "Blue Neutralizer",
 		version = 2,
+		shape = 2,
+		id = 1022,
+		icon = "props/yumia_item_24",
 		item_id = {
 			1001,
 			130
@@ -1493,16 +1493,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1023] = {
-		display = "A basic alchemical solution. Yellow Neutralizer has an affinity to bolt.",
 		rarity = 3,
+		display = "A basic alchemical solution. Yellow Neutralizer has an affinity to bolt.",
 		prop_type = "",
 		type = 2,
-		name = "Yellow Neutralizer",
 		item_num = -1,
-		shape = 2,
-		icon = "props/yumia_item_25",
-		id = 1023,
+		name = "Yellow Neutralizer",
 		version = 2,
+		shape = 2,
+		id = 1023,
+		icon = "props/yumia_item_25",
 		item_id = {
 			1001,
 			131
@@ -1514,16 +1514,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1024] = {
-		display = "A basic alchemical solution. Green Neutralizer has an affinity to air.",
 		rarity = 3,
+		display = "A basic alchemical solution. Green Neutralizer has an affinity to air.",
 		prop_type = "",
 		type = 2,
-		name = "Green Neutralizer",
 		item_num = -1,
-		shape = 2,
-		icon = "props/yumia_item_26",
-		id = 1024,
+		name = "Green Neutralizer",
 		version = 2,
+		shape = 2,
+		id = 1024,
+		icon = "props/yumia_item_26",
 		item_id = {
 			1001,
 			132
@@ -1535,16 +1535,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1025] = {
-		display = "Neutralizers are fundamental chemicals frequently used in alchemy. This is one was refined to be all-purpose and usable with any and all potential materials.",
 		rarity = 3,
+		display = "Neutralizers are fundamental chemicals frequently used in alchemy. This is one was refined to be all-purpose and usable with any and all potential materials.",
 		prop_type = "",
 		type = 2,
-		name = "Rainbow Neutralizer",
 		item_num = -1,
-		shape = 2,
-		icon = "props/yumia_item_27",
-		id = 1025,
+		name = "Rainbow Neutralizer",
 		version = 2,
+		shape = 2,
+		id = 1025,
+		icon = "props/yumia_item_27",
 		item_id = {
 			1001,
 			133
@@ -1558,16 +1558,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1026] = {
-		display = "Contains a random Alchemist's Workshop (Yumia)-themed gear skin.",
 		rarity = 3,
+		display = "Contains a random Alchemist's Workshop (Yumia)-themed gear skin.",
 		prop_type = "",
 		type = 2,
-		name = "Gear Skin Box (Atelier Yumia)",
 		item_num = 5,
-		shape = 3,
-		icon = "Props/appearanceboxyoumiya",
-		id = 1026,
+		name = "Gear Skin Box (Atelier Yumia)",
 		version = 2,
+		shape = 3,
+		id = 1026,
+		icon = "Props/appearanceboxyoumiya",
 		item_id = {
 			2,
 			30372
@@ -1580,16 +1580,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1027] = {
-		display = "Resource used to craft, upgrade and convert Augment Modules.",
 		rarity = 3,
+		display = "Resource used to craft, upgrade and convert Augment Modules.",
 		prop_type = "",
 		type = 2,
-		name = "Augment Module Stone T2",
 		item_num = 100,
-		shape = 3,
-		icon = "props/15016",
-		id = 1027,
+		name = "Augment Module Stone T2",
 		version = 2,
+		shape = 3,
+		id = 1027,
+		icon = "props/15016",
 		item_id = {
 			2,
 			15016
@@ -1602,16 +1602,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1028] = {
-		display = "A general material used for base-building. Can be used to install wooden objects.",
 		rarity = 3,
+		display = "A general material used for base-building. Can be used to install wooden objects.",
 		prop_type = "",
 		type = 2,
-		name = "Wood Construction Materials",
 		item_num = 30,
-		shape = 3,
-		icon = "Props/65653",
-		id = 1028,
+		name = "Wood Construction Materials",
 		version = 2,
+		shape = 3,
+		id = 1028,
+		icon = "Props/65653",
 		item_id = {
 			1001,
 			138
@@ -1623,16 +1623,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1029] = {
-		display = "A general material used for base-building. Can be used to install stone objects.",
 		rarity = 3,
+		display = "A general material used for base-building. Can be used to install stone objects.",
 		prop_type = "",
 		type = 2,
-		name = "Stone Construction Materials",
 		item_num = 30,
-		shape = 3,
-		icon = "Props/65654",
-		id = 1029,
+		name = "Stone Construction Materials",
 		version = 2,
+		shape = 3,
+		id = 1029,
+		icon = "Props/65654",
 		item_id = {
 			1001,
 			139
@@ -1644,16 +1644,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1030] = {
-		display = "A general material used for base-building. Can be used to install metal objects.",
 		rarity = 3,
+		display = "A general material used for base-building. Can be used to install metal objects.",
 		prop_type = "",
 		type = 2,
-		name = "Metal Construction Materials",
 		item_num = 30,
-		shape = 3,
-		icon = "Props/65655",
-		id = 1030,
+		name = "Metal Construction Materials",
 		version = 2,
+		shape = 3,
+		id = 1030,
+		icon = "Props/65655",
 		item_id = {
 			1001,
 			140
@@ -1665,16 +1665,16 @@ pg.base.activity_ryza_recipe = {}
 		}
 	}
 	pg.base.activity_ryza_recipe[1031] = {
-		display = "A general material used for base-building. Can be used to install plant objects.",
 		rarity = 3,
+		display = "A general material used for base-building. Can be used to install plant objects.",
 		prop_type = "",
 		type = 2,
-		name = "Plants Construction Materials",
 		item_num = 30,
-		shape = 3,
-		icon = "Props/65656",
-		id = 1031,
+		name = "Plants Construction Materials",
 		version = 2,
+		shape = 3,
+		id = 1031,
+		icon = "Props/65656",
 		item_id = {
 			1001,
 			141

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
+			bgm = "theme-lightheven",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "With Elizabeth's cooperation, our team starts heading toward the whale.",
-			bgm = "theme-lightheven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_1",
 			hidePaintObj = true,
 			say = "At first, we walked, until we realized that the \"clouds\" around us had identical properties to water. So the girls deployed their riggings.",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_1",
 			hidePaintObj = true,
 			say = "We should be able to reach the whale by traveling from cloud to cloud.",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_1",
 			hidePaintObj = true,
 			say = "Before we do that, though, there's an issue that needs to be resolved.",
@@ -68,8 +68,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_huiguangzhicheng_1",
 			dir = 1,
+			bgName = "bg_huiguangzhicheng_1",
 			bgm = "battle-ashes-theme",
 			actor = 901070,
 			nameColor = "#5CE6FF",
@@ -84,17 +84,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -105,10 +105,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "What? But one's sensors aren't detecting anything.",
 			painting = {
 				alpha = 0.3,
@@ -123,10 +123,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I think they're using cloaking technology...",
 			painting = {
 				alpha = 0.3,
@@ -153,10 +153,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Signals detected! They are approaching from opposite directions! Requesting orders!",
 			painting = {
 				alpha = 0.3,
@@ -204,27 +204,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
-			bgName = "bg_huiguangzhicheng_1",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
+			bgName = "bg_huiguangzhicheng_1",
 			say = "The Ashes acknowledge our non-hostile intent and turn off their cloaking devices, showing themselves.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -235,10 +235,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I'm Wichita, this is Kimberly. We're with the Ashes. You don't look the least bit surprised to see us.",
 			painting = {
 				alpha = 0.3,
@@ -265,10 +265,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Set foot in the what now? Oh, you mean this place. You created it, didn't you?",
 			painting = {
 				alpha = 0.3,
@@ -295,10 +295,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I want to know who exactly. Which one of you did it?",
 			painting = {
 				alpha = 0.3,
@@ -325,10 +325,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Why?",
 			painting = {
 				alpha = 0.3,
@@ -355,10 +355,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Ahh. So you're the people from test site beta.",
 			painting = {
 				alpha = 0.3,
@@ -373,10 +373,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You're test site beta? That explains a lot.",
 			painting = {
 				alpha = 0.3,
@@ -391,10 +391,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "We know all about you. Had a big battle a while back, didn't you?",
 			painting = {
 				alpha = 0.3,
@@ -445,10 +445,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Just fine. She's working on something big back at our hideout.",
 			painting = {
 				alpha = 0.3,
@@ -463,10 +463,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "You sure seem to know a lot. I'm guessing you're the Commander I've heard so much about.",
 			painting = {
 				alpha = 0.3,
@@ -493,10 +493,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Figures. Hiryuu was right – just seeing ya brings back fond memories.",
 			painting = {
 				alpha = 0.3,
@@ -511,10 +511,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Know what I mean, Kimberly?",
 			painting = {
 				alpha = 0.3,
@@ -529,10 +529,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Yes. I'm... reminded, too.",
 			painting = {
 				alpha = 0.3,
@@ -547,10 +547,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "A lot has changed since you and Enterprise met. Been making some odd decisions lately. Her letting in Friedrich was one of 'em.",
 			painting = {
 				alpha = 0.3,
@@ -565,10 +565,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Have to admit, though, she's been doing good.",
 			painting = {
 				alpha = 0.3,
@@ -583,10 +583,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Tell ya what, I'll bite – who are you, exactly?",
 			painting = {
 				alpha = 0.3,
@@ -625,10 +625,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I've already told you who you are! You're the mysterious assistant!",
 			painting = {
 				alpha = 0.3,
@@ -640,8 +640,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -653,10 +653,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Never heard of a \"mysterious assistant\" before. Ring any bells, Kimberly?",
 			painting = {
 				alpha = 0.3,
@@ -671,10 +671,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Not sure. If I have any memories of such a person, they're buried deep.",
 			painting = {
 				alpha = 0.3,
@@ -689,10 +689,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I'll ask Enterprise later back at the base. You there, the shortie – how do you know the \"assistant\"?",
 			painting = {
 				alpha = 0.3,
@@ -707,10 +707,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "I have a name! It's Miss D!",
 			painting = {
 				alpha = 0.3,
@@ -722,8 +722,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -735,10 +735,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Sure ain't a name I've ever heard before. You got something to hide?",
 			painting = {
 				alpha = 0.3,
@@ -753,10 +753,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "None of your business! All you need to know is my name is Miss D!",
 			painting = {
 				alpha = 0.3,
@@ -768,8 +768,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -781,10 +781,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "I don't trust that rat. She's obviously a damn Antiochus! Bet she's a spy who's infiltrated test site beta!",
 			painting = {
 				alpha = 0.3,
@@ -799,10 +799,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "YOU'RE a spy!",
 			painting = {
 				alpha = 0.3,
@@ -814,8 +814,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -827,10 +827,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Ya hear that? She didn't deny being an Antiochus!",
 			painting = {
 				alpha = 0.3,
@@ -857,10 +857,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Bullshit. I've fought Death more times than I can remember and that sure ain't her.",
 			painting = {
 				alpha = 0.3,
@@ -875,10 +875,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Ya see that whale in the sky? THAT'S Death.",
 			painting = {
 				alpha = 0.3,
@@ -893,10 +893,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Huh?! You're a big fat moron! The faker duped you, moron!",
 			painting = {
 				alpha = 0.3,
@@ -908,8 +908,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -921,10 +921,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Call me a moron again and you're getting it, you little shit.",
 			painting = {
 				alpha = 0.3,
@@ -939,10 +939,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "Eek!",
 			painting = {
 				alpha = 0.3,
@@ -954,8 +954,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -967,10 +967,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "She's just a kid. Don't threaten her.",
 			painting = {
 				alpha = 0.3,
@@ -985,10 +985,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Sure, she's a kid, and kids need to be put in their place.",
 			painting = {
 				alpha = 0.3,
@@ -1003,10 +1003,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Anyway... If that half-pint is with you people, that changes things. We'll leave the Antiochus alone as long as she doesn't mess with us.",
 			painting = {
 				alpha = 0.3,
@@ -1018,12 +1018,12 @@ return {
 			}
 		},
 		{
-			actor = 900432,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900432,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "We've still gotta do something about that spatial impact event, though. Just hope we won't have to fight each other over it.",
 			painting = {
 				alpha = 0.3,
@@ -1038,10 +1038,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "That's what you came here for, right? To measure it?",
 			painting = {
 				alpha = 0.3,
@@ -1068,10 +1068,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Really, huh? We didn't know about the whale 'til we got here. Guessing you knew about it from the start.",
 			painting = {
 				alpha = 0.3,
@@ -1086,10 +1086,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "That thing is a giant database with fins, you know.",
 			painting = {
 				alpha = 0.3,
@@ -1128,10 +1128,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Speak of the devil, as they say... Yeah, we detected her as soon as we stepped inside the... \"Martyrium.\"",
 			painting = {
 				alpha = 0.3,
@@ -1143,12 +1143,12 @@ return {
 			}
 		},
 		{
-			actor = 900432,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900432,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "But here's the thing. We work best alone.",
 			painting = {
 				alpha = 0.3,
@@ -1163,10 +1163,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Best I can do is agree to keep out of your hair if you keep out of ours.",
 			painting = {
 				alpha = 0.3,
@@ -1205,10 +1205,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "Yeah. Same to you.",
 			painting = {
 				alpha = 0.3,

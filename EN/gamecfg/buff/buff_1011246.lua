@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 10,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "10s DOT",
 	stack = 1,
@@ -15,11 +15,11 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0,
 				attr = "torpedoPower",
-				number = 179,
 				time = 1,
 				dotType = 2,
-				k = 0
+				number = 179
 			}
 		},
 		{

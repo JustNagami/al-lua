@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0.1,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "优米雅 武技对轻根据敌人远近选择",
 	stack = 2,

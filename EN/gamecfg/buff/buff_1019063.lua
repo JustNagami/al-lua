@@ -9,8 +9,8 @@ return {
 				quota = 4,
 				initialCD = true,
 				time = 0.5,
-				target = "TargetSelf",
-				skill_id = 1019061
+				skill_id = 1019061,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -20,8 +20,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 2,
+				target = "TargetSelf",
 				skill_id = 1019062
 			}
 		}
@@ -36,14 +36,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 3,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 1019062,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1019062,
+	color = "blue",
 	icon = 1019062,
 	last_effect = ""
 }

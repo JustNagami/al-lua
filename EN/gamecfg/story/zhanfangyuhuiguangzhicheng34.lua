@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgmDelay = 2,
-			mode = 1,
-			asideType = 3,
-			stopbgm = true,
 			blackBg = true,
+			mode = 1,
+			bgmDelay = 2,
 			bgm = "story-startravel",
+			stopbgm = true,
+			asideType = 3,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -43,20 +43,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
-			say = "I gather up my resolve and open the door to my lounge.",
 			bgm = "story-richang-sooth",
+			say = "I gather up my resolve and open the door to my lounge.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "The inside looks practically the same as I left it. There's no one here to welcome me back, either.",
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Computer",
+			side = 2,
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",

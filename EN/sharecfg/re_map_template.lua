@@ -64,12 +64,12 @@ pg.base.re_map_template = {}
 
 ;(function()
 	pg.base.re_map_template[1] = {
-		activity_id = 0,
 		name = "Visitors Dyed in Red",
-		id = 1,
-		activity_type = 1,
 		memory_group = 108,
 		bg = "temp_hongran",
+		activity_id = 0,
+		id = 1,
+		activity_type = 1,
 		order = 1,
 		config_data = {
 			2100001,
@@ -136,12 +136,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[2] = {
-		activity_id = 0,
 		name = "Strive, Wish, and Strategize",
-		id = 2,
-		activity_type = 2,
 		memory_group = 101,
 		bg = "temp_zjiandui",
+		activity_id = 0,
+		id = 2,
+		activity_type = 2,
 		order = 2,
 		config_data = {
 			2200001,
@@ -181,12 +181,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[4] = {
-		activity_id = 0,
 		name = "Winter's Crown",
-		id = 4,
-		activity_type = 1,
 		memory_group = 123,
 		bg = "temp_lingdong",
+		activity_id = 0,
+		id = 4,
+		activity_type = 1,
 		order = 4,
 		config_data = {
 			2100021,
@@ -253,12 +253,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[5] = {
-		activity_id = 0,
 		name = "The Pursuit of Graf Spee",
-		id = 5,
-		activity_type = 2,
 		memory_group = 117,
 		bg = "temp_sipei",
+		activity_id = 0,
+		id = 5,
+		activity_type = 2,
 		order = 5,
 		config_data = {
 			2200011,
@@ -291,12 +291,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[6] = {
-		activity_id = 0,
 		name = "Divergent Chessboard",
-		id = 6,
-		activity_type = 1,
 		memory_group = 102,
 		bg = "temp_yisege",
+		activity_id = 0,
+		id = 6,
+		activity_type = 1,
 		order = 7,
 		config_data = {
 			2100041,
@@ -371,12 +371,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[7] = {
-		activity_id = 0,
 		name = "Fallen Wings",
-		id = 7,
-		activity_type = 1,
 		memory_group = 115,
 		bg = "temp_zhuiluo",
+		activity_id = 0,
+		id = 7,
+		activity_type = 1,
 		order = 6,
 		config_data = {
 			2100061,
@@ -443,12 +443,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[8] = {
-		activity_id = 0,
 		name = "Iris of Light and Dark",
-		id = 8,
-		activity_type = 1,
 		memory_group = 133,
 		bg = "temp_yuanwei",
+		activity_id = 0,
+		id = 8,
+		activity_type = 1,
 		order = 9,
 		config_data = {
 			2100081,
@@ -515,12 +515,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[9] = {
-		activity_id = 0,
 		name = "Ink-Stained Steel Sakura",
-		id = 9,
-		activity_type = 1,
 		memory_group = 131,
 		bg = "temp_moran",
+		activity_id = 0,
+		id = 9,
+		activity_type = 1,
 		order = 10,
 		config_data = {
 			2100101,
@@ -587,12 +587,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[10] = {
-		activity_id = 0,
 		name = "Glorious Battle",
-		id = 10,
-		activity_type = 2,
 		memory_group = 109,
 		bg = "temp_guangrong",
+		activity_id = 0,
+		id = 10,
+		activity_type = 2,
 		order = 8,
 		config_data = {
 			2200021,
@@ -632,12 +632,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[11] = {
-		activity_id = 0,
 		name = "Crimson Echoes",
-		id = 11,
-		activity_type = 1,
 		memory_group = 148,
 		bg = "temp_tiancheng",
+		activity_id = 0,
+		id = 11,
+		activity_type = 1,
 		order = 11,
 		config_data = {
 			2100121,
@@ -704,12 +704,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[12] = {
-		activity_id = 0,
 		name = "Moonlit Overture",
-		id = 12,
-		activity_type = 2,
 		memory_group = 132,
 		bg = "temp_xinaoerliang",
+		activity_id = 0,
+		id = 12,
+		activity_type = 2,
 		order = 14,
 		config_data = {
 			2200031,
@@ -735,12 +735,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[13] = {
-		activity_id = 0,
 		name = "Scherzo of Iron and Blood",
-		id = 13,
-		activity_type = 1,
 		memory_group = 158,
 		bg = "temp_bisimai",
+		activity_id = 0,
+		id = 13,
+		activity_type = 1,
 		order = 12,
 		config_data = {
 			2100141,
@@ -807,12 +807,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[14] = {
-		activity_id = 0,
 		name = "Passionate Polaris",
-		id = 14,
-		activity_type = 2,
 		memory_group = 172,
 		bg = "temp_ouxiang",
+		activity_id = 0,
+		id = 14,
+		activity_type = 2,
 		order = 13,
 		config_data = {
 			2200041,
@@ -857,12 +857,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[15] = {
-		activity_id = 0,
 		name = "Empyreal Tragicomedy",
-		id = 15,
-		activity_type = 1,
 		memory_group = 167,
 		bg = "temp_beixiju",
+		activity_id = 0,
+		id = 15,
+		activity_type = 1,
 		order = 15,
 		config_data = {
 			2100161,
@@ -937,12 +937,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[16] = {
-		activity_id = 0,
 		name = "The Solomon Ranger",
-		id = 16,
-		activity_type = 2,
 		memory_group = 145,
 		bg = "temp_longxiang",
+		activity_id = 0,
+		id = 16,
+		activity_type = 2,
 		order = 17,
 		config_data = {
 			2200051,
@@ -968,12 +968,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[17] = {
-		activity_id = 0,
 		name = "Ashen Simulacrum",
-		id = 17,
-		activity_type = 1,
 		memory_group = 163,
 		bg = "temp_xiangting",
+		activity_id = 0,
+		id = 17,
+		activity_type = 1,
 		order = 16,
 		config_data = {
 			2100181,
@@ -1056,12 +1056,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[18] = {
-		activity_id = 0,
 		name = "Swirling Cherry Blossoms",
-		id = 18,
-		activity_type = 1,
 		memory_group = 177,
 		bg = "temp_fuying",
+		activity_id = 0,
+		id = 18,
+		activity_type = 1,
 		order = 18,
 		config_data = {
 			2100201,
@@ -1128,12 +1128,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[19] = {
-		activity_id = 0,
 		name = "The Enigma and the Shark",
-		id = 19,
-		activity_type = 2,
 		memory_group = 170,
 		bg = "temp_u110",
+		activity_id = 0,
+		id = 19,
+		activity_type = 2,
 		order = 21,
 		config_data = {
 			2200061,
@@ -1159,12 +1159,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[20] = {
-		activity_id = 0,
 		name = "Universe in Unison",
-		id = 20,
-		activity_type = 2,
 		memory_group = 191,
 		bg = "temp_ouxiang2",
+		activity_id = 0,
+		id = 20,
+		activity_type = 2,
 		order = 20,
 		config_data = {
 			2200071,
@@ -1209,12 +1209,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[21] = {
-		activity_id = 0,
 		name = "Microlayer Medley",
-		id = 21,
-		activity_type = 1,
 		memory_group = 183,
 		bg = "temp_weiceng",
+		activity_id = 0,
+		id = 21,
+		activity_type = 1,
 		order = 21,
 		config_data = {
 			2100221,
@@ -1281,12 +1281,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[22] = {
-		activity_id = 0,
 		name = "Stars of the Shimmering Fjord",
-		id = 22,
-		activity_type = 2,
 		memory_group = 151,
 		bg = "temp_yonggan",
+		activity_id = 0,
+		id = 22,
+		activity_type = 2,
 		order = 22,
 		config_data = {
 			2200081,
@@ -1314,12 +1314,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[23] = {
-		activity_id = 0,
 		name = "Skybound Oratorio",
-		id = 23,
-		activity_type = 1,
 		memory_group = 186,
 		bg = "temp_zhende",
+		activity_id = 0,
+		id = 23,
+		activity_type = 1,
 		order = 23,
 		config_data = {
 			2100241,
@@ -1386,12 +1386,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[24] = {
-		activity_id = 0,
 		name = "The Way Home in the Dark",
-		id = 24,
-		activity_type = 2,
 		memory_group = 185,
 		bg = "temp_taertu",
+		activity_id = 0,
+		id = 24,
+		activity_type = 2,
 		order = 24,
 		config_data = {
 			2200091,
@@ -1417,12 +1417,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[25] = {
-		activity_id = 0,
 		name = "Northern Overture",
-		id = 25,
-		activity_type = 1,
 		memory_group = 181,
 		bg = "temp_qiaba",
+		activity_id = 0,
+		id = 25,
+		activity_type = 1,
 		order = 25,
 		config_data = {
 			2100261,
@@ -1489,12 +1489,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[26] = {
-		activity_id = 0,
 		name = "Aurora Noctis",
-		id = 26,
-		activity_type = 1,
 		memory_group = 188,
 		bg = "temp_hemin",
+		activity_id = 0,
+		id = 26,
+		activity_type = 1,
 		order = 26,
 		config_data = {
 			2100281,
@@ -1561,12 +1561,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[27] = {
-		activity_id = 0,
 		name = "Counterattack Within the Fjord",
-		id = 27,
-		activity_type = 2,
 		memory_group = 187,
 		bg = "temp_aisijimoren",
+		activity_id = 0,
+		id = 27,
+		activity_type = 2,
 		order = 27,
 		config_data = {
 			2200101,
@@ -1592,12 +1592,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[28] = {
-		activity_id = 0,
 		name = "Inverted Orthant",
-		id = 28,
-		activity_type = 1,
 		memory_group = 194,
 		bg = "temp_u37",
+		activity_id = 0,
+		id = 28,
+		activity_type = 1,
 		order = 28,
 		config_data = {
 			2100301,
@@ -1664,12 +1664,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[29] = {
-		activity_id = 0,
 		name = "Dreamwaker's Butterfly",
-		id = 29,
-		activity_type = 1,
 		memory_group = 189,
 		bg = "temp_xinnong",
+		activity_id = 0,
+		id = 29,
+		activity_type = 1,
 		order = 29,
 		config_data = {
 			2100321,
@@ -1744,12 +1744,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[30] = {
-		activity_id = 0,
 		name = "Mirror Involution",
-		id = 30,
-		activity_type = 1,
 		memory_group = 198,
 		bg = "temp_xinzexi",
+		activity_id = 0,
+		id = 30,
+		activity_type = 1,
 		order = 30,
 		config_data = {
 			2100341,
@@ -1816,12 +1816,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[31] = {
-		activity_id = 0,
 		name = "Khorovod of Dawn's Rime",
-		id = 31,
-		activity_type = 1,
 		memory_group = 195,
 		bg = "temp_talin",
+		activity_id = 0,
+		id = 31,
+		activity_type = 1,
 		order = 31,
 		config_data = {
 			2100361,
@@ -1888,12 +1888,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[32] = {
-		activity_id = 0,
 		name = "Sundered Blue",
-		id = 32,
-		activity_type = 2,
 		memory_group = 190,
 		bg = "temp_pulinsidun",
+		activity_id = 0,
+		id = 32,
+		activity_type = 2,
 		order = 32,
 		config_data = {
 			2200111,
@@ -1919,12 +1919,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[33] = {
-		activity_id = 0,
 		name = "The Flame-Touched Dagger",
-		id = 33,
-		activity_type = 2,
 		memory_group = 203,
 		bg = "temp_fuxv",
+		activity_id = 0,
+		id = 33,
+		activity_type = 2,
 		order = 33,
 		config_data = {
 			2200121,
@@ -1950,12 +1950,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[34] = {
-		activity_id = 0,
 		name = "Upon the Shimmering Blue",
-		id = 34,
-		activity_type = 1,
 		memory_group = 202,
 		bg = "temp_daofeng",
+		activity_id = 0,
+		id = 34,
+		activity_type = 1,
 		order = 34,
 		config_data = {
 			2100381,
@@ -2022,12 +2022,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[35] = {
-		activity_id = 0,
 		name = "Daedalian Hymn",
-		id = 35,
-		activity_type = 1,
 		memory_group = 196,
 		bg = "temp_weineituo",
+		activity_id = 0,
+		id = 35,
+		activity_type = 1,
 		order = 35,
 		config_data = {
 			2100401,
@@ -2094,12 +2094,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[36] = {
-		activity_id = 0,
 		name = "Tower of Transcendence",
-		id = 36,
-		activity_type = 1,
 		memory_group = 207,
 		bg = "temp_huteng",
+		activity_id = 0,
+		id = 36,
+		activity_type = 1,
 		order = 36,
 		config_data = {
 			2100421,
@@ -2170,12 +2170,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[37] = {
-		activity_id = 0,
 		name = "Abyssal Refrain",
-		id = 37,
-		activity_type = 1,
 		memory_group = 211,
 		bg = "temp_kalangshitade",
+		activity_id = 0,
+		id = 37,
+		activity_type = 1,
 		order = 37,
 		config_data = {
 			2100441,
@@ -2242,12 +2242,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[38] = {
-		activity_id = 0,
 		name = "Virtual Tower",
-		id = 38,
-		activity_type = 2,
 		memory_group = 212,
 		bg = "temp_diguo",
+		activity_id = 0,
+		id = 38,
+		activity_type = 2,
 		order = 38,
 		config_data = {
 			2200131,
@@ -2291,12 +2291,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[39] = {
-		activity_id = 0,
 		name = "Pledge of the Radiant Court",
-		id = 39,
-		activity_type = 1,
 		memory_group = 218,
 		bg = "temp_qianwei",
+		activity_id = 0,
+		id = 39,
+		activity_type = 1,
 		order = 39,
 		config_data = {
 			2100461,
@@ -2363,12 +2363,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[40] = {
-		activity_id = 0,
 		name = "Aquilifer's Ballade",
-		id = 40,
-		activity_type = 1,
 		memory_group = 223,
 		bg = "temp_luoma",
+		activity_id = 0,
+		id = 40,
+		activity_type = 1,
 		order = 40,
 		config_data = {
 			2100481,
@@ -2435,12 +2435,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[41] = {
-		activity_id = 0,
 		name = "Rondo at Rainbow's End",
-		id = 41,
-		activity_type = 1,
 		memory_group = 215,
 		bg = "temp_aimudeng",
+		activity_id = 0,
+		id = 41,
+		activity_type = 1,
 		order = 41,
 		config_data = {
 			2100501,
@@ -2507,12 +2507,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[42] = {
-		activity_id = 0,
 		name = "Tempesta and the Fountain of Youth",
-		id = 42,
-		activity_type = 2,
 		memory_group = 263,
 		bg = "temp_fengfanv1",
+		activity_id = 0,
+		id = 42,
+		activity_type = 2,
 		order = 42,
 		config_data = {
 			2200141,
@@ -2560,12 +2560,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[43] = {
-		activity_id = 0,
 		name = "Violet Tempest, Blooming Lycoris",
-		id = 43,
-		activity_type = 1,
 		memory_group = 226,
 		bg = "temp_wuzang",
+		activity_id = 0,
+		id = 43,
+		activity_type = 1,
 		order = 43,
 		config_data = {
 			2100521,
@@ -2632,12 +2632,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[44] = {
-		activity_id = 0,
 		name = "Parallel Superimposition",
-		id = 44,
-		activity_type = 1,
 		memory_group = 235,
 		bg = "temp_yuekechengII",
+		activity_id = 0,
+		id = 44,
+		activity_type = 1,
 		order = 44,
 		config_data = {
 			2100541,
@@ -2704,12 +2704,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[45] = {
-		activity_id = 0,
 		name = "Revelations of Dust",
-		id = 45,
-		activity_type = 1,
 		memory_group = 240,
 		bg = "temp_yuanchou",
+		activity_id = 0,
+		id = 45,
+		activity_type = 1,
 		order = 45,
 		config_data = {
 			2100561,
@@ -2776,12 +2776,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[46] = {
-		activity_id = 0,
 		name = "Operation Convergence",
-		id = 46,
-		activity_type = 2,
 		memory_group = 224,
 		bg = "temp_bulunxierde",
+		activity_id = 0,
+		id = 46,
+		activity_type = 2,
 		order = 46,
 		config_data = {
 			2200151,
@@ -2825,12 +2825,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[47] = {
-		activity_id = 0,
 		name = "Anthem of Remembrance",
-		id = 47,
-		activity_type = 2,
 		memory_group = 251,
 		bg = "temp_masaiqu",
+		activity_id = 0,
+		id = 47,
+		activity_type = 2,
 		order = 47,
 		config_data = {
 			2200161,
@@ -2856,12 +2856,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[48] = {
-		activity_id = 0,
 		name = "Confluence of Nothingness",
-		id = 48,
-		activity_type = 1,
 		memory_group = 245,
 		bg = "temp_bisimaiz",
+		activity_id = 0,
+		id = 48,
+		activity_type = 1,
 		order = 48,
 		config_data = {
 			2100581,
@@ -2936,12 +2936,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[49] = {
-		activity_id = 0,
 		name = "Interlude of Illusions",
-		id = 49,
-		activity_type = 2,
 		memory_group = 293,
 		bg = "temp_sitelasibao",
+		activity_id = 0,
+		id = 49,
+		activity_type = 2,
 		order = 49,
 		config_data = {
 			2200171,
@@ -2989,12 +2989,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[50] = {
-		activity_id = 50521,
 		name = "Frostfall",
-		id = 50,
-		activity_type = 3,
 		memory_group = 241,
 		bg = "temp_kuersike",
+		activity_id = 50521,
+		id = 50,
+		activity_type = 3,
 		order = 50,
 		config_data = {
 			1001001,
@@ -3024,12 +3024,12 @@ pg.base.re_map_template = {}
 		}
 	}
 	pg.base.re_map_template[51] = {
-		activity_id = 50522,
 		name = "Welcome to Little Academy",
-		id = 51,
-		activity_type = 3,
 		memory_group = 292,
 		bg = "temp_yaerweite",
+		activity_id = 50522,
+		id = 51,
+		activity_type = 3,
 		order = 51,
 		config_data = {
 			1002001,
@@ -3059,12 +3059,12 @@ pg.base.re_map_template = {}
 		}
 	}
 	pg.base.re_map_template[52] = {
-		activity_id = 0,
 		name = "Tempesta and the Sleeping Sea",
-		id = 52,
-		activity_type = 2,
 		memory_group = 306,
 		bg = "temp_fengfanv2",
+		activity_id = 0,
+		id = 52,
+		activity_type = 2,
 		order = 52,
 		config_data = {
 			2200181,
@@ -3112,12 +3112,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[53] = {
-		activity_id = 0,
 		name = "Tempesta and Islas de Libertád",
-		id = 53,
-		activity_type = 2,
 		memory_group = 344,
 		bg = "temp_fengfanv3",
+		activity_id = 0,
+		id = 53,
+		activity_type = 2,
 		order = 53,
 		config_data = {
 			2200191,
@@ -3165,12 +3165,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[54] = {
-		activity_id = 0,
 		name = "The Fool's Scales",
-		id = 54,
-		activity_type = 1,
 		memory_group = 254,
 		bg = "temp_kelaimengsuo",
+		activity_id = 0,
+		id = 54,
+		activity_type = 1,
 		order = 54,
 		config_data = {
 			2100601,
@@ -3237,12 +3237,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[55] = {
-		activity_id = 0,
 		name = "Effulgence Before Eclipse",
-		id = 55,
-		activity_type = 1,
 		memory_group = 257,
 		bg = "temp_yunxian",
+		activity_id = 0,
+		id = 55,
+		activity_type = 1,
 		order = 55,
 		config_data = {
 			2100621,
@@ -3309,12 +3309,12 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[56] = {
-		activity_id = 0,
 		name = "Whence Flowers Bear No Fruit",
-		id = 56,
-		activity_type = 2,
 		memory_group = 298,
 		bg = "temp_ruifeng",
+		activity_id = 0,
+		id = 56,
+		activity_type = 2,
 		order = 56,
 		config_data = {
 			2200201,

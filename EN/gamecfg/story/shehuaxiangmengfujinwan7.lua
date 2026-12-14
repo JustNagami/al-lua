@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"The Opulent! The Glamorous! Luxury Bay!\n\n<size=45>7 Waterside Canzone</size>",
@@ -17,20 +17,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_164",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "At the end of a hectic day, I relax, leaning against the edge of the pool.",
+			bgName = "star_level_bg_164",
 			bgm = "story-villaisland-light",
+			say = "At the end of a hectic day, I relax, leaning against the edge of the pool.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -68,11 +68,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "I have you now, my darling human... \"You have nowhere to run now.\"",
@@ -82,11 +82,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "Look at you, all lost in thought... Enjoying some alone time, are you?",
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "\"You bad human, leaving Emden unattended.\"",
@@ -146,10 +146,10 @@ return {
 			bgName = "star_level_bg_164",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402074,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "Emden? When did you get here?",
 			typewriter = {
@@ -158,11 +158,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "Heehee... Ever since you entered the pool and became completely defenseless...",
@@ -172,11 +172,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "\"We have been watching you this whole time.\"",
@@ -252,10 +252,10 @@ return {
 			bgName = "star_level_bg_164",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402074,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "I...",
 			typewriter = {
@@ -345,10 +345,10 @@ return {
 			bgName = "star_level_bg_164",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402074,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "Emden...",
 			typewriter = {
@@ -448,11 +448,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "You feel warm wrapped in my embrace, do you not, darling human...? \"There's nowhere to run now...\"",
@@ -523,11 +523,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "Come hither, darling human... \"Together...\"",
@@ -537,11 +537,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "Let us drown... \"Drown for us...\"",

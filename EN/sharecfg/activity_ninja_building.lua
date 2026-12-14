@@ -63,8 +63,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[1] = {
 		time = 0,
 		type = 1,
-		id = 1,
 		need_level = 0,
+		id = 1,
 		default_state = 1,
 		name = {
 			"Longhouses<color=#d57676> (Destroyed)</color>",
@@ -117,8 +117,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[2] = {
 		time = 0,
 		type = 1,
-		id = 2,
 		need_level = 0,
+		id = 2,
 		default_state = 1,
 		name = {
 			"Rice Granary<color=#d57676> (Destroyed)</color>",
@@ -171,8 +171,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[3] = {
 		time = 0,
 		type = 1,
-		id = 3,
 		need_level = 0,
+		id = 3,
 		default_state = 1,
 		name = {
 			"Reservoir<color=#d57676> (Destroyed)</color>",
@@ -223,12 +223,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[4] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 4,
 		need_level = 0,
 		story = "",
+		id = 4,
+		default_state = 1,
 		name = {
 			"Front Gates<color=#d57676> (Destroyed)</color>",
 			"Front Gates"
@@ -267,12 +267,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[5] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 5,
 		need_level = 0,
 		story = "",
+		id = 5,
+		default_state = 1,
 		name = {
 			"Outer Citadel Entrance<color=#d57676> (Destroyed)</color>",
 			"Outer Citadel Entrance"
@@ -311,12 +311,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[6] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 6,
 		need_level = 0,
 		story = "",
+		id = 6,
+		default_state = 1,
 		name = {
 			"Residential Houses<color=#d57676> (Destroyed)</color>",
 			"Residential Houses"
@@ -357,8 +357,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[7] = {
 		time = 0,
 		type = 1,
-		id = 7,
 		need_level = 0,
+		id = 7,
 		default_state = 1,
 		name = {
 			"Ancillary Tower<color=#d57676> (Destroyed)</color>",
@@ -411,8 +411,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[8] = {
 		time = 0,
 		type = 1,
-		id = 8,
 		need_level = 0,
+		id = 8,
 		default_state = 1,
 		name = {
 			"Inner Citadel Bridge<color=#d57676> (Destroyed)</color>",
@@ -465,8 +465,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[9] = {
 		time = 0,
 		type = 1,
-		id = 9,
 		need_level = 0,
+		id = 9,
 		default_state = 1,
 		name = {
 			"Training Ground<color=#d57676> (Destroyed)</color>",
@@ -517,12 +517,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[10] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 10,
 		need_level = 0,
 		story = "",
+		id = 10,
+		default_state = 1,
 		name = {
 			"Courtyard<color=#d57676> (Destroyed)</color>",
 			"Courtyard"
@@ -561,12 +561,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[11] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 11,
 		need_level = 0,
 		story = "",
+		id = 11,
+		default_state = 1,
 		name = {
 			"Three-Storied Watchtower<color=#d57676> (Destroyed)</color>",
 			"Three-Storied Watchtower"
@@ -605,12 +605,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[12] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 12,
 		need_level = 0,
 		story = "",
+		id = 12,
+		default_state = 1,
 		name = {
 			"Enclosure Entrance<color=#d57676> (Destroyed)</color>",
 			"Enclosure Entrance"
@@ -651,8 +651,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[13] = {
 		time = 0,
 		type = 1,
-		id = 13,
 		need_level = 0,
+		id = 13,
 		default_state = 1,
 		name = {
 			"Barracks<color=#d57676> (Destroyed)</color>",
@@ -705,8 +705,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[14] = {
 		time = 0,
 		type = 1,
-		id = 14,
 		need_level = 0,
+		id = 14,
 		default_state = 1,
 		name = {
 			"Armory<color=#d57676> (Destroyed)</color>",
@@ -757,12 +757,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[15] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 15,
 		need_level = 0,
 		story = "",
+		id = 15,
+		default_state = 1,
 		name = {
 			"Stables<color=#d57676> (Destroyed)</color>",
 			"Stables"
@@ -803,8 +803,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[16] = {
 		time = 0,
 		type = 1,
-		id = 16,
 		need_level = 0,
+		id = 16,
 		default_state = 1,
 		name = {
 			"Castle Tower<color=#d57676> (Destroyed)</color>",
@@ -857,8 +857,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[17] = {
 		time = 0,
 		type = 1,
-		id = 17,
 		need_level = 0,
+		id = 17,
 		default_state = 1,
 		name = {
 			"Castle Court<color=#d57676> (Destroyed)</color>",
@@ -909,12 +909,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[18] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 18,
 		need_level = 0,
 		story = "",
+		id = 18,
+		default_state = 1,
 		name = {
 			"Four-Storied Watchtower<color=#d57676> (Destroyed)</color>",
 			"Four-Storied Watchtower"
@@ -953,12 +953,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[19] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 19,
 		need_level = 0,
 		story = "",
+		id = 19,
+		default_state = 1,
 		name = {
 			"Inner Citadel Entrance<color=#d57676> (Destroyed)</color>",
 			"Inner Citadel Entrance"
@@ -999,8 +999,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[20] = {
 		time = 0,
 		type = 1,
-		id = 20,
 		need_level = 0,
+		id = 20,
 		default_state = 1,
 		name = {
 			"Tea House<color=#d57676> (Destroyed)</color>",
@@ -1053,8 +1053,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[101] = {
 		time = 60,
 		type = 2,
-		id = 101,
 		need_level = 0,
+		id = 101,
 		default_state = 1,
 		name = {
 			"Recruitable:Warspite",
@@ -1107,8 +1107,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[102] = {
 		time = 60,
 		type = 2,
-		id = 102,
 		need_level = 0,
+		id = 102,
 		default_state = 1,
 		name = {
 			"Recruitable:Brennus",
@@ -1161,8 +1161,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[103] = {
 		time = 60,
 		type = 2,
-		id = 103,
 		need_level = 0,
+		id = 103,
 		default_state = 1,
 		name = {
 			"Recruitable:Laffey II",
@@ -1215,8 +1215,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[104] = {
 		time = 60,
 		type = 2,
-		id = 104,
 		need_level = 0,
+		id = 104,
 		default_state = 1,
 		name = {
 			"Recruitable:Gascogne",

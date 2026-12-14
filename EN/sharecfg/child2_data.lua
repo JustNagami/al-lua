@@ -11,15 +11,15 @@ pg.base.child2_data = {}
 
 ;(function()
 	pg.base.child2_data[1] = {
-		memory_group = 1003,
 		name = "Navi",
 		name_background = "educate_oceana_1",
-		personality_bar_icon = "lingyangzhe_personality_bar",
 		personality_type = 1,
+		id = 1,
+		personality_bar_icon = "lingyangzhe_personality_bar",
 		head = "lingyangzhe1_1",
 		name2 = "Oceana",
 		favor_level = 5,
-		id = 1,
+		memory_group = 1003,
 		personality_param = {
 			{
 				"tag1",
@@ -69,8 +69,8 @@ pg.base.child2_data = {}
 			}
 		},
 		special_memory = {
-			pre_ending = "LINGYANGZHEYANGCHENGJIHUA31",
 			after_ending = "LINGYANGZHEYANGCHENGJIHUA47",
+			pre_ending = "LINGYANGZHEYANGCHENGJIHUA31",
 			pre_name = {
 				"LINGYANGZHEYANGCHENGJIHUA1",
 				"LINGYANGZHEYANGCHENGJIHUA2",
@@ -82,9 +82,9 @@ pg.base.child2_data = {}
 			}
 		},
 		spine_char = {
-			tag1 = "lingyangzhe_1",
+			boss = "lingyangzhe_boss",
 			tag2 = "lingyangzhe_2",
-			boss = "lingyangzhe_boss"
+			tag1 = "lingyangzhe_1"
 		},
 		exam_action = {
 			tag1 = {
@@ -164,15 +164,15 @@ pg.base.child2_data = {}
 		}
 	}
 	pg.base.child2_data[2] = {
-		memory_group = 1006,
 		name = "Lora",
 		name_background = "educate_explorer_1",
-		personality_bar_icon = "tansuozhe_personality_bar",
 		personality_type = 1,
+		id = 2,
+		personality_bar_icon = "tansuozhe_personality_bar",
 		head = "tansuozhe1_1",
 		name2 = "Explorer",
 		favor_level = 5,
-		id = 2,
+		memory_group = 1006,
 		personality_param = {
 			{
 				"tag1",
@@ -222,8 +222,8 @@ pg.base.child2_data = {}
 			}
 		},
 		special_memory = {
-			pre_ending = "TANSUOZHEYANGCHENGJIHUA30",
 			after_ending = "TANSUOZHEYANGCHENGJIHUA46",
+			pre_ending = "TANSUOZHEYANGCHENGJIHUA30",
 			pre_name = {
 				"TANSUOZHEYANGCHENGJIHUA1"
 			},
@@ -234,8 +234,8 @@ pg.base.child2_data = {}
 		},
 		spine_char = {
 			endless_boss = "tansuozhe_boss",
-			tag1 = "tansuozhe_1",
 			boss = "lingyangzhe_boss",
+			tag1 = "tansuozhe_1",
 			tag2 = "tansuozhe_2",
 			minigame_face = "tansuozhe_gaming"
 		},

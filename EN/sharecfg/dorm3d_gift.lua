@@ -67,16 +67,16 @@ pg.base.dorm3d_gift = {}
 
 ;(function()
 	pg.base.dorm3d_gift[1021001] = {
-		name = "Bunny Plushie",
 		display = "A pink stuffed bunny with a scarf. It's made of soft materials that make you want to hug it all day.",
-		time = "always",
+		name = "Bunny Plushie",
 		unlock_dialogue_id = 0,
 		rarity = 2,
-		id = 1021001,
 		shop_id = "",
 		ship_group_id = 0,
-		favor_trigger_id = 1009,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1009,
+		id = 1021001,
 		icon = "dorm3dicon/3Ddrom_everyone_CommonGift3",
 		reply_dialogue_id = {
 			{
@@ -165,15 +165,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[1021002] = {
-		name = "Romantic's Bouquet",
 		display = "This bouquet exudes a rich, captivating aroma. Both the roses and the other red flowers are practically dripping with emotion and romance.",
-		time = "always",
+		name = "Romantic's Bouquet",
 		unlock_dialogue_id = 0,
 		rarity = 3,
-		id = 1021002,
 		ship_group_id = 0,
-		favor_trigger_id = 1010,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1010,
+		id = 1021002,
 		icon = "dorm3dicon/3Ddrom_everyone_CommonGift2",
 		reply_dialogue_id = {
 			{
@@ -269,15 +269,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[1021003] = {
-		name = "Cake Gift Box",
 		display = "A meticulously wrapped box containing slices of delicious cake. You can eat them yourself, or you can gift them and make someone's day.",
-		time = "always",
+		name = "Cake Gift Box",
 		unlock_dialogue_id = 0,
 		rarity = 4,
-		id = 1021003,
 		ship_group_id = 0,
-		favor_trigger_id = 1019,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1019,
+		id = 1021003,
 		icon = "dorm3dicon/3Ddrom_everyone_CommonGift1",
 		reply_dialogue_id = {
 			{
@@ -370,15 +370,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[2022001] = {
-		name = "Cleaning Supplies\nToolbox",
 		display = "A toolbox of must-have items for cleaning and tidying up both at home and at the workplace. It's built with durable and resilient materials to protect the tools inside from damage.",
-		time = "always",
+		name = "Cleaning Supplies\nToolbox",
 		unlock_dialogue_id = 10060,
 		rarity = 4,
-		id = 2022001,
 		ship_group_id = 20220,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 2022001,
 		icon = "dorm3dicon/3Ddrom_tianlangxing_FancyGift2",
 		reply_dialogue_id = {
 			{
@@ -402,15 +402,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[2022002] = {
-		name = "Royal Tea Set",
 		display = "A classy, elegant tea set from the Royal Islands.\nIts blue and white design feels both refreshing and relaxing, bringing grace to your teatime.",
-		time = "always",
+		name = "Royal Tea Set",
 		unlock_dialogue_id = 10070,
 		rarity = 4,
-		id = 2022002,
 		ship_group_id = 20220,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 2022002,
 		icon = "dorm3dicon/3Ddrom_tianlangxing_FancyGift1",
 		reply_dialogue_id = {
 			{
@@ -434,15 +434,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[2022003] = {
-		name = "The Perfect Maid's\nGuidebook",
 		display = "This book explains in detail the knowledge, skills, and mindset that a perfect maid must have, using examples and thought-out theory.\nIt urges the reader to carry the spirit of maidly service with them even in daily life.",
-		time = "always",
+		name = "The Perfect Maid's\nGuidebook",
 		unlock_dialogue_id = 10080,
 		rarity = 4,
-		id = 2022003,
 		ship_group_id = 20220,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 2022003,
 		icon = "dorm3dicon/3Ddrom_tianlangxing_FancyGift4",
 		reply_dialogue_id = {
 			{
@@ -466,15 +466,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[3022101] = {
-		name = "Sincere Loafers",
 		display = "A simple design with a simple color scheme. Easy and comfortable to wear. \nThey fit perfectly around the heel and welcome your feet every time you put them on.",
-		time = "always",
+		name = "Sincere Loafers",
 		unlock_dialogue_id = 29991,
 		rarity = 4,
-		id = 3022101,
 		ship_group_id = 30221,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 3022101,
 		icon = "dorm3dicon/3Ddrom_nengdai_FancyGift1",
 		reply_dialogue_id = {
 			{
@@ -498,15 +498,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[3022102] = {
-		name = "Foot Massager",
 		display = "Relieve your stress, soothe your mind, and feel your body's energy return to you!",
-		time = "always",
+		name = "Foot Massager",
 		unlock_dialogue_id = 20530,
 		rarity = 4,
-		id = 3022102,
 		ship_group_id = 30221,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 3022102,
 		icon = "dorm3dicon/3Ddrom_nengdai_FancyGift2",
 		reply_dialogue_id = {
 			{
@@ -530,15 +530,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[1990301] = {
-		name = "Heart in Crayon",
 		display = "An adorably colored canvas that seems to capture all of Anchorage's world within. Every line reflects her innocence.",
-		time = "always",
+		name = "Heart in Crayon",
 		unlock_dialogue_id = 30510,
 		rarity = 4,
-		id = 1990301,
 		ship_group_id = 19903,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 1990301,
 		icon = "dorm3dicon/3Ddrom_ankeleiqi_FancyGift1",
 		reply_dialogue_id = {
 			{
@@ -562,15 +562,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[1990302] = {
-		name = "Elegant Frame",
 		display = "A union of wavy ribbons and a wooden frame – a point where color and inspiration converge. Her creativity blooms with a burst of joy.",
-		time = "always",
+		name = "Elegant Frame",
 		unlock_dialogue_id = 30550,
 		rarity = 4,
-		id = 1990302,
 		ship_group_id = 19903,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 1990302,
 		icon = "dorm3dicon/3Ddrom_ankeleiqi_FancyGift2",
 		reply_dialogue_id = {
 			{
@@ -594,15 +594,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[1051701] = {
-		name = "Crystal Candy",
 		display = "The transparent glass jar is full of shiny, colorful candy. When you open the lid, you smell the sweet scent of bliss.",
-		time = "always",
+		name = "Crystal Candy",
 		unlock_dialogue_id = 110541,
 		rarity = 4,
-		id = 1051701,
 		ship_group_id = 10517,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 1051701,
 		icon = "dorm3dicon/3Ddrom_xinzexi_CommonFurniture4",
 		reply_dialogue_id = {
 			{
@@ -626,15 +626,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[1051702] = {
-		name = "Gamepad",
 		display = "With RGB lighting and precise haptic feedback, it's the perfect controller for everything – from casual fun to fierce competition!",
-		time = "always",
+		name = "Gamepad",
 		unlock_dialogue_id = 110551,
 		rarity = 4,
-		id = 1051702,
 		ship_group_id = 10517,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 1051702,
 		icon = "dorm3dicon/3Ddrom_xinzexi_PremiumGift2",
 		reply_dialogue_id = {
 			{
@@ -658,15 +658,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[3070701] = {
-		name = "Love Enshackled",
 		display = "Handcuffs with a heart charm between them, simple yet profound. The cool touch of metal conveys a loving bond like nothing else.",
-		time = "always",
+		name = "Love Enshackled",
 		unlock_dialogue_id = 120541,
 		rarity = 4,
-		id = 3070701,
 		ship_group_id = 30707,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 3070701,
 		icon = "dorm3dicon/3Ddrom_dafeng_FancyGift1",
 		reply_dialogue_id = {
 			{
@@ -690,15 +690,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[3070702] = {
-		name = "Scarlet Invite",
 		display = "The crimson tails unfurl like the sunset, black butterflies tied in a knot of affection. What awaits your fingertips is a wellspring of love that cannot be hidden beneath the warmth.",
-		time = "always",
+		name = "Scarlet Invite",
 		unlock_dialogue_id = 120551,
 		rarity = 4,
-		id = 3070702,
 		ship_group_id = 30707,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 3070702,
 		icon = "dorm3dicon/3Ddrom_dafeng_FancyGift2",
 		reply_dialogue_id = {
 			{
@@ -722,15 +722,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[4990501] = {
-		name = "Tulip Glass",
 		display = "A lovely, elegant glass resembling a rosebud beneath the dawnlight.\nWithin its curves, the memories of two people tenderly intermingle and coalesce.",
-		time = "always",
+		name = "Tulip Glass",
 		unlock_dialogue_id = 140541,
 		rarity = 4,
-		id = 4990501,
 		ship_group_id = 49905,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 4990501,
 		icon = "dorm3dicon/3Ddrom_aijier_FancyGift1",
 		reply_dialogue_id = {
 			{
@@ -754,15 +754,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[7990201] = {
-		name = "Instinct Instructor",
 		display = "A toy known as the \"Instinct Instructor\" that uses a fish plushie to capture the trainee's gaze.\nAs it arcs through the air, it tempts the trainee, aiming to draw out their purest instincts.",
-		time = "always",
+		name = "Instinct Instructor",
 		unlock_dialogue_id = 210541,
 		rarity = 4,
-		id = 7990201,
 		ship_group_id = 79902,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 7990201,
 		icon = "dorm3dicon/3Ddrom_naximofu_FancyGift1",
 		reply_dialogue_id = {
 			{
@@ -786,14 +786,14 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[7990261] = {
-		name = "Deep Sea Fish Body Pillow",
 		display = "A soft and cuddly body pillow inspired by the joys of deep-sea fishing.\nPerfect for napping, or simply daydreaming.",
-		rarity = 4,
+		name = "Deep Sea Fish Body Pillow",
 		unlock_dialogue_id = 0,
-		id = 7990261,
+		rarity = 4,
 		ship_group_id = 79902,
-		favor_trigger_id = 1099,
 		hide_if_not_owned = 1,
+		favor_trigger_id = 1099,
+		id = 7990261,
 		icon = "dorm3dicon/3Ddrom_naximofu_FancyGift9",
 		reply_dialogue_id = {
 			{
@@ -839,15 +839,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[2070701] = {
-		name = "Heart-Pounding Note",
 		display = "A notebook with a quill pen tucked inside. Each page records a \"confession\" of love. As you turn the pages, you come to realize that each act accused of being temptation was, in truth, a declaration of her love.",
-		time = "always",
+		name = "Heart-Pounding Note",
 		unlock_dialogue_id = 220541,
 		rarity = 4,
-		id = 2070701,
 		ship_group_id = 20707,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 2070701,
 		icon = "dorm3dicon/3Ddrom_yuanchou_FancyGift1",
 		reply_dialogue_id = {
 			{
@@ -871,14 +871,14 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[2070761] = {
-		name = "Exquisite Candlestick",
 		display = "An ornate, antique candlestick. When its candle is lit, it creates a serene mood. Whether for decoration or for illumination, its practicality can't be beat.",
-		rarity = 4,
+		name = "Exquisite Candlestick",
 		unlock_dialogue_id = 0,
-		id = 2070761,
+		rarity = 4,
 		ship_group_id = 20707,
-		favor_trigger_id = 1099,
 		hide_if_not_owned = 1,
+		favor_trigger_id = 1099,
+		id = 2070761,
 		icon = "dorm3dicon/3Ddrom_yuanchou_FancyGift9",
 		reply_dialogue_id = {
 			{

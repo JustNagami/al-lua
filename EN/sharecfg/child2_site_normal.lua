@@ -39,12 +39,12 @@ pg.base.child2_site_normal = {}
 
 ;(function()
 	pg.base.child2_site_normal[1] = {
-		character = 1,
 		site_lv = 1,
 		type = 1,
-		id = 1,
 		title = "Experience Lv. 1 (Gain 80 Funds)",
 		node_id = 30001,
+		character = 1,
+		id = 1,
 		cost = {
 			2,
 			3,
@@ -70,12 +70,12 @@ pg.base.child2_site_normal = {}
 		}
 	}
 	pg.base.child2_site_normal[2] = {
-		character = 1,
 		site_lv = 2,
 		type = 1,
-		id = 2,
 		title = "Experience Lv. 2 (Gain 120 Funds)",
 		node_id = 30002,
+		character = 1,
+		id = 2,
 		cost = {
 			2,
 			3,
@@ -101,12 +101,12 @@ pg.base.child2_site_normal = {}
 		}
 	}
 	pg.base.child2_site_normal[3] = {
-		character = 1,
 		site_lv = 3,
 		type = 1,
-		id = 3,
 		title = "Experience Lv. 3 (Gain 200 Funds)",
 		node_id = 30003,
+		character = 1,
+		id = 3,
 		cost = {
 			2,
 			3,
@@ -127,12 +127,12 @@ pg.base.child2_site_normal = {}
 		}
 	}
 	pg.base.child2_site_normal[4] = {
-		character = 1,
 		site_lv = 1,
 		type = 2,
-		id = 4,
 		title = "Sightseeing Lv. 1 (Gain 6 Mood)",
 		node_id = 30004,
+		character = 1,
+		id = 4,
 		cost = {
 			2,
 			3,
@@ -158,12 +158,12 @@ pg.base.child2_site_normal = {}
 		}
 	}
 	pg.base.child2_site_normal[5] = {
-		character = 1,
 		site_lv = 2,
 		type = 2,
-		id = 5,
 		title = "Sightseeing Lv. 2 (Gain 10 Mood)",
 		node_id = 30005,
+		character = 1,
+		id = 5,
 		cost = {
 			2,
 			3,
@@ -189,12 +189,12 @@ pg.base.child2_site_normal = {}
 		}
 	}
 	pg.base.child2_site_normal[6] = {
-		character = 1,
 		site_lv = 3,
 		type = 2,
-		id = 6,
 		title = "Sightseeing Lv. 3 (Gain 18 Mood)",
 		node_id = 30006,
+		character = 1,
+		id = 6,
 		cost = {
 			2,
 			3,
@@ -215,12 +215,12 @@ pg.base.child2_site_normal = {}
 		}
 	}
 	pg.base.child2_site_normal[7] = {
-		character = 2,
 		site_lv = 1,
 		type = 1,
-		id = 7,
 		title = "Experience Lv. 1 (Gain 80 Funds)",
 		node_id = 3700801,
+		character = 2,
+		id = 7,
 		cost = {
 			2,
 			303,
@@ -246,12 +246,12 @@ pg.base.child2_site_normal = {}
 		}
 	}
 	pg.base.child2_site_normal[8] = {
-		character = 2,
 		site_lv = 2,
 		type = 1,
-		id = 8,
 		title = "Experience Lv. 2 (Gain 120 Funds)",
 		node_id = 3700802,
+		character = 2,
+		id = 8,
 		cost = {
 			2,
 			303,
@@ -277,12 +277,12 @@ pg.base.child2_site_normal = {}
 		}
 	}
 	pg.base.child2_site_normal[9] = {
-		character = 2,
 		site_lv = 3,
 		type = 1,
-		id = 9,
 		title = "Experience Lv. 3 (Gain 200 Funds)",
 		node_id = 3700803,
+		character = 2,
+		id = 9,
 		cost = {
 			2,
 			303,
@@ -303,12 +303,12 @@ pg.base.child2_site_normal = {}
 		}
 	}
 	pg.base.child2_site_normal[10] = {
-		character = 2,
 		site_lv = 1,
 		type = 2,
-		id = 10,
 		title = "Sightseeing Lv. 1 (Gain 6 Mood)",
 		node_id = 3700804,
+		character = 2,
+		id = 10,
 		cost = {
 			2,
 			303,
@@ -334,12 +334,12 @@ pg.base.child2_site_normal = {}
 		}
 	}
 	pg.base.child2_site_normal[11] = {
-		character = 2,
 		site_lv = 2,
 		type = 2,
-		id = 11,
 		title = "Sightseeing Lv. 2 (Gain 10 Mood)",
 		node_id = 3700805,
+		character = 2,
+		id = 11,
 		cost = {
 			2,
 			303,
@@ -365,12 +365,12 @@ pg.base.child2_site_normal = {}
 		}
 	}
 	pg.base.child2_site_normal[12] = {
-		character = 2,
 		site_lv = 3,
 		type = 2,
-		id = 12,
 		title = "Sightseeing Lv. 3 (Gain 18 Mood)",
 		node_id = 3700806,
+		character = 2,
+		id = 12,
 		cost = {
 			2,
 			303,

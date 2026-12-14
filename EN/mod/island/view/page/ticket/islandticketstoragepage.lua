@@ -1,8 +1,8 @@
 local var_0_0 = class("IslandTicketStoragePage", import("...base.IslandBasePage"))
 
 var_0_0.SORT_TYPES = {
-	VALID = 1,
-	SPEED_UP = 2
+	SPEED_UP = 2,
+	VALID = 1
 }
 
 function var_0_0.getUIName(arg_1_0)

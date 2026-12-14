@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -22,19 +22,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_italyv2_5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "By the end of the month, the Pacific campaign had concluded as expected, and I made my way to the Sardegna Empire.",
+			bgName = "bg_italyv2_5",
 			bgm = "story-italy",
+			say = "By the end of the month, the Pacific campaign had concluded as expected, and I made my way to the Sardegna Empire.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_italyv2_5",
 			hidePaintObj = true,
 			say = "After a series of formal events, it was finally time to convene a military conference to get things on track...",
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_italyv2_5",
 			hidePaintObj = true,
 			say = "That is, until I learned a shocking fact – the Sardegna Empire hadn't even begun amassing its fleet.",
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_italyv2_5",
 			hidePaintObj = true,
 			say = "I was somewhat braced for this, but seeing it with my own eyes, I couldn't help but sigh.",
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_italyv2_5",
 			hidePaintObj = true,
 			say = "With little option left but to stay for a few days longer, I decided to enjoy the beautiful sights around the capital.",
@@ -86,12 +86,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_323",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Today, Memphis, Helena, and I have come to the Grand Cathedral Museum, the most famous of its kind in Rome.",
-			bgm = "story-theme-sardinia",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -101,17 +101,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "In line with its name, its interior is absolutely stunning.",
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "Helena appears fascinated with the many sculptures in the animal hall.",
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "Memphis, meanwhile, looks around at the paintings in the art gallery.",
@@ -220,10 +220,10 @@ return {
 			portrait = 605020,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
+			actorName = "Littorio",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Littorio",
+			hidePaintObj = true,
 			say = "Hahaha! Commander! I take it the Museum is to your liking?",
 			typewriter = {
 				speed = 0.05,
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "Just as I sink deep into thought, a buoyant voice rings out in my ear.",
@@ -271,10 +271,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As it so happens, our fleets have finished amassing and our flagship has arrived in Rome. I've heard we can convene the conference shortly.",
 			typewriter = {
 				speed = 0.05,
@@ -311,10 +311,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ah, seems the Museum is about to close. Why don't we go and spend the rest of the day sightseeing?",
 			typewriter = {
 				speed = 0.05,
@@ -351,10 +351,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you feel like visiting again, do give me a call.",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We have ample time, and there's no shortage of things to see in our country.",
 			typewriter = {
 				speed = 0.05,
@@ -431,10 +431,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I would love to, Signorina! Incidentally, I saw you passionately eyeing that mural a minute ago...",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Florence and Genoa are splendid places, of course, but I also strongly recommend you pay a visit to the aquatic city that is Venice!",
 			typewriter = {
 				speed = 0.05,
@@ -469,8 +469,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "As the topic changes to vacation destinations, Memphis and Littorio suddenly find a wide array of things to talk about.",
@@ -480,8 +480,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "Based on the intel I've gathered over the past days, the Siren force situated in the Mediterranean is – as previously thought – the weakest among all the theaters.",
@@ -491,8 +491,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "Four groups have jointly undertaken the task of sweeping them up – the Royal Navy, the Iris Orthodoxy, Iron Blood, and the Sardegna Empire.",
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "Iron Blood's fleet is being led by Bismarck, while Richelieu commands the Orthodoxy's force.",

@@ -13,8 +13,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "bulletSpeedRatio",
 				number = 0.05,
+				attr = "bulletSpeedRatio",
 				index = {
 					1
 				}
@@ -29,8 +29,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.05,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -46,8 +46,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.061,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -63,8 +63,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.072,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -80,8 +80,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.083,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -97,8 +97,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.094,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -114,8 +114,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.105,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -131,8 +131,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.116,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -148,8 +148,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.127,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -165,8 +165,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.138,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -182,8 +182,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.15,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -191,14 +191,14 @@ return {
 			}
 		}
 	},
-	time = 12,
 	name = "",
 	init_effect = "",
-	color = "red",
+	id = 115118,
+	time = 12,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 115118,
+	color = "red",
 	icon = 115090,
 	last_effect = ""
 }

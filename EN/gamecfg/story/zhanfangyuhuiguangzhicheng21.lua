@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
-			say = "Light paints my vision white again. Instantly after, I see the dark of nighttime.",
 			bgm = "theme-objectx-spread",
+			say = "Light paints my vision white again. Instantly after, I see the dark of nighttime.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "The roar of an engine reaches my ears. My nose is assaulted by the combined stench of smoke and death.",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "Aaaaaack! Where the bloody hell did you come from?!",
 			painting = {
@@ -70,8 +70,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -94,8 +94,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "Queen's Light...? Bel! Apprehend this stranger at once!",
 			painting = {
@@ -108,8 +108,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -121,8 +121,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 202120,
 			dir = 1,
+			actor = 202120,
 			nameColor = "#FFC960",
 			say = "Understood, Your Majesty. *cough*...",
 			painting = {
@@ -138,8 +138,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "Argh, fine! You just sit there and rest. We will take care of this ourselves!",
 			painting = {
@@ -196,12 +196,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#5CE6FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/noice",
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -229,8 +229,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "...What kind, and how many?",
 			painting = {
@@ -264,8 +264,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "We're struggling to handle a single Class-V? Gah, if only our fleet were in better condition...",
 			painting = {
@@ -281,8 +281,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "Set course for a detour. We mean to avoid unnecessary combat.",
 			painting = {
@@ -298,8 +298,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 205040,
 			dir = 1,
+			actor = 205040,
 			nameColor = "#5CE6FF",
 			say = "Yes, Your Majesty.",
 			painting = {
@@ -333,8 +333,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9707040,
 			dir = 1,
+			actor = 9707040,
 			nameColor = "#FFC960",
 			say = "I can handle a Class-V mimic beast alone. Given the losses your fleet has suffered, I would suggest leaving it in my hands.",
 			painting = {
@@ -350,8 +350,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "...Even if we can break through, the casualties will be enormous.",
 			painting = {
@@ -367,8 +367,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "Here's the plan. We will bring up the rear. While we distract the enemy, the rest of you can detour and escape.",
 			painting = {
@@ -402,8 +402,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "No. The responsibility for this devastating defeat lies on our shoulders alone.",
 			painting = {
@@ -419,8 +419,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "Please... Allow us to make amends for it.",
 			painting = {
@@ -472,8 +472,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "......",
 			painting = {
@@ -489,8 +489,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "We had a fleet of two hundred ships and one hundred KAN-SEN. Now, we're down to less than thirty percent...",
 			painting = {
@@ -506,8 +506,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "The other fronts in this battle don't fare much better...",
 			painting = {
@@ -523,8 +523,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "Tch... We put so much time and effort into gathering that force.",
 			painting = {
@@ -540,8 +540,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "We don't want to see anyone else die...",
 			painting = {
@@ -557,8 +557,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 202120,
 			dir = 1,
+			actor = 202120,
 			nameColor = "#FFC960",
 			say = "Your Majesty, this is doomed to fail.",
 			painting = {
@@ -574,8 +574,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 205030,
 			dir = 1,
+			actor = 205030,
 			nameColor = "#5CE6FF",
 			say = "The Royal Navy would never abandon you.",
 			painting = {
@@ -591,8 +591,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 205030,
 			dir = 1,
+			actor = 205030,
 			nameColor = "#5CE6FF",
 			say = "I'm sorry, Your Majesty, but we won't accept those orders.",
 			painting = {
@@ -734,8 +734,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "......",
 			painting = {
@@ -748,20 +748,20 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Communicator",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#5CE6FF",
-			say = "BEEP BEEP!",
 			soundeffect = "event:/ui/noice",
+			say = "BEEP BEEP!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "A communicator beeps again – not Elizabeth's, but mine this time.",
 			typewriter = {
@@ -773,8 +773,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "Comma... Ahem. Assistant, thank goodness I've finally reached you.",
 			painting = {
@@ -806,8 +806,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "Did you say Dr. Anzeel?!",
 			painting = {
@@ -820,8 +820,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -833,8 +833,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "E-Elizabeth? Why are you with my assistant?",
 			painting = {
@@ -850,8 +850,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "Hm? The person who dropped in here out of nowhere was your ASSISTANT?",
 			painting = {
@@ -867,8 +867,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "Yep.",
 			painting = {
@@ -884,8 +884,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "...We will accept that as truth. Anzeel, how are things with the Council?",
 			painting = {
@@ -901,8 +901,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "Everyone's safe here. Some of the lost fleets are arriving at the rendezvous point.",
 			painting = {
@@ -918,8 +918,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "That's a relief...",
 			painting = {
@@ -935,8 +935,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "You'd better get your butt back here too, okay?",
 			painting = {
@@ -952,8 +952,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "We... are currently planning our escape.",
 			painting = {
@@ -969,8 +969,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "We've strayed too far from our allies, though, so the odds are... not in our favour.",
 			painting = {
@@ -986,8 +986,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "Elizabeth, don't give up yet. Hope is right there by your side.",
 			painting = {
@@ -1003,8 +1003,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "Can I get you to surrender leadership of the battle to my assistant there?",
 			painting = {
@@ -1020,8 +1020,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "Surrender leadership? To this stranger? Have you lost your mind?",
 			painting = {
@@ -1037,8 +1037,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "Don't worry. I'm certain my assistant – the Commander – will lead you to victory.",
 			painting = {
@@ -1054,8 +1054,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "...Fine, fine, we trust you. Of course, we're supposed to obey your orders to begin with.",
 			painting = {
@@ -1071,8 +1071,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "Alright, Commander, go wild. Reinforcements are on the way.",
 			painting = {
@@ -1088,8 +1088,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "I'm waiting for you to come home to us.",
 			painting = {
@@ -1116,8 +1116,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "Hm? Were you saying something?",
 			painting = {
@@ -1144,8 +1144,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "No need to worry about me. We're in a safe place.",
 			painting = {
@@ -1161,8 +1161,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "Also, don't stray away from the flying battleships. And avoid contact with the X at all costs.",
 			painting = {
@@ -1178,8 +1178,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "Hanging up now.",
 			painting = {
@@ -1228,8 +1228,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "Anzeel has awfully high hopes for you. Go on, then – show us what you can do.",
 			painting = {
@@ -1340,8 +1340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "My orders are based on intuition, but all ships quickly spring into action.",
 			typewriter = {
@@ -1349,17 +1349,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1367,8 +1367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "From the flying battleship that I'd only read of in Guam's reports, I gaze upon the dark sea.",
 			typewriter = {
@@ -1377,8 +1377,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "In the distance, a great storm brews.",
 			typewriter = {
@@ -1387,8 +1387,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "Beneath the storm, a fluid emitting an uncanny blue light coats the sea.",
 			typewriter = {
@@ -1397,8 +1397,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1415,9 +1415,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1434,9 +1434,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1453,9 +1453,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1472,8 +1472,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1490,9 +1490,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1509,9 +1509,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1528,9 +1528,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1547,9 +1547,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1566,9 +1566,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1585,9 +1585,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1606,8 +1606,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "Countless things seem to stagger, squirm, and crowd upon it.",
 			typewriter = {
@@ -1616,8 +1616,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1634,9 +1634,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1653,9 +1653,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1672,9 +1672,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1691,8 +1691,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1709,9 +1709,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1728,9 +1728,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1747,9 +1747,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1766,9 +1766,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1785,9 +1785,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1804,9 +1804,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1.3

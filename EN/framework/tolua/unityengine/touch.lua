@@ -3,11 +3,11 @@ local var_0_1 = rawget
 local var_0_2 = setmetatable
 
 TouchPhase = {
-	Began = 0,
+	Stationary = 2,
 	Canceled = 4,
 	Moved = 1,
 	Ended = 3,
-	Stationary = 2
+	Began = 0
 }
 TouchBits = {
 	DeltaPosition = 1,

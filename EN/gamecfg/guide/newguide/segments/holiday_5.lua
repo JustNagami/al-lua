@@ -7,15 +7,15 @@ return {
 			style = {
 				text = "The outdoor recreation area has been fully rebuilt! You've unlocked the Manjuu Salvaging Crew minigame. ",
 				mode = 2,
-				dir = -1,
 				char = "char",
 				posY = -232.05,
+				dir = -1,
 				posX = -519.82,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/HolidayVillaMapUI(Clone)/ui/left/minerGameBtn",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/HolidayVillaMapUI(Clone)/ui/left/minerGameBtn"
 					}
 				}
 			}

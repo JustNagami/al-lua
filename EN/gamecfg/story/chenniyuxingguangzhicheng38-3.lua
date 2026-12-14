@@ -4,18 +4,18 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
-			say = "As Miss D stops me from falling, I can finally get a look at what's going on around me.",
 			bgm = "theme-richard",
+			side = 2,
+			say = "As Miss D stops me from falling, I can finally get a look at what's going on around me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -31,9 +31,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			bgName = "bg_xingguangcheng_2",
 			actor = 900549,
-			dir = 1,
 			nameColor = "#FFC960",
 			say = "Kometa's advance is accelerating...",
 			typewriter = {
@@ -41,17 +41,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Soobrazitelny attempts to stabilize her position in the air using her mech.",
 			typewriter = {
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Richard makes a finger gun with her right hand. Suddenly, Soobrazitelny and her robotic army all turn to ash.",
 			typewriter = {
@@ -127,9 +127,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			bgName = "bg_xingguangcheng_2",
 			actor = 900550,
-			dir = 1,
 			nameColor = "#FFC960",
 			say = "Richard, you...",
 			typewriter = {
@@ -137,17 +137,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Saratoga releases control of her aircraft and gazes silently at the approaching enemy.",
 			typewriter = {
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "She, too, turns to ash along with her planes.",
 			typewriter = {
@@ -216,28 +216,28 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_xingguangcheng_2",
-			nameColor = "#BDBDBD",
+			side = 2,
 			dir = 1,
+			actor = 900322,
+			nameColor = "#BDBDBD",
 			say = "Snooping from the sidelines isn't very fair, legendary investigator!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Black wind tears through glowing moths, outlining a hidden figure.",
 			typewriter = {
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Bristol transforms into an eclipse of moths, but they're instantly turned into ash. Only a few of them manage to escape into the distant fog.",
 			typewriter = {
@@ -319,28 +319,28 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_xingguangcheng_2",
-			nameColor = "#BDBDBD",
+			side = 2,
 			dir = 1,
+			actor = 900322,
+			nameColor = "#BDBDBD",
 			say = "You're next, Miss Detective.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Richard appears like a phantom next to Essex.",
 			typewriter = {
@@ -404,8 +404,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xingguangcheng_2",
-			actor = 900406,
 			dir = 1,
+			actor = 900406,
 			nameColor = "#FFC960",
 			say = "Not gonna happen!",
 			typewriter = {
@@ -425,8 +425,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Two dark forces collide. After a struggle, Essex is slammed into the ruins below.",
 			typewriter = {
@@ -435,28 +435,28 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_xingguangcheng_2",
-			nameColor = "#BDBDBD",
+			side = 2,
 			dir = 1,
+			actor = 900322,
+			nameColor = "#BDBDBD",
 			say = "Heheh, and next up...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -470,8 +470,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Richard turns her attention to Bennington's fleet.",
 			typewriter = {
@@ -509,13 +509,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			nameColor = "#FFC960",
 			dir = 1,
-			say = "Understood. D, help us approach the target. We'll proceed from there.",
 			bgm = "story-whiterichard-chasing",
+			actor = 900315,
+			nameColor = "#FFC960",
+			say = "Understood. D, help us approach the target. We'll proceed from there.",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -525,17 +525,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -552,8 +552,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "How many times do I have to say it?! No whale, no dice! Not happening!",
 			painting = {
@@ -566,8 +566,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -579,8 +579,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "Fine. I'll do it for you, then.",
 			painting = {
@@ -596,8 +596,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "Resource diversion, data transfer mode.",
 			painting = {
@@ -613,8 +613,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			nameColor = "#BDBDBD",
 			dir = 1,
+			nameColor = "#BDBDBD",
 			actor = 9705050,
 			actorName = "Rodney",
 			say = "...?",
@@ -627,17 +627,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -648,8 +648,8 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#A9F548FF",
 			say = "Hwuh? What's going on? Whoa, whoa, whoa!",
 			painting = {
@@ -662,8 +662,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -675,26 +675,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_xingguangcheng_2",
+			bgm = "battle-starcity-rhythm",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			say = "Miss D! Back in the Martyrium, you said you couldn't get close to Rodney without your whale.",
-			bgm = "battle-starcity-rhythm",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -794,8 +794,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "Miss D throws the master recording disk up into the sky. As expected, Richard chases after it.",
 			typewriter = {

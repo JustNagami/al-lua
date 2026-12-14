@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -20,9 +20,9 @@ return {
 		{
 			expression = 12,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "Stagehand",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			bgm = "story-richang-13",
 			actor = 501070,
 			nameColor = "#A9F548FF",
@@ -33,9 +33,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -77,11 +77,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Stagehand",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "That's why I said that having us do gymnastics like that out of the blue is unreasonable...!",
@@ -106,11 +106,11 @@ return {
 			}
 		},
 		{
-			actor = 201150,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Stagehand",
 			dir = 1,
+			actor = 201150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It was supposed to be a powerful performance done with just one actor acting alongside a drone's projection...",
@@ -120,11 +120,11 @@ return {
 			}
 		},
 		{
-			actor = 102330,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Tech Leader",
 			dir = 1,
+			actor = 102330,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "But all our drones got sent out to help with Prinz Moritz's Mega Ultra Super Scary Horror Story.",
@@ -166,11 +166,11 @@ return {
 		{
 			portrait = 403170,
 			side = 2,
-			bgName = "star_level_bg_138",
 			factiontag = "Director & Screenwriter & Producer",
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_138",
 			actorName = "Prinz Moritz",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heeehehehe♪ All the tricks for my Mega Ultra Super Scary Horror Story are complete! Things are going to be fun!",
 			typewriter = {
@@ -178,17 +178,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -205,8 +205,8 @@ return {
 			bgName = "star_level_bg_138",
 			factiontag = "Director & Screenwriter & Producer",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Prinz Moritz",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "All that's left is to wait for the Commander to progress in the game and get to the ICU stage♪",
 			typewriter = {
@@ -217,9 +217,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "Stagehand",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			actor = 201150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -229,17 +229,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -251,11 +251,11 @@ return {
 			}
 		},
 		{
-			actor = 401130,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Stage Supervisor",
 			dir = 1,
+			actor = 401130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "No need to feel down, friends! Think back! What's the one tenet we all adhere to at the White Night Manor?",
@@ -265,11 +265,11 @@ return {
 			}
 		},
 		{
-			actor = 201150,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Stagehand",
 			dir = 1,
+			actor = 201150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Uh... Going all the way to scare the players?",
@@ -399,11 +399,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Stagehand",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "They won't sweat the details!",
@@ -428,10 +428,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actorName = "Everyone",
 			say = "Let's do this!",
 			typewriter = {
@@ -467,11 +467,11 @@ return {
 			}
 		},
 		{
-			actor = 401130,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "Stage Supervisor",
 			dir = 1,
+			actor = 401130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Hmm. The script says that next, the players will be looking through the hospital to find the key to the gate...",
@@ -532,8 +532,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

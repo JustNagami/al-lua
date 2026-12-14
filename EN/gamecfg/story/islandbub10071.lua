@@ -10,9 +10,9 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
+			hideType = 2,
 			say = "Yep, this is top-rate lumber. It's solid and well-balanced.",
-			characterId = 100700,
-			hideType = 2
+			characterId = 100700
 		}
 	}
 }

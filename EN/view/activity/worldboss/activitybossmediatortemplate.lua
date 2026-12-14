@@ -212,8 +212,8 @@ function var_0_0.BindEvent(arg_3_0)
 						}):getIcon()
 
 						pg.MsgboxMgr.GetInstance():ShowMsgBox({
-							hideYes = true,
 							noText = "text_inconsume",
+							hideYes = true,
 							content = i18n("tip_exchange_ticket", i18n(var_0_1[arg_7_1])),
 							custom = {
 								{
@@ -323,9 +323,9 @@ function var_0_0.BindEvent(arg_3_0)
 
 				if not arg_15_2 and not pg.NewStoryMgr.GetInstance():IsPlayed(var_18_0) then
 					pg.MsgboxMgr.GetInstance():ShowMsgBox({
-						hideNo = false,
-						showStopRemind = true,
 						hideYes = false,
+						showStopRemind = true,
+						hideNo = false,
 						helps = pg.gametip.worldbossex_help.tip,
 						type = MSGBOX_TYPE_HELP,
 						stopRamindContent = i18n("dont_remind"),
@@ -507,9 +507,9 @@ function var_0_0.BindEvent(arg_3_0)
 		local var_31_4, var_31_5, var_31_6 = arg_3_0.getDockCallbackFuncs4ActicityFleet(var_31_1, var_31_0, var_31_3)
 
 		arg_3_0:sendNotification(GAME.GO_SCENE, SCENE.DOCKYARD, {
-			selectedMax = 1,
-			useBlackBlock = true,
 			selectedMin = 0,
+			useBlackBlock = true,
+			selectedMax = 1,
 			leastLimitMsg = i18n("ship_formationMediator_leastLimit"),
 			quitTeam = var_31_1 ~= nil,
 			teamFilter = var_31_3,
@@ -601,8 +601,8 @@ function var_0_0.BindEvent(arg_3_0)
 	end)
 	arg_3_0:bind(var_0_0.ON_PERFORM_COMBAT, function(arg_39_0, arg_39_1, arg_39_2)
 		arg_3_0:sendNotification(GAME.BEGIN_STAGE, {
-			mainFleetId = 1,
 			memory = true,
+			mainFleetId = 1,
 			system = SYSTEM_PERFORM,
 			stageId = arg_39_1,
 			exitCallback = arg_39_2

@@ -7,10 +7,10 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				rant = 4000,
 				initialCD = false,
-				skill_id = 151823,
+				rant = 4000,
 				maxTargetNumber = 0,
+				skill_id = 151823,
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -30,10 +30,10 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					initialCD = false,
 					rant = 4000,
-					initialCD = false,
-					skill_id = 151823,
 					maxTargetNumber = 0,
+					skill_id = 151823,
 					check_target = {
 						"TargetSelf",
 						"TargetShipTag"
@@ -54,10 +54,10 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					initialCD = false,
 					rant = 4330,
-					initialCD = false,
-					skill_id = 151823,
 					maxTargetNumber = 0,
+					skill_id = 151823,
 					check_target = {
 						"TargetSelf",
 						"TargetShipTag"
@@ -78,10 +78,10 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					initialCD = false,
 					rant = 4660,
-					initialCD = false,
-					skill_id = 151823,
 					maxTargetNumber = 0,
+					skill_id = 151823,
 					check_target = {
 						"TargetSelf",
 						"TargetShipTag"
@@ -102,10 +102,10 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					initialCD = false,
 					rant = 4990,
-					initialCD = false,
-					skill_id = 151823,
 					maxTargetNumber = 0,
+					skill_id = 151823,
 					check_target = {
 						"TargetSelf",
 						"TargetShipTag"
@@ -126,10 +126,10 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					initialCD = false,
 					rant = 5320,
-					initialCD = false,
-					skill_id = 151823,
 					maxTargetNumber = 0,
+					skill_id = 151823,
 					check_target = {
 						"TargetSelf",
 						"TargetShipTag"
@@ -150,10 +150,10 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					initialCD = false,
 					rant = 5650,
-					initialCD = false,
-					skill_id = 151823,
 					maxTargetNumber = 0,
+					skill_id = 151823,
 					check_target = {
 						"TargetSelf",
 						"TargetShipTag"
@@ -174,10 +174,10 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					initialCD = false,
 					rant = 5980,
-					initialCD = false,
-					skill_id = 151823,
 					maxTargetNumber = 0,
+					skill_id = 151823,
 					check_target = {
 						"TargetSelf",
 						"TargetShipTag"
@@ -198,10 +198,10 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					initialCD = false,
 					rant = 6310,
-					initialCD = false,
-					skill_id = 151823,
 					maxTargetNumber = 0,
+					skill_id = 151823,
 					check_target = {
 						"TargetSelf",
 						"TargetShipTag"
@@ -222,10 +222,10 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					initialCD = false,
 					rant = 6640,
-					initialCD = false,
-					skill_id = 151823,
 					maxTargetNumber = 0,
+					skill_id = 151823,
 					check_target = {
 						"TargetSelf",
 						"TargetShipTag"
@@ -246,10 +246,10 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					rant = 7000,
 					initialCD = false,
-					skill_id = 151823,
+					rant = 7000,
 					maxTargetNumber = 0,
+					skill_id = 151823,
 					check_target = {
 						"TargetSelf",
 						"TargetShipTag"
@@ -261,14 +261,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 3,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 151826,
 	picture = "",
 	desc = "",
 	stack = 99,
-	id = 151826,
+	color = "red",
 	icon = 151820,
 	last_effect = ""
 }

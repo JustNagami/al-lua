@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
-			say = "I arrive at the room Miller has been confined to and look around the area. Then, suddenly...",
 			bgm = "theme-room-rosy",
+			say = "I arrive at the room Miller has been confined to and look around the area. Then, suddenly...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,12 +35,12 @@ return {
 			}
 		},
 		{
-			actor = 101531,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_130",
 			hidePainting = true,
 			dir = 1,
-			side = 2,
+			actor = 101531,
 			actorName = "？？？",
 			say = "Partneeer!",
 			typewriter = {
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "A sweet, bouncy voice rings out from overhead.",
 			typewriter = {
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "I lift my gaze, and there she is – Miller lands right in front of me, suspended upside-down.",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "Her proud parade is rained on as the very next moment, she starts spinning around in the air.",
 			typewriter = {
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "She puts her squishy paws on my shoulders and manages to stabilize herself.",
 			typewriter = {
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "I scan the area, searching for a key or a tool that can break through the chains.",
 			typewriter = {
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "After some time, I realize that Miller's gaze is completely fixated on my face.",
 			typewriter = {
@@ -183,19 +183,19 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_130",
-			actor = 101531,
 			dir = 1,
+			fontsize = 24,
+			actor = 101531,
 			nameColor = "#A9F548FF",
 			say = "No. It's nothing...",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "She mutters a response, then – taking care not to cut me with her sharp claws – wraps her arms around my shoulders, giving me a gentle embrace.",
 			typewriter = {
@@ -209,16 +209,16 @@ return {
 			bgName = "star_level_bg_130",
 			nameColor = "#A9F548FF",
 			dir = 1,
-			say = "I just wanted to hug you...",
 			fontsize = 24,
+			say = "I just wanted to hug you...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "The distance separating us silently vanishes in a sweet warmth.",
 			typewriter = {
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "Then, there is a click – the shackles on her feet come undone.",
 			typewriter = {
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "I quickly catch her as she falls down, holding the little girl tightly in my arms.",
 			typewriter = {
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "She rubs her cheek against mine. It's soft and warm, although her fluffy hair tickles a little.",
 			typewriter = {
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "Then, with the lightness of a feather, she gives me a small kiss.",
 			typewriter = {

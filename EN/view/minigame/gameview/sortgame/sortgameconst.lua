@@ -136,11 +136,11 @@ var_0_0.wait_speak_time = 10
 var_0_0.chapter_data = {
 	{
 		bound = 1,
-		item_layer_max = 20,
-		item_count = 29,
-		offset = 1,
-		player_own_item_count = 3,
 		item_rate = 1,
+		item_count = 29,
+		player_own_item_count = 3,
+		item_layer_max = 20,
+		offset = 1,
 		player_list = {
 			1,
 			2,
@@ -158,11 +158,11 @@ var_0_0.chapter_data = {
 	},
 	{
 		bound = 2,
-		item_layer_max = 20,
-		item_count = 18,
-		offset = 2,
-		player_own_item_count = 3,
 		item_rate = 2,
+		item_count = 18,
+		player_own_item_count = 3,
+		item_layer_max = 20,
+		offset = 2,
 		player_list = {
 			1,
 			2,
@@ -180,11 +180,11 @@ var_0_0.chapter_data = {
 	},
 	{
 		bound = 3,
-		item_layer_max = 20,
-		item_count = 18,
-		offset = 3,
-		player_own_item_count = 3,
 		item_rate = 2,
+		item_count = 18,
+		player_own_item_count = 3,
+		item_layer_max = 20,
+		offset = 3,
 		player_list = {
 			1,
 			2,
@@ -202,11 +202,11 @@ var_0_0.chapter_data = {
 	},
 	{
 		bound = 4,
-		item_layer_max = 20,
-		item_count = 18,
-		offset = 4,
-		player_own_item_count = 3,
 		item_rate = 2,
+		item_count = 18,
+		player_own_item_count = 3,
+		item_layer_max = 20,
+		offset = 4,
 		player_list = {
 			1,
 			2,
@@ -224,11 +224,11 @@ var_0_0.chapter_data = {
 	},
 	{
 		bound = 5,
-		item_layer_max = 20,
-		item_count = 18,
-		offset = 5,
-		player_own_item_count = 3,
 		item_rate = 2,
+		item_count = 18,
+		player_own_item_count = 3,
+		item_layer_max = 20,
+		offset = 5,
 		player_list = {
 			1,
 			2,
@@ -246,11 +246,11 @@ var_0_0.chapter_data = {
 	},
 	{
 		bound = 6,
-		item_layer_max = 20,
-		item_count = 18,
-		offset = 6,
-		player_own_item_count = 3,
 		item_rate = 2,
+		item_count = 18,
+		player_own_item_count = 3,
+		item_layer_max = 20,
+		offset = 6,
 		player_list = {
 			1,
 			2,
@@ -268,11 +268,11 @@ var_0_0.chapter_data = {
 	},
 	{
 		bound = 7,
-		item_layer_max = 20,
-		item_count = 18,
-		offset = 7,
-		player_own_item_count = 3,
 		item_rate = 2,
+		item_count = 18,
+		player_own_item_count = 3,
+		item_layer_max = 20,
+		offset = 7,
 		player_list = {
 			1,
 			2,
@@ -785,8 +785,8 @@ var_0_0.grid_offset = {
 }
 var_0_0.player_data = {
 	{
-		name = "gezi_2",
 		prefab = "gezi_2",
+		name = "gezi_2",
 		items = {
 			1,
 			2,
@@ -794,8 +794,8 @@ var_0_0.player_data = {
 		}
 	},
 	{
-		name = "u2501_2",
 		prefab = "u2501_2",
+		name = "u2501_2",
 		items = {
 			4,
 			5,
@@ -803,8 +803,8 @@ var_0_0.player_data = {
 		}
 	},
 	{
-		name = "molici_2",
 		prefab = "molici_2",
+		name = "molici_2",
 		items = {
 			7,
 			8,
@@ -812,8 +812,8 @@ var_0_0.player_data = {
 		}
 	},
 	{
-		name = "z15_2",
 		prefab = "z15_2",
+		name = "z15_2",
 		items = {
 			10,
 			11,
@@ -821,8 +821,8 @@ var_0_0.player_data = {
 		}
 	},
 	{
-		name = "z14_2",
 		prefab = "z14_2",
+		name = "z14_2",
 		items = {
 			13,
 			14,
@@ -830,8 +830,8 @@ var_0_0.player_data = {
 		}
 	},
 	{
-		name = "mojiaduoer_4",
 		prefab = "mojiaduoer_4",
+		name = "mojiaduoer_4",
 		items = {
 			16,
 			17,
@@ -839,8 +839,8 @@ var_0_0.player_data = {
 		}
 	},
 	{
-		name = "tiancheng_cv_3",
 		prefab = "tiancheng_cv_3",
+		name = "tiancheng_cv_3",
 		items = {
 			19,
 			20,

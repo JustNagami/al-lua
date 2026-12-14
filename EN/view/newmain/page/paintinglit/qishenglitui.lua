@@ -1,12 +1,12 @@
 local var_0_0 = class("QiShengLitUI", import(".MainPaintingLitUI"))
 local var_0_1 = {
 	["Particle System_1"] = {
-		max_particle = 20,
-		translate = true
+		translate = true,
+		max_particle = 20
 	},
 	["Particle System_2"] = {
-		max_particle = 20,
-		translate = false
+		translate = false,
+		max_particle = 20
 	}
 }
 

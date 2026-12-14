@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_163",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The following day...",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,10 +52,10 @@ return {
 			portrait = 9600041,
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
+			actorName = "Mary Celeste",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Mary Celeste",
+			hidePaintObj = true,
 			say = "...regroup at...",
 			typewriter = {
 				speed = 0.05,
@@ -66,10 +66,10 @@ return {
 			portrait = 9600090,
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
+			actorName = "Amity",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Amity",
+			hidePaintObj = true,
 			say = "...found traces of three enemy forces on the move...",
 			typewriter = {
 				speed = 0.05,
@@ -80,10 +80,10 @@ return {
 			portrait = 9600060,
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
+			actorName = "Adventure Galley",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Adventure Galley",
+			hidePaintObj = true,
 			say = "...sightings of the Demon Princess...",
 			typewriter = {
 				speed = 0.05,
@@ -363,11 +363,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Recommended Quest: Go to the location and witness the alliance being made.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Recommended Quest: Go to the location and witness the alliance being made.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -438,27 +438,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_163",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_163",
 			say = "Later that night...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -547,11 +547,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Character Supplement: Clemenceau. Your classmate. She was a top graduate of Uroboros Magic Academy's 17th class.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Character Supplement: Clemenceau. Your classmate. She was a top graduate of Uroboros Magic Academy's 17th class.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

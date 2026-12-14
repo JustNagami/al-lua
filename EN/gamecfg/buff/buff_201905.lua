@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "2026虎UR活动 共鸣之声",
 	init_effect = "",
+	name = "2026虎UR活动 共鸣之声",
+	time = 3,
 	stack = 1,
 	id = 201905,
 	picture = "",

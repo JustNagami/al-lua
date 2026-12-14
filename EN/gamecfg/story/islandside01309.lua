@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01309",
 	mode = 10,
+	id = "ISLANDSIDE01309",
 	map = {
 		{
 			100200,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			animation = "talk",
 			characterId = 0,
 			say = "I've got the goods for the nursery lavender order.",
-			animation = "talk",
 			face2Face = {
 				{
 					0,
@@ -34,29 +34,29 @@ return {
 			}
 		},
 		{
+			say = "Let me have a look... Yep, exactly the right amount!",
 			animation = "note",
 			characterId = 100200,
 			subName = "Manager of Requests",
-			say = "Let me have a look... Yep, exactly the right amount!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "I was starting to think this order wouldn't come in time.",
 			subName = "Manager of Requests",
 			characterId = 100200,
-			say = "I was starting to think this order wouldn't come in time.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "But, even though it was down to the wire, a delivery is a delivery! Great work!",
 			animation = "clap",
 			characterId = 100200,
 			subName = "Manager of Requests",
-			say = "But, even though it was down to the wire, a delivery is a delivery! Great work!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

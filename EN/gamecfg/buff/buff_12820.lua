@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.2,
-				target = "TargetSelf",
 				skill_id = 12822,
+				target = "TargetSelf",
 				quota = 1
 			}
 		}
@@ -36,12 +36,12 @@ return {
 	desc_get = "",
 	name = "骏河不灭之盾",
 	init_effect = "",
+	id = 12820,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 12820,
+	color = "blue",
 	icon = 12820,
 	last_effect = ""
 }

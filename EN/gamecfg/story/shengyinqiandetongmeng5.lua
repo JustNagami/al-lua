@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_aircraft_future",
+			bgm = "theme-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After much clamor and wild gesturing from Carabiniere, our introductions seem to have gone smoothly.",
-			bgm = "theme-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "Regensburg allows us passage through the checkpoint and boards the Tribunal's Hand alongside us.",
@@ -73,11 +73,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "bg_aircraft_future",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Prinz Eugen, Mainz, and Commander {playername}, was it? My name is Regensburg.",
@@ -117,27 +117,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_305",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_305",
 			say = "With the escort of the archbishop's personal guard, our journey suddenly feels much more grand.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "Upon entering the city proper, I take a closer look at this major city of the Empire.",
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "Despite its traditional appearance, the city is dotted with technologies too far advanced to not notice – particularly in its military installations.",
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "While the Sin Shadows aren't as dangerous as corrosion entities for us, that's only because they're less threatening to a naval fleet.",
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "Can medieval sword-and-shield knights hope to stand against them?",
@@ -245,11 +245,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "While we can't equip every single soldier, it's more than enough to protect our main force.",
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "Sensing my concern, Regensburg informs me of their military situation.",
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "She pierces me with a searching gaze.",
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "It seems I've asked too many basic questions about this world.",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "In contrast to Carabiniere's esteem for Mainz and Prinz Eugen, Regensburg seems more interested in me.",
@@ -331,11 +331,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "You may be able to fool a freelance mercenary, but this archbishop isn't so naïve.",
@@ -386,11 +386,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "If you're asking whether I participated in the ancient ritual of transcension, then the answer is yes.",
@@ -415,11 +415,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "The ritual was performed two weeks ago, and I saw no changes in the Empire.",
@@ -487,11 +487,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "To be honest, we don't know what results the transcension ritual is meant to yield.",
@@ -501,11 +501,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "All I know is that, with the Holy See vacant, the ritual is a prerequisite for a coronation.",
@@ -674,11 +674,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "It's one of the miraculous feats of engineering left from the time when God still walked among us. As a network of canals, it connects all of the Empire's major cities.",
@@ -746,11 +746,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "The city's most prominent figures will be there, including some who may be able to provide you with more information.",

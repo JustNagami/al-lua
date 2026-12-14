@@ -7059,9 +7059,9 @@ end)()
 	}
 	pg.base.activity_ins_ship_group_template[99999] = {
 		ship_group = 99999,
-		nationality = 0,
 		background = "",
 		sculpture = "zhihuiguan",
+		nationality = 0,
 		type = 1,
 		sculpture_ii = "",
 		name = {

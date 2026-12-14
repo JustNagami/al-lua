@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 600,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -212,11 +212,11 @@ return {
 	fleet_prefab = {
 		submarine_unitList = {
 			{
-				tmpID = 408154,
 				configId = 408154,
+				level = 125,
 				skinId = 408150,
 				id = 1,
-				level = 125,
+				tmpID = 408154,
 				equipment = {
 					45473,
 					45473
@@ -224,21 +224,21 @@ return {
 				properties = {
 					cannon = 0,
 					oxy_max = 393,
-					air = 0,
-					raid_distance = 30,
+					torpedo = 1100,
+					luck = 60,
 					oxy_cost = 10,
 					reload = 170,
-					hit = 300,
+					air = 0,
 					dodge = 40,
-					oxy_recovery_surface = 10,
-					armor = 0,
-					attack_duration = 1,
 					oxy_recovery = 4,
-					torpedo = 1100,
+					raid_distance = 30,
+					attack_duration = 1,
+					hit = 300,
+					oxy_recovery_surface = 10,
 					durability = 5000,
 					antiaircraft = 0,
 					speed = 18,
-					luck = 60
+					armor = 0
 				},
 				skills = {
 					{
@@ -258,11 +258,11 @@ return {
 		},
 		vanguard_unitList = {
 			{
-				tmpID = 100001,
 				configId = 100001,
+				level = 125,
 				skinId = 100000,
 				id = 1,
-				level = 125,
+				tmpID = 100001,
 				equipment = {
 					31090,
 					false,
@@ -270,26 +270,26 @@ return {
 				},
 				properties = {
 					cannon = 100,
-					air = 0,
-					antiaircraft = 0,
+					reload = 150,
+					luck = 99,
 					torpedo = 0,
 					durability = 105567,
-					reload = 150,
-					armor = 0,
+					air = 0,
 					dodge = 0,
+					antiaircraft = 0,
 					speed = 33,
-					luck = 99,
+					armor = 0,
 					hit = 200
 				}
 			}
 		},
 		main_unitList = {
 			{
-				tmpID = 100011,
 				configId = 100011,
+				level = 125,
 				skinId = 100010,
 				id = 1,
-				level = 125,
+				tmpID = 100011,
 				equipment = {
 					31090,
 					false,
@@ -297,15 +297,15 @@ return {
 				},
 				properties = {
 					cannon = 200,
-					air = 500,
-					antiaircraft = 1,
+					reload = 150,
+					luck = 99,
 					torpedo = 1,
 					durability = 900000,
-					reload = 150,
-					armor = 1,
+					air = 500,
 					dodge = 0,
+					antiaircraft = 1,
 					speed = 1,
-					luck = 99,
+					armor = 1,
 					hit = 200
 				},
 				skills = {

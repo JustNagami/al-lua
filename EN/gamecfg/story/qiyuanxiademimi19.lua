@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_506",
+			bgm = "story-tulipa",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After the battle, we followed Royal Oak's group – who insisted on treating us as guests – to the Enduring Fortress.",
-			bgm = "story-tulipa",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,10 +52,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So they finally sent their precious Elite Mage Corps to the front line? That's great!",
 			typewriter = {
 				speed = 0.05,
@@ -66,10 +66,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Thank you for all coming all this way from the capital. Get some proper rest in our fortress tonight.",
 			typewriter = {
 				speed = 0.05,
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "Duquesne had cleverly introduced our exploration team to them as \"reinforcements from the capital's Association of Mages.\"",
@@ -91,11 +91,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Character: Centaur. The mysterious Royal Knight captain who fearlessly protects the Enduring Fortress.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Character: Centaur. The mysterious Royal Knight captain who fearlessly protects the Enduring Fortress.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -170,10 +170,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes. Pardon me for the sudden question, but you all hail from the capital, yes?",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What is the situation in Benedictus? Are supplies plentiful? Are the citizens safe?",
 			typewriter = {
 				speed = 0.05,
@@ -198,10 +198,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ah, I'm sorry... There I go, bombarding you with questions. You must be tired from the long way here...",
 			typewriter = {
 				speed = 0.05,
@@ -238,10 +238,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Outside... strange things are known to happen. I can't divulge details at this time, but...",
 			typewriter = {
 				speed = 0.05,
@@ -262,27 +262,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_311",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_311",
 			say = "Enduring Fortress - Guest Room",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -367,10 +367,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 803030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes, I may well be the greatest master out there. You'll need no light source as long as I'm around.",
 			typewriter = {
 				speed = 0.05,
@@ -381,10 +381,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 803030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I happen to be an accomplished swordsman, too.",
 			typewriter = {
 				speed = 0.05,
@@ -395,10 +395,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 803030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My swordsmanship and combat skills are of mastery utmost.",
 			typewriter = {
 				speed = 0.05,
@@ -409,10 +409,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 802040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Just don't ask her to do magic. All she knows is the Flashing Light spell.",
 			typewriter = {
 				speed = 0.05,
@@ -461,11 +461,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Location: Aberrinth. A three-layered abyss created by a catastrophe two hundred years ago. It is home to dangerous monsters and abundant materials alike.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Location: Aberrinth. A three-layered abyss created by a catastrophe two hundred years ago. It is home to dangerous monsters and abundant materials alike.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -535,12 +535,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_311",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -589,10 +589,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "An earthquake? N-no... Look outside!",
 			typewriter = {
 				speed = 0.05,
@@ -612,8 +612,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_311",
 			hidePaintObj = true,
 			say = "The watchtowers ring their alarms, and fires are lit all around for smoke signals, illuminating the defensive army atop the city walls in the process.",
@@ -623,8 +623,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_311",
 			hidePaintObj = true,
 			say = "Nightmarish monsters close in from the dark below.",

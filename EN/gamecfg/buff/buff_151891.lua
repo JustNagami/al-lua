@@ -6,9 +6,9 @@ return {
 				"onFoeAircraftDying"
 			},
 			arg_list = {
+				skill_id = 151891,
 				target = "TargetSelf",
-				killer = "child",
-				skill_id = 151891
+				killer = "child"
 			}
 		}
 	},
@@ -25,12 +25,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151891,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151891,
+	color = "yellow",
 	icon = 151890,
 	last_effect = ""
 }

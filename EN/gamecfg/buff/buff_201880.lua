@@ -1,7 +1,7 @@
 return {
-	time = 10,
-	name = "2026本宁顿活动 剧情战4 伊丽莎白meta支援",
 	init_effect = "yilishabai_alter_train",
+	name = "2026本宁顿活动 剧情战4 伊丽莎白meta支援",
+	time = 10,
 	stack = 1,
 	id = 201880,
 	picture = "",

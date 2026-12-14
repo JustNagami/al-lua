@@ -1,11 +1,11 @@
 local var_0_0 = class("WSWorldInfo", import("...BaseEntity"))
 
 var_0_0.Fields = {
-	powerCount = "userdata",
-	stepCount = "userdata",
-	achievementTip = "userdata",
-	transform = "userdata",
 	btnAchievement = "userdata",
+	stepCount = "userdata",
+	powerCount = "userdata",
+	transform = "userdata",
+	achievementTip = "userdata",
 	achievementCount = "userdata",
 	powerIconTF = "userdata",
 	buffListTF = "userdata",

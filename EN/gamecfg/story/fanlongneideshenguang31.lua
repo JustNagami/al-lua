@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "？？？·？？？",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "In the endless expanse of white, the statue and I stare at one another.",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "The statue is as silent as it has been the whole time, and yet, it looks as though there's a little more life inside it.",
@@ -87,27 +87,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_589",
 			say = "Right as that thought forms, the white space collapses in but the blink of an eye.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,28 +115,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_cg_11",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Meanwhile, the Sardegnians were celebrating with vigor.",
-			bgm = "story-theme-sardinia",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -144,9 +144,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_11",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_11",
 			factiontag = "Republic of Florence",
 			dir = 1,
 			actor = 605080,
@@ -180,9 +180,9 @@ return {
 			bgName = "bg_shenguang_cg_11",
 			hidePainting = true,
 			dir = 1,
-			actorName = "Marco Polo & Raffaello",
-			actor = 699010,
 			nameColor = "#A9F548FF",
+			actor = 699010,
+			actorName = "Marco Polo & Raffaello",
 			hidePaintObj = true,
 			say = "We won!",
 			typewriter = {
@@ -193,8 +193,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 605080,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 0,
 						y = 0
@@ -203,27 +203,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_underheaven_0",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_underheaven_0",
 			say = "They stood in front of the wreckage of the MECHArbiter. Everyone was cheering, hooting, and hollering.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -231,11 +231,11 @@ return {
 			}
 		},
 		{
-			actor = 608020,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Republic of Florence",
 			dir = 1,
+			actor = 608020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Target has been completely destroyed! Mission complete!",
@@ -245,11 +245,11 @@ return {
 			}
 		},
 		{
-			actor = 608030,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 608030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I can't believe the barrier was that strong, but it was so squishy underneath...",
@@ -259,11 +259,11 @@ return {
 			}
 		},
 		{
-			actor = 608030,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 608030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Heheh. Guess it was a paper tiger after all.",
@@ -286,11 +286,11 @@ return {
 			}
 		},
 		{
-			actor = 601080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 601080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We actually won? I'm not dreaming here, am I?",
@@ -313,11 +313,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "The cage has been broken... We've finally done it.",
@@ -327,11 +327,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "From now on, we can race across the sea free and unrestrained...",
@@ -341,11 +341,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "By the way, Marco Polo... What will you do with the Kingdom of God?",
@@ -370,11 +370,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The aftermath and changes to come after this battle can be discussed once we've had our celebration.",
@@ -399,11 +399,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "But before that, let's discuss the details of my grand celebratory–",
@@ -419,10 +419,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "Marco Polo suddenly stopped mid-sentence, and a puzzling light flashed in her eyes.",
 			effects = {
 				{
@@ -450,11 +450,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sorry. The plan has changed.",
@@ -549,11 +549,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sure, I said that like I'm going to perish, but that is not the case!",
@@ -578,11 +578,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Obviously not! Cast your mind back to my anointment ceremony. You do remember that I said I'm not from this world, yes?",
@@ -607,11 +607,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Republic of Florence",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Oohhh. So you weren't joking about that?",
@@ -636,11 +636,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "There, I clarified – now stop making that face at me. It's not like I'm never coming back.",
@@ -710,11 +710,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Sorry, that's just how I operate!",
@@ -739,11 +739,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Kingdom of the Two Sicilies",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Don't worry, it's in safe hands. We will work with the Ecclesia and restore order to the Sardegnia League.",
@@ -783,11 +783,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "Sardegna Ecclesia",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Now... It's time for me to leave.",
@@ -797,8 +797,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			say = "With a slightly pained look in her eyes, Marco Polo bid farewell to her friends.",
@@ -823,27 +823,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_6",
 			say = "Marco Polo closed her eyes and silently lay down in the water.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -851,8 +851,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			hidePaintObj = true,
 			say = "A fading light illuminated her face, calm and serene, like she was dreaming a wonderful dream.",
@@ -862,8 +862,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			hidePaintObj = true,
 			say = "From up on high, she silently gazed down on herself, sleeping soundly and surrounded by everyone she knew.",
@@ -873,8 +873,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			hidePaintObj = true,
 			say = "A smile formed on her lips, then she finally turned around and left.",
@@ -884,8 +884,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			hidePaintObj = true,
 			say = "Although Marco Polo the shipgirl may have left the Sardegnia League, Marco Polo the Apostle will forever be with them.",
@@ -895,23 +895,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-theme-sardinia",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

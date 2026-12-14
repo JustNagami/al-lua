@@ -7,11 +7,11 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "story-kezhan-china",
-			side = 2,
 			bgName = "star_level_bg_520",
-			dir = 1,
+			side = 2,
 			fontsize = 60,
+			dir = 1,
+			bgm = "story-kezhan-china",
 			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,12 +36,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I've got it figured out! This must be where Chang Feng and An Shan last appeared!",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh? In an empty place like this? Surely that's not possible.",
 			typewriter = {
 				speed = 0.05,
@@ -81,12 +81,12 @@ return {
 			}
 		},
 		{
-			actor = 501090,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What if a gh-gh-ghost is behind this?! When they came here, it snuck up behind them without a sound, and then... Aaaah!",
 			typewriter = {
 				speed = 0.05,
@@ -94,8 +94,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -107,10 +107,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Aaah! I-I-I can't handle ghosts! Somebody heeelp!",
 			typewriter = {
 				speed = 0.05,
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "It all began a few hours prior...",
@@ -134,29 +134,29 @@ return {
 			}
 		},
 		{
-			actor = 501080,
-			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 501080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Everyone, remember this rock arrangement. We'll be doing our sketches around here, so prepare to gather at six o'clock sharp.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -181,12 +181,12 @@ return {
 			}
 		},
 		{
-			actor = 501019,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Fu Shuuun!",
 			typewriter = {
 				speed = 0.05,
@@ -215,10 +215,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501019,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Quit playing around, please... We're here for the drawing assignment, remember? I'll be checking your work tonight!",
 			typewriter = {
 				speed = 0.05,
@@ -239,27 +239,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_520",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_520",
 			say = "5:50 PM",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -283,10 +283,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh?! I'm not much better off than you! If I turn in this chicken scratch, Chang Feng is gonna lecture me again...",
 			typewriter = {
 				speed = 0.05,
@@ -320,12 +320,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Huh?! Is that a drawing of me and Fu Po playing red light, green light?!",
 			typewriter = {
 				speed = 0.05,
@@ -333,8 +333,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -346,10 +346,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait... If An Shan and Chang Feng see that...",
 			typewriter = {
 				speed = 0.05,
@@ -360,11 +360,11 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "star_level_bg_520",
-			actor = 501090,
-			dir = 1,
-			actorName = "Fu Po & Fu Shun",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 501090,
+			actorName = "Fu Po & Fu Shun",
 			hidePaintObj = true,
 			say = "We're gonna get in trouble!",
 			typewriter = {
@@ -375,8 +375,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 501020,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -390,8 +390,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			dir = 1,
@@ -406,11 +406,11 @@ return {
 			expression = 1,
 			side = 0,
 			bgName = "star_level_bg_520",
-			actor = 501090,
-			dir = 1,
-			actorName = "Fu Po & Fu Shun",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 501090,
+			actorName = "Fu Po & Fu Shun",
 			hidePaintObj = true,
 			say = "Aaaah! We're sorry!",
 			typewriter = {
@@ -421,8 +421,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 501020,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -488,29 +488,29 @@ return {
 			}
 		},
 		{
-			actor = 501041,
-			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 501041,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "D-did you find anything?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -521,10 +521,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501032,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "See this undisturbed patch of ground? It must be where they were sitting...",
 			typewriter = {
 				speed = 0.05,
@@ -548,10 +548,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Our sisters got kidnapped by a monster?! W-we'd better go back and ask the Manager for help!",
 			typewriter = {
 				speed = 0.05,
@@ -562,10 +562,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah... S-surely it's not a monster though, right? Of all things...",
 			typewriter = {
 				speed = 0.05,
@@ -576,10 +576,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501032,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I think you're right. There are no signs of a struggle, and their footprints are orderly. It doesn't look like a monster snatched them up.",
 			typewriter = {
 				speed = 0.05,
@@ -587,8 +587,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "Amidst their heated discussion, Chang Chun noticed something unusual.",
@@ -601,10 +601,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501032,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey, look at those leaves falling down... Is it just me, or are they freezing in midair at times?",
 			typewriter = {
 				speed = 0.05,
@@ -628,10 +628,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Wait a sec. Are they all flying in the same direction?",
 			typewriter = {
 				speed = 0.05,
@@ -639,8 +639,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "The moment the words left her mouth, all of the leaves suddenly froze in place. Then, bright light burst from their midst.",
@@ -650,11 +650,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			actorName = "Everyone",
+			hidePaintObj = true,
 			say = "AAAAH! GHOOOST!",
 			typewriter = {
 				speed = 0.05,
@@ -673,12 +673,12 @@ return {
 			}
 		},
 		{
-			actor = 501019,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Fu Shuuun!",
 			typewriter = {
 				speed = 0.05,
@@ -697,12 +697,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whoa?! The ghost turned into An Shan!",
 			typewriter = {
 				speed = 0.05,
@@ -710,8 +710,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -733,27 +733,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_520",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_520",
 			say = "Once Chang Feng had explained everything, they all remembered that they were in a game world. She and An Shan had encountered some server connection issues and went offline for a period of time.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -761,8 +761,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "Thanks to this experience, however, Fu Po and Fu Shun had a stroke of inspiration and quickly completed their assignment.",
@@ -772,8 +772,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "And all lived happily ever after.",

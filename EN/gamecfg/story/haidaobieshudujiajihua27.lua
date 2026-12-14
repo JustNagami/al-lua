@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
-			say = "With Shimanto leading the way, I follow a rugged mountain path into the depths of the forest.",
 			bgm = "story-villaisland-night",
+			say = "With Shimanto leading the way, I follow a rugged mountain path into the depths of the forest.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 399062,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = "home",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "Nearby, a waterfall cascades down from a hundred meters, gathering into a crystal-clear stream.",
 			hideRecordIco = true,
+			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = "home",
+			say = "Nearby, a waterfall cascades down from a hundred meters, gathering into a crystal-clear stream.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -65,10 +65,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Training here is far more effective than usual!",
 			typewriter = {
 				speed = 0.05,
@@ -80,10 +80,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_559",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "...Training?",
 			typewriter = {
@@ -108,10 +108,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Can you guess how the Dragon God trains?",
 			typewriter = {
 				speed = 0.05,
@@ -133,11 +133,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_559",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 399062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Do you train your willpower by meditating under the waterfall?",
 			typewriter = {
@@ -180,11 +180,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_559",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 399062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Do you train your coordination by skipping stones on the water?",
 			typewriter = {
@@ -208,13 +208,13 @@ return {
 			}
 		},
 		{
-			actor = 399062,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 399062,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "A-anyway, just come with me!",
 			typewriter = {
 				speed = 0.05,
@@ -237,56 +237,56 @@ return {
 			}
 		},
 		{
-			actor = 399062,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399062,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Her long legs gently cut through the sparkling water, and her dragon tail splashes along behind her.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 399062,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399062,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Red fabric envelops her slender neck, accentuating the fairness of her skin.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 399062,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399062,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "The delicate white shawl draped around her adds to her ethereal beauty.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 399062,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "The Dragon God guides me to the riverbank, where we sit cross-legged in the water.",
 			hideRecordIco = true,
+			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "The Dragon God guides me to the riverbank, where we sit cross-legged in the water.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -296,10 +296,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = "main3",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = "main3",
 			say = "Harken to the sound of the rushing waters. Recognize it as the murmurs of the mountain stream.",
 			typewriter = {
 				speed = 0.05,
@@ -310,10 +310,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Immerse yourself in its motion. Let it cleanse you of impurity.",
 			typewriter = {
 				speed = 0.05,
@@ -337,10 +337,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Realize that this is the ultimate elixir to cure heart and soul...",
 			typewriter = {
 				speed = 0.05,
@@ -397,10 +397,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_559",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "This is surprisingly pleasant and soothing...",
 			typewriter = {
@@ -413,10 +413,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_559",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Isn't this just ecotherapy, though? I'm not sure I'd call it training.",
 			typewriter = {
@@ -428,10 +428,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = "headtouch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "Huh? I-I guess you're not wrong...",
 			typewriter = {
 				speed = 0.05,
@@ -455,10 +455,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "It's all about promoting health through tempering the body and mind!",
 			typewriter = {
 				speed = 0.05,
@@ -469,10 +469,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Consider the many methods of training out there as blessings bestowed by the Dragon God...",
 			typewriter = {
 				speed = 0.05,
@@ -483,10 +483,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = "mission_complete",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = "mission_complete",
 			say = "Train diligently, and with gratitude!",
 			typewriter = {
 				speed = 0.05,
@@ -509,8 +509,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			say = "Once we finish the so-called training, we go back to her room together.",
 			typewriter = {
@@ -518,17 +518,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -536,28 +536,28 @@ return {
 			}
 		},
 		{
-			actor = 399063,
 			side = 2,
 			bgName = "star_level_bg_190",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399063,
 			nameColor = "#A9F548FF",
 			say = "As soon as we enter, the Dragon God lies down on the soft futon and begins to relax. She rests her head in one hand, and her silver tail swishes leisurely back and forth.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 399063,
 			side = 2,
 			bgName = "star_level_bg_190",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399063,
 			nameColor = "#A9F548FF",
 			say = "Her otherworldly air from before is all but gone.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -621,10 +621,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399063,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "It takes a lot of effort.",
 			typewriter = {
 				speed = 0.05,
@@ -668,10 +668,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399063,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You don't really need to know.",
 			typewriter = {
 				speed = 0.05,
@@ -728,10 +728,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_190",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399063,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Okay, then how about you give it a try?",
 			typewriter = {
 				speed = 0.05,
@@ -743,10 +743,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_190",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399063,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Experience will tell you more than I can.",
 			typewriter = {
 				speed = 0.05,
@@ -830,10 +830,10 @@ return {
 			bgName = "star_level_bg_190",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399063,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I choose dinner.",
 			typewriter = {
 				speed = 0.05,
@@ -896,28 +896,28 @@ return {
 			}
 		},
 		{
-			actor = 399063,
 			side = 2,
 			bgName = "star_level_bg_190",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399063,
 			nameColor = "#A9F548FF",
 			say = "She's back to her usual self in no time.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 399063,
 			side = 2,
 			bgName = "star_level_bg_190",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399063,
 			nameColor = "#A9F548FF",
 			say = "Something suddenly occurs to her, and she pats the spot next to her.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

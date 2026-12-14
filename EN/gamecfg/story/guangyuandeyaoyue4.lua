@@ -9,11 +9,11 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_507",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
+			bgName = "star_level_bg_507",
 			bgm = "story-tempest-daily-light",
+			hideRecordIco = true,
 			actor = 9600181,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
@@ -23,9 +23,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -116,10 +116,10 @@ return {
 			bgName = "star_level_bg_507",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "Járnbarðinn, look at me. Can you hear me?",
 			typewriter = {
@@ -210,10 +210,10 @@ return {
 			bgName = "star_level_bg_507",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "Are you okay?",
 			typewriter = {
@@ -238,11 +238,11 @@ return {
 			}
 		},
 		{
-			actor = 9600181,
 			side = 2,
 			bgName = "star_level_bg_507",
 			spine = true,
 			dir = 1,
+			actor = 9600181,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "The heat... It's gone away just a little.",
@@ -252,11 +252,11 @@ return {
 			}
 		},
 		{
-			actor = 9600181,
 			side = 2,
 			bgName = "star_level_bg_507",
 			spine = true,
 			dir = 1,
+			actor = 9600181,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "Commander... Come closer. Your touch helps calm me down better than prayer.",
@@ -270,10 +270,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_507",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "If it helps with the pain, I'll stay with you for as long as it takes.",
 			typewriter = {
@@ -359,10 +359,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "It's okay. I'm with you.",
 			typewriter = {
@@ -409,10 +409,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "Try to hold on. We can find some other way to...",
 			typewriter = {
@@ -473,10 +473,10 @@ return {
 			bgName = "star_level_bg_507",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "I know you can get through this. Stay with me.",
 			typewriter = {

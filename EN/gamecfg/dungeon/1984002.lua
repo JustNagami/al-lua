@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -113,8 +113,8 @@ return {
 							interval = 8,
 							onceNumber = 6,
 							formation = 10006,
-							delay = 0,
 							templateID = 1004070,
+							delay = 0,
 							totalNumber = 12,
 							weaponID = {
 								1100974
@@ -128,8 +128,8 @@ return {
 					}
 				},
 				{
-					triggerType = 0,
 					key = true,
+					triggerType = 0,
 					waveIndex = 102,
 					conditionType = 1,
 					preWaves = {
@@ -140,8 +140,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16794005,
-							reinforceDelay = 6,
 							delay = 0,
+							reinforceDelay = 6,
 							corrdinate = {
 								8,
 								0,
@@ -208,8 +208,8 @@ return {
 							interval = 8,
 							onceNumber = 6,
 							formation = 10006,
-							delay = 0,
 							templateID = 1004075,
+							delay = 0,
 							totalNumber = 12,
 							weaponID = {
 								1100984,
@@ -236,8 +236,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16794103,
-							reinforceDelay = 6,
 							delay = 0,
+							reinforceDelay = 6,
 							corrdinate = {
 								-5,
 								0,
@@ -314,8 +314,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16794302,
-							delay = 0.1,
 							sickness = 0.5,
+							delay = 0.1,
 							corrdinate = {
 								-5,
 								0,
@@ -334,19 +334,19 @@ return {
 									switchParam = 1
 								},
 								{
-									switchType = 1,
+									switchParam = 9,
 									switchTo = 2,
 									index = 1,
-									switchParam = 9,
+									switchType = 1,
 									setAI = 70252,
 									addWeapon = {
 										3333102
 									}
 								},
 								{
-									index = 2,
 									switchParam = 8,
 									switchTo = 3,
+									index = 2,
 									switchType = 1,
 									addWeapon = {
 										3333103,
@@ -357,10 +357,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 2,
 									switchTo = 4,
 									index = 3,
-									switchParam = 2,
+									switchType = 1,
 									setAI = 75016,
 									removeWeapon = {
 										3333103,
@@ -368,9 +368,9 @@ return {
 									}
 								},
 								{
-									index = 4,
 									switchType = 1,
 									switchTo = 5,
+									index = 4,
 									switchParam = 13,
 									addWeapon = {
 										3333105,
@@ -378,9 +378,9 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 1,
+									index = 5,
 									switchParam = 2,
 									removeWeapon = {
 										3333105,
@@ -442,11 +442,11 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 180,
+									switchType = 1,
 									dive = "STATE_RAID",
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 180,
 									setAI = 20009
 								}
 							}

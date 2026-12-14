@@ -1,17 +1,17 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DORM3D_GUIDEAVG01",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DORM3D_GUIDEAVG01",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			bgm = "story-richang-1",
-			dir = 1,
+			side = 2,
 			say = "It's the early hours of the morning, and Akashi has told me she has something important to discuss.",
+			dir = 1,
+			bgm = "story-richang-1",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -40,8 +40,8 @@ return {
 			expression = 3,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 312010,
 			dir = 1,
+			actor = 312010,
 			say = "I have a new proposal for you – the Dorm Extension Project, nya!",
 			painting = {
 				alpha = 0.3,
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			say = "I see. Is this the \"important\" thing you had to discuss?",
 			nameColor = "#A9F548FF",
+			say = "I see. Is this the \"important\" thing you had to discuss?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -108,8 +108,8 @@ return {
 			expression = 4,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 312010,
 			dir = 1,
+			actor = 312010,
 			say = "No, we're building from the ground up, nya. It's more profitable, nya.",
 			painting = {
 				alpha = 0.3,
@@ -528,9 +528,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
+			dir = 1,
 			say = "After mulling it over for just a moment, I put my signature on the documents.",
 			painting = {
 				alpha = 0.3,
@@ -557,8 +557,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"",
@@ -567,9 +567,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			nameColor = "#A9F548FF",
 			side = 0,
+			dir = 1,
 			say = "One month later, in the office...",
 			painting = {
 				alpha = 0.3,

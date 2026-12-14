@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_aircraft_future",
+			bgm = "theme-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "After the battle, the Tribunal's Hand returns to its land vehicle form, and I meet with Carabiniere META in the receiving room.",
-			bgm = "theme-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "Unsurprisingly, introductions don't go as smoothly as I'd hoped, given our mutual misunderstanding of each other.",
@@ -70,11 +70,11 @@ return {
 			}
 		},
 		{
-			actor = 9701110,
 			side = 2,
 			bgName = "bg_aircraft_future",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "Your mercenary troupe is really strong! I mean, you've got a divine chariot and everything!",
@@ -84,11 +84,11 @@ return {
 			}
 		},
 		{
-			actor = 9701110,
 			side = 2,
 			bgName = "bg_aircraft_future",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "And it's called the Tribunal's Hand? That's a perfect name for a divine chariot!",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "I'd considered correcting her misunderstandings, but I'd have to start by explaining Sirens and test sites, and it hardly seems like a productive use of time.",
@@ -122,27 +122,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_aircraft_future",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_aircraft_future",
 			say = "She doesn't react to the names Memphis or Helena, and she doesn't seem shaken by meeting Clemenceau, either.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "However, her demeanor turns solemn when faced with Prinz Eugen. Upon meeting Mainz, she freezes in her tracks.",
@@ -264,8 +264,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "Clemenceau and I exchange glances. Both of us happen to notice Prinz Eugen giving us a certain look.",
@@ -275,8 +275,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "After a quick, wordless exchange, we manage to get Eugen to take charge of this conversation.",
@@ -286,8 +286,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "Carabiniere clearly offers more respect to her than to me, the leader of these so-called mercenaries.",
@@ -300,10 +300,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Carabiniere, can I assume that you'll return to the city of Regensburg to report a successful mission?",
 			typewriter = {
 				speed = 0.05,
@@ -314,10 +314,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We were just looking for a guide to take us there. Why not accept another commission on your way home?",
 			typewriter = {
 				speed = 0.05,
@@ -343,10 +343,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Thank you. Let us board the Tribunal's Hand and talk on the way.",
 			typewriter = {
 				speed = 0.05,
@@ -357,10 +357,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm particularly interested in the matter you mentioned before. Do you have any other details worth sharing with us?",
 			typewriter = {
 				speed = 0.05,
@@ -370,9 +370,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_aircraft_future",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			bgName = "bg_aircraft_future",
 			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -382,17 +382,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -447,9 +447,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_aircraft_future",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			bgName = "bg_aircraft_future",
 			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -459,17 +459,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -569,9 +569,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_aircraft_future",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			bgName = "bg_aircraft_future",
 			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -581,17 +581,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -661,9 +661,9 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "bg_aircraft_future",
 			factiontag = "Holy Unitas Empire",
 			dir = 1,
+			bgName = "bg_aircraft_future",
 			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -673,17 +673,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -721,27 +721,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_aircraft_future",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_aircraft_future",
 			say = "The talkative Carabiniere META proves an excellent source of information.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -749,8 +749,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "I manage to glean basic facts of this test site based on all of the information she provides, from the mundane to the earth-shaking.",
@@ -760,8 +760,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "The dominant power of this world is called the Holy Unitas Empire, and their sphere of influence includes all of Europa.",
@@ -771,8 +771,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "Save for a few scattered regions, every area outside of the Empire has been engulfed by the netherworld.",
@@ -782,8 +782,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "In terms of other test sites, the Empire's level of technological advancement is even lower than that of the Sardegnia League.",

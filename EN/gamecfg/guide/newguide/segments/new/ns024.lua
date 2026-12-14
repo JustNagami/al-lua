@@ -11,8 +11,8 @@ return {
 			alpha = 0.422,
 			code = 2,
 			style = {
-				dir = 1,
 				mode = 2,
+				dir = 1,
 				posY = -42,
 				posX = 243,
 				text = var_0_0[1]
@@ -36,19 +36,19 @@ return {
 			}
 		},
 		{
-			alpha = 0.277,
 			code = 2,
 			waitScene = "LevelScene",
+			alpha = 0.277,
 			style = {
-				dir = 1,
 				mode = 2,
+				dir = 1,
 				posY = -200,
 				posX = -190,
 				text = var_0_0[2]
 			},
 			ui = {
-				path = "/OverlayCamera/Overlay/UIMain/top/LevelStageView(Clone)/bottom_stage/Normal/func_button",
 				pathIndex = -1,
+				path = "/OverlayCamera/Overlay/UIMain/top/LevelStageView(Clone)/bottom_stage/Normal/func_button",
 				triggerType = {
 					1
 				},
@@ -64,15 +64,15 @@ return {
 				path = "OverlayCamera/Overlay/UIMain/top/LevelAmbushView(Clone)/window/dodge_button"
 			},
 			style = {
-				dir = 1,
 				mode = 2,
+				dir = 1,
 				posY = -304,
 				posX = -190,
 				text = var_0_0[3]
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/top/LevelAmbushView(Clone)/window/dodge_button",
 				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/top/LevelAmbushView(Clone)/window/dodge_button",
 				triggerType = {
 					1
 				},

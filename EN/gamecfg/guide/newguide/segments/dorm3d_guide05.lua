@@ -6,15 +6,15 @@ return {
 			style = {
 				text = "现在，就留在这里熟悉一下环境吧！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = -232,
+				dir = 1,
 				posX = 586,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone"
 			}
 		},
 		{
@@ -23,15 +23,15 @@ return {
 			style = {
 				text = "让我们去卧室看看",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = -217,
+				dir = 1,
 				posX = 297,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone/List",
-				pathIndex = 1
+				pathIndex = 1,
+				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone/List"
 			}
 		},
 		{
@@ -50,9 +50,9 @@ return {
 			style = {
 				text = "接下来，就请在宿舍中和天狼星好好相处吧~",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = -252,
+				dir = 1,
 				posX = -434,
 				uiset = {}
 			}

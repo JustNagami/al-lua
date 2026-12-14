@@ -44,14 +44,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "2024鲁梅活动 潜艇功能",
 	time = 1,
-	color = "yellow",
+	name = "2024鲁梅活动 潜艇功能",
+	init_effect = "",
+	id = 201185,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201185,
+	color = "yellow",
 	icon = 201185,
 	last_effect = ""
 }

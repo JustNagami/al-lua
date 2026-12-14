@@ -17,10 +17,10 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 300,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 300,
 								setAI = 70278
 							}
 						}
@@ -65,8 +65,8 @@ return {
 			}
 		}
 	},
-	id = 201412,
-	name = "2025狮UR活动 剧情战触发 召唤助战单位",
 	cd = 0,
-	painting = 0
+	name = "2025狮UR活动 剧情战触发 召唤助战单位",
+	painting = 0,
+	id = 201412
 }

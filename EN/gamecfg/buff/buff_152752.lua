@@ -13,8 +13,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
 				number = 0.15,
+				attr = "cri",
 				index = {
 					2
 				}
@@ -29,8 +29,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.15,
+					attr = "cri",
 					index = {
 						2
 					}
@@ -46,8 +46,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.166,
+					attr = "cri",
 					index = {
 						2
 					}
@@ -63,8 +63,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.182,
+					attr = "cri",
 					index = {
 						2
 					}
@@ -80,8 +80,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.198,
+					attr = "cri",
 					index = {
 						2
 					}
@@ -97,8 +97,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.214,
+					attr = "cri",
 					index = {
 						2
 					}
@@ -114,8 +114,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.23,
+					attr = "cri",
 					index = {
 						2
 					}
@@ -131,8 +131,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.246,
+					attr = "cri",
 					index = {
 						2
 					}
@@ -148,8 +148,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.264,
+					attr = "cri",
 					index = {
 						2
 					}
@@ -165,8 +165,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.282,
+					attr = "cri",
 					index = {
 						2
 					}
@@ -182,8 +182,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.3,
+					attr = "cri",
 					index = {
 						2
 					}
@@ -191,9 +191,9 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "",
+	time = 0,
 	picture = "",
 	desc = "暴击率提高5%(20%)",
 	stack = 1,

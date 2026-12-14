@@ -1,13 +1,13 @@
 return {
-	id = "DORM3DVIDEO1201",
 	mode = 2,
 	shipGroup = 30707,
+	id = "DORM3DVIDEO1201",
 	label = "dorm3d_VIDEO_CHAT_LABEL",
 	scripts = {
 		{
-			say = "Oh, {dorm3d}, you finally picked up!",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_Taiho_telephone22/dorm3d_Taiho_telephone22",
+			wait = 1,
+			say = "Oh, {dorm3d}, you finally picked up!",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -38,9 +38,9 @@ return {
 			}
 		},
 		{
-			say = "I... I had the most awful dream!",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_Taiho_telephone23/dorm3d_Taiho_telephone23",
+			wait = 1,
+			say = "I... I had the most awful dream!",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -71,9 +71,9 @@ return {
 			}
 		},
 		{
-			say = "I was walking alone in the forest at night...",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_Taiho_telephone24/dorm3d_Taiho_telephone24",
+			wait = 1,
+			say = "I was walking alone in the forest at night...",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -104,9 +104,9 @@ return {
 			}
 		},
 		{
-			say = "Wind would blow through the trees, making scary noises and making their shadows sway...",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_Taiho_telephone25/dorm3d_Taiho_telephone25",
+			wait = 1,
+			say = "Wind would blow through the trees, making scary noises and making their shadows sway...",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -137,9 +137,9 @@ return {
 			}
 		},
 		{
-			say = "That was already creepy enough, but then, red eyes started staring at me from all over!",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_Taiho_telephone26/dorm3d_Taiho_telephone26",
+			wait = 1,
+			say = "That was already creepy enough, but then, red eyes started staring at me from all over!",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -170,9 +170,9 @@ return {
 			}
 		},
 		{
-			say = "I was too scared to look, and I wouldn't dare turn around... I just knew they were right behind me!",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_Taiho_telephone27/dorm3d_Taiho_telephone27",
+			wait = 1,
+			say = "I was too scared to look, and I wouldn't dare turn around... I just knew they were right behind me!",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -203,9 +203,9 @@ return {
 			}
 		},
 		{
-			say = "Just before the dark could swallow me up, though, {dorm3d} appeared before my eyes!",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_Taiho_telephone28/dorm3d_Taiho_telephone28",
+			wait = 1,
+			say = "Just before the dark could swallow me up, though, {dorm3d} appeared before my eyes!",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -236,14 +236,14 @@ return {
 			}
 		},
 		{
-			say = "You drove off those red-eyed beasts and saved my life!",
+			voice = "event:/dorm/dorm3d_Taiho_telephone29/dorm3d_Taiho_telephone29",
 			wait = 1,
-			voice = "event:/dorm/dorm3d_Taiho_telephone29/dorm3d_Taiho_telephone29"
+			say = "You drove off those red-eyed beasts and saved my life!"
 		},
 		{
-			say = "I knew you'd never abandon me, my love... No matter what, you're always there.",
-			wait = 2,
 			voice = "event:/dorm/dorm3d_Taiho_telephone30/dorm3d_Taiho_telephone30",
+			wait = 2,
+			say = "I knew you'd never abandon me, my love... No matter what, you're always there.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -274,9 +274,9 @@ return {
 			}
 		},
 		{
-			say = "Even in my dreams, you're so wonderful that it sends my heart aflutter♡",
-			wait = 2,
 			voice = "event:/dorm/dorm3d_Taiho_telephone31/dorm3d_Taiho_telephone31",
+			wait = 2,
+			say = "Even in my dreams, you're so wonderful that it sends my heart aflutter♡",
 			options = {
 				{
 					content = "Is that when you woke up?",
@@ -313,19 +313,19 @@ return {
 			}
 		},
 		{
-			say = "Absolutely not! After that, I expressed my endless gratitude while you continued to protect me.",
+			voice = "event:/dorm/dorm3d_Taiho_telephone32/dorm3d_Taiho_telephone32",
 			wait = 1,
-			voice = "event:/dorm/dorm3d_Taiho_telephone32/dorm3d_Taiho_telephone32"
+			say = "Absolutely not! After that, I expressed my endless gratitude while you continued to protect me."
 		},
 		{
-			say = "While we dashed through the forest, a single bead of sweat dropped from your brow and onto my lips...",
+			voice = "event:/dorm/dorm3d_Taiho_telephone33/dorm3d_Taiho_telephone33",
 			wait = 1,
-			voice = "event:/dorm/dorm3d_Taiho_telephone33/dorm3d_Taiho_telephone33"
+			say = "While we dashed through the forest, a single bead of sweat dropped from your brow and onto my lips..."
 		},
 		{
-			say = "Unable to bear waiting any longer, I tried to confess my love – but then came a gust of wind!",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_Taiho_telephone34/dorm3d_Taiho_telephone34",
+			wait = 1,
+			say = "Unable to bear waiting any longer, I tried to confess my love – but then came a gust of wind!",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -356,9 +356,9 @@ return {
 			}
 		},
 		{
-			say = "How awful! That was what woke me up...",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_Taiho_telephone35/dorm3d_Taiho_telephone35",
+			wait = 1,
+			say = "How awful! That was what woke me up...",
 			options = {
 				{
 					content = "Was your window open when the rain started?",
@@ -395,9 +395,9 @@ return {
 			}
 		},
 		{
-			say = "......",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_Taiho_telephone36/dorm3d_Taiho_telephone36",
+			wait = 1,
+			say = "......",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -428,14 +428,14 @@ return {
 			}
 		},
 		{
-			say = "I left my window open and waited patiently for you, {dorm3d}, but you never came...",
+			voice = "event:/dorm/dorm3d_Taiho_telephone37/dorm3d_Taiho_telephone37",
 			wait = 1,
-			voice = "event:/dorm/dorm3d_Taiho_telephone37/dorm3d_Taiho_telephone37"
+			say = "I left my window open and waited patiently for you, {dorm3d}, but you never came..."
 		},
 		{
-			say = "I waited for so, so, so very long...",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_Taiho_telephone38/dorm3d_Taiho_telephone38",
+			wait = 1,
+			say = "I waited for so, so, so very long...",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -466,9 +466,9 @@ return {
 			}
 		},
 		{
-			say = "{dorm3d}... You must come right away...",
-			wait = 2,
 			voice = "event:/dorm/dorm3d_Taiho_telephone39/dorm3d_Taiho_telephone39",
+			wait = 2,
+			say = "{dorm3d}... You must come right away...",
 			options = {
 				{
 					content = "I'm on my way. Don't catch a cold, okay?",
@@ -505,9 +505,9 @@ return {
 			}
 		},
 		{
-			say = "You always indulge me, my love, even in my most needy moments.",
-			wait = 0.5,
 			voice = "event:/dorm/dorm3d_Taiho_telephone40/dorm3d_Taiho_telephone40",
+			wait = 0.5,
+			say = "You always indulge me, my love, even in my most needy moments.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -538,9 +538,9 @@ return {
 			}
 		},
 		{
-			say = "At this rate, you're going to make me into a selfish person.",
-			wait = 0.5,
 			voice = "event:/dorm/dorm3d_Taiho_telephone41/dorm3d_Taiho_telephone41",
+			wait = 0.5,
+			say = "At this rate, you're going to make me into a selfish person.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -571,9 +571,9 @@ return {
 			}
 		},
 		{
-			say = "You'll have to take responsibility... for letting this happen to me.",
-			wait = 0.5,
 			voice = "event:/dorm/dorm3d_Taiho_telephone42/dorm3d_Taiho_telephone42",
+			wait = 0.5,
+			say = "You'll have to take responsibility... for letting this happen to me.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -604,9 +604,9 @@ return {
 			}
 		},
 		{
-			say = "I just cleaned up the rain that got inside. When you get here, I'll make sure to lock the windows and the door alike.",
-			wait = 0.5,
 			voice = "event:/dorm/dorm3d_Taiho_telephone43/dorm3d_Taiho_telephone43",
+			wait = 0.5,
+			say = "I just cleaned up the rain that got inside. When you get here, I'll make sure to lock the windows and the door alike.",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -637,9 +637,9 @@ return {
 			}
 		},
 		{
-			say = "After that... I expect you to take good care of me, {dorm3d}♡",
-			wait = 0.5,
 			voice = "event:/dorm/dorm3d_Taiho_telephone44/dorm3d_Taiho_telephone44",
+			wait = 0.5,
+			say = "After that... I expect you to take good care of me, {dorm3d}♡",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {

@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_197",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "As the renovation may incur additional expenses, Chen Hai left the room to calculate what they might be.",
+			bgName = "star_level_bg_197",
 			bgm = "story-kezhan-china",
+			say = "As the renovation may incur additional expenses, Chen Hai left the room to calculate what they might be.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "She went into the courtyard, where she saw several unassuming, low-flying drones buzzing overhead.",
@@ -55,10 +55,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No, wait... Drones shouldn't exist in the setting of this game. What are they doing here?",
 			typewriter = {
 				speed = 0.05,
@@ -82,10 +82,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I just hope they won't influence this test.",
 			typewriter = {
 				speed = 0.05,
@@ -93,27 +93,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_590",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_590",
 			say = "One drone stopped outside a certain room. Chen Hai lightly knocked on the door, to which a lazy voice inside responded, \"Come in.\"",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_590",
 			hidePaintObj = true,
 			say = "She went inside and discovered that this room had seemingly been refashioned to suit the tastes of a Europan aristocrat. The scents of wine and high-quality wood hung in the air.",
@@ -174,10 +174,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I see. You must care a great deal about ambiance.",
 			typewriter = {
 				speed = 0.05,
@@ -188,10 +188,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499052,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh. To make memories that last, you naturally need a suitably memorable environment, no?",
 			typewriter = {
 				speed = 0.05,
@@ -199,8 +199,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_590",
 			hidePaintObj = true,
 			say = "Ägir took a sip from her wine glass, her expression somewhere between frowning and smiling. Taking the hint, Chen Hai bowed lightly and left.",
@@ -210,27 +210,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task_2",
 			say = "Chen Hai followed another drone to a second room, and she knocked on the door again. The guest – Victorious – swiftly opened and let her inside.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Her room had instead been remodeled to resemble the Commander's office, including replica transmission equipment on the desk.",
@@ -306,10 +306,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...It's quite creative, that's for certain. Have a pleasant stay.",
 			typewriter = {
 				speed = 0.05,
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Seeing Victorious' proud smile, brimming with anticipation, Chen Hai bows with a meek expression and courteously leaves the room, closing the door behind her.",
@@ -328,27 +328,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_165",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_165",
 			say = "Just as Chen Hai was about to knock on the third door, she suddenly heard laughter coming from inside the room.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -356,8 +356,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_165",
 			hidePaintObj = true,
 			say = "After gaining the occupant's permission, she went inside and was greeted by a tidy, warm, and exceedingly normal guest room.",
@@ -367,8 +367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_165",
 			hidePaintObj = true,
 			say = "Chang Feng, donning an apron, was giving cleaning orders to Fei Yuen and Fu Po. In a corner of the room sat a conspicuous cardboard box that had been left open.",
@@ -378,13 +378,13 @@ return {
 			}
 		},
 		{
-			actor = 501081,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorScale = 1.2,
+			actor = 501081,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What brings you here, Chen Hai?",
 			typewriter = {
 				speed = 0.05,
@@ -395,10 +395,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, nothing, I'm just checking with our guests to see if they're comfortable. I see you're quite particular about the room's cleanliness.",
 			typewriter = {
 				speed = 0.05,
@@ -436,8 +436,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_165",
 			hidePaintObj = true,
 			say = "Chang Feng bit her lip out of shyness, and her gaze unconsciously drifted toward the open cardboard box.",
@@ -447,8 +447,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_165",
 			hidePaintObj = true,
 			say = "Chen Hai, likewise, looked at it, and caught a glimpse of some of the labels on the items inside.",
@@ -458,8 +458,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_165",
 			hidePaintObj = true,
 			say = "There was eel, sea cucumber, potatoes, soft-shelled turtle...",
@@ -472,10 +472,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -511,27 +511,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_197",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_197",
 			say = "Back in the corridor, Chen Hai let out a relieved sigh. She realized she was now fanning herself with her folding fan.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -565,8 +565,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "She suddenly closed her folding fan and gently smacked it against her other palm.",
@@ -579,10 +579,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Seeing as everyone's working so hard, I'd better put in a little work as well!",
 			typewriter = {
 				speed = 0.05,

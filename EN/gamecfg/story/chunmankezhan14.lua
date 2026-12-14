@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
-			say = "Although there's still some liveliness lingering in the lobby, the chairs and tables have been neatly put away. It's time to close up shop.",
 			bgm = "story-kezhan-china",
+			say = "Although there's still some liveliness lingering in the lobby, the chairs and tables have been neatly put away. It's time to close up shop.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,10 +31,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_197",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "Whew. What a fulfilling day.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -82,11 +82,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 206081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Om, nom... Tasty!",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_197",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "Thanks, Thes– Wait, Theseus?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -124,11 +124,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 206081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Well, I appreciate it, but if memory serves me right, aren't you supposed to be a guest?",
 			typewriter = {
 				speed = 0.05,
@@ -178,10 +178,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_197",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "Is it, though? Really?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -216,11 +216,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_197",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 206081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You mean like a wage? I'd have to do some math...",
 			typewriter = {
 				speed = 0.05,
@@ -332,11 +332,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 206081,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "I pick up a soup dumpling and bring it to Theseus' mouth. Like a small bird, she takes little nibbles out of it. One bite, another bite...",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -346,11 +346,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 206081,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "As soon as she's done eating, she suddenly takes my finger and sticks it in her mouth.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -360,11 +360,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 206081,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "The soft, warm sensation lingers for a while. It's almost like she's savoring something better than a dessert.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -414,8 +414,8 @@ return {
 			bgName = "star_level_bg_197",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She holds the dumpling in her mouth and leans in closer to me with a smile.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -427,8 +427,8 @@ return {
 			bgName = "star_level_bg_197",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Before I can even react, a soft touch grazes my lips, accompanied by a faintly warm feeling.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

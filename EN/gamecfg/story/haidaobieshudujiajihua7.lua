@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"Midsummer Returns: The Villa Reconstruction\n\n<size=45>7 Let the Miracle Shine</size>",
@@ -14,14 +14,14 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "*sniff sniff*... Still smells a bit humid in here.",
 			bgm = "story-villaisland-light",
+			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "*sniff sniff*... Still smells a bit humid in here.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -31,10 +31,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*huff*... Mystery is silently waiting for us in the airborne dust.",
 			typewriter = {
 				speed = 0.05,
@@ -45,10 +45,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Great Scott...",
 			typewriter = {
 				speed = 0.05,
@@ -59,10 +59,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Scattered whispers seep out from the deepest dark and, like strands of cold spider silk, tightly link my mind to a forgotten tragic past...",
 			typewriter = {
 				speed = 0.05,
@@ -73,10 +73,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Though I've yet to lay eyes on this shapeless terror, its ominous secrets already have my heart in a tight, unrelenting grip...",
 			typewriter = {
 				speed = 0.05,
@@ -87,10 +87,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This marks the beginning of...",
 			typewriter = {
 				speed = 0.05,
@@ -114,10 +114,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The adventure of the cursed light and the invisible ghost!",
 			typewriter = {
 				speed = 0.05,
@@ -128,10 +128,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The adventure of the nameless disappearance in the cellar... Hey, how come your names sound cooler than mine?!",
 			typewriter = {
 				speed = 0.05,
@@ -142,10 +142,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...My lamp just glimmered. Was it reacting to something over there? Is that a sign that a secret route just unlocked?",
 			typewriter = {
 				speed = 0.05,
@@ -195,10 +195,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, that's that. The lighthouse area has been rebuilt. Outstanding work, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_2",
 			hidePaintObj = true,
 			say = "The morning glow dyes the sea a warm orange color, casting a shimmer like flowing champagne over the newly rebuilt lighthouse.",
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_2",
 			hidePaintObj = true,
 			say = "The girls lead me to the activation switch for the lighthouse, which has a colorful ribbon tied to its front.",
@@ -280,8 +280,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_2",
 			hidePaintObj = true,
 			say = "Nagato produces a pair of scissors with unique ornamental mizuhiki knots tied to the handles.",
@@ -294,10 +294,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Accept our congratulations and blessings.",
 			typewriter = {
 				speed = 0.05,
@@ -308,9 +308,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Thank you.",
 			typewriter = {
 				speed = 0.05,
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_2",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -340,13 +340,13 @@ return {
 			}
 		},
 		{
-			actor = 405010,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 405010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A quick and clean cut.",
 			typewriter = {
 				speed = 0.05,
@@ -354,13 +354,13 @@ return {
 			}
 		},
 		{
-			actor = 605010,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 605010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I was expecting there to be a speech first.",
 			typewriter = {
 				speed = 0.05,
@@ -368,13 +368,13 @@ return {
 			}
 		},
 		{
-			actor = 107060,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 107060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Getting straight to the point suits the Commander just as well.",
 			typewriter = {
 				speed = 0.05,
@@ -382,8 +382,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_2",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -397,10 +397,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I'm proud of what you've all achieved over the past few days.",
 			typewriter = {
 				speed = 0.05,
@@ -411,10 +411,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I honestly had no idea things would turn out like this when I started planning the vacation.",
 			typewriter = {
 				speed = 0.05,
@@ -425,10 +425,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Still, having you by my side makes everything more fun.",
 			typewriter = {
 				speed = 0.05,
@@ -439,10 +439,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And that's all I wanted to say.",
 			typewriter = {
 				speed = 0.05,
@@ -450,8 +450,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_2",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -465,10 +465,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now our vacation can really begin!",
 			typewriter = {
 				speed = 0.05,
@@ -492,10 +492,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Once again, the reconstruction of the lighthouse – no, I should say the whole island resort – is now complete!",
 			typewriter = {
 				speed = 0.05,
@@ -506,10 +506,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Get out there and enjoy your villa vacation, everyone!",
 			typewriter = {
 				speed = 0.05,

@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 奈落之渊",
 	time = 3,
+	name = "2024天城航母活动 奈落之渊",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

@@ -1,15 +1,15 @@
 return {
-	id = "LUCK89904",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK89904",
+	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 899040,
 			dir = 1,
+			actor = 899040,
 			say = "That I've overcome this trial is solely thanks to you, Commander.",
 			painting = {
 				alpha = 0.3,
@@ -39,8 +39,8 @@ return {
 			expression = 5,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 899040,
 			dir = 1,
+			actor = 899040,
 			say = "As long as you are by my side, I can face any trial, tribulation, or hardship.",
 			painting = {
 				alpha = 0.3,

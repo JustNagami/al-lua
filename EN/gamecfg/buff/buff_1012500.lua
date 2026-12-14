@@ -6,8 +6,8 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 1012500,
 				minWeaponNumber = 1,
+				skill_id = 1012500,
 				check_weapon = true,
 				weapon_group = {
 					17300,
@@ -23,8 +23,8 @@ return {
 				"onAllInStrikeSteady"
 			},
 			arg_list = {
-				skill_id = 1012501,
 				minWeaponNumber = 1,
+				skill_id = 1012501,
 				check_weapon = true,
 				weapon_group = {
 					17300,
@@ -167,12 +167,12 @@ return {
 	desc_get = "",
 	name = "巴丹地狱猫",
 	init_effect = "",
+	id = 1012500,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1012500,
+	color = "red",
 	icon = 12500,
 	last_effect = ""
 }

@@ -39,12 +39,12 @@ return {
 	desc_get = "",
 	name = "锚定",
 	init_effect = "",
+	id = 19862,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "锚定",
 	stack = 1,
-	id = 19862,
+	color = "red",
 	icon = 19860,
 	last_effect = ""
 }

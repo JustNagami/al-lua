@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_522",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "Just as before, nothing happens up on the stage.",
+			bgName = "star_level_bg_522",
 			bgm = "theme-china-zhangwu",
+			say = "Just as before, nothing happens up on the stage.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,14 +36,14 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Um, why isn't it working?!",
 			fontsize = 24,
+			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Um, why isn't it working?!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -98,12 +98,12 @@ return {
 			expression = 15,
 			side = 0,
 			bgName = "star_level_bg_522",
-			actor = 501070,
-			dir = 1,
-			actorName = "Fei Yuen & Fu Shun",
-			fontsize = 24,
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			fontsize = 24,
+			actor = 501070,
+			actorName = "Fei Yuen & Fu Shun",
 			hidePaintObj = true,
 			say = "OH NO!",
 			typewriter = {
@@ -114,8 +114,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 501020,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_522",
 			hidePaintObj = true,
 			say = "Then, a display case covered in red velvet is finally mechanically pushed out to the front of the stage. As everyone looks on with anticipation, the velvet cover falls off...",
@@ -138,10 +138,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...What?",
 			typewriter = {
 				speed = 0.05,
@@ -152,10 +152,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My Gentleman's Fine Pendant...",
 			typewriter = {
 				speed = 0.05,
@@ -178,28 +178,28 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_522",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sniff*... We're sorry...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -223,10 +223,10 @@ return {
 			expression = 13,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sniff*... We're so, so sorry...",
 			typewriter = {
 				speed = 0.05,
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_522",
 			hidePaintObj = true,
 			say = "Having heard the three troublemakers' explanation, Ting An assumes a brooding expression.",
@@ -261,10 +261,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Thank goodness I took precautions against this. Let's just hope the pendant didn't break...",
 			typewriter = {
 				speed = 0.05,
@@ -288,10 +288,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That won't be necessary.",
 			typewriter = {
 				speed = 0.05,
@@ -328,10 +328,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "While Ting An and I were discussing security, we considered a myriad of possibilities.",
 			typewriter = {
 				speed = 0.05,
@@ -342,10 +342,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "One of them being the special mechanism under your seat.",
 			typewriter = {
 				speed = 0.05,
@@ -382,10 +382,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why, that's obvious...",
 			typewriter = {
 				speed = 0.05,
@@ -393,8 +393,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_522",
 			hidePaintObj = true,
 			say = "She leans in, bringing her face close to me, then lowers her voice so that nobody else can hear.",
@@ -407,10 +407,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "To my room. Heehee.",
 			typewriter = {
 				speed = 0.05,
@@ -421,10 +421,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As this is a matter of security, I can't elaborate further.",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes. The sweet, refined aroma in the air serves as our best guidepost.",
 			typewriter = {
 				speed = 0.05,
@@ -485,27 +485,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_175",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_175",
 			say = "Soon after, Ting An escorts me to the adjacent tea room, where Hai Chou is. She has already found the missing jade pendant.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -516,10 +516,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I followed the aroma's trail, which led me to a crack in the stage where it had fallen.",
 			typewriter = {
 				speed = 0.05,
@@ -530,10 +530,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Chang Wu had a look, and it hadn't suffered as much as a scratch.",
 			typewriter = {
 				speed = 0.05,
@@ -557,10 +557,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ahh... Now I can finally breathe easy.",
 			typewriter = {
 				speed = 0.05,
@@ -568,8 +568,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_chunyan_cg_1",
 			mode = 1,
+			bgName = "bg_chunyan_cg_1",
 			sequence = {
 				{
 					"",
@@ -577,17 +577,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -595,8 +595,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_chunyan_cg_1",
 			hidePaintObj = true,
 			say = "Chang Wu carefully picks up the translucent Gentleman's Fine Pendant and holds it up in front of me.",
@@ -606,8 +606,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Chang Wu",
+			side = 2,
 			bgName = "bg_chunyan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -619,8 +619,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Chang Wu",
+			side = 2,
 			bgName = "bg_chunyan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -632,8 +632,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Chang Wu",
+			side = 2,
 			bgName = "bg_chunyan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -645,8 +645,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Chang Wu",
+			side = 2,
 			bgName = "bg_chunyan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -658,8 +658,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Chang Wu",
+			side = 2,
 			bgName = "bg_chunyan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -673,28 +673,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_175",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now that we've retrieved the jade pendant, shall we discuss how to \"reward\" tanghulu's greatest champions for what they did?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -705,10 +705,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Reward? Heheh! Lady Yuen needs no reward. Everything I do comes from the sincere bottom of my heart, where...",
 			typewriter = {
 				speed = 0.05,
@@ -719,10 +719,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "W-wait... By \"reward,\" you mean the opposite, don't you?",
 			typewriter = {
 				speed = 0.05,
@@ -746,10 +746,10 @@ return {
 			expression = 16,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "W-we don't need it! We'll make up for our mistakes! I promise!",
 			typewriter = {
 				speed = 0.05,

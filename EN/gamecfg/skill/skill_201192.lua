@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "2024鲁梅活动 飞剑龙支援 C图",
 	cd = 0,
-	painting = "duyisibao",
-	id = 201192,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = "duyisibao",
+	id = 201192,
 	effect_list = {
 		{
 			target_choise = "TargetNil",

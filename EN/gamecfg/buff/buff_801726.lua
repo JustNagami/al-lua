@@ -1,7 +1,7 @@
 return {
-	time = 1.5,
-	name = "格伦维尔meta射子弹",
 	init_effect = "",
+	name = "格伦维尔meta射子弹",
+	time = 1.5,
 	stack = 12,
 	id = 801723,
 	picture = "",
@@ -27,8 +27,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 801721
+				skill_id = 801721,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -49,8 +49,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801722,
+				target = "TargetSelf",
 				countType = 20
 			}
 		},
@@ -72,8 +72,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801723,
+				target = "TargetSelf",
 				countType = 30
 			}
 		},
@@ -95,8 +95,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801724,
+				target = "TargetSelf",
 				countType = 40
 			}
 		},
@@ -118,8 +118,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801725,
+				target = "TargetSelf",
 				countType = 50
 			}
 		},
@@ -141,8 +141,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801726,
+				target = "TargetSelf",
 				countType = 60
 			}
 		},
@@ -164,8 +164,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801727,
+				target = "TargetSelf",
 				countType = 70
 			}
 		},
@@ -187,8 +187,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801728,
+				target = "TargetSelf",
 				countType = 80
 			}
 		},
@@ -210,8 +210,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801729,
+				target = "TargetSelf",
 				countType = 90
 			}
 		},
@@ -233,8 +233,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801730,
+				target = "TargetSelf",
 				countType = 100
 			}
 		},
@@ -256,8 +256,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801731,
+				target = "TargetSelf",
 				countType = 110
 			}
 		},
@@ -279,8 +279,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801732,
+				target = "TargetSelf",
 				countType = 120
 			}
 		}

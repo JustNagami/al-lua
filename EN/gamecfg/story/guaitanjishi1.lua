@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_181",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "On the afternoon of my day off, I decided to go to the amusement park for some much-needed downtime.",
+			bgName = "star_level_bg_181",
 			bgm = "story-richang-1",
+			say = "On the afternoon of my day off, I decided to go to the amusement park for some much-needed downtime.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "But as I walk by, my eyes are drawn to an unfamiliar building.",
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "A dilapidated wooden sign stands by the entrance, and it reads:",
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "\"White Night Manor: A Horror Spot Where Ghosts from Across Time Gather! Super Thrilling, Super Scary Times Ahead!\"",
@@ -101,10 +101,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Until today, people didn't know the true horror of ghost stories... But this is different!",
 			typewriter = {
 				speed = 0.05,
@@ -115,10 +115,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "With these large premises, an extravagant budget, and my unrivaled understanding of horror stories...",
 			typewriter = {
 				speed = 0.05,
@@ -142,10 +142,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Or, well, they will when it's open to the public. We're currently testing the attraction♪",
 			typewriter = {
 				speed = 0.05,
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "Thanks to Prinz Moritz's impassioned sales pitch, I am somewhat interested in seeing this escape room.",
@@ -206,10 +206,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heeehehehe♪ I can see it in your eyes, Commander♪ Come with me!",
 			typewriter = {
 				speed = 0.05,
@@ -230,28 +230,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_670",
+			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Prinz Moritz leads me by the hand into the building. It has the decor of a small clinic.",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "Under the dim lighting, she pushes a sickbed right next to me.",
@@ -273,10 +273,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Whenever you're ready, please put on this eye mask and lie down♪",
 			typewriter = {
 				speed = 0.05,
@@ -287,10 +287,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "And then, prepare for your visit to the legendary White Night Manor Hospital...",
 			typewriter = {
 				speed = 0.05,
@@ -311,19 +311,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "It's been some time now since I was thrown into the darkness, and I have absolutely no idea where I am now.",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			blackBg = true,
 			bgm = "theme-hospitalnight-mystic",
+			blackBg = true,
+			say = "It's been some time now since I was thrown into the darkness, and I have absolutely no idea where I am now.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "I then hear the creaking of the door, followed by the clacking of two sets of heels approaching me from both sides.",
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
@@ -354,8 +354,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_baiye_cg1",
 			mode = 1,
+			bgName = "bg_baiye_cg1",
 			sequence = {
 				{
 					"",
@@ -363,9 +363,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_baiye_cg1",
 			hidePaintObj = true,
 			say = "My eye mask comes off, and after a few seconds of squinting to adjust to the light, my sight finally returns...",
@@ -384,8 +384,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Superb",
+			side = 2,
 			bgName = "bg_baiye_cg1",
 			factiontag = "Hospital Director",
 			dir = 1,
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Plymouth",
+			side = 2,
 			bgName = "bg_baiye_cg1",
 			factiontag = "Head Nurse",
 			dir = 1,
@@ -412,8 +412,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Superb",
+			side = 2,
 			bgName = "bg_baiye_cg1",
 			factiontag = "Hospital Director",
 			dir = 1,
@@ -426,8 +426,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Superb",
+			side = 2,
 			bgName = "bg_baiye_cg1",
 			factiontag = "Hospital Director",
 			dir = 1,
@@ -440,27 +440,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_baiye_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_baiye_cg2",
 			say = "Superb swiftly pulls the curtains shut. I hear rustling fabric for a few moments, and then the curtains open again.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Plymouth",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "Head Nurse",
 			dir = 1,
@@ -495,8 +495,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Superb",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "Hospital Director",
 			dir = 1,
@@ -509,8 +509,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Superb",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "Hospital Director",
 			dir = 1,
@@ -523,8 +523,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Superb",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "Hospital Director",
 			dir = 1,
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Plymouth",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "Head Nurse",
 			dir = 1,
@@ -551,8 +551,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Plymouth",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "Head Nurse",
 			dir = 1,
@@ -565,8 +565,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Superb",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "Hospital Director",
 			dir = 1,
@@ -579,8 +579,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

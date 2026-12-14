@@ -7,10 +7,10 @@ return {
 			expression = 1,
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
-			NextIcon = 1,
 			actor = 201401,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Commander, don't you wanna stay here?",
 			typewriter = {
 				speed = 0.05,
@@ -21,10 +21,10 @@ return {
 			expression = 1,
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
-			NextIcon = 1,
 			actor = 201401,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "Together with me... Forever and ever...",
 			typewriter = {
 				speed = 0.05,
@@ -44,11 +44,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 201401,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Heheh! Just kidding. I'm not THAT selfish~",
 			typewriter = {
@@ -59,11 +59,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 2,
 			actor = 201401,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Guess I'm still not cute enough...",
 			typewriter = {

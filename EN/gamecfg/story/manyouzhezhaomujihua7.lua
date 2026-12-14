@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "The night is as dark as ink. I've snuck into the luxurious penthouse at the top of the high-rise with one goal – finding someone.",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			blackBg = true,
 			bgm = "story-nonightcity",
+			blackBg = true,
+			say = "The night is as dark as ink. I've snuck into the luxurious penthouse at the top of the high-rise with one goal – finding someone.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "According to L'Indomptable, the phantom thief Choukai is planning to steal something from this place tonight.",
@@ -39,27 +39,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_115",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_115",
 			say = "I push open the ventilation duct's grille and land in the penthouse without a sound. It's dead quiet, save for the rhythm of my own breathing.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "Just then, I hear a noise from the art gallery – grumbling intermixed with chagrin.",
@@ -107,10 +107,10 @@ return {
 			portrait = 303142,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			actorName = "Choukai",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Choukai",
+			hidePaintObj = true,
 			say = "Ugh... My back hurts... How long must I hold this pose?",
 			typewriter = {
 				speed = 0.05,
@@ -132,10 +132,10 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 303142,
 			spine = true,
 			dir = 1,
 			blackBg = true,
+			actor = 303142,
 			nameColor = "#A9F548FF",
 			say = "Eek! How could this even happen? I was sure I broke most of the infrared sensors...",
 			typewriter = {
@@ -143,17 +143,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -210,10 +210,10 @@ return {
 			bgName = "star_level_bg_115",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 303142,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "...Looks like you're in the middle of something.",
 			typewriter = {
 				speed = 0.05,
@@ -283,10 +283,10 @@ return {
 			bgName = "star_level_bg_115",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 303142,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "I turned off the security system before I went in.",
 			typewriter = {
 				speed = 0.05,
@@ -294,27 +294,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_115",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_115",
 			say = "Like a puppet on strings suddenly cut loose, she collapses from fatigue and falls into my arms.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -325,10 +325,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Th-thank you... If you hadn't come, this might have truly been it for me...",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well... There were simply too many lasers. Just as I dodged one from the front, two came up from behind, and before I knew it, I was completely cornered.",
 			typewriter = {
 				speed = 0.05,
@@ -390,10 +390,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "If it's already hard, why'd you make things even harder for yourself by sending out a calling card?",
 			typewriter = {
 				speed = 0.05,
@@ -404,10 +404,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I have no choice. It's a mandatory requirement of my mission.",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hang on... Aren't you on the wanted list, Commander?!",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My mission objective was to capture you! Granted, you're the one who's captured me now, but still...",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "Wait, so the system didn't strip you of your role and turn you into a Vagabond?",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Come again? \"Vagabond\"?",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "Oh, right... You probably lost your role because you couldn't complete even a single one of your missions as a phantom thief.",
 			typewriter = {
 				speed = 0.05,
@@ -488,10 +488,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "*sob*... Y-you've hit the nail on the head... I really am pathetic.",
 			typewriter = {
 				speed = 0.05,
@@ -499,8 +499,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			important = true,
@@ -514,18 +514,18 @@ return {
 					flag = 1,
 					content = "(Recruit Choukai).",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 3,
 						flagValue = 1,
-						flagIndex = 3
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "(Leave her.)",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 3,
 						flagValue = 0,
-						flagIndex = 3
+						flagID = 1
 					}
 				}
 			}
@@ -534,10 +534,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hey, how about changing gears from being a failed thief to becoming a Vagabond with me?",
 			typewriter = {
 				speed = 0.05,
@@ -575,13 +575,13 @@ return {
 			}
 		},
 		{
-			actor = 303142,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 303142,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "W-well... In that case, I'll come with you! Whatever it takes, I'll carry out my mission for you!",
 			typewriter = {
 				speed = 0.05,
@@ -589,8 +589,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -604,10 +604,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Seems our audience got here sooner than expected.",
 			typewriter = {
 				speed = 0.05,
@@ -663,10 +663,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "(I really can't drag any more uninvolved people into this.)",
 			typewriter = {
 				speed = 0.05,
@@ -677,10 +677,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Guess we're lucky your role didn't get tampered with. You'd better get out of here before any guards show up.",
 			typewriter = {
 				speed = 0.05,
@@ -688,8 +688,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			optionFlag = 2,

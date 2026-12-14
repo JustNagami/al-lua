@@ -20,9 +20,9 @@ function var_0_0.register(arg_1_0)
 
 		table.insert(var_2_0, 1, arg_1_0.contextData.shipId)
 		arg_1_0:sendNotification(GAME.GO_SCENE, SCENE.DOCKYARD, {
+			selectedMin = 0,
 			blockLock = true,
 			destroyCheck = true,
-			selectedMin = 0,
 			selectedMax = 12,
 			leftTopInfo = i18n("word_equipment_intensify"),
 			mode = DockyardScene.MODE_MOD,

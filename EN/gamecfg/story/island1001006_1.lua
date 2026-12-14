@@ -1,6 +1,6 @@
 return {
-	id = "ISLAND1001006_1",
 	mode = 10,
+	id = "ISLAND1001006_1",
 	map = {
 		{
 			100600,
@@ -23,9 +23,9 @@ return {
 	},
 	scripts = {
 		{
+			animation = "hi",
 			characterId = 0,
 			say = "John, we're back.",
-			animation = "hi",
 			face2Face = {
 				{
 					0,
@@ -44,48 +44,48 @@ return {
 			}
 		},
 		{
+			animation = "talk",
 			say = "And we have the wood.",
 			characterId = 100700,
 			subName = "Manager of the Forest",
-			animation = "talk",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			animation = "clap",
 			say = "Bravo! Nice work, you two. That's all the materials we need.",
 			characterId = 100600,
 			subName = "Manager of the Mine",
-			animation = "clap",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Now we can start repairing the bus stop!",
 			subName = "Manager of the Mine",
 			characterId = 100600,
-			say = "Now we can start repairing the bus stop!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			animation = "talk",
 			say = "Let us help you with that.",
 			characterId = 100700,
 			subName = "Manager of the Forest",
-			animation = "talk",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Yeah. We'll get it done faster if we work together.",
 			animation = "nod",
 			characterId = 0,
-			say = "Yeah. We'll get it done faster if we work together.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

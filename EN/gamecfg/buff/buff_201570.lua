@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025约战联动 飞船组件升级 鸢尾LV3",
 	init_effect = "",
+	name = "2025约战联动 飞船组件升级 鸢尾LV3",
+	time = 0,
 	stack = 1,
 	id = 201570,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.03
+				number = -0.03,
+				attr = "injureRatio"
 			}
 		}
 	}

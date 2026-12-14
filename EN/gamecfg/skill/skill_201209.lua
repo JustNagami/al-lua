@@ -1,8 +1,8 @@
 return {
-	id = 201209,
-	name = "2024鲁梅活动 C3 召唤小怪",
 	cd = 0,
+	name = "2024鲁梅活动 C3 召唤小怪",
 	painting = 0,
+	id = 201209,
 	effect_list = {
 		{
 			target_choise = "TargetNil",

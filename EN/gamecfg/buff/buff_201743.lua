@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026DOA三期活动 EX 距离增减伤机制",
 	init_effect = "",
+	name = "2026DOA三期活动 EX 距离增减伤机制",
+	time = 0,
 	stack = 1,
 	id = 201743,
 	picture = "",

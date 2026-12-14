@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE00103",
 	mode = 10,
+	id = "ISLANDSIDE00103",
 	map = {
 		{
 			100700,
@@ -19,8 +19,8 @@ return {
 	},
 	scripts = {
 		{
-			characterId = 0,
 			say = "O'Brien...",
+			characterId = 0,
 			face2Face = {
 				{
 					0,
@@ -33,162 +33,162 @@ return {
 			}
 		},
 		{
+			say = "Ah, Commander. Was everything fine?",
 			animation = "curious",
 			characterId = 100700,
 			subName = "Manager of the Forest",
-			say = "Ah, Commander. Was everything fine?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "Well... I found the source of those strange howls.",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Oh! What was it?",
 			subName = "Manager of the Forest",
 			characterId = 100700,
-			say = "Oh! What was it?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "It was the piles of wood.",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "It... came from the wood?",
 			animation = "doubt",
 			characterId = 100700,
 			subName = "Manager of the Forest",
-			say = "It... came from the wood?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Yep. There were gaps in just the right shapes and places.",
 			animation = "nod",
 			characterId = 0,
-			say = "Yep. There were gaps in just the right shapes and places.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "When the wind blows through them, it creates a noise. Kind of like playing a flute.",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "What?! The sound... came from some gaps?",
 			animation = "amaze",
 			characterId = 100700,
 			subName = "Manager of the Forest",
-			say = "What?! The sound... came from some gaps?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "I would've never guessed my wood could produce a bloodcurdling sound like that...",
 			subName = "Manager of the Forest",
 			characterId = 100700,
-			say = "I would've never guessed my wood could produce a bloodcurdling sound like that...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "Yeah. The wind played a prank on you.",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Thanks a lot, Commander! Now I've got nothing to be scared of!",
 			animation = "clap",
 			characterId = 100700,
 			subName = "Manager of the Forest",
-			say = "Thanks a lot, Commander! Now I've got nothing to be scared of!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			subName = "Manager of the Forest",
-			characterId = 100700,
 			say = "Need to make up for how behind schedule I am!",
+			subName = "Manager of the Forest",
+			characterId = 100700,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			subName = "Manager of the Forest",
-			characterId = 100700,
 			say = "Back to work, back to work! Quickly, quickly!",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
 			subName = "Manager of the Forest",
 			characterId = 100700,
-			say = "Gotta focus, gotta focus! Here we go, here we go!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Gotta focus, gotta focus! Here we go, here we go!",
+			subName = "Manager of the Forest",
+			characterId = 100700,
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			say = "You sure get... awfully fired up when you work.",
 			animation = "nod",
 			characterId = 0,
-			say = "You sure get... awfully fired up when you work.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Huh? I'm just working myself up to boost my productivity.",
 			animation = "embarrass",
 			characterId = 100700,
 			subName = "Manager of the Forest",
-			say = "Huh? I'm just working myself up to boost my productivity.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Logging is a really uplifting job. Want to give it a shot, Commander?",
 			subName = "Manager of the Forest",
 			characterId = 100700,
-			say = "Logging is a really uplifting job. Want to give it a shot, Commander?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "Sure. I'm free right now, so I'll lend a hand.",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

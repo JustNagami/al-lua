@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "theme-akagi-meta",
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-akagi-meta",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -79,10 +79,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "Akagi META",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "You've destroyed my shikigami... That's no way to greet someone.",
 			typewriter = {
 				speed = 0.05,
@@ -106,10 +106,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Tell us where Akagi is, you monster! Now!",
 			typewriter = {
 				speed = 0.05,
@@ -120,10 +120,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "Akagi META",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Akagi? Ah, yes, I did see a self-absorbed little fox girl.",
 			typewriter = {
 				speed = 0.05,
@@ -134,10 +134,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let her go now, or else!",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "Akagi META",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Or else what? She has already gone. By her own volition.",
 			typewriter = {
 				speed = 0.05,
@@ -162,10 +162,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "Akagi META",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "She said she wanted to disappear, so I granted her wish!",
 			typewriter = {
 				speed = 0.05,
@@ -189,10 +189,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "Akagi META",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "You need details, don't you?",
 			typewriter = {
 				speed = 0.05,
@@ -203,10 +203,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "Akagi META",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Akagi is dead. Is that clear enough?",
 			typewriter = {
 				speed = 0.05,
@@ -217,10 +217,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You rotten fiend... You will pay for this!",
 			typewriter = {
 				speed = 0.05,
@@ -241,28 +241,28 @@ return {
 			}
 		},
 		{
-			actor = 307150,
-			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			side = 2,
+			actor = 307150,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -325,10 +325,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I can't believe Akagi really turned META...",
 			typewriter = {
 				speed = 0.05,
@@ -339,10 +339,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Commander, what should we do about her?",
 			typewriter = {
 				speed = 0.05,
@@ -367,8 +367,8 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			hidePainting = true,
 			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(Yes, that's exactly what I said earlier.)",
@@ -396,8 +396,8 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			hidePainting = true,
 			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(I deliver bad news to you, and you're grateful for it?)",
@@ -425,8 +425,8 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			hidePainting = true,
 			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(Oh? And how do you plan to do that?)",
@@ -577,28 +577,28 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			nameColor = "#FF9B93",
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			actor = 900448,
 			actorName = "Akagi META",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Take me down? Do you really think you can?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -609,10 +609,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "Akagi META",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "I think I'll burn you to ashes instead!",
 			typewriter = {
 				speed = 0.05,

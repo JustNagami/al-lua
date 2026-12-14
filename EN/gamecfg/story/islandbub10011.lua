@@ -10,9 +10,9 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
+			hideType = 2,
 			say = "Watching the windmill go round and round... makes me sleepier.",
-			characterId = 100100,
-			hideType = 2
+			characterId = 100100
 		}
 	}
 }

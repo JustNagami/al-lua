@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -23,29 +23,29 @@ return {
 			}
 		},
 		{
-			bgm = "battle-DOS-onstage",
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "BANG! CLANG!",
 			soundeffect = "event:/battle/boom2",
+			bgm = "battle-DOS-onstage",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "BANG! CLANG!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -108,10 +108,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900513,
 			actorName = "？？？",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Oh? Giving up already? Is that really all you've got?",
 			typewriter = {
 				speed = 0.05,
@@ -135,10 +135,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900512,
 			actorName = "？？？",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "...Going through this over and over doesn't mean I'll start enjoying it.",
 			typewriter = {
 				speed = 0.05,
@@ -149,10 +149,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900513,
 			actorName = "？？？",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "That makes sense.",
 			typewriter = {
 				speed = 0.05,
@@ -160,14 +160,14 @@ return {
 			}
 		},
 		{
-			actor = 900513,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			actorName = "？？？",
 			side = 2,
-			say = "But...",
+			bgName = "star_level_bg_650",
 			soundeffect = "event:/battle/boom2",
+			actor = 900513,
+			actorName = "？？？",
+			hidePaintObj = true,
+			say = "But...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -213,8 +213,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "BANG! CLANG!",
@@ -227,10 +227,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900513,
 			actorName = "？？？",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Would it kill you to at least tell me how many of them are left?!",
 			typewriter = {
 				speed = 0.05,
@@ -238,28 +238,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
+			bgm = "theme-arbitrator-tower",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Meanwhile, in the entrance hall of the same tower...",
-			bgm = "theme-arbitrator-tower",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -296,10 +296,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Communications remain stable. No errors or loss detected in audio or data transmission.",
 			typewriter = {
 				speed = 0.05,
@@ -310,10 +310,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The data protection barrier is operating properly, and radar and sensor values are being analyzed.",
 			typewriter = {
 				speed = 0.05,
@@ -365,10 +365,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Same... I'm getting a little sleepy in here. If only this place had a bathtub. TB, can you make one?",
 			typewriter = {
 				speed = 0.05,
@@ -379,10 +379,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Apologies. I do not have control over the Virtual Tower, so it is impossible for me to create objects.",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ah, shame.",
 			typewriter = {
 				speed = 0.05,
@@ -407,10 +407,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Maybe I can sleep leaning on a wall...?",
 			typewriter = {
 				speed = 0.05,
@@ -418,8 +418,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "Impero reaches out to touch a wall, and the patterns on the walls and floor suddenly start to shift.",
@@ -432,10 +432,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Be careful!",
 			typewriter = {
 				speed = 0.05,
@@ -443,8 +443,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "Kearsarge quickly pulls her away from the wall, but the change does not end.",
@@ -454,8 +454,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "The strange lines spread wildly like a virus, eerie and unnatural.",
@@ -468,10 +468,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmm? What is this...",
 			typewriter = {
 				speed = 0.05,
@@ -559,27 +559,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_650",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_650",
 			say = "Some time later, the search team led by Kearsarge was still making its way through the complex passages of the tower.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -603,10 +603,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "TB, all the passages and nodes leading to other areas along the way were still dormant.",
 			typewriter = {
 				speed = 0.05,
@@ -645,10 +645,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I've marked points on the map that may lead to the upper floor.",
 			typewriter = {
 				speed = 0.05,
@@ -669,12 +669,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_650",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -720,28 +720,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
+			bgm = "battle-DOS-onstage",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "With a sudden blast, a wall up ahead shattered. Amidst the dust, a girl in black rolled out from the breach.",
-			bgm = "battle-DOS-onstage",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -749,8 +749,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "Another one, dressed in the same color and wielding a large scythe, landed on her feet next to her.",
@@ -763,10 +763,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Who goes there?!",
 			typewriter = {
 				speed = 0.05,
@@ -774,8 +774,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "The girls likewise noticed the search team's presence, looked at them, and sighed.",
@@ -801,10 +801,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900513,
 			actorName = "？？？",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "Don't sell us short. Have we ever been lucky, even once?",
 			typewriter = {
 				speed = 0.05,
@@ -815,10 +815,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900513,
 			actorName = "？？？",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "I'd think that the very fact that we're here is unlucky enough on its own.",
 			typewriter = {
 				speed = 0.05,
@@ -829,10 +829,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900512,
 			actorName = "？？？",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "...True.",
 			typewriter = {
 				speed = 0.05,
@@ -840,12 +840,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_650",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "KABOOOOM!",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -891,8 +891,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "While they spoke only to each other, more holes were blown out of the wall. Lights flickered behind the openings.",
@@ -902,8 +902,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "The alien beings clambered through one after the other.",
@@ -913,8 +913,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "They resembled ordinary Sirens at first glance, but with an added element of uncanniness.",
@@ -927,10 +927,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, oooh... It's like a rare Siren expo! Ah, how fascinating!",
 			typewriter = {
 				speed = 0.05,
@@ -938,8 +938,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -951,10 +951,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Can these Sirens be moved out of the Virtual Tower?",
 			typewriter = {
 				speed = 0.05,
@@ -991,10 +991,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Fine, fine. I can still get data mid-fight! Fine by me!",
 			typewriter = {
 				speed = 0.05,
@@ -1057,10 +1057,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900512,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Okay.",
 			typewriter = {
 				speed = 0.05,
@@ -1068,8 +1068,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "Again, their weapons danced and whirled, this time accompanied by the booming of artillery.",
@@ -1079,8 +1079,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -1097,17 +1097,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1118,10 +1118,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_tower",
-			actorName = "Purity",
+			nameColor = "#A9F548FF",
 			bgm = "story-6",
 			actor = 900233,
-			nameColor = "#A9F548FF",
+			actorName = "Purity",
 			hidePaintObj = true,
 			say = "Uhh...",
 			typewriter = {
@@ -1146,10 +1146,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900233,
 			actorName = "Purity",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Why am I still here?",
 			typewriter = {
 				speed = 0.05,
@@ -1160,10 +1160,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900233,
 			actorName = "Purity",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "This is dumb. Guess I gotta self-destruct at this point.",
 			typewriter = {
 				speed = 0.05,
@@ -1174,10 +1174,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900233,
 			actorName = "Purity",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Enough of these stupid fragments trapped in this stupid place...",
 			typewriter = {
 				speed = 0.05,
@@ -1188,10 +1188,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_tower",
-			actorName = "Purity",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/battle/boom2",
 			actor = 900233,
-			nameColor = "#A9F548FF",
+			actorName = "Purity",
 			hidePaintObj = true,
 			say = "Time to blow it all away!",
 			typewriter = {

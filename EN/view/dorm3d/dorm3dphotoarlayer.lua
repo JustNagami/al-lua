@@ -5,9 +5,9 @@ function var_0_0.getUIName(arg_1_0)
 end
 
 var_0_0.PANEL = {
-	CAMERA = 2,
+	ACTION = 1,
 	LIGHTING = 3,
-	ACTION = 1
+	CAMERA = 2
 }
 
 function var_0_0.init(arg_2_0)

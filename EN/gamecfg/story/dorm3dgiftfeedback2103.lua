@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK2103",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK2103",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 79902,
-			say = "It smells nice... Did you put catnip in it?",
 			voice = "event:/dorm/drom3d_nakhimov_freegift_voice3/drom3d_nakhimov_freegift_voice3",
+			actorName = 79902,
+			nameColor = "#FFFFFF",
+			say = "It smells nice... Did you put catnip in it?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

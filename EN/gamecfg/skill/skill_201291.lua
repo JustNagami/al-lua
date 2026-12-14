@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "2025拉斐尔活动B2 代行者VII「Pulverization」 召唤小怪",
 	cd = 0,
-	painting = 0,
-	id = 201291,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = 0,
+	id = 201291,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -26,26 +26,26 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 0.5,
 							setAI = 20006
 						},
 						{
-							index = 1,
 							switchType = 1,
 							switchTo = 2,
+							index = 1,
 							switchParam = 4,
 							addWeapon = {
 								3241101
 							}
 						},
 						{
-							switchType = 1,
+							switchParam = 40,
 							switchTo = 3,
 							index = 2,
-							switchParam = 40,
+							switchType = 1,
 							setAI = 70149,
 							addWeapon = {
 								3241102
@@ -55,9 +55,9 @@ return {
 							}
 						},
 						{
-							index = 3,
 							switchType = 1,
 							switchTo = 1,
+							index = 3,
 							switchParam = 300,
 							addBuff = {
 								200440
@@ -85,26 +85,26 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 0.5,
 							setAI = 20006
 						},
 						{
-							index = 1,
 							switchType = 1,
 							switchTo = 2,
+							index = 1,
 							switchParam = 4,
 							addWeapon = {
 								3241101
 							}
 						},
 						{
-							switchType = 1,
+							switchParam = 40,
 							switchTo = 3,
 							index = 2,
-							switchParam = 40,
+							switchType = 1,
 							setAI = 70150,
 							addWeapon = {
 								3241102
@@ -114,9 +114,9 @@ return {
 							}
 						},
 						{
-							index = 3,
 							switchType = 1,
 							switchTo = 1,
+							index = 3,
 							switchParam = 300,
 							addBuff = {
 								200440

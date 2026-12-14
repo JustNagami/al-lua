@@ -28,8 +28,8 @@ var_0_1.UI_NAME_DIC = {
 }
 var_0_1.BUTTON_TYPE = {
 	blue = "btn_confirm",
-	gray = "btn_cancel",
 	shopping = "btn_shopping",
+	gray = "btn_cancel",
 	confirm = "btn_confirm",
 	cancel = "btn_cancel"
 }
@@ -65,8 +65,8 @@ var_0_1.RES_LIST = {
 }
 var_0_1.COLOR_MAP = {
 	["#[Ff][Ff][Dd][Ee]38"] = "#ffa944",
-	["#6[Dd][Dd]329"] = "#238c40",
-	["#92[Ff][Cc]63"] = "#238c40"
+	["#92[Ff][Cc]63"] = "#238c40",
+	["#6[Dd][Dd]329"] = "#238c40"
 }
 
 function var_0_1.GetLoader(arg_1_0)

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			say = "The night is wearing on, and an old castle in a remote wilderness enters my view.",
 			bgm = "story-ghostnight-fascinsting",
+			say = "The night is wearing on, and an old castle in a remote wilderness enters my view.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			say = "I open the front door, which produces an ancient creaking sound. My breath held, I carefully begin exploring this mysterious building.",
 			typewriter = {
@@ -56,30 +56,30 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			side = 2,
-			bgName = "star_level_bg_177",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_177",
+			hideRecordIco = true,
+			actor = 9600161,
 			nameColor = "#A9F548FF",
 			say = "KRR-BOOM!",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -87,14 +87,14 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600161,
 			nameColor = "#A9F548FF",
 			say = "Thunder roars. Its light illuminates the dark hall, and I spot a girl standing in front of a fountain of wine.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -106,9 +106,9 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			actorName = "???",
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			actor = 9600161,
+			actorName = "???",
 			say = "A safe castle and a party no one knows of. This safe house is getting better and better.",
 			typewriter = {
 				speed = 0.05,
@@ -121,9 +121,9 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			actorName = "???",
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			actor = 9600161,
+			actorName = "???",
 			say = "Wait... Huh?! Eeek! H-how did you get in here?!",
 			typewriter = {
 				speed = 0.05,
@@ -136,10 +136,10 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Sorry if I'm disturbing you this late. See...",
 			typewriter = {
 				speed = 0.05,
@@ -147,14 +147,14 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600161,
 			nameColor = "#A9F548FF",
 			say = "I'm a lost adventurer, and I came here in search of a safe place to spend the night – I tell her that.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -166,9 +166,9 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			actorName = "???",
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			actor = 9600161,
+			actorName = "???",
 			say = "L-lies! I planted traps everywhere outside the castle! You're saying you just avoided all of them, are you?",
 			typewriter = {
 				speed = 0.05,
@@ -181,9 +181,9 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			actorName = "???",
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			actor = 9600161,
+			actorName = "???",
 			say = "No ordinary adventurer would have the skill for something like that!",
 			typewriter = {
 				speed = 0.05,
@@ -206,12 +206,12 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 9600161,
 			actorName = "???",
 			say = "Or what, did you just so happen to stumble upon my safe castle, then luck your way past all the traps?",
 			typewriter = {
@@ -225,9 +225,9 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			actorName = "???",
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			actor = 9600161,
+			actorName = "???",
 			say = "And moreover, then you accidentally made your way into this secret hall?",
 			typewriter = {
 				speed = 0.05,
@@ -235,12 +235,12 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 9600161,
 			actorName = "???",
 			say = "You expect me to take your word for it when you're some intruder sneaking around?",
 			typewriter = {
@@ -249,12 +249,12 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 9600161,
 			actorName = "???",
 			say = "A-ha! I've figured you out. Someone as skilled as you could only be an assassin!",
 			typewriter = {
@@ -465,10 +465,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Okay, then–",
 			typewriter = {
 				speed = 0.05,

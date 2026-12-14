@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
-			say = "Following the list given to me by L'Indomptable, I arrive at a factory in the coastal industrial area.",
 			bgm = "story-nonightcity",
+			say = "Following the list given to me by L'Indomptable, I arrive at a factory in the coastal industrial area.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			say = "Just as I go to look inside, I hear a faint rustling nearby.",
 			typewriter = {
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "???",
+			side = 2,
 			bgName = "star_level_bg_310",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -61,30 +61,30 @@ return {
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
-			nameColor = "#A9F548FF",
 			spine = true,
 			withoutActorName = true,
 			blackBg = true,
-			say = "When I look that way, I spot a figure in the corner of the factory floor, bound by ropes.",
 			hideRecordIco = true,
+			actor = 603062,
+			nameColor = "#A9F548FF",
+			say = "When I look that way, I spot a figure in the corner of the factory floor, bound by ropes.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -100,10 +100,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 603062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Gorizia, is that you?",
 			typewriter = {
 				speed = 0.05,
@@ -111,14 +111,14 @@ return {
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 603062,
 			nameColor = "#A9F548FF",
 			say = "When she hears my voice, she struggles to lift her head.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -144,10 +144,10 @@ return {
 			bgName = "star_level_bg_310",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 603062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "What happened to you?",
 			typewriter = {
 				speed = 0.05,
@@ -168,14 +168,14 @@ return {
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 603062,
 			nameColor = "#A9F548FF",
 			say = "She tries to project an air of helplessness, but it's so obviously theatric that it falls flat.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -201,10 +201,10 @@ return {
 			bgName = "star_level_bg_310",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 603062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Hmm? But those ropes sure look like you tied them yourself.",
 			typewriter = {
 				speed = 0.05,
@@ -268,14 +268,14 @@ return {
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 603062,
 			nameColor = "#A9F548FF",
 			say = "Despite her struggles, the knots only become more tangled.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -286,10 +286,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 603062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Umm... So, why is this happening?",
 			typewriter = {
 				speed = 0.05,
@@ -399,10 +399,10 @@ return {
 			bgName = "star_level_bg_310",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 603062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "You really are stuck now? Then will you give me something in exchange for untying you?",
 			typewriter = {
 				speed = 0.05,
@@ -452,28 +452,28 @@ return {
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 603062,
 			nameColor = "#A9F548FF",
 			say = "I step forward, my fingertips gently taking hold of the chip.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 603062,
 			nameColor = "#A9F548FF",
 			say = "She tenses up for a moment, and her breathing becomes ragged.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			say = "I insert the chip into my device to find various bits of information about this industrial area. However, none of it seems useful.",
 			typewriter = {
@@ -517,17 +517,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			say = "Just as I'm about to close it, however, the screen suddenly flickers. An encrypted file called \"Protocol Zero Key\" appears in my file directory.",
 			typewriter = {
@@ -571,8 +571,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			say = "Akashi's message is cut off by a sudden jamming signal.",
 			typewriter = {
@@ -593,8 +593,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			say = "Freed from the ropes, Gorizia stands up and rubs her wrists. However, she doesn't leave – she just gazes at me with expectant eyes.",
 			typewriter = {
@@ -619,10 +619,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_310",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 603062,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I didn't just fail my mission... I'm left without a role now, too.",
 			typewriter = {
 				speed = 0.05,
@@ -630,8 +630,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			important = true,
 			bgName = "star_level_bg_310",
 			say = "Should I take her along, potentially gaining a useful ally? Or should I continue to act alone for the sake of secrecy?",
@@ -644,18 +644,18 @@ return {
 					flag = 1,
 					content = "(Recruit Gorizia.)",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 1,
 						flagValue = 1,
-						flagIndex = 1
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "(Leave her.)",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 1,
 						flagValue = 0,
-						flagIndex = 1
+						flagID = 1
 					}
 				}
 			}
@@ -689,8 +689,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			optionFlag = 1,
 			say = "She's cut off by a jarring noise outside the factory. I hear footsteps rushing our way.",
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			optionFlag = 1,
 			say = "She takes my hand and sprints deep into the factory with surprising agility.",
@@ -739,8 +739,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			optionFlag = 2,
 			say = "Rather than linger, I use my planned route to escape and vanish into the night.",
@@ -750,8 +750,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			optionFlag = 2,
 			say = "Gorizia remained alone in the silent factory. Only after the sound of footsteps had faded did she turn and slip into a hidden passage.",

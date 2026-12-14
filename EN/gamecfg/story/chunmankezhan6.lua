@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_128",
-			say = "Late at night, the lights were still on in Moskva's room.",
 			bgm = "story-china",
+			say = "Late at night, the lights were still on in Moskva's room.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,14 +27,14 @@ return {
 			}
 		},
 		{
-			actor = 703031,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 703031,
 			nameColor = "#A9F548FF",
 			say = "When I opened the door, I saw her sitting in front of a familiar wooden Go board, chin resting on one hand. Her free hand suspended a piece in midair.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -75,10 +75,10 @@ return {
 			bgName = "star_level_bg_128",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 703031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Have you been studying our game all night?",
 			typewriter = {
 				speed = 0.05,
@@ -176,10 +176,10 @@ return {
 			bgName = "star_level_bg_128",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 703031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Sounds like the tests are going well.",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			bgName = "star_level_bg_128",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 703031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Surprises, eh? Well, I'm sorry to disappoint you, but I can already see the trap you're laying for me this time.",
 			typewriter = {
 				speed = 0.05,
@@ -286,42 +286,42 @@ return {
 			}
 		},
 		{
-			actor = 703031,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 703031,
 			nameColor = "#A9F548FF",
 			say = "As our game continues, the board seems to crackle with an invisible pressure.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 703031,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 703031,
 			nameColor = "#A9F548FF",
 			say = "I pick up a black piece. Before I can place it in a position that would both solidify my advantage and force her into a difficult defense... I hesitate.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 703031,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 703031,
 			nameColor = "#A9F548FF",
 			say = "Moskva places her hand on mine. Her warmth caresses me like a gentle spring breeze.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -427,14 +427,14 @@ return {
 			}
 		},
 		{
-			actor = 703031,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 703031,
 			nameColor = "#A9F548FF",
 			say = "Tightening her grip on me slightly, she presses her palm to mine.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

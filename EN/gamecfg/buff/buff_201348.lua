@@ -1,13 +1,13 @@
 return {
-	init_effect = "",
+	last_effect = "xuanwo_zise",
 	name = "2025医院活动 探索计数 4层效果 旋涡",
 	time = 0,
-	last_effect_cld_scale = true,
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
 	id = 201348,
-	last_effect = "xuanwo_zise",
+	last_effect_cld_scale = true,
 	effect_list = {
 		{
 			type = "BattleBuffAura",

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgmDelay = 2,
 			bgm = "theme-tulipa",
@@ -37,27 +37,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_546",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_546",
 			say = "Memphis quickly arranged everything for me.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "The day after I received my mission briefing, I set off to Rotterdam – the Kingdom of Tulipa's second-largest city and its largest port city.",
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "Bumping every now and then, the train ran through cities, grasslands, forests, and hills, until eventually windmills, dikes, and colorful flower fields filled the scenery past the window.",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "Time passed slowly while my heart was enraptured by the beautiful sights. Before I knew it, the train's whistle sounded and its speed gradually dropped.",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "After a roughly three-hour journey, I had arrived at my destination – the first stop of my journey to the country.",
@@ -109,27 +109,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_155",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_155",
 			say = "As soon as Memphis and I disembark the train, a girl carrying the country's flag approaches us.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -137,8 +137,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_155",
 			hidePaintObj = true,
 			say = "To her sides are two girls donning the distinct uniforms of the Northern Parliament.",
@@ -242,10 +242,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_155",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I promise you that our fleet will live up to your expectations.",
 			typewriter = {
 				speed = 0.05,
@@ -282,10 +282,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_155",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "She and I are here to assist the Tulipans on orders from Saint Petersburg Base. We'll be under your command for this mission.",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_155",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's a pleasure to fight by your side again.",
 			typewriter = {
 				speed = 0.05,
@@ -348,10 +348,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_155",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Now then, we're going to drive to an anchorage located on the city's outskirts.",
 			typewriter = {
 				speed = 0.05,
@@ -362,10 +362,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_155",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If you have any questions about my homeland, don't be afraid to ask on the way.",
 			typewriter = {
 				speed = 0.05,
@@ -386,28 +386,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_188",
+			bgm = "story-tulipa",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The car takes us westward. While the gorgeous flower fields and windmills are a given, there are also enormous dikes built along the river. Their presence is not lightly felt.",
-			bgm = "story-tulipa",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -418,10 +418,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "These dikes are bigger and taller than ones I've seen anywhere else... They even have buildings attached to them.",
 			typewriter = {
 				speed = 0.05,
@@ -445,10 +445,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Are those part of the famous flood control system that took the country many years to build?",
 			typewriter = {
 				speed = 0.05,
@@ -459,10 +459,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I didn't expect it to be so large in scope. They've fortified not just the coastal areas, but the banks of inland rivers as well.",
 			typewriter = {
 				speed = 0.05,
@@ -486,10 +486,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "As such, we place a bigger emphasis on banks and dams than other countries. We're also in a class of our own when it comes to building them.",
 			typewriter = {
 				speed = 0.05,
@@ -500,10 +500,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "When the Sirens first appeared, Tulipa was immediately put in danger as it didn't have shipgirls to protect it.",
 			typewriter = {
 				speed = 0.05,
@@ -514,10 +514,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Instead, we opted to weaponize our embankments.",
 			typewriter = {
 				speed = 0.05,
@@ -528,10 +528,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We devoted our full efforts to up-arming the banks that span our whole kingdom and created a vast and complex defensive installation that can protect our most important positions.",
 			typewriter = {
 				speed = 0.05,
@@ -542,10 +542,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Of course, while it's inadequate for dealing with a proper Siren fleet, it did give us the ability to defend ourselves against threats like stray mass-produced ships and regularly sized air raids.",
 			typewriter = {
 				speed = 0.05,
@@ -621,10 +621,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Your country's future is looking brighter. The Sirens' experimentation division has been destroyed, and now you have a fleet of shipgirls.",
 			typewriter = {
 				speed = 0.05,
@@ -635,10 +635,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yes. I believe a better future is ahead of us.",
 			typewriter = {
 				speed = 0.05,
@@ -646,28 +646,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yujin_1",
+			bgm = "theme-tulipa",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The sun set and dusk silently enveloped the city as we drove. Soon, we arrived at the harbor, where Tulipan shipgirls and a mass-produced fleet were anchored.",
-			bgm = "theme-tulipa",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -704,10 +704,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It was completed exceptionally quickly thanks to the Northern Parliament's substantial aid.",
 			typewriter = {
 				speed = 0.05,
@@ -757,10 +757,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "It's not limited to Tulipa, either. Now that the war in the polar regions is over, the Northern Parliament finally has the flexibility to help other countries.",
 			typewriter = {
 				speed = 0.05,
@@ -810,10 +810,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yujin_1",
-			portrait = 1102010,
-			dir = 1,
-			actorName = "De Zeven Provinciën",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 1102010,
+			actorName = "De Zeven Provinciën",
 			hidePaintObj = true,
 			say = "My apologies for the delay. I am De Zeven Provinciën, light cruiser of the Kingdom of Tulipa.",
 			typewriter = {
@@ -825,10 +825,10 @@ return {
 			portrait = 1102010,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
+			actorName = "De Zeven Provinciën",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "De Zeven Provinciën",
+			hidePaintObj = true,
 			say = "Commander, Memphis, Kazan, and Oleg – welcome to Nieuwe Haven Naval Base.",
 			typewriter = {
 				speed = 0.05,
@@ -838,8 +838,8 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_yujin_1",
 			dir = 1,
+			bgName = "bg_yujin_1",
 			fontsize = 24,
 			actor = 1101010,
 			nameColor = "#A9F548FF",
@@ -850,17 +850,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -973,42 +973,42 @@ return {
 			}
 		},
 		{
-			actor = 1101010,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
+			fontsize = 24,
+			actor = 1101010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Tell me, what do you see anchored in the harbor?",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			side = 2,
+			bgName = "bg_yujin_1",
+			dir = 1,
+			fontsize = 24,
 			actor = 1102010,
-			side = 2,
-			bgName = "bg_yujin_1",
-			hidePaintObj = true,
-			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A mass-produced fleet? What of it?",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 1101010,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "And what about those ships in the front?",
 			fontsize = 24,
+			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "And what about those ships in the front?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1075,14 +1075,14 @@ return {
 			}
 		},
 		{
-			actor = 1101010,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "......",
 			fontsize = 24,
+			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "......",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1164,13 +1164,13 @@ return {
 			}
 		},
 		{
-			actor = 705090,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "bg_yujin_1",
-			actorName = "Kazan & Oleg",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 705090,
+			actorName = "Kazan & Oleg",
 			hidePaintObj = true,
 			say = "......",
 			typewriter = {
@@ -1192,10 +1192,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......",
 			typewriter = {
 				speed = 0.05,
@@ -1219,10 +1219,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, right! Forgive me! Please come with me – I'll show you to the reception party!",
 			typewriter = {
 				speed = 0.05,

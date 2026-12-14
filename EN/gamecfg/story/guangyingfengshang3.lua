@@ -9,18 +9,18 @@ return {
 		{
 			actor = 602041,
 			side = 2,
-			bgName = "star_level_bg_193",
 			nameColor = "#A9F548FF",
-			say = "Ooohohoho! You've finally come, dearest Commander!",
+			bgName = "star_level_bg_193",
 			bgm = "theme-richang-fashion",
+			say = "Ooohohoho! You've finally come, dearest Commander!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			bgName = "star_level_bg_193",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "Like a butterfly gracefully fluttering past, Alberto leads me into her own little world.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -103,11 +103,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_193",
-			actor = 602041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "She points at a collection of various garments neatly hung on the clothes rack.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -117,11 +117,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_193",
-			actor = 602041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "Their delicate lacing outlines their refined silhouettes, and their see-through chiffons offer a suitable amount of glamour.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -178,10 +178,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_193",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "And if I win?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -203,10 +203,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_193",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "Isn't that basically the same thing?",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -227,11 +227,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_193",
-			actor = 602041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "She twirls on her toes, picks out two pieces of clothing, and holds them up to her chest, looking at me with an impish glint.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -289,11 +289,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_193",
-			actor = 602041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "She stares at me with a broad smile. A smile more full of light and love than even she herself realizes.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -303,11 +303,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_193",
-			actor = 602041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "Subconsciously, I raise my camera to capture her – and this heart-throbbing moment – through the lens.",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -317,9 +317,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_193",
-			hideRecordIco = true,
-			withoutActorName = true,
 			soundeffect = "event:/ui/kuaimen",
+			withoutActorName = true,
+			hideRecordIco = true,
 			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "CLICK!",
@@ -360,12 +360,12 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_193",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 602041,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "They both look wonderful. I can't pick one over the other.",
 			typewriter = {
 				speed = 0.05,
@@ -376,12 +376,12 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_193",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 602041,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "As wonderful as they both are, the thing I love the most is your smile.",
 			typewriter = {
 				speed = 0.05,
@@ -473,8 +473,8 @@ return {
 			bgName = "star_level_bg_193",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "She walks up to me and whispers in an enchanting tone.",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

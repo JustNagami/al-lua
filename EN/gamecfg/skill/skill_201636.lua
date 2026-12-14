@@ -1,8 +1,8 @@
 return {
-	id = 201636,
-	name = "2025信标BOSS 约克城meta 瞬移回初始点",
 	cd = 0,
+	name = "2025信标BOSS 约克城meta 瞬移回初始点",
 	painting = 0,
+	id = 201636,
 	effect_list = {
 		{
 			type = "BattleSkillTeleport",
@@ -22,8 +22,8 @@ return {
 				delay = 0.1,
 				effect = "shanshuo",
 				casterRelativeCorrdinate = {
-					hrz = 0,
-					vrt = 0
+					vrt = 0,
+					hrz = 0
 				}
 			}
 		}

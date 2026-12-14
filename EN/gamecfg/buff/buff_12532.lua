@@ -15,8 +15,8 @@ return {
 			},
 			arg_list = {
 				group = 12532,
-				attr = "perfectDodge",
-				number = 1
+				number = 1,
+				attr = "perfectDodge"
 			}
 		}
 	},
@@ -50,9 +50,9 @@ return {
 	{
 		time = 5
 	},
-	time = 5,
 	name = "Mighty B",
 	init_effect = "jinengchufablue",
+	time = 5,
 	picture = "",
 	desc = "完全闪避",
 	stack = 1,

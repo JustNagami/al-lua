@@ -23,9 +23,9 @@ function var_0_0.register(arg_1_0)
 		local var_2_4, var_2_5, var_2_6 = arg_1_0.getDockCallbackFuncs(var_2_1, arg_1_0.contextData.fleets[var_2_0], var_2_3, var_2_2, arg_1_0.contextData.actId)
 
 		arg_1_0:sendNotification(GAME.GO_SCENE, SCENE.DOCKYARD, {
-			selectedMax = 1,
-			useBlackBlock = true,
 			selectedMin = 0,
+			useBlackBlock = true,
+			selectedMax = 1,
 			energyDisplay = true,
 			leastLimitMsg = i18n("ship_formationMediator_leastLimit"),
 			quitTeam = var_2_1 ~= nil,

@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DTOUCH14025",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH14025",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 49905,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_aegir_ik_gfit1_tone4/drom3d_aegir_ik_gfit1_tone4",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "You're all mine right now... Don't even think about running away.",
-			voice = "event:/dorm/drom3d_aegir_ik_gfit1_tone4/drom3d_aegir_ik_gfit1_tone4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

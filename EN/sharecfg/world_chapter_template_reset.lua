@@ -235,9 +235,9 @@ pg.base.world_chapter_template_reset = {}
 
 ;(function()
 	pg.base.world_chapter_template_reset[8000] = {
-		id = 8000,
 		transport = 1,
 		transport_colormask = 1,
+		id = 8000,
 		tip = "Are you sure you want to leave the Siren zone and return to NY City Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			800
@@ -247,9 +247,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8030] = {
-		id = 8030,
 		transport = 1,
 		transport_colormask = 1,
+		id = 8030,
 		tip = "Are you sure you want to leave the Siren zone and return to NY City Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			803
@@ -259,9 +259,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8060] = {
-		id = 8060,
 		transport = 1,
 		transport_colormask = 1,
+		id = 8060,
 		tip = "Are you sure you want to leave the Siren zone and return to NY City Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			806
@@ -271,9 +271,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8090] = {
-		id = 8090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 8090,
 		tip = "Are you sure you want to leave the Siren zone and return to NY City Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			809
@@ -283,9 +283,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8200] = {
-		id = 8200,
 		transport = 2,
 		transport_colormask = 2,
+		id = 8200,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			820
@@ -295,9 +295,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8230] = {
-		id = 8230,
 		transport = 2,
 		transport_colormask = 2,
+		id = 8230,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			823
@@ -307,9 +307,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8260] = {
-		id = 8260,
 		transport = 2,
 		transport_colormask = 2,
+		id = 8260,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			826
@@ -319,9 +319,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8290] = {
-		id = 8290,
 		transport = 0,
 		transport_colormask = 0,
+		id = 8290,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			829
@@ -331,9 +331,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8400] = {
-		id = 8400,
 		transport = 2,
 		transport_colormask = 2,
+		id = 8400,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			840,
@@ -344,9 +344,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8410] = {
-		id = 8410,
 		transport = 2,
 		transport_colormask = 2,
+		id = 8410,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			840,
@@ -357,9 +357,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8430] = {
-		id = 8430,
 		transport = 2,
 		transport_colormask = 2,
+		id = 8430,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			843,
@@ -370,9 +370,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8440] = {
-		id = 8440,
 		transport = 2,
 		transport_colormask = 2,
+		id = 8440,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			843,
@@ -383,9 +383,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8460] = {
-		id = 8460,
 		transport = 2,
 		transport_colormask = 2,
+		id = 8460,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			846,
@@ -396,9 +396,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8470] = {
-		id = 8470,
 		transport = 2,
 		transport_colormask = 2,
+		id = 8470,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			846,
@@ -409,9 +409,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8490] = {
-		id = 8490,
 		transport = 2,
 		transport_colormask = 2,
+		id = 8490,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			849,
@@ -422,9 +422,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8500] = {
-		id = 8500,
 		transport = 2,
 		transport_colormask = 2,
+		id = 8500,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			849,
@@ -435,9 +435,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8600] = {
-		id = 8600,
 		transport = 2,
 		transport_colormask = 2,
+		id = 8600,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			860
@@ -447,9 +447,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8630] = {
-		id = 8630,
 		transport = 2,
 		transport_colormask = 2,
+		id = 8630,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			863
@@ -459,9 +459,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8660] = {
-		id = 8660,
 		transport = 2,
 		transport_colormask = 2,
+		id = 8660,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			866
@@ -476,9 +476,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[8690] = {
-		id = 8690,
 		transport = 0,
 		transport_colormask = 0,
+		id = 8690,
 		tip = "Are you sure you want to leave the Siren zone and return to Liverpool Port? (The position of the Sirens will be reset).",
 		reset_map = {
 			869
@@ -488,9 +488,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[110000] = {
-		id = 110000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 110000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -528,9 +528,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[110010] = {
-		id = 110010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 110010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -568,9 +568,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[110020] = {
-		id = 110020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 110020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -608,9 +608,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[110030] = {
-		id = 110030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 110030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -648,9 +648,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[110040] = {
-		id = 110040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 110040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -688,9 +688,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[110050] = {
-		id = 110050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 110050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -728,9 +728,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[110060] = {
-		id = 110060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 110060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -768,9 +768,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[110070] = {
-		id = 110070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 110070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -808,9 +808,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[110080] = {
-		id = 110080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 110080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -848,9 +848,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[110090] = {
-		id = 110090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 110090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -888,9 +888,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[111000] = {
-		id = 111000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 111000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -928,9 +928,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[111010] = {
-		id = 111010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 111010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -968,9 +968,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[111020] = {
-		id = 111020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 111020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1008,9 +1008,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[111030] = {
-		id = 111030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 111030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1048,9 +1048,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[111040] = {
-		id = 111040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 111040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1088,9 +1088,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[111050] = {
-		id = 111050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 111050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1128,9 +1128,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[111060] = {
-		id = 111060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 111060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1168,9 +1168,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[111070] = {
-		id = 111070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 111070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1208,9 +1208,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[111080] = {
-		id = 111080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 111080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1248,9 +1248,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[111090] = {
-		id = 111090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 111090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1288,9 +1288,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[112000] = {
-		id = 112000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 112000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1328,9 +1328,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[112010] = {
-		id = 112010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 112010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1368,9 +1368,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[112020] = {
-		id = 112020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 112020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1408,9 +1408,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[112030] = {
-		id = 112030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 112030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1448,9 +1448,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[112040] = {
-		id = 112040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 112040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1488,9 +1488,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[112050] = {
-		id = 112050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 112050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1528,9 +1528,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[112060] = {
-		id = 112060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 112060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1568,9 +1568,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[112070] = {
-		id = 112070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 112070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1608,9 +1608,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[112080] = {
-		id = 112080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 112080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1648,9 +1648,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[112090] = {
-		id = 112090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 112090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1688,9 +1688,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[113000] = {
-		id = 113000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 113000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1728,9 +1728,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[113010] = {
-		id = 113010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 113010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1768,9 +1768,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[113020] = {
-		id = 113020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 113020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1808,9 +1808,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[113030] = {
-		id = 113030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 113030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1848,9 +1848,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[113040] = {
-		id = 113040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 113040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1888,9 +1888,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[113050] = {
-		id = 113050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 113050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1928,9 +1928,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[113060] = {
-		id = 113060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 113060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -1968,9 +1968,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[113070] = {
-		id = 113070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 113070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2008,9 +2008,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[113080] = {
-		id = 113080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 113080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2048,9 +2048,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[113090] = {
-		id = 113090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 113090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2088,9 +2088,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[114000] = {
-		id = 114000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 114000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2128,9 +2128,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[114010] = {
-		id = 114010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 114010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2168,9 +2168,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[114020] = {
-		id = 114020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 114020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2208,9 +2208,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[114030] = {
-		id = 114030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 114030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2248,9 +2248,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[114040] = {
-		id = 114040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 114040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2288,9 +2288,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[114050] = {
-		id = 114050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 114050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2328,9 +2328,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[114060] = {
-		id = 114060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 114060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2368,9 +2368,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[114070] = {
-		id = 114070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 114070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2408,9 +2408,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[114080] = {
-		id = 114080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 114080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2448,9 +2448,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[114090] = {
-		id = 114090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 114090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2488,9 +2488,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[115000] = {
-		id = 115000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 115000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2528,9 +2528,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[115010] = {
-		id = 115010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 115010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2568,9 +2568,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[115020] = {
-		id = 115020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 115020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2608,9 +2608,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[115030] = {
-		id = 115030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 115030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2648,9 +2648,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[115040] = {
-		id = 115040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 115040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2688,9 +2688,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[115050] = {
-		id = 115050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 115050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2728,9 +2728,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[115060] = {
-		id = 115060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 115060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2768,9 +2768,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[115070] = {
-		id = 115070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 115070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2808,9 +2808,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[115080] = {
-		id = 115080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 115080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2848,9 +2848,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[115090] = {
-		id = 115090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 115090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2888,9 +2888,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[120000] = {
-		id = 120000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 120000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2928,9 +2928,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[120010] = {
-		id = 120010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 120010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -2968,9 +2968,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[120020] = {
-		id = 120020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 120020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3008,9 +3008,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[120030] = {
-		id = 120030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 120030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3048,9 +3048,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[120040] = {
-		id = 120040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 120040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3088,9 +3088,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[120050] = {
-		id = 120050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 120050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3128,9 +3128,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[120060] = {
-		id = 120060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 120060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3168,9 +3168,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[120070] = {
-		id = 120070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 120070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3208,9 +3208,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[120080] = {
-		id = 120080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 120080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3248,9 +3248,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[120090] = {
-		id = 120090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 120090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3288,9 +3288,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[121000] = {
-		id = 121000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 121000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3328,9 +3328,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[121010] = {
-		id = 121010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 121010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3368,9 +3368,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[121020] = {
-		id = 121020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 121020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3408,9 +3408,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[121030] = {
-		id = 121030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 121030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3448,9 +3448,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[121040] = {
-		id = 121040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 121040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3488,9 +3488,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[121050] = {
-		id = 121050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 121050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3528,9 +3528,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[121060] = {
-		id = 121060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 121060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3568,9 +3568,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[121070] = {
-		id = 121070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 121070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3608,9 +3608,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[121080] = {
-		id = 121080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 121080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3648,9 +3648,9 @@ pg.base.world_chapter_template_reset = {}
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[121090] = {
-		id = 121090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 121090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3690,9 +3690,9 @@ pg.base.world_chapter_template_reset = {}
 end)()
 ;(function()
 	pg.base.world_chapter_template_reset[122000] = {
-		id = 122000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 122000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3730,9 +3730,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[122010] = {
-		id = 122010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 122010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3770,9 +3770,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[122020] = {
-		id = 122020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 122020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3810,9 +3810,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[122030] = {
-		id = 122030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 122030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3850,9 +3850,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[122040] = {
-		id = 122040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 122040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3890,9 +3890,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[122050] = {
-		id = 122050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 122050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3930,9 +3930,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[122060] = {
-		id = 122060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 122060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -3970,9 +3970,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[122070] = {
-		id = 122070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 122070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4010,9 +4010,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[122080] = {
-		id = 122080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 122080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4050,9 +4050,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[122090] = {
-		id = 122090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 122090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4090,9 +4090,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[123000] = {
-		id = 123000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 123000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4130,9 +4130,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[123010] = {
-		id = 123010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 123010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4170,9 +4170,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[123020] = {
-		id = 123020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 123020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4210,9 +4210,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[123030] = {
-		id = 123030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 123030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4250,9 +4250,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[123040] = {
-		id = 123040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 123040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4290,9 +4290,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[123050] = {
-		id = 123050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 123050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4330,9 +4330,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[123060] = {
-		id = 123060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 123060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4370,9 +4370,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[123070] = {
-		id = 123070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 123070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4410,9 +4410,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[123080] = {
-		id = 123080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 123080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4450,9 +4450,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[123090] = {
-		id = 123090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 123090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4490,9 +4490,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[124000] = {
-		id = 124000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 124000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4530,9 +4530,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[124010] = {
-		id = 124010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 124010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4570,9 +4570,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[124020] = {
-		id = 124020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 124020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4610,9 +4610,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[124030] = {
-		id = 124030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 124030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4650,9 +4650,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[124040] = {
-		id = 124040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 124040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4690,9 +4690,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[124050] = {
-		id = 124050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 124050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4730,9 +4730,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[124060] = {
-		id = 124060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 124060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4770,9 +4770,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[124070] = {
-		id = 124070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 124070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4810,9 +4810,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[124080] = {
-		id = 124080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 124080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4850,9 +4850,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[124090] = {
-		id = 124090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 124090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4890,9 +4890,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[125000] = {
-		id = 125000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 125000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4930,9 +4930,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[125010] = {
-		id = 125010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 125010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -4970,9 +4970,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[125020] = {
-		id = 125020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 125020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5010,9 +5010,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[125030] = {
-		id = 125030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 125030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5050,9 +5050,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[125040] = {
-		id = 125040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 125040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5090,9 +5090,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[125050] = {
-		id = 125050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 125050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5130,9 +5130,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[125060] = {
-		id = 125060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 125060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5170,9 +5170,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[125070] = {
-		id = 125070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 125070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5210,9 +5210,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[125080] = {
-		id = 125080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 125080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5250,9 +5250,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[125090] = {
-		id = 125090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 125090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5290,9 +5290,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[130000] = {
-		id = 130000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 130000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5330,9 +5330,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[130010] = {
-		id = 130010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 130010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5370,9 +5370,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[130020] = {
-		id = 130020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 130020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5410,9 +5410,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[130030] = {
-		id = 130030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 130030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5450,9 +5450,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[130040] = {
-		id = 130040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 130040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5490,9 +5490,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[130050] = {
-		id = 130050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 130050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5530,9 +5530,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[130060] = {
-		id = 130060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 130060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5570,9 +5570,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[130070] = {
-		id = 130070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 130070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5610,9 +5610,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[130080] = {
-		id = 130080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 130080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5650,9 +5650,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[130090] = {
-		id = 130090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 130090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5690,9 +5690,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[131000] = {
-		id = 131000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 131000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5730,9 +5730,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[131010] = {
-		id = 131010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 131010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5770,9 +5770,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[131020] = {
-		id = 131020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 131020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5810,9 +5810,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[131030] = {
-		id = 131030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 131030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5850,9 +5850,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[131040] = {
-		id = 131040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 131040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5890,9 +5890,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[131050] = {
-		id = 131050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 131050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5930,9 +5930,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[131060] = {
-		id = 131060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 131060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -5970,9 +5970,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[131070] = {
-		id = 131070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 131070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6010,9 +6010,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[131080] = {
-		id = 131080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 131080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6050,9 +6050,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[131090] = {
-		id = 131090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 131090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6090,9 +6090,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[132000] = {
-		id = 132000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 132000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6130,9 +6130,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[132010] = {
-		id = 132010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 132010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6170,9 +6170,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[132020] = {
-		id = 132020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 132020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6210,9 +6210,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[132030] = {
-		id = 132030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 132030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6250,9 +6250,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[132040] = {
-		id = 132040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 132040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6290,9 +6290,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[132050] = {
-		id = 132050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 132050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6330,9 +6330,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[132060] = {
-		id = 132060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 132060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6370,9 +6370,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[132070] = {
-		id = 132070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 132070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6410,9 +6410,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[132080] = {
-		id = 132080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 132080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6450,9 +6450,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[132090] = {
-		id = 132090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 132090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6490,9 +6490,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[133000] = {
-		id = 133000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 133000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6530,9 +6530,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[133010] = {
-		id = 133010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 133010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6570,9 +6570,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[133020] = {
-		id = 133020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 133020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6610,9 +6610,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[133030] = {
-		id = 133030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 133030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6650,9 +6650,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[133040] = {
-		id = 133040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 133040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6690,9 +6690,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[133050] = {
-		id = 133050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 133050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6730,9 +6730,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[133060] = {
-		id = 133060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 133060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6770,9 +6770,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[133070] = {
-		id = 133070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 133070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6810,9 +6810,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[133080] = {
-		id = 133080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 133080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6850,9 +6850,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[133090] = {
-		id = 133090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 133090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6890,9 +6890,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[134000] = {
-		id = 134000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 134000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6930,9 +6930,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[134010] = {
-		id = 134010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 134010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -6970,9 +6970,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[134020] = {
-		id = 134020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 134020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7010,9 +7010,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[134030] = {
-		id = 134030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 134030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7050,9 +7050,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[134040] = {
-		id = 134040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 134040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7090,9 +7090,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[134050] = {
-		id = 134050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 134050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7130,9 +7130,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[134060] = {
-		id = 134060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 134060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7170,9 +7170,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[134070] = {
-		id = 134070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 134070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7210,9 +7210,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[134080] = {
-		id = 134080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 134080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7250,9 +7250,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[134090] = {
-		id = 134090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 134090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7290,9 +7290,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[135000] = {
-		id = 135000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 135000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7330,9 +7330,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[135010] = {
-		id = 135010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 135010,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7370,9 +7370,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[135020] = {
-		id = 135020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 135020,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7410,9 +7410,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[135030] = {
-		id = 135030,
 		transport = 0,
 		transport_colormask = 0,
+		id = 135030,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7450,9 +7450,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[135040] = {
-		id = 135040,
 		transport = 0,
 		transport_colormask = 0,
+		id = 135040,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7490,9 +7490,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[135050] = {
-		id = 135050,
 		transport = 0,
 		transport_colormask = 0,
+		id = 135050,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7530,9 +7530,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[135060] = {
-		id = 135060,
 		transport = 0,
 		transport_colormask = 0,
+		id = 135060,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7570,9 +7570,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[135070] = {
-		id = 135070,
 		transport = 0,
 		transport_colormask = 0,
+		id = 135070,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7610,9 +7610,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[135080] = {
-		id = 135080,
 		transport = 0,
 		transport_colormask = 0,
+		id = 135080,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7650,9 +7650,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[135090] = {
-		id = 135090,
 		transport = 0,
 		transport_colormask = 0,
+		id = 135090,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {
@@ -7692,9 +7692,9 @@ end)()
 end)()
 ;(function()
 	pg.base.world_chapter_template_reset[140000] = {
-		id = 140000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 140000,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {},
@@ -7702,9 +7702,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[140004] = {
-		id = 140004,
 		transport = 0,
 		transport_colormask = 0,
+		id = 140004,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {},
@@ -7712,9 +7712,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[140005] = {
-		id = 140005,
 		transport = 0,
 		transport_colormask = 0,
+		id = 140005,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {},
@@ -7722,9 +7722,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[140006] = {
-		id = 140006,
 		transport = 0,
 		transport_colormask = 0,
+		id = 140006,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {},
@@ -7732,9 +7732,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[200000] = {
-		id = 200000,
 		transport = 1,
 		transport_colormask = 1,
+		id = 200000,
 		tip = "All enemy fleets within the zone will respawn if you retreat. \nAre you sure you want to leave? ",
 		reset_map = {
 			20020
@@ -7746,9 +7746,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[200010] = {
-		id = 200010,
 		transport = 1,
 		transport_colormask = 1,
+		id = 200010,
 		tip = "All enemy fleets within the zone will respawn if you retreat. \nAre you sure you want to leave? ",
 		reset_map = {
 			20020
@@ -7760,9 +7760,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[200020] = {
-		id = 200020,
 		transport = 1,
 		transport_colormask = 1,
+		id = 200020,
 		tip = "All enemy fleets within the zone will respawn if you retreat. \nAre you sure you want to leave? ",
 		reset_map = {
 			20020
@@ -7774,9 +7774,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[200030] = {
-		id = 200030,
 		transport = 1,
 		transport_colormask = 1,
+		id = 200030,
 		tip = "All enemy fleets within the zone will respawn if you retreat. \nAre you sure you want to leave? ",
 		reset_map = {
 			20020
@@ -7788,9 +7788,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[200040] = {
-		id = 200040,
 		transport = 1,
 		transport_colormask = 1,
+		id = 200040,
 		tip = "All enemy fleets within the zone will respawn if you retreat. \nAre you sure you want to leave? ",
 		reset_map = {
 			20020
@@ -7802,9 +7802,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[200100] = {
-		id = 200100,
 		transport = 1,
 		transport_colormask = 1,
+		id = 200100,
 		tip = "All enemy fleets within the zone will respawn if you retreat. \nAre you sure you want to leave? ",
 		reset_map = {
 			20021
@@ -7816,9 +7816,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[200110] = {
-		id = 200110,
 		transport = 1,
 		transport_colormask = 1,
+		id = 200110,
 		tip = "All enemy fleets within the zone will respawn if you retreat. \nAre you sure you want to leave? ",
 		reset_map = {
 			20021
@@ -7830,9 +7830,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[200120] = {
-		id = 200120,
 		transport = 1,
 		transport_colormask = 1,
+		id = 200120,
 		tip = "All enemy fleets within the zone will respawn if you retreat. \nAre you sure you want to leave? ",
 		reset_map = {
 			20021
@@ -7844,9 +7844,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[200130] = {
-		id = 200130,
 		transport = 1,
 		transport_colormask = 1,
+		id = 200130,
 		tip = "All enemy fleets within the zone will respawn if you retreat. \nAre you sure you want to leave? ",
 		reset_map = {
 			20021
@@ -7858,9 +7858,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[200140] = {
-		id = 200140,
 		transport = 1,
 		transport_colormask = 1,
+		id = 200140,
 		tip = "All enemy fleets within the zone will respawn if you retreat. \nAre you sure you want to leave? ",
 		reset_map = {
 			20021
@@ -7872,9 +7872,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[200200] = {
-		id = 200200,
 		transport = 1,
 		transport_colormask = 1,
+		id = 200200,
 		tip = "All enemy fleets within the zone will respawn if you retreat. \nAre you sure you want to leave? ",
 		reset_map = {
 			20022
@@ -7886,9 +7886,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[890140] = {
-		id = 890140,
 		transport = 0,
 		transport_colormask = 0,
+		id = 890140,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {},
@@ -7896,9 +7896,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[890150] = {
-		id = 890150,
 		transport = 0,
 		transport_colormask = 0,
+		id = 890150,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {},
@@ -7906,9 +7906,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[890160] = {
-		id = 890160,
 		transport = 0,
 		transport_colormask = 0,
+		id = 890160,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {},
@@ -7916,9 +7916,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[890170] = {
-		id = 890170,
 		transport = 0,
 		transport_colormask = 0,
+		id = 890170,
 		tip = "Are you sure you want to leave this Siren zone?\n(You cannot re-enter the area after leaving).",
 		reset_map = {},
 		reset_trigger = {},
@@ -7926,9 +7926,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[430000] = {
-		id = 430000,
 		transport = 0,
 		transport_colormask = 0,
+		id = 430000,
 		tip = "End the battle against Arbiter: Temperance XIV on Normal? \nYour progress will be saved and you may resume the battle at any point this month.",
 		reset_map = {},
 		reset_trigger = {},
@@ -7936,9 +7936,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[430010] = {
-		id = 430010,
 		transport = 0,
 		transport_colormask = 0,
+		id = 430010,
 		tip = "End the battle against Arbiter: Strength VIII on Normal? \nYour progress will be saved and you may resume the battle at any point this month.",
 		reset_map = {},
 		reset_trigger = {},
@@ -7946,9 +7946,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[430020] = {
-		id = 430020,
 		transport = 0,
 		transport_colormask = 0,
+		id = 430020,
 		tip = "End the battle against Arbiter: The Hermit IX on Normal? \nYour progress will be saved and you may resume the battle at any point this month.",
 		reset_map = {},
 		reset_trigger = {},
@@ -7956,9 +7956,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[430100] = {
-		id = 430100,
 		transport = 0,
 		transport_colormask = 0,
+		id = 430100,
 		tip = "End the battle against Arbiter: Temperance XIV on Hard? \nEnding the battle will reset your progress. You will not be able to re-earn any rewards you've already claimed.",
 		reset_map = {},
 		reset_trigger = {},
@@ -7966,9 +7966,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[430110] = {
-		id = 430110,
 		transport = 0,
 		transport_colormask = 0,
+		id = 430110,
 		tip = "End the battle against Arbiter: Strength VIII on Hard? \nEnding the battle will reset your progress. You will not be able to re-earn any rewards you've already claimed.",
 		reset_map = {},
 		reset_trigger = {},
@@ -7976,9 +7976,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[430120] = {
-		id = 430120,
 		transport = 0,
 		transport_colormask = 0,
+		id = 430120,
 		tip = "End the battle against Arbiter: The Hermit IX on Hard? \nEnding the battle will reset your progress. You will not be able to re-earn any rewards you've already claimed.",
 		reset_map = {},
 		reset_trigger = {},
@@ -7986,9 +7986,9 @@ end)()
 		reset_buff = {}
 	}
 	pg.base.world_chapter_template_reset[430200] = {
-		id = 430200,
 		transport = 0,
 		transport_colormask = 0,
+		id = 430200,
 		tip = "End the practice battle? \nEnding the battle will reset your progress.",
 		reset_map = {},
 		reset_trigger = {},

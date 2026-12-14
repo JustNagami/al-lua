@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "？？？·？？？",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "When I return from the recorded memory beyond the door, the distant silhouette I saw feels like it becomes just a little clearer.",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -63,27 +63,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "As thoughts float through my head like clouds, a new door reveals itself ahead on the path.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "I reach out to touch it, and everything changes abruptly.",
@@ -102,25 +102,25 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "A fleet proceeds at high speed across a silvery-white sea.",
+			oldPhoto = true,
 			bgm = "battle-thehierophantv",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "A fleet proceeds at high speed across a silvery-white sea.",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -132,13 +132,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "Project M",
+			bgName = "star_level_bg_595",
 			oldPhoto = true,
+			actor = 900465,
+			actorName = "Project M",
+			hidePaintObj = true,
 			say = "Hierophant, we will arrive at the distress signal's point of origin in three minutes.",
 			typewriter = {
 				speed = 0.05,
@@ -149,10 +149,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "Project M",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "Project M",
 			hidePaintObj = true,
 			say = "Currently, no signs of life have been detected.",
 			typewriter = {
@@ -161,13 +161,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "Project M",
+			bgName = "star_level_bg_595",
 			oldPhoto = true,
+			actor = 900465,
+			actorName = "Project M",
+			hidePaintObj = true,
 			say = "...Yes, I know. The interference is so strong that my search results aren't reliable.",
 			typewriter = {
 				speed = 0.05,
@@ -175,13 +175,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			oldPhoto = true,
-			say = "KABOOOM!",
 			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "KABOOOM!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -230,10 +230,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "Project M",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "Project M",
 			hidePaintObj = true,
 			say = "Warning: Mimic beasts detected in distress signal's area. Looks like they're lying in ambush.",
 			typewriter = {
@@ -245,10 +245,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "Project M",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "Project M",
 			hidePaintObj = true,
 			say = "Warning: Mimic beast interference across all ship systems detected. That confirms it – this is a trap.",
 			typewriter = {
@@ -260,10 +260,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "Project M",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "Project M",
 			hidePaintObj = true,
 			say = "Employing experimental Rod of Hierophant.",
 			typewriter = {
@@ -272,13 +272,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "Project M",
+			bgName = "star_level_bg_595",
 			oldPhoto = true,
+			actor = 900465,
+			actorName = "Project M",
+			hidePaintObj = true,
 			say = "Hierophant, the interference is getting weaker.",
 			typewriter = {
 				speed = 0.05,
@@ -289,10 +289,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "Project M",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "Project M",
 			hidePaintObj = true,
 			say = "Yes, I detected that the source of it disappeared at the same time.",
 			typewriter = {
@@ -304,10 +304,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "Project M",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "Project M",
 			hidePaintObj = true,
 			say = "Experimental Rod of Hierophant usage complete. Data collection complete. Tunguska meteorite sample status is normal.",
 			typewriter = {
@@ -316,13 +316,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "Project M",
+			bgName = "star_level_bg_595",
 			oldPhoto = true,
+			actor = 900465,
+			actorName = "Project M",
+			hidePaintObj = true,
 			say = "Employing experimental Rod of Hierophant.",
 			typewriter = {
 				speed = 0.05,
@@ -333,10 +333,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "Project M",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "Project M",
 			hidePaintObj = true,
 			say = "Disintegration characteristics: Pure white. Observation successful.",
 			typewriter = {
@@ -348,10 +348,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "Project M",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "Project M",
 			hidePaintObj = true,
 			say = "Strike effect detected. Airborne and waterborne mimic entity vector zones are collapsing.",
 			typewriter = {
@@ -363,10 +363,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "Project M",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "Project M",
 			hidePaintObj = true,
 			say = "Experimental Rod of Hierophant usage complete. Data collection complete. Tunguska meteorite sample status is normal.",
 			typewriter = {
@@ -375,13 +375,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "Project M",
+			bgName = "star_level_bg_595",
 			oldPhoto = true,
+			actor = 900465,
+			actorName = "Project M",
+			hidePaintObj = true,
 			say = "Hierophant, coordinates for the next area of operation have arrived. Revising course.",
 			typewriter = {
 				speed = 0.05,

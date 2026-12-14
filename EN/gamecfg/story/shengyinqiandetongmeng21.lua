@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-theme-sardinia",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,19 +32,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_305",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_305",
 			say = "It was an ordinary, uneventful day. The sun set yesterday as usual, then rose again in the morning as usual.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "Today was another hope-filled day, because...",
@@ -63,11 +63,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Sardegnia League",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The fresco I've been working on for the cathedral's ceiling is finally done!",
@@ -164,11 +164,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Sardegnia League",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It is called a \"streetlight\"! A revelation shown to me in a dream by Her Holiness, the Apostle!",
@@ -205,8 +205,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "Raffaello and Giosuè left the cathedral, chatting as they walked.",
@@ -216,8 +216,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "Gradually, the two of them could make out a growing chorus of surprised voices.",
@@ -227,11 +227,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "Sardegnia League",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "...What's all this commotion by the side of the road? Did the circus come by?",
@@ -270,27 +270,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_2",
 			say = "Raffaelo and Giosuè climbed to the highest tower in the cathedral complex.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_2",
 			hidePaintObj = true,
 			say = "The sun still hung high in the sky, but it was shrouded in a thick, turbid darkness.",
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_2",
 			hidePaintObj = true,
 			say = "Light and dark were cleanly separated, as if the sky itself was a canvas.",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_2",
 			hidePaintObj = true,
 			say = "There, in the boundary between black and white, floated a colossal throne.",
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_2",
 			hidePaintObj = true,
 			say = "Though the silhouette of the figure sitting atop the throne was hard to identify, her voice was unmistakable as it boomed out across all of the Sardegnia League.",
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_underheaven_cg3",
 			mode = 1,
+			bgName = "bg_underheaven_cg3",
 			sequence = {
 				{
 					"",
@@ -351,17 +351,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -369,8 +369,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Marco Polo",
+			side = 2,
 			bgName = "bg_underheaven_cg3",
 			factiontag = "The Apostle",
 			dir = 1,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Marco Polo",
+			side = 2,
 			bgName = "bg_underheaven_cg3",
 			factiontag = "The Apostle",
 			dir = 1,
@@ -397,13 +397,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "Marco Polo",
 			side = 2,
 			bgName = "bg_underheaven_cg3",
 			factiontag = "The Apostle",
 			dir = 1,
 			fontsize = 60,
-			actorName = "Marco Polo",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Your Apostle... has returned!",
 			typewriter = {

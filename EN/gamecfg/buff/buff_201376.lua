@@ -6,9 +6,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201376,
 				time = 8,
-				target = "TargetSelf",
-				skill_id = 201376
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -17,14 +17,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "2025狮UR活动 第二类拟态物 航母小怪 召唤自爆",
 	time = 0,
-	color = "yellow",
+	name = "2025狮UR活动 第二类拟态物 航母小怪 召唤自爆",
+	init_effect = "",
+	id = 201376,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201376,
+	color = "yellow",
 	icon = 201376,
 	last_effect = ""
 }

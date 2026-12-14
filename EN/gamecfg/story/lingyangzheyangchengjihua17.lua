@@ -8,28 +8,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room2",
+			bgm = "qe-ova-3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "While cleaning the house, I found a dusty box hidden away in a corner.",
-			bgm = "qe-ova-3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,14 +37,14 @@ return {
 			}
 		},
 		{
-			actor = 2101,
 			nameColor = "#A9F548FF",
-			bgName = "bg_project_oceana_room2",
-			hidePaintObj = true,
-			actorName = "Navi",
 			side = 2,
-			say = "Wait... Isn't this that remote-controlled car you gave me?",
+			bgName = "bg_project_oceana_room2",
 			tbActor = true,
+			actor = 2101,
+			actorName = "Navi",
+			hidePaintObj = true,
+			say = "Wait... Isn't this that remote-controlled car you gave me?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -67,10 +67,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "But you gave me it as a gift... It feels wrong to just throw it away!",
 			typewriter = {
@@ -82,10 +82,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "Maybe I can fix it? I've been studying repairs at school!",
 			typewriter = {
@@ -110,10 +110,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "Yeah. My teacher says it improves your thinking and problem-solving skills.",
 			typewriter = {
@@ -125,10 +125,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "Who knows – you might even come up with some crazy invention in the future!",
 			typewriter = {
@@ -153,10 +153,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "Navi",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "Navi",
 			hidePaintObj = true,
 			say = "Let me try repairing it anyway. We have a workshop for stuff like this.",
 			typewriter = {
@@ -178,41 +178,41 @@ return {
 			}
 		},
 		{
-			actor = 2101,
 			nameColor = "#A9F548FF",
-			bgName = "bg_project_oceana_room2",
-			hidePaintObj = true,
-			actorName = "Navi",
 			side = 2,
-			say = "Yay! Thanks, {tb}!",
+			bgName = "bg_project_oceana_room2",
 			tbActor = true,
+			actor = 2101,
+			actorName = "Navi",
+			hidePaintObj = true,
+			say = "Yay! Thanks, {tb}!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg11",
 			say = "I come to the workshop with some snacks and drinks and see that Navi has already started on the repairs.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg11",
 			hidePaintObj = true,
 			say = "Donning workwear and protective goggles, she stands in front of the table with a serious look on her face.",
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg11",
 			hidePaintObj = true,
 			say = "There is an oil stain on her cheek. It looks like she's been tinkering with parts quite a lot.",
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg11",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg11",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Navi",
+			side = 2,
 			bgName = "bg_project_oceana_cg11",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -304,27 +304,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_room2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_room2",
 			say = "I left the refreshments on a table then sat down and watched her work.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -332,8 +332,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room2",
 			hidePaintObj = true,
 			say = "Her hard work paid off, and she got the toy back in working order.",
@@ -343,8 +343,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room2",
 			hidePaintObj = true,
 			say = "She gave it to me. I polished it up before giving it back to her. She put it safely inside her personal collection box.",

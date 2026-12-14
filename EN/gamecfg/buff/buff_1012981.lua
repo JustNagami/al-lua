@@ -44,12 +44,12 @@ return {
 	desc_get = "",
 	name = "ICELF",
 	init_effect = "",
+	id = 1012981,
 	time = 40,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1012981,
+	color = "red",
 	icon = 12980,
 	last_effect = "bullet_elf"
 }

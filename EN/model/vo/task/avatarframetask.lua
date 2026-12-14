@@ -115,8 +115,8 @@ function var_0_0.getConfig(arg_17_0, arg_17_1)
 
 		var_17_2[1][3] = var_17_1.award_num
 		arg_17_0.configData = {
-			level = 1,
 			sub_type = 0,
+			level = 1,
 			item_id = var_17_0.pt_id,
 			desc = var_17_1.desc,
 			target_num = var_17_1.target_num,

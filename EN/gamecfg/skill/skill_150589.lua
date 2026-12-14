@@ -25,13 +25,13 @@ return {
 	{},
 	{},
 	{},
-	time = 5,
-	name = "",
 	init_effect = "",
-	last_effect = "jinluhao_lingyu",
+	name = "",
+	time = 5,
+	last_effect_cld_scale = false,
 	picture = "",
 	desc = "",
 	stack = 1,
 	id = 150589,
-	last_effect_cld_scale = false
+	last_effect = "jinluhao_lingyu"
 }

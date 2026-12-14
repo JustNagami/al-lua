@@ -10,9 +10,9 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
+			hideType = 2,
 			say = "Our patronage shows an increase over yesterday again.",
-			characterId = 100900,
-			hideType = 2
+			characterId = 100900
 		}
 	}
 }

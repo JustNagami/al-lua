@@ -386,8 +386,8 @@ local var_0_2 = {
 	feeling2 = true,
 	feeling3 = true,
 	feeling5 = true,
-	feeling4 = true,
 	propose = true,
+	feeling4 = true,
 	feeling1 = true
 }
 

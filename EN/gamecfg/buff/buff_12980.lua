@@ -6,9 +6,9 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
+				skill_id = 12980,
 				quota = 1,
 				maxTargetNumber = 0,
-				skill_id = 12980,
 				target = "TargetSelf",
 				check_target = {
 					"TargetShipTag"
@@ -25,8 +25,8 @@ return {
 			},
 			arg_list = {
 				quota = 5,
-				target = "TargetSelf",
 				killer = "self",
+				target = "TargetSelf",
 				skill_id = 12982
 			}
 		},
@@ -37,8 +37,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				quota = 1,
 				skill_id = 1012993,
+				quota = 1,
 				target = "TargetSelf",
 				check_target = {
 					"TargetShipTag"
@@ -62,12 +62,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 12980,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 12980,
+	color = "red",
 	icon = 12980,
 	last_effect = ""
 }

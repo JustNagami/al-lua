@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "story-amahara-stage1",
 			sequence = {
@@ -27,27 +27,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_111",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_111",
 			say = "After returning to Ama no Tobira from Amahara, Unzen escorts me to where Yamato is.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "To my surprise, however, I find only Ikazuchi and Inazuma waiting for me. Yamato herself is nowhere to be seen.",
@@ -118,13 +118,13 @@ return {
 			}
 		},
 		{
-			actor = 301112,
+			say = "\"I am all things that you saw on your way here.\"",
 			side = 0,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301112,
 			nameColor = "#A9F548FF",
-			say = "\"I am all things that you saw on your way here.\"",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -200,13 +200,13 @@ return {
 			}
 		},
 		{
-			actor = 301122,
+			say = "\"You beheld it with the Rite of Resurrection. We have no need even for physical bodies.\"",
 			side = 0,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301122,
 			nameColor = "#A9F548FF",
-			say = "\"You beheld it with the Rite of Resurrection. We have no need even for physical bodies.\"",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -256,13 +256,13 @@ return {
 			}
 		},
 		{
-			actor = 301112,
+			say = "\"Alas, on this one occasion, I was foolhardy.\"",
 			side = 0,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301112,
 			nameColor = "#A9F548FF",
-			say = "\"Alas, on this one occasion, I was foolhardy.\"",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -364,13 +364,13 @@ return {
 			}
 		},
 		{
-			actor = 301122,
+			say = "\"That is my wish.\"",
 			side = 0,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301122,
 			nameColor = "#A9F548FF",
-			say = "\"That is my wish.\"",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1

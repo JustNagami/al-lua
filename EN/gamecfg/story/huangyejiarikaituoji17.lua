@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_160",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "With a decision made, we decided to go back to the tavern on Indiana's suggestion.",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -38,9 +38,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Wait a second. Why are you acting like you're part of the team now?",
 			typewriter = {
@@ -178,11 +178,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "Mysterious Woman",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Unfortunately, I don't know any more than you. I've just felt vague suspicion here and there.",
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "She lowers her voice. There's a strange, seductive glint in her ruby eyes.",
@@ -280,9 +280,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_160",
 			factiontag = "Bounty Hunter",
 			dir = 1,
+			bgName = "star_level_bg_160",
 			actor = 105151,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -292,17 +292,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -325,11 +325,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "Mysterious Woman",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "But it's fine. I'll just pray that all goes well tonight.",
@@ -339,27 +339,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_521",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_521",
 			say = "Night falls, and Herring, Hornet, and I spring into action.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -372,9 +372,9 @@ return {
 			bgName = "star_level_bg_521",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Weird. It's not like it's hard to find the mine, so why haven't we bothered trying yet?",
 			typewriter = {
@@ -403,9 +403,9 @@ return {
 			bgName = "star_level_bg_521",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Yeah! How'd I forget something so important?",
 			typewriter = {
@@ -427,8 +427,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "While they talk, we approach the mine.",
@@ -438,8 +438,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "There's an overgrowth of wild grass, but there are definite traces of it being culled by a sickle.",
@@ -449,10 +449,10 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "Commander",
+			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(So Fargo wasn't lying. The problem is the grass here... What makes it different?)",
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -480,12 +480,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "Commander",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(Are these black marks related to the curse?)",
 			typewriter = {
@@ -494,12 +494,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "Commander",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(Well, nothing to do but go in.)",
 			typewriter = {
@@ -543,9 +543,9 @@ return {
 			bgName = "star_level_bg_521",
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Calm down, Herring! The Commander knows there's no curse. That's how we got this far, right?",
 			typewriter = {
@@ -574,9 +574,9 @@ return {
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
 			optionFlag = 1,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Yeah! The Commander's words fill me with determination!",
 			typewriter = {
@@ -591,9 +591,9 @@ return {
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
 			optionFlag = 2,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Huh? You're getting cold feet NOW?",
 			typewriter = {
@@ -608,9 +608,9 @@ return {
 			factiontag = "Pineapple-Loving Gunslinger",
 			dir = 1,
 			optionFlag = 3,
-			actorName = "Hornet",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "Hornet",
 			hidePaintObj = true,
 			say = "Commander? Are you serious right now?!",
 			typewriter = {
@@ -673,28 +673,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "The dark, cramped, and damp cavern winds on for seemingly forever.",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -702,8 +702,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Hornet leads the way with a small kerosene lamp in hand.",
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Herring grumbles. Just then, we hear conversation in the distance ahead.",
@@ -739,8 +739,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "Hornet quickly turns the lamp off, and we all slowly approach.",
@@ -783,8 +783,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Star Mayor",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "San Diego",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "But Laffey... Akashi, are you REALLY sure this is fine? Really, really sure?",
 			typewriter = {
@@ -798,8 +798,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Avaricious Merchant",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "Akashi",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "Trust me, nya~ Laffey became a bunny because she wanted to, and business is better than ever, nya!",
 			typewriter = {
@@ -813,8 +813,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Star Mayor",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "San Diego",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "That's true! It's growing like never before! Someday, it'll be as brilliant as the good old days!",
 			typewriter = {
@@ -828,8 +828,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Avaricious Merchant",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "Akashi",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "Nyahahaha... There you have it, nya! And I'm gonna make bank, nya!",
 			typewriter = {
@@ -843,8 +843,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Avaricious Merchant",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "Akashi",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "Let's ramp up the output, nya~ Increase the fake sandstorm frequency, and make it so nobody can ever leave again, nya~",
 			typewriter = {
@@ -858,8 +858,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Star Mayor",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "San Diego",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "By the way, Akashi... Sandstorms are one thing, but that stuff you're putting into the food and water doesn't have any weird side effects, does it?",
 			typewriter = {
@@ -873,8 +873,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Avaricious Merchant",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "Akashi",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "Of course it's fine, nya~ The Akashi brand has a reliable track record~",
 			typewriter = {
@@ -888,8 +888,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Avaricious Merchant",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "Akashi",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "It's harmless – it just makes people dream based on simple suggestions, nya~ That's why the curse rumor spread so easily, nya!",
 			typewriter = {
@@ -903,8 +903,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Avaricious Merchant",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "Akashi",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "Rest assured that you're in good hands, nya. Stay here, and I'll use your title to make this town flourish like never before, nya!",
 			typewriter = {
@@ -918,8 +918,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Star Mayor",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "San Diego",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "Thanks, Akashi! I'm such a genius for letting you do business here!♪",
 			typewriter = {
@@ -933,8 +933,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "Avaricious Merchant",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "Akashi",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "Nyahahaha... I didn't think it'd be this easy to fool... I mean, I didn't think you'd be so trusting, nya!",
 			typewriter = {
@@ -943,8 +943,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "The tunnel up ahead has been rearranged like a workshop.",
@@ -954,8 +954,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "One green cat skillfully operates the many mysterious machines within.",
@@ -965,8 +965,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "There's also a single cage mixed in with the machines.",
@@ -976,8 +976,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "The red-haired girl in the cage, Mayor San Diego herself, happily hums a tune.",
@@ -1013,11 +1013,11 @@ return {
 			}
 		},
 		{
-			actor = 102080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Star Mayor",
 			dir = 1,
+			actor = 102080,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "Hmm? I feel like I'm being watched... Staaare!",
@@ -1027,8 +1027,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "San Diego suddenly stands up inside the cage and turns toward us. We make eye contact.",
@@ -1038,11 +1038,11 @@ return {
 			}
 		},
 		{
-			actor = 102080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "Star Mayor",
 			dir = 1,
+			actor = 102080,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "Akashi! We've got visitors!",

@@ -2,8 +2,8 @@ local var_0_0 = class("WSMapQuad", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	static = "boolean",
-	rtWalkQuad = "userdata",
 	twId = "number",
+	rtWalkQuad = "userdata",
 	transform = "userdata",
 	cell = "table",
 	twTimer = "userdata",
@@ -17,8 +17,8 @@ end
 
 var_0_0.Listeners = {
 	onAddAttachment = "OnAddAttachment",
-	onUpdate = "Update",
 	onRemoveAttachment = "OnRemoveAttachment",
+	onUpdate = "Update",
 	onUpdateAttachment = "OnUpdateAttachment"
 }
 

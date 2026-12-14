@@ -9,8 +9,8 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_187",
 			dir = 1,
+			bgName = "star_level_bg_187",
 			bgm = "theme-fushun-adventure",
 			actor = 807020,
 			nameColor = "#A9F548FF",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -42,10 +42,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Yeah? Let me guess – is it about the ghosts floating around me?",
 			typewriter = {
 				speed = 0.05,
@@ -56,10 +56,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hahah! I was waiting for you to ask about these.",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Curses?",
 			typewriter = {
 				speed = 0.05,
@@ -110,10 +110,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Well, being trapped here for decades makes you more susceptible to a certain type of... environmental curse.",
 			typewriter = {
 				speed = 0.05,
@@ -137,10 +137,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Once an intelligent creature has been in Aberrinth for an extended period, its thoughts will begin merging with those of the ancient dynasty.",
 			typewriter = {
 				speed = 0.05,
@@ -164,10 +164,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Then again, I guess fighting this curse is the whole reason us outcasts banded together in the first place.",
 			typewriter = {
 				speed = 0.05,
@@ -178,10 +178,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "We came up with protection spells and erected a protective barrier. It's let us just barely cling on to sanity while halting the changes to our bodies to a manageable point.",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			portrait = 9600060,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
+			actorName = "Adventure Galley",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Adventure Galley",
+			hidePaintObj = true,
 			say = "What's the password?",
 			typewriter = {
 				speed = 0.05,
@@ -219,11 +219,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Character: Adventure Galley. Outcast mage. She was a top graduate of Uroboros Magic Academy's 22nd class.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Character: Adventure Galley. Outcast mage. She was a top graduate of Uroboros Magic Academy's 22nd class.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -233,10 +233,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "\"Mages are stronger than monsters.\"",
 			typewriter = {
 				speed = 0.05,
@@ -247,10 +247,10 @@ return {
 			portrait = 9600090,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
+			actorName = "Amity",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Amity",
+			hidePaintObj = true,
 			say = "Correct.",
 			typewriter = {
 				speed = 0.05,
@@ -261,11 +261,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
-			actorName = "Codex Magicus",
 			nameColor = "#A9F548FF",
-			say = "Character: Amity. Outcast mage. She was a top graduate of Uroboros Magic Academy's 22nd class.",
 			hideRecordIco = true,
+			actorName = "Codex Magicus",
+			hidePaintObj = true,
+			say = "Character: Amity. Outcast mage. She was a top graduate of Uroboros Magic Academy's 22nd class.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -298,27 +298,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_qiyuan_cg3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_qiyuan_cg3",
 			say = "Mary Celeste opens the door to the tavern, and an oddly sweet aroma hits me in the face.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -326,8 +326,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Duguay-Trouin",
+			side = 2,
 			bgName = "bg_qiyuan_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -341,10 +341,10 @@ return {
 			portrait = 801050,
 			side = 2,
 			bgName = "bg_qiyuan_cg3",
-			hidePaintObj = true,
+			actorName = "Le Hardi",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Le Hardi",
+			hidePaintObj = true,
 			say = "Duguay-Trouin! Thank gosh you're okay!",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			portrait = 801050,
 			side = 2,
 			bgName = "bg_qiyuan_cg3",
-			hidePaintObj = true,
+			actorName = "Le Hardi",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Le Hardi",
+			hidePaintObj = true,
 			say = "More than okay, even... You look like you're thriving.",
 			typewriter = {
 				speed = 0.05,
@@ -369,10 +369,10 @@ return {
 			portrait = 801050,
 			side = 2,
 			bgName = "bg_qiyuan_cg3",
-			hidePaintObj = true,
+			actorName = "Le Hardi",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Le Hardi",
+			hidePaintObj = true,
 			say = "I swear I heard someone call you \"leader\" just as I came in. What's that about?",
 			typewriter = {
 				speed = 0.05,
@@ -380,8 +380,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Duguay-Trouin",
+			side = 2,
 			bgName = "bg_qiyuan_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Duguay-Trouin",
+			side = 2,
 			bgName = "bg_qiyuan_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Duguay-Trouin",
+			side = 2,
 			bgName = "bg_qiyuan_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -429,8 +429,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "Duguay-Trouin",
+			side = 2,
 			bgName = "bg_qiyuan_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

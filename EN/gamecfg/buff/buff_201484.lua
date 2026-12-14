@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025马塞纳活动 EX 黑形态狂暴",
 	init_effect = "",
+	name = "2025马塞纳活动 EX 黑形态狂暴",
+	time = 0,
 	stack = 1,
 	id = 201484,
 	picture = "",
@@ -26,8 +26,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 1
+				number = 1,
+				attr = "damageRatioBullet"
 			}
 		},
 		{

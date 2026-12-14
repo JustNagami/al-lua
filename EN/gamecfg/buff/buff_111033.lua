@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = -150
+				number = -150,
+				attr = "antiAirPower"
 			}
 		},
 		{
@@ -28,8 +28,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = -500
+				number = -500,
+				attr = "attackRating"
 			}
 		}
 	},
@@ -42,8 +42,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = -150
+					number = -150,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -63,8 +63,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -500
+					number = -500,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -78,8 +78,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = -180
+					number = -180,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -99,8 +99,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -610
+					number = -610,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -114,8 +114,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = -210
+					number = -210,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -135,8 +135,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -720
+					number = -720,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -150,8 +150,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = -250
+					number = -250,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -171,8 +171,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -830
+					number = -830,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -186,8 +186,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = -280
+					number = -280,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -207,8 +207,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -940
+					number = -940,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -222,8 +222,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = -310
+					number = -310,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -243,8 +243,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -1050
+					number = -1050,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -258,8 +258,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = -350
+					number = -350,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -279,8 +279,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -1160
+					number = -1160,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -294,8 +294,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = -390
+					number = -390,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -315,8 +315,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -1270
+					number = -1270,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -330,8 +330,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = -430
+					number = -430,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -351,8 +351,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -1380
+					number = -1380,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -366,8 +366,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = -500
+					number = -500,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -387,19 +387,19 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -1500
+					number = -1500,
+					attr = "attackRating"
 				}
 			}
 		}
 	},
-	color = "yellow",
+	id = 111023,
 	name = "",
 	time = 8,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 111023,
+	color = "yellow",
 	icon = 111020,
 	last_effect = "Darkness"
 }

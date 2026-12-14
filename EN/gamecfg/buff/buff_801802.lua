@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				quota = 1,
 				skill_id = 801801,
+				quota = 1,
 				target = "TargetSelf",
 				check_target = {
 					"TargetAllFoe",
@@ -33,12 +33,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 801802,
 	time = 10,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801802,
+	color = "red",
 	icon = 801800,
 	last_effect = ""
 }

@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = -3000
+				number = -3000,
+				attr = "loadSpeed"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 400
+				number = 400,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -28,8 +28,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "criDamage",
-				number = 0.04
+				number = 0.04,
+				attr = "criDamage"
 			}
 		}
 	},
@@ -42,8 +42,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -3000
+					number = -3000,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -53,8 +53,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 400
+					number = 400,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -63,44 +63,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.04
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = -3000
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "cannonPower",
-					number = 460
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "criDamage",
-					number = 0.046
+					number = 0.04,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -114,8 +78,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -3000
+					number = -3000,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -125,8 +89,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 520
+					number = 460,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -135,8 +99,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.052
+					number = 0.046,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -150,8 +114,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -3000
+					number = -3000,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -161,8 +125,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 600
+					number = 520,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -171,8 +135,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.06
+					number = 0.052,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -186,8 +150,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -3000
+					number = -3000,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -197,8 +161,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 660
+					number = 600,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -207,8 +171,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.066
+					number = 0.06,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -222,8 +186,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -3000
+					number = -3000,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -233,8 +197,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 720
+					number = 660,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -243,8 +207,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.072
+					number = 0.066,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -258,8 +222,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -3000
+					number = -3000,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -269,8 +233,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 800
+					number = 720,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -279,8 +243,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.08
+					number = 0.072,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -294,8 +258,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -3000
+					number = -3000,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -305,8 +269,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 860
+					number = 800,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -315,8 +279,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.086
+					number = 0.08,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -330,8 +294,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -3000
+					number = -3000,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -341,8 +305,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 920
+					number = 860,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -351,8 +315,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.092
+					number = 0.086,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -366,8 +330,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -3000
+					number = -3000,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -377,8 +341,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1000
+					number = 920,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -387,8 +351,44 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.1
+					number = 0.092,
+					attr = "criDamage"
+				}
+			}
+		}
+	},
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = -3000,
+					attr = "loadSpeed"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "cannonPower"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.1,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -396,12 +396,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152663,
 	time = 5,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152663,
+	color = "red",
 	icon = 152660,
 	last_effect = ""
 }

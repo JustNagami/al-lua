@@ -7,9 +7,9 @@ return {
 			style = {
 				text = "You have unlocked Hard Mode.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -20,9 +20,9 @@ return {
 			style = {
 				text = "You can select to play on Hard Mode after reaching any ending.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -33,9 +33,9 @@ return {
 			style = {
 				text = "More Tarot Cards and Readings appear on Hard Mode, letting you take Lora to new heights.",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}

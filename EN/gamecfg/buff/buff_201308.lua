@@ -1,7 +1,7 @@
 return {
-	time = 6,
-	name = "2025拉斐尔活动 剧情战 神菠萝武器",
 	init_effect = "",
+	name = "2025拉斐尔活动 剧情战 神菠萝武器",
+	time = 6,
 	stack = 1,
 	id = 201308,
 	picture = "",

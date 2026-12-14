@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"The Opulent! The Glamorous! Luxury Bay!\n\n<size=45>2 A Gift Dedicated to You</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "As the night sea breeze caresses my cheek, the sea sparkles under the moonlight.",
+			bgName = "star_level_bg_598",
 			bgm = "story-richang-wavelight",
+			say = "As the night sea breeze caresses my cheek, the sea sparkles under the moonlight.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "During my beachside stroll, I see a figure wavering in the light like a jellyfish, mirroring the rolling of the waves.",
@@ -49,10 +49,10 @@ return {
 			portrait = 408151,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "U-2501",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "...Commander... Over here...",
 			typewriter = {
 				speed = 0.05,
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_fujinwan_cg3",
 			mode = 1,
+			bgName = "bg_fujinwan_cg3",
 			sequence = {
 				{
 					"",
@@ -69,17 +69,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			say = "I walk over to her.",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			say = "U-2501 floats face-up in the water, looking up at the stars, her long hair swaying in the water.",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -148,8 +148,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -199,29 +199,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
-			bgName = "bg_fujinwan_cg4",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			bgName = "bg_fujinwan_cg4",
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Night diving equipment all set...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_fujinwan_cg4",
 			hidePaintObj = true,
 			dir = 1,
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_fujinwan_cg4",
 			hidePaintObj = true,
 			dir = 1,
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg4",
 			hidePaintObj = true,
 			say = "U-2501 nestles her chin onto my shoulder.",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg4",
 			hidePaintObj = true,
 			say = "And then, with the nimbleness of a fish, she gracefully slips through my arms and dips into the water.",
@@ -277,27 +277,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_598",
 			say = "The helicopter takes off with a loud roar, and through the window I see the boundless blue expanse of the sea.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "The water sways like a tapestry of black velvet.",
@@ -316,8 +316,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "From within it, a faint pink light rises up.",
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "And then two, three... Countless lights begin floating over the water.",
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg6",
 			hidePaintObj = true,
 			say = "Like stars fallen into the sea, they shimmer, shift and realign to form the shape of a heart over the water...",
@@ -348,17 +348,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -369,10 +369,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_fujinwan_cg6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Everyone, take your spots~",
 			typewriter = {
 				speed = 0.05,
@@ -500,8 +500,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg6",
 			hidePaintObj = true,
 			say = "I hear all their familiar voices from the radio.",
@@ -511,8 +511,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg6",
 			hidePaintObj = true,
 			say = "And while the heart's outline were hazy at first, the lights grow ever brighter and clearer.",
@@ -570,10 +570,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_fujinwan_cg6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900463,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Let's go! 3...",
 			typewriter = {
 				speed = 0.05,
@@ -611,8 +611,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg6",
 			hidePaintObj = true,
 			say = "The massive heart starts throbbing over the water.",
@@ -712,13 +712,13 @@ return {
 			}
 		},
 		{
-			rectAlpha = 0,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
 			asideType = 4,
+			rectAlpha = 0,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

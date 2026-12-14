@@ -32,9 +32,9 @@ function var_0_0.GetNextMonthTS()
 	end
 
 	return pg.TimeMgr.GetInstance():Table2ServerTime({
-		sec = 0,
-		min = 0,
 		hour = 0,
+		min = 0,
+		sec = 0,
 		day = 1,
 		year = var_2_3,
 		month = var_2_5

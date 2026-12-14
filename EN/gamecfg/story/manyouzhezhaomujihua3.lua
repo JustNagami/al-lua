@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
-			say = "The whir of propellers fills the air, and the blinding beams of searchlights converge on the rooftop like a cage of light.",
 			bgm = "story-wanderingcity-pv",
+			say = "The whir of propellers fills the air, and the blinding beams of searchlights converge on the rooftop like a cage of light.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			say = "I wrench open the grate below me and follow the water's flow, eventually finding an access hatch that I jump from to land in a dark alleyway.",
 			typewriter = {
@@ -39,8 +39,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_154",
 			withoutActorName = true,
+			bgName = "star_level_bg_154",
 			hideRecordIco = true,
 			actor = 302291,
 			nameColor = "#A9F548FF",
@@ -51,17 +51,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -72,10 +72,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "That's enough hide-and-seek, Commander.",
 			typewriter = {
 				speed = 0.05,
@@ -101,10 +101,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Wow, you're in rough shape. I have to say, though, I'm impressed that you lived long enough to meet me.",
 			typewriter = {
 				speed = 0.05,
@@ -127,9 +127,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			blackBg = true,
 			soundeffect = "event:/ui/didi",
 			rectMargin = {
@@ -139,8 +139,8 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -174,10 +174,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "You're the counterintelligence chief? But how...",
 			typewriter = {
@@ -185,8 +185,8 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -197,10 +197,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = "mission_complete",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = "mission_complete",
 			say = "Shush. More precisely, I'm the FORMER chief. And you're the Counterintelligence Team's former Commander...",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Three minutes ago, the system determined that I was under suspicion of illegally aiding the target of a mission. It revoked my role and turned me into a Vagabond.",
 			typewriter = {
 				speed = 0.05,
@@ -225,10 +225,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "But I'm quick on my feet, if I may say so myself. Before it could take away my privileges, I redirected all of this area's security in the opposite direction.",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Now... Will you stay here, or will you come with me?",
 			typewriter = {
 				speed = 0.05,
@@ -286,9 +286,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			blackBg = true,
 			soundeffect = "event:/ui/didi",
 			rectMargin = {
@@ -298,8 +298,8 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -336,18 +336,18 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Fasten your seatbelt, Commander.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -358,10 +358,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Things are about to get a little bumpy.",
 			typewriter = {
 				speed = 0.05,
@@ -388,10 +388,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "What's this about \"ownership\" in the message we got?",
 			typewriter = {
@@ -403,10 +403,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = "main1",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = "main1",
 			say = "Exactly what it says. This is all just in the game, but...",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "According to the plotline, I was to take you in after you lost your role, making you my property.",
 			typewriter = {
 				speed = 0.05,
@@ -431,10 +431,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Unfortunately, someone dug that privilege out from the system's core and made it into a reward that can be obtained by anyone.",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Umm, what would have happened in the original plotline?",
 			typewriter = {
@@ -461,10 +461,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = "expedition",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = "expedition",
 			say = "After I framed you, you'd lose the role and wander the streets until I found you.",
 			typewriter = {
 				speed = 0.05,
@@ -476,10 +476,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "That doesn't sound very different from what's happening now.",
 			typewriter = {
@@ -491,10 +491,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = "touch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = "touch",
 			say = "But it is! The privilege that should've been mine has been taken and used as a mission reward.",
 			typewriter = {
 				speed = 0.05,
@@ -505,10 +505,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "What would you call this, Commander? Theft? Or a challenge?",
 			typewriter = {
 				speed = 0.05,
@@ -520,10 +520,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "So, basically... An unexpected mishap happened during this test, and someone managed to hijack control of the system?",
 			typewriter = {
@@ -535,10 +535,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = "main2",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = "main2",
 			say = "You catch on quickly. There's just one question, though.",
 			typewriter = {
 				speed = 0.05,
@@ -549,10 +549,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Where will you go, Commander?",
 			typewriter = {
 				speed = 0.05,
@@ -563,10 +563,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Shall we go to my safe house, or... are you ready to go to the municipal management building to turn yourself in?",
 			typewriter = {
 				speed = 0.05,
@@ -577,10 +577,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "Think carefully about your answer. It could influence the course of this game.",
 			typewriter = {
 				speed = 0.05,
@@ -618,11 +618,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "If they want me that badly, then they can have me.",
 			typewriter = {
@@ -650,11 +650,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "I know. But sometimes, the decisive move isn't made directly on the game board.",
 			typewriter = {
@@ -678,15 +678,15 @@ return {
 			}
 		},
 		{
-			jumpto = "MANYOUZHEZHAOMUJIHUA11",
 			side = 2,
-			optionFlag = 1,
-			dir = 1,
+			jumpto = "MANYOUZHEZHAOMUJIHUA11",
 			blackBg = true,
+			dir = 1,
+			optionFlag = 1,
 			say = "",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -702,11 +702,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "Let's go to your safe house to prepare first. If the management system is malfunctioning, then we need to tell everyone not to obey it.",
 			typewriter = {
@@ -764,11 +764,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "In that case, we'll need more information on the Vagabonds.",
 			typewriter = {
@@ -781,11 +781,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "If I can't do it alone, then we'll just have to find more people like us.",
 			typewriter = {

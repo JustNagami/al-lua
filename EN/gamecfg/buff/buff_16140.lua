@@ -31,14 +31,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "过早的赠礼",
 	time = 0,
-	color = "yellow",
+	name = "过早的赠礼",
+	init_effect = "",
+	id = 16140,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 16140,
+	color = "yellow",
 	icon = 16140,
 	last_effect = ""
 }

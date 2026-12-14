@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024斯特拉斯堡活动 我方全体回血",
 	time = 3,
-	color = "yellow",
+	name = "2024斯特拉斯堡活动 我方全体回血",
+	init_effect = "",
+	id = 200972,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 200972,
+	color = "yellow",
 	icon = 200972,
 	last_effect = "",
 	effect_list = {

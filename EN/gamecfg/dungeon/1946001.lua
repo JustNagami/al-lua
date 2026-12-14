@@ -4,9 +4,9 @@ return {
 		{
 			stageIndex = 1,
 			failCondition = 1,
+			backGroundStageID = 1,
 			timeCount = 300,
 			passCondition = 1,
-			backGroundStageID = 1,
 			totalArea = {
 				-80,
 				20,
@@ -51,9 +51,9 @@ return {
 					spawn = {
 						{
 							deadFX = "none",
+							sickness = 0.1,
 							delay = 0,
 							monsterTemplateID = 16756201,
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -65,9 +65,9 @@ return {
 						},
 						{
 							deadFX = "none",
+							sickness = 0.1,
 							delay = 2,
 							monsterTemplateID = 16756201,
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -79,9 +79,9 @@ return {
 						},
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 4,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -95,9 +95,9 @@ return {
 						},
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 5,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -111,9 +111,9 @@ return {
 						},
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 6,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -127,9 +127,9 @@ return {
 						},
 						{
 							deadFX = "none",
+							sickness = 0.1,
 							delay = 5,
 							monsterTemplateID = 16756201,
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -152,9 +152,9 @@ return {
 					spawn = {
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 9,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -168,9 +168,9 @@ return {
 						},
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 10,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -184,9 +184,9 @@ return {
 						},
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 11,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -200,9 +200,9 @@ return {
 						},
 						{
 							deadFX = "none",
+							sickness = 0.1,
 							delay = 10,
 							monsterTemplateID = 16756201,
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -235,8 +235,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16756004,
-							delay = 0,
 							sickness = 0.1,
+							delay = 0,
 							corrdinate = {
 								20,
 								0,
@@ -255,9 +255,9 @@ return {
 									switchParam = 1
 								},
 								{
-									index = 1,
 									switchType = 1,
 									switchTo = 2,
+									index = 1,
 									switchParam = 3,
 									addWeapon = {
 										3296006,
@@ -265,9 +265,9 @@ return {
 									}
 								},
 								{
-									index = 2,
 									switchType = 1,
 									switchTo = 0,
+									index = 2,
 									switchParam = 300,
 									addWeapon = {
 										3296008,
@@ -289,9 +289,9 @@ return {
 					spawn = {
 						{
 							deadFX = "none",
+							sickness = 0.1,
 							delay = 4,
 							monsterTemplateID = 16756201,
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -325,9 +325,9 @@ return {
 					spawn = {
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 0,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -341,9 +341,9 @@ return {
 						},
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 1,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -357,9 +357,9 @@ return {
 						},
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 2,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -373,9 +373,9 @@ return {
 						},
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 3,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -389,9 +389,9 @@ return {
 						},
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 4,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -405,9 +405,9 @@ return {
 						},
 						{
 							deadFX = "none",
+							sickness = 0.1,
 							delay = 2,
 							monsterTemplateID = 16756201,
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -442,8 +442,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16756004,
-							delay = 0,
 							sickness = 0.1,
+							delay = 0,
 							corrdinate = {
 								20,
 								0,
@@ -462,9 +462,9 @@ return {
 									switchParam = 1
 								},
 								{
-									index = 1,
 									switchType = 1,
 									switchTo = 2,
+									index = 1,
 									switchParam = 3,
 									addWeapon = {
 										3296006,
@@ -472,9 +472,9 @@ return {
 									}
 								},
 								{
-									index = 2,
 									switchType = 1,
 									switchTo = 0,
+									index = 2,
 									switchParam = 300,
 									addWeapon = {
 										3296008,
@@ -496,9 +496,9 @@ return {
 					spawn = {
 						{
 							deadFX = "none",
+							sickness = 0.1,
 							delay = 4,
 							monsterTemplateID = 16756201,
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -532,9 +532,9 @@ return {
 					spawn = {
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 0,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -548,9 +548,9 @@ return {
 						},
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 1,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -564,9 +564,9 @@ return {
 						},
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 2,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -580,9 +580,9 @@ return {
 						},
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 3,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -596,9 +596,9 @@ return {
 						},
 						{
 							deadFX = "huoqiubaozha2",
+							sickness = 0.1,
 							delay = 4,
 							monsterTemplateID = 16756003,
-							sickness = 0.1,
 							corrdinate = {
 								25,
 								0,
@@ -612,9 +612,9 @@ return {
 						},
 						{
 							deadFX = "none",
+							sickness = 0.1,
 							delay = 2,
 							monsterTemplateID = 16756201,
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -649,9 +649,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16756005,
-							reinforceDelay = 6,
-							delay = 0,
 							sickness = 0.1,
+							delay = 0,
+							reinforceDelay = 6,
 							corrdinate = {
 								20,
 								0,
@@ -667,9 +667,9 @@ return {
 					reinforcement = {
 						{
 							deadFX = "none",
+							sickness = 0.1,
 							delay = 0,
 							monsterTemplateID = 16756201,
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -681,9 +681,9 @@ return {
 						},
 						{
 							deadFX = "none",
+							sickness = 0.1,
 							delay = 0,
 							monsterTemplateID = 16756201,
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -739,8 +739,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16756011,
-							delay = 0.5,
 							sickness = 0.5,
+							delay = 0.5,
 							corrdinate = {
 								-10,
 								0,
@@ -755,26 +755,26 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 0.5,
+									switchType = 1,
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 0.5,
 									setAI = 20006
 								},
 								{
-									index = 1,
 									switchType = 1,
 									switchTo = 2,
+									index = 1,
 									switchParam = 5,
 									addWeapon = {
 										3296021
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 7,
 									switchTo = 3,
 									index = 2,
-									switchParam = 7,
+									switchType = 1,
 									setAI = 70235,
 									addWeapon = {
 										3296022,
@@ -785,10 +785,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 3,
 									switchTo = 4,
 									index = 3,
-									switchParam = 3,
+									switchType = 1,
 									setAI = 75016,
 									removeWeapon = {
 										3296022,
@@ -796,9 +796,9 @@ return {
 									}
 								},
 								{
-									index = 4,
 									switchType = 1,
 									switchTo = 5,
+									index = 4,
 									switchParam = 12,
 									addWeapon = {
 										3296024,
@@ -807,9 +807,9 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 1,
+									index = 5,
 									switchParam = 4.5,
 									removeWeapon = {
 										3296024,
@@ -836,8 +836,8 @@ return {
 					conditionType = 1,
 					preWaves = {},
 					triggerParams = {
-						op = 0,
-						key = "warning"
+						key = "warning",
+						op = 0
 					}
 				}
 			}

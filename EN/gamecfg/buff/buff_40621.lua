@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 40621,
 	picture = "",
 	desc = "轻巡驱逐FFV-指挥-命中II",
 	stack = 1,
-	id = 40621,
+	color = "yellow",
 	icon = 40620,
 	last_effect = "",
 	effect_list = {

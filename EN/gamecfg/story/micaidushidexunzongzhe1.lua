@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			bgm = "story-antarctica-serious",
 			sequence = {
@@ -32,9 +32,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "star_level_bg_171",
 			factiontag = "Director",
 			dir = 1,
+			bgName = "star_level_bg_171",
 			bgm = "story-spycity-fashion",
 			actor = 312013,
 			nameColor = "#A9F548FF",
@@ -45,17 +45,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -63,11 +63,11 @@ return {
 			}
 		},
 		{
-			actor = 312013,
 			side = 2,
 			bgName = "star_level_bg_171",
 			factiontag = "Director",
 			dir = 1,
+			actor = 312013,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "So, dear main character, do you remember your lines, nya?",
@@ -189,11 +189,11 @@ return {
 			}
 		},
 		{
-			actor = 312013,
 			side = 2,
 			bgName = "star_level_bg_171",
 			factiontag = "Director",
 			dir = 1,
+			actor = 312013,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You're playing yourself, and that's what'll make this such a hit, nya.",
@@ -218,11 +218,11 @@ return {
 			}
 		},
 		{
-			actor = 312013,
 			side = 2,
 			bgName = "star_level_bg_171",
 			factiontag = "Director",
 			dir = 1,
+			actor = 312013,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Calling all teams, nya. Our star is on set, nya!",
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			bgm = "story-spycity-fashion",
 			effects = {
 				{

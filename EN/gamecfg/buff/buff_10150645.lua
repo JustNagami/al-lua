@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = -1500
+				number = -1500,
+				attr = "attackRating"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 500
+				number = 500,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -36,8 +36,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.05
+				number = 0.05,
+				attr = "cri"
 			}
 		},
 		{
@@ -47,8 +47,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "criDamage",
-				number = 0.05
+				number = 0.05,
+				attr = "criDamage"
 			}
 		}
 	},
@@ -61,8 +61,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -1500
+					number = -1500,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -72,8 +72,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 500
+					number = 500,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -83,8 +83,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.05
+					number = 0.05,
+					attr = "cri"
 				}
 			},
 			{
@@ -94,56 +94,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.05
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "attackRating",
-					number = -1380
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "cannonPower",
-					number = 610
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "cri",
-					number = 0.061
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "criDamage",
-					number = 0.061
+					number = 0.05,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -157,8 +109,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -1270
+					number = -1380,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -168,8 +120,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 720
+					number = 610,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -179,8 +131,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.072
+					number = 0.061,
+					attr = "cri"
 				}
 			},
 			{
@@ -190,8 +142,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.072
+					number = 0.061,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -205,8 +157,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -1160
+					number = -1270,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -216,8 +168,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 830
+					number = 720,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -227,8 +179,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.083
+					number = 0.072,
+					attr = "cri"
 				}
 			},
 			{
@@ -238,8 +190,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.083
+					number = 0.072,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -253,8 +205,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -1050
+					number = -1160,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -264,8 +216,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 940
+					number = 830,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -275,8 +227,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.094
+					number = 0.083,
+					attr = "cri"
 				}
 			},
 			{
@@ -286,8 +238,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.094
+					number = 0.083,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -301,8 +253,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -940
+					number = -1050,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -312,8 +264,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1050
+					number = 940,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -323,8 +275,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.105
+					number = 0.094,
+					attr = "cri"
 				}
 			},
 			{
@@ -334,8 +286,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.105
+					number = 0.094,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -349,8 +301,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -830
+					number = -940,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -360,8 +312,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1160
+					number = 1050,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -371,8 +323,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.116
+					number = 0.105,
+					attr = "cri"
 				}
 			},
 			{
@@ -382,8 +334,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.116
+					number = 0.105,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -397,8 +349,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -720
+					number = -830,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -408,8 +360,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1270
+					number = 1160,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -419,8 +371,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.127
+					number = 0.116,
+					attr = "cri"
 				}
 			},
 			{
@@ -430,8 +382,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.127
+					number = 0.116,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -445,8 +397,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -610
+					number = -720,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -456,8 +408,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1380
+					number = 1270,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -467,8 +419,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.138
+					number = 0.127,
+					attr = "cri"
 				}
 			},
 			{
@@ -478,8 +430,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.138
+					number = 0.127,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -493,8 +445,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -500
+					number = -610,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -504,8 +456,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1500
+					number = 1380,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -515,8 +467,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.15
+					number = 0.138,
+					attr = "cri"
 				}
 			},
 			{
@@ -526,21 +478,69 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.15
+					number = 0.138,
+					attr = "criDamage"
 				}
 			}
 		}
 	},
-	desc_get = "",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = -500,
+					attr = "attackRating"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 1500,
+					attr = "cannonPower"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate",
+					"onRemove"
+				},
+				arg_list = {
+					number = 0.15,
+					attr = "cri"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate",
+					"onRemove"
+				},
+				arg_list = {
+					number = 0.15,
+					attr = "criDamage"
+				}
+			}
+		}
+	},
 	name = "朴茨茅斯【醉熏】",
 	init_effect = "jinengchufared",
+	id = 10150641,
 	time = 15,
-	color = "red",
 	picture = "",
 	desc = "",
+	desc_get = "",
 	stack = 1,
-	id = 10150641,
+	color = "red",
 	icon = 150640,
 	last_effect = ""
 }

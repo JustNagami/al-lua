@@ -44,11 +44,11 @@ return {
 	desc_get = "",
 	name = "快速起飞·博格 敌人完成计数,让boge对自己开火",
 	init_effect = "",
+	id = 1090343,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1090343,
+	color = "blue",
 	last_effect = ""
 }

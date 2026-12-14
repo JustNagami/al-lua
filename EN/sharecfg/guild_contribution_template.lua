@@ -29,8 +29,8 @@ pg.base.guild_contribution_template = {}
 
 ;(function()
 	pg.base.guild_contribution_template[1] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Funds Contribution",
 		type = 1,
 		type_id = 1,
@@ -40,8 +40,8 @@ pg.base.guild_contribution_template = {}
 		id = 1
 	}
 	pg.base.guild_contribution_template[2] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Oil Contribution",
 		type = 1,
 		type_id = 2,
@@ -51,8 +51,8 @@ pg.base.guild_contribution_template = {}
 		id = 2
 	}
 	pg.base.guild_contribution_template[3] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Ration Contribution",
 		type = 2,
 		type_id = 50001,
@@ -62,8 +62,8 @@ pg.base.guild_contribution_template = {}
 		id = 3
 	}
 	pg.base.guild_contribution_template[4] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Ration Contribution",
 		type = 2,
 		type_id = 50002,
@@ -73,8 +73,8 @@ pg.base.guild_contribution_template = {}
 		id = 4
 	}
 	pg.base.guild_contribution_template[5] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Resource Contribution I",
 		type = 2,
 		type_id = 17001,
@@ -84,8 +84,8 @@ pg.base.guild_contribution_template = {}
 		id = 5
 	}
 	pg.base.guild_contribution_template[6] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Resource Contribution I",
 		type = 2,
 		type_id = 17011,
@@ -95,8 +95,8 @@ pg.base.guild_contribution_template = {}
 		id = 6
 	}
 	pg.base.guild_contribution_template[7] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Resource Contribution I",
 		type = 2,
 		type_id = 17021,
@@ -106,8 +106,8 @@ pg.base.guild_contribution_template = {}
 		id = 7
 	}
 	pg.base.guild_contribution_template[8] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Resource Contribution I",
 		type = 2,
 		type_id = 17031,
@@ -117,8 +117,8 @@ pg.base.guild_contribution_template = {}
 		id = 8
 	}
 	pg.base.guild_contribution_template[9] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Resource Contribution I",
 		type = 2,
 		type_id = 17041,
@@ -128,8 +128,8 @@ pg.base.guild_contribution_template = {}
 		id = 9
 	}
 	pg.base.guild_contribution_template[10] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Resource Contribution II",
 		type = 2,
 		type_id = 17002,
@@ -139,8 +139,8 @@ pg.base.guild_contribution_template = {}
 		id = 10
 	}
 	pg.base.guild_contribution_template[11] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Resource Contribution II",
 		type = 2,
 		type_id = 17012,
@@ -150,8 +150,8 @@ pg.base.guild_contribution_template = {}
 		id = 11
 	}
 	pg.base.guild_contribution_template[12] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Resource Contribution II",
 		type = 2,
 		type_id = 17022,
@@ -161,8 +161,8 @@ pg.base.guild_contribution_template = {}
 		id = 12
 	}
 	pg.base.guild_contribution_template[13] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Resource Contribution II",
 		type = 2,
 		type_id = 17032,
@@ -172,8 +172,8 @@ pg.base.guild_contribution_template = {}
 		id = 13
 	}
 	pg.base.guild_contribution_template[14] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Resource Contribution II",
 		type = 2,
 		type_id = 17042,
@@ -183,8 +183,8 @@ pg.base.guild_contribution_template = {}
 		id = 14
 	}
 	pg.base.guild_contribution_template[15] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Resource Contribution III",
 		type = 2,
 		type_id = 17003,
@@ -194,8 +194,8 @@ pg.base.guild_contribution_template = {}
 		id = 15
 	}
 	pg.base.guild_contribution_template[16] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Resource Contribution III",
 		type = 2,
 		type_id = 17013,
@@ -205,8 +205,8 @@ pg.base.guild_contribution_template = {}
 		id = 16
 	}
 	pg.base.guild_contribution_template[17] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Resource Contribution III",
 		type = 2,
 		type_id = 17023,
@@ -216,8 +216,8 @@ pg.base.guild_contribution_template = {}
 		id = 17
 	}
 	pg.base.guild_contribution_template[18] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Resource Contribution III",
 		type = 2,
 		type_id = 17033,
@@ -227,8 +227,8 @@ pg.base.guild_contribution_template = {}
 		id = 18
 	}
 	pg.base.guild_contribution_template[19] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Resource Contribution III",
 		type = 2,
 		type_id = 17043,
@@ -238,8 +238,8 @@ pg.base.guild_contribution_template = {}
 		id = 19
 	}
 	pg.base.guild_contribution_template[20] = {
-		award_tech_exp = 2,
 		award_capital = 1,
+		award_tech_exp = 2,
 		name = "Naval Contribution",
 		type = 1,
 		type_id = 3,

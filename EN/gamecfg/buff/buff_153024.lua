@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_1_sailimiyedebuff",
-				number = -0.05
+				number = -0.05,
+				attr = "DMG_FROM_TAG_1_sailimiyedebuff"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_2_sailimiyedebuff",
-				number = -0.05
+				number = -0.05,
+				attr = "DMG_FROM_TAG_2_sailimiyedebuff"
 			}
 		},
 		{
@@ -36,8 +36,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_3_sailimiyedebuff",
-				number = -0.05
+				number = -0.05,
+				attr = "DMG_FROM_TAG_3_sailimiyedebuff"
 			}
 		},
 		{
@@ -47,8 +47,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_4_sailimiyedebuff",
-				number = -0.05
+				number = -0.05,
+				attr = "DMG_FROM_TAG_4_sailimiyedebuff"
 			}
 		},
 		{
@@ -58,8 +58,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_5_sailimiyedebuff",
-				number = -0.05
+				number = -0.05,
+				attr = "DMG_FROM_TAG_5_sailimiyedebuff"
 			}
 		}
 	},
@@ -72,8 +72,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_sailimiyedebuff",
-					number = -0.05
+					number = -0.05,
+					attr = "DMG_FROM_TAG_1_sailimiyedebuff"
 				}
 			},
 			{
@@ -83,8 +83,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_sailimiyedebuff",
-					number = -0.05
+					number = -0.05,
+					attr = "DMG_FROM_TAG_2_sailimiyedebuff"
 				}
 			},
 			{
@@ -94,8 +94,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_sailimiyedebuff",
-					number = -0.05
+					number = -0.05,
+					attr = "DMG_FROM_TAG_3_sailimiyedebuff"
 				}
 			},
 			{
@@ -105,8 +105,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_sailimiyedebuff",
-					number = -0.05
+					number = -0.05,
+					attr = "DMG_FROM_TAG_4_sailimiyedebuff"
 				}
 			},
 			{
@@ -116,67 +116,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_sailimiyedebuff",
-					number = -0.05
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "DMG_FROM_TAG_1_sailimiyedebuff",
-					number = -0.061
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "DMG_FROM_TAG_2_sailimiyedebuff",
-					number = -0.061
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "DMG_FROM_TAG_3_sailimiyedebuff",
-					number = -0.061
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "DMG_FROM_TAG_4_sailimiyedebuff",
-					number = -0.061
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "DMG_FROM_TAG_5_sailimiyedebuff",
-					number = -0.061
+					number = -0.05,
+					attr = "DMG_FROM_TAG_5_sailimiyedebuff"
 				}
 			}
 		}
@@ -190,8 +131,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_sailimiyedebuff",
-					number = -0.072
+					number = -0.061,
+					attr = "DMG_FROM_TAG_1_sailimiyedebuff"
 				}
 			},
 			{
@@ -201,8 +142,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_sailimiyedebuff",
-					number = -0.072
+					number = -0.061,
+					attr = "DMG_FROM_TAG_2_sailimiyedebuff"
 				}
 			},
 			{
@@ -212,8 +153,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_sailimiyedebuff",
-					number = -0.072
+					number = -0.061,
+					attr = "DMG_FROM_TAG_3_sailimiyedebuff"
 				}
 			},
 			{
@@ -223,8 +164,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_sailimiyedebuff",
-					number = -0.072
+					number = -0.061,
+					attr = "DMG_FROM_TAG_4_sailimiyedebuff"
 				}
 			},
 			{
@@ -234,8 +175,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_sailimiyedebuff",
-					number = -0.072
+					number = -0.061,
+					attr = "DMG_FROM_TAG_5_sailimiyedebuff"
 				}
 			}
 		}
@@ -249,8 +190,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_sailimiyedebuff",
-					number = -0.083
+					number = -0.072,
+					attr = "DMG_FROM_TAG_1_sailimiyedebuff"
 				}
 			},
 			{
@@ -260,8 +201,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_sailimiyedebuff",
-					number = -0.083
+					number = -0.072,
+					attr = "DMG_FROM_TAG_2_sailimiyedebuff"
 				}
 			},
 			{
@@ -271,8 +212,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_sailimiyedebuff",
-					number = -0.083
+					number = -0.072,
+					attr = "DMG_FROM_TAG_3_sailimiyedebuff"
 				}
 			},
 			{
@@ -282,8 +223,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_sailimiyedebuff",
-					number = -0.083
+					number = -0.072,
+					attr = "DMG_FROM_TAG_4_sailimiyedebuff"
 				}
 			},
 			{
@@ -293,8 +234,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_sailimiyedebuff",
-					number = -0.083
+					number = -0.072,
+					attr = "DMG_FROM_TAG_5_sailimiyedebuff"
 				}
 			}
 		}
@@ -308,8 +249,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_sailimiyedebuff",
-					number = -0.094
+					number = -0.083,
+					attr = "DMG_FROM_TAG_1_sailimiyedebuff"
 				}
 			},
 			{
@@ -319,8 +260,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_sailimiyedebuff",
-					number = -0.094
+					number = -0.083,
+					attr = "DMG_FROM_TAG_2_sailimiyedebuff"
 				}
 			},
 			{
@@ -330,8 +271,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_sailimiyedebuff",
-					number = -0.094
+					number = -0.083,
+					attr = "DMG_FROM_TAG_3_sailimiyedebuff"
 				}
 			},
 			{
@@ -341,8 +282,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_sailimiyedebuff",
-					number = -0.094
+					number = -0.083,
+					attr = "DMG_FROM_TAG_4_sailimiyedebuff"
 				}
 			},
 			{
@@ -352,8 +293,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_sailimiyedebuff",
-					number = -0.094
+					number = -0.083,
+					attr = "DMG_FROM_TAG_5_sailimiyedebuff"
 				}
 			}
 		}
@@ -367,8 +308,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_sailimiyedebuff",
-					number = -0.105
+					number = -0.094,
+					attr = "DMG_FROM_TAG_1_sailimiyedebuff"
 				}
 			},
 			{
@@ -378,8 +319,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_sailimiyedebuff",
-					number = -0.105
+					number = -0.094,
+					attr = "DMG_FROM_TAG_2_sailimiyedebuff"
 				}
 			},
 			{
@@ -389,8 +330,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_sailimiyedebuff",
-					number = -0.105
+					number = -0.094,
+					attr = "DMG_FROM_TAG_3_sailimiyedebuff"
 				}
 			},
 			{
@@ -400,8 +341,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_sailimiyedebuff",
-					number = -0.105
+					number = -0.094,
+					attr = "DMG_FROM_TAG_4_sailimiyedebuff"
 				}
 			},
 			{
@@ -411,8 +352,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_sailimiyedebuff",
-					number = -0.105
+					number = -0.094,
+					attr = "DMG_FROM_TAG_5_sailimiyedebuff"
 				}
 			}
 		}
@@ -426,8 +367,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_sailimiyedebuff",
-					number = -0.116
+					number = -0.105,
+					attr = "DMG_FROM_TAG_1_sailimiyedebuff"
 				}
 			},
 			{
@@ -437,8 +378,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_sailimiyedebuff",
-					number = -0.116
+					number = -0.105,
+					attr = "DMG_FROM_TAG_2_sailimiyedebuff"
 				}
 			},
 			{
@@ -448,8 +389,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_sailimiyedebuff",
-					number = -0.116
+					number = -0.105,
+					attr = "DMG_FROM_TAG_3_sailimiyedebuff"
 				}
 			},
 			{
@@ -459,8 +400,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_sailimiyedebuff",
-					number = -0.116
+					number = -0.105,
+					attr = "DMG_FROM_TAG_4_sailimiyedebuff"
 				}
 			},
 			{
@@ -470,8 +411,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_sailimiyedebuff",
-					number = -0.116
+					number = -0.105,
+					attr = "DMG_FROM_TAG_5_sailimiyedebuff"
 				}
 			}
 		}
@@ -485,8 +426,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_sailimiyedebuff",
-					number = -0.127
+					number = -0.116,
+					attr = "DMG_FROM_TAG_1_sailimiyedebuff"
 				}
 			},
 			{
@@ -496,8 +437,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_sailimiyedebuff",
-					number = -0.127
+					number = -0.116,
+					attr = "DMG_FROM_TAG_2_sailimiyedebuff"
 				}
 			},
 			{
@@ -507,8 +448,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_sailimiyedebuff",
-					number = -0.127
+					number = -0.116,
+					attr = "DMG_FROM_TAG_3_sailimiyedebuff"
 				}
 			},
 			{
@@ -518,8 +459,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_sailimiyedebuff",
-					number = -0.127
+					number = -0.116,
+					attr = "DMG_FROM_TAG_4_sailimiyedebuff"
 				}
 			},
 			{
@@ -529,8 +470,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_sailimiyedebuff",
-					number = -0.127
+					number = -0.116,
+					attr = "DMG_FROM_TAG_5_sailimiyedebuff"
 				}
 			}
 		}
@@ -544,8 +485,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_sailimiyedebuff",
-					number = -0.138
+					number = -0.127,
+					attr = "DMG_FROM_TAG_1_sailimiyedebuff"
 				}
 			},
 			{
@@ -555,8 +496,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_sailimiyedebuff",
-					number = -0.138
+					number = -0.127,
+					attr = "DMG_FROM_TAG_2_sailimiyedebuff"
 				}
 			},
 			{
@@ -566,8 +507,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_sailimiyedebuff",
-					number = -0.138
+					number = -0.127,
+					attr = "DMG_FROM_TAG_3_sailimiyedebuff"
 				}
 			},
 			{
@@ -577,8 +518,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_sailimiyedebuff",
-					number = -0.138
+					number = -0.127,
+					attr = "DMG_FROM_TAG_4_sailimiyedebuff"
 				}
 			},
 			{
@@ -588,8 +529,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_sailimiyedebuff",
-					number = -0.138
+					number = -0.127,
+					attr = "DMG_FROM_TAG_5_sailimiyedebuff"
 				}
 			}
 		}
@@ -603,8 +544,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_sailimiyedebuff",
-					number = -0.15
+					number = -0.138,
+					attr = "DMG_FROM_TAG_1_sailimiyedebuff"
 				}
 			},
 			{
@@ -614,8 +555,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_sailimiyedebuff",
-					number = -0.15
+					number = -0.138,
+					attr = "DMG_FROM_TAG_2_sailimiyedebuff"
 				}
 			},
 			{
@@ -625,8 +566,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_sailimiyedebuff",
-					number = -0.15
+					number = -0.138,
+					attr = "DMG_FROM_TAG_3_sailimiyedebuff"
 				}
 			},
 			{
@@ -636,8 +577,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_sailimiyedebuff",
-					number = -0.15
+					number = -0.138,
+					attr = "DMG_FROM_TAG_4_sailimiyedebuff"
 				}
 			},
 			{
@@ -647,8 +588,67 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_sailimiyedebuff",
-					number = -0.15
+					number = -0.138,
+					attr = "DMG_FROM_TAG_5_sailimiyedebuff"
+				}
+			}
+		}
+	},
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = -0.15,
+					attr = "DMG_FROM_TAG_1_sailimiyedebuff"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = -0.15,
+					attr = "DMG_FROM_TAG_2_sailimiyedebuff"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = -0.15,
+					attr = "DMG_FROM_TAG_3_sailimiyedebuff"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = -0.15,
+					attr = "DMG_FROM_TAG_4_sailimiyedebuff"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = -0.15,
+					attr = "DMG_FROM_TAG_5_sailimiyedebuff"
 				}
 			}
 		}
@@ -656,12 +656,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "jinengchufared",
+	id = 153024,
 	time = 10,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 153024,
+	color = "red",
 	icon = 153020,
 	last_effect = ""
 }

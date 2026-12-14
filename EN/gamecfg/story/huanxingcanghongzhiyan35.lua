@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -34,10 +34,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A perfect, happy ending... A truly insipid affair. Such is the caliber of work when I am not directing.",
 			typewriter = {
 				speed = 0.05,
@@ -60,28 +60,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_bianzhihua_1",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "There is no backup plan for Mikasa and Musashi. The Sakura Empire's fleet, with no way of escaping the Singularity, is completely eradicated.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -91,28 +91,28 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "bg_bianzhihua_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_bianzhihua_3",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Even if Yamato manages to retrieve the data and send it into the oneiric world, if Shinano does not awaken, their companions will wander as lost souls for all of eternity.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -122,28 +122,28 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_zhuiluo_2",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Alone, Nagato has no choice but to turn to her META powers, and soon is swallowed up by the being born from the Singularity's obsession.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -153,28 +153,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_canghongzhiyan_1",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Amagi fails to be resurrected. The Sakura Empire's fleet is consumed whole by the corrosion, forever lost to time.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -184,28 +184,28 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_499",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Kaga sacrifices herself to restore Akagi to her senses, but it is already too late.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -213,29 +213,29 @@ return {
 			}
 		},
 		{
-			actor = 900356,
-			side = 2,
 			bgName = "star_level_bg_594",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900356,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If the corruption is allowed to spread from Naraka, even if some are able to escape, 70% of all KAN-SEN are lost to the first wave.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -245,28 +245,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_canghongzhiyan_cg7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_canghongzhiyan_cg7",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Afterward, Akagi witnesses the destruction of the world with her own eyes.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -276,28 +276,28 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_canghongzhiyan_cg6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_canghongzhiyan_cg6",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The convergence of innumerable coincidences, inevitabilities, and convenient strokes of fate – a miracle that made even the impossible possible.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -346,8 +346,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_port_chongdong",
 			dir = 1,
+			bgName = "bg_port_chongdong",
 			bgm = "theme-themagiciani",
 			actor = 900356,
 			nameColor = "#A9F548FF",
@@ -358,17 +358,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -379,10 +379,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "All that remains is for the rodents to pick at the scraps.",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I suppose that I, too, should make my exit.",
 			typewriter = {
 				speed = 0.05,

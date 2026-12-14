@@ -1,15 +1,15 @@
 local var_0_0 = class("WorldTaskProxy", import("....BaseEntity"))
 
 var_0_0.Fields = {
-	dailyTimeStemp = "number",
-	dailyTaskIds = "table",
-	dailyTimer = "table",
 	itemListenerList = "table",
-	recycle = "table",
+	dailyTaskIds = "table",
+	list = "table",
+	dailyTimeStemp = "number",
+	dailyTimer = "table",
 	taskFinishCount = "number",
 	mapList = "table",
 	mapListenerList = "table",
-	list = "table"
+	recycle = "table"
 }
 var_0_0.EventUpdateTask = "WorldTaskProxy.EventUpdateTask"
 var_0_0.EventUpdateDailyTaskIds = "WorldTaskProxy.EventUpdateDailyTaskIds"

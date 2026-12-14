@@ -59,203 +59,203 @@ pg.base.island_chara_level = {}
 
 ;(function()
 	pg.base.island_chara_level[1] = {
-		level = 1,
-		level_up_exp = 100
+		level_up_exp = 100,
+		level = 1
 	}
 	pg.base.island_chara_level[2] = {
-		level = 2,
-		level_up_exp = 200
+		level_up_exp = 200,
+		level = 2
 	}
 	pg.base.island_chara_level[3] = {
-		level = 3,
-		level_up_exp = 300
+		level_up_exp = 300,
+		level = 3
 	}
 	pg.base.island_chara_level[4] = {
-		level = 4,
-		level_up_exp = 400
+		level_up_exp = 400,
+		level = 4
 	}
 	pg.base.island_chara_level[5] = {
-		level = 5,
-		level_up_exp = 500
+		level_up_exp = 500,
+		level = 5
 	}
 	pg.base.island_chara_level[6] = {
-		level = 6,
-		level_up_exp = 600
+		level_up_exp = 600,
+		level = 6
 	}
 	pg.base.island_chara_level[7] = {
-		level = 7,
-		level_up_exp = 700
+		level_up_exp = 700,
+		level = 7
 	}
 	pg.base.island_chara_level[8] = {
-		level = 8,
-		level_up_exp = 800
+		level_up_exp = 800,
+		level = 8
 	}
 	pg.base.island_chara_level[9] = {
-		level = 9,
-		level_up_exp = 900
+		level_up_exp = 900,
+		level = 9
 	}
 	pg.base.island_chara_level[10] = {
-		level = 10,
-		level_up_exp = 1000
+		level_up_exp = 1000,
+		level = 10
 	}
 	pg.base.island_chara_level[11] = {
-		level = 11,
-		level_up_exp = 1100
+		level_up_exp = 1100,
+		level = 11
 	}
 	pg.base.island_chara_level[12] = {
-		level = 12,
-		level_up_exp = 1200
+		level_up_exp = 1200,
+		level = 12
 	}
 	pg.base.island_chara_level[13] = {
-		level = 13,
-		level_up_exp = 1300
+		level_up_exp = 1300,
+		level = 13
 	}
 	pg.base.island_chara_level[14] = {
-		level = 14,
-		level_up_exp = 1400
+		level_up_exp = 1400,
+		level = 14
 	}
 	pg.base.island_chara_level[15] = {
-		level = 15,
-		level_up_exp = 1500
+		level_up_exp = 1500,
+		level = 15
 	}
 	pg.base.island_chara_level[16] = {
-		level = 16,
-		level_up_exp = 1600
+		level_up_exp = 1600,
+		level = 16
 	}
 	pg.base.island_chara_level[17] = {
-		level = 17,
-		level_up_exp = 1700
+		level_up_exp = 1700,
+		level = 17
 	}
 	pg.base.island_chara_level[18] = {
-		level = 18,
-		level_up_exp = 1800
+		level_up_exp = 1800,
+		level = 18
 	}
 	pg.base.island_chara_level[19] = {
-		level = 19,
-		level_up_exp = 2000
+		level_up_exp = 2000,
+		level = 19
 	}
 	pg.base.island_chara_level[20] = {
-		level = 20,
-		level_up_exp = 2200
+		level_up_exp = 2200,
+		level = 20
 	}
 	pg.base.island_chara_level[21] = {
-		level = 21,
-		level_up_exp = 2400
+		level_up_exp = 2400,
+		level = 21
 	}
 	pg.base.island_chara_level[22] = {
-		level = 22,
-		level_up_exp = 2600
+		level_up_exp = 2600,
+		level = 22
 	}
 	pg.base.island_chara_level[23] = {
-		level = 23,
-		level_up_exp = 2800
+		level_up_exp = 2800,
+		level = 23
 	}
 	pg.base.island_chara_level[24] = {
-		level = 24,
-		level_up_exp = 3000
+		level_up_exp = 3000,
+		level = 24
 	}
 	pg.base.island_chara_level[25] = {
-		level = 25,
-		level_up_exp = 3200
+		level_up_exp = 3200,
+		level = 25
 	}
 	pg.base.island_chara_level[26] = {
-		level = 26,
-		level_up_exp = 3400
+		level_up_exp = 3400,
+		level = 26
 	}
 	pg.base.island_chara_level[27] = {
-		level = 27,
-		level_up_exp = 3600
+		level_up_exp = 3600,
+		level = 27
 	}
 	pg.base.island_chara_level[28] = {
-		level = 28,
-		level_up_exp = 3800
+		level_up_exp = 3800,
+		level = 28
 	}
 	pg.base.island_chara_level[29] = {
-		level = 29,
-		level_up_exp = 4000
+		level_up_exp = 4000,
+		level = 29
 	}
 	pg.base.island_chara_level[30] = {
-		level = 30,
-		level_up_exp = 4500
+		level_up_exp = 4500,
+		level = 30
 	}
 	pg.base.island_chara_level[31] = {
-		level = 31,
-		level_up_exp = 5000
+		level_up_exp = 5000,
+		level = 31
 	}
 	pg.base.island_chara_level[32] = {
-		level = 32,
-		level_up_exp = 5500
+		level_up_exp = 5500,
+		level = 32
 	}
 	pg.base.island_chara_level[33] = {
-		level = 33,
-		level_up_exp = 6000
+		level_up_exp = 6000,
+		level = 33
 	}
 	pg.base.island_chara_level[34] = {
-		level = 34,
-		level_up_exp = 6500
+		level_up_exp = 6500,
+		level = 34
 	}
 	pg.base.island_chara_level[35] = {
-		level = 35,
-		level_up_exp = 7000
+		level_up_exp = 7000,
+		level = 35
 	}
 	pg.base.island_chara_level[36] = {
-		level = 36,
-		level_up_exp = 7500
+		level_up_exp = 7500,
+		level = 36
 	}
 	pg.base.island_chara_level[37] = {
-		level = 37,
-		level_up_exp = 8000
+		level_up_exp = 8000,
+		level = 37
 	}
 	pg.base.island_chara_level[38] = {
-		level = 38,
-		level_up_exp = 8500
+		level_up_exp = 8500,
+		level = 38
 	}
 	pg.base.island_chara_level[39] = {
-		level = 39,
-		level_up_exp = 9000
+		level_up_exp = 9000,
+		level = 39
 	}
 	pg.base.island_chara_level[40] = {
-		level = 40,
-		level_up_exp = 9500
+		level_up_exp = 9500,
+		level = 40
 	}
 	pg.base.island_chara_level[41] = {
-		level = 41,
-		level_up_exp = 10000
+		level_up_exp = 10000,
+		level = 41
 	}
 	pg.base.island_chara_level[42] = {
-		level = 42,
-		level_up_exp = 11000
+		level_up_exp = 11000,
+		level = 42
 	}
 	pg.base.island_chara_level[43] = {
-		level = 43,
-		level_up_exp = 12000
+		level_up_exp = 12000,
+		level = 43
 	}
 	pg.base.island_chara_level[44] = {
-		level = 44,
-		level_up_exp = 13000
+		level_up_exp = 13000,
+		level = 44
 	}
 	pg.base.island_chara_level[45] = {
-		level = 45,
-		level_up_exp = 14000
+		level_up_exp = 14000,
+		level = 45
 	}
 	pg.base.island_chara_level[46] = {
-		level = 46,
-		level_up_exp = 16000
+		level_up_exp = 16000,
+		level = 46
 	}
 	pg.base.island_chara_level[47] = {
-		level = 47,
-		level_up_exp = 18000
+		level_up_exp = 18000,
+		level = 47
 	}
 	pg.base.island_chara_level[48] = {
-		level = 48,
-		level_up_exp = 20000
+		level_up_exp = 20000,
+		level = 48
 	}
 	pg.base.island_chara_level[49] = {
-		level = 49,
-		level_up_exp = 24000
+		level_up_exp = 24000,
+		level = 49
 	}
 	pg.base.island_chara_level[50] = {
-		level = 50,
-		level_up_exp = 0
+		level_up_exp = 0,
+		level = 50
 	}
 end)()

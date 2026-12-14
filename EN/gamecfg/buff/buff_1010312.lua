@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_WarspiteSP",
-				number = 0.12
+				number = 0.12,
+				attr = "DMG_TAG_EHC_WarspiteSP"
 			}
 		}
 	},
@@ -22,13 +22,13 @@ return {
 	{},
 	{},
 	{},
-	color = "red",
+	id = 1010312,
 	name = "",
 	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1010312,
+	color = "red",
 	icon = 10310,
 	last_effect = ""
 }

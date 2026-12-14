@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Another half a day went by, and as midnight rolled around, the outline of an island finally appeared on the horizon.",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,11 +33,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Captain! I see land!",
@@ -49,9 +49,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			bgName = "bg_jufengv3_1",
 			actor = 9600150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -61,17 +61,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -79,11 +79,11 @@ return {
 			}
 		},
 		{
-			actor = 9600150,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I am Royal James, member of the Vengeful Queen Fleet! State your names!",
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "Once the group spotted the island, a warship that had been standing by in the area quickly caught notice of them.",
@@ -104,11 +104,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I am Royal Fortune with Tempesta! We came here on an invitation from you!",
@@ -193,27 +193,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_162",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_162",
 			say = "Tempesta's fleet followed Royal James, passing by a few unusually shaped islets while avoiding dangerous reefs along the way. Eventually, they reached the pier of an especially large island.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -236,11 +236,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ah. You must be Royal Fortune. Your name's been knocking about lately, and I was hoping to meet you.",
@@ -265,27 +265,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_cg1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_cg1",
 			say = "Once they arrived at the pier, the group was welcomed by Queen Anne's Revenge, the captain of the Vengeful Queen Fleet.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg1",
 			hidePaintObj = true,
 			say = "After exchanging a few brief words with them, Royal Fortune began surveying the island before her.",
@@ -309,8 +309,8 @@ return {
 			bgName = "bg_jufengv3_cg1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Royal Fortune",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I've seen ancient ruins before, but these are something else. They're so much bigger and better preserved.",
 			typewriter = {
@@ -324,8 +324,8 @@ return {
 			bgName = "bg_jufengv3_cg1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Queen Anne's Revenge",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Remarkable, isn't it?",
 			typewriter = {
@@ -339,8 +339,8 @@ return {
 			bgName = "bg_jufengv3_cg1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Queen Anne's Revenge",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "From finding the treasure map that led us here to making the journey itself, it was hellish to get to this place.",
 			typewriter = {
@@ -354,8 +354,8 @@ return {
 			bgName = "bg_jufengv3_cg1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Queen Anne's Revenge",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "These ruins are enormous, and exploring them just by ourselves would be too dangerous and too big a faff. That's why I sent out those invitations.",
 			typewriter = {
@@ -369,8 +369,8 @@ return {
 			bgName = "bg_jufengv3_cg1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Queen Anne's Revenge",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "But, I sent them three months ago. Three whole bloody months...",
 			typewriter = {
@@ -382,10 +382,10 @@ return {
 			portrait = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_cg1",
-			hidePaintObj = true,
+			actorName = "Queen Anne's Revenge",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Queen Anne's Revenge",
+			hidePaintObj = true,
 			say = "And in all that time, you're the only ones who came here! I don't believe it – I really don't!",
 			typewriter = {
 				speed = 0.05,
@@ -398,8 +398,8 @@ return {
 			bgName = "bg_jufengv3_cg1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Royal Fortune",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Well, it's not that nobody else TRIED, it's that... none of them made it here.",
 			typewriter = {
@@ -413,8 +413,8 @@ return {
 			bgName = "bg_jufengv3_cg1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Queen Anne's Revenge",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Come again? What do you mean?",
 			typewriter = {
@@ -423,27 +423,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "Royal Fortune relayed the things that they learned on Limestone Island.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -481,11 +481,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Right, going out on a limb here – the stars looking odd had something to do with you, but the sea monsters didn't?",
@@ -495,11 +495,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Kind of?",
@@ -509,11 +509,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Let me explain. The treasure map I got supposedly also functions as a key. Using it will let you open a path to the main island's ancient temple.",
@@ -538,11 +538,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "By the way, by \"main island,\" I mean the one we're on. It's the largest, and located in the centre, so it makes sense.",
@@ -552,11 +552,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "It's also my first suggestion for a treasure hunt. The buildings are preserved the best here.",
@@ -566,11 +566,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "As for the \"ancient temple,\" I'm referring to the giant structure up on the mountain over there. I presume you can see it.",
@@ -580,11 +580,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "If you're wondering about the cannons and the defences next to it, those have been activated.",
@@ -609,8 +609,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "Queen Anne's Revenge pointed to the various landmarks and explained them one by one.",
@@ -620,11 +620,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Besides the main island, there are four large-to-medium-sized islands and another, oh, 214 islets in unusual shapes.",
@@ -634,11 +634,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "There are ruins on those as well, but the further out you go, the more deteriorated they get.",
@@ -738,11 +738,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "What about you? Did you do in a load of sea nasties on your way here?",
@@ -797,11 +797,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Ah, right, I'll give you an islet as a present.",
@@ -826,11 +826,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Pick any islet you want – excluding the main one and the comparatively larger four – and it's yours.",
@@ -855,11 +855,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "You're GIVING us an islet? Blimey, that's generous!",
@@ -869,11 +869,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "We can't hoard them all when there are this many. Might as well give them away.",
@@ -913,11 +913,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "I will lead the exploration of the five largest islands. Anything you find on the smaller ones belongs to whoever owns it.",
@@ -927,11 +927,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Vengeful Queen Fleet",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Everyone is free to explore, and whatever treasures you may find, our fleet won't start a barney over it.",
@@ -956,11 +956,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yeah! That DOES sound like a lot of fun!",
@@ -985,11 +985,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Anyway, cheers!",
@@ -999,11 +999,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "Tempesta Fleet",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "From now on, you're all close friends of ours!",

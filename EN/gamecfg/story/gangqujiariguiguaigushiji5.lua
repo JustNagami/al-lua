@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
-			say = "While I'm diving in the sea, I all of a sudden hear beautiful singing.",
 			bgm = "bsm-2",
+			say = "While I'm diving in the sea, I all of a sudden hear beautiful singing.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "Following its enrapturing sound, I eventually come upon an underwater cave.",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "The fish swim and play around me while I ponder this strange phenomenon.",
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "Enticed by the promise of treasure, I slowly swim deeper into the cave.",
@@ -86,27 +86,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_134",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_134",
 			say = "Deep inside the cave, I lay eyes upon an imprisoned girl.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "Her hands are held above her head, restrained by belts made of an unidentified material.",
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "Below her waistline are not human legs, but the tail and fins of a fish. They, too, are restrained.",
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "Finally, the singing I heard sounds like it's coming from her.",
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "The mermaid realizes I'm here, and looks at me with a bright smile.",
@@ -187,10 +187,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "My name is Ganj-i-Sawai! I'm a mermaid, as you can see!",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But I'm not just any mermaid – I have powers that can purify this sea of disasters!",
 			typewriter = {
 				speed = 0.05,
@@ -215,10 +215,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "O, gracious traveler, won't you please undo the seal that binds me?",
 			typewriter = {
 				speed = 0.05,
@@ -229,10 +229,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "If I'm left to rot here, I will wither away and eventually perish...",
 			typewriter = {
 				speed = 0.05,
@@ -240,8 +240,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "She begins to bawl and cry.",
@@ -267,10 +267,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Oh, well...",
 			typewriter = {
 				speed = 0.05,
@@ -281,10 +281,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "I just look that way because I'm so glad to have met you!",
 			typewriter = {
 				speed = 0.05,
@@ -295,10 +295,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Ever since I was sealed here, my only audience has been the passing fish...",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "But now you're here – a person I can talk to! If you were me, you'd be full of energy, too!",
 			typewriter = {
 				speed = 0.05,
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "She nods several times in succession, as though she believes it will make her look more convincing.",
@@ -360,10 +360,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "The sea is full of these terrifying disasters that go from place to place. Any creature that's caught in one transforms into a man-eating beast.",
 			typewriter = {
 				speed = 0.05,
@@ -374,10 +374,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A disaster was looming, and I feared being infected, so I sealed myself in this place and went to sleep...",
 			typewriter = {
 				speed = 0.05,
@@ -388,10 +388,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "When I woke up, I realized that my powers had purified the sea.",
 			typewriter = {
 				speed = 0.05,
@@ -402,10 +402,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Buuut, annoyingly, I wasn't able to undo this seal after that.",
 			typewriter = {
 				speed = 0.05,
@@ -416,10 +416,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "So you, kind traveler, are the only one I can ask for help!",
 			typewriter = {
 				speed = 0.05,
@@ -430,10 +430,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "You are the chosen one who was sent to lift this seal and rescue me!",
 			typewriter = {
 				speed = 0.05,
@@ -444,10 +444,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "That's why you can breathe underwater – my powers made it so!",
 			typewriter = {
 				speed = 0.05,
@@ -455,8 +455,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "The light of tenderness and hope fills her eyes.",
@@ -466,8 +466,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "Her voice is sweet and carries an emotion that pierces straight to the heart.",
@@ -490,10 +490,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Alright. I'll help you.",
 			typewriter = {
 				speed = 0.05,
@@ -516,8 +516,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -528,8 +528,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -543,10 +543,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hang on. Something you said just doesn't sit right with me.",
 			typewriter = {
 				speed = 0.05,
@@ -609,10 +609,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hmph. You're sharp, I'll give you that.",
 			typewriter = {
 				speed = 0.05,
@@ -623,10 +623,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Not that it matters. You'll undo the seal whether you like it or not.",
 			typewriter = {
 				speed = 0.05,
@@ -647,28 +647,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_134",
+			bgm = "story-oldcastle-carnival",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Right as I try to swim back, I realize that my body is no longer listening to me.",
-			bgm = "story-oldcastle-carnival",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -676,8 +676,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "The mermaid's singing is moving me like a puppet on invisible strings, instructing it to undo her restraints.",
@@ -690,10 +690,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Heheh. Wondering why your body won't obey you? That's because it desires me!",
 			typewriter = {
 				speed = 0.05,
@@ -713,8 +713,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "Her black tailfin coils around me and jerks, pulling me right into her bosom.",
@@ -724,8 +724,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "She looks at me again, a bright smile on her face.",
@@ -735,8 +735,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "That's the smile of a predator – a predator that has finally caught her prey.",
