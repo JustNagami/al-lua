@@ -1,0 +1,841 @@
+pg = pg or {}
+
+local var_0_0 = pg
+
+var_0_0.word_legal_template_3 = {}
+
+local var_0_1 = var_0_0.word_legal_template_3
+
+function temp()
+	var_0_1.休 = {
+		士 = {
+			頓 = {
+				this = true,
+				I = {
+					I = {
+						this = true
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.法 = {
+		戈 = {
+			this = true
+		},
+		蘭 = {
+			德 = {
+				斯 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.帕 = {
+		沙 = {
+			第 = {
+				納 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.維 = {
+		克 = {
+			斯 = {
+				堡 = {
+					this = true
+				}
+			}
+		},
+		托 = {
+			里 = {
+				奧 = {
+					· = {
+						維 = {
+							內 = {
+								托 = {
+									this = true
+								}
+							}
+						},
+						庫 = {
+							尼 = {
+								貝 = {
+									爾 = {
+										蒂 = {
+											this = true
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		},
+		達 = {
+			號 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.彭 = {
+		薩 = {
+			科 = {
+				拉 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.鹽 = {
+		湖 = {
+			城 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.北 = {
+		安 = {
+			普 = {
+				敦 = {
+					this = true,
+					I = {
+						I = {
+							this = true
+						}
+					}
+				}
+			}
+		},
+		卡 = {
+			羅 = {
+				來 = {
+					納 = {
+						this = true
+					}
+				}
+			}
+		},
+		風 = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.芝 = {
+		加 = {
+			哥 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.印 = {
+		第 = {
+			安 = {
+				納 = {
+					this = true,
+					波 = {
+						利 = {
+							斯 = {
+								this = true
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.阿 = {
+		斯 = {
+			托 = {
+				利 = {
+					亞 = {
+						this = true
+					}
+				}
+			}
+		},
+		拉 = {
+			巴 = {
+				馬 = {
+					this = true
+				}
+			}
+		},
+		卡 = {
+			司 = {
+				塔 = {
+					this = true
+				}
+			}
+		},
+		基 = {
+			里 = {
+				斯 = {
+					this = true
+				}
+			}
+		},
+		賈 = {
+			克 = {
+				斯 = {
+					this = true
+				}
+			}
+		},
+		瑞 = {
+			托 = {
+				莎 = {
+					this = true
+				}
+			}
+		},
+		爾 = {
+			比 = {
+				恩 = {
+					this = true
+				}
+			},
+			弗 = {
+				雷 = {
+					多 = {
+						· = {
+							奧 = {
+								里 = {
+									亞 = {
+										尼 = {
+											this = true
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			},
+			貝 = {
+				托 = {
+					· = {
+						迪 = {
+							· = {
+								朱 = {
+									薩 = {
+										諾 = {
+											this = true
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			},
+			漢 = {
+				格 = {
+					爾 = {
+						斯 = {
+							克 = {
+								this = true
+							}
+						}
+					}
+				}
+			},
+			及 = {
+				利 = {
+					亞 = {
+						this = true,
+						· = {
+							M = {
+								E = {
+									T = {
+										A = {
+											this = true
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		},
+		貝 = {
+			克 = {
+				隆 = {
+					比 = {
+						this = true
+					}
+				}
+			}
+		},
+		武 = {
+			隈 = {
+				this = true
+			}
+		},
+		賀 = {
+			野 = {
+				this = true
+			}
+		},
+		達 = {
+			爾 = {
+				貝 = {
+					特 = {
+						親 = {
+							王 = {
+								this = true
+							}
+						}
+					}
+				}
+			}
+		},
+		蒂 = {
+			利 = {
+				奧 = {
+					· = {
+						雷 = {
+							戈 = {
+								洛 = {
+									this = true
+								}
+							}
+						}
+					}
+				}
+			}
+		},
+		布 = {
+			魯 = {
+				齊 = {
+					公 = {
+						爵 = {
+							this = true
+						}
+					}
+				}
+			}
+		},
+		羅 = {
+			芒 = {
+				什 = {
+					this = true
+				}
+			}
+		},
+		尔 = {
+			伯 = {
+				缇 = {
+					娜 = {
+						· = {
+							M = {
+								E = {
+									T = {
+										A = {
+											this = true
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.昆 = {
+		西 = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.文 = {
+		森 = {
+			尼 = {
+				斯 = {
+					this = true
+				}
+			}
+		},
+		月 = {
+			this = true
+		},
+		琴 = {
+			佐 = {
+				· = {
+					焦 = {
+						貝 = {
+							蒂 = {
+								this = true
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.紐 = {
+		奧 = {
+			良 = {
+				this = true
+			}
+		},
+		澤 = {
+			西 = {
+				this = true
+			}
+		},
+		卡 = {
+			斯 = {
+				爾 = {
+					this = true
+				}
+			}
+		},
+		倫 = {
+			堡 = {
+				this = true,
+				· = {
+					M = {
+						E = {
+							T = {
+								A = {
+									this = true
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.明 = {
+		尼 = {
+			亞 = {
+				波 = {
+					利 = {
+						斯 = {
+							this = true
+						}
+					}
+				}
+			}
+		},
+		石 = {
+			this = true
+		},
+		斯 = {
+			克 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.舊 = {
+		金 = {
+			山 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.巴 = {
+		爾 = {
+			的 = {
+				摩 = {
+					this = true,
+					["("] = {
+						μ = {
+							兵 = {
+								裝 = {
+									[")"] = {
+										this = true
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		},
+		丹 = {
+			this = true
+		},
+		托 = {
+			洛 = {
+				梅 = {
+					奧 = {
+						· = {
+							科 = {
+								萊 = {
+									奧 = {
+										尼 = {
+											this = true
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		},
+		拉 = {
+			卡 = {
+				少 = {
+					校 = {
+						this = true
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.路 = {
+		易 = {
+			斯 = {
+				維 = {
+					爾 = {
+						this = true
+					}
+				}
+			},
+			九 = {
+				世 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.匹 = {
+		茲 = {
+			堡 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.星 = {
+		座 = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.內 = {
+		華 = {
+			達 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.賓 = {
+		夕 = {
+			法 = {
+				尼 = {
+					亞 = {
+						this = true
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.田 = {
+		納 = {
+			西 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.加 = {
+		利 = {
+			福 = {
+				尼 = {
+					亞 = {
+						this = true
+					}
+				}
+			}
+		},
+		拉 = {
+			蒂 = {
+				亞 = {
+					this = true
+				}
+			}
+		},
+		古 = {
+			this = true
+		},
+		賀 = {
+			this = true
+		},
+		富 = {
+			爾 = {
+				伯 = {
+					爵 = {
+						this = true
+					}
+				}
+			}
+		},
+		斯 = {
+			科 = {
+				涅 = {
+					this = true,
+					["("] = {
+						μ = {
+							兵 = {
+								裝 = {
+									[")"] = {
+										this = true
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.華 = {
+		盛 = {
+			頓 = {
+				this = true
+			}
+		},
+		甲 = {
+			this = true,
+			["."] = {
+				改 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.南 = {
+		達 = {
+			科 = {
+				他 = {
+					this = true
+				}
+			}
+		},
+		安 = {
+			普 = {
+				敦 = {
+					this = true
+				}
+			}
+		},
+		夢 = {
+			芽 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.麻 = {
+		薩 = {
+			諸 = {
+				塞 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.長 = {
+		島 = {
+			this = true
+		},
+		月 = {
+			this = true
+		},
+		波 = {
+			this = true
+		},
+		良 = {
+			this = true
+		},
+		門 = {
+			this = true,
+			· = {
+				M = {
+					E = {
+						T = {
+							A = {
+								this = true
+							}
+						}
+					}
+				}
+			}
+		},
+		春 = {
+			this = true,
+			["."] = {
+				改 = {
+					this = true
+				}
+			}
+		},
+		風 = {
+			this = true
+		},
+		蛇 = {
+			號 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.博 = {
+		格 = {
+			this = true
+		},
+		爾 = {
+			扎 = {
+				諾 = {
+					this = true
+				}
+			}
+		},
+		加 = {
+			特 = {
+				里 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()

@@ -1,0 +1,540 @@
+pg = pg or {}
+
+local var_0_0 = pg
+
+var_0_0.word_legal_template_5 = {}
+
+local var_0_1 = var_0_0.word_legal_template_5
+
+function temp()
+	var_0_1.螢 = {
+		火 = {
+			蟲 = {
+				this = true,
+				["."] = {
+					改 = {
+						this = true
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.勇 = {
+		氣 = {
+			this = true
+		},
+		敢 = {
+			this = true,
+			["."] = {
+				改 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.敵 = {
+		對 = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.獵 = {
+		人 = {
+			this = true,
+			· = {
+				M = {
+					E = {
+						T = {
+							A = {
+								this = true
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.標 = {
+		槍 = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.天 = {
+		后 = {
+			this = true
+		},
+		狼 = {
+			星 = {
+				this = true
+			}
+		},
+		津 = {
+			風 = {
+				this = true
+			}
+		},
+		城 = {
+			this = true
+		},
+		鷹 = {
+			this = true
+		},
+		海 = {
+			春 = {
+				香 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.吸 = {
+		血 = {
+			鬼 = {
+				this = true,
+				· = {
+					M = {
+						E = {
+							T = {
+								A = {
+									this = true
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.丘 = {
+		比 = {
+			特 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.澤 = {
+		西 = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.回 = {
+		聲 = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.愛 = {
+		斯 = {
+			基 = {
+				摩 = {
+					this = true
+				}
+			}
+		},
+		丁 = {
+			堡 = {
+				this = true
+			}
+		},
+		宕 = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.伊 = {
+		卡 = {
+			洛 = {
+				斯 = {
+					this = true
+				}
+			}
+		},
+		莉 = {
+			莎 = {
+				白 = {
+					女 = {
+						王 = {
+							this = true,
+							· = {
+								M = {
+									E = {
+										T = {
+											A = {
+												this = true
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			},
+			絲 = {
+				this = true
+			}
+		},
+		勢 = {
+			this = true,
+			["."] = {
+				改 = {
+					this = true
+				}
+			}
+		},
+		["1"] = {
+			["9"] = {
+				this = true
+			},
+			["6"] = {
+				["8"] = {
+					this = true
+				}
+			},
+			["3"] = {
+				this = true
+			},
+			["4"] = {
+				this = true
+			}
+		},
+		["2"] = {
+			["6"] = {
+				this = true
+			},
+			["5"] = {
+				this = true
+			}
+		},
+		["5"] = {
+			["8"] = {
+				this = true
+			},
+			["6"] = {
+				this = true
+			}
+		},
+		吹 = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.雅 = {
+		努 = {
+			斯 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.努 = {
+		比 = {
+			亞 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.匆 = {
+		忙 = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.利 = {
+		安 = {
+			得 = {
+				this = true
+			}
+		},
+		物 = {
+			浦 = {
+				this = true
+			}
+		},
+		托 = {
+			里 = {
+				奧 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.黛 = {
+		朵 = {
+			this = true,
+			["("] = {
+				μ = {
+					兵 = {
+						裝 = {
+							[")"] = {
+								this = true
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.謝 = {
+		菲 = {
+			爾 = {
+				德 = {
+					this = true,
+					["("] = {
+						μ = {
+							兵 = {
+								裝 = {
+									[")"] = {
+										this = true
+									}
+								}
+							}
+						}
+					},
+					· = {
+						M = {
+							E = {
+								T = {
+									A = {
+										this = true
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.歐 = {
+		若 = {
+			拉 = {
+				this = true
+			}
+		},
+		根 = {
+			親 = {
+				王 = {
+					this = true,
+					["("] = {
+						μ = {
+							兵 = {
+								裝 = {
+									[")"] = {
+										this = true
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.斐 = {
+		濟 = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.牙 = {
+		買 = {
+			加 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.杓 = {
+		鷸 = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.確 = {
+		捷 = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.赫 = {
+		敏 = {
+			this = true
+		},
+		斯 = {
+			緹 = {
+				雅 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.佩 = {
+		內 = {
+			洛 = {
+				珀 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.司 = {
+		戰 = {
+			女 = {
+				神 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.千 = {
+		里 = {
+			達 = {
+				this = true
+			}
+		},
+		歲 = {
+			this = true
+		},
+		代 = {
+			田 = {
+				this = true
+			}
+		},
+		乃 = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.壯 = {
+		麗 = {
+			this = true
+		}
+	}
+end
+
+temp()
