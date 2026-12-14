@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PaintingOpacity")
+local var_0_0 = class("PaintingOpacity")
 local var_0_1 = 0.03333333333333333
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)

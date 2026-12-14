@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BattleSubmarineRoutineResultLayer", import(".BattleResultLayer"))
+local var_0_0 = class("BattleSubmarineRoutineResultLayer", import(".BattleResultLayer"))
 
 function var_0_0.rankAnimaFinish(arg_1_0)
 	local var_1_0 = arg_1_0._tf:Find("main/conditions")

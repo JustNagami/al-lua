@@ -1,4 +1,4 @@
-﻿local var_0_0 = require("pb")
+local var_0_0 = require("pb")
 
 module("wire_format")
 

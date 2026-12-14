@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldDailyTaskMediator", import("..base.ContextMediator"))
+local var_0_0 = class("WorldDailyTaskMediator", import("..base.ContextMediator"))
 
 var_0_0.OnTaskGoto = "WorldDailyTaskMediator.OnTaskGoto"
 var_0_0.OnAccepetTask = "WorldDailyTaskMediator.OnAccepetTask"

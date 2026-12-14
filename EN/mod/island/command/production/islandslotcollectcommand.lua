@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSlotCollectCommand", pm.SimpleCommand)
+local var_0_0 = class("IslandSlotCollectCommand", pm.SimpleCommand)
 
 var_0_0.START_HAND_COLLECT_DONE = "IslandSlotCollectCommand:START_HAND_COLLECT_DONE"
 

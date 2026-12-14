@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FleetProxy", import(".NetProxy"))
+local var_0_0 = class("FleetProxy", import(".NetProxy"))
 
 var_0_0.FLEET_ADDED = "fleet added"
 var_0_0.FLEET_UPDATED = "fleet updated"

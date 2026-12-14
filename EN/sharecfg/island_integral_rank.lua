@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.island_integral_rank = {
 	{
 		integral3 = 10,

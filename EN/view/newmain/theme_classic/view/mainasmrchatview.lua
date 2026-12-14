@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainAsmrChatView", import("...base.MainBaseView"))
+local var_0_0 = class("MainAsmrChatView", import("...base.MainBaseView"))
 
 var_0_0.SET_CONTENT = "MainAsmrChatView:SetContent"
 var_0_0.START_CHAT = "MainAsmrChatView:Start_Chat"

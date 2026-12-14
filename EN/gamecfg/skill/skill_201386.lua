@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025狮UR活动 塞壬支援 开场随机位置",
 	cd = 0,

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 5,
 	name = "2025黑岩联动 BOSS减伤盾",
 	init_effect = "",

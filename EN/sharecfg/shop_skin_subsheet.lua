@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.shop_skin_subsheet = rawget(pg, "shop_skin_subsheet") or setmetatable({
 	__name = "shop_skin_subsheet"
 }, confNEO)

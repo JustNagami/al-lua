@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VeritasAcademyCollectMsgBox", import("view.activity.CorePage.DOA.DOACoreActivityMsgBox"))
+local var_0_0 = class("VeritasAcademyCollectMsgBox", import("view.activity.CorePage.DOA.DOACoreActivityMsgBox"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "VeritasAcademyCollectMsgBox"

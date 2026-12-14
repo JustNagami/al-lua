@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LoveLetterSelectCharLayer", import("..base.BaseUI"))
+local var_0_0 = class("LoveLetterSelectCharLayer", import("..base.BaseUI"))
 
 var_0_0.ON_INDEX = "LoveLetterSelectCharLayer.ON_INDEX"
 var_0_0.SELECT_CHAR = "LoveLetterSelectCharLayer.SELECT_CHAR"

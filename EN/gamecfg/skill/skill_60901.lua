@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "地狱立方体-普通",
 	name = "",
 	cd = 0,

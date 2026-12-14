@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSignInAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandSignInAgency", import(".IslandBaseAgency"))
 
 var_0_0.GIFT_CNT_UPDATE = "IslandSignInAgency:GIFT_CNT_UPDATE"
 var_0_0.SIGN_CNT_UPDATE = "IslandSignInAgency:SIGN_CNT_UPDATE"

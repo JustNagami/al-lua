@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2024瑞凤活动 T3 假面赤城 召唤物",
 	painting = 0,

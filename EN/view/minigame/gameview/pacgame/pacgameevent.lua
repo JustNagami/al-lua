@@ -1,3 +1,3 @@
-﻿this = class("PacGameEvent")
+this = class("PacGameEvent")
 
 return this

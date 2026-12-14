@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LoveLetterProxy", import(".NetProxy"))
+local var_0_0 = class("LoveLetterProxy", import(".NetProxy"))
 
 var_0_0.UPDATE_LOVE_LETTER = "LoveLetterProxy.UPDATE_LOVE_LETTER"
 

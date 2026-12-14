@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"Darn, the mission was a failure! Tap confirm to retreat from the stage!",
 	"Your next mission is to support an Eagle Union task force with an exercise. Tap on <color=#ffde38>Battle</color>!",
 	"Select the main one!",

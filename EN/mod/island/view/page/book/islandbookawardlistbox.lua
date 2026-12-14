@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandBookAwardListBox", import("view.base.BaseSubView"))
+local var_0_0 = class("IslandBookAwardListBox", import("view.base.BaseSubView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandBookAwardListBox"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = table.remove
+local var_0_0 = table.remove
 
 return setmetatable({
 	flush = function(arg_1_0)

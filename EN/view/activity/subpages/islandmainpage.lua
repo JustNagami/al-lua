@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandMainPage", import(".TemplatePage.PreviewTemplatePage"))
+local var_0_0 = class("IslandMainPage", import(".TemplatePage.PreviewTemplatePage"))
 
 function var_0_0.initBtn(arg_1_0)
 	var_0_0.super.initBtn(arg_1_0)

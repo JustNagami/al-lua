@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StarsCityCollectMsgBox", import("view.activity.CorePage.EscapeManor.EscapeManorCollectMsgBox"))
+local var_0_0 = class("StarsCityCollectMsgBox", import("view.activity.CorePage.EscapeManor.EscapeManorCollectMsgBox"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "StarsCityCollectMsgBox"

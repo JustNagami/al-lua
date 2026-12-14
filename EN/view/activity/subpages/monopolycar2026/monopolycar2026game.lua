@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MonopolyCar2026Game", import("..MonopolyCar2024.MonopolyCar2024Game"))
+local var_0_0 = class("MonopolyCar2026Game", import("..MonopolyCar2024.MonopolyCar2024Game"))
 local var_0_1 = 1
 local var_0_2 = 2
 

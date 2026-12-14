@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AirFightActivity", import("model.vo.Activity"))
+local var_0_0 = class("AirFightActivity", import("model.vo.Activity"))
 
 function var_0_0.GetMaxProgress(arg_1_0)
 	return arg_1_0:getConfig("config_data")[1]

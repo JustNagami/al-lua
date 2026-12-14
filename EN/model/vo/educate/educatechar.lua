@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateChar", import("model.vo.BaseVO"))
+local var_0_0 = class("EducateChar", import("model.vo.BaseVO"))
 
 var_0_0.ATTR_TYPE_MAJOR = 1
 var_0_0.ATTR_TYPE_PERSONALITY = 2

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DeXiQianShaoReRePtPage", import(".TemplatePage.NewFrameTemplatePage"))
+local var_0_0 = class("DeXiQianShaoReRePtPage", import(".TemplatePage.NewFrameTemplatePage"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.bg = arg_1_0._tf:Find("AD")

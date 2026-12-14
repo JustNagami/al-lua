@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LimitChallengeScene", import("..base.BaseUI"))
+local var_0_0 = class("LimitChallengeScene", import("..base.BaseUI"))
 local var_0_1 = LimitChallengeConst
 
 function var_0_0.getUIName(arg_1_0)

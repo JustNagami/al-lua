@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Story")
+local var_0_0 = class("Story")
 
 var_0_0.MODE_ASIDE = 1
 var_0_0.MODE_DIALOGUE = 2

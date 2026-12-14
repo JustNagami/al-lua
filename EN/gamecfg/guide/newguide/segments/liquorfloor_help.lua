@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "20260225",
 	events = {
 		{

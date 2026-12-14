@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversaryFiveLoginPage", import(".TemplatePage.LoginTemplatePage"))
+local var_0_0 = class("AnniversaryFiveLoginPage", import(".TemplatePage.LoginTemplatePage"))
 
 function var_0_0.OnFirstFlush(arg_1_0)
 	setActive(arg_1_0.item, false)

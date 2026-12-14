@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IndexConst")
+local var_0_0 = class("IndexConst")
 
 function var_0_0.Flags2Bits(arg_1_0)
 	local var_1_0 = 0

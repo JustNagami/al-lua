@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldBossScene", import("...base.BaseUI"))
+local var_0_0 = class("WorldBossScene", import("...base.BaseUI"))
 
 var_0_0.PAGE_ENTRANCE = 0
 var_0_0.PAGE_CHALLENGE = 1

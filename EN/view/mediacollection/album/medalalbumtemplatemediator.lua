@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MedalAlbumTemplateMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("MedalAlbumTemplateMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_TASK_GO = "ON_TASK_GO"
 var_0_0.ON_TASK_SUBMIT = "ON_TASK_SUBMIT"

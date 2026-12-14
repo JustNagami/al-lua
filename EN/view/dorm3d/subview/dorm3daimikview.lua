@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dAimIKView", import("view.dorm3d.Game.Dorm3dGameBaseSubView"))
+local var_0_0 = class("Dorm3dAimIKView", import("view.dorm3d.Game.Dorm3dGameBaseSubView"))
 
 var_0_0.TIP_WAIT_TIME = 5
 var_0_0.BIND_DRAG_AREA = "Dorm3dAimIKView.BindDragArea"

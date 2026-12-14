@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_mall_custom_order = rawget(pg, "activity_mall_custom_order") or setmetatable({
 	__name = "activity_mall_custom_order"
 }, confNEO)

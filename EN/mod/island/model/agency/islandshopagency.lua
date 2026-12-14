@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandShopAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandShopAgency", import(".IslandBaseAgency"))
 local var_0_1 = pg.island_shop_template
 local var_0_2 = pg.island_shop_goods
 local var_0_3 = pg.island_shop_normal_template

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GridGameReView", import("..BaseMiniGameView"))
+local var_0_0 = class("GridGameReView", import("..BaseMiniGameView"))
 local var_0_1 = false
 local var_0_2 = "battle-boss-4"
 local var_0_3 = "event:/ui/ddldaoshu2"

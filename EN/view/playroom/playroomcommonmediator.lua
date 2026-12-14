@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayRoomCommonMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("PlayRoomCommonMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_CLICK_MATCH = "PlayRoomCommonMediator::ON_CLICK_MATCH"
 var_0_0.REFRESH_ROOM_INFO = "PlayRoomCommonMediator::REFRESH_ROOM_INFO"

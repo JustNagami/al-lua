@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "Dead  Reaping",
 	time = 0,

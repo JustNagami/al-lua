@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "天蓝色的巡洋舰",
 	cd = 0,

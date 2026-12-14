@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTicketAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandTicketAgency", import(".IslandBaseAgency"))
 
 var_0_0.REMIND_TIP_KEY = "IslandTicketAgency.REMIND_TIP_KEY"
 

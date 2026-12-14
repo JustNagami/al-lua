@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "2026本宁顿活动 雨中花海",
 	init_effect = "",

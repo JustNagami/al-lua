@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"Click the button for help"
 }
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFriendList4GuildPage", import(".IslandFriendListPage"))
+local var_0_0 = class("IslandFriendList4GuildPage", import(".IslandFriendListPage"))
 
 function var_0_0.GetData(arg_1_0, arg_1_1)
 	local var_1_0 = getProxy(GuildProxy):getRawData()

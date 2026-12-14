@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.CpkPlayMgr = singletonClass("CpkPlayMgr")
 
 local var_0_0 = pg.CpkPlayMgr

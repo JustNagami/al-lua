@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.ship_meta_breakout = rawget(pg, "ship_meta_breakout") or setmetatable({
 	__name = "ship_meta_breakout"
 }, confNEO)

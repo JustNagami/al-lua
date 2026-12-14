@@ -1,4 +1,4 @@
-﻿local var_0_0 = math
+local var_0_0 = math
 local var_0_1 = var_0_0.floor
 local var_0_2 = var_0_0.abs
 local var_0_3 = Mathf

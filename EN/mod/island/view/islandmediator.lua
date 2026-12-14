@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandMediator", import(".base.IslandBaseMediator"))
+local var_0_0 = class("IslandMediator", import(".base.IslandBaseMediator"))
 
 var_0_0.CHANGE_SCENE = "IslandMediator:CHANGE_SCENE"
 var_0_0.SHOPPING = "IslandMediator:SHOPPING"

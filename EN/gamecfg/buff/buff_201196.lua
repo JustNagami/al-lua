@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024鲁梅活动 飞剑龙持续时间",
 	time = 30,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldAllocateLayer", import("..base.BaseUI"))
+local var_0_0 = class("WorldAllocateLayer", import("..base.BaseUI"))
 
 var_0_0.TeamNum = {
 	"FIRST",

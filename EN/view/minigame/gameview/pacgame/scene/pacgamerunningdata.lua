@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PacGameRunningData")
+local var_0_0 = class("PacGameRunningData")
 
 function var_0_0.Ctor(arg_1_0)
 	arg_1_0._tpl = nil

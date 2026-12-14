@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainChatRoomView4Mellow", import("...theme_classic.view.MainChatRoomView"))
+local var_0_0 = class("MainChatRoomView4Mellow", import("...theme_classic.view.MainChatRoomView"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0.bgTr = arg_1_1:Find("bg")

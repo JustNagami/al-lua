@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DexiV4FramePage", import(".TemplatePage.FrameTemplatePage"))
+local var_0_0 = class("DexiV4FramePage", import(".TemplatePage.FrameTemplatePage"))
 
 function var_0_0.Switch(arg_1_0, arg_1_1)
 	arg_1_0.isSwitching = true

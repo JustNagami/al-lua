@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Activity", import(".BaseVO"))
+local var_0_0 = class("Activity", import(".BaseVO"))
 
 var_0_0.MAINTAIN = 0
 var_0_0.NATURAL_EXPIRE = 1

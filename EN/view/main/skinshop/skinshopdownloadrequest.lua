@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SkinShopDownloadRequest")
+local var_0_0 = class("SkinShopDownloadRequest")
 
 var_0_0.Live2DGroupName = "L2D"
 

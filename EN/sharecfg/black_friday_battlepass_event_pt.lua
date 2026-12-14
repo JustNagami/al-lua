@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.black_friday_battlepass_event_pt = rawget(pg, "black_friday_battlepass_event_pt") or setmetatable({
 	__name = "black_friday_battlepass_event_pt"
 }, confNEO)

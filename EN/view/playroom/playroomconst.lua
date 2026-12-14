@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 
 var_0_0.HIDE_VIEWER = true
 var_0_0.PLAY_ROOM_TYPE = {

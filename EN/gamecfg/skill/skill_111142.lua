@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "春菜技能-伤害增加",
 	cd = 0,

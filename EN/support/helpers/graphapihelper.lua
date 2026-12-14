@@ -1,4 +1,4 @@
-﻿GraphApiHelper = {}
+GraphApiHelper = {}
 
 local var_0_0 = GraphApiHelper
 

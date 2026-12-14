@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSeason", import("model.vo.BaseVO"))
+local var_0_0 = class("IslandSeason", import("model.vo.BaseVO"))
 
 var_0_0.RESET_TIP_KEY = "IslandSeason.RESET_TIP_KEY"
 

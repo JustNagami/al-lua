@@ -1,4 +1,4 @@
-﻿this = class("YoStarJPTracker")
+this = class("YoStarJPTracker")
 
 function this.Ctor(arg_1_0)
 	arg_1_0.mapping = {

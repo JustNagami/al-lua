@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PreCombatLayerSubmarine", import(".PreCombatLayer"))
+local var_0_0 = class("PreCombatLayerSubmarine", import(".PreCombatLayer"))
 local var_0_1 = import("..ship.FormationUI")
 
 function var_0_0.init(arg_1_0)

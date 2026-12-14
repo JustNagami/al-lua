@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMapPortShop", import("...BaseEntity"))
+local var_0_0 = class("WorldMapPortShop", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	items = "table",

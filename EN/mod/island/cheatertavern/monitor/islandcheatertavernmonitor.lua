@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCheaterTavernMonitor", import("...Core.Net.IslandBaseMonitor"))
+local var_0_0 = class("IslandCheaterTavernMonitor", import("...Core.Net.IslandBaseMonitor"))
 
 var_0_0.ADD_CHEATERTAVERN_PLAYER = "IslandCheaterTavernMonitor:ADD_CHEATERTAVERN_PLAYER"
 var_0_0.INIT_PLAYER_DATA_DONE = "IslandCheaterTavernMonitor:INIT_PLAYER_DATA_DONE"

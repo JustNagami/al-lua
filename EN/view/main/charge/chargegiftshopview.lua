@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChargeGiftShopView", import("...base.BaseSubView"))
+local var_0_0 = class("ChargeGiftShopView", import("...base.BaseSubView"))
 
 var_0_0.ShowPickUp = false
 

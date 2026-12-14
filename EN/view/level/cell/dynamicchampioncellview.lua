@@ -1,4 +1,4 @@
-﻿local var_0_0 = import(".DynamicCellView")
+local var_0_0 = import(".DynamicCellView")
 local var_0_1 = import(".ChampionCellView")
 local var_0_2 = class("DynamicChampionCellView", DecorateClass(var_0_0, var_0_1))
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ToloveCollectPage", import(".TemplatePage.LinkCollectTemplatePage"))
+local var_0_0 = class("ToloveCollectPage", import(".TemplatePage.LinkCollectTemplatePage"))
 
 var_0_0.SKIP_TYPE_MINIGAME = 7
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BaseCommodity", import("...BaseVO"))
+local var_0_0 = class("BaseCommodity", import("...BaseVO"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0.id = arg_1_1.goods_id or arg_1_1.shop_id or arg_1_1.id

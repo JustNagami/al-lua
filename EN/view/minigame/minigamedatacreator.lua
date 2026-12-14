@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MiniGameDataCreator")
+local var_0_0 = class("MiniGameDataCreator")
 
 var_0_0.ShrineGameID = 3
 var_0_0.FireWorkGameID = 4

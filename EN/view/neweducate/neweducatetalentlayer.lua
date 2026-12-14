@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateTalentLayer", import("view.newEducate.base.NewEducateBaseUI"))
+local var_0_0 = class("NewEducateTalentLayer", import("view.newEducate.base.NewEducateBaseUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "NewEducateTalentUI"

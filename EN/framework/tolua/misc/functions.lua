@@ -1,4 +1,4 @@
-﻿local var_0_0 = require
+local var_0_0 = require
 local var_0_1 = string
 local var_0_2 = table
 

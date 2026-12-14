@@ -1,4 +1,4 @@
-﻿LimitChallengeConst = {}
+LimitChallengeConst = {}
 
 local var_0_0 = LimitChallengeConst
 

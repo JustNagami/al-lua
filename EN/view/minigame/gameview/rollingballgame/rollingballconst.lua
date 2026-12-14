@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RollingBallConst")
+local var_0_0 = class("RollingBallConst")
 
 var_0_0.grid_width = 143
 var_0_0.grid_height = 134

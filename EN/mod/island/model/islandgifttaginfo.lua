@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandGiftTagInfo")
+local var_0_0 = class("IslandGiftTagInfo")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.playerId = arg_1_1.key

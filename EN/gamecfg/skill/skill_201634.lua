@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201634,
 	name = "2025信标BOSS 约克城meta 浮游炮",
 	cd = 0,

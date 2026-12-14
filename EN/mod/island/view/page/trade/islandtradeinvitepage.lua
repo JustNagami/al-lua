@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTradeInvitePage", import("Mod.Island.View.page.friend.IslandSignInInvitationPage"))
+local var_0_0 = class("IslandTradeInvitePage", import("Mod.Island.View.page.friend.IslandSignInInvitationPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandSignInInvitation4TradeUI"

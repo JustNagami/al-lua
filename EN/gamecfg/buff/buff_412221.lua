@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "先锋-战术-雷击II具体效果",
 	time = 0,

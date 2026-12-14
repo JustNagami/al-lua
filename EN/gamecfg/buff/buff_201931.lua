@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2026风帆四期 沉星之渊 旋涡",
 	time = 0,

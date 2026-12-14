@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardThemeTemplateMsgBox", import("....base.BaseSubView"))
+local var_0_0 = class("BackYardThemeTemplateMsgBox", import("....base.BaseSubView"))
 
 var_0_0.TYPE_TEXT = 1
 var_0_0.TYPE_IMAGE = 2

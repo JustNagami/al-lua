@@ -1,1 +1,1 @@
-﻿return (class("UrExchangeZ52Page", import(".TemplatePage.UrExchangeTemplatePage")))
+return (class("UrExchangeZ52Page", import(".TemplatePage.UrExchangeTemplatePage")))

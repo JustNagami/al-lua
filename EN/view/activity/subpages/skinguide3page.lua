@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SkinGuide3Page", import("...base.BaseActivityPage"))
+local var_0_0 = class("SkinGuide3Page", import("...base.BaseActivityPage"))
 local var_0_1 = "ui/activityuipage/skinguide3page_atlas"
 local var_0_2 = {
 	{

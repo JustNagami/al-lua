@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandEmojiLayer", import("view.common.EmojiLayer"))
+local var_0_0 = class("IslandEmojiLayer", import("view.common.EmojiLayer"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandEmojiUI"

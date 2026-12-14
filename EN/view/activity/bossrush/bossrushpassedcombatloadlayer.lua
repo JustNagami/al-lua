@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushPassedCombatLoadLayer", import(".BossRushPassedLayer"))
+local var_0_0 = class("BossRushPassedCombatLoadLayer", import(".BossRushPassedLayer"))
 
 var_0_0.GROW_TIME = 0.55
 

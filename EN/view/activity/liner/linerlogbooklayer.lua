@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LinerLogBookLayer", import("view.base.BaseUI"))
+local var_0_0 = class("LinerLogBookLayer", import("view.base.BaseUI"))
 
 var_0_0.PAGE_SCHEDULE = 1
 var_0_0.PAGE_ROOM = 2

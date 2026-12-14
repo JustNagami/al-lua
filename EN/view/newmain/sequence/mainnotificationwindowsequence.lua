@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainNotificationWindowSequence")
+local var_0_0 = class("MainNotificationWindowSequence")
 
 function var_0_0.Execute(arg_1_0, arg_1_1)
 	local var_1_0 = getProxy(PlayerProxy):getData()

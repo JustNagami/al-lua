@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderConst")
+local var_0_0 = class("CommanderConst")
 
 var_0_0.TALENT_POINT_LEVEL = 5
 var_0_0.TALENT_POINT = 1

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.pay_data_display = rawget(pg, "pay_data_display") or setmetatable({
 	__name = "pay_data_display"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0.1,
 	name = "2025信标BOSS 夕立meta 已经被攻击的角色去除锁定标记",
 	init_effect = "",

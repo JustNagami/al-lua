@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026信标BOSS 可怖meta 咏唱成功后自身永久增伤",
 	init_effect = "",

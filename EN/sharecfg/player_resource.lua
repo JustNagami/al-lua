@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.player_resource = rawget(pg, "player_resource") or setmetatable({
 	__name = "player_resource"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CarWashScene", import("view.dorm3d.Core.Dorm3dBaseScene"))
+local var_0_0 = class("CarWashScene", import("view.dorm3d.Core.Dorm3dBaseScene"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "Dorm3dCarWashUI"

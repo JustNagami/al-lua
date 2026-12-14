@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGameMainBidMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("AuctionGameMainBidMediator", import("view.base.ContextMediator"))
 
 var_0_0.BID = "AuctionGameMainBidMediator::BID"
 

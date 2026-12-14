@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsRedeemPanel", import(".SettingsBasePanel"))
+local var_0_0 = class("SettingsRedeemPanel", import(".SettingsBasePanel"))
 
 function var_0_0.GetUIName(arg_1_0)
 	return "SettingsRedeem"

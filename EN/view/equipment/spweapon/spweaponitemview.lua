@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpWeaponItemView")
+local var_0_0 = class("SpWeaponItemView")
 local var_0_1 = 0.5
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 1,
 	name = "2024大凤meta 召唤物",
 	init_effect = "",

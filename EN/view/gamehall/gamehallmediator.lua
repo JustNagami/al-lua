@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GameHallMediator", import("..base.ContextMediator"))
+local var_0_0 = class("GameHallMediator", import("..base.ContextMediator"))
 
 var_0_0.OPEN_MINI_GAME = "open mini game"
 var_0_0.OPEN_GAME_SHOP = "open game shop "

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SnapshotScene", import("..base.BaseUI"))
+local var_0_0 = class("SnapshotScene", import("..base.BaseUI"))
 
 var_0_0.SELECT_CHAR_PANEL = "SnapshotScene.SELECT_CHAR_PANEL"
 var_0_0.SHARE_PANEL = "SnapshotScene.SHARE_PANEL"

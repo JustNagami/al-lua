@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("XiefeierIdolMusicPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("XiefeierIdolMusicPage", import("...base.BaseActivityPage"))
 local var_0_1 = {
 	0.08,
 	0.19,

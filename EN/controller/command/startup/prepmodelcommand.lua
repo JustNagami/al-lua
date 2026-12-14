@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PrepModelCommand", pm.SimpleCommand)
+local var_0_0 = class("PrepModelCommand", pm.SimpleCommand)
 
 function var_0_0.execute(arg_1_0, arg_1_1)
 	arg_1_0.facade:registerProxy(ContextProxy.New({}))

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandDelegationFishBuilder", import(".IslandGenericBuilder"))
+local var_0_0 = class("IslandDelegationFishBuilder", import(".IslandGenericBuilder"))
 
 function var_0_0.GetModule(arg_1_0, arg_1_1, arg_1_2)
 	return IslandDelegationFishUnit.New(arg_1_1, arg_1_2)

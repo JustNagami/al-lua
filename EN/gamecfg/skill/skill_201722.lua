@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201712,
 	name = "2026信标BOSS 雷根斯堡meta 对被标记后排实施点燃",
 	cd = 0,

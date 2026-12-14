@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorkBenchItemDetailMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("WorkBenchItemDetailMediator", import("view.base.ContextMediator"))
 
 var_0_0.SHOW_DETAIL = "SHOW_DETAIL"
 

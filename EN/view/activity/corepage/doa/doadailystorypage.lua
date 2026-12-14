@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DOADailyStoryPage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("DOADailyStoryPage", import("view.activity.CorePage.CoreActivityPage"))
 local var_0_1 = "event_icon"
 
 function var_0_0.OnInit(arg_1_0)

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.GameTrackerMgr = singletonClass("GameTrackerMgr")
 
 local var_0_0 = pg.GameTrackerMgr

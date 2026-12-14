@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_limit_item_guide_re = rawget(pg, "activity_limit_item_guide_re") or setmetatable({
 	__name = "activity_limit_item_guide_re"
 }, confNEO)

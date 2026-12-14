@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewMainScene", import("..base.BaseUI"))
+local var_0_0 = class("NewMainScene", import("..base.BaseUI"))
 
 var_0_0.THEME_CLASSIC = 1
 var_0_0.THEME_MELLOW = 2

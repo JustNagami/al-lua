@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026伯利欣根活动 EX 转阶段",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCheaterTavernPlayRoomInfoPage", import("...page.temp.IslandExternalBridgePage"))
+local var_0_0 = class("IslandCheaterTavernPlayRoomInfoPage", import("...page.temp.IslandExternalBridgePage"))
 
 function var_0_0.AddListeners(arg_1_0)
 	arg_1_0:AddListener(GAME.PLAY_ROOM_ALL_LOAD_OVER, arg_1_0.OnRoomAllLoadDone)

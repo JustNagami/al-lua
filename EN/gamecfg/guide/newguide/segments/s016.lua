@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"Head back to the main screen."
 }
 

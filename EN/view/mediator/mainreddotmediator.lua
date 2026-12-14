@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainReddotMediator", pm.Mediator)
+local var_0_0 = class("MainReddotMediator", pm.Mediator)
 
 function var_0_0.GetNotifyDic(arg_1_0)
 	arg_1_0.listener = arg_1_0.listener or {

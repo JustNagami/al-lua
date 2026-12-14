@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackyardFeedMediator", import("...base.ContextMediator"))
+local var_0_0 = class("BackyardFeedMediator", import("...base.ContextMediator"))
 
 var_0_0.USE_FOOD = "BackyardFeedMediator:USE_FOOD"
 var_0_0.BUY_FOOD = "BackyardFeedMediator:BUY_FOOD"

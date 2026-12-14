@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpringFestival2026PacGamePage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("SpringFestival2026PacGamePage", import("view.activity.CorePage.CoreActivityPage"))
 local var_0_1 = 81
 
 function var_0_0.OnInit(arg_1_0)

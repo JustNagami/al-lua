@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardThemeOwner", import("model.vo.Player"))
+local var_0_0 = class("CourtYardThemeOwner", import("model.vo.Player"))
 
 function var_0_0.GetName(arg_1_0)
 	if getProxy(PlayerProxy):getRawData():ShouldCheckCustomName() then

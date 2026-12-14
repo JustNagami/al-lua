@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HamanIITaskSkinPage", import(".TemplatePage.DayDoubleTaskTemplatePage"))
+local var_0_0 = class("HamanIITaskSkinPage", import(".TemplatePage.DayDoubleTaskTemplatePage"))
 
 function var_0_0.UpdateProgress(arg_1_0)
 	arg_1_0:setChildVisible(arg_1_0.dayTF, false)

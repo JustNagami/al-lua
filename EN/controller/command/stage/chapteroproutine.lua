@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterOpRoutine", pm.SimpleCommand)
+local var_0_0 = class("ChapterOpRoutine", pm.SimpleCommand)
 
 function var_0_0.initData(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	arg_1_0.op = arg_1_1

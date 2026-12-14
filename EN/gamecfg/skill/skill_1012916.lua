@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 1012916,
 	name = "响不死鸟",
 	effect_list = {

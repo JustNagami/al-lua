@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026信标BOSS 布里斯托尔meta 提灯效果",
 	init_effect = "",

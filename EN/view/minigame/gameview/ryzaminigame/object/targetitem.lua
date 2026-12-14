@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TargetItem", import("view.miniGame.gameView.RyzaMiniGame.Reactor"))
+local var_0_0 = class("TargetItem", import("view.miniGame.gameView.RyzaMiniGame.Reactor"))
 local var_0_1 = {
 	hp1 = "4",
 	speed = "3",

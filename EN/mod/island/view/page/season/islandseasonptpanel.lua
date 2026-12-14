@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSeasonPtPanel", import("view.base.BaseSubView"))
+local var_0_0 = class("IslandSeasonPtPanel", import("view.base.BaseSubView"))
 
 var_0_0.AWARD_SHOW_CNT = 6
 var_0_0.AWARD_OFFSET = 1e-05

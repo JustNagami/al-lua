@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.tradingport_template = rawget(pg, "tradingport_template") or setmetatable({
 	__name = "tradingport_template"
 }, confNEO)

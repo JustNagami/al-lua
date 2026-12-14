@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SkinEncoreLoginRePage", import(".SkinEncoreLoginPage"))
+local var_0_0 = class("SkinEncoreLoginRePage", import(".SkinEncoreLoginPage"))
 
 function var_0_0.GetTips(arg_1_0)
 	return pg.gametip.SkinDiscountHelp_Carnival.tip

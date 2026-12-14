@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 2,
 	name = "2025优米雅联动 EX普通 小怪发射器4",
 	init_effect = "",

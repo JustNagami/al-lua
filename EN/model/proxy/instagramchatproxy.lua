@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("InstagramChatProxy", import(".NetProxy"))
+local var_0_0 = class("InstagramChatProxy", import(".NetProxy"))
 local var_0_1 = pg.activity_ins_chat_group
 
 function var_0_0.register(arg_1_0)

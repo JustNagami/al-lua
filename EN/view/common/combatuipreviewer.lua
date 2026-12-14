@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CombatUIPreviewer")
+local var_0_0 = class("CombatUIPreviewer")
 
 var_0_0.WeaponButtonPreviewMode = {
 	LOOP = 3,

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	desc_get = "",
 	name = "占得先机敌方buff",
 	init_effect = "",

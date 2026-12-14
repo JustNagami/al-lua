@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushEscapeManorMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("BossRushEscapeManorMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_FLEET_SELECT = "BossRushEscapeManorMediator.ON_FLEET_SELECT"
 var_0_0.ON_EXTRA_RANK = "BossRushEscapeManorMediator.ON_EXTRA_RANK"

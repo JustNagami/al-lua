@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MusicGameNote")
+local var_0_0 = class("MusicGameNote")
 
 var_0_0.easyTriggerStepTime = nil
 var_0_0.type_left = 1

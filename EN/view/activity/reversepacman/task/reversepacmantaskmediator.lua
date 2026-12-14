@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanTaskMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("ReversePacmanTaskMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_TASK_GO = "ReversePacmanTaskMediator::ON_TASK_GO"
 var_0_0.ON_TASK_SUBMIT = "ReversePacmanTaskMediator::ON_TASK_SUBMIT"

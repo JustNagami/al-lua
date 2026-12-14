@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025列克星敦II活动 SP BOSS大小与血量相关",
 	init_effect = "",

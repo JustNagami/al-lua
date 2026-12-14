@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSettingsPage", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandSettingsPage", import("...base.IslandBasePage"))
 
 var_0_0.SELECTCUSTOMGRAPHICSETTING = "IslandSettingsPage:SelectCustomGraphicSetting"
 var_0_0.SELECTGRAPHICSETTINGLEVEL = "IslandSettingsPage:SelectGraphicSettinglevel"

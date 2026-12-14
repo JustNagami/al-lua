@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("URExchangeActivity", import("model.vo.Activity"))
+local var_0_0 = class("URExchangeActivity", import("model.vo.Activity"))
 
 function var_0_0.GetConfigClientURPTDrop(arg_1_0)
 	if arg_1_0:isEnd() then

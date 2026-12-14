@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 29903,
 		say = "*gasp*! What ADORABLE earsies! Can Cheshire touch them?!"

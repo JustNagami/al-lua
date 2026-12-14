@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipUpgradeLayer2", import("..base.BaseUI"))
+local var_0_0 = class("ShipUpgradeLayer2", import("..base.BaseUI"))
 local var_0_1 = 3
 
 function var_0_0.getUIName(arg_1_0)

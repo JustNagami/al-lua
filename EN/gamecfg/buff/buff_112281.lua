@@ -1,4 +1,4 @@
-﻿return {
+return {
 	last_effect_stack_list = {
 		[2] = "skill_aerbi2",
 		[3] = "skill_aerbi3"

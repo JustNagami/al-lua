@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MetaCharacterSynMediator", import("...base.ContextMediator"))
+local var_0_0 = class("MetaCharacterSynMediator", import("...base.ContextMediator"))
 
 var_0_0.OPEN_PT_GET_WAY_LAYER = "MetaCharacterSynMediator:OPEN_PT_GET_WAY_LAYER"
 

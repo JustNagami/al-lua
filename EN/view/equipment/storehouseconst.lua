@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StoreHouseConst")
+local var_0_0 = class("StoreHouseConst")
 
 var_0_0.WARP_TO_DESIGN = "WARP_TO_DESIGN"
 var_0_0.WARP_TO_MATERIAL = "WARP_TO_MATERIAL"

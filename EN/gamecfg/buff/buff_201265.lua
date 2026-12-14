@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2025拉斐尔活动 新EX模式我方判定 刚进场时的领舰处理 与201254区别在于不会给2秒无敌",
 	time = 0,

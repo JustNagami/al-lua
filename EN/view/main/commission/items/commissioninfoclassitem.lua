@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommissionInfoClassItem", import(".CommissionInfoItem"))
+local var_0_0 = class("CommissionInfoClassItem", import(".CommissionInfoItem"))
 
 function var_0_0.OnFlush(arg_1_0)
 	local var_1_0 = getProxy(NavalAcademyProxy):getStudents()

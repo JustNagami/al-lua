@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.settings_other_template = rawget(pg, "settings_other_template") or setmetatable({
 	__name = "settings_other_template"
 }, confNEO)

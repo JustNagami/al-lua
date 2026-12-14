@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Monopoly3thRePage", import("....base.BaseActivityPage"))
+local var_0_0 = class("Monopoly3thRePage", import("....base.BaseActivityPage"))
 
 var_0_0.ON_START = "MonopolyGame:ON_START"
 var_0_0.ON_MOVE = "MonopolyGame:ON_MOVE"

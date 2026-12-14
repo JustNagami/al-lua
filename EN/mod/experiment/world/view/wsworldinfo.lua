@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSWorldInfo", import("...BaseEntity"))
+local var_0_0 = class("WSWorldInfo", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	powerCount = "userdata",

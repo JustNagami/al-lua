@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChallengeMainScene", import("..base.BaseUI"))
+local var_0_0 = class("ChallengeMainScene", import("..base.BaseUI"))
 
 var_0_0.BOSS_NUM = 5
 var_0_0.FADE_TIME = 5

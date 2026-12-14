@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LinerScene", import("view.base.BaseUI"))
+local var_0_0 = class("LinerScene", import("view.base.BaseUI"))
 
 var_0_0.AUTO_DELAY_TIME = 0.5
 var_0_0.SCALE_ANIM_TIME = 0.5

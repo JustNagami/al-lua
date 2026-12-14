@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducatePriorityFSM")
+local var_0_0 = class("NewEducatePriorityFSM")
 
 var_0_0.SYSTEM = {
 	UPGRADE_ENTRY = 101,

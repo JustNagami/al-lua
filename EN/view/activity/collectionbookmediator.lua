@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CollectionBookMediator", import("..base.ContextMediator"))
+local var_0_0 = class("CollectionBookMediator", import("..base.ContextMediator"))
 
 var_0_0.ACT_ID = ActivityConst.HOLIDAY_ACT_ID
 

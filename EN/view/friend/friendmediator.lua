@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FriendMediator", import("..base.ContextMediator"))
+local var_0_0 = class("FriendMediator", import("..base.ContextMediator"))
 
 var_0_0.SEARCH_FRIEND = "FriendMediator:SEARCH_FRIEND"
 var_0_0.ADD_FRIEND = "FriendMediator:ADD_FRIEND"

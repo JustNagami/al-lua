@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "Yumia_atelier",
 	events = {
 		{

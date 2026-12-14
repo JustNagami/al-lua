@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "EX部分小怪初始位置随机1",
 	init_effect = "",

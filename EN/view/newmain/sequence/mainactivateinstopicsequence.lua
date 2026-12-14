@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainActivateInsTopicSequence")
+local var_0_0 = class("MainActivateInsTopicSequence")
 local var_0_1 = pg.activity_ins_chat_group
 local var_0_2 = pg.ship_data_group
 

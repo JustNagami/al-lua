@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldTaskProxy", import("....BaseEntity"))
+local var_0_0 = class("WorldTaskProxy", import("....BaseEntity"))
 
 var_0_0.Fields = {
 	dailyTimeStemp = "number",

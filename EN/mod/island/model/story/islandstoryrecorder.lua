@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandStoryRecorder", import("Mgr.Story.model.Record.StoryRecorder"))
+local var_0_0 = class("IslandStoryRecorder", import("Mgr.Story.model.Record.StoryRecorder"))
 local var_0_1 = "#5ce6ff"
 local var_0_2 = "#39BFFF"
 local var_0_3 = "#70747F"

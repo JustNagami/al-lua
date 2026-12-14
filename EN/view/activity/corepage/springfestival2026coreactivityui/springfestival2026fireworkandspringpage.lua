@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpringFestival2026FireworkAndSpringPage", import("view.activity.CorePage.CoreActivityBackHillTemplate"))
+local var_0_0 = class("SpringFestival2026FireworkAndSpringPage", import("view.activity.CorePage.CoreActivityBackHillTemplate"))
 
 var_0_0.edge2area = {
 	default = "_SDPlace"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SkinMagazinePage4", import("...base.BaseActivityPage"))
+local var_0_0 = class("SkinMagazinePage4", import("...base.BaseActivityPage"))
 
 var_0_0.TIP_KEY = "SkinMagazinePage2_tip"
 

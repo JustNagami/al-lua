@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandGatherCollectAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandGatherCollectAgency", import(".IslandBaseAgency"))
 
 var_0_0.AddGatherUnit = "IslandGatherCollectAgency:AddGatherUnit"
 var_0_0.RemoveGatherUnit = "IslandGatherCollectAgency:RemoveGatherUnit"

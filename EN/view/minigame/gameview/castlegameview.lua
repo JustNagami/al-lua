@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CastleGameView", import("..BaseMiniGameView"))
+local var_0_0 = class("CastleGameView", import("..BaseMiniGameView"))
 
 var_0_0.LEVEL_GAME = "leavel game"
 var_0_0.PAUSE_GAME = "pause game "

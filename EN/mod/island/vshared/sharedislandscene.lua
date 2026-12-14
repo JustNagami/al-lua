@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SharedIslandScene", import("..View.base.IslandBaseScene"))
+local var_0_0 = class("SharedIslandScene", import("..View.base.IslandBaseScene"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "SharedIslandUI"

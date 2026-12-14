@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201710,
 	name = "2026莫斯科活动 机制弹条",
 	cd = 0,

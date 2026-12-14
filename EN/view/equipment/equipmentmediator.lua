@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EquipmentMediator", import("..base.ContextMediator"))
+local var_0_0 = class("EquipmentMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_DESTROY = "EquipmentMediator:ON_DESTROY"
 var_0_0.ON_UNEQUIP_EQUIPMENT = "EquipmentMediator:ON_UNEQUIP_EQUIPMENT"

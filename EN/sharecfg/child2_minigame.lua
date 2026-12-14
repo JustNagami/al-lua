@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.child2_minigame = rawget(pg, "child2_minigame") or setmetatable({
 	__name = "child2_minigame"
 }, confNEO)

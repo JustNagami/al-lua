@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Instagram", import("..BaseVO"))
+local var_0_0 = class("Instagram", import("..BaseVO"))
 
 var_0_0.TYPE_PLAYER_COMMENT = 1
 var_0_0.TYPE_NPC_COMMENT = 2

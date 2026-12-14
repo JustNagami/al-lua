@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSelectableOpView", import("Mod.Island.Core.View.IslandASynLoadAndCacheSubView"))
+local var_0_0 = class("IslandSelectableOpView", import("Mod.Island.Core.View.IslandASynLoadAndCacheSubView"))
 
 function var_0_0.GetUIName(arg_1_0)
 	return "IslandSelectableOpUI"

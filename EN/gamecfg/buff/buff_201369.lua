@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2025狮UR活动 辉翼狮支援 持续时间",
 	time = 20,

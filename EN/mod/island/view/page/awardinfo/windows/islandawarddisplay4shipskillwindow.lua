@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandAwardDisplay4ShipSkillWindow", import(".IslandAwardDisplayWindow"))
+local var_0_0 = class("IslandAwardDisplay4ShipSkillWindow", import(".IslandAwardDisplayWindow"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandAwardDisplayForShipSkillUI"

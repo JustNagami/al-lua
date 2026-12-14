@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201636,
 	name = "2025信标BOSS 约克城meta 瞬移回初始点",
 	cd = 0,

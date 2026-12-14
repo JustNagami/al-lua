@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSignInGuildListPage", import("..pages.IslandFriendList4GuildPage"))
+local var_0_0 = class("IslandSignInGuildListPage", import("..pages.IslandFriendList4GuildPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandSignInFriendListUI"

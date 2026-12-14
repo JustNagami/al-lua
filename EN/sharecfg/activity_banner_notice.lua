@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_banner_notice = rawget(pg, "activity_banner_notice") or setmetatable({
 	__name = "activity_banner_notice"
 }, confNEO)

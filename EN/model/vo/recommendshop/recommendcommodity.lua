@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RecommendCommodity", import("model.vo.BaseVO"))
+local var_0_0 = class("RecommendCommodity", import("model.vo.BaseVO"))
 local var_0_1 = 1
 local var_0_2 = 2
 

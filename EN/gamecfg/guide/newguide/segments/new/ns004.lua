@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"<color=#ff7d36>Formation</color> lets you assemble your shipgirls into fleets.",
 	"Note that <color=#ffde38>shipgirls have hull classifications and can only be slotted into your Main Fleet or your Vanguard Fleet accordingly</color>!",
 	"",

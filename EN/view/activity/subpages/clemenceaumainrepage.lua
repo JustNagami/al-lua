@@ -1,1 +1,1 @@
-﻿return (class("ClemenceauMainRePage", import(".TemplatePage.PreviewTemplatePage")))
+return (class("ClemenceauMainRePage", import(".TemplatePage.PreviewTemplatePage")))

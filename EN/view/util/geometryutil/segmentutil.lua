@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 local var_0_1 = 1e-06
 
 local function var_0_2(arg_1_0)

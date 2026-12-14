@@ -1,4 +1,4 @@
-﻿AppreciatePicConst = {}
+AppreciatePicConst = {}
 
 local var_0_0 = AppreciatePicConst
 

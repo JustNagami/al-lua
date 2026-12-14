@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.enemy_data_statistics_4 = {
 	[50112] = {
 		antisub_growth = 0,

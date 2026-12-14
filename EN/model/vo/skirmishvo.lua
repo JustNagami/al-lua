@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SkirmishVO", import(".BaseVO"))
+local var_0_0 = class("SkirmishVO", import(".BaseVO"))
 
 var_0_0.TypeStoryOrExpedition = 1
 var_0_0.TypeChapter = 2

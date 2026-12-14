@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.world_target_data = rawget(pg, "world_target_data") or setmetatable({
 	__name = "world_target_data"
 }, confNEO)

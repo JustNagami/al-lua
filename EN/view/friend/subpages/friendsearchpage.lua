@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FriendSearchPage", import("...base.BaseSubView"))
+local var_0_0 = class("FriendSearchPage", import("...base.BaseSubView"))
 local var_0_1 = 10
 
 function var_0_0.getUIName(arg_1_0)

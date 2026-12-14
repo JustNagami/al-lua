@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201553,
 	name = "2025风帆三期 T6 BOSS召唤自爆",
 	cd = 0,

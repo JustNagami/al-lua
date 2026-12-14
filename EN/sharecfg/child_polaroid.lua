@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.child_polaroid = rawget(pg, "child_polaroid") or setmetatable({
 	__name = "child_polaroid"
 }, confNEO)

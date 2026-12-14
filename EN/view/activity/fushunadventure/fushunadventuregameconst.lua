@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FushunAdventureGameConst")
+local var_0_0 = class("FushunAdventureGameConst")
 
 var_0_0.BGM_NAME = "main-chunjie2"
 var_0_0.GAME_BGM_NAME = "bgm-cccp3"

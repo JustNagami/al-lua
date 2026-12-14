@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SelectCommanderCatForPlayScene", import(".CommanderCatScene"))
+local var_0_0 = class("SelectCommanderCatForPlayScene", import(".CommanderCatScene"))
 
 function var_0_0.emit(arg_1_0, ...)
 	if unpack({

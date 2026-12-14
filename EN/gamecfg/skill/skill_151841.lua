@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "克劳伦斯·K·布朗森1技能",
 	cd = 0,

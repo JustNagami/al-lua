@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VoteScheduleMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("VoteScheduleMediator", import("view.base.ContextMediator"))
 
 var_0_0.GO_RANK = "VoteScheduleMediator:GO_RANK"
 var_0_0.FETCH_RANK = "VoteScheduleMediator:FETCH_RANK"

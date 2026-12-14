@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026伯利欣根活动 EX 治疗窃取",
 	init_effect = "",

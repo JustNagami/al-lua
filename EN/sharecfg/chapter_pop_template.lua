@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.chapter_pop_template = rawget(pg, "chapter_pop_template") or setmetatable({
 	__name = "chapter_pop_template"
 }, confNEO)

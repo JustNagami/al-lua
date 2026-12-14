@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AgoraDataComparator")
+local var_0_0 = class("AgoraDataComparator")
 
 var_0_0.CHANGE_TYPE_PLACED = 2
 var_0_0.CHANGE_TYPE_FLOOR = 4

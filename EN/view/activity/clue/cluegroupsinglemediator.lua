@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ClueGroupSingleMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("ClueGroupSingleMediator", import("view.base.ContextMediator"))
 
 var_0_0.OPEN_CLUE_JUMP = "ClueGroupSingleMediator.OPEN_CLUE_JUMP"
 

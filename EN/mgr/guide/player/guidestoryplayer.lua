@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuideStoryPlayer", import(".GuidePlayer"))
+local var_0_0 = class("GuideStoryPlayer", import(".GuidePlayer"))
 
 function var_0_0.OnExecution(arg_1_0, arg_1_1, arg_1_2)
 	local var_1_0 = arg_1_1:GetStories()

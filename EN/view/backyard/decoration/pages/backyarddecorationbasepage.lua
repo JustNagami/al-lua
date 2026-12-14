@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardDecorationBasePage", import("....base.BaseSubView"))
+local var_0_0 = class("BackYardDecorationBasePage", import("....base.BaseSubView"))
 
 function var_0_0.OnLoaded(arg_1_0)
 	arg_1_0.scrollRect = arg_1_0._tf:GetComponent("LScrollRect")

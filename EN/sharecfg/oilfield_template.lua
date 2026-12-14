@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.oilfield_template = rawget(pg, "oilfield_template") or setmetatable({
 	__name = "oilfield_template"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SailBoatBg")
+local var_0_0 = class("SailBoatBg")
 local var_0_1 = 1920
 local var_0_2 = 1080
 local var_0_3 = Vector2(1, 0)

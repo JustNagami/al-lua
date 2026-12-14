@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AsideStoryPlayer", import(".StoryPlayer"))
+local var_0_0 = class("AsideStoryPlayer", import(".StoryPlayer"))
 
 function var_0_0.GetLoader(arg_1_0)
 	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()

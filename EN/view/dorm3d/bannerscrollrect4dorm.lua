@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BannerScrollRect4Dorm", import("view.newMain.page.BannerScrollRect"))
+local var_0_0 = class("BannerScrollRect4Dorm", import("view.newMain.page.BannerScrollRect"))
 
 function var_0_0.UpdateDotPosition(arg_1_0, arg_1_1, arg_1_2)
 	return

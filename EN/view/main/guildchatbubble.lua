@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildChatBubble", import(".ChatBubble"))
+local var_0_0 = class("GuildChatBubble", import(".ChatBubble"))
 
 function var_0_0.init(arg_1_0)
 	arg_1_0.nameTF = findTF(arg_1_0.tf, "name_bg/name"):GetComponent("Text")

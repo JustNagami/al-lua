@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LoveLetterGiftLevelDisplayMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("LoveLetterGiftLevelDisplayMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_GO_COLLECTION = "LoveLetterGiftLevelDisplayMediator.ON_GO_COLLECTION"
 

@@ -1,1 +1,1 @@
-﻿return (class("SecretsAbyssPtPage", import("view.activity.CorePage.CorePageNewPtTemplatePage")))
+return (class("SecretsAbyssPtPage", import("view.activity.CorePage.CorePageNewPtTemplatePage")))

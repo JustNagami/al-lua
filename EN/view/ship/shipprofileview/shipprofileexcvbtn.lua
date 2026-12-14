@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipProfileExCvBtn", import(".ShipProfileCvBtn"))
+local var_0_0 = class("ShipProfileExCvBtn", import(".ShipProfileCvBtn"))
 
 function var_0_0.Init(arg_1_0, arg_1_1, arg_1_2, arg_1_3, arg_1_4, arg_1_5)
 	var_0_0.super.Init(arg_1_0, arg_1_1, arg_1_2, arg_1_3, arg_1_4)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 
 DownloadConst = var_0_0
 var_0_0.NotifyDownloadFinish = "DownloadConst.NotifyDownloadFinish"

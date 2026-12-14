@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpineCellView")
+local var_0_0 = class("SpineCellView")
 
 function var_0_0.Ctor(arg_1_0)
 	return

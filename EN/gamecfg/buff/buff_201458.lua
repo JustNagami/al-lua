@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 2,
 	name = "2025优米雅联动 核心等级LV2",
 	init_effect = "",

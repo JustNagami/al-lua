@@ -1,4 +1,4 @@
-﻿return {
+return {
 	Points = {
 		[8] = {
 			x = -68.15918,

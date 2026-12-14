@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TianHouSkinPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("TianHouSkinPage", import("...base.BaseActivityPage"))
 local var_0_1 = {
 	[0] = {
 		color = "ffffff",

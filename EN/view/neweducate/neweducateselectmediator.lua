@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateSelectMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("NewEducateSelectMediator", import("view.base.ContextMediator"))
 
 var_0_0.GO_SCENE = "NewEducateSelectMediator:GO_SCENE"
 var_0_0.GO_SUBLAYER = "NewEducateSelectMediator.GO_SUBLAYER"

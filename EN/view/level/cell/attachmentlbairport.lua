@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AttachmentLBAirport", import("view.level.cell.StaticCellView"))
+local var_0_0 = class("AttachmentLBAirport", import("view.level.cell.StaticCellView"))
 
 var_0_0.StateOutControl = 1
 var_0_0.StateUnderControl = 2

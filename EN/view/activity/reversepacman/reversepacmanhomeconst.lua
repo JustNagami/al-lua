@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	ROLE_TYPE = {
 		CHASER = 1,
 		PLANNER = 3,

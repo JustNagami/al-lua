@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ExpeditionGameMediator", import(".MiniHubMediator"))
+local var_0_0 = class("ExpeditionGameMediator", import(".MiniHubMediator"))
 
 function var_0_0.listNotificationInterests(arg_1_0)
 	local var_1_0 = {

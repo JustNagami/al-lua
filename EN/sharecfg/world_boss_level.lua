@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.world_boss_level = rawget(pg, "world_boss_level") or setmetatable({
 	__name = "world_boss_level"
 }, confNEO)

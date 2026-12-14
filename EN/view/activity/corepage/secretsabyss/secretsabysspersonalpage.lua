@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SecretsAbyssPersonalPage", import("view.activity.BackHills.OtherWorld.TerminalPersonalPage"))
+local var_0_0 = class("SecretsAbyssPersonalPage", import("view.activity.BackHills.OtherWorld.TerminalPersonalPage"))
 local var_0_1 = "otherworld_personal_name"
 
 var_0_0.BIND_EVENT_ACT_ID = 1000112

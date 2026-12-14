@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardDecorationMediator", import("...base.ContextMediator"))
+local var_0_0 = class("BackYardDecorationMediator", import("...base.ContextMediator"))
 
 var_0_0.ADD_FURNITURE = "BackYardDecorationMediator:ADD_FURNITURE"
 var_0_0.REMOVE_PAPER = "BackYardDecorationMediator:REMOVE_PAPER"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderManualMediator", import("..base.ContextMediator"))
+local var_0_0 = class("CommanderManualMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_TASK_GO = "CommanderManualMediator.ON_TASK_GO"
 var_0_0.ON_TASK_SUBMIT = "CommanderManualMediator.ON_TASK_SUBMIT"

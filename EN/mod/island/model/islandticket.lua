@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTicket", import("model.vo.BaseVO"))
+local var_0_0 = class("IslandTicket", import("model.vo.BaseVO"))
 
 var_0_0.TYPES = {
 	ONE_MINUTE = 1,

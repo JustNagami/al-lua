@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DormConst")
+local var_0_0 = class("DormConst")
 
 var_0_0.boneMap = {
 	Head = "Bip001 Head",

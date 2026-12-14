@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ResolveEquipmentLayer", import("..base.BaseUI"))
+local var_0_0 = class("ResolveEquipmentLayer", import("..base.BaseUI"))
 local var_0_1 = "resolve_equipment_option_all"
 local var_0_2 = {
 	SR = "SR",

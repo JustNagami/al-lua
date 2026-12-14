@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LevelInfoSPView", import(".LevelInfoView"))
+local var_0_0 = class("LevelInfoSPView", import(".LevelInfoView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "LevelInfoSPUI"

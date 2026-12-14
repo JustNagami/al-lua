@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandVisitorLog")
+local var_0_0 = class("IslandVisitorLog")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.id = arg_1_1.id or ""

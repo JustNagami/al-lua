@@ -1,4 +1,4 @@
-﻿local var_0_0 = pcall
+local var_0_0 = pcall
 local var_0_1 = pairs
 local var_0_2 = error
 local var_0_3 = rawset

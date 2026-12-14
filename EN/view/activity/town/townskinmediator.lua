@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TownSkinMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("TownSkinMediator", import("view.base.ContextMediator"))
 
 var_0_0.UnlockStoryDone = "TownSkinMediator.UnlockStoryDone"
 

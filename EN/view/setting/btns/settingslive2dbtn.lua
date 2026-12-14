@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsLive2DBtn", import(".SettingsDownloadableBtn"))
+local var_0_0 = class("SettingsLive2DBtn", import(".SettingsDownloadableBtn"))
 
 function var_0_0.GetDownloadGroup(arg_1_0)
 	return "L2D"

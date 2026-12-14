@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2025拉斐尔活动 战车改造域 避免对BOSS生效",
 	time = 3,

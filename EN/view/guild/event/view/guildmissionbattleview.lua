@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildMissionBattleView")
+local var_0_0 = class("GuildMissionBattleView")
 local var_0_1 = Vector3(40, -3, 40)
 local var_0_2 = 10
 local var_0_3 = 1028

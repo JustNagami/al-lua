@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateScratchGame", import("view.base.BaseSubView"))
+local var_0_0 = class("NewEducateScratchGame", import("view.base.BaseSubView"))
 
 var_0_0.HAND_MOVE_TIME = 1
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainActInsBtnMellowAdapt", import(".MainDifferentStyleSpActBtnAdapt"))
+local var_0_0 = class("MainActInsBtnMellowAdapt", import(".MainDifferentStyleSpActBtnAdapt"))
 
 function var_0_0.GetContainer(arg_1_0)
 	return arg_1_0.root:Find("left")

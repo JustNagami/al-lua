@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ProposeUI", import("..base.BaseUI"))
+local var_0_0 = class("ProposeUI", import("..base.BaseUI"))
 local var_0_1 = {
 	1,
 	2,

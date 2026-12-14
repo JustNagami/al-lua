@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EventInfo", import(".BaseVO"))
+local var_0_0 = class("EventInfo", import(".BaseVO"))
 
 var_0_0.StateExpire = -1
 var_0_0.StateNone = 0

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainBaseSpcailActBtn")
+local var_0_0 = class("MainBaseSpcailActBtn")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	pg.DelegateInfo.New(arg_1_0)

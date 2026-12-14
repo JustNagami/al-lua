@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 49902,
 		say = "Long have I waited for this moment, my child."

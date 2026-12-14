@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LoadingPicProxy", import(".NetProxy"))
+local var_0_0 = class("LoadingPicProxy", import(".NetProxy"))
 local var_0_1 = false
 local var_0_2 = "LoadingPicProxy"
 

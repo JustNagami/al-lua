@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SixInvitePage", import(".FifthInvitePage"))
+local var_0_0 = class("SixInvitePage", import(".FifthInvitePage"))
 
 function var_0_0.OnDataSetting(arg_1_0)
 	arg_1_0.ultimate = LaunchBallActivityMgr.GotInvitationFlag(arg_1_0.activity.id) and 1 or 0

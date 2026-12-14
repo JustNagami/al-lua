@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipProfileMediator", import("...base.ContextMediator"))
+local var_0_0 = class("ShipProfileMediator", import("...base.ContextMediator"))
 
 var_0_0.CLICK_ROTATE_BTN = "ShipProfileMediator:CLICK_ROTATE_BTN"
 var_0_0.OPEN_CRYPTOLALIA = "ShipProfileMediator:OPEN_CRYPTOLALIA"

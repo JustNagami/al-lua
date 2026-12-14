@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "Reflux",
 	events = {
 		{

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderHome", import("...BaseVO"))
+local var_0_0 = class("CommanderHome", import("...BaseVO"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.level = arg_1_1.level

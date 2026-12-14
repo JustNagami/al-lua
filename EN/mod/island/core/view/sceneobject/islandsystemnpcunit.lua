@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSystemNpcUnit", import(".IslandNpcUnit"))
+local var_0_0 = class("IslandSystemNpcUnit", import(".IslandNpcUnit"))
 
 function var_0_0.SetupBt(arg_1_0)
 	if not arg_1_0.behaviourTreeOwner then

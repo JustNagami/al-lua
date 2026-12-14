@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "xipeier_meta_sign",
 	name = "2024鲁梅活动 EX 希佩尔支援",
 	time = 0,

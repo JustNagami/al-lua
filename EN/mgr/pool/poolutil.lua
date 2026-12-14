@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PoolUtil")
+local var_0_0 = class("PoolUtil")
 
 PoolUtil = var_0_0
 

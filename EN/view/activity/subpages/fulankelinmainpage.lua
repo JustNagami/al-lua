@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FulankelinMainPage", import("view.base.BaseActivityPage"))
+local var_0_0 = class("FulankelinMainPage", import("view.base.BaseActivityPage"))
 local var_0_1 = 71122
 local var_0_2 = ActivityConst.Valleyhospital_ACT_ID
 local var_0_3 = ActivityConst.Valleyhospital_ACT_ID

@@ -1,4 +1,4 @@
-﻿local var_0_0 = Vector2.zero
+local var_0_0 = Vector2.zero
 local var_0_1 = rawget
 local var_0_2 = setmetatable
 

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.child_site = rawget(pg, "child_site") or setmetatable({
 	__name = "child_site"
 }, confNEO)

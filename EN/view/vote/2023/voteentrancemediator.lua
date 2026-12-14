@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VoteEntranceMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("VoteEntranceMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_VOTE = "VoteEntranceMediator:ON_VOTE"
 var_0_0.ON_FUN_VOTE = "VoteEntranceMediator:ON_FUN_VOTE"

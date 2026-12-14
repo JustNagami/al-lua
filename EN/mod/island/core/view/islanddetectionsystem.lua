@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandDetectionSystem")
+local var_0_0 = class("IslandDetectionSystem")
 local var_0_1 = 6
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)

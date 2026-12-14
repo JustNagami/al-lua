@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_drop_type = rawget(pg, "activity_drop_type") or setmetatable({
 	__name = "activity_drop_type"
 }, confNEO)

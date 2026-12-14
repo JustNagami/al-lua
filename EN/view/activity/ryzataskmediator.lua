@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RyzaTaskMediator", import("..base.ContextMediator"))
+local var_0_0 = class("RyzaTaskMediator", import("..base.ContextMediator"))
 
 var_0_0.SUBMIT_TASK_ALL = "activity submit task all"
 var_0_0.SUBMIT_TASK = "activity submit task "

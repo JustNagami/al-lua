@@ -1,4 +1,4 @@
-﻿local var_0_0 = import("..facade.Facade")
+local var_0_0 = import("..facade.Facade")
 local var_0_1 = class("Notifier")
 
 function var_0_1.Ctor(arg_1_0)

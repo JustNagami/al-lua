@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GameRoomFushun2View", import("..BaseMiniGameView"))
+local var_0_0 = class("GameRoomFushun2View", import("..BaseMiniGameView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "GameRoomFushun2UI"

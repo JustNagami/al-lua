@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MonopolyGame")
+local var_0_0 = class("MonopolyGame")
 local var_0_1 = pg.activity_event_monopoly_map
 local var_0_2 = pg.activity_event_monopoly_event
 local var_0_3 = 501041

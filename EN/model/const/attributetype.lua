@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AttributeType")
+local var_0_0 = class("AttributeType")
 
 var_0_0.Durability = "durability"
 var_0_0.Cannon = "cannon"

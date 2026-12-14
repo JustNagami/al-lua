@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewShopMainMediator", import("...base.ContextMediator"))
+local var_0_0 = class("NewShopMainMediator", import("...base.ContextMediator"))
 
 var_0_0.OPEN_LAYER = "NewShopMainMediator.OPEN_LAYER"
 var_0_0.SWITCH_TO_SHOP = "NewShopMainMediator.SWITCH_TO_SHOP"

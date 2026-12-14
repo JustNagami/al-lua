@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.island_order_publish_random = rawget(pg, "island_order_publish_random") or setmetatable({
 	__name = "island_order_publish_random"
 }, confNEO)

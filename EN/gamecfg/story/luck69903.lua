@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "LUCK69903",
 	mode = 2,
 	fadein = 1.5,

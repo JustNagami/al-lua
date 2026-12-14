@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WindFogCorridorMedalAlbumView", import(".MedalAlbumTemplateView"))
+local var_0_0 = class("WindFogCorridorMedalAlbumView", import(".MedalAlbumTemplateView"))
 
 var_0_0.GROUP_ID = 51611
 var_0_0.MEDAL_COUNT = 8

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterProxy", import(".NetProxy"))
+local var_0_0 = class("ChapterProxy", import(".NetProxy"))
 
 var_0_0.CHAPTER_UPDATED = "ChapterProxy:CHAPTER_UPDATED"
 var_0_0.CHAPTER_TIMESUP = "ChapterProxy:CHAPTER_TIMESUP"

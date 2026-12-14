@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FeastScene", import("view.base.BaseUI"))
+local var_0_0 = class("FeastScene", import("view.base.BaseUI"))
 
 var_0_0.PAGE_INVITATION = 1
 var_0_0.ON_TASK_UPDATE = "FeastScene:ON_TASK_UPDATE"

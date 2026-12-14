@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DreamlandScene", import("view.base.BaseUI"))
+local var_0_0 = class("DreamlandScene", import("view.base.BaseUI"))
 
 var_0_0.EVENT_SWITCH_TIME = "DreamlandScene:EVENT_SWITCH_TIME"
 var_0_0.ON_DATA_UPDATE = "DreamlandScene:ON_DATA_UPDATE"

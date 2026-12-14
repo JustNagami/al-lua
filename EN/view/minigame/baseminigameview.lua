@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BaseMiniGameView", import("..base.BaseUI"))
+local var_0_0 = class("BaseMiniGameView", import("..base.BaseUI"))
 
 function var_0_0.SetExtraData(arg_1_0, arg_1_1)
 	arg_1_0.mg_extraData = arg_1_1

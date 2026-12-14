@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.lover_letter_content = rawget(pg, "lover_letter_content") or setmetatable({
 	__name = "lover_letter_content"
 }, confNEO)

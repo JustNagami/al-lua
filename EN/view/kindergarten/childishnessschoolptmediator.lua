@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChildishnessSchoolPtMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("ChildishnessSchoolPtMediator", import("view.base.ContextMediator"))
 
 var_0_0.EVENT_PT_OPERATION = "event pt op"
 

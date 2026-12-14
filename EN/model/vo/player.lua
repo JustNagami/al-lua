@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Player", import(".PlayerAttire"))
+local var_0_0 = class("Player", import(".PlayerAttire"))
 local var_0_1 = pg.player_resource
 local var_0_2 = var_0_1.get_id_list_by_name
 local var_0_3

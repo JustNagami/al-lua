@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 10,
 	name = "2026尼尔联动 T3斩击（调换立绘触发时机）",
 	init_effect = "",

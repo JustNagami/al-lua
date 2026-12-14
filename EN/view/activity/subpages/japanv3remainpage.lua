@@ -1,1 +1,1 @@
-﻿return (class("JapanV3REMainPage", import(".TemplatePage.PreviewTemplatePage")))
+return (class("JapanV3REMainPage", import(".TemplatePage.PreviewTemplatePage")))

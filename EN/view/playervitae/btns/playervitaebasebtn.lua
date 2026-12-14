@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerVitaeBaseBtn")
+local var_0_0 = class("PlayerVitaeBaseBtn")
 
 var_0_0.HRZ_TYPE = 1
 var_0_0.VEC_TYPE = 2

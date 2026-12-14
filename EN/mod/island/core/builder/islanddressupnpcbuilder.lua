@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandDressupNpcBuilder", import(".IslandNpcBuilder"))
+local var_0_0 = class("IslandDressupNpcBuilder", import(".IslandNpcBuilder"))
 
 function var_0_0.GetModule(arg_1_0, arg_1_1, arg_1_2)
 	return IslandDressupNpcUnit.New(arg_1_1, arg_1_2)

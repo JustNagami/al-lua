@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMediator", import("..base.ContextMediator"))
+local var_0_0 = class("WorldMediator", import("..base.ContextMediator"))
 
 var_0_0.OnMapOp = "WorldMediator.OnMapOp"
 var_0_0.OnMapReq = "WorldMediator.OnMapReq"

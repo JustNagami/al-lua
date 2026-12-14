@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Hei5Activity", import("model.vo.Activity"))
+local var_0_0 = class("Hei5Activity", import("model.vo.Activity"))
 
 function var_0_0.GetHei5Info(arg_1_0)
 	local var_1_0 = pg.black_friday_battlepass_event_pt[arg_1_0.id]

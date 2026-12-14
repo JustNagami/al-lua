@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SecondSummaryPage4", import(".SummaryAnimationPage"))
+local var_0_0 = class("SecondSummaryPage4", import(".SummaryAnimationPage"))
 
 var_0_0.PerPageCount = 6
 var_0_0.PageTypeFurniture = 1

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MetaRepairEffect", import("..BaseVO"))
+local var_0_0 = class("MetaRepairEffect", import("..BaseVO"))
 
 function var_0_0.bindConfigTable(arg_1_0)
 	return pg.ship_meta_repair_effect

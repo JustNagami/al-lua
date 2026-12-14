@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.vote_champion = rawget(pg, "vote_champion") or setmetatable({
 	__name = "vote_champion"
 }, confNEO)

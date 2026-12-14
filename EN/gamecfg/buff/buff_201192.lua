@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024鲁梅活动 敌人免疫点燃",
 	time = 0,

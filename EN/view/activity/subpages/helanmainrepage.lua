@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HeLanMainRePage", import("...base.BaseActivityPage"))
+local var_0_0 = class("HeLanMainRePage", import("...base.BaseActivityPage"))
 local var_0_1 = 71132
 local var_0_2 = 5901
 local var_0_3 = 5901

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.puzzle_relics_template = rawget(pg, "puzzle_relics_template") or setmetatable({
 	__name = "puzzle_relics_template"
 }, confNEO)

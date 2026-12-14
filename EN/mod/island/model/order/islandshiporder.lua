@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandShipOrder")
+local var_0_0 = class("IslandShipOrder")
 
 var_0_0.OP_TYPE_UNLOCK = 1
 var_0_0.OP_TYPE_GET_AWARD = 2

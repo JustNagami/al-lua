@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"Right! Your next mission is to support an Eagle Union task force with an exercise! Start by tapping <color=#ff7d36>Battle</color>!",
 	"The boss of the enemy fleet, Hornet, should be lying in hiding somewhere! Defeat her to secure this area!",
 	"You'll need to defeat the enemy fleets that will try to stop you. Let's use them to test your abilities!",

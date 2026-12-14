@@ -1,4 +1,4 @@
-﻿return {
+return {
 	desc_get = "",
 	name = "迷雾强化Ibuff",
 	init_effect = "",

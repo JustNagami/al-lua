@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.gameset = rawget(pg, "gameset") or setmetatable({
 	__name = "gameset"
 }, confNEO)

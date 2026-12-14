@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CryptolaliaDownloadMgr")
+local var_0_0 = class("CryptolaliaDownloadMgr")
 
 var_0_0.PROGRESS_FINISH = -99
 var_0_0.PROGRESS_ERROR = -100

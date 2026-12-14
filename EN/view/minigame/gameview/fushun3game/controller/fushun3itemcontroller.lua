@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Fushun3ItemController")
+local var_0_0 = class("Fushun3ItemController")
 local var_0_1 = 3
 local var_0_2 = 100
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OtherWorldTaskPage")
+local var_0_0 = class("OtherWorldTaskPage")
 local var_0_1 = 3
 local var_0_2 = 1
 local var_0_3 = "other_world_task_type_daily"

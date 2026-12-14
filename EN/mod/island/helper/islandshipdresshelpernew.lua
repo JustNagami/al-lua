@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandShipDressHelperNew")
+local var_0_0 = class("IslandShipDressHelperNew")
 
 var_0_0.DressType = {
 	Flotage = 2,

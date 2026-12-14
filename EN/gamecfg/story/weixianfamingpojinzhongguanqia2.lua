@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "WEIXIANFAMINGPOJINZHONGGUANQIA2",
 	mode = 2,
 	fadeOut = 1.5,

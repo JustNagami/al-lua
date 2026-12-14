@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 
 function var_0_0.ForamtNumberK(arg_1_0)
 	arg_1_0 = tonumber(arg_1_0) or 0

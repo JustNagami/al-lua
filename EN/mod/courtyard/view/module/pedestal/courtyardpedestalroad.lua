@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardPedestalRoad", import(".CourtYardPedestalStructure"))
+local var_0_0 = class("CourtYardPedestalRoad", import(".CourtYardPedestalStructure"))
 local var_0_1 = {
 	-920,
 	-1080,

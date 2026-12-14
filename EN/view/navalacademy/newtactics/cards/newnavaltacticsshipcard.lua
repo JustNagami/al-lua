@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewNavalTacticsShipCard", import(".NewNavalTacticsBaseCard"))
+local var_0_0 = class("NewNavalTacticsShipCard", import(".NewNavalTacticsBaseCard"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.skillNameTxt = findTF(arg_1_0._tf, "skill/name_Text"):GetComponent(typeof(Text))

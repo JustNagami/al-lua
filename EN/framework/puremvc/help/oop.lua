@@ -1,4 +1,4 @@
-﻿function string.split(arg_1_0, arg_1_1)
+function string.split(arg_1_0, arg_1_1)
 	arg_1_0 = tostring(arg_1_0)
 	arg_1_1 = tostring(arg_1_1)
 

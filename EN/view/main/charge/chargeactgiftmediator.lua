@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChargeActGiftMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("ChargeActGiftMediator", import("view.base.ContextMediator"))
 
 var_0_0.DO_PAY = "ChargeActGiftMediator.DO_PAY"
 var_0_0.GO_SHOP = "ChargeActGiftMediator.GO_SHOP"

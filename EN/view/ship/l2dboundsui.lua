@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("L2dBoundsUI")
+local var_0_0 = class("L2dBoundsUI")
 local var_0_1 = "l2dui"
 
 function var_0_0.Ctor(arg_1_0)

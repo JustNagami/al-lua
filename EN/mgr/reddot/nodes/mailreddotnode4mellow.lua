@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MailRedDotNode4Mellow", import(".RedDotNode"))
+local var_0_0 = class("MailRedDotNode4Mellow", import(".RedDotNode"))
 local var_0_1 = 99
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = rawget
+local var_0_0 = rawget
 local var_0_1 = setmetatable
 local var_0_2 = type
 local var_0_3 = Vector3

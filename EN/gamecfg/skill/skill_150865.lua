@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "抚顺改-四鞍山彩蛋效果",
 	cd = 0,

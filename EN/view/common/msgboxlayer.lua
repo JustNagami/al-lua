@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MsgboxLayer", import("view.base.BaseUI"))
+local var_0_0 = class("MsgboxLayer", import("view.base.BaseUI"))
 local var_0_1 = require("Mgr.const.MsgboxBtnNameMap")
 
 var_0_0.BUTTON_BLUE = 1

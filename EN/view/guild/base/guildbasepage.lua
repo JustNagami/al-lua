@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildBasePage", import("...base.BaseSubView"))
+local var_0_0 = class("GuildBasePage", import("...base.BaseSubView"))
 
 function var_0_0.getUIName(arg_1_0)
 	local var_1_0, var_1_1 = arg_1_0:getTargetUI()

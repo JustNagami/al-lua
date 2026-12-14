@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainActDataExpirationReminderSequence")
+local var_0_0 = class("MainActDataExpirationReminderSequence")
 
 function var_0_0.Execute(arg_1_0, arg_1_1)
 	seriesAsync({

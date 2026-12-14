@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "W1017",
 	mode = 2,
 	skipTip = false,

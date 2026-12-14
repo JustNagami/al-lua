@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LoveLetterShipCard")
+local var_0_0 = class("LoveLetterShipCard")
 local var_0_1 = pg.ship_data_group
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)

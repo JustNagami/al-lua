@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuideShowSignStep", import(".GuideStep"))
+local var_0_0 = class("GuideShowSignStep", import(".GuideStep"))
 
 var_0_0.SIGN_TYPE_2 = 2
 var_0_0.SIGN_TYPE_3 = 3

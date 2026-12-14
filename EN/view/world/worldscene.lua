@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldScene", import("..base.BaseUI"))
+local var_0_0 = class("WorldScene", import("..base.BaseUI"))
 
 var_0_0.SceneOp = "WorldScene.SceneOp"
 var_0_0.Listeners = {

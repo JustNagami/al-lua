@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CarWashCarSystem", import("view.dorm3d.Game.CarWash.CarWashBaseSystem"))
+local var_0_0 = class("CarWashCarSystem", import("view.dorm3d.Game.CarWash.CarWashBaseSystem"))
 
 var_0_0.UPDATE_PHASE2_TIP = "CarWashCarSystem.UPDATE_PHASE2_TIP"
 var_0_0.PLAY_PHASE2_REACTION = "CarWashCarSystem.PLAY_PHASE2_REACTION"

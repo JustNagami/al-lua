@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityTaskActivity", import("model.vo.ActivityVOs.ITaskActivity"))
+local var_0_0 = class("ActivityTaskActivity", import("model.vo.ActivityVOs.ITaskActivity"))
 
 function var_0_0.GetFinishedTaskIds(arg_1_0)
 	return arg_1_0:getData1List()

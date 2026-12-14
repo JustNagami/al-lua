@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "埃吉尔lily斩击",
 	cd = 0,

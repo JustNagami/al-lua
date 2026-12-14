@@ -1,4 +1,4 @@
-﻿local var_0_0 = require
+local var_0_0 = require
 local var_0_1 = setmetatable
 local var_0_2 = var_0_0("Framework.notify.double-queue")
 local var_0_3 = {}

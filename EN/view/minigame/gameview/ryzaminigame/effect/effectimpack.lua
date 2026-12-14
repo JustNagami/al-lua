@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EffectImpack", import("view.miniGame.gameView.RyzaMiniGame.effect.TargetEffect"))
+local var_0_0 = class("EffectImpack", import("view.miniGame.gameView.RyzaMiniGame.effect.TargetEffect"))
 
 function var_0_0.InitUI(arg_1_0, arg_1_1)
 	arg_1_0._tf:Find("Lockon"):GetComponent(typeof(DftAniEvent)):SetEndEvent(function()

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TechnologyCatchup", import(".BaseVO"))
+local var_0_0 = class("TechnologyCatchup", import(".BaseVO"))
 
 var_0_0.STATE_UNSELECT = 1
 var_0_0.STATE_CATCHUPING = 2

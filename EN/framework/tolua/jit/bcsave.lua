@@ -1,4 +1,4 @@
-﻿local var_0_0 = require("jit")
+local var_0_0 = require("jit")
 
 assert(var_0_0.version_num == 20100, "LuaJIT core/library version mismatch")
 

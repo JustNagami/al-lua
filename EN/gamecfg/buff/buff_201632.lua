@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025信标BOSS 约克城meta 领域展开",
 	init_effect = "",

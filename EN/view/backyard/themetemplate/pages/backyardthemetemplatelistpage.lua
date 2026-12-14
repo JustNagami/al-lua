@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardThemeTemplateListPage", import("...Shop.pages.BackYardThemePage"))
+local var_0_0 = class("BackYardThemeTemplateListPage", import("...Shop.pages.BackYardThemePage"))
 
 var_0_0.nextClickRefreshTime = 0
 

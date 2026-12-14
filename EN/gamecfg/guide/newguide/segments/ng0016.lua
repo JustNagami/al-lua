@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"Tap here for details on the Harbor Defense mechanic!"
 }
 

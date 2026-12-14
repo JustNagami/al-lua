@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AttireScene", import("..base.BaseUI"))
+local var_0_0 = class("AttireScene", import("..base.BaseUI"))
 
 var_0_0.PAGE_ICONFRAME = 1
 var_0_0.PAGE_CHATFRAME = 2

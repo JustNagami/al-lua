@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AiriJPTracker")
+local var_0_0 = class("AiriJPTracker")
 
 function var_0_0.Ctor(arg_1_0)
 	arg_1_0.mapping = {

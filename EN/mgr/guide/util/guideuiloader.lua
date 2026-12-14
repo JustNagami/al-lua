@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuideUILoader")
+local var_0_0 = class("GuideUILoader")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.root = arg_1_1

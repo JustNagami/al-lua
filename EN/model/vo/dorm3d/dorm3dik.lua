@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dIK", import("model.vo.BaseVO"))
+local var_0_0 = class("Dorm3dIK", import("model.vo.BaseVO"))
 
 var_0_0.TRIGGER = {
 	TOUCH_BODY = 2

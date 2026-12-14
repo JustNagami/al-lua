@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RefluxSummaryView", import("..base.BaseSubView"))
+local var_0_0 = class("RefluxSummaryView", import("..base.BaseSubView"))
 
 var_0_0.TYPE = {
 	RE_MAP = 2,

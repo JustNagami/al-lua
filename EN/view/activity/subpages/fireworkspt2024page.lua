@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FireworksPt2024Page", import(".FireworksPtPage"))
+local var_0_0 = class("FireworksPt2024Page", import(".FireworksPtPage"))
 
 var_0_0.ANIM_SHOW = {
 	{

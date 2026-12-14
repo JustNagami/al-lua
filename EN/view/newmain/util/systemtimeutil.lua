@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SystemTimeUtil")
+local var_0_0 = class("SystemTimeUtil")
 
 function var_0_0.Ctor(arg_1_0)
 	return

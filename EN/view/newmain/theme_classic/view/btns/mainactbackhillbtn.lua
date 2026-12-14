@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainActBackHillBtn", import(".MainBaseActivityBtn"))
+local var_0_0 = class("MainActBackHillBtn", import(".MainBaseActivityBtn"))
 
 function var_0_0.GetEventName(arg_1_0)
 	return "event_minigame"

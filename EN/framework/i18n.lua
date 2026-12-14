@@ -1,4 +1,4 @@
-﻿local var_0_0 = "zh-cn"
+local var_0_0 = "zh-cn"
 local var_0_1 = require("Framework/lang/" .. var_0_0)
 
 function l10n(arg_1_0)

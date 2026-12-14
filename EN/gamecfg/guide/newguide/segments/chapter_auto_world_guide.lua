@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "CHAPTER_AUTO_WORLD_GUIDE",
 	events = {
 		{

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dDanceResultSubView", import("..Dorm3dGameBaseSubView"))
+local var_0_0 = class("Dorm3dDanceResultSubView", import("..Dorm3dGameBaseSubView"))
 local var_0_1 = "S"
 local var_0_2 = "A"
 local var_0_3 = "B"

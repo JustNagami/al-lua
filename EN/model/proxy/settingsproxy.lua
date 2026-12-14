@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsProxy", pm.Proxy)
+local var_0_0 = class("SettingsProxy", pm.Proxy)
 
 function var_0_0.onRegister(arg_1_0)
 	arg_1_0._screenRatio = PlayerPrefs.GetFloat("SetScreenRatio", ADAPT_TARGET)

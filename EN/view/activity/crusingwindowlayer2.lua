@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CrusingWindowLayer2", import("view.activity.CrusingWindowLayer"))
+local var_0_0 = class("CrusingWindowLayer2", import("view.activity.CrusingWindowLayer"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "CrusingWindowUI2"

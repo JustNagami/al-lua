@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainRequestVoteInfoSequence")
+local var_0_0 = class("MainRequestVoteInfoSequence")
 
 function var_0_0.Execute(arg_1_0, arg_1_1)
 	if not arg_1_0:ExistVoteAct() then

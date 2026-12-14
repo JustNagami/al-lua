@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardVariedInteraction", import(".CourtYardInteraction"))
+local var_0_0 = class("CourtYardVariedInteraction", import(".CourtYardInteraction"))
 
 function var_0_0.InitData(arg_1_0)
 	var_0_0.super.InitData(arg_1_0)

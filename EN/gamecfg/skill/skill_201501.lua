@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025信标BOSS 夕立meta 锁定最高百分比血量敌人",
 	cd = 0,

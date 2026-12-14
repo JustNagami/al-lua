@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AprilFoolSuperBurinSubView", import(".AprilFoolBulinSubView"))
+local var_0_0 = class("AprilFoolSuperBurinSubView", import(".AprilFoolBulinSubView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "AprilFoolSuperBurinSubView"

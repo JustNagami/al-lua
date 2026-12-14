@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSlotHudView", import(".IslandBaseOpView"))
+local var_0_0 = class("IslandSlotHudView", import(".IslandBaseOpView"))
 local var_0_1 = 4
 
 function var_0_0.GetUIName(arg_1_0)

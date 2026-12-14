@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandActionAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandActionAgency", import(".IslandBaseAgency"))
 
 function var_0_0.OnInit(arg_1_0, arg_1_1)
 	arg_1_0.actionList = {}

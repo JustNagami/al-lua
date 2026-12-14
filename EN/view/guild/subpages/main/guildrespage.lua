@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildResPage", import("....base.BaseSubView"))
+local var_0_0 = class("GuildResPage", import("....base.BaseSubView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "GuildResPanel"

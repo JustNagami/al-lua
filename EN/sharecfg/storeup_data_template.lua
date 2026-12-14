@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.storeup_data_template = rawget(pg, "storeup_data_template") or setmetatable({
 	__name = "storeup_data_template"
 }, confNEO)

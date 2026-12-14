@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainSkinDiscountItemTipSequence", import(".MainOverDueSkinDiscountItemSequence"))
+local var_0_0 = class("MainSkinDiscountItemTipSequence", import(".MainOverDueSkinDiscountItemSequence"))
 
 function var_0_0.Execute(arg_1_0, arg_1_1)
 	if not arg_1_0:ShouldTip() then

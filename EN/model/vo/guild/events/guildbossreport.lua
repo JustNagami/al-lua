@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildBossReport", import(".GuildReport"))
+local var_0_0 = class("GuildBossReport", import(".GuildReport"))
 
 function var_0_0.bindConfigTable(arg_1_0)
 	return pg.guild_boss_event

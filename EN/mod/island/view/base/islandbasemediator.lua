@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandBaseMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("IslandBaseMediator", import("view.base.ContextMediator"))
 
 var_0_0.SET_UP = "IslandBaseScene:SET_UP"
 var_0_0.SWITCH_MAP = "IslandBaseMediator:SWITCH_MAP"

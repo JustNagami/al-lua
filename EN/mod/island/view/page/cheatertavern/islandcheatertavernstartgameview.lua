@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCheaterTavernStartGameView", import(".IslandCheaterTavernBaseView"))
+local var_0_0 = class("IslandCheaterTavernStartGameView", import(".IslandCheaterTavernBaseView"))
 
 function var_0_0.Show(arg_1_0)
 	arg_1_0.startCardList = pg.gameset.bar_card.description

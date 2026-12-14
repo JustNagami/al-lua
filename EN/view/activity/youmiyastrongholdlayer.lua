@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("YoumiyaStrongholdLayer", import("view.base.BaseUI"))
+local var_0_0 = class("YoumiyaStrongholdLayer", import("view.base.BaseUI"))
 local var_0_1 = pg.activity_ryza_furniture
 local var_0_2 = pg.furniture_data_template
 

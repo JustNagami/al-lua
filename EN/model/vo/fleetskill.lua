@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FleetSkill", import(".BaseVO"))
+local var_0_0 = class("FleetSkill", import(".BaseVO"))
 
 var_0_0.SystemCommanderNeko = 1
 var_0_0.TypeMoveSpeed = "move_speed"

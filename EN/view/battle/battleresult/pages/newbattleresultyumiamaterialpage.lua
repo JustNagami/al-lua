@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewBattleResultYumiaMaterialPage", import("view.base.BaseSubView"))
+local var_0_0 = class("NewBattleResultYumiaMaterialPage", import("view.base.BaseSubView"))
 
 var_0_0.YUMIA_MATERIAL_DROP_TYPE_LIST = {
 	DROP_TYPE_RYZA_DROP

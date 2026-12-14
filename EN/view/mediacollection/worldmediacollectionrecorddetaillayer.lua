@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMediaCollectionRecordDetailLayer", import(".WorldMediaCollectionSubLayer"))
+local var_0_0 = class("WorldMediaCollectionRecordDetailLayer", import(".WorldMediaCollectionSubLayer"))
 
 var_0_0.TypeStory = 1
 var_0_0.TypeBattle = 2

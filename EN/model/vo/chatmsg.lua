@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChatMsg", import(".BaseVO"))
+local var_0_0 = class("ChatMsg", import(".BaseVO"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	assert(arg_1_1, "type should be clarified.")

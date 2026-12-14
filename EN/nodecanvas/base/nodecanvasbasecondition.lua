@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NodeCanvasBaseCondition", import(".NodeCanvasBaseObject"))
+local var_0_0 = class("NodeCanvasBaseCondition", import(".NodeCanvasBaseObject"))
 
 function var_0_0.Enable(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0:Init(arg_1_1, arg_1_2)

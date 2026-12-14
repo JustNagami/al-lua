@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardReversePacmanController", import(".CourtYardController"))
+local var_0_0 = class("CourtYardReversePacmanController", import(".CourtYardController"))
 
 function var_0_0.SetUp(arg_1_0)
 	var_0_0.super.SetUp(arg_1_0)

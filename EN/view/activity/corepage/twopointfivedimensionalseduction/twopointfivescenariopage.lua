@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TwoPointFiveScenarioPage", import("view.activity.CorePage.CoreScenarioTemplatePage"))
+local var_0_0 = class("TwoPointFiveScenarioPage", import("view.activity.CorePage.CoreScenarioTemplatePage"))
 
 var_0_0.LINE_COLOR = {
 	"97D2E1",

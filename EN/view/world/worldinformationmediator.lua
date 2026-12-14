@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldInformationMediator", import("..base.ContextMediator"))
+local var_0_0 = class("WorldInformationMediator", import("..base.ContextMediator"))
 
 var_0_0.OnTriggerTask = "WorldInformationMediator.OnTriggerTask"
 var_0_0.OnSubmitTask = "WorldInformationMediator.OnSubmitTask"

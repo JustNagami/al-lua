@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SortGameView", import("..BaseMiniGameView"))
+local var_0_0 = class("SortGameView", import("..BaseMiniGameView"))
 local var_0_1 = 84
 
 var_0_0.WANTED_ITEM_REFRESH = "SortGameView:wanted item refresh"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterFleet", import(".LevelCellData"))
+local var_0_0 = class("ChapterFleet", import(".LevelCellData"))
 
 var_0_0.DUTY_CLEANPATH = 1
 var_0_0.DUTY_KILLBOSS = 2

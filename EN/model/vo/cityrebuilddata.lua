@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CityRebuildData", import("..vo.BaseVO"))
+local var_0_0 = class("CityRebuildData", import("..vo.BaseVO"))
 local var_0_1 = pg.activity_ninja_city
 local var_0_2 = pg.activity_ninja_building
 local var_0_3 = pg.activity_ninja_buff

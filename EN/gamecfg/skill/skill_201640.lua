@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201640,
 	name = "2025信标BOSS 约克城meta 层数叠伤",
 	cd = 0,

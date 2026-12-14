@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "特殊攻击",
 	time = 1,

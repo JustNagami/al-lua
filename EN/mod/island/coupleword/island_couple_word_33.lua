@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 49905,
 		say = "Commander, there's apparently going to be a big banquet tonight. Heard there'll even be drinks worthy of my palate."

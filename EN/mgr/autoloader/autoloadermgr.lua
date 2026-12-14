@@ -1,4 +1,4 @@
-﻿local var_0_0 = singletonClass("AutoLoaderMgr")
+local var_0_0 = singletonClass("AutoLoaderMgr")
 
 pg = pg or {}
 pg.AutoLoaderMgr = var_0_0

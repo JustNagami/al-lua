@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldCruiseMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("WorldCruiseMediator", import("view.base.ContextMediator"))
 
 var_0_0.EVENT_GET_AWARD = "WorldCruiseMediator.EVENT_GET_AWARD"
 var_0_0.EVENT_GET_AWARD_PAY = "WorldCruiseMediator.EVENT_GET_AWARD_PAY"

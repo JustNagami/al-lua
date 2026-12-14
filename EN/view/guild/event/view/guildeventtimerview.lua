@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildEventTimerView")
+local var_0_0 = class("GuildEventTimerView")
 
 function var_0_0.Flush(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0.text = arg_1_1

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0.8,
 	name = "部分EX小怪初始屏幕外短暂无敌且不发弹",
 	init_effect = "",

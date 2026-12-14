@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldAchievement", import("...BaseEntity"))
+local var_0_0 = class("WorldAchievement", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	triggers = "table",

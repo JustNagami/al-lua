@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BannerScrollRect4Mellow", import(".BannerScrollRect"))
+local var_0_0 = class("BannerScrollRect4Mellow", import(".BannerScrollRect"))
 
 function var_0_0.UpdateDotPosition(arg_1_0, arg_1_1, arg_1_2)
 	return

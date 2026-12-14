@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandAnimationAttachmentHelper")
+local var_0_0 = class("IslandAnimationAttachmentHelper")
 
 function var_0_0.ResolveId(arg_1_0, arg_1_1)
 	local var_1_0 = pg.island_animation_attachments[arg_1_1]

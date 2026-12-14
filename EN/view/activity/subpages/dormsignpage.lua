@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DormSignPage", import("view.base.BaseActivityPage"))
+local var_0_0 = class("DormSignPage", import("view.base.BaseActivityPage"))
 
 function var_0_0.getResource(arg_1_0)
 	return {

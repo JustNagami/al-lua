@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildReport", import("...BaseVO"))
+local var_0_0 = class("GuildReport", import("...BaseVO"))
 
 var_0_0.SCORE_TYPE_S = 1
 var_0_0.SCORE_TYPE_A = 2

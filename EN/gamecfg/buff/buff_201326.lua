@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025医院活动 妖艳的樱花树",
 	init_effect = "",

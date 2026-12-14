@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSharedMapDescPage", import("Mod.Island.View.page.map.IslandBaseMapDescPage"))
+local var_0_0 = class("IslandSharedMapDescPage", import("Mod.Island.View.page.map.IslandBaseMapDescPage"))
 
 function var_0_0.OnShow(arg_1_0, arg_1_1)
 	var_0_0.super.OnShow(arg_1_0, arg_1_1)

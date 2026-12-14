@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dShopUI", import("view.base.BaseUI"))
+local var_0_0 = class("Dorm3dShopUI", import("view.base.BaseUI"))
 local var_0_1 = pg.dorm3d_set
 local var_0_2 = pg.dorm3d_shop_template
 local var_0_3 = setmetatable({}, {

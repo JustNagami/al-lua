@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TechnologyMediator", import("..base.ContextMediator"))
+local var_0_0 = class("TechnologyMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_START = "TechnologyMediator:ON_START"
 var_0_0.ON_FINISHED = "TechnologyMediator:ON_FINISHED"

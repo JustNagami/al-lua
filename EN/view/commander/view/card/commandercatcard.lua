@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderCatCard")
+local var_0_0 = class("CommanderCatCard")
 
 var_0_0.MARK_TYPE_CIRCLE = 1
 var_0_0.MARK_TYPE_TICK = 2

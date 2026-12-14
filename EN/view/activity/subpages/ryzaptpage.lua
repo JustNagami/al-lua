@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RyzaPtPage", import(".TemplatePage.PtTemplatePage"))
+local var_0_0 = class("RyzaPtPage", import(".TemplatePage.PtTemplatePage"))
 local var_0_1 = 9
 
 function var_0_0.OnInit(arg_1_0)

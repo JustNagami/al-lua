@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TowerClimbingController")
+local var_0_0 = class("TowerClimbingController")
 
 function var_0_0.Ctor(arg_1_0)
 	arg_1_0.view = TowerClimbingView.New(arg_1_0)

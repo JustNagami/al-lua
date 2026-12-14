@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GameRoomShootingView", import("..BaseMiniGameView"))
+local var_0_0 = class("GameRoomShootingView", import("..BaseMiniGameView"))
 
 var_0_0.animTime = 0.3333333333333333
 var_0_0.moveModulus = 120

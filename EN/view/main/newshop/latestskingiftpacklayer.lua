@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LatestSkinGiftPackLayer", import(".LatestSkinShopLayer"))
+local var_0_0 = class("LatestSkinGiftPackLayer", import(".LatestSkinShopLayer"))
 
 function var_0_0.Overlay(arg_1_0)
 	pg.UIMgr.GetInstance():OverlayPanel(arg_1_0.adapt, {

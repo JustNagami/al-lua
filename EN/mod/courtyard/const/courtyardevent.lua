@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardEvent")
+local var_0_0 = class("CourtYardEvent")
 
 var_0_0.INITED = "CourtYardEvent:INITED"
 var_0_0.CREATE_ITEM = "CourtYardEvent:CREATE_ITEM"

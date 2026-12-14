@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Trophy", import(".BaseVO"))
+local var_0_0 = class("Trophy", import(".BaseVO"))
 
 var_0_0.INTAMACT_TYPE = 1043
 var_0_0.COMPLEX_TROPHY_TYPE = 160

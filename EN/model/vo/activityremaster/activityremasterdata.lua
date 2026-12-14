@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityRemasterData", import("..BaseVO"))
+local var_0_0 = class("ActivityRemasterData", import("..BaseVO"))
 
 var_0_0.MAINTAIN = 1
 

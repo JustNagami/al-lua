@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ForestVacationSkinPage", import(".TemplatePage.SkinTemplatePage"))
+local var_0_0 = class("ForestVacationSkinPage", import(".TemplatePage.SkinTemplatePage"))
 
 function var_0_0.OnUpdateFlush(arg_1_0)
 	arg_1_0.nday = arg_1_0.activity.data3

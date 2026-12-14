@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LimitChallengePreCombatMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("LimitChallengePreCombatMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_UPDATE_CUSTOM_FLEET = "LimitChallengePreCombatMediator:ON_UPDATE_CUSTOM_FLEET"
 var_0_0.ON_START = "LimitChallengePreCombatMediator:ON_START"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ValleyMessageAlbumView", import(".MedalAlbumTemplateView"))
+local var_0_0 = class("ValleyMessageAlbumView", import(".MedalAlbumTemplateView"))
 
 var_0_0.GROUP_ID = 5875
 var_0_0.ICON_SCALE = 1.2

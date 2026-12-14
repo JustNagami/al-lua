@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandChatConst")
+local var_0_0 = class("IslandChatConst")
 
 var_0_0.CHANNEL_ISLAND = 1
 var_0_0.CHANNEL_WORLD = 2

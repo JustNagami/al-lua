@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerVitaeAddCard", import(".PlayerVitaeBaseCard"))
+local var_0_0 = class("PlayerVitaeAddCard", import(".PlayerVitaeBaseCard"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.line1 = arg_1_0._tf:Find("line1")

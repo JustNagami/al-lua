@@ -1,4 +1,4 @@
-﻿local var_0_0 = require("Framework.toLua.UnityEngine.Vector3")
+local var_0_0 = require("Framework.toLua.UnityEngine.Vector3")
 local var_0_1 = require("Framework.toLua.UnityEngine.Quaternion")
 local var_0_2 = class("IslandDelegationFishUnit", import(".IslandSceneUnit"))
 local var_0_3 = LayerMask.NameToLayer("IgnoreIslandCharacter")

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversaryPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("AnniversaryPage", import("...base.BaseActivityPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.btnShop = arg_1_0:findTF("BtnShop")

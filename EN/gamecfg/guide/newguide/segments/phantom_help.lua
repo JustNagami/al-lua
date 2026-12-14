@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "PHANTOM_HELP",
 	events = {
 		{

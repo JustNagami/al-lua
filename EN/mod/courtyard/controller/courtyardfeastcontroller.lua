@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardFeastController", import(".CourtYardController"))
+local var_0_0 = class("CourtYardFeastController", import(".CourtYardController"))
 
 function var_0_0.ShipBubbleInterActionFinish(arg_1_0, arg_1_1)
 	local var_1_0 = arg_1_0.storey:GetShip(arg_1_1)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandAgoraUpgradeMsgboxWindow", import(".IslandCommonMsgboxEXWindow"))
+local var_0_0 = class("IslandAgoraUpgradeMsgboxWindow", import(".IslandCommonMsgboxEXWindow"))
 
 function var_0_0.OnLoaded(arg_1_0)
 	var_0_0.super.OnLoaded(arg_1_0)

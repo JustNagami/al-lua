@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGameStoreView", import("view.base.BasePanel"))
+local var_0_0 = class("AuctionGameStoreView", import("view.base.BasePanel"))
 
 var_0_0.UPDATE_ITEM_LIST = "AuctionGameStoreView::UPDATE_ITEM_LIST"
 

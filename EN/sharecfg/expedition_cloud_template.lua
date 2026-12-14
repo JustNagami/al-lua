@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.expedition_cloud_template = rawget(pg, "expedition_cloud_template") or setmetatable({
 	__name = "expedition_cloud_template"
 }, confNEO)

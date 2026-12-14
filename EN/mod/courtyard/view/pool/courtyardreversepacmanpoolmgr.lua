@@ -1,1 +1,1 @@
-﻿return (class("CourtYardCourtYardReversePoolMgr", import(".CourtYardPoolMgr")))
+return (class("CourtYardCourtYardReversePoolMgr", import(".CourtYardPoolMgr")))

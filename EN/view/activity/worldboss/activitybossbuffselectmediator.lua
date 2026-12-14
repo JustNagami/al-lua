@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityBossBuffSelectMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("ActivityBossBuffSelectMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_START = "ActivityBossBuffSelectMediator:ON_START"
 var_0_0.SHOW_REWARDS = "ActivityBossBuffSelectMediator:SHOW_REWARDS"

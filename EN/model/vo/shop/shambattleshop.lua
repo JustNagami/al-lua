@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShamBattleShop", import(".MonthlyShop"))
+local var_0_0 = class("ShamBattleShop", import(".MonthlyShop"))
 
 var_0_0.GoodsType = Goods.TYPE_SHAM_BATTLE
 var_0_0.type = ShopArgs.ShopShamBattle

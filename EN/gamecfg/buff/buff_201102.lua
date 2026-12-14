@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024天城航母活动 苍红之炎 支援弹幕 灼烧效果",
 	time = 1,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandGiftAllocator", import(".IslandComparableAllocator"))
+local var_0_0 = class("IslandGiftAllocator", import(".IslandComparableAllocator"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.controller = arg_1_1

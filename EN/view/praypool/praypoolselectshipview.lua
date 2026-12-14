@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PrayPoolSelectShipView", import("..base.BaseSubView"))
+local var_0_0 = class("PrayPoolSelectShipView", import("..base.BaseSubView"))
 
 var_0_0.WIDTH_MIN = 328
 var_0_0.WIDTH_MAX = 438

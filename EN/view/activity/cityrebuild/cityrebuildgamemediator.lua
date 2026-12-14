@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CityRebuildGameMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("CityRebuildGameMediator", import("view.base.ContextMediator"))
 
 var_0_0.INIT_TIME = "CityRebuildGameMediator.INIT_TIME"
 var_0_0.RESULT = "CityRebuildGameMediator.RESULT"

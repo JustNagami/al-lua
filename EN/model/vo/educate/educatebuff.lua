@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateBuff", import("model.vo.BaseVO"))
+local var_0_0 = class("EducateBuff", import("model.vo.BaseVO"))
 
 var_0_0.TYPE_ATTR = 1
 var_0_0.TYPE_RES = 2

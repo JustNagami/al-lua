@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PTRankActivity", import("model.vo.Activity"))
+local var_0_0 = class("PTRankActivity", import("model.vo.Activity"))
 
 function var_0_0.GetPTDrop(arg_1_0)
 	local var_1_0 = arg_1_0:getConfig("config_data")

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipBluePrint", import(".BaseVO"))
+local var_0_0 = class("ShipBluePrint", import(".BaseVO"))
 
 var_0_0.STATE_LOCK = 1
 var_0_0.STATE_DEV = 2

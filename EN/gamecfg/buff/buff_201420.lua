@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025信标BOSS 江风meta 触发技能弹条",
 	init_effect = "",

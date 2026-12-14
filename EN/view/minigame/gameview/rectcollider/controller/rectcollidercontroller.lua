@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RectColliderController")
+local var_0_0 = class("RectColliderController")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0.collisionInfo = arg_1_1

@@ -1,4 +1,4 @@
-﻿function Clone_Copy(arg_1_0, arg_1_1)
+function Clone_Copy(arg_1_0, arg_1_1)
 	if type(arg_1_0) ~= "table" then
 		return arg_1_0
 	elseif arg_1_1[arg_1_0] then

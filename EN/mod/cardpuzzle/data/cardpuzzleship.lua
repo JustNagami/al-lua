@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CardPuzzleShip", BaseVO)
+local var_0_0 = class("CardPuzzleShip", BaseVO)
 
 function var_0_0.getShipArmor(arg_1_0)
 	return arg_1_0:getConfig("armor")

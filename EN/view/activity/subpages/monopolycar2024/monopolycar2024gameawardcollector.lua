@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MonopolyCar2024GameAwardCollector")
+local var_0_0 = class("MonopolyCar2024GameAwardCollector")
 
 function var_0_0.Ctor(arg_1_0)
 	arg_1_0.list = {}

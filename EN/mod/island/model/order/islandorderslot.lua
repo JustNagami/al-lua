@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandOrderSlot")
+local var_0_0 = class("IslandOrderSlot")
 
 var_0_0.STATE_EMPTY = 1
 var_0_0.STATE_NORMAL = 2

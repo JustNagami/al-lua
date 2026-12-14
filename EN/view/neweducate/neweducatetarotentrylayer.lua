@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateTarotEntryLayer", import("view.newEducate.base.NewEducateBaseUI"))
+local var_0_0 = class("NewEducateTarotEntryLayer", import("view.newEducate.base.NewEducateBaseUI"))
 
 var_0_0.TYPE = {
 	SHOP = 2,

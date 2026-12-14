@@ -1,4 +1,4 @@
-﻿local var_0_0 = setmetatable
+local var_0_0 = setmetatable
 local var_0_1 = {}
 
 var_0_1.__index = var_0_1

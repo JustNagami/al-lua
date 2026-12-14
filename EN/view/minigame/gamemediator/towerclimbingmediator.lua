@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TowerClimbingMediator", import("...base.ContextMediator"))
+local var_0_0 = class("TowerClimbingMediator", import("...base.ContextMediator"))
 
 var_0_0.ON_FINISH = "TowerClimbingMediator:ON_FINISH"
 var_0_0.ON_MODIFY_DATA = "TowerClimbingMediator:ON_MODIFY_DATA"

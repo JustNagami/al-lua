@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "天风袋-回避提升",
 	time = 60,

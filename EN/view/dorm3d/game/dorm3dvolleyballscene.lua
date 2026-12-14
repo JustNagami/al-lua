@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dVolleyballScene", import("view.dorm3d.Game.Dorm3dGameTemplate"))
+local var_0_0 = class("Dorm3dVolleyballScene", import("view.dorm3d.Game.Dorm3dGameTemplate"))
 local var_0_1 = "ui-dorm_countdown"
 local var_0_2 = "ui-dorm_qte_appear"
 local var_0_3 = "ui-dorm_qte_hit"

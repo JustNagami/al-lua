@@ -1,4 +1,4 @@
-﻿local var_0_0 = import("..observer.Notifier")
+local var_0_0 = import("..observer.Notifier")
 local var_0_1 = class("MacroCommand", var_0_0)
 
 function var_0_1.Ctor(arg_1_0)

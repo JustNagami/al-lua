@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandOrderAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandOrderAgency", import(".IslandBaseAgency"))
 
 var_0_0.GEN_NEW_ORDER = "IslandOrderAgency:GEN_NEW_ORDER"
 var_0_0.UDPATE_ORDER = "IslandOrderAgency:UDPATE_ORDER"

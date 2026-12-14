@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TianYuTianYuanMedalAlbumView", import(".MedalAlbumTemplateView"))
+local var_0_0 = class("TianYuTianYuanMedalAlbumView", import(".MedalAlbumTemplateView"))
 
 var_0_0.GROUP_ID = 50136
 var_0_0.MEDAL_COUNT = 8

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LaFeiUrExchangeTemplatePage", import(".TemplatePage.UrExchangeTemplatePage"))
+local var_0_0 = class("LaFeiUrExchangeTemplatePage", import(".TemplatePage.UrExchangeTemplatePage"))
 
 var_0_0.SP_FIRST = 1
 var_0_0.SP_DAILY = 2

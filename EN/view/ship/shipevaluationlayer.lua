@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipEvaluationLayer", import("..base.BaseUI"))
+local var_0_0 = class("ShipEvaluationLayer", import("..base.BaseUI"))
 
 var_0_0.EVENT_LIKE = "event like"
 var_0_0.EVENT_EVA = "event eva"

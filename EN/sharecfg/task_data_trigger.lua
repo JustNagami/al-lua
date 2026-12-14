@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.task_data_trigger = rawget(pg, "task_data_trigger") or setmetatable({
 	__name = "task_data_trigger"
 }, confNEO)

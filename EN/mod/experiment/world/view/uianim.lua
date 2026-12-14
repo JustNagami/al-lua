@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("UIAnim", import("...BaseEntity"))
+local var_0_0 = class("UIAnim", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	transform = "userdata",

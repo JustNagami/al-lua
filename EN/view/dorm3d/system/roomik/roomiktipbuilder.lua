@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RoomIKTipBuilder")
+local var_0_0 = class("RoomIKTipBuilder")
 
 function var_0_0.GetWorldTipPosition(arg_1_0)
 	if not arg_1_0 then

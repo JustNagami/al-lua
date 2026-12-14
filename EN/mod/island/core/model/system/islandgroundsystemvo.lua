@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandGroundSystemVO", import(".IslandSystemVO"))
+local var_0_0 = class("IslandGroundSystemVO", import(".IslandSystemVO"))
 
 function var_0_0.GetBehaviourTree(arg_1_0)
 	return nil

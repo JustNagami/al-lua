@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RoomIKConfigCompiler")
+local var_0_0 = class("RoomIKConfigCompiler")
 
 local function var_0_1(arg_1_0)
 	local var_1_0 = arg_1_0[1]

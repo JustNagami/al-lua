@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Task", import("..BaseVO"))
+local var_0_0 = class("Task", import("..BaseVO"))
 
 var_0_0.TYPE_SCENARIO = 1
 var_0_0.TYPE_BRANCH = 2

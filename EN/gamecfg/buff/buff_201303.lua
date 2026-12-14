@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0.1,
 	name = "2025拉斐尔活动 剧情战触发 极性偏转",
 	init_effect = "",

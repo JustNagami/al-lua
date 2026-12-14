@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024瑞凤活动 我方支援弹幕 苍蓝之约",
 	time = 0,

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.shake_template = rawget(pg, "shake_template") or setmetatable({
 	__name = "shake_template"
 }, confNEO)

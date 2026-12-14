@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewBulletinBoardLayer", import("..base.BaseUI"))
+local var_0_0 = class("NewBulletinBoardLayer", import("..base.BaseUI"))
 
 var_0_0.CONTENT_TYPE = {
 	BANNER = "BANNER",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewHpShareActBossResultGradePage", import("..activityBoss.NewActivityBossResultGradePage"))
+local var_0_0 = class("NewHpShareActBossResultGradePage", import("..activityBoss.NewActivityBossResultGradePage"))
 
 function var_0_0.LoadGrade(arg_1_0, arg_1_1)
 	local var_1_0 = "battlescore/grade_label_clear"

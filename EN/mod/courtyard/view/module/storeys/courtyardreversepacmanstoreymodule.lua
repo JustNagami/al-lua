@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardReversePacmanStoreyModule", import(".CourtYardStoreyModule"))
+local var_0_0 = class("CourtYardReversePacmanStoreyModule", import(".CourtYardStoreyModule"))
 
 function var_0_0.OnInit(arg_1_0)
 	var_0_0.super.OnInit(arg_1_0)

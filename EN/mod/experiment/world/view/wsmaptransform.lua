@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSMapTransform", import(".WSMapObject"))
+local var_0_0 = class("WSMapTransform", import(".WSMapObject"))
 
 var_0_0.Fields = {
 	transform = "userdata",

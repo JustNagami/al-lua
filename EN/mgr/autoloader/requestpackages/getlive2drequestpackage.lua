@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GetLive2DRequestPackage", import(".RequestPackage"))
+local var_0_0 = class("GetLive2DRequestPackage", import(".RequestPackage"))
 local var_0_1 = "_BumpMap"
 local var_0_2 = "(Instance)"
 local var_0_3

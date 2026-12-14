@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LatestSkinShopMediator", import("...base.ContextMediator"))
+local var_0_0 = class("LatestSkinShopMediator", import("...base.ContextMediator"))
 
 var_0_0.ON_RECORD_ANIM_PREVIEW_BTN = "LatestSkinShopMediator.ON_RECORD_ANIM_PREVIEW_BTN"
 var_0_0.OPEN_ACTIVITY = "LatestSkinShopMediator.OPEN_ACTIVITY"

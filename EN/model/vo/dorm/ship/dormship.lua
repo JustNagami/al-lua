@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DormShip")
+local var_0_0 = class("DormShip")
 
 var_0_0.FLOOR_1 = 1
 var_0_0.FLOOR_2 = 2

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CurrentWorldBossChallengePage", import(".BaseWorldBossChallengePage"))
+local var_0_0 = class("CurrentWorldBossChallengePage", import(".BaseWorldBossChallengePage"))
 
 var_0_0.Listeners = {
 	onPtUpdated = "OnPtUpdated",

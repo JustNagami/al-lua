@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandChatCard")
+local var_0_0 = class("IslandChatCard")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0._go = arg_1_1

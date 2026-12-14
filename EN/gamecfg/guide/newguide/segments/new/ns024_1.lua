@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"Whew! You shook off that ambush with ease! Good thing you did, or else you'd been dragged into a pointless battle.",
 	"<color=#ff7d36>Your fleet's combined EVA stat impacts your probability of avoiding an ambush.</color> If your EVA is too low, you might be caught in an ambush. Be on your guard!"
 }

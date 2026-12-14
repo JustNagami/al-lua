@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushDALBattleResultMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("BossRushDALBattleResultMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_SETTLE = "BossRushDALBattleResultMediator:ON_SETTLE"
 var_0_0.BEGIN_STAGE = "BossRushDALBattleResultMediator:BEGIN_STAGE"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandActivitySpecialOrderS2Page", import(".IslandActivitySpecialOrderPage"))
+local var_0_0 = class("IslandActivitySpecialOrderS2Page", import(".IslandActivitySpecialOrderPage"))
 
 function var_0_0.getTabTipMapList(arg_1_0)
 	return {

@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"Close Reward Menu",
 	"Head back to the main screen."
 }

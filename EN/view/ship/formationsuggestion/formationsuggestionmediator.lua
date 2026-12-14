@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FormationSuggestionMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("FormationSuggestionMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_CLOSE_SHIP_INFO = "FormationSuggestionMediator::ON_CLOSE_SHIP_INFO"
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSMapAttachment", import(".WSMapTransform"))
+local var_0_0 = class("WSMapAttachment", import(".WSMapTransform"))
 
 var_0_0.Fields = {
 	cell = "table",

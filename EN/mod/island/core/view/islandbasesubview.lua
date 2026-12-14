@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandBaseSubView", import("Mod.Island.Core.View.IslandBaseUnit"))
+local var_0_0 = class("IslandBaseSubView", import("Mod.Island.Core.View.IslandBaseUnit"))
 
 function var_0_0.Init(arg_1_0, ...)
 	local var_1_0 = packEx(...)

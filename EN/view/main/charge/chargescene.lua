@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChargeScene", import("...base.BaseUI"))
+local var_0_0 = class("ChargeScene", import("...base.BaseUI"))
 
 var_0_0.TYPE_DIAMOND = 1
 var_0_0.TYPE_GIFT = 2

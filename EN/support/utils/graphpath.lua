@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GraphPath")
+local var_0_0 = class("GraphPath")
 
 GraphPath = var_0_0
 

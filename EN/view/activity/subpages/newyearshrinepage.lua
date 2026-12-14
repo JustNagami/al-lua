@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewYearShrinePage", import("...base.BaseActivityPage"))
+local var_0_0 = class("NewYearShrinePage", import("...base.BaseActivityPage"))
 
 var_0_0.MAX_COUNT = 7
 var_0_0.GO_MINI_GAME_ID = 34

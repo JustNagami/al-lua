@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayRoomExitRoomCommand", pm.SimpleCommand)
+local var_0_0 = class("PlayRoomExitRoomCommand", pm.SimpleCommand)
 
 var_0_0.PLAY_ROOM_EXIT_ROOM_DONE = "PlayRoomExitRoomCommand:PLAY_ROOM_EXIT_ROOM_DONE"
 

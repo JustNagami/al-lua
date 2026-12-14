@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.memory_group = rawget(pg, "memory_group") or setmetatable({
 	__name = "memory_group"
 }, confNEO)

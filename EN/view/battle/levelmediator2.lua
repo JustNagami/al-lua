@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LevelMediator2", import("..base.ContextMediator"))
+local var_0_0 = class("LevelMediator2", import("..base.ContextMediator"))
 
 var_0_0.ON_TRACKING = "LevelMediator2:ON_TRACKING"
 var_0_0.ON_ELITE_TRACKING = "LevelMediator2:ON_ELITE_TRACKING"

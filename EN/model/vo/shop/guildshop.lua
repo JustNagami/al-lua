@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildShop", import(".BaseShop"))
+local var_0_0 = class("GuildShop", import(".BaseShop"))
 
 var_0_0.AUTO_REFRESH = 1
 var_0_0.MANUAL_REFRESH = 2

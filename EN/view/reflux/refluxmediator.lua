@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RefluxMediator", import("..base.ContextMediator"))
+local var_0_0 = class("RefluxMediator", import("..base.ContextMediator"))
 
 var_0_0.OnTaskSubmit = "RefluxMediator.OnTaskSubmit"
 var_0_0.OnTaskGo = "RefluxMediator.OnTaskGo"

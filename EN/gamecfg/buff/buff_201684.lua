@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025列克星敦II活动 剧情战7 提尔瑞特武器",
 	init_effect = "",

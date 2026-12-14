@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BlackFridaySalesScene", import("...base.BaseUI"))
+local var_0_0 = class("BlackFridaySalesScene", import("...base.BaseUI"))
 
 var_0_0.TASK_PAGE = 1
 var_0_0.SHOP_PAGE = 2

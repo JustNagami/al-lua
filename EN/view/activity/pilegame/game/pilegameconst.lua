@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PileGameConst")
+local var_0_0 = class("PileGameConst")
 
 var_0_0.INDEX_WIDTH = 150
 var_0_0.SAFE_INDEX_WIDTH = 45

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MapBuilderAtelier", import(".MapBuilderNormal"))
+local var_0_0 = class("MapBuilderAtelier", import(".MapBuilderNormal"))
 
 function var_0_0.GetType(arg_1_0)
 	return MapBuilder.TYPEATELIER

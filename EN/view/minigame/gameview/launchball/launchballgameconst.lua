@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LaunchBallGameConst")
+local var_0_0 = class("LaunchBallGameConst")
 
 var_0_0.color_total = 7
 

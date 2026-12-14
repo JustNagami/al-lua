@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 local var_0_1 = System.Reflection.BindingFlags
 local var_0_2 = bit.bor(var_0_1.Instance, var_0_1.Public, var_0_1.NonPublic, var_0_1.FlattenHierarchy, var_0_1.Static)
 

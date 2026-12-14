@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IdolTrainPtPage", import(".TemplatePage.PtTemplatePage"))
+local var_0_0 = class("IdolTrainPtPage", import(".TemplatePage.PtTemplatePage"))
 local var_0_1 = {
 	"dafeng_idol",
 	"tashigan_idol",

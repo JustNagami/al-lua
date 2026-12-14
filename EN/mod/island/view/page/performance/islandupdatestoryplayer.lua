@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandUpdateStoryPlayer", import(".IslandBasePerformancePlayer"))
+local var_0_0 = class("IslandUpdateStoryPlayer", import(".IslandBasePerformancePlayer"))
 
 function var_0_0.Play(arg_1_0, arg_1_1, arg_1_2)
 	pg.m02:sendNotification(GAME.STORY_UPDATE, {

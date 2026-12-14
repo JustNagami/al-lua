@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayRoomMainMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("PlayRoomMainMediator", import("view.base.ContextMediator"))
 
 var_0_0.REFRESH_ROOM_LIST = "PlayRoomMainMediator:REFRESH_ROOM_LIST"
 var_0_0.CREATE_ROOM = "PlayRoomMainMediator:CREATE_ROOM"

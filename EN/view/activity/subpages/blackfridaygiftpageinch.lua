@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BlackFridayGiftPageInCH", import(".BlackFridayGiftPage"))
+local var_0_0 = class("BlackFridayGiftPageInCH", import(".BlackFridayGiftPage"))
 
 var_0_0.DAY_COLOR = {
 	"FBFDFE",

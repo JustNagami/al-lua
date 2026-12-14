@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayRoomInfoInviteMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("PlayRoomInfoInviteMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_CLICK_INVITE = "PlayRoomInfoInviteMediator::ON_CLICK_INVITE"
 

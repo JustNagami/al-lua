@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("I56SkinPage", import(".TemplatePage.SkinTemplatePage"))
+local var_0_0 = class("I56SkinPage", import(".TemplatePage.SkinTemplatePage"))
 
 function var_0_0.OnFirstFlush(arg_1_0)
 	arg_1_0.uilist:make(function(arg_2_0, arg_2_1, arg_2_2)

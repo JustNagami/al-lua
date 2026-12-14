@@ -1,1 +1,1 @@
-﻿return (class("AgoraFurnitrueMould", import(".AgoraMould")))
+return (class("AgoraFurnitrueMould", import(".AgoraMould")))

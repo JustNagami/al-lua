@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderHomeLevelCard")
+local var_0_0 = class("CommanderHomeLevelCard")
 local var_0_1 = "#9A9898"
 local var_0_2 = "#a59897"
 local var_0_3 = "#6a5a5a"

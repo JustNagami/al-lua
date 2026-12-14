@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LinkLinkScene", import("..base.BaseUI"))
+local var_0_0 = class("LinkLinkScene", import("..base.BaseUI"))
 
 var_0_0.MAX_ROW = 6
 var_0_0.MAX_COLUMN = 11

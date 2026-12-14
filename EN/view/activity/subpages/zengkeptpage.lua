@@ -1,1 +1,1 @@
-﻿return (class("ZengKePtPage", import(".TemplatePage.NewPtTemplatePage")))
+return (class("ZengKePtPage", import(".TemplatePage.NewPtTemplatePage")))

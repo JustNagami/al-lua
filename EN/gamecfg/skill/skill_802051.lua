@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "开局弹条用空技能",
 	cd = 0,

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.GuildMsgBoxMgr = singletonClass("GuildMsgBoxMgr")
 
 local var_0_0 = pg.GuildMsgBoxMgr

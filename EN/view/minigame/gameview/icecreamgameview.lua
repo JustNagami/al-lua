@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IceCreamGameView", import("..BaseMiniGameView"))
+local var_0_0 = class("IceCreamGameView", import("..BaseMiniGameView"))
 local var_0_1 = "EVENT_ICE_FINISH"
 local var_0_2 = "EVENT_UPDATE_WAIT_TIME"
 local var_0_3 = 0.05

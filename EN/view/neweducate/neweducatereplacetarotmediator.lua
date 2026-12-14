@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateReplaceTarotMediator", import("view.newEducate.base.NewEducateContextMediator"))
+local var_0_0 = class("NewEducateReplaceTarotMediator", import("view.newEducate.base.NewEducateContextMediator"))
 
 var_0_0.ON_REPLACE_TAROT = "NewEducateReplaceTarotMediator.ON_REPLACE_TAROT"
 

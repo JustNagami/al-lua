@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SelfRefreshRedDotNode", import(".RedDotNode"))
+local var_0_0 = class("SelfRefreshRedDotNode", import(".RedDotNode"))
 
 function var_0_0.Init(arg_1_0)
 	var_0_0.super.Init(arg_1_0)

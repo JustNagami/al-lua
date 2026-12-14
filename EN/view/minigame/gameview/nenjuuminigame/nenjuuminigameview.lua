@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NenjuuMiniGameView", import("view.miniGame.BaseMiniGameView"))
+local var_0_0 = class("NenjuuMiniGameView", import("view.miniGame.BaseMiniGameView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "NenjuuMiniGameUI"

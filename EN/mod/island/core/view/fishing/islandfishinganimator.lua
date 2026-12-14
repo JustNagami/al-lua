@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFishingAnimator")
+local var_0_0 = class("IslandFishingAnimator")
 
 var_0_0.STATE_MOVEMENT = "movement"
 var_0_0.STATE_THROW = "fish_sub_state.fishthrow"

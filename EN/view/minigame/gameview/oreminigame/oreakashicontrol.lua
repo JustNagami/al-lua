@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OreAkashiControl")
+local var_0_0 = class("OreAkashiControl")
 
 var_0_0.STATUS_NULL = 0
 var_0_0.STATUS_WOOD_BOX = 1

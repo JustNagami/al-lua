@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandMsgBoxSingleMaterialWindow", import(".IslandMsgBoxSingleItemWindow"))
+local var_0_0 = class("IslandMsgBoxSingleMaterialWindow", import(".IslandMsgBoxSingleItemWindow"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandCommonMsgBoxWithSingleMaterial"

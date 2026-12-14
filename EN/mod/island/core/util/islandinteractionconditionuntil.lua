@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandInteractionConditionUntil")
+local var_0_0 = class("IslandInteractionConditionUntil")
 
 var_0_0.SHOW_TYPE_CAN_ACCEPT_TASK = 1
 var_0_0.SHOW_TYPE_EXIST_TASK = 2

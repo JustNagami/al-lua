@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024天城航母活动 EX 困难模式二阶段灵体被动",
 	time = 0,

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "ISLANDTALK10141",
 	mode = 9,
 	map = {

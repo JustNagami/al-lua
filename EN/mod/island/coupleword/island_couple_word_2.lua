@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 31201,
 		say = "Wouldn't it be nice if I could get patents for all of da Vinci's inventions? I'd be able to make a huge fortune for sure, nya~♪"

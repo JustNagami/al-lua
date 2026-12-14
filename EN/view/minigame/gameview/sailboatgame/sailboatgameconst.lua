@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SailBoatGameConst")
+local var_0_0 = class("SailBoatGameConst")
 
 var_0_0.bg_layer_back = 1
 var_0_0.bg_layer_mid = 2

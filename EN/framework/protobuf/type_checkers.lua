@@ -1,4 +1,4 @@
-﻿local var_0_0 = type
+local var_0_0 = type
 local var_0_1 = error
 local var_0_2 = string
 

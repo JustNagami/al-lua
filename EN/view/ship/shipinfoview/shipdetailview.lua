@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipDetailView", import("...base.BaseSubView"))
+local var_0_0 = class("ShipDetailView", import("...base.BaseSubView"))
 local var_0_1 = require("view.equipment.EquipmentSortCfg")
 local var_0_2 = {
 	equipCampIndex = 2047,

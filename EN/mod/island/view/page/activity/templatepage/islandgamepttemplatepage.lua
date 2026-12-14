@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandGamePtTemplatePage", import("Mod.Island.View.page.activity.IslandBaseActivityPage"))
+local var_0_0 = class("IslandGamePtTemplatePage", import("Mod.Island.View.page.activity.IslandBaseActivityPage"))
 
 function var_0_0.OnDataSetting(arg_1_0)
 	arg_1_0.config = pg.island_activity_pt_page[arg_1_0.activity:getIslandConfig("config_id")]

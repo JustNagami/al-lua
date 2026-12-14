@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BoatAdGameView", import("..BaseMiniGameView"))
+local var_0_0 = class("BoatAdGameView", import("..BaseMiniGameView"))
 local var_0_1 = import("view.miniGame.gameView.BoatAdGame.BoatAdGameVo")
 
 function var_0_0.getUIName(arg_1_0)

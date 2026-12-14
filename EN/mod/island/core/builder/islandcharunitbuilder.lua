@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCharUnitBuilder", import(".IslandBaseBuilder"))
+local var_0_0 = class("IslandCharUnitBuilder", import(".IslandBaseBuilder"))
 
 function var_0_0.Load(arg_1_0, arg_1_1, arg_1_2)
 	local var_1_0 = arg_1_1:GetAssetPath()

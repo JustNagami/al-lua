@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSMapCamera", import("...BaseEntity"))
+local var_0_0 = class("WSMapCamera", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	map = "table",

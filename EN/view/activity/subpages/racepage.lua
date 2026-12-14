@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RacePage", import("...base.BaseActivityPage"))
+local var_0_0 = class("RacePage", import("...base.BaseActivityPage"))
 local var_0_1 = 58
 
 function var_0_0.OnInit(arg_1_0)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StartupCommand", pm.MacroCommand)
+local var_0_0 = class("StartupCommand", pm.MacroCommand)
 
 function var_0_0.initializeMacroCommand(arg_1_0)
 	arg_1_0:addSubCommand(PrepControllerCommand)

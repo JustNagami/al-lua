@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityBossTotalRewardPanel", import("view.level.BaseTotalRewardPanel"))
+local var_0_0 = class("ActivityBossTotalRewardPanel", import("view.level.BaseTotalRewardPanel"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "ActivityBossTotalRewardPanel"

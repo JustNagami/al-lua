@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFirmUrgencyOrder", import(".IslandUrgencyOrder"))
+local var_0_0 = class("IslandFirmUrgencyOrder", import(".IslandUrgencyOrder"))
 
 function var_0_0.IsFirm(arg_1_0)
 	return true

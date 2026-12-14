@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversaryNineCoreActivityUI", import("view.activity.CorePage.CoreAdaptActivityMainScene"))
+local var_0_0 = class("AnniversaryNineCoreActivityUI", import("view.activity.CorePage.CoreAdaptActivityMainScene"))
 local var_0_1 = "#a6beb7"
 local var_0_2 = "#584E45"
 

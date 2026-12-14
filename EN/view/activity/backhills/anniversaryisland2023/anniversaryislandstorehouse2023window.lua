@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversaryIslandStoreHouse2023Window", import("view.base.BaseUI"))
+local var_0_0 = class("AnniversaryIslandStoreHouse2023Window", import("view.base.BaseUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "AnniversaryIslandStoreHouse2023Window"

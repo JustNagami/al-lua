@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DialoguePerformPlayer", import(".BasePerformPlayer"))
+local var_0_0 = class("DialoguePerformPlayer", import(".BasePerformPlayer"))
 
 var_0_0.TYPEWRITE_SPEED = 0.05
 var_0_0.TYPEWRITE_SPEED_UP = 0.01

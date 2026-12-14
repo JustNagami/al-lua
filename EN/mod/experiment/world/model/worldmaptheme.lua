@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMapTheme", import("...BaseEntity"))
+local var_0_0 = class("WorldMapTheme", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	sinAngle = "number",

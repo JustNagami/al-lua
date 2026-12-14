@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201543,
 	name = "2025风帆三期EX 莱姆号 EX困难 召唤激光发射器",
 	cd = 0,

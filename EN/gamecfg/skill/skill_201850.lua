@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201850,
 	name = "2026本宁顿活动 EX困难 吹风阶段 10层污染判断 meta单位",
 	cd = 0,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCollectionPanel", import("view.base.BaseSubView"))
+local var_0_0 = class("IslandCollectionPanel", import("view.base.BaseSubView"))
 local var_0_1 = 3
 local var_0_2 = "#ff7d36"
 local var_0_3 = "#39BFFF"

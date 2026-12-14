@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025列克星敦II活动 EX BOSS阶段计数",
 	init_effect = "",

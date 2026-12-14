@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_ins_language = rawget(pg, "activity_ins_language") or setmetatable({
 	__name = "activity_ins_language"
 }, confNEO)

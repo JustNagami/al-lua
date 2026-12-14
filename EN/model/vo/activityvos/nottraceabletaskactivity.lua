@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NotTraceableTaskActivity", import("model.vo.ActivityVOs.ITaskActivity"))
+local var_0_0 = class("NotTraceableTaskActivity", import("model.vo.ActivityVOs.ITaskActivity"))
 
 function var_0_0.GetTaskIdsByDay(arg_1_0)
 	return arg_1_0:getConfig("config_data")

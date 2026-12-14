@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025信标BOSS 江风meta 过去之影",
 	cd = 0,

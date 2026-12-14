@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewRecommendationShopLayer", import("...base.BaseUI"))
+local var_0_0 = class("NewRecommendationShopLayer", import("...base.BaseUI"))
 
 var_0_0.ACT_REMASTER_BANNER_ID = -1
 

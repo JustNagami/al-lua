@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BismarckChapterPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("BismarckChapterPage", import("...base.BaseActivityPage"))
 
 var_0_0.tabPos = {
 	[1] = 10,

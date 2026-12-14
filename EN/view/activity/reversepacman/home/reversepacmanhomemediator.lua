@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanHomeMediator", import("view.backYard.CourtYardMediator"))
+local var_0_0 = class("ReversePacmanHomeMediator", import("view.backYard.CourtYardMediator"))
 
 var_0_0.SET_UP = "ReversePacmanHomeMediator::SET_UP"
 var_0_0.GO_GAME_SCENE = "ReversePacmanHomeMediator::GO_GAME_SCENE"

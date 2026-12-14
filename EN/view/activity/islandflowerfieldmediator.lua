@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFlowerFieldMediator", import("..base.ContextMediator"))
+local var_0_0 = class("IslandFlowerFieldMediator", import("..base.ContextMediator"))
 
 var_0_0.GET_FLOWER_AWARD = "IslandFlowerFieldMediator.GET_FLOWER_AWARD"
 

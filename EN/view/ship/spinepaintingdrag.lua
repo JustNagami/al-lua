@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpinePaintingDrag")
+local var_0_0 = class("SpinePaintingDrag")
 local var_0_1 = "spine_painting_idle_init_"
 local var_0_2 = "spine_painting_skin_init_"
 local var_0_3 = "spine_painting_lite_"

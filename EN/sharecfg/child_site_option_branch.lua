@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.child_site_option_branch = rawget(pg, "child_site_option_branch") or setmetatable({
 	__name = "child_site_option_branch"
 }, confNEO)

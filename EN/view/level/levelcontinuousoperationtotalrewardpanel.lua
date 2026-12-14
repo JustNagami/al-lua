@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LevelContinuousOperationTotalRewardPanel", import("view.level.LevelStageTotalRewardPanel"))
+local var_0_0 = class("LevelContinuousOperationTotalRewardPanel", import("view.level.LevelStageTotalRewardPanel"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "LevelContinuousOperationTotalRewardPanel"

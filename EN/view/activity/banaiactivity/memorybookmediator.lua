@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MemoryBookMediator", import("...base.ContextMediator"))
+local var_0_0 = class("MemoryBookMediator", import("...base.ContextMediator"))
 
 var_0_0.ON_UNLOCK = "MemoryBookMediator:ON_UNLOCK"
 var_0_0.EVENT_OPERATION = "MemoryBookMediator:EVENT_OPERATION"

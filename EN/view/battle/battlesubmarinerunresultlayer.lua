@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BattleSubmarineRunResultLayer", import("..base.BaseUI"))
+local var_0_0 = class("BattleSubmarineRunResultLayer", import("..base.BaseUI"))
 
 var_0_0.DURATION_WIN_FADE_IN = 0.5
 var_0_0.DURATION_LOSE_FADE_IN = 1.5

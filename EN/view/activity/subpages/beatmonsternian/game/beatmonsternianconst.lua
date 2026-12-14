@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BeatMonsterNianConst")
+local var_0_0 = class("BeatMonsterNianConst")
 
 var_0_0.INPUT_TIME = 3
 var_0_0.ACTION_NAME_L = "L"

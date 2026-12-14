@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewBattleResultDataExtender")
+local var_0_0 = class("NewBattleResultDataExtender")
 
 function var_0_0.NeedCloseCamera(arg_1_0)
 	return arg_1_0 ~= SYSTEM_BOSS_RUSH and arg_1_0 ~= SYSTEM_BOSS_RUSH_EX and arg_1_0 ~= SYSTEM_BOSS_RUSH_COLLABRATE and arg_1_0 ~= SYSTEM_ACT_BOSS and arg_1_0 ~= SYSTEM_WORLD_BOSS and arg_1_0 ~= SYSTEM_BOSS_SINGLE and arg_1_0 ~= SYSTEM_BOSS_SINGLE_VARIABLE

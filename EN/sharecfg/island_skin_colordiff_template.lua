@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.island_skin_colordiff_template = rawget(pg, "island_skin_colordiff_template") or setmetatable({
 	__name = "island_skin_colordiff_template"
 }, confNEO)

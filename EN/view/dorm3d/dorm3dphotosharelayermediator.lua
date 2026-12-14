@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dPhotoShareLayerMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("Dorm3dPhotoShareLayerMediator", import("view.base.ContextMediator"))
 
 var_0_0.SELECTFRAME = "Dorm3dPhotoShareLayerMediator:SELECTFRAME"
 var_0_0.EXIT_SHARE = "Dorm3dPhotoShareLayerMediator:EXIT_SHARE"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = _G
+local var_0_0 = _G
 local var_0_1 = require("ltn12")
 local var_0_2 = require("mime.core")
 local var_0_3 = require("io")

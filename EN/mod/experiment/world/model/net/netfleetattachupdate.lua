@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NetFleetAttachUpdate", import("....BaseEntity"))
+local var_0_0 = class("NetFleetAttachUpdate", import("....BaseEntity"))
 
 var_0_0.Fields = {
 	row = "number",

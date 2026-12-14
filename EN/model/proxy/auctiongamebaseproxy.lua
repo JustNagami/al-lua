@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGameBaseProxy", import(".NetProxy"))
+local var_0_0 = class("AuctionGameBaseProxy", import(".NetProxy"))
 
 function var_0_0.register(arg_1_0)
 	arg_1_0:UpdateData({})

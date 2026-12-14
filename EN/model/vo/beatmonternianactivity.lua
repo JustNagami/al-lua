@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BeatMonterNianActivity", import(".Activity"))
+local var_0_0 = class("BeatMonterNianActivity", import(".Activity"))
 
 function var_0_0.GetDataConfig(arg_1_0, arg_1_1)
 	local var_1_0 = arg_1_0:getConfig("config_id")

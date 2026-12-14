@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandAddShipStatusHelper")
+local var_0_0 = class("IslandAddShipStatusHelper")
 
 function var_0_0.CheckAddStatus(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	local var_1_0 = pg.island_buff_template[arg_1_2]

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderQuicklyFinishBoxMsgBoxPage", import(".CommanderMsgBoxPage"))
+local var_0_0 = class("CommanderQuicklyFinishBoxMsgBoxPage", import(".CommanderMsgBoxPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "CommanderQuicklyFinishBoxUI"

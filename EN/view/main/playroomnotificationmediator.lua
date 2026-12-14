@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayRoomNotificationMediator", import("..base.ContextMediator"))
+local var_0_0 = class("PlayRoomNotificationMediator", import("..base.ContextMediator"))
 
 var_0_0.SEND_CHAT = "PlayRoomNotificationMediator.SEND_CHAT"
 var_0_0.CHANGE_CHAT_ROOM = "PlayRoomNotificationMediator.CHANGE_CHAT_ROOM"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MilitaryExerciseProxy", import(".NetProxy"))
+local var_0_0 = class("MilitaryExerciseProxy", import(".NetProxy"))
 
 var_0_0.SEASON_INFO_ADDED = "MilitaryExerciseProxy SEASON_INFO_ADDED"
 var_0_0.SEASON_INFO_UPDATED = "MilitaryExerciseProxy SEASON_INFO_UPDATED"

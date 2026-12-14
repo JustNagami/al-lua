@@ -1,1 +1,1 @@
-﻿return (class("OrientedFoldingAmericanIIMainPage", import(".TemplatePage.PreviewTemplatePage")))
+return (class("OrientedFoldingAmericanIIMainPage", import(".TemplatePage.PreviewTemplatePage")))

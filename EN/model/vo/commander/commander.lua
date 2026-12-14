@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Commander", import("..BaseVO"))
+local var_0_0 = class("Commander", import("..BaseVO"))
 local var_0_1 = pg.commander_level
 local var_0_2 = pg.commander_attribute_template
 local var_0_3 = 0

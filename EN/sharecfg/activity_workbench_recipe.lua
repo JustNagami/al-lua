@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_workbench_recipe = rawget(pg, "activity_workbench_recipe") or setmetatable({
 	__name = "activity_workbench_recipe"
 }, confNEO)

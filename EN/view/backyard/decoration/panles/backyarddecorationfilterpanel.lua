@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardDecorationFilterPanel", import("....base.BaseSubView"))
+local var_0_0 = class("BackYardDecorationFilterPanel", import("....base.BaseSubView"))
 
 var_0_0.SORT_MODE = {
 	BY_DEFAULT = 1,

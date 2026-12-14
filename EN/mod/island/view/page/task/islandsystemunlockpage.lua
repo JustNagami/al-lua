@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSystemUnlockPage", import(".Island3dTaskAcceptPage"))
+local var_0_0 = class("IslandSystemUnlockPage", import(".Island3dTaskAcceptPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandSystemUnlockMsgBox"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandShipStatusBox", import(".IslandShipStatusPage"))
+local var_0_0 = class("IslandShipStatusBox", import(".IslandShipStatusPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandShipStatusBox"

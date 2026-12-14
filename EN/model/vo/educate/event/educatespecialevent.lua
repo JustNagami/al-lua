@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateSpecialEvent", import("model.vo.BaseVO"))
+local var_0_0 = class("EducateSpecialEvent", import("model.vo.BaseVO"))
 
 var_0_0.TYPE_PLAN = 1
 var_0_0.TYPE_SITE = 2

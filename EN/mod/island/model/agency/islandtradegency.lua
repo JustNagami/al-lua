@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTradegency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandTradegency", import(".IslandBaseAgency"))
 
 var_0_0.WEEK_NUM_UPDATE = "IslandTradegency:WEEK_NUM_UPDATE"
 var_0_0.RESET_PRICE = "IslandTradegency:RESET_PRICE"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSMapArtifact", import("...BaseEntity"))
+local var_0_0 = class("WSMapArtifact", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	request = "table",

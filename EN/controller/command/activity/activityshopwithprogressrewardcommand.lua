@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityShopWithProgressRewardCommand", pm.SimpleCommand)
+local var_0_0 = class("ActivityShopWithProgressRewardCommand", pm.SimpleCommand)
 
 var_0_0.SHOW_SHOP_REWARD = "ActivityShopWithProgressRewardCommand Show shop reward"
 

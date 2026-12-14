@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.npc_squad_template = rawget(pg, "npc_squad_template") or setmetatable({
 	__name = "npc_squad_template"
 }, confNEO)

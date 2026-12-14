@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Model")
+local var_0_0 = class("Model")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	if var_0_0.instanceMap[arg_1_1] then

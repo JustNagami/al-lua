@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CowboyTownMediator", import("..TemplateMV.BackHillMediatorTemplate"))
+local var_0_0 = class("CowboyTownMediator", import("..TemplateMV.BackHillMediatorTemplate"))
 
 var_0_0.MINI_GAME = "MINI_GAME"
 var_0_0.TASK = "TASK"

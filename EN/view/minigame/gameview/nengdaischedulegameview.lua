@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NengDaiScheduleGameView", import("view.base.BaseUI"))
+local var_0_0 = class("NengDaiScheduleGameView", import("view.base.BaseUI"))
 local var_0_1 = 70
 local var_0_2 = 105
 local var_0_3 = 3

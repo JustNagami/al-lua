@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainCrusingActSequence")
+local var_0_0 = class("MainCrusingActSequence")
 local var_0_1 = false
 
 function var_0_0.Execute(arg_1_0, arg_1_1)

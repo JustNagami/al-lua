@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildViewMissionNode")
+local var_0_0 = class("GuildViewMissionNode")
 local var_0_1 = 200
 local var_0_2 = 150
 local var_0_3 = 100

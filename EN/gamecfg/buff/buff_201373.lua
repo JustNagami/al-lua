@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2025狮UR活动 SP 召唤物死亡强化本体",
 	time = 0,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PuzzleConnectMediator", import("..base.ContextMediator"))
+local var_0_0 = class("PuzzleConnectMediator", import("..base.ContextMediator"))
 
 var_0_0.CMD_ACTIVITY = "PuzzleConnectMediator:cmd_activity"
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Returner", import(".PlayerAttire"))
+local var_0_0 = class("Returner", import(".PlayerAttire"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	local var_1_0 = arg_1_1.user or {}

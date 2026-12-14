@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SummaryPageLoading", import(".SummaryPage"))
+local var_0_0 = class("SummaryPageLoading", import(".SummaryPage"))
 local var_0_1 = 0.05
 
 function var_0_0.OnInit(arg_1_0)

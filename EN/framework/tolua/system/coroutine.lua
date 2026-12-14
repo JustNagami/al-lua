@@ -1,4 +1,4 @@
-﻿local var_0_0 = coroutine.create
+local var_0_0 = coroutine.create
 local var_0_1 = coroutine.running
 local var_0_2 = coroutine.resume
 local var_0_3 = coroutine.yield

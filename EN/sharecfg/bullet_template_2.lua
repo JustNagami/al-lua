@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.bullet_template = rawget(pg, "bullet_template") or setmetatable({
 	__name = "bullet_template"
 }, confNEO)

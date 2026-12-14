@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MonthSignPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("MonthSignPage", import("...base.BaseActivityPage"))
 
 var_0_0.SHOW_RE_MONTH_SIGN = "show re month sign award"
 var_0_0.MILESTONE_SPECIAL_DATA = "month_sign_milestone_day"

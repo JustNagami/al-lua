@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 7,
 	name = "2025列克星敦II活动 剧情战4 触发后排弹幕",
 	init_effect = "",

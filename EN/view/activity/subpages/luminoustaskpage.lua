@@ -1,1 +1,1 @@
-﻿return (class("LuminousTaskPage", import("view.activity.subPages.LuodeniTaskPage")))
+return (class("LuminousTaskPage", import("view.activity.subPages.LuodeniTaskPage")))

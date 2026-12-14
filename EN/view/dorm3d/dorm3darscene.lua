@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dARScene", import("view.base.BaseUI"))
+local var_0_0 = class("Dorm3dARScene", import("view.base.BaseUI"))
 local var_0_1 = "ARScene2|common/ar"
 
 var_0_0.AR_FAIL_CODE = {

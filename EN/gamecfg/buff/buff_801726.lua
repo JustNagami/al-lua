@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 1.5,
 	name = "格伦维尔meta射子弹",
 	init_effect = "",

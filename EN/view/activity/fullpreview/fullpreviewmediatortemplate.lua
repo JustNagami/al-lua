@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FullPreviewMediatorTemplate", import("view.base.ContextMediator"))
+local var_0_0 = class("FullPreviewMediatorTemplate", import("view.base.ContextMediator"))
 
 var_0_0.GO_SCENE = "FullPreviewMediator.TemplateGO_SCENE"
 var_0_0.CHANGE_SCENE = "FullPreviewMediatorTemplate.CHANGE_SCENE"

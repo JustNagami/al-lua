@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WinterFestival2025ShrinePage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("WinterFestival2025ShrinePage", import("view.activity.CorePage.CoreActivityPage"))
 
 var_0_0.GO_MINI_GAME_ID = 80
 

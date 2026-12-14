@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChallengePassedLayer", import("..base.BaseUI"))
+local var_0_0 = class("ChallengePassedLayer", import("..base.BaseUI"))
 
 var_0_0.BOSS_NUM = 5
 var_0_0.GROW_TIME = 0.55

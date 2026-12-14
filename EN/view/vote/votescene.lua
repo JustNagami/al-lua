@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VoteScene", import("..base.BaseUI"))
+local var_0_0 = class("VoteScene", import("..base.BaseUI"))
 
 var_0_0.ShipIndexData = {
 	customPanels = {

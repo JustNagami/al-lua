@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.commander_data_create_material = rawget(pg, "commander_data_create_material") or setmetatable({
 	__name = "commander_data_create_material"
 }, confNEO)

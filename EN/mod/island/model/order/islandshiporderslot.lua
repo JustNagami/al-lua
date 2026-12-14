@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandShipOrderSlot")
+local var_0_0 = class("IslandShipOrderSlot")
 
 var_0_0.STATE_LOCK = 0
 var_0_0.STATE_WAITING = 1

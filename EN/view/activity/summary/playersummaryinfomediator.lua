@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerSummaryInfoMediator", import("...base.ContextMediator"))
+local var_0_0 = class("PlayerSummaryInfoMediator", import("...base.ContextMediator"))
 
 var_0_0.GET_PLAYER_SUMMARY_INFO = "PlayerSummaryInfoMediator:GET_PLAYER_SUMMARY_INFO"
 

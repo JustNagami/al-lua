@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WinterFestival2025SkinMagazinePage", import("view.activity.CorePage.CorSkinMagazineTemplatePage"))
+local var_0_0 = class("WinterFestival2025SkinMagazinePage", import("view.activity.CorePage.CorSkinMagazineTemplatePage"))
 
 var_0_0.EXPAND_WIDTH = 761
 var_0_0.CLOSE_WIDTH = 164

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanInterviewMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("ReversePacmanInterviewMediator", import("view.base.ContextMediator"))
 
 var_0_0.CMD_HIRE = "ReversePacmanInterviewMediator::CMD_HIRE"
 

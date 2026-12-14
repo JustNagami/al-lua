@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IconFrame", import(".AttireFrame"))
+local var_0_0 = class("IconFrame", import(".AttireFrame"))
 
 function var_0_0.GetIcon(arg_1_0)
 	return "IconFrame/" .. arg_1_0

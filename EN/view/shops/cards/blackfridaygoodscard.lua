@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BlackFridayGoodsCard", import(".NewServerGoodsCard"))
+local var_0_0 = class("BlackFridayGoodsCard", import(".NewServerGoodsCard"))
 
 function var_0_0.Flush(arg_1_0)
 	arg_1_0.cntTxt.text = arg_1_0.commodity:GetCanPurchaseCnt() .. "/" .. arg_1_0.commodity:GetCanPurchaseMaxCnt()

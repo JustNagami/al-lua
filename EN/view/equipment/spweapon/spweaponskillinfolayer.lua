@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpWeaponSkillInfoLayer", import("view.ship.SkillInfoLayer"))
+local var_0_0 = class("SpWeaponSkillInfoLayer", import("view.ship.SkillInfoLayer"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "SkillInfoUI"

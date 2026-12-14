@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.tutorial_handbook = rawget(pg, "tutorial_handbook") or setmetatable({
 	__name = "tutorial_handbook"
 }, confNEO)

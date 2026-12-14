@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderTalent", import("..BaseVO"))
+local var_0_0 = class("CommanderTalent", import("..BaseVO"))
 local var_0_1 = pg.commander_ability_group
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)

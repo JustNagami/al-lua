@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PacGameScene")
+local var_0_0 = class("PacGameScene")
 
 var_0_0.GET_SCORE = "PacGameScene:get_score"
 var_0_0.HIT_PLAYER = "PacGameScene:hit_player"

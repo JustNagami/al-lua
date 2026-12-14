@@ -1,4 +1,4 @@
-﻿AssetBundleHelper = {}
+AssetBundleHelper = {}
 
 local var_0_0 = AssetBundleHelper
 local var_0_1 = ResourceMgr.Inst

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	desc_get = "",
 	name = "狭路相逢Ibuff",
 	init_effect = "",

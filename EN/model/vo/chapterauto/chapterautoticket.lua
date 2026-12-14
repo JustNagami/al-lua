@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterAutoTicket")
+local var_0_0 = class("ChapterAutoTicket")
 
 var_0_0.TYPE = {
 	MAIN = 1,

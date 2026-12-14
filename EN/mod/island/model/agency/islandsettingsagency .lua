@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSettingsAgency ", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandSettingsAgency ", import(".IslandBaseAgency"))
 
 var_0_0.FLAG_TYPES = {
 	SHOW_CARD_SOCIAL = 1,

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025信标BOSS 约克城meta 周期性降低防空与机动",
 	init_effect = "",

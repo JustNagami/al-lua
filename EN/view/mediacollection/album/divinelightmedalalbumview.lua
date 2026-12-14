@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DivineLightMedalAlbumView", import(".MedalAlbumTemplateView"))
+local var_0_0 = class("DivineLightMedalAlbumView", import(".MedalAlbumTemplateView"))
 
 var_0_0.GROUP_ID = 5812
 var_0_0.ICON_SCALE = 1.2

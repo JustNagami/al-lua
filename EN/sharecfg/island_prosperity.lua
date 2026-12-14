@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.island_prosperity = rawget(pg, "island_prosperity") or setmetatable({
 	__name = "island_prosperity"
 }, confNEO)

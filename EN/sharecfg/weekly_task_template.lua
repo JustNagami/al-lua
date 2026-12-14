@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.weekly_task_template = rawget(pg, "weekly_task_template") or setmetatable({
 	__name = "weekly_task_template"
 }, confNEO)

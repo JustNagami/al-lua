@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CollectionSystem", import("view.dorm3d.Core.BaseSystem"))
+local var_0_0 = class("CollectionSystem", import("view.dorm3d.Core.BaseSystem"))
 
 var_0_0.TEMP_HIDE = "CollectionSystem.TEMP_HIDE"
 var_0_0.UPDATE_CONTACT_STATE = "CollectionSystem.UPDATE_CONTACT_STATE"

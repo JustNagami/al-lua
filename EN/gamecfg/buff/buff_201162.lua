@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024tolove联动 EX 随机组合",
 	time = 0.1,

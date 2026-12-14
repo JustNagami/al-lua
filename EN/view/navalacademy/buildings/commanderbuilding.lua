@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderBuilding", import(".NavalAcademyBuilding"))
+local var_0_0 = class("CommanderBuilding", import(".NavalAcademyBuilding"))
 
 function var_0_0.GetGameObjectName(arg_1_0)
 	return "commander"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CryptolaliaScrollRectItem")
+local var_0_0 = class("CryptolaliaScrollRectItem")
 local var_0_1 = Vector3(490, -35, 0)
 local var_0_2 = Vector3(297, 297, 0)
 

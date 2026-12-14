@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSAnim", import("...BaseEntity"))
+local var_0_0 = class("WSAnim", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	caches = "table"

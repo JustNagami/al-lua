@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025信标BOSS 大黄蜂meta 光学迷彩",
 	init_effect = "",

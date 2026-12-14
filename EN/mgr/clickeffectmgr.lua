@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.ClickEffectMgr = singletonClass("ClickEffectMgr")
 
 local var_0_0 = pg.ClickEffectMgr

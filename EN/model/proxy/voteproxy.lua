@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VoteProxy", import(".NetProxy"))
+local var_0_0 = class("VoteProxy", import(".NetProxy"))
 
 var_0_0.VOTE_ORDER_BOOK_UPDATE = "VoteProxy:VOTE_ORDER_BOOK_UPDATE"
 var_0_0.VOTE_ORDER_BOOK_DELETE = "VoteProxy:VOTE_ORDER_BOOK_DELETE"

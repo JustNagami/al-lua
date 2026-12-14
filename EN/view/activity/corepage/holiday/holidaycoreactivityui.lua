@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HolidayCoreActivityUI", import("view.activity.CorePage.OutPost.OutPostCoreActivityUI"))
+local var_0_0 = class("HolidayCoreActivityUI", import("view.activity.CorePage.OutPost.OutPostCoreActivityUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "HolidayCoreActivityUI"

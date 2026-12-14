@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipProfilePaintingView")
+local var_0_0 = class("ShipProfilePaintingView")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	pg.DelegateInfo.New(arg_1_0)

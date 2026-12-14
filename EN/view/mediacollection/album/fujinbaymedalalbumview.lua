@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FujinBayMedalAlbumView", import(".MedalAlbumTemplateView"))
+local var_0_0 = class("FujinBayMedalAlbumView", import(".MedalAlbumTemplateView"))
 
 var_0_0.GROUP_ID = 50616
 var_0_0.MEDAL_COUNT = 7

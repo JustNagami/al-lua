@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BuildShipScene", import("...base.BaseUI"))
+local var_0_0 = class("BuildShipScene", import("...base.BaseUI"))
 
 var_0_0.PAGE_BUILD = 1
 var_0_0.PAGE_QUEUE = 2

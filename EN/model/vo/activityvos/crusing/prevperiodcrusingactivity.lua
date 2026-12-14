@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PrevPeriodCrusingActivity", import(".CrusingActivity"))
+local var_0_0 = class("PrevPeriodCrusingActivity", import(".CrusingActivity"))
 
 function var_0_0.StaticExistPrevPeriodCrusingActivity()
 	local var_1_0 = getProxy(ActivityProxy)

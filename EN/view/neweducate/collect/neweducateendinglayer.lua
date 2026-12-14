@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateEndingLayer", import(".NewEducateCollectLayerTemplate"))
+local var_0_0 = class("NewEducateEndingLayer", import(".NewEducateCollectLayerTemplate"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "NewEducateEndingUI"

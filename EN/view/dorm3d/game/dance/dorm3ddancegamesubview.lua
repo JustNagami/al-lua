@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dDanceGameSubView", import("..Dorm3dGameBaseSubView"))
+local var_0_0 = class("Dorm3dDanceGameSubView", import("..Dorm3dGameBaseSubView"))
 
 function var_0_0.Init(arg_1_0)
 	arg_1_0.gamePanel = arg_1_0._tf:Find("main")

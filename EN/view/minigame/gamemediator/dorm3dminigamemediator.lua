@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dMiniGameMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("Dorm3dMiniGameMediator", import("view.base.ContextMediator"))
 
 var_0_0.GAME_OPERATION = "Dorm3dMiniGameMediator:GAME_OPERATION"
 var_0_0.OPERATION = "Dorm3dMiniGameMediator:OPERATION"

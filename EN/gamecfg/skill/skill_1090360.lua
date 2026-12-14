@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "凤翔专武空袭后处理",
 	cd = 0,

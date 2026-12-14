@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanInterviewScene", import("view.base.BaseUI"))
+local var_0_0 = class("ReversePacmanInterviewScene", import("view.base.BaseUI"))
 
 var_0_0.ON_SELECTED_ROLE = "ReversePacmanInterviewScene::ON_SELECTED_ROLE"
 var_0_0.ON_CLOSE_RESUME = "ReversePacmanInterviewScene::ON_CLOSE_RESUME"

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "ISLANDSIDE00705",
 	mode = 10,
 	cam_dir = 1,

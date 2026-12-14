@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSAtlasWorld", import(".WSAtlas"))
+local var_0_0 = class("WSAtlasWorld", import(".WSAtlas"))
 
 var_0_0.Fields = {
 	isDragging = "boolean",

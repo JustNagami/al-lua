@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandNormalHudPanel", import("Mod.Island.Core.View.IslandBaseHudPanel"))
+local var_0_0 = class("IslandNormalHudPanel", import("Mod.Island.Core.View.IslandBaseHudPanel"))
 
 function var_0_0.GetUIName(arg_1_0)
 	return "IslandNormalNpcHud"

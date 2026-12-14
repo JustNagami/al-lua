@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 5,
 	name = "2025风帆三期EX 莱姆号 空袭监听内置CD",
 	init_effect = "",

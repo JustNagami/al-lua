@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldBossItemList")
+local var_0_0 = class("WorldBossItemList")
 local var_0_1 = 18
 local var_0_2 = -15
 local var_0_3 = 100

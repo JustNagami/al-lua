@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MusicBeatGameVo")
+local var_0_0 = class("MusicBeatGameVo")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.gameId = arg_1_1

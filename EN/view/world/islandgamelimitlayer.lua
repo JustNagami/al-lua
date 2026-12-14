@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandGameLimitLayer", import("view.base.BaseUI"))
+local var_0_0 = class("IslandGameLimitLayer", import("view.base.BaseUI"))
 
 var_0_0.limit_type_jiujiu = "IslandGameJiuJiuLimitUI"
 var_0_0.limit_type_catch = "IslandGameCatchLimitUI"

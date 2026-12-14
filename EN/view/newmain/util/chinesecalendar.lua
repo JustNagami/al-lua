@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChineseCalendar")
+local var_0_0 = class("ChineseCalendar")
 local var_0_1 = 1901
 local var_0_2 = 199
 local var_0_3 = {

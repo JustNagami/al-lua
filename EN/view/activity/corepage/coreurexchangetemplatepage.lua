@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CoreURExchangeTemplatePage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("CoreURExchangeTemplatePage", import("view.activity.CorePage.CoreActivityPage"))
 
 var_0_0.SP_FIRST = 1
 var_0_0.SP_DAILY = 2

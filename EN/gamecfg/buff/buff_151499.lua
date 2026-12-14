@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "大胆tag",
 	time = 0,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateCharWordHelper")
+local var_0_0 = class("EducateCharWordHelper")
 
 var_0_0.WORD_KEY_CHRISTMAS = "shengdan"
 var_0_0.WORD_KEY_NEWYEAR = "xinnian"

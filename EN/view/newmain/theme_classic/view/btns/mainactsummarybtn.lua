@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainActSummaryBtn", import(".MainBaseActivityBtn"))
+local var_0_0 = class("MainActSummaryBtn", import(".MainBaseActivityBtn"))
 
 function var_0_0.GetEventName(arg_1_0)
 	return "event_all"

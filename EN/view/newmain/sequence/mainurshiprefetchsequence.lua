@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainUrShipReFetchSequence", import("...base.ContextMediator"))
+local var_0_0 = class("MainUrShipReFetchSequence", import("...base.ContextMediator"))
 
 var_0_0.ON_TIME_UP = "MainUrShipReFetchSequence:ON_TIME_UP"
 

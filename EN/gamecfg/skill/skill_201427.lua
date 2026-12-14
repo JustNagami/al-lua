@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025信标BOSS 江风meta 召唤血影 初始位置随机",
 	cd = 0,

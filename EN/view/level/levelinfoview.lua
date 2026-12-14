@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LevelInfoView", import("..base.BaseSubView"))
+local var_0_0 = class("LevelInfoView", import("..base.BaseSubView"))
 
 var_0_0.CHAPTER_GUIDE_NAME = "CHAPTER_AUTO_GUIDE"
 

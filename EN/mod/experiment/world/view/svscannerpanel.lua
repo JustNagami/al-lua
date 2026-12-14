@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SVScannerPanel", import("view.base.BaseSubView"))
+local var_0_0 = class("SVScannerPanel", import("view.base.BaseSubView"))
 
 var_0_0.ShowView = "SVScannerPanel.ShowView"
 var_0_0.HideView = "SVScannerPanel.HideView"

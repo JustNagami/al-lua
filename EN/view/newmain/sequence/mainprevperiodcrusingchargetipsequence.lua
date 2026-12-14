@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainPrevPeriodCrusingChargeTipSequence")
+local var_0_0 = class("MainPrevPeriodCrusingChargeTipSequence")
 
 var_0_0.TIP = true
 

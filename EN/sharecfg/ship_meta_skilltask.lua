@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.ship_meta_skilltask = rawget(pg, "ship_meta_skilltask") or setmetatable({
 	__name = "ship_meta_skilltask"
 }, confNEO)

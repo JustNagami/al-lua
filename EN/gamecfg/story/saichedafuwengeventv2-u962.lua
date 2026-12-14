@@ -1,4 +1,4 @@
-﻿return {
+return {
 	hideRecord = true,
 	mode = 2,
 	dialogbox = 3,

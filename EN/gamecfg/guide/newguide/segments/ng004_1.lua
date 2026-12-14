@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"Now let's have a gander at your <color=#ff7d36>Commander Handbook</color>!",
 	"Start by <color=#ff7d36>claiming the rewards</color>!",
 	"Close the rewards menu.",

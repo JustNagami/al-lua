@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BattleDodgemResultLayer", import(".BattleResultLayer"))
+local var_0_0 = class("BattleDodgemResultLayer", import(".BattleResultLayer"))
 
 function var_0_0.didEnter(arg_1_0)
 	local var_1_0 = arg_1_0.contextData.stageId

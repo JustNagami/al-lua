@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FurnitureSlideExtraMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("FurnitureSlideExtraMediator", import("view.base.ContextMediator"))
 
 var_0_0.OPEN_INVITE_LAYER = "FurnitureSlideExtraMediator.OPEN_INVITE_LAYER"
 var_0_0.GO_SLIDE_PERFORMANCE = "FurnitureSlideExtraMediator.GO_SLIDE_PERFORMANCE"

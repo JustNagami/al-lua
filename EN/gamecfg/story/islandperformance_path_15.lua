@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		name = "ISLAND1001045",
 		refreshNpc = false,

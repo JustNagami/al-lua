@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGamePlayerPanel", import("view.base.BasePanel"))
+local var_0_0 = class("AuctionGamePlayerPanel", import("view.base.BasePanel"))
 
 var_0_0.REFRESH_CURRENCY = "AuctionGamePlayerPanel::REFRESH_CURRENCY"
 

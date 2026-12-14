@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChatBubbleWorldBoss")
+local var_0_0 = class("ChatBubbleWorldBoss")
 
 function var_0_0.GetLoader(arg_1_0)
 	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()

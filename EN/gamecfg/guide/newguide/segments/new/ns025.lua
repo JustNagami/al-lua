@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"Tap the button to <color=#ff7d36>head into battle</color>.",
 	"The enemy fleet has shown itself! Tap the target to bring your fleet to bear!"
 }

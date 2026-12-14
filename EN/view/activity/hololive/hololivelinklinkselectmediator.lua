@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HoloLiveLinkLinkSelectMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("HoloLiveLinkLinkSelectMediator", import("view.base.ContextMediator"))
 
 var_0_0.HUB_ID = 3
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandDrawAwardListWindow", import("Mod.Island.View.page.msgbox.window.IslandBaseMsgboxWindow"))
+local var_0_0 = class("IslandDrawAwardListWindow", import("Mod.Island.View.page.msgbox.window.IslandBaseMsgboxWindow"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandDrawAwardListMsgBox"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardPedestalWallBase", import(".CourtYardPedestalStructure"))
+local var_0_0 = class("CourtYardPedestalWallBase", import(".CourtYardPedestalStructure"))
 
 function var_0_0.GetAssetPath(arg_1_0)
 	return "furnitrues/base/wall_" .. arg_1_0.level

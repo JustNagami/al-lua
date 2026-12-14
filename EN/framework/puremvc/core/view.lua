@@ -1,4 +1,4 @@
-﻿local var_0_0 = import("..patterns.observer.Observer")
+local var_0_0 = import("..patterns.observer.Observer")
 local var_0_1 = class("View")
 
 function var_0_1.Ctor(arg_1_0, arg_1_1)

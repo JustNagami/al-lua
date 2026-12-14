@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterCell", import(".LevelCellData"))
+local var_0_0 = class("ChapterCell", import(".LevelCellData"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.walkable = true

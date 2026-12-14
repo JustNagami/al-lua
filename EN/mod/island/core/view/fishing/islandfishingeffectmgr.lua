@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFishingEffectMgr", import("Mod.Island.Core.View.IslandBaseUnit"))
+local var_0_0 = class("IslandFishingEffectMgr", import("Mod.Island.Core.View.IslandBaseUnit"))
 
 var_0_0.EFFECT_NORMAL = "vfx_diaoyu_diandian"
 var_0_0.EFFECT_ENTER = "vfx_diaoyu_rushui"

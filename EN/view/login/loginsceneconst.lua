@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LoginSceneConst")
+local var_0_0 = class("LoginSceneConst")
 
 var_0_0.DEFINE = {
 	ACCOUNT_BTN = 10,

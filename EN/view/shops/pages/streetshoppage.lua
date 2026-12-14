@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StreetShopPage", import(".BaseShopPage"))
+local var_0_0 = class("StreetShopPage", import(".BaseShopPage"))
 
 function var_0_0.GenTip(arg_1_0, arg_1_1)
 	local var_1_0 = ""

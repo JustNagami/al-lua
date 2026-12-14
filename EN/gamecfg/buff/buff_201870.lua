@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 10,
 	name = "2026本宁顿活动 EX普通 吹风阶段 左侧风向",
 	init_effect = "",

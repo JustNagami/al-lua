@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandRestaurantPage", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandRestaurantPage", import("...base.IslandBasePage"))
 
 var_0_0.MAX_ASSISTANT_CNT = 2
 var_0_0.MAX_SHELF_CNT = 5

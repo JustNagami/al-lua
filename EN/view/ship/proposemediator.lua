@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ProposeMediator", import("..base.ContextMediator"))
+local var_0_0 = class("ProposeMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_PROPOSE = "ProposeMediator.ON_PROPOSE"
 var_0_0.RENAME_SHIP = "ProposeMediator.RENAME_SHIP"

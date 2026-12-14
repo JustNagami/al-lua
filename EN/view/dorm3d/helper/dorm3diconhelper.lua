@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dIconHelper")
+local var_0_0 = class("Dorm3dIconHelper")
 
 var_0_0.CAMERA_VOLUME = 1
 var_0_0.CAMERA_FRAME = 2

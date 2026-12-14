@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AgoraFurnitureType")
+local var_0_0 = class("AgoraFurnitureType")
 
 var_0_0.FOUNDATION = 1
 var_0_0.BUILDING = 2

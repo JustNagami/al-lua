@@ -1,4 +1,4 @@
-﻿local var_0_0 = LuaProfiler
+local var_0_0 = LuaProfiler
 local var_0_1 = jit and require("jit.vmdef")
 local var_0_2 = {
 	event = {

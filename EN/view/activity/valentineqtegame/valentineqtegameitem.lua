@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ValentineQteGameItem")
+local var_0_0 = class("ValentineQteGameItem")
 local var_0_1 = {
 	"1",
 	"2",

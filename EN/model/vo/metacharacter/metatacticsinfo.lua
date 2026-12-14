@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MetaTacticsInfo")
+local var_0_0 = class("MetaTacticsInfo")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	if arg_1_1 then

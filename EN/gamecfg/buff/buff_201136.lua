@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024天城航母活动 剧情战 天城CV弹幕",
 	time = 10,

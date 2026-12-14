@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LoadContextCommand", pm.SimpleCommand)
+local var_0_0 = class("LoadContextCommand", pm.SimpleCommand)
 
 var_0_0.queue = {}
 

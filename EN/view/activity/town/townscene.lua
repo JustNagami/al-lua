@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TownScene", import("view.base.BaseUI"))
+local var_0_0 = class("TownScene", import("view.base.BaseUI"))
 
 var_0_0.RANDOM_POS = {
 	Vector2.New(111.3, 150),

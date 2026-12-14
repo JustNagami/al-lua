@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "16-4击破路基3",
 	time = 0,

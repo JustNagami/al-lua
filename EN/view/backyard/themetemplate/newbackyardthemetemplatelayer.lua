@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewBackYardThemeTemplateLayer", import("...base.BaseUI"))
+local var_0_0 = class("NewBackYardThemeTemplateLayer", import("...base.BaseUI"))
 
 local function var_0_1(arg_1_0, arg_1_1, arg_1_2)
 	local function var_1_0(arg_2_0, arg_2_1)

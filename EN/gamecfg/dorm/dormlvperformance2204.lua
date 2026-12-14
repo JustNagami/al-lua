@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		type = 9,
 		name = "load",

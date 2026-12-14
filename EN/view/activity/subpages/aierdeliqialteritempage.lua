@@ -1,1 +1,1 @@
-﻿return (class("AierdeliqiAlterItemPage", import(".TemplatePage.SkinTemplatePage")))
+return (class("AierdeliqiAlterItemPage", import(".TemplatePage.SkinTemplatePage")))

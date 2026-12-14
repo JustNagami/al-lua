@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dShopDetailWindow", import("view.base.BaseUI"))
+local var_0_0 = class("Dorm3dShopDetailWindow", import("view.base.BaseUI"))
 
 var_0_0.SELECTED_WIDTH = 52
 var_0_0.UNSELECTED_WIDTH = 12

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SubmitTaskCommand", pm.SimpleCommand)
+local var_0_0 = class("SubmitTaskCommand", pm.SimpleCommand)
 
 function var_0_0.GetSubmitActivityTask(arg_1_0)
 	return GAME.SUBMIT_ACTIVITY_TASK

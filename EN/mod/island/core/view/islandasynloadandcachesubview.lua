@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandASynLoadAndCacheSubView", import(".IslandASynLoadSubView"))
+local var_0_0 = class("IslandASynLoadAndCacheSubView", import(".IslandASynLoadSubView"))
 
 function var_0_0.LoadUI(arg_1_0, arg_1_1)
 	arg_1_0:GetPoolMgr():GetUI(arg_1_0:GetUIName(), function(arg_2_0)

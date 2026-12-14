@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.item_data_frame = rawget(pg, "item_data_frame") or setmetatable({
 	__name = "item_data_frame"
 }, confNEO)

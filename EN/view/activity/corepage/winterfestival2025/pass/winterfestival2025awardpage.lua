@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WinterFestival2025AwardPage", import("...PSS.Hei5.PSSHei5AwardPage"))
+local var_0_0 = class("WinterFestival2025AwardPage", import("...PSS.Hei5.PSSHei5AwardPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "WinterFestival2025AwardPage"

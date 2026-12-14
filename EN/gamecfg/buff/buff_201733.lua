@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2026信标BOSS 雷根斯堡meta 印记施加给BOSS",
 	time = 0,

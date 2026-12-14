@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LaunchBallEnemy")
+local var_0_0 = class("LaunchBallEnemy")
 local var_0_1 = {}
 local var_0_2 = 0.35
 local var_0_3 = 70

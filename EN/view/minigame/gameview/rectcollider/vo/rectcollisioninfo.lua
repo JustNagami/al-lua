@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RectCollisionInfo")
+local var_0_0 = class("RectCollisionInfo")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.above = false

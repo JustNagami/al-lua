@@ -1,1 +1,1 @@
-﻿return (class("Jp7thPtPage", import(".TemplatePage.PtTemplatePage")))
+return (class("Jp7thPtPage", import(".TemplatePage.PtTemplatePage")))

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MoveEnemy", import("view.miniGame.gameView.RyzaMiniGame.character.TargetMove"))
+local var_0_0 = class("MoveEnemy", import("view.miniGame.gameView.RyzaMiniGame.character.TargetMove"))
 
 function var_0_0.InitUI(arg_1_0, arg_1_1)
 	arg_1_0.hp = arg_1_1.hp or 3

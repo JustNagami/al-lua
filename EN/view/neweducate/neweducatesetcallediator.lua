@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateSetCallediator", import("view.newEducate.base.NewEducateContextMediator"))
+local var_0_0 = class("NewEducateSetCallediator", import("view.newEducate.base.NewEducateContextMediator"))
 
 var_0_0.ON_SET_CALL = "NewEducateSetCallediator:ON_SET_CALL"
 

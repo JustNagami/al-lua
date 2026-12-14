@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsGraphicsPanle", import(".SettingsBasePanel"))
+local var_0_0 = class("SettingsGraphicsPanle", import(".SettingsBasePanel"))
 
 var_0_0.EVT_UPDTAE = "SettingsGraphicsPanle:EVT_UPDTAE"
 

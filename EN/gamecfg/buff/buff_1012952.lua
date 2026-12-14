@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "格罗斯特2",
 	init_effect = "",

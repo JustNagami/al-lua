@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.drop_data_restore = rawget(pg, "drop_data_restore") or setmetatable({
 	__name = "drop_data_restore"
 }, confNEO)

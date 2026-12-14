@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateEndingState", import(".NewEducateStateBase"))
+local var_0_0 = class("NewEducateEndingState", import(".NewEducateStateBase"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.endings = arg_1_1.ends or {}

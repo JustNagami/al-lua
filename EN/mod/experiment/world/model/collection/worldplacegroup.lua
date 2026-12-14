@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldPlaceGroup")
+local var_0_0 = class("WorldPlaceGroup")
 local var_0_1 = pg.world_collection_place_group
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)

@@ -1,1 +1,1 @@
-﻿return (class("MetalWingMainPage", import(".TemplatePage.PreviewTemplatePage")))
+return (class("MetalWingMainPage", import(".TemplatePage.PreviewTemplatePage")))

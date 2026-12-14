@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("QTEGameView", import("..BaseMiniGameView"))
+local var_0_0 = class("QTEGameView", import("..BaseMiniGameView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "QTEGameUI"

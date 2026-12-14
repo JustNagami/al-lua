@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainActRefluxBtn", import(".MainBaseSpcailActBtn"))
+local var_0_0 = class("MainActRefluxBtn", import(".MainBaseSpcailActBtn"))
 
 function var_0_0.GetContainer(arg_1_0)
 	return arg_1_0.root.parent:Find("link_top/layout")

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewServerShopPurchasePanel", import(".GuildShopPurchasePanel"))
+local var_0_0 = class("NewServerShopPurchasePanel", import(".GuildShopPurchasePanel"))
 
 function var_0_0.Show(arg_1_0, arg_1_1)
 	local var_1_0 = arg_1_1:GetConsume()

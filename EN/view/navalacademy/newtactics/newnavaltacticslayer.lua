@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewNavalTacticsLayer", import("...base.BaseUI"))
+local var_0_0 = class("NewNavalTacticsLayer", import("...base.BaseUI"))
 
 var_0_0.ON_UNLOCK = "NewNavalTacticsLayer:ON_UNLOCK"
 var_0_0.ON_ADD_STUDENT = "NewNavalTacticsLayer:ON_ADD_STUDENT"

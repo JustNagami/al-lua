@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EnemyScavenger", import("view.miniGame.gameView.RyzaMiniGame.character.MoveEnemy"))
+local var_0_0 = class("EnemyScavenger", import("view.miniGame.gameView.RyzaMiniGame.character.MoveEnemy"))
 
 function var_0_0.InitUI(arg_1_0, arg_1_1)
 	var_0_0.super.InitUI(arg_1_0, arg_1_1)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = setmetatable
+local var_0_0 = setmetatable
 local var_0_1 = Mathf
 local var_0_2 = Vector3
 local var_0_3 = {}

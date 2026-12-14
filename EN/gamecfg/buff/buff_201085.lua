@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024天城航母活动 B3 赤城meta 自身无敌",
 	time = 0,

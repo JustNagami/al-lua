@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.share_template = rawget(pg, "share_template") or setmetatable({
 	__name = "share_template"
 }, confNEO)

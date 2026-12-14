@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MedalShopPage", import(".MilitaryShopPage"))
+local var_0_0 = class("MedalShopPage", import(".MilitaryShopPage"))
 
 function var_0_0.CanOpen(arg_1_0)
 	return true

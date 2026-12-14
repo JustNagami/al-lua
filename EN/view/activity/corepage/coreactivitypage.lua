@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CoreActivityPage", import("view.base.BaseSubView"))
+local var_0_0 = class("CoreActivityPage", import("view.base.BaseSubView"))
 
 function var_0_0.SetShareData(arg_1_0, arg_1_1)
 	arg_1_0.shareData = arg_1_1

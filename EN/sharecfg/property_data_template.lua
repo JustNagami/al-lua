@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.property_data_template = rawget(pg, "property_data_template") or setmetatable({
 	__name = "property_data_template"
 }, confNEO)

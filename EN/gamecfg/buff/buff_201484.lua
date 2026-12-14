@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025马塞纳活动 EX 黑形态狂暴",
 	init_effect = "",

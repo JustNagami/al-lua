@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TownMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("TownMediator", import("view.base.ContextMediator"))
 
 var_0_0.OPEN_CHUANWU = "TownMediator:OPEN_CHUANWU"
 var_0_0.UPGRADE_TOWN = "TownMediator:UPGRADE_TOWN"

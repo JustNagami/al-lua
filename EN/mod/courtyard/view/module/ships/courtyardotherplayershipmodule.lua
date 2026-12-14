@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardOtherPlayerShipModule", import(".CourtYardShipModule"))
+local var_0_0 = class("CourtYardOtherPlayerShipModule", import(".CourtYardShipModule"))
 
 function var_0_0.Emit(arg_1_0, arg_1_1, ...)
 	if arg_1_1 == "TouchShip" or arg_1_1 == "ShipAnimtionFinish" then

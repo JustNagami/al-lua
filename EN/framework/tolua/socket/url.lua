@@ -1,4 +1,4 @@
-﻿local var_0_0 = require("string")
+local var_0_0 = require("string")
 local var_0_1 = _G
 local var_0_2 = require("table")
 local var_0_3 = require("socket")

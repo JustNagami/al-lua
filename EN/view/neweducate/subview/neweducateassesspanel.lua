@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateAssessPanel", import("view.base.BaseSubView"))
+local var_0_0 = class("NewEducateAssessPanel", import("view.base.BaseSubView"))
 
 var_0_0.CRIT_PERCENT = 200
 var_0_0.SPEED = 3

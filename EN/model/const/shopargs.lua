@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShopArgs")
+local var_0_0 = class("ShopArgs")
 
 var_0_0.EffecetEquipBagSize = "equip_bag_size"
 var_0_0.EffecetShipBagSize = "ship_bag_size"

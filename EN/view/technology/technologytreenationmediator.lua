@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TechnologyTreeNationMediator", import("..base.ContextMediator"))
+local var_0_0 = class("TechnologyTreeNationMediator", import("..base.ContextMediator"))
 
 function var_0_0.register(arg_1_0)
 	arg_1_0:bind(TechnologyConst.CLICK_UP_TEC_BTN, function(arg_2_0, arg_2_1, arg_2_2)

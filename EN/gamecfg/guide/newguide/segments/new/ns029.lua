@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"You defeated Hornet! I taught you well after all!",
 	"Go back to the port and claim the rewards for your successful exercise!",
 	"Tap the button to return to the main menu."

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 106392,
 	effect_list = {
 		{

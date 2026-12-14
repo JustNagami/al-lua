@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandMainTechnologyBtn", import(".IslandMainBaseBtn"))
+local var_0_0 = class("IslandMainTechnologyBtn", import(".IslandMainBaseBtn"))
 
 var_0_0.STATUS = {
 	STUDYING = 1,

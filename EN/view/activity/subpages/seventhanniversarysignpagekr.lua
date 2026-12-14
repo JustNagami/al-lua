@@ -1,1 +1,1 @@
-﻿return (class("SeventhAnniversarySignPageKR", import(".FifthAnniversarySignPageKR")))
+return (class("SeventhAnniversarySignPageKR", import(".FifthAnniversarySignPageKR")))

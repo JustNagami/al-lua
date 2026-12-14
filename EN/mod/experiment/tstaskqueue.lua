@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TSTaskQueue")
+local var_0_0 = class("TSTaskQueue")
 
 var_0_0.MTPF = 0.03333333333333333
 

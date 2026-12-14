@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	FilterRoomType = function(arg_1_0, arg_1_1)
 		if arg_1_1 == PlayRoomConst.PLAY_ROOM_TYPE.ALL then
 			return Clone(arg_1_0)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainChapterTimeUpSequence")
+local var_0_0 = class("MainChapterTimeUpSequence")
 
 function var_0_0.Execute(arg_1_0, arg_1_1)
 	local var_1_0 = getProxy(ChapterProxy)

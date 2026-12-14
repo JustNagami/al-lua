@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dSettingScene", import("view.Setting.NewSettingsScene"))
+local var_0_0 = class("Dorm3dSettingScene", import("view.Setting.NewSettingsScene"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "Dorm3dSettingUI"

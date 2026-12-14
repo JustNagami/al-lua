@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 local var_0_1 = BilibiliSdkMgr.inst
 local var_0_2 = "BLHX24V20210713"
 local var_0_3 = "FTBLHX20190524WW"

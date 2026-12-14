@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		objId = 10090002,
 		type = 2

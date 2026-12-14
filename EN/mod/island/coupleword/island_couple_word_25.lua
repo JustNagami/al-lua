@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 30311,
 		say = "Commander, I found a stream that's perfect for fishing."

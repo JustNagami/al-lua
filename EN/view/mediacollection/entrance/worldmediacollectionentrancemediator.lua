@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMediaCollectionEntranceMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("WorldMediaCollectionEntranceMediator", import("view.base.ContextMediator"))
 
 var_0_0.OPEN_RECALL = "WorldMediaCollectionEntranceMediator:OPEN_RECALL"
 var_0_0.OPEN_NEWRECALL = "WorldMediaCollectionEntranceMediator:OPEN_NEWRECALL"

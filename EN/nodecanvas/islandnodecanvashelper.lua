@@ -1,4 +1,4 @@
-﻿function _IslandFindUnit(arg_1_0, arg_1_1)
+function _IslandFindUnit(arg_1_0, arg_1_1)
 	local var_1_0 = _IslandGetUnit(arg_1_0, arg_1_1)
 
 	return var_1_0 and var_1_0._go

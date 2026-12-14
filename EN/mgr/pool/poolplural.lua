@@ -1,4 +1,4 @@
-﻿local var_0_0 = require("Mgr/Pool/PoolUtil")
+local var_0_0 = require("Mgr/Pool/PoolUtil")
 local var_0_1 = class("PoolPlural")
 local var_0_2 = "UnityEngine.GameObject"
 

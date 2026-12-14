@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewMainClassicTheme", import(".NewMainSceneBaseTheme"))
+local var_0_0 = class("NewMainClassicTheme", import(".NewMainSceneBaseTheme"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "NewMainClassicTheme"

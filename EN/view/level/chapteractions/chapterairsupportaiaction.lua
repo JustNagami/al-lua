@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterAirSupportAIAction", import(".ChapterMissileExplodeAction"))
+local var_0_0 = class("ChapterAirSupportAIAction", import(".ChapterMissileExplodeAction"))
 
 function var_0_0.PlayAIAction(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	seriesAsync({

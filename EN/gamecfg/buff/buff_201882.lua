@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 1,
 	name = "2026本宁顿活动 剧情战4 约克城meta支援",
 	init_effect = "",

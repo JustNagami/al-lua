@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMapShip", import("...BaseEntity"))
+local var_0_0 = class("WorldMapShip", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	fleetId = "number",

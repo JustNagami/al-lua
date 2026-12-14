@@ -1,1 +1,1 @@
-﻿return (class("AmagiACTaskPage", import(".OutPostTaskPage")))
+return (class("AmagiACTaskPage", import(".OutPostTaskPage")))

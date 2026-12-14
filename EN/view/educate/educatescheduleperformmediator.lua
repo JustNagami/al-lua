@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateSchedulePerformMediator", import(".base.EducateContextMediator"))
+local var_0_0 = class("EducateSchedulePerformMediator", import(".base.EducateContextMediator"))
 
 var_0_0.WEEKDAY_UPDATE = "WEEKDAY_UPDATE"
 

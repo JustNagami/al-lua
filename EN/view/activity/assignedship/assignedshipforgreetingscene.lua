@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AssignedShipForGreetingScene", import(".BaseAssignedShipScene"))
+local var_0_0 = class("AssignedShipForGreetingScene", import(".BaseAssignedShipScene"))
 local var_0_1 = {
 	select_panel_7 = {
 		Vector2(80, -110),

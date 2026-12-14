@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2024风帆二期活动 寂静涡流 群体增伤减伤光环",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿ResPathSupport = {}
+ResPathSupport = {}
 
 local var_0_0 = ResPathSupport
 

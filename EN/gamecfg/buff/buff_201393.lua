@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025狮UR活动 塞壬支援 最大召唤数量上限",
 	init_effect = "",

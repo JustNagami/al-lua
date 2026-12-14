@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateTaskProxy")
+local var_0_0 = class("EducateTaskProxy")
 
 var_0_0.TASK_ADDED = "EducateTaskProxy.TASK_ADDED"
 var_0_0.TASK_REMOVED = "EducateTaskProxy.TASK_REMOVED"

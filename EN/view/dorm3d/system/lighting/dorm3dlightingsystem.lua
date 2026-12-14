@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dLightingSystem", import("view.dorm3d.Core.BaseSystem"))
+local var_0_0 = class("Dorm3dLightingSystem", import("view.dorm3d.Core.BaseSystem"))
 
 var_0_0.APPLY_DAY_NIGHT = "Dorm3dLightingSystem.APPLY_DAY_NIGHT"
 var_0_0.SET_CAMERA_SETTINGS = "Dorm3dLightingSystem.SET_CAMERA_SETTINGS"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FireworkAndSpringMediator", import("view.activity.BackHills.TemplateMV.BackHillMediatorTemplate"))
+local var_0_0 = class("FireworkAndSpringMediator", import("view.activity.BackHills.TemplateMV.BackHillMediatorTemplate"))
 
 var_0_0.EVENT_PT_OPERATION = "FireworkAndSpringMediator:event pt op"
 var_0_0.ON_TASK_GO = "FireworkAndSpringMediator:event on task go"

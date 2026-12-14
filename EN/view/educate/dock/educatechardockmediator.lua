@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateCharDockMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("EducateCharDockMediator", import("view.base.ContextMediator"))
 
 var_0_0.GO_PROFILE = "EducateCharDockMediator:GO_PROFILE"
 var_0_0.ON_SELECTED = "EducateCharDockMediator:ON_SELECTED"

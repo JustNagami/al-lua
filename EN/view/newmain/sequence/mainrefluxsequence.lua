@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainReFluxSequence")
+local var_0_0 = class("MainReFluxSequence")
 
 var_0_0.GUIDE_FLAG = false
 

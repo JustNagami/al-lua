@@ -1,4 +1,4 @@
-﻿return {
+return {
 	ExistOfficialAccounts = function()
 		local var_1_0 = getProxy(InstagramProxy)
 

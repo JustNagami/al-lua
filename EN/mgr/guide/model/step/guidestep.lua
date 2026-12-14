@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuideStep")
+local var_0_0 = class("GuideStep")
 
 var_0_0.TYPE_DOFUNC = 0
 var_0_0.TYPE_DONOTHING = 1

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SharedIslandMediator", import("..View.base.IslandBaseMediator"))
+local var_0_0 = class("SharedIslandMediator", import("..View.base.IslandBaseMediator"))
 
 var_0_0.EXIT = "SharedIslandMediator:EXIT"
 var_0_0.RETURN_SELF_ISLAND = "SharedIslandMediator:RETURN_SELF_ISLAND"

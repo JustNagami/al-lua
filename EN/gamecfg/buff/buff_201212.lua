@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024鲁梅活动 BOSS星之兽召唤小怪",
 	time = 3,

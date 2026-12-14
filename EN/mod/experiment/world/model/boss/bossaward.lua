@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossAward", import("....BaseEntity"))
+local var_0_0 = class("BossAward", import("....BaseEntity"))
 
 var_0_0.Fields = {
 	bossId = "number",

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.map_event_list = rawget(pg, "map_event_list") or setmetatable({
 	__name = "map_event_list"
 }, confNEO)

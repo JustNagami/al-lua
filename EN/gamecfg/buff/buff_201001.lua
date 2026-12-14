@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024匹兹堡活动 X半影 黑色火球效果 8秒特殊灼烧",
 	time = 8.1,

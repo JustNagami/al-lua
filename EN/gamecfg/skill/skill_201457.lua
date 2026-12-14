@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025优米雅联动 核心等级LV2",
 	cd = 0,

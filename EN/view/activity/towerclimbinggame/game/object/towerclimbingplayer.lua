@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TowerClimbingPlayer")
+local var_0_0 = class("TowerClimbingPlayer")
 local var_0_1 = 0.6
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BuildShip", import(".BaseVO"))
+local var_0_0 = class("BuildShip", import(".BaseVO"))
 
 var_0_0.INACTIVE = 1
 var_0_0.ACTIVE = 2

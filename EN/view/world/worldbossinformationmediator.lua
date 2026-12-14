@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldBossInformationMediator", import("..base.ContextMediator"))
+local var_0_0 = class("WorldBossInformationMediator", import("..base.ContextMediator"))
 
 var_0_0.RETREAT_FLEET = "WorldBossInformationMediator:RETREAT_FLEET"
 var_0_0.OnOpenSublayer = "WorldBossInformationMediator:OpenSublayer"

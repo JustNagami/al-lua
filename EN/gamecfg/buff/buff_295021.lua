@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 1,
 	name = "EX部分小怪入场后移动减速",
 	init_effect = "",

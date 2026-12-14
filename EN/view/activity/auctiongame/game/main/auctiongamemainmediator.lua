@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGameMainMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("AuctionGameMainMediator", import("view.base.ContextMediator"))
 
 var_0_0.FORFEIT = "AuctionGameMainMediator::FORFEIT"
 var_0_0.EXIT = "AuctionGameMainMediator::EXIT"

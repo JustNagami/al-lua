@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BattleGateBossRushCollabrate")
+local var_0_0 = class("BattleGateBossRushCollabrate")
 
 ys.Battle.BattleGateBossRushCollabrate = var_0_0
 var_0_0.__name = "BattleGateBossRushCollabrate"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GameMediator", pm.Mediator)
+local var_0_0 = class("GameMediator", pm.Mediator)
 
 function var_0_0.listNotificationInterests(arg_1_0)
 	return {

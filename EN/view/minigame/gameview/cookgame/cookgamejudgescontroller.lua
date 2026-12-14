@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CookGameJudgesController")
+local var_0_0 = class("CookGameJudgesController")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	arg_1_0._sceneTf = findTF(arg_1_1, "scene")

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MapBuilderSSSS", import(".MapBuilderNormal"))
+local var_0_0 = class("MapBuilderSSSS", import(".MapBuilderNormal"))
 local var_0_1 = "ssss_buttons"
 
 function var_0_0.GetType(arg_1_0)

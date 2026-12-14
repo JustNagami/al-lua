@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TownUnlockLayer", import("view.base.BaseUI"))
+local var_0_0 = class("TownUnlockLayer", import("view.base.BaseUI"))
 
 var_0_0.TYPE = {
 	NEW = 1,

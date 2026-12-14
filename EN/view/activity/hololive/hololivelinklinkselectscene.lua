@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HoloLiveLinkLinkSelectScene", import("view.base.BaseUI"))
+local var_0_0 = class("HoloLiveLinkLinkSelectScene", import("view.base.BaseUI"))
 
 var_0_0.HOLOLIVE_LINKGAME_HUB_ID = 3
 var_0_0.HOLOLIVE_LINKGAME_ID = 7

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.survey_data_template = rawget(pg, "survey_data_template") or setmetatable({
 	__name = "survey_data_template"
 }, confNEO)

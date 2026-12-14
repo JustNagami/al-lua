@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandShopPage", import("..ship.IslandBaseShipDisplayPage"))
+local var_0_0 = class("IslandShopPage", import("..ship.IslandBaseShipDisplayPage"))
 local var_0_1 = 20016003
 local var_0_2 = pg.island_item_data_template
 

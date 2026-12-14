@@ -1,4 +1,4 @@
-﻿local var_0_0 = setmetatable
+local var_0_0 = setmetatable
 local var_0_1 = table
 local var_0_2 = rawset
 local var_0_3 = error

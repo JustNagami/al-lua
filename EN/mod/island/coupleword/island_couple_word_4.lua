@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 30707,
 		say = "My Commander~ You're not allowed to stray from my side today~"

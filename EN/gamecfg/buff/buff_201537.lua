@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025风帆三期EX 莱姆号 无敌监听",
 	init_effect = "",

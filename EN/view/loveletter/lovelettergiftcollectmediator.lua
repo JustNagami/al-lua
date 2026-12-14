@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LoveLetterGiftCollectMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("LoveLetterGiftCollectMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_RECORD_GIFT = "LoveLetterGiftCollectMediator.ON_RECORD_GIFT"
 

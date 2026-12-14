@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CarWashPovControlSystem", import("view.dorm3d.Game.CarWash.CarWashBaseSystem"))
+local var_0_0 = class("CarWashPovControlSystem", import("view.dorm3d.Game.CarWash.CarWashBaseSystem"))
 
 var_0_0.ON_STICK_MOVE_BEGIN = "CarWashPovControlSystem.ON_STICK_MOVE_BEGIN"
 var_0_0.ON_STICK_MOVE = "CarWashPovControlSystem.ON_STICK_MOVE"

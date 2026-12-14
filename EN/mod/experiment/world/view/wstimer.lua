@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSTimer", import("...BaseEntity"))
+local var_0_0 = class("WSTimer", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	tweens = "table",

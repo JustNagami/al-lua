@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.push_data_template = rawget(pg, "push_data_template") or setmetatable({
 	__name = "push_data_template"
 }, confNEO)

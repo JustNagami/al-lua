@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommissionInfoMediator", import("...base.ContextMediator"))
+local var_0_0 = class("CommissionInfoMediator", import("...base.ContextMediator"))
 
 var_0_0.FINISH_EVENT = "CommissionInfoMediator.FINISH_EVENT"
 var_0_0.FINISH_CLASS = "CommissionInfoMediator.FINISH_CLASS"

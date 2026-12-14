@@ -1,4 +1,4 @@
-﻿local var_0_0 = import(".DynamicCellView")
+local var_0_0 = import(".DynamicCellView")
 local var_0_1 = class("OniCellView", var_0_0)
 
 function var_0_1.Ctor(arg_1_0, arg_1_1)

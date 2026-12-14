@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 7,
 	name = "2025风帆三期 群岛遗迹支援",
 	init_effect = "",

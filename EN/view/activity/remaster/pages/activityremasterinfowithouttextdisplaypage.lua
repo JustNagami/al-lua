@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityRemasterInfoWithoutTextDisplayPage", import(".ActivityRemasterInfoDisplayPage"))
+local var_0_0 = class("ActivityRemasterInfoWithoutTextDisplayPage", import(".ActivityRemasterInfoDisplayPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "ActivityRemasterInfoWithoutTextDisplayPage"

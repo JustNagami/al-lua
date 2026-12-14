@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IdolMedalCollectionView2", import("view.base.BaseUI"))
+local var_0_0 = class("IdolMedalCollectionView2", import("view.base.BaseUI"))
 
 function var_0_0.GetContainerPositions(arg_1_0)
 	return {

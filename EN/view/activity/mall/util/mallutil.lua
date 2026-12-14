@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MallUtil")
+local var_0_0 = class("MallUtil")
 
 var_0_0.FLOOR_RANK = {
 	CLOSE = 4,

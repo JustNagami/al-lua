@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AgoraCalc")
+local var_0_0 = class("AgoraCalc")
 
 function var_0_0.GetSizeCoord(arg_1_0)
 	local var_1_0 = (arg_1_0.x - 1) / 2

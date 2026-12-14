@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsStorySpeedPanel", import(".SettingsBasePanel"))
+local var_0_0 = class("SettingsStorySpeedPanel", import(".SettingsBasePanel"))
 
 function var_0_0.GetUIName(arg_1_0)
 	return "SettingsStorySpeed"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSelectLureOpView", import(".IslandSelectableOpView"))
+local var_0_0 = class("IslandSelectLureOpView", import(".IslandSelectableOpView"))
 
 function var_0_0.GetDisplayData(arg_1_0)
 	return (arg_1_0:GetIsland():GetInventoryAgency():GetFishingItems())

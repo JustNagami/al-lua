@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DormTaskTwoPage", import("view.activity.subPages.DormTaskPage"))
+local var_0_0 = class("DormTaskTwoPage", import("view.activity.subPages.DormTaskPage"))
 
 function var_0_0.getResource(arg_1_0)
 	return {

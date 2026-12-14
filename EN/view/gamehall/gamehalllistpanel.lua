@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GameHallListPanel")
+local var_0_0 = class("GameHallListPanel")
 local var_0_1 = false
 
 var_0_0.ScrollPosition = nil

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildGetReportsCommand", import(".GuildEventBaseCommand"))
+local var_0_0 = class("GuildGetReportsCommand", import(".GuildEventBaseCommand"))
 
 function var_0_0.execute(arg_1_0, arg_1_1)
 	local var_1_0 = arg_1_1:getBody().callback

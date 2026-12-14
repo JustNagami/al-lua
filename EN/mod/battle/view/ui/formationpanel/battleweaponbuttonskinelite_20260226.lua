@@ -1,4 +1,4 @@
-﻿ys = ys or {}
+ys = ys or {}
 
 local var_0_0 = ys
 local var_0_1 = class("BattleWeaponButtonSkinElite_20260226", var_0_0.Battle.BattleWeaponButtonSkinElite_20250520)

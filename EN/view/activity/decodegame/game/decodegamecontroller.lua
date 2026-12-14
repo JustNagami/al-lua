@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DecodeGameController")
+local var_0_0 = class("DecodeGameController")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.model = DecodeGameModel.New(arg_1_0)

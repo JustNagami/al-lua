@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TeamType")
+local var_0_0 = class("TeamType")
 
 var_0_0.Vanguard = "vanguard"
 var_0_0.Main = "main"

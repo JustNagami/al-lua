@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PageUtil")
+local var_0_0 = class("PageUtil")
 
 PageUtil = var_0_0
 

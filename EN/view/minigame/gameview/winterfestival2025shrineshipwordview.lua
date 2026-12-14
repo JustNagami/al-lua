@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WinterFestival2025ShrineShipWordView", import(".Shrine2022ShipWordView"))
+local var_0_0 = class("WinterFestival2025ShrineShipWordView", import(".Shrine2022ShipWordView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "WinterFestival2025ShrineShipWordUI"

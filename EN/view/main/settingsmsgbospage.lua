@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsMsgBosPage", import("..base.BaseSubView"))
+local var_0_0 = class("SettingsMsgBosPage", import("..base.BaseSubView"))
 
 var_0_0.ALIGN_CENTER = 0
 var_0_0.ALIGN_LEFT = 1

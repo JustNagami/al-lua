@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CollabrateBossRushActivity", import("model.vo.Activity"))
+local var_0_0 = class("CollabrateBossRushActivity", import("model.vo.Activity"))
 
 function var_0_0.SetSeriesData(arg_1_0, arg_1_1)
 	getProxy(ActivityProxy):GetBossRushRuntime(arg_1_0.id).seriesData = arg_1_1

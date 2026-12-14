@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EnemyNavigator", import("view.miniGame.gameView.RyzaMiniGame.character.MoveEnemy"))
+local var_0_0 = class("EnemyNavigator", import("view.miniGame.gameView.RyzaMiniGame.character.MoveEnemy"))
 
 var_0_0.SkillDistance = 7
 

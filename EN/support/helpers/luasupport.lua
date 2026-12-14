@@ -1,4 +1,4 @@
-﻿local var_0_0 = print
+local var_0_0 = print
 
 function originalPrint(...)
 	if IsUnityEditor then

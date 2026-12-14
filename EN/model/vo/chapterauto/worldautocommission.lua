@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldAutoCommission", import("model.vo.ChapterAuto.ChapterAutoTicket"))
+local var_0_0 = class("WorldAutoCommission", import("model.vo.ChapterAuto.ChapterAutoTicket"))
 
 function var_0_0.bindConfigTable(arg_1_0)
 	return pg.world_auto_statistics

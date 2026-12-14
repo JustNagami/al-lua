@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainLeftPanel4Mellow", import("...base.MainFdConcealablePanel"))
+local var_0_0 = class("MainLeftPanel4Mellow", import("...base.MainFdConcealablePanel"))
 
 function var_0_0.GetBtns(arg_1_0)
 	return {

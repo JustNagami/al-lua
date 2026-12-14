@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateEventProxy")
+local var_0_0 = class("EducateEventProxy")
 
 function var_0_0.Ctor(arg_1_0)
 	arg_1_0.planSpecEvents = {}

@@ -1,4 +1,4 @@
-﻿ShareCfg = {
+ShareCfg = {
 	["ShareCfg.expedition_cloud_template"] = true,
 	["ShareCfg.roll_attr"] = true,
 	["ShareCfg.island_interact_point"] = true,

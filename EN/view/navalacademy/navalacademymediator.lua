@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NavalAcademyMediator", import("..base.ContextMediator"))
+local var_0_0 = class("NavalAcademyMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_OPEN_CLASSROOM = "NavalAcademyMediator:ON_OPEN_CLASSROOM"
 var_0_0.ON_OPEN_COMMANDER = "NavalAcademyMediator:ON_OPEN_COMMANDER"

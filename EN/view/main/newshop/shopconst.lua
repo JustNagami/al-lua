@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 
 ChargeScene.TYPE_DIAMOND = 1
 ChargeScene.TYPE_GIFT = 2

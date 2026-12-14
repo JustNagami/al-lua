@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSelfCardLayer", import("view.base.BaseUI"))
+local var_0_0 = class("IslandSelfCardLayer", import("view.base.BaseUI"))
 
 var_0_0.LABEL_SHOW_CNT = 2
 var_0_0.ACHV_SHOW_CNT = 4

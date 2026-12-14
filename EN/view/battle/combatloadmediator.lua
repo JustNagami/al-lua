@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CombatLoadMediator", import("..base.ContextMediator"))
+local var_0_0 = class("CombatLoadMediator", import("..base.ContextMediator"))
 
 var_0_0.FINISH = "CombatLoadMediator:FINISH"
 

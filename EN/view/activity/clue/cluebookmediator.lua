@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ClueBookMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("ClueBookMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_TASK_SUBMIT_ONESTEP = "ClueBookMediator.ON_TASK_SUBMIT_ONESTEP"
 var_0_0.OPEN_SINGLE_CLUE_GROUP = "ClueBookMediator.OPEN_SINGLE_CLUE_GROUP"

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "写真看板-暴击率提高",
 	time = 0,

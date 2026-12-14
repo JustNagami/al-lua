@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardPedestalModule", import("..CourtYardBaseModule"))
+local var_0_0 = class("CourtYardPedestalModule", import("..CourtYardBaseModule"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.storey = arg_1_0.data

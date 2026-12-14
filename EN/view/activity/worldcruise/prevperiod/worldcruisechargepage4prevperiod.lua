@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldCruiseChargePage4PrevPeriod", import("..pages.WorldCruiseChargePage"))
+local var_0_0 = class("WorldCruiseChargePage4PrevPeriod", import("..pages.WorldCruiseChargePage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "WorldCruiseChargePage4PrevPeriod"

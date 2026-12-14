@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSMapQuad", import("...BaseEntity"))
+local var_0_0 = class("WSMapQuad", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	static = "boolean",

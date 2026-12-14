@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandStoryMgr", import("view.base.BaseSubView"))
+local var_0_0 = class("IslandStoryMgr", import("view.base.BaseSubView"))
 
 var_0_0.START_STORY = "IslandStoryMgr:START_STORY"
 var_0_0.END_STORY = "IslandStoryMgr:END_STORY"

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.puzzle_card_affix = rawget(pg, "puzzle_card_affix") or setmetatable({
 	__name = "puzzle_card_affix"
 }, confNEO)

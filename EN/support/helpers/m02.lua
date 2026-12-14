@@ -1,4 +1,4 @@
-﻿local var_0_0 = UnityEngine
+local var_0_0 = UnityEngine
 
 function flog(arg_1_0, arg_1_1)
 	if arg_1_0 and arg_1_1 and pg.ConnectionMgr.GetInstance():isConnected() then

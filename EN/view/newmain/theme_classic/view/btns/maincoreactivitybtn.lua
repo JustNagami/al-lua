@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainCoreActivityBtn", import(".MainBaseActivityBtn"))
+local var_0_0 = class("MainCoreActivityBtn", import(".MainBaseActivityBtn"))
 
 function var_0_0.Register(arg_1_0)
 	var_0_0.super.Register(arg_1_0)

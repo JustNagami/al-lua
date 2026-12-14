@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipGiftMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("ShipGiftMediator", import("view.base.ContextMediator"))
 
 var_0_0.SHIP_GIFT = "ShipGiftMediator:shipGift"
 var_0_0.ADD_SHIP_INTIMACY = "ShipGiftMediator:addShipIntimacy"

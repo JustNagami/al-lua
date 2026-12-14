@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.item_data_limted = rawget(pg, "item_data_limted") or setmetatable({
 	__name = "item_data_limted"
 }, confNEO)

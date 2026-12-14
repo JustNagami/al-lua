@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WatermelonGameConst")
+local var_0_0 = class("WatermelonGameConst")
 
 var_0_0.menu_bgm = "story-richang-rosy-short"
 var_0_0.game_bgm = "story-richang-rosy-short"

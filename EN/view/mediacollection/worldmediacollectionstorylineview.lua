@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMediaCollectionStoryLineView")
+local var_0_0 = class("WorldMediaCollectionStoryLineView")
 
 var_0_0.START_GAP = 800
 var_0_0.END_GAP = 1000

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MiniGameShopPage", import(".BaseShopPage"))
+local var_0_0 = class("MiniGameShopPage", import(".BaseShopPage"))
 
 function var_0_0.CanOpen(arg_1_0, arg_1_1, arg_1_2)
 	return pg.SystemOpenMgr.GetInstance():isOpenSystem(arg_1_2.level, "GameHallMediator")

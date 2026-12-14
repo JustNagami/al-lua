@@ -1,4 +1,4 @@
-﻿this = class("MusicBeatGameEvent")
+this = class("MusicBeatGameEvent")
 this.LEVEL_GAME = "leavel game"
 this.PAUSE_GAME = "pause game "
 this.OPEN_PAUSE_UI = "open pause ui"

@@ -1,4 +1,4 @@
-﻿GalleryConst = {}
+GalleryConst = {}
 
 local var_0_0 = GalleryConst
 

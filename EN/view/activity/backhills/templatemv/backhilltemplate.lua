@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackHillTemplate", import("view.base.BaseUI"))
+local var_0_0 = class("BackHillTemplate", import("view.base.BaseUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	return arg_1_0.UIName

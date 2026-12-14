@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025信标BOSS 夕立meta 被夕立锁定的角色",
 	init_effect = "",

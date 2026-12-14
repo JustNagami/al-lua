@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainTipActivityRemasterSequence")
+local var_0_0 = class("MainTipActivityRemasterSequence")
 
 var_0_0.isTip = false
 

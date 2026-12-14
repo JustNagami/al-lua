@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardStoreyRecorder")
+local var_0_0 = class("CourtYardStoreyRecorder")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.storey = arg_1_1

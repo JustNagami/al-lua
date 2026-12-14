@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WinterFestival2025SkinReSellPage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("WinterFestival2025SkinReSellPage", import("view.activity.CorePage.CoreActivityPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.rtSkinCoupon = arg_1_0._tf:Find("AD/skin_coupon")

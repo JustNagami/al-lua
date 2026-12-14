@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "EX部分小怪初始位置随机1",
 	cd = 0,

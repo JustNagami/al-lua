@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LevelGrid", import("..base.BasePanel"))
+local var_0_0 = class("LevelGrid", import("..base.BasePanel"))
 
 var_0_0.MapDefaultPos = Vector3(420, -1000, -1000)
 

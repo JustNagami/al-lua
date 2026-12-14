@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RoomIKSession")
+local var_0_0 = class("RoomIKSession")
 
 function var_0_0.Ctor(arg_1_0)
 	arg_1_0.generation = 0

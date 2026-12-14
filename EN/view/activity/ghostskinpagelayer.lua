@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GhostSkinPageLayer", import("view.base.BaseUI"))
+local var_0_0 = class("GhostSkinPageLayer", import("view.base.BaseUI"))
 local var_0_1
 
 function var_0_0.getUIName(arg_1_0)

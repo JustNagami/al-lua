@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FuShunMonsterScript", import("..RectBaseScript"))
+local var_0_0 = class("FuShunMonsterScript", import("..RectBaseScript"))
 
 function var_0_0.onInit(arg_1_0)
 	arg_1_0._loop = true

@@ -1,4 +1,4 @@
-﻿local var_0_0 = import(".Chapter")
+local var_0_0 = import(".Chapter")
 
 function var_0_0.update(arg_1_0, arg_1_1)
 	assert(arg_1_1.id == arg_1_0.id, "章节ID不一致, 无法更新数据")

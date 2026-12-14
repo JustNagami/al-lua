@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SearchFriendCommand", pm.SimpleCommand)
+local var_0_0 = class("SearchFriendCommand", pm.SimpleCommand)
 
 var_0_0.SEARCH_TYPE_LIST = 1
 var_0_0.SEARCH_TYPE_RESUME = 2

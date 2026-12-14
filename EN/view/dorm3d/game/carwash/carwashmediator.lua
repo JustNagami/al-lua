@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CarWashMediator", import("view.dorm3d.Core.Dorm3dBaseMediator"))
+local var_0_0 = class("CarWashMediator", import("view.dorm3d.Core.Dorm3dBaseMediator"))
 
 function var_0_0.GetDefaultSystemClasses()
 	return CarWashConst.GetDefaultSystemClasses()

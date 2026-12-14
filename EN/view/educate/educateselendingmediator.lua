@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateSelEndingMediator", import(".base.EducateContextMediator"))
+local var_0_0 = class("EducateSelEndingMediator", import(".base.EducateContextMediator"))
 
 var_0_0.ON_SELECT_ENDING = "EducateSelEndingMediator:ON_SELECT_ENDING"
 

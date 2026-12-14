@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026虎UR活动 剧情战 我方潜艇小人",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "封解主-更换BGM",
 	time = 0,

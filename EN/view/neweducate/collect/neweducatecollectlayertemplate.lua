@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateCollectLayerTemplate", import("view.base.BaseUI"))
+local var_0_0 = class("NewEducateCollectLayerTemplate", import("view.base.BaseUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	assert(nil, "getUIName方法必须由子类实现")

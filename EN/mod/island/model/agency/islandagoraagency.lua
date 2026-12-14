@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandAgoraAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandAgoraAgency", import(".IslandBaseAgency"))
 
 var_0_0.ADD_FURNITURE = "IslandAgoraAgency:ADD_FURNITURE"
 var_0_0.AGORA_UPGRADE = "IslandAgoraAgency:AGORA_UPGRADE"

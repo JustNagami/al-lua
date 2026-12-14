@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldStaminaManager", import("...BaseEntity"))
+local var_0_0 = class("WorldStaminaManager", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	staminaExchangeTimes = "number",

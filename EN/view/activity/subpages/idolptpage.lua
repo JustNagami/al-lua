@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IdolPTPage", import(".TemplatePage.PtTemplatePage"))
+local var_0_0 = class("IdolPTPage", import(".TemplatePage.PtTemplatePage"))
 
 var_0_0.RefreshTime = 300
 

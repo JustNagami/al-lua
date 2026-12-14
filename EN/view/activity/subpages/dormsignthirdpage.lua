@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DormSignThirdPage", import("view.activity.subPages.DormSignTwoPage"))
+local var_0_0 = class("DormSignThirdPage", import("view.activity.subPages.DormSignTwoPage"))
 
 function var_0_0.getResource(arg_1_0)
 	return {

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201834,
 	name = "2026本宁顿活动 EX普通 龙卷风伤害",
 	cd = 0,

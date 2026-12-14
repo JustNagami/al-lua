@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CastleGameItem")
+local var_0_0 = class("CastleGameItem")
 local var_0_1 = 70
 local var_0_2 = 300
 local var_0_3 = 166

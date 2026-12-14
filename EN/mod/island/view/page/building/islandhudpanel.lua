@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandHudPanel", import("Mod.Island.Core.View.IslandBaseUnit"))
+local var_0_0 = class("IslandHudPanel", import("Mod.Island.Core.View.IslandBaseUnit"))
 
 function var_0_0.Init(arg_1_0, ...)
 	arg_1_0.requestUI = arg_1_0:GetLoader():GetPrefab("ui/" .. arg_1_0:GetUIName(), "", true, function(arg_2_0)

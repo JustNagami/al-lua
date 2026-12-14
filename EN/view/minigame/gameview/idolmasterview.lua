@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IdolMasterView", import("..BaseMiniGameView"))
+local var_0_0 = class("IdolMasterView", import("..BaseMiniGameView"))
 local var_0_1 = {
 	"idom-THEIDOLM@STER",
 	"idom-GOMYWAY"

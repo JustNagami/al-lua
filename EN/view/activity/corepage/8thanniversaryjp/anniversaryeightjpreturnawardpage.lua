@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversaryEightJpReturnAwardPage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("AnniversaryEightJpReturnAwardPage", import("view.activity.CorePage.CoreActivityPage"))
 
 var_0_0.INVITER = 1
 var_0_0.RETURNER = 2

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TeleportSystem", import("view.dorm3d.Core.BaseSystem"))
+local var_0_0 = class("TeleportSystem", import("view.dorm3d.Core.BaseSystem"))
 
 var_0_0.MAX_DISTANCE = 1.5
 

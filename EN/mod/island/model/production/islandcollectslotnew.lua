@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCollectSlotNew", import("model.vo.BaseVO"))
+local var_0_0 = class("IslandCollectSlotNew", import("model.vo.BaseVO"))
 
 var_0_0.slotType = {
 	Normal = 1,

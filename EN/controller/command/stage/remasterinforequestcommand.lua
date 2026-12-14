@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RemasterInfoRequestCommand", pm.SimpleCommand)
+local var_0_0 = class("RemasterInfoRequestCommand", pm.SimpleCommand)
 
 function var_0_0.execute(arg_1_0, arg_1_1)
 	pg.ConnectionMgr.GetInstance():Send(13505, {

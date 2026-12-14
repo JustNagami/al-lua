@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainFormationBtn", import(".MainBaseBtn"))
+local var_0_0 = class("MainFormationBtn", import(".MainBaseBtn"))
 
 function var_0_0.OnClick(arg_1_0)
 	local var_1_0 = {

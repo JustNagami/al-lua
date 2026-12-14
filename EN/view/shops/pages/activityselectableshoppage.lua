@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivitySelectableShopPage", import(".ActivityShopPage"))
+local var_0_0 = class("ActivitySelectableShopPage", import(".ActivityShopPage"))
 
 function var_0_0.CustomInit(arg_1_0)
 	arg_1_0.purchaseWindow = ActivityShopPurchasePanel.New(arg_1_0._tf, arg_1_0.event)

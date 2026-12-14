@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LevelCellData", import("model.vo.BaseVO"))
+local var_0_0 = class("LevelCellData", import("model.vo.BaseVO"))
 
 function var_0_0.GetLine(arg_1_0)
 	return {

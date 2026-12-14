@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LevelStageDOAFeverPanel", import("view.base.BaseSubPanel"))
+local var_0_0 = class("LevelStageDOAFeverPanel", import("view.base.BaseSubPanel"))
 
 var_0_0.PAINTING_RANGE = {
 	1,

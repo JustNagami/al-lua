@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IcecreamPTPage", import(".TemplatePage.PtTemplatePage"))
+local var_0_0 = class("IcecreamPTPage", import(".TemplatePage.PtTemplatePage"))
 
 var_0_0.FADE_TIME = 0.5
 var_0_0.SHOW_TIME = 1

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 6.1,
 	name = "2025信标BOSS 夕立meta 鱼雷附带点燃",
 	init_effect = "",

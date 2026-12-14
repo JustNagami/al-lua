@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsAccountCHTPanle", import(".SettingsAccountCHPanle"))
+local var_0_0 = class("SettingsAccountCHTPanle", import(".SettingsAccountCHPanle"))
 
 function var_0_0.GetTitle(arg_1_0)
 	return "注銷"

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025医院活动 探索计数 BOSS方面触发",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		type = 3,
 		name = "ISLAND1001031_7_2"

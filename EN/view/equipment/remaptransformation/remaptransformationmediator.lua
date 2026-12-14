@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReMapTransformationMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("ReMapTransformationMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_USE_ITEM = "EquipmentMediator:ON_USE_ITEM"
 

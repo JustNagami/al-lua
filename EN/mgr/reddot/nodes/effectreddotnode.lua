@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EffectRedDotNode", import(".RedDotNode"))
+local var_0_0 = class("EffectRedDotNode", import(".RedDotNode"))
 
 function var_0_0.SetData(arg_1_0, arg_1_1)
 	if IsNil(arg_1_0.gameObject) or not isActive(arg_1_0.gameObject) then

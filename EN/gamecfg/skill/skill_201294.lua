@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025拉斐尔活动EX 困难 召唤小怪",
 	cd = 0,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SkinMagazinePage7", import(".TemplatePage.SkinMagazineTemplatePage"))
+local var_0_0 = class("SkinMagazinePage7", import(".TemplatePage.SkinMagazineTemplatePage"))
 
 var_0_0.EXPAND_WIDTH = 839
 var_0_0.CLOSE_WIDTH = 146

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ManualsMediator", import("..base.ContextMediator"))
+local var_0_0 = class("ManualsMediator", import("..base.ContextMediator"))
 
 var_0_0.GO_SCENE = "ManualsMediator.GO_SCENE"
 var_0_0.GO_SUBLAYER = "ManualsMediator.GO_SUBLAYER"

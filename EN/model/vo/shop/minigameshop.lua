@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MiniGameShop", import(".BaseShop"))
+local var_0_0 = class("MiniGameShop", import(".BaseShop"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.goodsData = arg_1_1.goods

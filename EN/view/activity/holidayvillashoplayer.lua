@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HolidayVillaShopLayer", import(".SixthAnniversaryIslandShopLayer"))
+local var_0_0 = class("HolidayVillaShopLayer", import(".SixthAnniversaryIslandShopLayer"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "HolidayVillaShopUI"

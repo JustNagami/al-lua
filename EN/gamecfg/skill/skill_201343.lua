@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025医院活动 探索计数 3层效果",
 	cd = 0,

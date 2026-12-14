@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainRightPanel", import("...base.MainConcealablePanel"))
+local var_0_0 = class("MainRightPanel", import("...base.MainConcealablePanel"))
 
 function var_0_0.GetBtns(arg_1_0)
 	return {

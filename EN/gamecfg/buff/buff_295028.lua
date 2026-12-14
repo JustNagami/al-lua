@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "EX困难模式 航母空袭效果添加伤害免疫护盾",
 	init_effect = "",

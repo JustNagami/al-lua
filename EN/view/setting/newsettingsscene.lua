@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewSettingsScene", import("..base.BaseUI"))
+local var_0_0 = class("NewSettingsScene", import("..base.BaseUI"))
 
 var_0_0.PAGE_OTHER = 1
 var_0_0.PAGE_OPTION = 2

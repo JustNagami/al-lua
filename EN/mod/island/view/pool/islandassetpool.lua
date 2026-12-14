@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandAssetPool", import(".IslandObjectPool"))
+local var_0_0 = class("IslandAssetPool", import(".IslandObjectPool"))
 
 function var_0_0.CanDelete(arg_1_0)
 	return arg_1_0:Isloaded()

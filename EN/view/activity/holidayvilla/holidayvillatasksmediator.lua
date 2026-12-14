@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HolidayVillaTasksMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("HolidayVillaTasksMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_TASK_SUBMIT = "HolidayVillaTasksMediator.ON_TASK_SUBMIT"
 var_0_0.ON_TASK_SUBMIT_ONESTEP = "HolidayVillaTasksMediator.ON_TASK_SUBMIT_ONESTEP"

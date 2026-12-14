@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.worldboss_bufflist = rawget(pg, "worldboss_bufflist") or setmetatable({
 	__name = "worldboss_bufflist"
 }, confNEO)

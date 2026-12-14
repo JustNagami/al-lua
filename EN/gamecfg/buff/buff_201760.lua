@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 7,
 	name = "2026伯利欣根活动 神光之网 初始化",
 	init_effect = "",

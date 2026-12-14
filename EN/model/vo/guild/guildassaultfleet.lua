@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildAssaultFleet", import("..BaseVO"))
+local var_0_0 = class("GuildAssaultFleet", import("..BaseVO"))
 
 function var_0_0.GetRealId(arg_1_0)
 	return tonumber(string.split(tostring(arg_1_0), "_")[1])

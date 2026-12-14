@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ITaskActivity", import("model.vo.Activity"))
+local var_0_0 = class("ITaskActivity", import("model.vo.Activity"))
 
 function var_0_0.GetFinishedTaskIds(arg_1_0)
 	assert(false)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSPortTask", import("...BaseEntity"))
+local var_0_0 = class("WSPortTask", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	btnOnGoing = "userdata",

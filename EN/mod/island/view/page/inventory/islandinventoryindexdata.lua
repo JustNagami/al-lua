@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandInventoryIndexData")
+local var_0_0 = class("IslandInventoryIndexData")
 
 var_0_0.MODE_SINGLE = 1
 var_0_0.MODE_MULTI = 2

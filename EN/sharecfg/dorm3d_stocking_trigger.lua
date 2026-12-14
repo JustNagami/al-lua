@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.dorm3d_stocking_trigger = rawget(pg, "dorm3d_stocking_trigger") or setmetatable({
 	__name = "dorm3d_stocking_trigger"
 }, confNEO)

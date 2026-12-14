@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CoreInviterPage")
+local var_0_0 = class("CoreInviterPage")
 
 var_0_0.REFRESH_TIME = 1800
 

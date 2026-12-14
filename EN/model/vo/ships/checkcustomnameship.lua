@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CheckCustomNameShip", import("model.vo.Ship"))
+local var_0_0 = class("CheckCustomNameShip", import("model.vo.Ship"))
 
 function var_0_0.getName(arg_1_0)
 	if getProxy(PlayerProxy):getRawData():ShouldCheckCustomName() then

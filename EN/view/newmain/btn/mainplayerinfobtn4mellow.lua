@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainPlayerInfoBtn4Mellow", import(".MainPlayerInfoBtn"))
+local var_0_0 = class("MainPlayerInfoBtn4Mellow", import(".MainPlayerInfoBtn"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	var_0_0.super.super.Ctor(arg_1_0, arg_1_1, arg_1_2)

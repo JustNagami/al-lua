@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.skill_benefit_template = rawget(pg, "skill_benefit_template") or setmetatable({
 	__name = "skill_benefit_template"
 }, confNEO)

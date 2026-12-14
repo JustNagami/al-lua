@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewYearFestivalMediator", import("..TemplateMV.BackHillMediatorTemplate"))
+local var_0_0 = class("NewYearFestivalMediator", import("..TemplateMV.BackHillMediatorTemplate"))
 
 var_0_0.MINIGAME_OPERATION = "MINIGAME_OPERATION"
 var_0_0.ON_OPEN_PILE_SIGNED = "ON_OPEN_PILE_SIGNED"

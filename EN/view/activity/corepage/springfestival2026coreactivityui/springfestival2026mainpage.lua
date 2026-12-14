@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpringFestival2026MainPage", import("view.activity.CorePage.Helena.HelenaMainPage"))
+local var_0_0 = class("SpringFestival2026MainPage", import("view.activity.CorePage.Helena.HelenaMainPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.AD = arg_1_0._tf:Find("bg")

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.world_SLGbuff_data = rawget(pg, "world_SLGbuff_data") or setmetatable({
 	__name = "world_SLGbuff_data"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewGuildMediator", import("..base.ContextMediator"))
+local var_0_0 = class("NewGuildMediator", import("..base.ContextMediator"))
 
 var_0_0.OPEN_GUILD_LIST = "NewGuildMediator:OPEN_GUILD_LIST"
 var_0_0.CREATE = "NewGuildMediator:CREATE"

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "联合演习纪念币",
 	time = 0,

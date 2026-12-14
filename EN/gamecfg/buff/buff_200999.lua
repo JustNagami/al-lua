@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024匹兹堡活动 X半影 次数盾 打破增加本体易伤",
 	time = 0,

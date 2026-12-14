@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BlackFridayCommodity", import(".NewServerCommodity"))
+local var_0_0 = class("BlackFridayCommodity", import(".NewServerCommodity"))
 
 function var_0_0.bindConfigTable(arg_1_0)
 	return pg.blackfriday_shop_template

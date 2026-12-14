@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.island_storage_filter_template = rawget(pg, "island_storage_filter_template") or setmetatable({
 	__name = "island_storage_filter_template"
 }, confNEO)

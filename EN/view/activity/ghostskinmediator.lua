@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GhostSkinMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("GhostSkinMediator", import("view.base.ContextMediator"))
 
 var_0_0.UnlockStoryDone = "GhostSkinMediator.UnlockStoryDone"
 var_0_0.ON_TASK_SUBMIT = "event on task submit"

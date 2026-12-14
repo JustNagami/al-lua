@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityPermanentProxy", import(".NetProxy"))
+local var_0_0 = class("ActivityPermanentProxy", import(".NetProxy"))
 
 var_0_0.TYPE_NORMAL_ACTIVITY = 1
 var_0_0.TYPE_REMASTER_ACTIVITY = 2

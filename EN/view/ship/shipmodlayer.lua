@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipModLayer", import("..base.BaseUI"))
+local var_0_0 = class("ShipModLayer", import("..base.BaseUI"))
 local var_0_1 = 12
 
 var_0_0.IGNORE_ID = 4

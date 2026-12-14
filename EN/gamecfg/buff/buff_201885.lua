@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 1,
 	name = "2026本宁顿活动 剧情战4 海洛芬特支援",
 	init_effect = "",

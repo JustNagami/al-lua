@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ColoringScene", import("view.base.BaseUI"))
+local var_0_0 = class("ColoringScene", import("view.base.BaseUI"))
 local var_0_1 = 387
 local var_0_2 = 467
 local var_0_3 = 812.5

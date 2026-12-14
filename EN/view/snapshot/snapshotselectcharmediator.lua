@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SnapshotSelectCharMediator", import("..base.ContextMediator"))
+local var_0_0 = class("SnapshotSelectCharMediator", import("..base.ContextMediator"))
 
 var_0_0.SELECT_CHAR = "SnapshotSelectCharMediator.SELECT_CHAR"
 

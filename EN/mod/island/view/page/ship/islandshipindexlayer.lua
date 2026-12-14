@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandShipIndexLayer", import("view.common.CustomIndexLayer"))
+local var_0_0 = class("IslandShipIndexLayer", import("view.common.CustomIndexLayer"))
 
 function var_0_0.SortFunc(arg_1_0)
 	return {

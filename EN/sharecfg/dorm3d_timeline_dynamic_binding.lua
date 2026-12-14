@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.dorm3d_timeline_dynamic_binding = rawget(pg, "dorm3d_timeline_dynamic_binding") or setmetatable({
 	__name = "dorm3d_timeline_dynamic_binding"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CryptolaliaMainView")
+local var_0_0 = class("CryptolaliaMainView")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	setmetatable(arg_1_0, {

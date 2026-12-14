@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Z28SkinPage", import(".NewYearSnackPage"))
+local var_0_0 = class("Z28SkinPage", import(".NewYearSnackPage"))
 
 function var_0_0.OnDataSetting(arg_1_0)
 	local var_1_0 = arg_1_0.activity:getConfig("config_id")

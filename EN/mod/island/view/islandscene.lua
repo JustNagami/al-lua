@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandScene", import(".base.IslandBaseScene"))
+local var_0_0 = class("IslandScene", import(".base.IslandBaseScene"))
 
 var_0_0.ON_INVENTORY_FILTER = "IslandScene:ON_INVENTORY_FILTER"
 var_0_0.ON_CHECK_ORDER_EXP_AWARD = "IslandScene:ON_CHECK_ORDER_EXP_AWARD"

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.server_language = rawget(pg, "server_language") or setmetatable({
 	__name = "server_language"
 }, confNEO)

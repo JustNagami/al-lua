@@ -1,4 +1,4 @@
-﻿return {
+return {
 	desc_get = "",
 	name = "蜂鸟直升机",
 	init_effect = "",
