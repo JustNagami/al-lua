@@ -255079,7 +255079,7 @@ _G.pg.base.task_data_template[29082] = {
 	task_fold = 0,
 	tutorial_handbook_pic = "",
 	type = 26,
-	visibility = 1,
+	visibility = 0,
 	open_need = {},
 	award_display = {
 		{
@@ -255162,7 +255162,7 @@ _G.pg.base.task_data_template[29084] = {
 	task_fold = 0,
 	tutorial_handbook_pic = "",
 	type = 26,
-	visibility = 1,
+	visibility = 0,
 	open_need = {},
 	award_display = {
 		{
@@ -255202,7 +255202,7 @@ _G.pg.base.task_data_template[29085] = {
 	task_fold = 0,
 	tutorial_handbook_pic = "",
 	type = 26,
-	visibility = 1,
+	visibility = 0,
 	open_need = {},
 	award_display = {
 		{
@@ -255281,7 +255281,7 @@ _G.pg.base.task_data_template[29087] = {
 	task_fold = 0,
 	tutorial_handbook_pic = "",
 	type = 26,
-	visibility = 1,
+	visibility = 0,
 	target_id = {
 		29080,
 		29081,
